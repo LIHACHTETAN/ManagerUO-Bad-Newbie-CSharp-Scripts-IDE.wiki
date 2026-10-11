@@ -6,6 +6,35 @@
 
 catch 예외를 필터링하거나 패턴 일치 분기에 조건을 추가합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+try { throw new System.Exception("sample"); }
+catch (System.Exception error) when (error.Message == "sample")
+{
+    System.Console.WriteLine("Matched");
+}
+```
+
+결과:
+
+```text
+Matched
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

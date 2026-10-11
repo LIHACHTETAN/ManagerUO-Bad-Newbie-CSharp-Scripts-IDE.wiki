@@ -6,6 +6,32 @@
 
 이미지 일치를 거부합니다. and 및 or보다 우선순위가 높습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = null;
+System.Console.WriteLine(name is not null);
+```
+
+결과:
+
+```text
+False
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

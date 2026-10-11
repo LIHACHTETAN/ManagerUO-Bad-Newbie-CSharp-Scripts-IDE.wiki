@@ -122,6 +122,18 @@ int: 0 – Auswahl ist vorbereitet; -2 — Managersitzung oder Verbindung/Spielw
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-changeprofile-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.ChangeProfile("ExampleProfile");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-changeprofile-1-fehlercode-prüfen--direktes-skript"></a>
 #### 1. Fehlercode prüfen – direktes Skript
 
@@ -228,6 +240,18 @@ string – Pfad zum Verzeichnis. Es ist nicht bool, kein Array und nicht ID. Ein
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-clientpath-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.ClientPath();
+UO.Print("ClientPath: " + Convert.ToString(result));
+```
 
 <a name="uo-clientpath-1-lesepfad--direktes-skript"></a>
 #### 1. Lesepfad – direktes Skript
@@ -378,6 +402,18 @@ string – Pfad zum Verzeichnis. Es ist nicht bool, kein Array und nicht ID. Ein
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-clientprofilepath-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.ClientProfilePath();
+UO.Print("ClientProfilePath: " + Convert.ToString(result));
+```
 
 <a name="uo-clientprofilepath-1-lesepfad--direktes-skript"></a>
 #### 1. Lesepfad – direktes Skript
@@ -532,6 +568,18 @@ int: 0 – Auswahl ist vorbereitet; -2 — Managersitzung oder Verbindung/Spielw
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-extchangeprofile-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.ExtChangeProfile("ExampleProfile");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-extchangeprofile-1-fehlercode-prüfen--direktes-skript"></a>
 #### 1. Fehlercode prüfen – direktes Skript
 
@@ -638,6 +686,18 @@ void - kein Ergebnis. Nach dem Löschen gibt GListSize() 0 zurück.
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-glistclear-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.GListClear");
+UO.GListClear();
+```
 
 <a name="uo-glistclear-1-glistclear--1--direktes-skript"></a>
 #### 1. GListClear – 1 – direktes Skript
@@ -766,6 +826,19 @@ object? — gespeicherter Wert mit demselben Typ. Wenn kein Schlüssel vorhanden
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-glistget-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+UO.GListSet("simple_value", 42);
+object? result = UO.GListGet("simple_value");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-glistget-1-glistget--1--direktes-skript"></a>
 #### 1. GListGet – 1 – direktes Skript
@@ -918,6 +991,20 @@ string ist der Name in der zuletzt aufgezeichneten Form des Registers. Ungültig
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-glistposname-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+UO.GListClear();
+UO.GListSet("simple_value", 42);
+var result = UO.GListPosName(0);
+UO.Print("GListPosName: " + Convert.ToString(result));
+```
+
 <a name="uo-glistposname-1-glistposname--1--direktes-skript"></a>
 #### 1. GListPosName – 1 – direktes Skript
 
@@ -1069,6 +1156,20 @@ object? — Wert mit erhaltenem Typ; Ungültiger Index gibt int 0 zurück. Über
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-glistposvalue-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+UO.GListClear();
+UO.GListSet("simple_value", 42);
+object? result = UO.GListPosValue(0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-glistposvalue-1-glistposvalue--1--direktes-skript"></a>
 #### 1. GListPosValue – 1 – direktes Skript
 
@@ -1204,6 +1305,18 @@ void – kein Ergebnis; ein separater Befehl, ohne Zuweisung.
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-glistset-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.GListSet");
+UO.GListSet("gold", 0x0EED);
+```
+
 <a name="uo-glistset-1-glistset--1--direktes-skript"></a>
 #### 1. GListSet – 1 – direktes Skript
 
@@ -1334,6 +1447,18 @@ int >= 0 – die Anzahl der eindeutigen Namen, nicht die Anzahl der Elemente ode
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-glistsize-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GListSize();
+UO.Print("GListSize: " + Convert.ToString(result));
+```
+
 <a name="uo-glistsize-1-glistsize--1--direktes-skript"></a>
 #### 1. GListSize – 1 – direktes Skript
 
@@ -1461,6 +1586,18 @@ string – Wert HKCU\Software\EasyUO\<Nummer>; ist er nicht vorhanden, wird der 
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-geteasyuo-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetEasyUO(1);
+UO.Print("GetEasyUO: " + Convert.ToString(result));
+```
+
 <a name="uo-geteasyuo-1-eintrag-1-lesen--direktskript"></a>
 #### 1. Eintrag 1 lesen – Direktskript
 
@@ -1570,6 +1707,18 @@ Immer string: GetGlobal(Name) gibt die gespeicherte Zeichenfolge zurück oder �
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-getglobal-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetGlobal("manual.delay");
+UO.Print("GetGlobal: " + Convert.ToString(result));
+```
 
 <a name="uo-getglobal-1-getglobal--1--direktes-skript"></a>
 #### 1. GetGlobal – 1 – direktes Skript
@@ -1722,6 +1871,18 @@ string – Text der Hauptbeschreibung, ohne Titel und Unterschrift. Eine leere B
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getprofile-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetProfile("self");
+UO.Print("GetProfile: " + Convert.ToString(result));
+```
+
 <a name="uo-getprofile-1-direkte-bewerbung--direktes-skript"></a>
 #### 1. Direkte Bewerbung – direktes Skript
 
@@ -1865,6 +2026,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-loadhotkeys-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.LoadHotkeys");
+UO.LoadHotkeys();
+```
+
 <a name="uo-loadhotkeys-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
 
@@ -1963,6 +2136,18 @@ string – Text des Bridge-Feldes.ProfileName; Ohne verfügbare Daten ist ein le
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-profilename-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.ProfileName();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-profilename-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
@@ -2072,6 +2257,18 @@ string – Text des Bridge-Feldes.ShardName; Ohne verfügbare Daten ist ein leer
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-profileshardname-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.ProfileShardName();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-profileshardname-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
@@ -2183,6 +2380,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-reqprofile-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.ReqProfile");
+UO.ReqProfile();
+```
+
 <a name="uo-reqprofile-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
 
@@ -2287,6 +2496,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-resetprofile-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.ResetProfile");
+UO.ResetProfile();
+```
+
 <a name="uo-resetprofile-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
 
@@ -2386,6 +2607,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-saveconfig-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.SaveConfig");
+UO.SaveConfig();
+```
+
 <a name="uo-saveconfig-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
 
@@ -2484,6 +2717,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-savehotkeys-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.SaveHotkeys");
+UO.SaveHotkeys();
+```
 
 <a name="uo-savehotkeys-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
@@ -2586,6 +2831,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-set-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.Set");
+UO.Set("finddistance", 10);
+```
+
 <a name="uo-set-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
 
@@ -2685,6 +2942,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-setdefault-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.SetDefault");
+UO.SetDefault("manualObject", UO.Self());
+```
 
 <a name="uo-setdefault-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
@@ -2793,6 +3062,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-seteasyuo-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.SetEasyUO");
+UO.SetEasyUO(9001, "manual-example");
+```
+
 <a name="uo-seteasyuo-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
 
@@ -2895,6 +3176,18 @@ void – kein Rückgabewert. Aufruf als separate Leitung, ohne Ergebniszuordnung
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-setglobal-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.SetGlobal");
+UO.SetGlobal("manual.delay", 350);
+```
 
 <a name="uo-setglobal-1-setglobal--1--direktes-skript"></a>
 #### 1. SetGlobal – 1 – direktes Skript
@@ -3044,6 +3337,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-setmulpath-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.SetMulPath");
+UO.SetMulPath("C:\\Ultima Online");
+```
 
 <a name="uo-setmulpath-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript

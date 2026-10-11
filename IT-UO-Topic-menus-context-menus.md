@@ -99,6 +99,18 @@ Registra un hook di menu persistente: quando viene visualizzato un menu del serv
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-automenu-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.AutoMenu");
+UO.AutoMenu("Choose material", "Copper");
+```
+
 <a name="uo-automenu-1-attendi-un-menu-dal-titolo-scegli-materiale-e-seleziona-la-voce-con-il-testo-rame---sceneggiatura-diretta"></a>
 #### 1. Attendi un menu dal titolo "Scegli materiale" e seleziona la voce con il testo "Rame". - sceneggiatura diretta
 
@@ -199,6 +211,18 @@ void: nessun valore restituito.
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-cancelallmenuhooks-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.CancelAllMenuHooks");
+UO.CancelAllMenuHooks();
+```
+
 <a name="uo-cancelallmenuhooks-1-rimuovi-tutti-gli-hook-script-diretto"></a>
 #### 1. Rimuovi tutti gli hook: script diretto
 
@@ -296,6 +320,18 @@ void: nessun valore restituito.
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-cancelmenu-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.CancelMenu");
+UO.CancelMenu();
+```
 
 <a name="uo-cancelmenu-1-rimuovi-tutti-gli-hook-script-diretto"></a>
 #### 1. Rimuovi tutti gli hook: script diretto
@@ -395,6 +431,18 @@ void: nessun valore restituito.
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-clearcontextmenu-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.ClearContextMenu");
+UO.ClearContextMenu();
+```
+
 <a name="uo-clearcontextmenu-1-stato-chiaro-sceneggiatura-diretta"></a>
 #### 1. Stato chiaro: sceneggiatura diretta
 
@@ -492,6 +540,18 @@ void: nessun valore restituito.
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-closemenu-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.CloseMenu");
+UO.CloseMenu();
+```
 
 <a name="uo-closemenu-1-annulla-i-menu-aperti---script-diretto"></a>
 #### 1. Annulla i menu aperti - script diretto
@@ -594,6 +654,18 @@ void: nessun valore restituito.
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-consoleentryreply-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.ConsoleEntryReply");
+UO.ConsoleEntryReply("reply");
+```
+
 <a name="uo-consoleentryreply-1-risposta-al-prompt-script-diretto"></a>
 #### 1. Risposta al prompt: script diretto
 
@@ -691,6 +763,18 @@ void: nessun valore restituito.
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-consoleentryunicodereply-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.ConsoleEntryUnicodeReply");
+UO.ConsoleEntryUnicodeReply("reply");
+```
+
 <a name="uo-consoleentryunicodereply-1-risposta-al-prompt-script-diretto"></a>
 #### 1. Risposta al prompt: script diretto
 
@@ -787,6 +871,18 @@ Array di stringhe da ServerMenus.Context.GetYokoItems(); se non è presente alcu
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-getcontextmenu-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.GetContextMenu();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getcontextmenu-1-leggi-il-menu-corrente---script-diretto"></a>
 #### 1. Leggi il menu corrente - script diretto
@@ -900,6 +996,18 @@ Matrice di stringhe. Nome articolo/righe descrittive GetYokoItems. La mancanza d
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-getlastmenuitems-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.GetLastMenuItems();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getlastmenuitems-1-visualizza-tutti-gli-elementi---script-diretto"></a>
 #### 1. Visualizza tutti gli elementi - script diretto
@@ -1016,6 +1124,18 @@ Matrice di stringhe. Nome articolo/righe descrittive GetYokoItems. La mancanza d
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-getmenuitems-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.GetMenuItems("");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getmenuitems-1-visualizza-tutti-gli-elementi---script-diretto"></a>
 #### 1. Visualizza tutti gli elementi - script diretto
 
@@ -1130,6 +1250,18 @@ Matrice di stringhe. Stringhe graphicHex|hueHex|indice|nome, ad esempio 0x0001|0
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-getmenuitemsex-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.GetMenuItemsEx("");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getmenuitemsex-1-visualizza-tutti-gli-elementi---script-diretto"></a>
 #### 1. Visualizza tutti gli elementi - script diretto
@@ -1246,6 +1378,18 @@ Flag numerico int: 1 - _manager.HasMenuHooks, 0 - nessun hook. Il menu stesso po
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-menuhookpresent-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.MenuHookPresent();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-menuhookpresent-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta
 
@@ -1347,6 +1491,18 @@ Flag numerico int: 1 - c'è un menu del server, 0 - no.
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-menupresent-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.MenuPresent();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-menupresent-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta
@@ -1456,6 +1612,18 @@ void - nessun valore. Chiama su una linea separata; il completamento non conferm
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-requestcontextmenu-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.RequestContextMenu");
+UO.RequestContextMenu(UO.GetSerial("lasttarget"));
+```
 
 <a name="uo-requestcontextmenu-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta
@@ -1578,6 +1746,18 @@ void - nessun valore. Chiama su una linea separata; il completamento non conferm
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-setcontextmenuhook-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.SetContextMenuHook");
+UO.SetContextMenuHook(0, 0);
+```
+
 <a name="uo-setcontextmenuhook-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta
 
@@ -1690,6 +1870,18 @@ void - nessun valore. Chiama su una linea separata; il completamento non conferm
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-waitmenu-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.WaitMenu");
+UO.WaitMenu("Craft", "Tools");
+```
+
 <a name="uo-waitmenu-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta
 
@@ -1787,6 +1979,18 @@ void - nessun valore. Chiama su una linea separata; il completamento non conferm
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-waittextentry-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.WaitTextEntry");
+UO.WaitTextEntry("Example");
+```
 
 <a name="uo-waittextentry-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta
@@ -1904,6 +2108,18 @@ Flag numerico int: 1 - si notano almeno menuCount diverse occorrenze e l'ultima 
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-waitingformenu-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.WaitingForMenu(3000);
+UO.Print("WaitingForMenu: " + Convert.ToString(result));
+```
+
 <a name="uo-waitingformenu-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta
 
@@ -2007,6 +2223,18 @@ Flag numerico int: 1 - ServerMenus ha almeno un menu, 0 - no. Questo significa a
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-waitingmenu-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.WaitingMenu();
+UO.Print("WaitingMenu: " + Convert.ToString(result));
+```
 
 <a name="uo-waitingmenu-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta

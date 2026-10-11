@@ -19,6 +19,32 @@
 
 Типы значений включают числа, `bool`, `char`, структуры и перечисления. Классы, массивы, строки, интерфейсы и делегаты относятся к ссылочным типам. Присваивание структуры копирует её значение; присваивание ссылки может оставить две переменные с одним объектом.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+string name = "Ore";
+bool ready = true;
+System.Console.WriteLine($"{name}:{count}:{ready}");
+```
+
+Результат:
+
+```text
+Ore:3:True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int hp = 50;
 double fraction = hp / 100.0;
@@ -37,3 +63,4 @@ UO.Print(restored.ToString());
 ```
 
 Официальная документация: [Все встроенные типы — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/built-in-types).
+

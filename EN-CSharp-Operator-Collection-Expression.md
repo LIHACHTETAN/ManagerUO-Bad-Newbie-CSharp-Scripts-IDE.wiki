@@ -6,6 +6,33 @@
 
 Collection expression requires a target type; spread adds elements of another sequence. Don't confuse spread with range.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] first = [1, 2];
+int[] all = [.. first, 3];
+System.Console.WriteLine(string.Join(",", all));
+```
+
+Result:
+
+```text
+1,2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

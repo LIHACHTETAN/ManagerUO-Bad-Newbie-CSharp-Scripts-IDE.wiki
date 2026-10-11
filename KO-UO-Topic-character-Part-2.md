@@ -12,6 +12,313 @@
 
 ---
 
+<a name="uo-gethidden"></a>
+## UO.GetHidden
+
+[Українська](UO-Topic-character-Part-2#uo-gethidden) · [Русский](RU-UO-Topic-character-Part-2#uo-gethidden) · [English](EN-UO-Topic-character-Part-2#uo-gethidden) · [Deutsch](DE-UO-Topic-character-Part-2#uo-gethidden) · [Français](FR-UO-Topic-character-Part-2#uo-gethidden) · [Italiano](IT-UO-Topic-character-Part-2#uo-gethidden) · [Español](ES-UO-Topic-character-Part-2#uo-gethidden) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-gethidden) · [日本語](JA-UO-Topic-character-Part-2#uo-gethidden) · [한국어](KO-UO-Topic-character-Part-2#uo-gethidden)
+
+<a name="uo-gethidden-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.GetHidden();
+int UO.GetHidden(object? arg0);
+```
+
+캐릭터의 스텔스를 테스트합니다.
+
+<a name="uo-gethidden-매개변수"></a>
+### 매개변수
+
+- `value` — 표시된 형식의 선택적 개체: serial 숫자/16진수 문자열, self, lasttarget 또는 등록된 이름 AddObject. 이것은 type가 아닙니다. 논쟁 없이 self을 읽으세요. 일부 형식의 알 수 없는 텍스트로 인해 변환 오류가 발생합니다. 전화하기 전에 이름을 확인하세요.
+
+<a name="uo-gethidden-반환값"></a>
+### 반환값
+
+숫자 플래그 int: 1(조건 충족), 0(조건 충족되지 않음). 이것은 숫자 플래그입니다. C#에서 결과를 확인하세요!= 0 또는 결과 == 0입니다. int와 true/false 및 if(결과)를 직접 비교하는 것은 허용되지 않습니다. 1 - mobile에는 IsHidden이 있고, 0에는 플래그가 없거나 mobile가 없습니다. 이것은 벽 뒤의 가시성이 아닌 서버 플래그입니다.
+
+명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
+
+<a name="uo-gethidden-동작"></a>
+### 동작
+
+- 로컬 모델을 읽습니다. 대상을 열지 않고, 상태를 요청하지 않으며, 플래그를 변경하지 않으며, 패킷을 보내지 않습니다. 삭제된 개체는 해당 항목이 사전에서 삭제되기 전에도 누락된 것으로 간주됩니다.
+- 결과는 별도의 독서입니다. Exists와 다음 도전 사이에 세상이 바뀔 수도 있습니다. 여러 쿼리는 원자성 스냅샷을 형성하지 않습니다.
+
+<a name="uo-gethidden-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-gethidden-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetHidden();
+UO.Print("GetHidden: " + Convert.ToString(result));
+```
+
+<a name="uo-gethidden-1-자신의-상태를-확인하세요---직접-스크립트"></a>
+#### 1. 자신의 상태를 확인하세요 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 빈 괄호는 self로 읽습니다. active는 결과를 한 번 저장합니다. true 및 false는 두 개의 분기를 정의합니다. Print 예시 메시지만 표시됩니다.
+
+```csharp
+var active = UO.GetHidden();
+if (Truth(Truth(active) == true))
+{
+    UO.Print("State is active");
+}
+else
+{
+    UO.Print("State is inactive or unavailable");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gethidden-2-선택한-개체-및-전체-기능-readstate---스크립트-기능"></a>
+#### 2. 선택한 개체 및 전체 기능 ReadState - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- lasttarget – 이전에 선택한 개체. Exists는 존재 여부를 확인합니다. obj가 유일한 매개변수 ReadState입니다. 이 함수는 수정 없이 명령 결과를 반환합니다. 해당 정의는 복사된 코드에 포함되어 있습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Exists("lasttarget")))
+    {
+        var observed = ReadState("lasttarget");
+        UO.Print("State 1/0: " + Convert.ToString(observed));
+    }
+
+    return null;
+}
+
+dynamic ReadState(dynamic obj)
+{
+    return UO.GetHidden(obj);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gethidden-3-05초-만에-변경-사항-확인---스크립트-클래스"></a>
+#### 3. 0.5초 만에 변경 사항 확인 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 인수가 없는 두 번의 호출은 self, UO.Wait(500)를 읽고 500 밀리초를 설정합니다. 두 이미지가 비교됩니다. 중간 전환을 건너뛸 수 있습니다. 끝없는 기다림은 없습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.GetHidden();
+        await Delay(500);
+        var after = UO.GetHidden();
+        if (Truth(before != after))
+        {
+            UO.Print("State changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getint"></a>
+## UO.GetInt
+
+[Українська](UO-Topic-character-Part-2#uo-getint) · [Русский](RU-UO-Topic-character-Part-2#uo-getint) · [English](EN-UO-Topic-character-Part-2#uo-getint) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getint) · [Français](FR-UO-Topic-character-Part-2#uo-getint) · [Italiano](IT-UO-Topic-character-Part-2#uo-getint) · [Español](ES-UO-Topic-character-Part-2#uo-getint) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getint) · [日本語](JA-UO-Topic-character-Part-2#uo-getint) · [한국어](KO-UO-Topic-character-Part-2#uo-getint)
+
+<a name="uo-getint-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.GetInt();
+int UO.GetInt(object? arg0);
+```
+
+캐릭터의 현재 지능(Intelligence, INT)을 읽어옵니다.
+
+<a name="uo-getint-매개변수"></a>
+### 매개변수
+
+- `ObjID` — 하나의 인수(serial 문자 번호, 10진수/0x 16진수 문자열, "self", "lasttarget" 또는 이름 AddObject)가 포함된 표시된 형식의 ObjID입니다. graphic/type 이외의 개체를 선택합니다. 인수가 없으면 현재 문자를 읽습니다.
+
+<a name="uo-getint-반환값"></a>
+### 반환값
+
+int — 클라이언트 모델의 현재 통계 포인트, 0..65535; 백분율, ID, 스킬, 잠금 모드 또는 bool가 아닙니다. 0는 누락/삭제된 문자 또는 접근할 수 없는 객체를 의미하기도 합니다. == true가 아닌 수치 요구 사항과 비교하십시오. 이는 스텟 한도나 수정 없이 보장된 기본 값이 아닙니다.
+
+<a name="uo-getint-동작"></a>
+### 동작
+
+- self의 경우 (), 명시적 개체의 경우 (ObjID)가 지원됩니다. 다른 선택적 인수는 없습니다.
+- Player를 읽습니다.Intelligence Player가 존재하고 파괴되지 않은 경우; 그렇지 않으면 0. 존재하는 죽은 캐릭터는 제거된 개체가 아닙니다. 스텟은 HP, 마나, 체력으로 계산되지 않습니다.
+- GetStr/GetInt/GetDex ObjID를 수락합니다. PlayerMobile 데이터는 self에서만 사용할 수 있습니다. 다른 serial - 0의 경우, 로드된 mobile의 경우에도 마찬가지입니다. 다른 사람의 특성은 대체되거나 추측되지 않습니다.
+- Invoke는 스크립트로 대기를 취소하는 기능을 통해 게임 스트림에서 읽기를 수행합니다. 상태를 쿼리하지 않으며, 대상을 열지 않으며, 패킷을 보내지 않으며, 특성을 변경하지 않으며 지연을 추가하지 않습니다.
+- 호출할 때마다 로컬 데이터를 새로 읽습니다. 변수는 스냅샷을 저장합니다. 개별 읽기는 다른 서버 업데이트를 받을 수 있습니다. 0이 아닌 결과는 연결을 테스트하지 않습니다. 0은 값일 수도 있고 데이터가 없을 수도 있습니다.
+- UO와 동등한 특성 이름입니다. 이것이 없으면 대소문자를 구분하지 않습니다: `Int Intelligence GetInt GetIntelligence`.
+- ExecuteClientApiCompatibility.Arg는 먼저 개체 이름을 확인한 다음 숫자를 변환합니다. 알 수 없는 숫자가 아닌 문자열로 인해 대상이 아닌 변환 오류가 발생합니다. double은 int로 줄어들고, Array/void는 0로 줄어듭니다. 문자를 선택하려면 이러한 변환이 아닌 올바른 serial를 사용하세요.
+
+<a name="uo-getint-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getint-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetInt();
+UO.Print("GetInt: " + Convert.ToString(result));
+```
+
+<a name="uo-getint-1-포인트-읽기-및-표시---직접-스크립트"></a>
+#### 1. 포인트 읽기 및 표시 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- value는 숫자 결과를 저장합니다. 변환합니다.ToString 잡지용으로 포맷합니다. 논쟁이나 캐릭터 행동이 없습니다.
+
+```csharp
+var value = UO.GetInt();
+UO.Print("Intelligence: " + Convert.ToString(value));
+```
+
+<a name="uo-getint-2-두-이미지-비교---스크립트-기능"></a>
+#### 2. 두 이미지 비교 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 별도의 1000 ms 전후; UO.Wait 예시에 추가되었습니다. Change=after-before는 양수, 0 또는 음수일 수 있습니다. 그 자체로는 모든 중간 업데이트와 월드 종료를 구분하지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.GetInt();
+    await Delay(1000);
+    var after = UO.GetInt();
+    var change = after - before;
+    UO.Print("Change: " + Convert.ToString(change));
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```
+
+<a name="uo-getint-3-완전한-요구사항-검증-기능---스크립트-클래스"></a>
+#### 3. 완전한 요구사항 검증 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 최소=80는 클라이언트 제한이 아닌 요구 사항의 예입니다. AttributeAtLeast(최소)는 누락된 문자를 거부하고 특성을 한 번 읽고 bool를 반환합니다: true 또는 >= 최소인 경우 false. 논리적 의미는 특성 자체가 아닌 비교에 의해 부여됩니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(Truth(AttributeAtLeast(80)) == true))
+        {
+            UO.Print("Requirement met");
+        }
+        else
+        {
+            UO.Print("Requirement not met or no player");
+        }
+
+        return null;
+    }
+
+    dynamic AttributeAtLeast(dynamic minimum)
+    {
+        if (Truth(UO.Self() == 0))
+        {
+            return false;
+        }
+
+        var value = UO.GetInt();
+        return value >= minimum;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<a name="uo-getint-4-serial-및-개체-이름으로-문자-선택---직접-스크립트"></a>
+#### 4. serial 및 개체 이름으로 문자 선택 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- id는 type가 아니라 UO.Self()의 결과입니다. AddObject는 두 번째 인수가 지정되었기 때문에 ID를 범위 없이 statSubject로 저장합니다. 두 호출 모두 동일한 문자를 선택하지만 판독값은 원자적이지 않습니다.
+
+```csharp
+var id = UO.Self();
+if (Truth(id != 0))
+{
+    UO.AddObject("statSubject", id);
+    var direct = UO.GetInt(id);
+    var byName = UO.GetInt("statSubject");
+    UO.Print("Direct: " + Convert.ToString(direct) + "; alias: " + Convert.ToString(byName));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+---
+
 <a name="uo-getintelligence"></a>
 ## UO.GetIntelligence
 
@@ -50,6 +357,18 @@ int — 클라이언트 모델의 현재 통계 포인트, 0..65535; 백분율, 
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getintelligence-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetIntelligence();
+UO.Print("GetIntelligence: " + Convert.ToString(result));
+```
 
 <a name="uo-getintelligence-1-포인트-읽기-및-표시---직접-스크립트"></a>
 #### 1. 포인트 읽기 및 표시 - 직접 스크립트
@@ -178,6 +497,18 @@ int는 bool나 백분율이 아닌 Hits 필드의 값입니다. 0는 실제 값�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getlife-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetLife();
+UO.Print("GetLife: " + Convert.ToString(result));
+```
+
 <a name="uo-getlife-1-캐릭터의-가치를-인쇄하세요---직접-스크립트"></a>
 #### 1. 캐릭터의 가치를 인쇄하세요 - 직접 스크립트
 
@@ -297,6 +628,18 @@ int — 행운 포인트, 클라이언트 모델의 0..65535. 0는 실제 값이
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getluck-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetLuck();
+UO.Print("GetLuck: " + Convert.ToString(result));
+```
 
 <a name="uo-getluck-1-저장된-카운터-표시---직접-스크립트"></a>
 #### 1. 저장된 카운터 표시 - 직접 스크립트
@@ -426,6 +769,18 @@ int는 백분율이나 bool가 아닌 Mana 필드의 값입니다. 0는 실제 �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getmana-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetMana();
+UO.Print("GetMana: " + Convert.ToString(result));
+```
+
 <a name="uo-getmana-1-캐릭터의-가치를-인쇄하세요---직접-스크립트"></a>
 #### 1. 캐릭터의 가치를 인쇄하세요 - 직접 스크립트
 
@@ -546,6 +901,18 @@ int는 백분율이나 bool가 아닌 HitsMax 필드의 값입니다. 0는 실�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getmaxhp-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetMaxHP();
+UO.Print("GetMaxHP: " + Convert.ToString(result));
+```
 
 <a name="uo-getmaxhp-1-캐릭터의-가치를-인쇄하세요---직접-스크립트"></a>
 #### 1. 캐릭터의 가치를 인쇄하세요 - 직접 스크립트
@@ -670,6 +1037,18 @@ int는 백분율이나 bool가 아닌 HitsMax 필드의 값입니다. 0는 실�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getmaxlife-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetMaxLife();
+UO.Print("GetMaxLife: " + Convert.ToString(result));
+```
+
 <a name="uo-getmaxlife-1-캐릭터의-가치를-인쇄하세요---직접-스크립트"></a>
 #### 1. 캐릭터의 가치를 인쇄하세요 - 직접 스크립트
 
@@ -792,6 +1171,18 @@ int는 백분율이나 bool가 아닌 ManaMax 필드의 값입니다. 0는 실�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getmaxmana-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetMaxMana();
+UO.Print("GetMaxMana: " + Convert.ToString(result));
+```
+
 <a name="uo-getmaxmana-1-캐릭터의-가치를-인쇄하세요---직접-스크립트"></a>
 #### 1. 캐릭터의 가치를 인쇄하세요 - 직접 스크립트
 
@@ -912,6 +1303,18 @@ int는 백분율이나 bool가 아닌 StaminaMax 필드의 값입니다. 0는 �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getmaxstam-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetMaxStam();
+UO.Print("GetMaxStam: " + Convert.ToString(result));
+```
+
 <a name="uo-getmaxstam-1-캐릭터의-가치를-인쇄하세요---직접-스크립트"></a>
 #### 1. 캐릭터의 가치를 인쇄하세요 - 직접 스크립트
 
@@ -1031,6 +1434,18 @@ int는 백분율이나 bool가 아닌 StaminaMax 필드의 값입니다. 0는 �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getmaxstamina-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetMaxStamina();
+UO.Print("GetMaxStamina: " + Convert.ToString(result));
+```
+
 <a name="uo-getmaxstamina-1-캐릭터의-가치를-인쇄하세요---직접-스크립트"></a>
 #### 1. 캐릭터의 가치를 인쇄하세요 - 직접 스크립트
 
@@ -1149,6 +1564,18 @@ int — 클라이언트 모델에서는 돌의 최대 무게, 0..65535. 0는 실
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getmaxweight-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetMaxWeight();
+UO.Print("GetMaxWeight: " + Convert.ToString(result));
+```
 
 <a name="uo-getmaxweight-1-저장된-카운터-표시---직접-스크립트"></a>
 #### 1. 저장된 카운터 표시 - 직접 스크립트
@@ -1282,6 +1709,18 @@ int UO.GetParalisa(object? arg0);
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getparalisa-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetParalisa();
+UO.Print("GetParalisa: " + Convert.ToString(result));
+```
 
 <a name="uo-getparalisa-1-true---직접-스크립트를-통해-자신을-테스트해-보세요"></a>
 #### 1. true - 직접 스크립트를 통해 자신을 테스트해 보세요.
@@ -1432,6 +1871,18 @@ int UO.GetParalysed(object? arg0);
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getparalysed-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetParalysed();
+UO.Print("GetParalysed: " + Convert.ToString(result));
+```
+
 <a name="uo-getparalysed-1-true---직접-스크립트를-통해-자신을-테스트해-보세요"></a>
 #### 1. true - 직접 스크립트를 통해 자신을 테스트해 보세요.
 
@@ -1580,6 +2031,18 @@ int UO.GetParalyzed(object? arg0);
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getparalyzed-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetParalyzed();
+UO.Print("GetParalyzed: " + Convert.ToString(result));
+```
 
 <a name="uo-getparalyzed-1-true---직접-스크립트를-통해-자신을-테스트해-보세요"></a>
 #### 1. true - 직접 스크립트를 통해 자신을 테스트해 보세요.
@@ -1732,6 +2195,18 @@ int는 클라이언트 모델의 서명된 상태 값, -32768..32767입니다. �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getphysicalresist-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetPhysicalResist();
+UO.Print("GetPhysicalResist: " + Convert.ToString(result));
+```
+
 <a name="uo-getphysicalresist-1-저장된-값-인쇄---직접-스크립트"></a>
 #### 1. 저장된 값 인쇄 - 직접 스크립트
 
@@ -1856,6 +2331,18 @@ string "이름 HP/MaxHP" 형식입니다. 예를 들어 "Raven 75/100"입니다.
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getplayerstatustext-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.GetPlayerStatusText("self");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getplayerstatustext-1-건강을-보여주세요---직접-스크립트"></a>
 #### 1. 건강을 보여주세요 - 직접 스크립트
 
@@ -1976,6 +2463,18 @@ int는 클라이언트 모델의 서명된 상태 값, -32768..32767입니다. �
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getpoisonresist-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetPoisonResist();
+UO.Print("GetPoisonResist: " + Convert.ToString(result));
+```
 
 <a name="uo-getpoisonresist-1-저장된-값-인쇄---직접-스크립트"></a>
 #### 1. 저장된 값 인쇄 - 직접 스크립트
@@ -2106,6 +2605,18 @@ int UO.GetPoisoned(object? arg0);
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getpoisoned-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetPoisoned();
+UO.Print("GetPoisoned: " + Convert.ToString(result));
+```
+
 <a name="uo-getpoisoned-1-자신의-상태를-확인하세요---직접-스크립트"></a>
 #### 1. 자신의 상태를 확인하세요 - 직접 스크립트
 
@@ -2235,6 +2746,18 @@ int — 1=인간, 2=요정, 3=가고일(클라이언트 모델에 따름). 0는 
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getrace-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetRace();
+UO.Print("GetRace: " + Convert.ToString(result));
+```
+
 <a name="uo-getrace-1-캐릭터의-현재-값-표시---직접-스크립트"></a>
 #### 1. 캐릭터의 현재 값 표시 - 직접 스크립트
 
@@ -2357,6 +2880,18 @@ int는 클라이언트 모델의 서명된 상태 값, -32768..32767입니다. �
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getresist-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetResist("fire");
+UO.Print("GetResist: " + Convert.ToString(result));
+```
 
 <a name="uo-getresist-1-대소문자가-다른-이름으로-선택---직접-스크립트"></a>
 #### 1. 대소문자가 다른 이름으로 선택 - 직접 스크립트
@@ -2494,6 +3029,18 @@ int는 클라이언트 모델의 서명된 상태 값, -32768..32767입니다. �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getresistcold-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetResistCold();
+UO.Print("GetResistCold: " + Convert.ToString(result));
+```
+
 <a name="uo-getresistcold-1-저장된-값-인쇄---직접-스크립트"></a>
 #### 1. 저장된 값 인쇄 - 직접 스크립트
 
@@ -2622,6 +3169,18 @@ int는 클라이언트 모델의 서명된 상태 값, -32768..32767입니다. �
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getresistenergy-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetResistEnergy();
+UO.Print("GetResistEnergy: " + Convert.ToString(result));
+```
 
 <a name="uo-getresistenergy-1-저장된-값-인쇄---직접-스크립트"></a>
 #### 1. 저장된 값 인쇄 - 직접 스크립트
@@ -2752,6 +3311,18 @@ int는 클라이언트 모델의 서명된 상태 값, -32768..32767입니다. �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getresistfire-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetResistFire();
+UO.Print("GetResistFire: " + Convert.ToString(result));
+```
+
 <a name="uo-getresistfire-1-저장된-값-인쇄---직접-스크립트"></a>
 #### 1. 저장된 값 인쇄 - 직접 스크립트
 
@@ -2880,6 +3451,18 @@ int는 클라이언트 모델의 서명된 상태 값, -32768..32767입니다. �
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getresistphysical-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetResistPhysical();
+UO.Print("GetResistPhysical: " + Convert.ToString(result));
+```
 
 <a name="uo-getresistphysical-1-저장된-값-인쇄---직접-스크립트"></a>
 #### 1. 저장된 값 인쇄 - 직접 스크립트
@@ -3010,6 +3593,18 @@ int는 클라이언트 모델의 서명된 상태 값, -32768..32767입니다. �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getresistpoison-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetResistPoison();
+UO.Print("GetResistPoison: " + Convert.ToString(result));
+```
+
 <a name="uo-getresistpoison-1-저장된-값-인쇄---직접-스크립트"></a>
 #### 1. 저장된 값 인쇄 - 직접 스크립트
 
@@ -3135,6 +3730,18 @@ int - 호환 코드: 0=인간 남성, 1=인간 여성, 2=엘프 남성, 3=엘프
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getsex-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetSex();
+UO.Print("GetSex: " + Convert.ToString(result));
+```
+
 <a name="uo-getsex-1-캐릭터의-현재-값-표시---직접-스크립트"></a>
 #### 1. 캐릭터의 현재 값 표시 - 직접 스크립트
 
@@ -3256,6 +3863,18 @@ int는 백분율이나 bool가 아닌 Stamina 필드의 값입니다. 0는 실�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getstam-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetStam();
+UO.Print("GetStam: " + Convert.ToString(result));
+```
+
 <a name="uo-getstam-1-캐릭터의-가치를-인쇄하세요---직접-스크립트"></a>
 #### 1. 캐릭터의 가치를 인쇄하세요 - 직접 스크립트
 
@@ -3375,6 +3994,18 @@ int는 백분율이나 bool가 아닌 Stamina 필드의 값입니다. 0는 실�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getstamina-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetStamina();
+UO.Print("GetStamina: " + Convert.ToString(result));
+```
+
 <a name="uo-getstamina-1-캐릭터의-가치를-인쇄하세요---직접-스크립트"></a>
 #### 1. 캐릭터의 가치를 인쇄하세요 - 직접 스크립트
 
@@ -3490,6 +4121,18 @@ int: 0 - 증가, 1 - 감소, 2 - 차단. true/false가 아닌 모드 코드입�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getstatlockstate-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetStatLockState(0);
+UO.Print("GetStatLockState: " + Convert.ToString(result));
+```
 
 <a name="uo-getstatlockstate-1-읽기-및-출력---직접-스크립트"></a>
 #### 1. 읽기 및 출력 - 직접 스크립트
@@ -3617,6 +4260,18 @@ void - 반환 값이 없습니다.
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getstatus-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.GetStatus");
+UO.GetStatus("self");
+```
+
 <a name="uo-getstatus-1-자체-상태-요청---직접-스크립트"></a>
 #### 1. 자체 상태 요청 - 직접 스크립트
 
@@ -3724,6 +4379,18 @@ int — 클라이언트 모델의 현재 통계 포인트, 0..65535; 백분율, 
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getstr-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetStr();
+UO.Print("GetStr: " + Convert.ToString(result));
+```
 
 <a name="uo-getstr-1-포인트-읽기-및-표시---직접-스크립트"></a>
 #### 1. 포인트 읽기 및 표시 - 직접 스크립트
@@ -3874,6 +4541,18 @@ int — 클라이언트 모델의 현재 통계 포인트, 0..65535; 백분율, 
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getstrength-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetStrength();
+UO.Print("GetStrength: " + Convert.ToString(result));
+```
+
 <a name="uo-getstrength-1-포인트-읽기-및-표시---직접-스크립트"></a>
 #### 1. 포인트 읽기 및 표시 - 직접 스크립트
 
@@ -4000,6 +4679,18 @@ string — 모바일용 제목 필드의 텍스트입니다. 제목을 알 수 �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-gettitle-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.GetTitle("self");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-gettitle-1-캐릭터-이름---직접-스크립트"></a>
 #### 1. 캐릭터 이름 - 직접 스크립트
 
@@ -4124,6 +4815,18 @@ int — 돌의 현재 무게, 클라이언트 모델의 0..65535. 0는 실제 �
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getweight-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetWeight();
+UO.Print("GetWeight: " + Convert.ToString(result));
+```
 
 <a name="uo-getweight-1-저장된-카운터-표시---직접-스크립트"></a>
 #### 1. 저장된 카운터 표시 - 직접 스크립트
@@ -4260,6 +4963,18 @@ int 1 - 로드된 mobile에는 IsYellowHits 속성이 있습니다. int 0 - 속�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getyellowbar-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetYellowBar("self");
+UO.Print("GetYellowBar: " + Convert.ToString(result));
+```
 
 <a name="uo-getyellowbar-1-자신의-상태를-확인하세요---직접-스크립트"></a>
 #### 1. 자신의 상태를 확인하세요 - 직접 스크립트
@@ -4398,6 +5113,18 @@ int/double는 음수가 아닌 합 0..4294967295입니다. 2147483647 int까지 
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-gold-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.Gold();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-gold-1-받은-금액-인출---직접-스크립트"></a>
 #### 1. 받은 금액 인출 - 직접 스크립트
 
@@ -4526,6 +5253,18 @@ int는 bool나 백분율이 아닌 Hits 필드의 값입니다. 0는 실제 값�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-hp-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.HP();
+UO.Print("HP: " + Convert.ToString(result));
+```
+
 <a name="uo-hp-1-캐릭터의-가치를-인쇄하세요---직접-스크립트"></a>
 #### 1. 캐릭터의 가치를 인쇄하세요 - 직접 스크립트
 
@@ -4645,6 +5384,18 @@ int UO.Hidden(object? arg0);
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-hidden-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.Hidden();
+UO.Print("Hidden: " + Convert.ToString(result));
+```
 
 <a name="uo-hidden-1-자신의-상태를-확인하세요---직접-스크립트"></a>
 #### 1. 자신의 상태를 확인하세요 - 직접 스크립트
@@ -4779,6 +5530,18 @@ int — 클라이언트 모델의 현재 통계 포인트, 0..65535; 백분율, 
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-int-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.Int();
+UO.Print("Int: " + Convert.ToString(result));
+```
+
 <a name="uo-int-1-포인트-읽기-및-표시---직접-스크립트"></a>
 #### 1. 포인트 읽기 및 표시 - 직접 스크립트
 
@@ -4863,731 +5626,6 @@ class ScriptScenario
         return value >= minimum;
     }
 
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-intelligence"></a>
-## UO.Intelligence
-
-[Українська](UO-Topic-character-Part-2#uo-intelligence) · [Русский](RU-UO-Topic-character-Part-2#uo-intelligence) · [English](EN-UO-Topic-character-Part-2#uo-intelligence) · [Deutsch](DE-UO-Topic-character-Part-2#uo-intelligence) · [Français](FR-UO-Topic-character-Part-2#uo-intelligence) · [Italiano](IT-UO-Topic-character-Part-2#uo-intelligence) · [Español](ES-UO-Topic-character-Part-2#uo-intelligence) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-intelligence) · [日本語](JA-UO-Topic-character-Part-2#uo-intelligence) · [한국어](KO-UO-Topic-character-Part-2#uo-intelligence)
-
-<a name="uo-intelligence-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-int UO.Intelligence();
-```
-
-캐릭터의 현재 지능(Intelligence, INT)을 읽어옵니다.
-
-<a name="uo-intelligence-매개변수"></a>
-### 매개변수
-
-매개변수가 없습니다.
-
-<a name="uo-intelligence-반환값"></a>
-### 반환값
-
-int — 클라이언트 모델의 현재 통계 포인트, 0..65535; 백분율, ID, 스킬, 잠금 모드 또는 bool가 아닙니다. 0는 누락/삭제된 문자 또는 접근할 수 없는 객체를 의미하기도 합니다. == true가 아닌 수치 요구 사항과 비교하십시오. 이는 스텟 한도나 수정 없이 보장된 기본 값이 아닙니다.
-
-<a name="uo-intelligence-동작"></a>
-### 동작
-
-- 이 명령은 인수를 사용하지 않습니다. 위의 정확한 서명을 사용하세요.
-- Player를 읽습니다.Intelligence Player가 존재하고 파괴되지 않은 경우; 그렇지 않으면 0. 존재하는 죽은 캐릭터는 제거된 개체가 아닙니다. 스텟은 HP, 마나, 체력으로 계산되지 않습니다.
-- GetStr/GetInt/GetDex ObjID를 수락합니다. PlayerMobile 데이터는 self에서만 사용할 수 있습니다. 다른 serial - 0의 경우, 로드된 mobile의 경우에도 마찬가지입니다. 다른 사람의 특성은 대체되거나 추측되지 않습니다.
-- Invoke는 스크립트로 대기를 취소하는 기능을 통해 게임 스트림에서 읽기를 수행합니다. 상태를 쿼리하지 않으며, 대상을 열지 않으며, 패킷을 보내지 않으며, 특성을 변경하지 않으며 지연을 추가하지 않습니다.
-- 호출할 때마다 로컬 데이터를 새로 읽습니다. 변수는 스냅샷을 저장합니다. 개별 읽기는 다른 서버 업데이트를 받을 수 있습니다. 0이 아닌 결과는 연결을 테스트하지 않습니다. 0은 값일 수도 있고 데이터가 없을 수도 있습니다.
-- UO와 동등한 특성 이름입니다. 이것이 없으면 대소문자를 구분하지 않습니다: `Int Intelligence GetInt GetIntelligence`.
-
-<a name="uo-intelligence-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-intelligence-1-포인트-읽기-및-표시---직접-스크립트"></a>
-#### 1. 포인트 읽기 및 표시 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- value는 숫자 결과를 저장합니다. 변환합니다.ToString 잡지용으로 포맷합니다. 논쟁이나 캐릭터 행동이 없습니다.
-
-```csharp
-var value = UO.Intelligence();
-UO.Print("Intelligence: " + Convert.ToString(value));
-```
-
-<a name="uo-intelligence-2-두-이미지-비교---스크립트-기능"></a>
-#### 2. 두 이미지 비교 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 별도의 1000 ms 전후; UO.Wait 예시에 추가되었습니다. Change=after-before는 양수, 0 또는 음수일 수 있습니다. 그 자체로는 모든 중간 업데이트와 월드 종료를 구분하지 않습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.Intelligence();
-    await Delay(1000);
-    var after = UO.Intelligence();
-    var change = after - before;
-    UO.Print("Change: " + Convert.ToString(change));
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-```
-
-<a name="uo-intelligence-3-완전한-요구사항-검증-기능---스크립트-클래스"></a>
-#### 3. 완전한 요구사항 검증 기능 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- 최소=80는 클라이언트 제한이 아닌 요구 사항의 예입니다. AttributeAtLeast(최소)는 누락된 문자를 거부하고 특성을 한 번 읽고 bool를 반환합니다: true 또는 >= 최소인 경우 false. 논리적 의미는 특성 자체가 아닌 비교에 의해 부여됩니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(AttributeAtLeast(80)) == true))
-        {
-            UO.Print("Requirement met");
-        }
-        else
-        {
-            UO.Print("Requirement not met or no player");
-        }
-
-        return null;
-    }
-
-    dynamic AttributeAtLeast(dynamic minimum)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var value = UO.Intelligence();
-        return value >= minimum;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-isalive"></a>
-## UO.IsAlive
-
-[Українська](UO-Topic-character-Part-2#uo-isalive) · [Русский](RU-UO-Topic-character-Part-2#uo-isalive) · [English](EN-UO-Topic-character-Part-2#uo-isalive) · [Deutsch](DE-UO-Topic-character-Part-2#uo-isalive) · [Français](FR-UO-Topic-character-Part-2#uo-isalive) · [Italiano](IT-UO-Topic-character-Part-2#uo-isalive) · [Español](ES-UO-Topic-character-Part-2#uo-isalive) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-isalive) · [日本語](JA-UO-Topic-character-Part-2#uo-isalive) · [한국어](KO-UO-Topic-character-Part-2#uo-isalive)
-
-<a name="uo-isalive-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-int UO.IsAlive();
-int UO.IsAlive(object? arg0);
-```
-
-사망 흔적이 없는 물체의 존재 여부를 확인합니다.
-
-<a name="uo-isalive-매개변수"></a>
-### 매개변수
-
-- `value` — 표시된 형식의 선택적 개체: serial 숫자/16진수 문자열, self, lasttarget 또는 등록된 이름 AddObject. 이것은 type가 아닙니다. 논쟁 없이 self을 읽으세요. 일부 형식의 알 수 없는 텍스트로 인해 변환 오류가 발생합니다. 전화하기 전에 이름을 확인하세요.
-
-<a name="uo-isalive-반환값"></a>
-### 반환값
-
-숫자 플래그 int: 1(조건 충족), 0(조건 충족되지 않음). 이것은 숫자 플래그입니다: C#에서 결과를 확인하세요!= 0 또는 결과 == 0. int와 true/false 및 if(결과)를 직접 비교하는 것은 허용되지 않습니다. 1 - 양성 serial이 존재하며 죽은 것으로 표시되지 않습니다. 유명한 항목은 1도 제공합니다. 이는 mobile 필터가 아닙니다. 죽었거나 없어진 객체는 0을 제공합니다.
-
-명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
-
-<a name="uo-isalive-동작"></a>
-### 동작
-
-- 로컬 모델을 읽습니다. 대상을 열지 않고, 상태를 요청하지 않으며, 플래그를 변경하지 않으며, 패킷을 보내지 않습니다. 삭제된 개체는 해당 항목이 사전에서 삭제되기 전에도 누락된 것으로 간주됩니다.
-- 결과는 별도의 독서입니다. Exists와 다음 도전 사이에 세상이 바뀔 수도 있습니다. 여러 쿼리는 원자성 스냅샷을 형성하지 않습니다.
-
-<a name="uo-isalive-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-isalive-1-자신의-상태를-확인하세요---직접-스크립트"></a>
-#### 1. 자신의 상태를 확인하세요 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 빈 괄호는 self로 읽습니다. active는 결과를 한 번 저장합니다. true 및 false는 두 개의 분기를 정의합니다. Print 예시 메시지만 표시됩니다.
-
-```csharp
-var active = UO.IsAlive();
-if (Truth(Truth(active) == true))
-{
-    UO.Print("State is active");
-}
-else
-{
-    UO.Print("State is inactive or unavailable");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-isalive-2-선택한-개체-및-전체-기능-readstate---스크립트-기능"></a>
-#### 2. 선택한 개체 및 전체 기능 ReadState - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- lasttarget – 이전에 선택한 개체. Exists는 존재 여부를 확인합니다. obj가 유일한 매개변수 ReadState입니다. 이 함수는 수정 없이 명령 결과를 반환합니다. 해당 정의는 복사된 코드에 포함되어 있습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.Exists("lasttarget")))
-    {
-        var observed = ReadState("lasttarget");
-        UO.Print("State 1/0: " + Convert.ToString(observed));
-    }
-
-    return null;
-}
-
-dynamic ReadState(dynamic obj)
-{
-    return UO.IsAlive(obj);
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-isalive-3-05초-만에-변경-사항-확인---스크립트-클래스"></a>
-#### 3. 0.5초 만에 변경 사항 확인 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- 인수가 없는 두 번의 호출은 self, UO.Wait(500)를 읽고 500 밀리초를 설정합니다. 두 이미지가 비교됩니다. 중간 전환을 건너뛸 수 있습니다. 끝없는 기다림은 없습니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var before = UO.IsAlive();
-        await Delay(500);
-        var after = UO.IsAlive();
-        if (Truth(before != after))
-        {
-            UO.Print("State changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-        }
-
-        return null;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-isdead"></a>
-## UO.IsDead
-
-[Українська](UO-Topic-character-Part-2#uo-isdead) · [Русский](RU-UO-Topic-character-Part-2#uo-isdead) · [English](EN-UO-Topic-character-Part-2#uo-isdead) · [Deutsch](DE-UO-Topic-character-Part-2#uo-isdead) · [Français](FR-UO-Topic-character-Part-2#uo-isdead) · [Italiano](IT-UO-Topic-character-Part-2#uo-isdead) · [Español](ES-UO-Topic-character-Part-2#uo-isdead) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-isdead) · [日本語](JA-UO-Topic-character-Part-2#uo-isdead) · [한국어](KO-UO-Topic-character-Part-2#uo-isdead)
-
-<a name="uo-isdead-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-int UO.IsDead();
-dynamic UO.IsDead(object? arg0);
-```
-
-캐릭터 사망을 확인합니다.
-
-<a name="uo-isdead-매개변수"></a>
-### 매개변수
-
-- `ObjID` — 표시된 형식의 선택적 개체: serial 숫자/16진수 문자열, self, lasttarget 또는 등록된 이름 AddObject. 이것은 type가 아닙니다. 논쟁 없이 self을 읽으세요. 일부 형식의 알 수 없는 텍스트로 인해 변환 오류가 발생합니다. 전화하기 전에 이름을 확인하세요.
-
-<a name="uo-isdead-반환값"></a>
-### 반환값
-
-숫자 플래그 int: 1(조건 충족), 0(조건 충족 안 됨). 이것은 숫자 플래그입니다: C#에서 결과를 확인하세요!= 0 또는 결과 == 0. int와 true/false 및 if(결과)를 직접 비교하는 것은 허용되지 않습니다. 1 - mobile에는 IsDead이 있고, 0에는 부호가 없거나 mobile가 없습니다. HP=0 그 자체가 죽음을 의미하는 것은 아닙니다.
-
-명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
-
-<a name="uo-isdead-동작"></a>
-### 동작
-
-- 로컬 모델을 읽습니다. 대상을 열지 않고, 상태를 요청하지 않으며, 플래그를 변경하지 않으며, 패킷을 보내지 않습니다. 삭제된 개체는 해당 항목이 사전에서 삭제되기 전에도 누락된 것으로 간주됩니다.
-- 결과는 별도의 독서입니다. Exists와 다음 도전 사이에 세상이 바뀔 수도 있습니다. 여러 쿼리는 원자성 스냅샷을 형성하지 않습니다.
-
-<a name="uo-isdead-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-isdead-1-자신의-상태를-확인하세요---직접-스크립트"></a>
-#### 1. 자신의 상태를 확인하세요 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 빈 괄호는 self로 읽습니다. active는 결과를 한 번 저장합니다. true 및 false는 두 개의 분기를 정의합니다. Print 예시 메시지만 표시됩니다.
-
-```csharp
-var active = UO.IsDead();
-if (Truth(Truth(active) == true))
-{
-    UO.Print("State is active");
-}
-else
-{
-    UO.Print("State is inactive or unavailable");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-isdead-2-선택한-개체-및-전체-기능-readstate---스크립트-기능"></a>
-#### 2. 선택한 개체 및 전체 기능 ReadState - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- lasttarget – 이전에 선택한 개체. Exists는 존재 여부를 확인합니다. obj가 유일한 매개변수 ReadState입니다. 이 함수는 수정 없이 명령 결과를 반환합니다. 해당 정의는 복사된 코드에 포함되어 있습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.Exists("lasttarget")))
-    {
-        var observed = ReadState("lasttarget");
-        UO.Print("State 1/0: " + Convert.ToString(observed));
-    }
-
-    return null;
-}
-
-dynamic ReadState(dynamic obj)
-{
-    return UO.IsDead(obj);
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-isdead-3-05초-만에-변경-사항-확인---스크립트-클래스"></a>
-#### 3. 0.5초 만에 변경 사항 확인 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- 인수가 없는 두 번의 호출은 self, UO.Wait(500)를 읽고 500 밀리초를 설정합니다. 두 이미지가 비교됩니다. 중간 전환을 건너뛸 수 있습니다. 끝없는 기다림은 없습니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var before = UO.IsDead();
-        await Delay(500);
-        var after = UO.IsDead();
-        if (Truth(before != after))
-        {
-            UO.Print("State changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-        }
-
-        return null;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-isfemale"></a>
-## UO.IsFemale
-
-[Українська](UO-Topic-character-Part-2#uo-isfemale) · [Русский](RU-UO-Topic-character-Part-2#uo-isfemale) · [English](EN-UO-Topic-character-Part-2#uo-isfemale) · [Deutsch](DE-UO-Topic-character-Part-2#uo-isfemale) · [Français](FR-UO-Topic-character-Part-2#uo-isfemale) · [Italiano](IT-UO-Topic-character-Part-2#uo-isfemale) · [Español](ES-UO-Topic-character-Part-2#uo-isfemale) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-isfemale) · [日本語](JA-UO-Topic-character-Part-2#uo-isfemale) · [한국어](KO-UO-Topic-character-Part-2#uo-isfemale)
-
-<a name="uo-isfemale-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-int UO.IsFemale(object? arg0);
-```
-
-여성 성별 속성 mobile을 확인합니다.
-
-<a name="uo-isfemale-매개변수"></a>
-### 매개변수
-
-- `id` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다. 인수는 필수입니다. 직접 self를 통과하세요.
-- `ObjID` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다. 인수는 필수입니다. 직접 self를 통과하세요.
-- `MobID` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다. 인수는 필수입니다. 직접 self를 통과하세요.
-
-<a name="uo-isfemale-반환값"></a>
-### 반환값
-
-int 1 - 로드됨 mobile에는 IsFemale 속성이 있습니다. int 0 - 속성이 누락되었거나 개체가 mobile가 아니거나 알 수 없거나 삭제되었습니다. 개체 소유자의 인종, 이름, 나이 또는 유형을 결정하지 않습니다.
-
-명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
-
-<a name="uo-isfemale-동작"></a>
-### 동작
-
-- 로컬 클라이언트 모델을 읽습니다. 서버에 대한 요청도 없고 기다리거나 이동할 필요도 없습니다.
-- 결과는 읽는 순간을 가리킨다. UO.Wait 또는 다른 작업 후에 개체와 해당 플래그가 변경될 수 있습니다.
-- 개체 소유자의 인종, 이름, 나이 또는 유형을 결정하지 않습니다.
-
-<a name="uo-isfemale-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-isfemale-1-자신의-상태를-확인하세요---직접-스크립트"></a>
-#### 1. 자신의 상태를 확인하세요 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- self 인수는 해당 문자를 명시적으로 선택합니다. 상태 - 1/0에만 해당됩니다.
-- 개체 소유자의 인종, 이름, 나이 또는 유형을 결정하지 않습니다.
-
-```csharp
-var state = UO.IsFemale("self");
-if (Truth(state))
-{
-    UO.Print("Female flag is set");
-}
-else
-{
-    UO.Print("Female flag is not set");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-isfemale-2-선택됨-확인-mobile---스크립트-기능"></a>
-#### 2. 선택됨 확인 mobile - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- IsNpc 제목 및 알 수 없는 개체는 제외됩니다. target은 변경되는 lasttarget에 대한 실시간 참조가 아닌 단일 serial을 저장합니다.
-- 결과는 IsFemale 필드를 참조합니다. 클라이언트가 적절한 상태를 수신한 후에만 데이터가 업데이트됩니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var target = UO.GetSerial("lasttarget");
-    if (Truth(UO.IsNPC(target)))
-    {
-        var state = UO.IsFemale(target);
-        UO.Print("Selected mobile state 1/0: " + Convert.ToString(state));
-    }
-    else
-    {
-        UO.Print("No loaded mobile selected");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-isfemale-3-일시-중지-전과-후의-상태-비교---스크립트-클래스"></a>
-#### 3. 일시 중지 전과 후의 상태 비교 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- UO.Wait(500) — 밀리초 단위로 일시 중지됩니다. 이후에는 mobile이 여전히 존재하는지 별도로 확인합니다.
-- 두 이미지가 비교됩니다. 중간 변경 사항이 누락될 수 있으며 이는 서버 이벤트에 대한 지속적인 구독이 아닙니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var target = UO.GetSerial("lasttarget");
-        if (Truth(UO.IsNPC(target)))
-        {
-            var before = UO.IsFemale(target);
-            await Delay(500);
-            if (Truth(UO.IsNPC(target)))
-            {
-                var after = UO.IsFemale(target);
-                if (Truth(before != after))
-                {
-                    UO.Print("Flag changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-                }
-            }
-            else
-            {
-                UO.Print("Mobile left the local world");
-            }
-        }
-
-        return null;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-isflying"></a>
-## UO.IsFlying
-
-[Українська](UO-Topic-character-Part-2#uo-isflying) · [Русский](RU-UO-Topic-character-Part-2#uo-isflying) · [English](EN-UO-Topic-character-Part-2#uo-isflying) · [Deutsch](DE-UO-Topic-character-Part-2#uo-isflying) · [Français](FR-UO-Topic-character-Part-2#uo-isflying) · [Italiano](IT-UO-Topic-character-Part-2#uo-isflying) · [Español](ES-UO-Topic-character-Part-2#uo-isflying) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-isflying) · [日本語](JA-UO-Topic-character-Part-2#uo-isflying) · [한국어](KO-UO-Topic-character-Part-2#uo-isflying)
-
-<a name="uo-isflying-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-int UO.IsFlying();
-int UO.IsFlying(object? arg0);
-```
-
-캐릭터가 현재 날고 있는지 확인합니다. 이는 일반적으로 Gargoyle에 필요합니다. 예를 들어 경로를 시작하기 전이나 비행 활성화를 요청하기 전입니다. "내 캐릭터가 지금 날고 있나요?"라는 질문에 답합니다. 논쟁없이. 이 명령은 상태만 읽습니다. 비행, 착륙 또는 캐릭터 이동을 활성화하지 않습니다.
-
-<a name="uo-isflying-매개변수"></a>
-### 매개변수
-
-- `value` - 선택 사항 serial 문자: 숫자, 16진수 문자열, self, lasttarget 또는 UO.AddObject을 통해 저장된 이름. 인수가 없으면 귀하의 캐릭터가 사용됩니다. 이것은 특정 mobile의 ID이며, graphic/type도 아니고 Z의 좌표도 아닙니다. 알 수 없는 이름, 누락/제거된 mobile 또는 항목에 0이 표시됩니다.
-
-<a name="uo-isflying-반환값"></a>
-### 반환값
-
-숫자 플래그 int: 1(조건 충족), 0(조건 충족되지 않음). 이것은 숫자 플래그입니다: C#에서 결과를 확인하세요!= 0 또는 결과 == 0. int와 true/false 및 if(결과)를 직접 비교하는 것은 허용되지 않습니다. 1 - mobile에는 IsFlying이 있고, 0에는 플래그가 없거나 mobile가 없습니다. 고도 Z 자체가 비행을 의미하는 것은 아닙니다.
-
-명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
-
-<a name="uo-isflying-동작"></a>
-### 동작
-
-- 주요 게임 응용 프로그램은 가고일의 비행입니다. 그러나 getter는 경합을 확인하지 않습니다. 이 클라이언트에서는 프로토콜 버전 7.0.0.0 이상을 사용하여 mobile에서 0x04 비트를 읽습니다. 이전 프로토콜에서는 0를 반환합니다. 지붕 위에 서기, 높은 Z, 날개 애니메이션 또는 가고일 경주 자체는 비행이 가능하다는 증거가 아닙니다.
-- 상태 변경을 위한 별도의 UO.ToggleFly()가 있습니다. "켜기" 명령이 아닌 스위치 요청을 보냅니다. 이미 비행 중이라면 착륙을 요청하는 전화가 반복됩니다. 서버가 실패할 수 있습니다. 메시지가 표시된 후 제한적으로 기다리면서 Flying을 다시 읽으세요. false도 캐릭터/데이터가 없어도 가능하므로 액션 플레이 전 Connected를 확인하세요.
-- 로컬 모델을 읽습니다. 대상을 열지 않고, 상태를 요청하지 않으며, 플래그를 변경하지 않으며, 패킷을 보내지 않습니다. 삭제된 개체는 해당 항목이 사전에서 삭제되기 전에도 누락된 것으로 간주됩니다.
-- 결과는 별도의 독서입니다. Exists와 다음 도전 사이에 세상이 바뀔 수도 있습니다. 여러 쿼리는 원자성 스냅샷을 형성하지 않습니다.
-
-<a name="uo-isflying-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-isflying-1-다음-스크립트-단계-전-모드-확인---직접-스크립트"></a>
-#### 1. 다음 스크립트 단계 전 모드 확인 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 빈 괄호는 self을 나타냅니다. true는 1와 같고, false는 0와 같습니다. UO.Flying() { ... }가 허용되는 경우. 이 예에서는 아무것도 전환하지 않습니다.
-
-```csharp
-var active = UO.IsFlying();
-if (Truth(Truth(active) == true))
-{
-    UO.Print("Flying mode active");
-}
-else
-{
-    UO.Print("Ground mode or character data unavailable");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-isflying-2-이전에-선택한-캐릭터-확인---스크립트-기능"></a>
-#### 2. 이전에 선택한 캐릭터 확인 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- ReadState(obj)는 serial/alias를 취하고 상태를 반환합니다. 전체 정의는 아래와 같습니다. 객체가 없으면 읽기 전에 처리됩니다. 다른 사람의 캐릭터도 클라이언트가 이미 받은 데이터와 비교하여 확인됩니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var target = Asc(UO.GetSerial("lasttarget"), 0);
-    if (Truth(target != 0) && Truth(UO.Exists(target)))
-    {
-        if (Truth(ReadState(target)))
-        {
-            UO.AddObject("flying_mobile", target);
-        }
-    }
-
-    return null;
-}
-
-dynamic ReadState(dynamic obj)
-{
-    if (!(Truth(UO.Exists(obj))))
-    {
-        return false;
-    }
-
-    return UO.IsFlying(obj);
-}
-
-int Asc(object? value, int fallback = 0)
-{
-    string text = Convert.ToString(value) ?? "";
-    if (text.StartsWith("0x", StringComparison.OrdinalIgnoreCase))
-        return int.TryParse(text[2..], System.Globalization.NumberStyles.HexNumber, System.Globalization.CultureInfo.InvariantCulture, out int hex) ? hex : fallback;
-    return int.TryParse(text, out int number) ? number : fallback;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-isflying-3-한-번-비행을-요청하고-결과를-기다리세요---시나리오-수업"></a>
-#### 3. 한 번 비행을 요청하고 결과를 기다리세요 - 시나리오 수업
-
-**매개변수와 실행 흐름:**
-
-- 비행 지원 서버의 가고일에 대한 예입니다. EnsureFlight(timeoutMs)는 비행이 관찰되면 1/true를 반환하고, 그렇지 않으면 0/false를 반환합니다. 2000 — 대기 제한(밀리초); 50 ms마다 확인합니다. 이미 비행 중이라면 ToggleFly가 호출되지 않습니다. 최대 1개의 요청이 전송되면 응답 상태가 확인됩니다. 스크립트 일시 중지/스케줄러 지연으로 인해 실시간이 늘어날 수 있습니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(await EnsureFlight(2000)))
-        {
-            UO.Print("Flight confirmed; ready for the next stage");
-        }
-        else
-        {
-            UO.Print("Flight not confirmed; route was not started");
-        }
-
-        return null;
-    }
-
-    async Task<dynamic> EnsureFlight(dynamic timeoutMs)
-    {
-        if (!(Truth(UO.Connected())) || Truth(UO.Dead()))
-        {
-            return false;
-        }
-
-        if (Truth(UO.IsFlying()))
-        {
-            return true;
-        }
-
-        UO.ToggleFly();
-        var waited = 0;
-        while (Truth(waited < timeoutMs))
-        {
-            if (!(Truth(UO.Connected())))
-            {
-                return false;
-            }
-
-            if (Truth(UO.IsFlying()))
-            {
-                return true;
-            }
-
-            await Delay(50);
-            waited += 50;
-        }
-
-        return UO.IsFlying();
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```

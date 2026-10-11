@@ -6,6 +6,33 @@
 
 Десяткове число для обчислень, де важливе десяткове представлення.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+decimal amount = 12.5M;
+var result = amount + 2;
+System.Console.WriteLine(result.ToString(System.Globalization.CultureInfo.InvariantCulture));
+```
+
+Результат:
+
+```text
+14.5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

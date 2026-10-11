@@ -6,6 +6,35 @@
 
 En C# 14 null, el acceso condicional puede ser la parte izquierda de la tarea. Si el receptor es null, no se calcula la parte derecha.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[]? values = null;
+int calls = 0;
+int Compute() { calls++; return 7; }
+values?[0] = Compute();
+System.Console.WriteLine(calls);
+```
+
+Resultado:
+
+```text
+0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

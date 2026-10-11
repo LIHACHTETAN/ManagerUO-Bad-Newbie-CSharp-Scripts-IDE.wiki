@@ -6,6 +6,32 @@
 
 Désactive la vérification des dépassements d'entiers correspondants ; le résultat est tronqué à la plage de types.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = int.MaxValue;
+System.Console.WriteLine(unchecked(value + 1));
+```
+
+Résultat:
+
+```text
+-2147483648
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

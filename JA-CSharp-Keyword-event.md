@@ -6,6 +6,34 @@
 
 外部コードが += でサブスクライブし、-= でサブスクライブを解除するメッセージを宣言します。通常、通話は所有者タイプに属します。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var source = new Source();
+source.Changed += () => System.Console.WriteLine("Changed");
+source.Raise();
+class Source { public event System.Action? Changed; public void Raise() => Changed?.Invoke(); }
+```
+
+結果:
+
+```text
+Changed
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

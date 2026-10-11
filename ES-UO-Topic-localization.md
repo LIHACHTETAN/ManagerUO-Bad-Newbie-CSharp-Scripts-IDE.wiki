@@ -88,6 +88,18 @@ string: nombre y texto de las propiedades, separados por avance de línea, o sol
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getcliloc-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetCliloc("backpack");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getcliloc-1-propiedades-de-un-artículo-en-una-mochila---guión-directo"></a>
 #### 1. Propiedades de un artículo en una mochila - guión directo
 
@@ -210,6 +222,18 @@ string: plantilla traducida con sustituciones de Params. Si no hay ningún carga
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getclilocbyid-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetClilocByID(1042971, "");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getclilocbyid-1-plantilla-sin-comodines---script-directo"></a>
 #### 1. Plantilla sin comodines - script directo
 
@@ -322,6 +346,18 @@ int — Codificación.Predeterminada.CodePage del proceso actual. Esta es la cod
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getusercodepage-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetUserCodepage();
+UO.Print("GetUserCodepage: " + Convert.ToString(result));
+```
 
 <a name="uo-getusercodepage-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo

@@ -6,6 +6,33 @@
 
 Gestiona anotaciones que aceptan valores NULL y advertencias que aceptan valores NULL. No inserta comprobaciones automáticas null en tiempo de ejecución.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#nullable enable
+string? name = null;
+System.Console.WriteLine(name ?? "Unknown");
+```
+
+Resultado:
+
+```text
+Unknown
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

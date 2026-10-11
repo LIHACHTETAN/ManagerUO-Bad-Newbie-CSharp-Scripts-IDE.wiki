@@ -6,6 +6,37 @@
 
 允許使用不同數量的參數進行呼叫；傳遞一個陣列或支援的集合形式。是該方法的最後一個參數。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Sum(params int[] values)
+{
+    int total = 0;
+    foreach (int value in values) total += value;
+    return total;
+}
+System.Console.WriteLine(Sum(1, 2, 3));
+```
+
+結果:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

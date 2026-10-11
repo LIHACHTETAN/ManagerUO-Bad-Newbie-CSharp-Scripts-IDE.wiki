@@ -89,6 +89,18 @@ Array [exists, x, y], exactly three integers. [0] - 1 (true), if there is a serv
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getquestarrow-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetQuestArrow();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getquestarrow-1-direct-application---direct-script"></a>
 #### 1. Direct application - direct script
 
@@ -217,6 +229,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-questrequest-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.QuestRequest");
+UO.QuestRequest();
+```
+
 <a name="uo-questrequest-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -322,6 +346,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-reqvirtuesgump-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.ReqVirtuesGump");
+UO.ReqVirtuesGump();
+```
+
 <a name="uo-reqvirtuesgump-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -426,6 +462,18 @@ Numeric flag int: 1 - valid ID 1..8 sent via Send_InvokeVirtueRequest; 0 - unkno
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-usevirtue-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.UseVirtue("Honor");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-usevirtue-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script

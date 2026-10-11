@@ -6,6 +6,32 @@
 
 Limita la visibilidad del tipo al archivo de salida actual. Este es un modificador de tipo de nivel superior, no un miembro de la clase.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(Helper.Double(3));
+file static class Helper { public static int Double(int x) => x * 2; }
+```
+
+Resultado:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

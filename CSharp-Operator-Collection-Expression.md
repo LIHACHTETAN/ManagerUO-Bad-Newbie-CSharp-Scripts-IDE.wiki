@@ -6,6 +6,33 @@
 
 Collection expression потребує цільового типу; spread додає елементи іншої послідовності. Не слід плутати spread із range.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] first = [1, 2];
+int[] all = [.. first, 3];
+System.Console.WriteLine(string.Join(",", all));
+```
+
+Результат:
+
+```text
+1,2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

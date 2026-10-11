@@ -6,6 +6,36 @@
 
 Оголошує користувацьке перетворення, яке компілятор може застосувати без явного cast.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Count count = 7;
+System.Console.WriteLine(count.Value);
+readonly record struct Count(int Value)
+{
+    public static implicit operator Count(int value) => new(value);
+}
+```
+
+Результат:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

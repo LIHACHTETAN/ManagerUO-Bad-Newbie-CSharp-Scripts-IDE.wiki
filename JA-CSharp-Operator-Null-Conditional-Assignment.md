@@ -6,6 +6,35 @@
 
 C# 14 null では、条件付きアクセスが割り当ての左側の部分になる可能性があります。受信機がnullの場合、右側の部分は計算されません。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[]? values = null;
+int calls = 0;
+int Compute() { calls++; return 7; }
+values?[0] = Compute();
+System.Console.WriteLine(calls);
+```
+
+結果:
+
+```text
+0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

@@ -123,6 +123,18 @@ Das Ergebnis des Befehls ist ein numerisches Flag: 1 bedeutet eine erfüllte Bed
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-canchangename-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.CanChangeName("self");
+UO.Print("CanChangeName: " + Convert.ToString(result));
+```
+
 <a name="uo-canchangename-1-überprüfen-sie-ihren-eigenen-status--direktes-skript"></a>
 #### 1. Überprüfen Sie Ihren eigenen Status – direktes Skript
 
@@ -272,6 +284,18 @@ int – besetzte Haustierkontrollslots, 0..255 im Client-Modell. 0 kann ein echt
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-followers-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.Followers();
+UO.Print("Followers: " + Convert.ToString(result));
+```
 
 <a name="uo-followers-1-berechnen-sie-die-verfügbaren-slots-vor-dem-beenden--direktes-skript"></a>
 #### 1. Berechnen Sie die verfügbaren Slots vor dem Beenden – direktes Skript
@@ -434,6 +458,18 @@ int – maximale Haustierkontrollslots, 0..255 im Client-Modell. 0 kann ein echt
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-followersmax-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.FollowersMax();
+UO.Print("FollowersMax: " + Convert.ToString(result));
+```
+
 <a name="uo-followersmax-1-berechnen-sie-die-verfügbaren-slots-vor-dem-beenden--direktes-skript"></a>
 #### 1. Berechnen Sie die verfügbaren Slots vor dem Beenden – direktes Skript
 
@@ -594,6 +630,18 @@ int – besetzte Haustierkontrollslots, 0..255 im Client-Modell. 0 kann ein echt
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-getfollowers-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetFollowers();
+UO.Print("GetFollowers: " + Convert.ToString(result));
+```
 
 <a name="uo-getfollowers-1-berechnen-sie-die-verfügbaren-slots-vor-dem-beenden--direktes-skript"></a>
 #### 1. Berechnen Sie die verfügbaren Slots vor dem Beenden – direktes Skript
@@ -756,6 +804,18 @@ int – maximale Haustierkontrollslots, 0..255 im Client-Modell. 0 kann ein echt
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getfollowersmax-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetFollowersMax();
+UO.Print("GetFollowersMax: " + Convert.ToString(result));
+```
+
 <a name="uo-getfollowersmax-1-berechnen-sie-die-verfügbaren-slots-vor-dem-beenden--direktes-skript"></a>
 #### 1. Berechnen Sie die verfügbaren Slots vor dem Beenden – direktes Skript
 
@@ -912,6 +972,18 @@ Array von 9-Feldern: [0] int serial, [1] string Name, [2] int X, [3] int Y, [4] 
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getmobile-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetMobile("self");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getmobile-1-lesen-sie-den-namen-und-die-gesundheit-ihres-charakters--direktes-skript"></a>
 #### 1. Lesen Sie den Namen und die Gesundheit Ihres Charakters – direktes Skript
 
@@ -1049,6 +1121,18 @@ Array<int> - serial Mobilgeräte. Ein leeres Array bedeutet, dass es keine Über
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-getmobiles-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetMobiles(5, 2, -1, 8, true, false, true, true);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getmobiles-1-wählen-sie-den-nächstgelegenen-verbündeten-aus-und-aktivieren-sie-folgendes--direktes-skript"></a>
 #### 1. Wählen Sie den nächstgelegenen Verbündeten aus und aktivieren Sie Folgendes – direktes Skript
@@ -1199,6 +1283,18 @@ int – 0=unbekannt, 1=unschuldig, 2=Verbündeter, 3=grau, 4=kriminell, 5=Feind,
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getnotoriety-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetNotoriety();
+UO.Print("GetNotoriety: " + Convert.ToString(result));
+```
+
 <a name="uo-getnotoriety-1-zeigen-sie-den-aktuellen-wert-ihres-charakters-an--direktes-skript"></a>
 #### 1. Zeigen Sie den aktuellen Wert Ihres Charakters an – direktes Skript
 
@@ -1324,6 +1420,18 @@ int – besetzte Haustierkontrollslots, 0..255 im Client-Modell. 0 kann ein echt
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-getpetscurrent-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetPetsCurrent();
+UO.Print("GetPetsCurrent: " + Convert.ToString(result));
+```
 
 <a name="uo-getpetscurrent-1-berechnen-sie-die-verfügbaren-slots-vor-dem-beenden--direktes-skript"></a>
 #### 1. Berechnen Sie die verfügbaren Slots vor dem Beenden – direktes Skript
@@ -1486,6 +1594,18 @@ int – maximale Haustierkontrollslots, 0..255 im Client-Modell. 0 kann ein echt
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getpetsmax-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetPetsMax();
+UO.Print("GetPetsMax: " + Convert.ToString(result));
+```
+
 <a name="uo-getpetsmax-1-berechnen-sie-die-verfügbaren-slots-vor-dem-beenden--direktes-skript"></a>
 #### 1. Berechnen Sie die verfügbaren Slots vor dem Beenden – direktes Skript
 
@@ -1646,6 +1766,18 @@ In C# wird bei den Zeichen des Namens die Groß-/Kleinschreibung beachtet: UO.Is
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-isnpc-explicit-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.IsNPC(UO.Self());
+UO.Print("IsNPC: " + Convert.ToString(result));
+```
+
 <a name="uo-isnpc-explicit-1-überprüfen-sie-serial-ihres-eigenen-charakters--direktes-skript"></a>
 #### 1. Überprüfen Sie serial Ihres eigenen Charakters – direktes Skript
 
@@ -1752,6 +1884,18 @@ Das Ergebnis des Befehls ist ein numerisches Flag: 1 bedeutet eine erfüllte Bed
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-isnpc-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.IsNpc();
+UO.Print("IsNpc: " + Convert.ToString(result));
+```
 
 <a name="uo-isnpc-1-testen-sie-ihren-eigenen-charakter--direktes-drehbuch"></a>
 #### 1. Testen Sie Ihren eigenen Charakter – direktes Drehbuch
@@ -1861,6 +2005,18 @@ Das Ergebnis des Befehls ist ein numerisches Flag: 1 bedeutet eine erfüllte Bed
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-mobilecanberenamed-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.MobileCanBeRenamed("self");
+UO.Print("MobileCanBeRenamed: " + Convert.ToString(result));
+```
 
 <a name="uo-mobilecanberenamed-1-überprüfen-sie-ihren-eigenen-status--direktes-skript"></a>
 #### 1. Überprüfen Sie Ihren eigenen Status – direktes Skript
@@ -2005,6 +2161,18 @@ int – 0=unbekannt, 1=unschuldig, 2=Verbündeter, 3=grau, 4=kriminell, 5=Feind,
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-notoriety-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.Notoriety();
+UO.Print("Notoriety: " + Convert.ToString(result));
+```
+
 <a name="uo-notoriety-1-zeigen-sie-den-aktuellen-wert-ihres-charakters-an--direktes-skript"></a>
 #### 1. Zeigen Sie den aktuellen Wert Ihres Charakters an – direktes Skript
 
@@ -2129,6 +2297,18 @@ int – besetzte Haustierkontrollslots, 0..255 im Client-Modell. 0 kann ein echt
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-petscurrent-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.PetsCurrent();
+UO.Print("PetsCurrent: " + Convert.ToString(result));
+```
 
 <a name="uo-petscurrent-1-berechnen-sie-die-verfügbaren-slots-vor-dem-beenden--direktes-skript"></a>
 #### 1. Berechnen Sie die verfügbaren Slots vor dem Beenden – direktes Skript
@@ -2291,6 +2471,18 @@ int – maximale Haustierkontrollslots, 0..255 im Client-Modell. 0 kann ein echt
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-petsmax-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.PetsMax();
+UO.Print("PetsMax: " + Convert.ToString(result));
+```
+
 <a name="uo-petsmax-1-berechnen-sie-die-verfügbaren-slots-vor-dem-beenden--direktes-skript"></a>
 #### 1. Berechnen Sie die verfügbaren Slots vor dem Beenden – direktes Skript
 
@@ -2448,6 +2640,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-rename-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.Rename");
+UO.Rename(UO.GetSerial("lasttarget"), "Companion");
+```
+
 <a name="uo-rename-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
 
@@ -2571,6 +2775,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-renamemobile-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.RenameMobile");
+UO.RenameMobile(UO.GetSerial("lasttarget"), "Companion");
+```
 
 <a name="uo-renamemobile-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript

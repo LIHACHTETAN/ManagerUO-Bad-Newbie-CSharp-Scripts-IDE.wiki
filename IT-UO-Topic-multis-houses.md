@@ -94,6 +94,19 @@ Matrice<Matrice<int>>. Ogni riga contiene i campi 9: [0] graphic/type componenti
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-getmultiallparts-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+```csharp
+var multis = (object?[])UO.GetMultis();
+if (multis.Length > 0) {
+    var parts = (object?[])UO.GetMultiAllParts(multis[0]);
+    UO.Print("Parts: " + parts.Length);
+}
+```
+
 <a name="uo-getmultiallparts-1-conteggio-componenti-script-diretto"></a>
 #### 1. Conteggio componenti: script diretto
 
@@ -240,6 +253,18 @@ Matrice<Matrice<int>>. Ogni riga contiene i campi 9: [0] graphic/type componenti
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-getmultipartsatposition-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getmultipartsatposition-1-conteggio-componenti-script-diretto"></a>
 #### 1. Conteggio componenti: script diretto
 
@@ -366,6 +391,18 @@ L'array<int> è serial di elementi del mondo per i quali IsHouse restituisce 1. 
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-getmultis-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.GetMultis();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getmultis-1-ottieni-la-dimensione-dellelenco-script-diretto"></a>
 #### 1. Ottieni la dimensione dell'elenco: script diretto
@@ -498,6 +535,18 @@ Il risultato del comando è un flag numerico: 1 significa una condizione soddisf
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-ishouse-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.IsHouse(UO.GetSerial("lasttarget"));
+UO.Print("IsHouse: " + Convert.ToString(result));
+```
 
 <a name="uo-ishouse-1-controlla-il-design-selezionato---sceneggiatura-diretta"></a>
 #### 1. Controlla il design selezionato - sceneggiatura diretta

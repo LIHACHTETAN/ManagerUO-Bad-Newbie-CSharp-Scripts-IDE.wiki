@@ -80,6 +80,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-moveboat-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.MoveBoat");
+UO.MoveBoat(0, 1);
+```
+
 <a name="uo-moveboat-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -178,6 +190,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-stopboat-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.StopBoat");
+UO.StopBoat();
+```
 
 <a name="uo-stopboat-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct

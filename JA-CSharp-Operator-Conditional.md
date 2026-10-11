@@ -6,6 +6,33 @@
 
 bool 条件の下で 2 つの分岐のうち 1 つだけを計算し、その結果を返します。条件付き参照もサポートします。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int health = 30;
+string label = health < 50 ? "Low" : "Ready";
+System.Console.WriteLine(label);
+```
+
+結果:
+
+```text
+Low
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

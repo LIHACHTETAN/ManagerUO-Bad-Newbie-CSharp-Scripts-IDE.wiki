@@ -89,6 +89,18 @@ Array [esiste, x, y], esattamente tre numeri interi. [0] - 1 (true), se è prese
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-getquestarrow-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.GetQuestArrow();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getquestarrow-1-applicazione-diretta---sceneggiatura-diretta"></a>
 #### 1. Applicazione diretta - sceneggiatura diretta
 
@@ -217,6 +229,18 @@ void - nessun valore. Chiama su una linea separata; il completamento non conferm
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-questrequest-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.QuestRequest");
+UO.QuestRequest();
+```
+
 <a name="uo-questrequest-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta
 
@@ -322,6 +346,18 @@ void - nessun valore. Chiama su una linea separata; il completamento non conferm
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-reqvirtuesgump-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.ReqVirtuesGump");
+UO.ReqVirtuesGump();
+```
+
 <a name="uo-reqvirtuesgump-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta
 
@@ -426,6 +462,18 @@ Flag numerico int: 1 - valido ID 1..8 inviato tramite Send_InvokeVirtueRequest; 
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-usevirtue-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.UseVirtue("Honor");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-usevirtue-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta

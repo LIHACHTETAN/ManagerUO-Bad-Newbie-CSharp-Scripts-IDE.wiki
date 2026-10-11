@@ -6,6 +6,33 @@
 
 Im Parameter wird ein schreibgeschützter Link übergeben; legt Kontravarianz in der generischen Deklaration fest; in foreach und LINQ trennt das Element von der Sequenz.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Double(in int value) => value * 2;
+int count = 3;
+System.Console.WriteLine(Double(in count));
+```
+
+Ergebnis:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

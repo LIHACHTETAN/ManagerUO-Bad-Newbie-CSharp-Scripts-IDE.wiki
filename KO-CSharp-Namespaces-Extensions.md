@@ -6,6 +6,31 @@
 
 `namespace`는 유형을 그룹화하여 이름이 중복되는 것을 방지하는 데 도움이 됩니다. `using`에는 네임스페이스가 포함되고 별칭은 유형에 대해 다른 이름을 지정하며 `using static`에는 정적 멤버가 포함됩니다. `global using`는 일반 프로젝트의 모든 파일에서 유효합니다.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System;
+Console.WriteLine("ore".Twice());
+static class TextTools { public static string Twice(this string value) => value + value; }
+```
+
+결과:
+
+```text
+oreore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 // PROJECT-EXAMPLE
 using System;
@@ -40,3 +65,4 @@ public static class Example
 ```
 
 공식 문서: [네임스페이스, 사용 및 확장 방법 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods).
+

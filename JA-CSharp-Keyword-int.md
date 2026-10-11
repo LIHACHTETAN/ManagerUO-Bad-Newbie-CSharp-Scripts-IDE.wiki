@@ -6,6 +6,32 @@
 
 符号付き 32 ビット整数。カウンターの典型的な選択肢です。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int amount = 12;
+System.Console.WriteLine(amount + 2);
+```
+
+結果:
+
+```text
+14
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

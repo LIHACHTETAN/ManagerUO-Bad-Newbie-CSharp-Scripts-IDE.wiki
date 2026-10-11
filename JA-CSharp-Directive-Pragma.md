@@ -6,6 +6,34 @@
 
 警告の無効化/復元は、選択した警告を変更します。 checksum は、生成されたソースのデバッグ情報のチェックサムを指定します。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#pragma warning disable CS0168
+int unused;
+#pragma warning restore CS0168
+System.Console.WriteLine("Ready");
+```
+
+結果:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

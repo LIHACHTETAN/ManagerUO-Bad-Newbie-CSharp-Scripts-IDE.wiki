@@ -6,6 +6,32 @@
 
 Gestisce bit di numeri interi. >> per firmato, il valore memorizza il segno; >>> esegue uno spostamento senza segno riempito con zero.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int flags = 1 | 2;
+System.Console.WriteLine(flags & 2);
+```
+
+Risultato:
+
+```text
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

@@ -6,6 +6,33 @@
 
 Ermöglicht die Zuweisung der Eigenschaft bei der Initialisierung des Objekts, anstatt sie später willkürlich zu ändern.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item { Name = "Ore" };
+System.Console.WriteLine(item.Name);
+class Item { public required string Name { get; init; } }
+```
+
+Ergebnis:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

@@ -6,6 +6,33 @@
 
 Jumps to the label, case, or default in the available area. Use carefully: arbitrary transitions make reading difficult.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+goto finished;
+finished:
+System.Console.WriteLine("Done");
+```
+
+Result:
+
+```text
+Done
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

@@ -6,6 +6,34 @@
 
 Escribe el valor de una propiedad o indexador. El nuevo valor está disponible como valor.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item();
+item.Count = 7;
+System.Console.WriteLine(item.Count);
+class Item { public int Count { get; set; } }
+```
+
+Resultado:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

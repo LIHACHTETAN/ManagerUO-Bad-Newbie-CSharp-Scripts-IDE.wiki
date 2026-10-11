@@ -6,6 +6,37 @@
 
 Arrête la compilation avec une erreur d'auteur si la directive appartient à la branche active. Les exemples montrent les conditions de rejet intentionnel.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#define CONFIGURED
+#if !CONFIGURED
+#error Missing configuration
+#endif
+System.Console.WriteLine("Configured");
+```
+
+Cet exemple se compile : CONFIGURED est défini, donc la branche #error est inactive. Les exemples volontairement erronés ci-dessous restent signalés.
+
+Résultat:
+
+```text
+Configured
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

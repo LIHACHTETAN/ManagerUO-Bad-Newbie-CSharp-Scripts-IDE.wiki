@@ -6,6 +6,34 @@
 
 作用域限制了引用或類別引用參數值的有效生命週期。編譯器不允許以超出設定生存期的方式傳回此類引用。修飾符不會使資料不可變：作用域引用允許更改呼叫者的值。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Add(scoped ref int value) { value += 2; }
+int count = 3;
+Add(ref count);
+System.Console.WriteLine(count);
+```
+
+結果:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

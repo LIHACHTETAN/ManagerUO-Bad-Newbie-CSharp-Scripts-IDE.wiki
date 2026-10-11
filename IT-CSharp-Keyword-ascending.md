@@ -6,6 +6,34 @@
 
 Specifica la direzione ascendente della chiave orderby. Questa è la direzione predefinita, ma può essere scritta in modo esplicito.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values orderby n ascending select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Risultato:
+
+```text
+1,2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

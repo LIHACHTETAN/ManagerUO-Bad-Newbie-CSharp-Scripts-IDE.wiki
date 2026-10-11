@@ -6,6 +6,32 @@
 
 Асинхронно ожидает awaitable-операцию и получает ее результат; ошибки операции появляются при await.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+await System.Threading.Tasks.Task.Delay(1);
+System.Console.WriteLine("Done");
+```
+
+Результат:
+
+```text
+Done
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

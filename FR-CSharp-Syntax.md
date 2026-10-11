@@ -6,6 +6,31 @@
 
 Les noms sont sensibles à la casse : `value` et `Value` sont des identifiants différents. Le mot-clé peut être utilisé comme nom avec `@`, par exemple `@event`. Les espaces séparent généralement les jetons et `{ }` définit un bloc. Les commentaires `//` continuent jusqu'à la fin de la ligne, `/* */` s'étendent sur plusieurs lignes.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+// A statement ends with a semicolon.
+int count = 3;
+System.Console.WriteLine(count);
+```
+
+Résultat:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 // A short local report.
 int @event = 1;
@@ -25,3 +50,4 @@ UO.Print($"{graphic}, {mask}, {large}, {letter}, {ready}");
 ```
 
 Documentation officielle : [Syntaxe, commentaires et noms - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/).
+

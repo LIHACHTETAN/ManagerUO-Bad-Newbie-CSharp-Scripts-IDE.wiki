@@ -6,6 +6,34 @@
 
 Passe ou renvoie une référence à une variable ; déclare ref local, ref field et ref struct. Les règles de durée de vie ne vous permettent pas de renvoyer une référence à une variable locale.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Add(ref int value) { value += 2; }
+int count = 3;
+Add(ref count);
+System.Console.WriteLine(count);
+```
+
+Résultat:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

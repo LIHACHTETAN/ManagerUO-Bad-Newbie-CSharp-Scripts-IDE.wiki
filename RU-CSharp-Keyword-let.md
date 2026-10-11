@@ -6,6 +6,34 @@
 
 Вычисляет промежуточное значение для каждого элемента LINQ-запроса и дает ему имя.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values let doubled = n * 2 select doubled;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Результат:
+
+```text
+2,4,6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

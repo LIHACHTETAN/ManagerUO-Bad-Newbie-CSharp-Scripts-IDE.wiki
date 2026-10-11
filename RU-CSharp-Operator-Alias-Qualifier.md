@@ -6,6 +6,31 @@
 
 Обращается к namespace через глобальный или определенный или. extern alias может отличать одноименные типы в разных сборниках.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+global::System.Console.WriteLine("Ready");
+```
+
+Результат:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

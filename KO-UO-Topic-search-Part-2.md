@@ -12,6 +12,263 @@
 
 ---
 
+<a name="uo-ignore"></a>
+## UO.Ignore
+
+[Українська](UO-Topic-search-Part-2#uo-ignore) · [Русский](RU-UO-Topic-search-Part-2#uo-ignore) · [English](EN-UO-Topic-search-Part-2#uo-ignore) · [Deutsch](DE-UO-Topic-search-Part-2#uo-ignore) · [Français](FR-UO-Topic-search-Part-2#uo-ignore) · [Italiano](IT-UO-Topic-search-Part-2#uo-ignore) · [Español](ES-UO-Topic-search-Part-2#uo-ignore) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-ignore) · [日本語](JA-UO-Topic-search-Part-2#uo-ignore) · [한국어](KO-UO-Topic-search-Part-2#uo-ignore)
+
+<a name="uo-ignore-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.Ignore(object? arg0);
+void UO.Ignore(object? arg0, object? arg1);
+```
+
+일반 검색 무시 목록에서 serial를 추가하거나 제거합니다.
+
+<a name="uo-ignore-매개변수"></a>
+### 매개변수
+
+- `id` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `ObjID` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `stateValue` — 선택적 모드. 숫자 0가 꺼지고, 0이 아닌 숫자가 켜집니다. "off", "false"(대소문자 구분) 및 정확히 "0" 줄은 꺼집니다. 다른 줄에는 다음이 포함됩니다. 모드 인수 없이 - 추가합니다.
+
+<a name="uo-ignore-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-ignore-동작"></a>
+### 동작
+
+- Ignore(id)는 bridge.Ignore(serial)를 호출하여 State.IgnoredSerials에 serial를 추가합니다. Ignore(id,stateValue)는 Ignore 또는 Unignore를 선택합니다. 비어 있지 않은 문자열은 참으로 간주될 수 없습니다. 나열된 이스케이프 단어는 별도로 처리됩니다.
+- 이는 개체를 숨기거나 삭제하는 것이 아닌 검색 필터입니다. AddIgnoreList 유형의 명명된 필터는 별도로 저장됩니다.
+- 일반 클라이언트 호스트에서 이 상태 데이터는 GetPersistentState 관리자에서 가져오며 동일한 월드/프로필의 스크립트/채팅/매크로에 공통되며 하나의 스크립트에 속하지 않습니다. 다른 프로세스 또는 명백히 별도의 InjectionRuntimeState가 다른 상태를 갖습니다. 프로필을 로드/삭제하면 프로필을 대체할 수 있습니다. 저장된 serial는 여전히 로드된 세계와 비교하여 확인됩니다.
+
+<a name="uo-ignore-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-ignore-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.Ignore");
+UO.Ignore("lasttarget");
+```
+
+<a name="uo-ignore-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 일반 검색 무시 목록에서 serial를 추가하거나 제거합니다.
+
+```csharp
+UO.Ignore("lasttarget");
+```
+
+<a name="uo-ignore-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- Ignore(id)는 bridge.Ignore(serial)를 호출하여 State.IgnoredSerials에 serial를 추가합니다. Ignore(id,stateValue)는 Ignore 또는 Unignore를 선택합니다. 비어 있지 않은 문자열은 참으로 간주될 수 없습니다. 나열된 이스케이프 단어는 별도로 처리됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Ignore("lasttarget", "off");
+    return null;
+}
+```
+
+<a name="uo-ignore-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 이는 개체를 숨기거나 삭제하는 것이 아닌 검색 필터입니다. AddIgnoreList 유형의 명명된 필터는 별도로 저장됩니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var id = UO.GetSerial("lasttarget");
+        if (Truth(UO.Exists(id)))
+        {
+            UO.Ignore(id, 1);
+            UO.Print(UO.GetIgnoreList());
+            UO.Ignore(id, 0);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-ignoreoff"></a>
+## UO.IgnoreOff
+
+[Українська](UO-Topic-search-Part-2#uo-ignoreoff) · [Русский](RU-UO-Topic-search-Part-2#uo-ignoreoff) · [English](EN-UO-Topic-search-Part-2#uo-ignoreoff) · [Deutsch](DE-UO-Topic-search-Part-2#uo-ignoreoff) · [Français](FR-UO-Topic-search-Part-2#uo-ignoreoff) · [Italiano](IT-UO-Topic-search-Part-2#uo-ignoreoff) · [Español](ES-UO-Topic-search-Part-2#uo-ignoreoff) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-ignoreoff) · [日本語](JA-UO-Topic-search-Part-2#uo-ignoreoff) · [한국어](KO-UO-Topic-search-Part-2#uo-ignoreoff)
+
+<a name="uo-ignoreoff-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.IgnoreOff(object? arg0);
+```
+
+일반 무시 목록에서 하나의 serial을 제거합니다.
+
+<a name="uo-ignoreoff-매개변수"></a>
+### 매개변수
+
+- `id` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `ObjID` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `serialOrName` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+
+<a name="uo-ignoreoff-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-ignoreoff-동작"></a>
+### 동작
+
+- Bridge.Unignore는 State.IgnoredSerials에서 ID를 제거합니다. 다른 serial 및 명명된 AddIgnoreList 필터는 지워지지 않습니다. 아이템은 월드에서 제거되지 않습니다.
+- 검색 필터의 로컬 변경 패킷이 전송되지 않습니다.
+- 일반 클라이언트 호스트에서 이 상태 데이터는 GetPersistentState 관리자에서 가져오며 동일한 월드/프로필의 스크립트/채팅/매크로에 공통되며 하나의 스크립트에 속하지 않습니다. 다른 프로세스 또는 명백히 별도의 InjectionRuntimeState가 다른 상태를 갖습니다. 프로필을 로드/삭제하면 프로필을 대체할 수 있습니다. 저장된 serial는 여전히 로드된 세계와 비교하여 확인됩니다.
+
+<a name="uo-ignoreoff-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-ignoreoff-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.IgnoreOff");
+UO.IgnoreOff(UO.GetSerial("lasttarget"));
+```
+
+<a name="uo-ignoreoff-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 일반 무시 목록에서 하나의 serial을 제거합니다.
+
+```csharp
+var id = UO.GetSerial("lasttarget");
+if (Truth(UO.Exists(id)))
+{
+    UO.IgnoreOff(id);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-ignoreoff-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- Bridge.Unignore는 State.IgnoredSerials에서 ID를 제거합니다. 다른 serial 및 명명된 AddIgnoreList 필터는 지워지지 않습니다. 아이템은 월드에서 제거되지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("self");
+    if (Truth(UO.Exists(id)))
+    {
+        UO.IgnoreOff(id);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-ignoreoff-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 검색 필터의 로컬 변경 패킷이 전송되지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyToLoaded(UO.GetSerial("lasttarget"));
+        return null;
+    }
+
+    void ApplyToLoaded(dynamic id)
+    {
+        if (Truth(UO.Exists(id)))
+        {
+            UO.IgnoreOff(id);
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
 <a name="uo-ignorereset"></a>
 ## UO.IgnoreReset
 
@@ -47,6 +304,18 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-ignorereset-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.IgnoreReset");
+UO.IgnoreReset();
+```
 
 <a name="uo-ignorereset-1-직접-통화---직접-스크립트"></a>
 #### 1. 직접 통화 - 직접 스크립트
@@ -153,6 +422,18 @@ void: 반환 값이 없습니다. 호출을 변수에 할당하지 말고 true/1
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-infofindlist-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.InfoFindList");
+UO.InfoFindList();
+```
 
 <a name="uo-infofindlist-1-생성된-규칙-확인---직접-스크립트"></a>
 #### 1. 생성된 규칙 확인 - 직접 스크립트
@@ -281,6 +562,18 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-mfgi-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.MFGI");
+UO.MFGI();
+```
+
 <a name="uo-mfgi-1-직접-통화---직접-스크립트"></a>
 #### 1. 직접 통화 - 직접 스크립트
 
@@ -385,6 +678,18 @@ void - 값이 없습니다. var 결과 = 및 확인 =true 없이 별도의 줄�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-selectignorelist-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.SelectIgnoreList");
+UO.SelectIgnoreList("SORT");
+```
 
 <a name="uo-selectignorelist-1-정렬-모드-전환---직접-스크립트"></a>
 #### 1. 정렬 모드 전환 - 직접 스크립트
@@ -511,6 +816,18 @@ void - 반환 값이 없습니다. 별도의 회선으로 전화하세요. true/
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-setbadlocation-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.SetBadLocation");
+UO.SetBadLocation(UO.GetX() + 1, UO.GetY());
+```
+
 <a name="uo-setbadlocation-1-계산에서-인접-셀-제외---직접-스크립트"></a>
 #### 1. 계산에서 인접 셀 제외 - 직접 스크립트
 
@@ -623,6 +940,18 @@ void - 반환 값이 없습니다. 별도의 회선으로 전화하세요. true/
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-setbadobject-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.SetBadObject");
+UO.SetBadObject(0x398C, 0xFFFF, 1);
+```
 
 <a name="uo-setbadobject-1-특정-유형의-객체-우회---직접-스크립트"></a>
 #### 1. 특정 유형의 객체 우회 - 직접 스크립트

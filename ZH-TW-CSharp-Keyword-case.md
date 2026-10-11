@@ -6,6 +6,36 @@
 
 宣告 switch 語句的一個分支；支援值、型別、模式和when條件。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int state = 1;
+switch (state)
+{
+    case 1: System.Console.WriteLine("Ready"); break;
+    default: System.Console.WriteLine("Unknown"); break;
+}
+```
+
+結果:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

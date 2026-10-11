@@ -6,6 +6,67 @@
 
 Ein C#-Programm besteht aus Typdeklarationen, Methoden, Ausdrücken und Operatoren. `using` verbindet den Namensraum; `namespace` organisiert Typen; Die Klasse speichert Daten und Verhalten. Der Methodencode befindet sich in `{ }`, reguläre Anweisungen enden mit `;`.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.csx)
+
+Speichern Sie dieses Beispiel separat als `Example.csx`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.csx`:
+
+```csharp
+UO.Print("Ready");
+await WaitAsync(10);
+UO.Print("Done");
+```
+
+Ergebnis:
+
+```text
+Ready
+Done
+```
+
+### Einfaches Beispiel (Program.cs + Minimal.csproj)
+
+Speichern Sie dieses Beispiel separat als `Program.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Program.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine("Ready");
+```
+
+`Minimal.csproj`:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup><Compile Include="Program.cs" /></ItemGroup>
+</Project>
+```
+
+```powershell
+dotnet run --project Minimal.csproj
+```
+
+Ergebnis (Minimal.csproj):
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Einfaches Szenario .csx
 
 Das eingebettete Skript empfängt `UO`, `Args`, `Cancellation` und `WaitAsync`. Die Anweisungen werden von oben nach unten ausgeführt. Klasse `Program` wird nicht benötigt.
@@ -72,3 +133,7 @@ internal static class Program
 Typische Struktur: `MyScript.csproj`, `Program.cs`, `Models/`, `Services/`. In einem kleinen Szenario reicht ein `.csx`. In der Gaming-Klasse wird API explizit über einen Parameter oder ein Feld übergeben; Ein beliebiges reguläres Projekt erhält von sich aus kein globales `UO`.
 
 Offizielle Dokumentation: [Programm- und Skriptstruktur – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/).
+
+<!-- CSharp-ENTRY-START -->
+In gewöhnlichem `.cs`- oder `.csproj`-Code hat `Main` beziehungsweise der Code auf oberster Ebene Vorrang, auch wenn die Assembly `ICSharpScript` enthält. Ohne ausführbaren Einstiegspunkt ist genau eine öffentliche, nicht abstrakte `ICSharpScript`-Klasse mit öffentlichem parameterlosem Konstruktor erforderlich. Auf die Spiel-API greifen Sie über einen übergebenen Kontext oder `CSharpScriptContext.Current` zu; eine nicht deklarierte globale Variable `UO` ist nicht verfügbar.
+<!-- CSharp-ENTRY-END -->

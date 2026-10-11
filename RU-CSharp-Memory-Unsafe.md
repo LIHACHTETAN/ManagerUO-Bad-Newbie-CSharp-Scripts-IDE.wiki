@@ -6,6 +6,30 @@
 
 `Span<T>` и `ReadOnlySpan<T>` дают представление над памятью без обязательного копирования. `ref`-возврат и `ref`-локальная переменная позволяют работать с существующим местом хранения. Компилятор контролирует время жизни ссылок. `ref struct` не может использоваться как обычное heap-поле; ограничения около `await` и `yield` зависят от допустимого времени жизни.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Span<int> values = stackalloc int[] { 2, 3 };
+System.Console.WriteLine(values[0] + values[1]);
+```
+
+Результат:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 static int SumSmall()
 {
@@ -35,3 +59,4 @@ public static class PointerExample
 ```
 
 Официальная документация: [Память: `ref`, `Span`, `ref struct` и `unsafe` — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/unsafe-code).
+

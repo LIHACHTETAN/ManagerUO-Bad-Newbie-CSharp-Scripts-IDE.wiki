@@ -6,6 +6,32 @@
 
 Добавляет авторское предупреждение. Именно предупреждение не останавливает компиляцию, если warnings не рассматриваются как errors.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#warning Review this example
+System.Console.WriteLine("Ready");
+```
+
+Результат:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

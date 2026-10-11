@@ -6,6 +6,31 @@
 
 C# 코드 외부에서 구현된 멤버를 선언합니다. DllImport을 통한 기본 상호 운용성의 경우 일반적입니다. 외부 별칭은 외부 어셈블리 별칭을 지정합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+class NativeMethods
+{
+    [System.Runtime.InteropServices.DllImport("kernel32.dll")]
+    public static extern uint GetCurrentProcessId();
+}
+```
+
+선언만 포함합니다. 이 코드는 라이브러리로 컴파일되며 실행하려면 Main에서 호출해야 합니다.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

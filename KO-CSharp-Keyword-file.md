@@ -6,6 +6,32 @@
 
 유형의 가시성을 현재 출력 파일로 제한합니다. 이는 클래스 멤버가 아닌 최상위 유형 수정자입니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(Helper.Double(3));
+file static class Helper { public static int Double(int x) => x * 2; }
+```
+
+결과:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

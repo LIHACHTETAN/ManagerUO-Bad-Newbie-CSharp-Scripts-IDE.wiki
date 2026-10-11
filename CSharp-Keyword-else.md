@@ -6,6 +6,33 @@
 
 Задає гілку для хибного результату попереднього if; else if додає наступну перевірку.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int health = 80;
+if (health < 50) System.Console.WriteLine("Low");
+else System.Console.WriteLine("Ready");
+```
+
+Результат:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

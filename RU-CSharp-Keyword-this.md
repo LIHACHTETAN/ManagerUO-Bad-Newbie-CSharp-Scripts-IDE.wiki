@@ -6,6 +6,36 @@
 
 Указывает текущий экземпляр, конструктор этого класса, индексатор или параметр метода расширения.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item(7).Count);
+class Item
+{
+    public int Count;
+    public Item(int count) { this.Count = count; }
+}
+```
+
+Результат:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

@@ -6,6 +6,33 @@
 
 Comprueba la igualdad o desigualdad. Para las clases, la comparación normal suele comprobar las referencias; string y el registro tienen comportamiento por valor.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string first = "ore";
+string second = new string(['o', 'r', 'e']);
+System.Console.WriteLine(first == second);
+```
+
+Resultado:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

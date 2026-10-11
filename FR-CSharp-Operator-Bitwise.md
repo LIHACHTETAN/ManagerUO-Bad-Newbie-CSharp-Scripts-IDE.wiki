@@ -6,6 +6,32 @@
 
 Gère des bits d’entiers. >> pour signé, la valeur stocke le signe ; >>> effectue un décalage avec remplissage de zéros non signé.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int flags = 1 | 2;
+System.Console.WriteLine(flags & 2);
+```
+
+Résultat:
+
+```text
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

@@ -122,6 +122,18 @@ int: 0 — la selección está preparada; -2 — la sesión del administrador o 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-changeprofile-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.ChangeProfile("ExampleProfile");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-changeprofile-1-verificar-código-de-falla---script-directo"></a>
 #### 1. Verificar código de falla - script directo
 
@@ -228,6 +240,18 @@ string: ruta al directorio. No es bool, ni una matriz, ni ID. Una ruta vacía si
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-clientpath-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.ClientPath();
+UO.Print("ClientPath: " + Convert.ToString(result));
+```
 
 <a name="uo-clientpath-1-ruta-de-lectura-guión-directo"></a>
 #### 1. Ruta de lectura: guión directo
@@ -378,6 +402,18 @@ string: ruta al directorio. No es bool, ni una matriz, ni ID. Una ruta vacía si
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-clientprofilepath-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.ClientProfilePath();
+UO.Print("ClientProfilePath: " + Convert.ToString(result));
+```
 
 <a name="uo-clientprofilepath-1-ruta-de-lectura-guión-directo"></a>
 #### 1. Ruta de lectura: guión directo
@@ -532,6 +568,18 @@ int: 0 — la selección está preparada; -2 — la sesión del administrador o 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-extchangeprofile-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.ExtChangeProfile("ExampleProfile");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-extchangeprofile-1-verificar-código-de-falla---script-directo"></a>
 #### 1. Verificar código de falla - script directo
 
@@ -638,6 +686,18 @@ void - sin resultado. Después de borrar, GListSize() devuelve 0.
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-glistclear-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.GListClear");
+UO.GListClear();
+```
 
 <a name="uo-glistclear-1-glistclear---1---guión-directo"></a>
 #### 1. GListClear - 1 - guión directo
@@ -766,6 +826,19 @@ object? — valor guardado con el mismo tipo. Si no hay clave, int 0. El 0 conse
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-glistget-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+UO.GListSet("simple_value", 42);
+object? result = UO.GListGet("simple_value");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-glistget-1-glistget---1---guión-directo"></a>
 #### 1. GListGet - 1 - guión directo
@@ -918,6 +991,20 @@ string es el nombre en la última forma registrada del registro. El índice no v
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-glistposname-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+UO.GListClear();
+UO.GListSet("simple_value", 42);
+var result = UO.GListPosName(0);
+UO.Print("GListPosName: " + Convert.ToString(result));
+```
+
 <a name="uo-glistposname-1-glistposname---1---guión-directo"></a>
 #### 1. GListPosName - 1 - guión directo
 
@@ -1069,6 +1156,20 @@ object? — valor con tipo conservado; El índice no válido devuelve int 0. Ver
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-glistposvalue-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+UO.GListClear();
+UO.GListSet("simple_value", 42);
+object? result = UO.GListPosValue(0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-glistposvalue-1-glistposvalue---1---guión-directo"></a>
 #### 1. GListPosValue - 1 - guión directo
 
@@ -1204,6 +1305,18 @@ void - sin resultado; un comando separado, sin asignación.
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-glistset-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.GListSet");
+UO.GListSet("gold", 0x0EED);
+```
+
 <a name="uo-glistset-1-glistset---1---guión-directo"></a>
 #### 1. GListSet - 1 - guión directo
 
@@ -1334,6 +1447,18 @@ int >= 0: la cantidad de nombres únicos, no la cantidad de elementos o unidades
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-glistsize-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GListSize();
+UO.Print("GListSize: " + Convert.ToString(result));
+```
+
 <a name="uo-glistsize-1-glistsize---1---guión-directo"></a>
 #### 1. GListSize - 1 - guión directo
 
@@ -1461,6 +1586,18 @@ string — valor HKCU\Software\EasyUO\<número>; si no está presente, se marca 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-geteasyuo-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetEasyUO(1);
+UO.Print("GetEasyUO: " + Convert.ToString(result));
+```
+
 <a name="uo-geteasyuo-1-leer-entrada-1---guión-directo"></a>
 #### 1. Leer entrada 1 - guión directo
 
@@ -1570,6 +1707,18 @@ Siempre string: GetGlobal(nombre) devuelve la cadena almacenada o "N/A" si falta
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getglobal-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetGlobal("manual.delay");
+UO.Print("GetGlobal: " + Convert.ToString(result));
+```
 
 <a name="uo-getglobal-1-getglobal---1---guión-directo"></a>
 #### 1. GetGlobal - 1 - guión directo
@@ -1722,6 +1871,18 @@ string — texto de la descripción principal, sin título ni firma. La descripc
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getprofile-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetProfile("self");
+UO.Print("GetProfile: " + Convert.ToString(result));
+```
+
 <a name="uo-getprofile-1-aplicación-directa---guión-directo"></a>
 #### 1. Aplicación directa - guión directo
 
@@ -1865,6 +2026,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-loadhotkeys-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.LoadHotkeys");
+UO.LoadHotkeys();
+```
+
 <a name="uo-loadhotkeys-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -1963,6 +2136,18 @@ string — texto del campo puente.ProfileName; sin datos disponibles, es posible
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-profilename-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.ProfileName();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-profilename-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
@@ -2072,6 +2257,18 @@ string — texto del campo puente.ShardName; sin datos disponibles, es posible u
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-profileshardname-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.ProfileShardName();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-profileshardname-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
@@ -2183,6 +2380,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-reqprofile-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.ReqProfile");
+UO.ReqProfile();
+```
+
 <a name="uo-reqprofile-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -2287,6 +2496,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-resetprofile-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.ResetProfile");
+UO.ResetProfile();
+```
+
 <a name="uo-resetprofile-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -2386,6 +2607,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-saveconfig-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.SaveConfig");
+UO.SaveConfig();
+```
+
 <a name="uo-saveconfig-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -2484,6 +2717,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-savehotkeys-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.SaveHotkeys");
+UO.SaveHotkeys();
+```
 
 <a name="uo-savehotkeys-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
@@ -2586,6 +2831,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-set-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.Set");
+UO.Set("finddistance", 10);
+```
+
 <a name="uo-set-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -2685,6 +2942,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-setdefault-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.SetDefault");
+UO.SetDefault("manualObject", UO.Self());
+```
 
 <a name="uo-setdefault-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
@@ -2793,6 +3062,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-seteasyuo-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.SetEasyUO");
+UO.SetEasyUO(9001, "manual-example");
+```
+
 <a name="uo-seteasyuo-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -2895,6 +3176,18 @@ void: sin valor de retorno. Llame como una línea separada, sin asignar el resul
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-setglobal-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.SetGlobal");
+UO.SetGlobal("manual.delay", 350);
+```
 
 <a name="uo-setglobal-1-setglobal---1---guión-directo"></a>
 #### 1. SetGlobal - 1 - guión directo
@@ -3044,6 +3337,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-setmulpath-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.SetMulPath");
+UO.SetMulPath("C:\\Ultima Online");
+```
 
 <a name="uo-setmulpath-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo

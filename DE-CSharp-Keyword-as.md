@@ -6,6 +6,33 @@
 
 Versucht, eine Referenz oder einen Nullable-Wert zu konvertieren; gibt null zurück, wenn die Konvertierung nicht passt.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+object value = "ore";
+string? text = value as string;
+System.Console.WriteLine(text ?? "Missing");
+```
+
+Ergebnis:
+
+```text
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

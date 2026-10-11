@@ -6,6 +6,32 @@
 
 Définit les règles de visibilité en lecture et en écriture d'un champ entre les threads. N'effectue pas d'opération composée comme counter++ atomique.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new State().Stopped);
+class State { public volatile bool Stopped = false; }
+```
+
+Résultat:
+
+```text
+False
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

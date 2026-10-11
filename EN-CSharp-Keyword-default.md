@@ -4,7 +4,34 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-Specifies the initial value of the type, fallback switch branch, or interface method implementation.
+`default` produces the default value of a type or defines the fallback branch of `switch`. The `where T : default` constraint applies to a generic method override or explicit interface implementation; it does not declare an interface method body.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = default;
+string? name = default;
+System.Console.WriteLine($"{count}:{name is null}");
+```
+
+Result:
+
+```text
+0:True
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

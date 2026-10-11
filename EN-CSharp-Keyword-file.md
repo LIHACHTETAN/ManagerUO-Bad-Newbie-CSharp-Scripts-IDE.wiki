@@ -4,7 +4,33 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-Limits the type's visibility to the current output file. This is a top-level type modifier, not a class member.
+Limits a type’s visibility to its source file. It modifies a top-level type, rather than a class member.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(Helper.Double(3));
+file static class Helper { public static int Double(int x) => x * 2; }
+```
+
+Result:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

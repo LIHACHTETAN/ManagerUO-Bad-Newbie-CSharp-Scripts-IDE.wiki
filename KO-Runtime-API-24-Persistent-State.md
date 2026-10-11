@@ -490,7 +490,7 @@ Operates on the active C#/ClassicUO runtime, network or profile state through th
 현재 구현에서는 정확한 문자열 "문자"를 가져와 해당 문자의 이름을 반환합니다. 다른 값의 경우 "UNKNOWN" 문자열을 반환합니다. 이는 Info 창 명령도 아니고 범용 임의 속성 쿼리도 아닙니다.
 
 <a id="api-uo-getint"></a>
-### [UO.GetInt](KO-UO-Topic-character#uo-getint)
+### [UO.GetInt](KO-UO-Topic-character-Part-2#uo-getint)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -756,14 +756,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-isfemale"></a>
-### [UO.IsFemale](KO-UO-Topic-character-Part-2#uo-isfemale)
+### [UO.IsFemale](KO-UO-Topic-character-Part-3#uo-isfemale)
 
 [캐릭터](KO-UO-Topic-character)
 
 true 선택한 캐릭터나 생물에 여성 성별 플래그가 설정된 경우; 그렇지 않으면 false.
 
 <a id="api-uo-isflying"></a>
-### [UO.IsFlying](KO-UO-Topic-character-Part-2#uo-isflying)
+### [UO.IsFlying](KO-UO-Topic-character-Part-3#uo-isflying)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -1057,14 +1057,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 이 구현에서는 finddistance(검색 거리), Grabdelay(ms 단위 지연 지연),equipfordress(Dress의 장착 모드)라는 세 가지 설정만 변경됩니다. 이름은 대소문자를 구분하지 않고 비교됩니다. 숫자 및 문자열 오버로드는 동일한 경로를 사용합니다. 문자열은 0x/0X를 지원하며 잘못된 숫자는 0가 됩니다. 알 수 없는 이름은 설정을 변경하지 않으며 오류를 일으키지 않습니다. 이는 모든 310 런타임 값에 대한 보편적인 설정자가 아닙니다.
 
 <a id="api-uo-setarextparams"></a>
-### [UO.SetARExtParams](KO-UO-Topic-character-Part-3#uo-setarextparams)
+### [UO.SetARExtParams](KO-UO-Topic-character-Part-4#uo-setarextparams)
 
 [캐릭터](KO-UO-Topic-character)
 
 The values are no longer stored as inert runtime-only strings. C# passes them into the actual ClassicUO reconnect selection pipeline:
 
 <a id="api-uo-setarm"></a>
-### [UO.SetArm](KO-UO-Topic-character-Part-3#uo-setarm)
+### [UO.SetArm](KO-UO-Topic-character-Part-4#uo-setarm)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -1155,14 +1155,14 @@ Season_num에 따라 계절을 설정합니다. 0 - 기본값(현재) 1 - 봄 2 
 Controls automatic diagnostic output to the Info Window. When silent mode is disabled (`false`), Gump description/query helpers may both return their data and mirror the lines into the Info Window. When silent mode is enabled (`true`), those helpers return data without automatic Info Window output.
 
 <a id="api-uo-setstatlockstate"></a>
-### [UO.SetStatLockState](KO-UO-Topic-character-Part-3#uo-setstatlockstate)
+### [UO.SetStatLockState](KO-UO-Topic-character-Part-4#uo-setstatlockstate)
 
 [캐릭터](KO-UO-Topic-character)
 
 캐릭터 특성의 잠금 상태를 변경하기 위해 서버에 요청을 보냅니다.
 
 <a id="api-uo-setstatstate"></a>
-### [UO.SetStatState](KO-UO-Topic-character-Part-3#uo-setstatstate)
+### [UO.SetStatState](KO-UO-Topic-character-Part-4#uo-setstatstate)
 
 [캐릭터](KO-UO-Topic-character)
 

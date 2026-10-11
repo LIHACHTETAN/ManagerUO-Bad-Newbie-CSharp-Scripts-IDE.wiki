@@ -6,6 +6,32 @@
 
 Un tableau a une longueur fixe lors de sa création et stocke des éléments du même type. L'indice part de zéro. `Length` renvoie le nombre d'éléments. Un tableau irrégulier contient d'autres tableaux ; multidimensionnel utilise plusieurs index.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] counts = [2, 3, 4];
+System.Console.WriteLine(counts[0]);
+System.Console.WriteLine(counts[^1]);
+```
+
+Résultat:
+
+```text
+2
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int[] values = [10, 20, 30, 40];
 int last = values[^1];
@@ -23,3 +49,4 @@ UO.Print($"Grid={grid[1, 2]}, group={groups[0].Length}");
 `^1` désigne le dernier élément, la plage de `start..end` n'inclut pas `end`. Pour les tableaux dont le contenu est inconnu, vérifiez d'abord la longueur, puis accédez à l'élément. La création d'une plage de tableau crée un nouveau tableau.
 
 Documentation officielle : [Tableaux, index et plages - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays).
+

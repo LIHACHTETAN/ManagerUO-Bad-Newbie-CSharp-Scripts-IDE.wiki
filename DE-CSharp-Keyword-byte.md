@@ -6,6 +6,32 @@
 
 Eine vorzeichenlose 8-Bit-Ganzzahl von 0 bis 255.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+byte amount = 12;
+System.Console.WriteLine(amount + 2);
+```
+
+Ergebnis:
+
+```text
+14
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

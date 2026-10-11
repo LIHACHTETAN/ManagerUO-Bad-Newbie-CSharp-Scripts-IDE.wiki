@@ -6,6 +6,31 @@
 
 Restituisce System.Type per il tipo specificato; l'operando non è un'istanza.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(typeof(int).Name);
+```
+
+Risultato:
+
+```text
+Int32
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

@@ -4,7 +4,33 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-Combines alternative images. This is a pattern combinator, not a logical operator ||.
+Combines alternative patterns. This is a pattern combinator, separate from the Boolean operator `||`.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = 2;
+System.Console.WriteLine(value is 1 or 2);
+```
+
+Result:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

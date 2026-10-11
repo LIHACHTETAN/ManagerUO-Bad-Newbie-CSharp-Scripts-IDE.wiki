@@ -90,6 +90,18 @@ Das Ergebnis des Befehls ist ein numerisches Flag: 1 bedeutet eine erfüllte Bed
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-inparty-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.InParty();
+UO.Print("InParty: " + Convert.ToString(result));
+```
+
 <a name="uo-inparty-1-fork-skript-basierend-auf-gruppenpräsenz--direktes-skript"></a>
 #### 1. Fork-Skript basierend auf Gruppenpräsenz – direktes Skript
 
@@ -220,6 +232,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-invitetoparty-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.InviteToParty");
+UO.InviteToParty(UO.GetSerial("lasttarget"));
+```
+
 <a name="uo-invitetoparty-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
 
@@ -340,6 +364,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-partyacceptinvite-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.PartyAcceptInvite");
+UO.PartyAcceptInvite();
+```
+
 <a name="uo-partyacceptinvite-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
 
@@ -439,6 +475,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-partycanlootme-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.PartyCanLootMe");
+UO.PartyCanLootMe(1);
+```
 
 <a name="uo-partycanlootme-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
@@ -542,6 +590,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-partydeclineinvite-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.PartyDeclineInvite");
+UO.PartyDeclineInvite();
+```
+
 <a name="uo-partydeclineinvite-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
 
@@ -641,6 +701,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-partyleave-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.PartyLeave");
+UO.PartyLeave();
+```
 
 <a name="uo-partyleave-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
@@ -746,6 +818,18 @@ Array int serial Mitglieder aus lokalen Party.Members. Leere Einträge/Serial=0 
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-partymemberslist-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.PartyMembersList();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-partymemberslist-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
@@ -857,6 +941,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-partyprivatemessageto-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.PartyPrivateMessageTo");
+UO.PartyPrivateMessageTo("lasttarget", "Ready");
+```
 
 <a name="uo-partyprivatemessageto-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
@@ -972,6 +1068,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-partysay-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.PartySay");
+UO.PartySay("Ready");
+```
 
 <a name="uo-partysay-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
@@ -1089,6 +1197,18 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-removefromparty-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.RemoveFromParty");
+UO.RemoveFromParty(UO.GetSerial("lasttarget"));
+```
 
 <a name="uo-removefromparty-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript

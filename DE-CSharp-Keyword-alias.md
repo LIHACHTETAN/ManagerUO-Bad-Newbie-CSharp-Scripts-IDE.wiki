@@ -6,6 +6,55 @@
 
 Ein externer Assembly-Alias ​​fügt einen separaten Root-Namespace hinzu. Damit können Sie zwischen identischen vollqualifizierten Typnamen aus verschiedenen Assemblys unterscheiden. Aliase werden für Referenzen im Projekt angegeben; Im Code wird der Alias ​​über einen externen Alias ​​deklariert und mit dem Operator :: verwendet.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie alle gezeigten Dateien gemeinsam und starten Sie `Example.csproj`. Für eine eigenständige `Example.cs`-Datei ist die Referenz mit dem Alias Tools nicht konfiguriert.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+extern alias Tools;
+System.Console.WriteLine(Tools::Demo.Number.Value);
+```
+
+`Dependency.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+namespace Demo; public static class Number { public static int Value => 7; }
+```
+
+`Dependency.csproj`:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>net10.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup><ItemGroup><Compile Include="Dependency.cs" /></ItemGroup></Project>
+```
+
+`Example.csproj`:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup><ItemGroup><Compile Include="Example.cs" /><ProjectReference Include="Dependency.csproj"><Aliases>Tools</Aliases></ProjectReference></ItemGroup></Project>
+```
+
+```powershell
+dotnet run --project Example.csproj
+```
+
+Ergebnis:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

@@ -6,6 +6,33 @@
 
 La expresión de colección requiere un tipo de destino; spread agrega elementos de otra secuencia. No confunda extensión con alcance.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] first = [1, 2];
+int[] all = [.. first, 3];
+System.Console.WriteLine(string.Join(",", all));
+```
+
+Resultado:
+
+```text
+1,2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

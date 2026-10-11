@@ -6,6 +6,34 @@
 
 Gibt die aufsteigende Richtung des Orderby-Schlüssels an. Dies ist die Standardrichtung, kann aber explizit geschrieben werden.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values orderby n ascending select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Ergebnis:
+
+```text
+1,2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

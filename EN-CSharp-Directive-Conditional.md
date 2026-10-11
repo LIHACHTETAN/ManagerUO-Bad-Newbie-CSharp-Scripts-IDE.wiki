@@ -6,6 +6,36 @@
 
 Selects parts of the source code during compilation by symbols, not by runtime variables.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#define REPORT
+#if REPORT
+System.Console.WriteLine("Enabled");
+#else
+System.Console.WriteLine("Disabled");
+#endif
+```
+
+Result:
+
+```text
+Enabled
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

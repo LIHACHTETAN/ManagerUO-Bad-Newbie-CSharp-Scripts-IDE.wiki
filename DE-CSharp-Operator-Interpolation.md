@@ -6,6 +6,32 @@
 
 Durch Interpolation werden Einfügungen in einer Zeichenfolge berechnet. wörtlich behält Backslashes bei; raw-literal ermöglicht verschachtelte Anführungszeichen und mehrzeiligen Text.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+System.Console.WriteLine($"Count={count}");
+```
+
+Ergebnis:
+
+```text
+Count=3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

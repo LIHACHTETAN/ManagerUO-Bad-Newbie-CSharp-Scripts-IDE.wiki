@@ -6,6 +6,37 @@
 
 #define dichiara un carattere locale, #undef lo sovrascrive. Le direttive vengono posizionate prima del primo token di file normale.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#define REPORT
+#undef REPORT
+#if REPORT
+System.Console.WriteLine("Enabled");
+#else
+System.Console.WriteLine("Disabled");
+#endif
+```
+
+Risultato:
+
+```text
+Disabled
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

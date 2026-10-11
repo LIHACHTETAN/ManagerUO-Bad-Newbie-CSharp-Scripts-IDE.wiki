@@ -6,6 +6,32 @@
 
 Оточує дії, винятки яких обробляються catch або після яких виконується finally.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+try { int.Parse("not a number"); }
+catch (System.FormatException) { System.Console.WriteLine("Invalid"); }
+```
+
+Результат:
+
+```text
+Invalid
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

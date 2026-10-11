@@ -6,6 +6,36 @@
 
 跳過當前迭代的其餘部分並移至下一個迭代。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+for (int i = 0; i < 3; i++)
+{
+    if (i == 1) continue;
+    System.Console.WriteLine(i);
+}
+```
+
+結果:
+
+```text
+0
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

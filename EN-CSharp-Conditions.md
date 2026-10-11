@@ -4,7 +4,32 @@
 
 [Manual C#](EN-CSharp-Language-Manual) · [Examples UO](EN-Runtime-API-Alphabetical-Index)
 
-`if` accepts `bool`. Check the numerical result of the playing team by an explicit comparison according to its contract, for example `result != 0`; Don't consider any zero an error without a command description.
+`if` requires a Boolean expression. Compare numeric game-command results according to each command’s contract, such as `result != 0`. A zero value does not mean failure for every command.
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int health = 80;
+if (health < 50) System.Console.WriteLine("Low");
+else System.Console.WriteLine("Ready");
+```
+
+Result:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ```csharp
 int hp = UO.GetHP();
@@ -37,3 +62,4 @@ UO.Print(label);
 ```
 
 Official documentation: [Conditions and switch - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements).
+

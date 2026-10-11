@@ -6,6 +6,35 @@
 
 宣告值type：賦值複製值。小型的不可變結構便於座標和結果。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Point original = new() { X = 2 };
+Point copy = original;
+copy.X = 9;
+System.Console.WriteLine($"{original.X}:{copy.X}");
+struct Point { public int X; }
+```
+
+結果:
+
+```text
+2:9
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

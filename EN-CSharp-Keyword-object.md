@@ -6,6 +6,32 @@
 
 Base object type .NET. The value type when assigned to object is packed.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+object value = 7;
+if (value is int number) System.Console.WriteLine(number + 1);
+```
+
+Result:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

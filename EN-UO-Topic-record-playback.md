@@ -86,6 +86,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-setrec-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.SetRec");
+UO.SetRec();
+```
+
 <a name="uo-setrec-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -191,6 +203,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-userec-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.UseRec");
+UO.UseRec();
+```
 
 <a name="uo-userec-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script

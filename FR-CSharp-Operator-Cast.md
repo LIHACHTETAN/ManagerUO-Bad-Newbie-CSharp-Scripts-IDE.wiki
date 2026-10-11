@@ -6,6 +6,32 @@
 
 Demande une conversion explicite, en particulier un opérateur explicite numérique, de référence ou personnalisé. Une conversion de référence impossible lève une exception.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+double value = 3.9;
+System.Console.WriteLine((int)value);
+```
+
+Résultat:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

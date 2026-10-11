@@ -123,6 +123,18 @@ int - serial/ID, not graphic/type, layer, number of items or bool. 0—there is 
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-backpack-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.Backpack();
+UO.Print("Backpack: " + Convert.ToString(result));
+```
+
 <a name="uo-backpack-1-read-and-output-id---direct-script"></a>
 #### 1. Read and output ID - direct script
 
@@ -250,6 +262,18 @@ string of the form "0x40001234" - serial of the container/owner character. For a
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-containerof-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.ContainerOf("backpack");
+UO.Print("ContainerOf: " + Convert.ToString(result));
+```
+
 <a name="uo-containerof-1-find-out-the-container-of-an-item---direct-script"></a>
 #### 1. Find out the container of an item - direct script
 
@@ -375,6 +399,18 @@ void - no return value.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-containeroff-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.ContainerOff");
+UO.ContainerOff();
+```
+
 <a name="uo-containeroff-1-reset-assignment---direct-script"></a>
 #### 1. Reset assignment - direct script
 
@@ -475,6 +511,18 @@ Array<int> - serial of each direct child. For ground/0 - items outside container
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getcontent-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetContent("backpack");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getcontent-1-get-list-size---direct-script"></a>
 #### 1. Get list size - direct script
@@ -620,6 +668,18 @@ int — serial of the container/owner character. For an item on the ground, it i
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getparent-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetParent("backpack");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getparent-1-find-out-the-container-of-an-item---direct-script"></a>
 #### 1. Find out the container of an item - direct script
 
@@ -747,6 +807,18 @@ int, always 0. This zero is a valid ground designator, not false, not a search e
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-ground-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.Ground();
+UO.Print("Ground: " + Convert.ToString(result));
+```
 
 <a name="uo-ground-1-read-land-symbol---direct-script"></a>
 #### 1. Read land symbol - direct script
@@ -909,6 +981,18 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-iscontainer-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.IsContainer(UO.GetSerial("lastobject"));
+UO.Print("IsContainer: " + Convert.ToString(result));
+```
+
 <a name="uo-iscontainer-1-check-last-used-item---direct-script"></a>
 #### 1. Check last used item - direct script
 
@@ -1031,6 +1115,18 @@ int — saved serial; 0 means serial is not installed. It's not a bool or a grap
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-lastcontainer-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.LastContainer();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-lastcontainer-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -1142,6 +1238,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-opencontainer-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.OpenContainer");
+UO.OpenContainer("lasttarget");
+```
 
 <a name="uo-opencontainer-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
@@ -1255,6 +1363,18 @@ void: No return value. You cannot use var result = UO.SetCatchBag(...), if UO.Se
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-setcatchbag-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.SetCatchBag");
+UO.SetCatchBag();
+```
+
 <a name="uo-setcatchbag-1-explicitly-assign-your-backpack---direct-script"></a>
 #### 1. Explicitly assign your backpack - direct script
 
@@ -1365,6 +1485,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-setreceivingcontainer-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.SetReceivingContainer");
+UO.SetReceivingContainer();
+```
+
 <a name="uo-setreceivingcontainer-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -1470,6 +1602,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-unsetcatchbag-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.UnsetCatchBag");
+UO.UnsetCatchBag();
+```
+
 <a name="uo-unsetcatchbag-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -1569,6 +1713,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-unsetreceivingcontainer-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.UnsetReceivingContainer");
+UO.UnsetReceivingContainer();
+```
 
 <a name="uo-unsetreceivingcontainer-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script

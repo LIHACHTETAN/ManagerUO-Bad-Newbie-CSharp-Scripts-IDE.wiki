@@ -6,6 +6,33 @@
 
 呼び出し可能な参照型または匿名メソッドを宣言します。 delegate* は、安全でないコードで関数ポインターを記述します。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Twice twice = value => value * 2;
+System.Console.WriteLine(twice(4));
+delegate int Twice(int value);
+```
+
+結果:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

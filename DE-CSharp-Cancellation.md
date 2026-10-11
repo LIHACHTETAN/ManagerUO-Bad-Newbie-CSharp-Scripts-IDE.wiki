@@ -6,6 +6,32 @@
 
 `CancellationTokenSource` erstellt eine Stornierungsanforderung, `CancellationToken` wird an den Vorgang übergeben. Die Stornierung erfolgt kooperativ: Die Operation verifiziert den Token oder gibt ihn weiter. Das eingebettete Skript erhält `Cancellation`; `WaitAsync` wird zum Warten verwendet.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.csx)
+
+Speichern Sie dieses Beispiel separat als `Example.csx`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.csx`:
+
+```csharp
+Cancellation.ThrowIfCancellationRequested();
+await WaitAsync(10);
+UO.Print("Done");
+```
+
+Der Abbruch ist kooperativ: Tokenprüfung und WaitAsync reagieren auf Stop; Fremdcode ohne Abbruchunterstützung kann weiterlaufen.
+
+Ergebnis:
+
+```text
+Done
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 for (int i = 0; i < 3; i++)
 {
@@ -36,3 +62,4 @@ Ersetzen Sie das Stoppen des Skripts nicht durch ein unendliches Abfangen `Opera
 Offizielle Dokumentation: [Abbruch-, Pausen- und Hintergrundskripts – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/cancel-an-async-task-or-a-list-of-tasks).
 
 Der Löschungswunsch ist kooperativ. `Task.Delay` ohne `Cancellation`-Übertragung, Warten auf Drittanbieter-Aufgabe und Bibliotheksaufruf ohne Abbruchunterstützung können nach Drücken von `Stop` fortgesetzt werden. Sobald ein Stornierungsantrag gestellt wird, sind weitere Spielaktivitäten dieser Ausführung verboten; Dadurch wird kein .NET-Code dazu gezwungen, sofort beendet zu werden.
+

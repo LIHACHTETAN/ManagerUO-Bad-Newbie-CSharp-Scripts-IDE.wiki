@@ -99,6 +99,18 @@ void UO.AutoMenu(object? arg0, object? arg1);
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-automenu-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.AutoMenu");
+UO.AutoMenu("Choose material", "Copper");
+```
+
 <a name="uo-automenu-1-재료-선택이라는-제목의-메뉴가-나타날-때까지-기다렸다가-구리라는-텍스트가-있는-항목을-선택합니다---직접-스크립트"></a>
 #### 1. "재료 선택"이라는 제목의 메뉴가 나타날 때까지 기다렸다가 "구리"라는 텍스트가 있는 항목을 선택합니다. - 직접 스크립트
 
@@ -199,6 +211,18 @@ void - 반환 값이 없습니다.
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-cancelallmenuhooks-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.CancelAllMenuHooks");
+UO.CancelAllMenuHooks();
+```
+
 <a name="uo-cancelallmenuhooks-1-모든-후크-제거---직접-스크립트"></a>
 #### 1. 모든 후크 제거 - 직접 스크립트
 
@@ -296,6 +320,18 @@ void - 반환 값이 없습니다.
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-cancelmenu-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.CancelMenu");
+UO.CancelMenu();
+```
 
 <a name="uo-cancelmenu-1-모든-후크-제거---직접-스크립트"></a>
 #### 1. 모든 후크 제거 - 직접 스크립트
@@ -395,6 +431,18 @@ void - 반환 값이 없습니다.
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-clearcontextmenu-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.ClearContextMenu");
+UO.ClearContextMenu();
+```
+
 <a name="uo-clearcontextmenu-1-상태-지우기---직접-스크립트"></a>
 #### 1. 상태 지우기 - 직접 스크립트
 
@@ -492,6 +540,18 @@ void - 반환 값이 없습니다.
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-closemenu-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.CloseMenu");
+UO.CloseMenu();
+```
 
 <a name="uo-closemenu-1-열려-있는-메뉴-취소---직접-스크립트"></a>
 #### 1. 열려 있는 메뉴 취소 - 직접 스크립트
@@ -594,6 +654,18 @@ void - 반환 값이 없습니다.
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-consoleentryreply-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.ConsoleEntryReply");
+UO.ConsoleEntryReply("reply");
+```
+
 <a name="uo-consoleentryreply-1-프롬프트에-응답---직접-스크립트"></a>
 #### 1. 프롬프트에 응답 - 직접 스크립트
 
@@ -691,6 +763,18 @@ void - 반환 값이 없습니다.
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-consoleentryunicodereply-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.ConsoleEntryUnicodeReply");
+UO.ConsoleEntryUnicodeReply("reply");
+```
+
 <a name="uo-consoleentryunicodereply-1-프롬프트에-응답---직접-스크립트"></a>
 #### 1. 프롬프트에 응답 - 직접 스크립트
 
@@ -787,6 +871,18 @@ ServerMenus.Context.GetYokoItems()의 문자열 배열; 모델이 없으면 빈 
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getcontextmenu-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.GetContextMenu();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getcontextmenu-1-현재-메뉴-읽기---직접-스크립트"></a>
 #### 1. 현재 메뉴 읽기 - 직접 스크립트
@@ -900,6 +996,18 @@ dynamic UO.GetLastMenuItems();
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getlastmenuitems-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.GetLastMenuItems();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getlastmenuitems-1-모든-항목-표시---직접-스크립트"></a>
 #### 1. 모든 항목 표시 - 직접 스크립트
@@ -1016,6 +1124,18 @@ dynamic UO.GetMenuItems(object? arg0);
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getmenuitems-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.GetMenuItems("");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getmenuitems-1-모든-항목-표시---직접-스크립트"></a>
 #### 1. 모든 항목 표시 - 직접 스크립트
 
@@ -1130,6 +1250,18 @@ dynamic UO.GetMenuItemsEx(object? arg0);
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getmenuitemsex-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.GetMenuItemsEx("");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getmenuitemsex-1-모든-항목-표시---직접-스크립트"></a>
 #### 1. 모든 항목 표시 - 직접 스크립트
@@ -1246,6 +1378,18 @@ dynamic UO.MenuHookPresent();
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-menuhookpresent-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.MenuHookPresent();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-menuhookpresent-1-직접-통화---직접-스크립트"></a>
 #### 1. 직접 통화 - 직접 스크립트
 
@@ -1347,6 +1491,18 @@ MenuPresent가 WaitingMenu에게 직접 전화를 겁니다.
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-menupresent-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.MenuPresent();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-menupresent-1-직접-통화---직접-스크립트"></a>
 #### 1. 직접 통화 - 직접 스크립트
@@ -1456,6 +1612,18 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-requestcontextmenu-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.RequestContextMenu");
+UO.RequestContextMenu(UO.GetSerial("lasttarget"));
+```
 
 <a name="uo-requestcontextmenu-1-직접-통화---직접-스크립트"></a>
 #### 1. 직접 통화 - 직접 스크립트
@@ -1578,6 +1746,18 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-setcontextmenuhook-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.SetContextMenuHook");
+UO.SetContextMenuHook(0, 0);
+```
+
 <a name="uo-setcontextmenuhook-1-직접-통화---직접-스크립트"></a>
 #### 1. 직접 통화 - 직접 스크립트
 
@@ -1690,6 +1870,18 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-waitmenu-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.WaitMenu");
+UO.WaitMenu("Craft", "Tools");
+```
+
 <a name="uo-waitmenu-1-직접-통화---직접-스크립트"></a>
 #### 1. 직접 통화 - 직접 스크립트
 
@@ -1787,6 +1979,18 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-waittextentry-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.WaitTextEntry");
+UO.WaitTextEntry("Example");
+```
 
 <a name="uo-waittextentry-1-직접-통화---직접-스크립트"></a>
 #### 1. 직접 통화 - 직접 스크립트
@@ -1904,6 +2108,18 @@ int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2, object? arg3, ob
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-waitingformenu-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.WaitingForMenu(3000);
+UO.Print("WaitingForMenu: " + Convert.ToString(result));
+```
+
 <a name="uo-waitingformenu-1-직접-통화---직접-스크립트"></a>
 #### 1. 직접 통화 - 직접 스크립트
 
@@ -2007,6 +2223,18 @@ _world.ServerMenus.Snapshot().Length != 0을 읽습니다.
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-waitingmenu-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.WaitingMenu();
+UO.Print("WaitingMenu: " + Convert.ToString(result));
+```
 
 <a name="uo-waitingmenu-1-직접-통화---직접-스크립트"></a>
 #### 1. 직접 통화 - 직접 스크립트

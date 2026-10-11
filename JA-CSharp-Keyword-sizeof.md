@@ -6,6 +6,31 @@
 
 アンマネージ型のサイズをバイト単位で返します。特定のプリミティブには安全でないコンテキストは必要ありません。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(sizeof(int));
+```
+
+結果:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

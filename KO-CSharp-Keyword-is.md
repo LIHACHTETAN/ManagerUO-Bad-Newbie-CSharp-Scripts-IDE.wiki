@@ -6,6 +6,32 @@
 
 값의 유형이나 이미지를 확인하고 해당 부분을 변수에 바인딩할 수 있습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+object value = 7;
+if (value is int number) System.Console.WriteLine(number + 1);
+```
+
+결과:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

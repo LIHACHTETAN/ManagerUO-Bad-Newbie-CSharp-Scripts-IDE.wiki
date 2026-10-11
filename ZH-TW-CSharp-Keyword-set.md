@@ -6,6 +6,34 @@
 
 寫入屬性或索引器的值。新值可作為值使用。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item();
+item.Count = 7;
+System.Console.WriteLine(item.Count);
+class Item { public int Count { get; set; } }
+```
+
+結果:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

@@ -168,14 +168,14 @@ FindType 、 FindTypeEx または FindTypesArrayEx を通じて見つかった�
 キャラクターが持つことができるペット/フォロワーの最大数を返します。
 
 <a id="api-uo-self"></a>
-### [UO.Self](JA-UO-Topic-character-Part-3#uo-self)
+### [UO.Self](JA-UO-Topic-character-Part-4#uo-self)
 
 [キャラクター](JA-UO-Topic-character)
 
 現在のキャラクター (プレイヤー) のserial (ID) を返します。
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](JA-UO-Topic-world-geometry#uo-worldnum)
+### [UO.WorldNum](JA-UO-Topic-world-geometry-Part-2#uo-worldnum)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 

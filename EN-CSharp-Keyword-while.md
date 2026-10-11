@@ -4,7 +4,34 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-Checks the condition before each iteration, so the body may not be executed once.
+Tests the condition before each iteration, so the body may execute zero times.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 0;
+while (count < 2) System.Console.WriteLine(count++);
+```
+
+Result:
+
+```text
+0
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

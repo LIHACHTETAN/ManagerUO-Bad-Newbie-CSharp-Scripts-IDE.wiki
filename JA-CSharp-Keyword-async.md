@@ -6,6 +6,36 @@
 
 呼び出し可能メンバーでの await を有効にします。このメソッドは、Task、Task<T>、ValueTask、または非同期シーケンスを返すことができます。 async 自体は別のスレッドを開始しません。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+async System.Threading.Tasks.Task<int> ReadAsync()
+{
+    await System.Threading.Tasks.Task.Delay(1);
+    return 7;
+}
+System.Console.WriteLine(await ReadAsync());
+```
+
+結果:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

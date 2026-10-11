@@ -6,6 +6,34 @@
 
 Indica áreas que el editor puede contraer. No crea un nuevo alcance y no afecta el comportamiento del tiempo de ejecución.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#region Report
+int count = 3;
+System.Console.WriteLine(count);
+#endregion
+```
+
+Resultado:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

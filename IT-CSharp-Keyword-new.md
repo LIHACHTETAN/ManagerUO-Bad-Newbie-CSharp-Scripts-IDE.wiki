@@ -6,6 +6,36 @@
 
 Crea un oggetto; come un modificatore nasconde esplicitamente un membro ereditato; poiché il vincolo generico richiede un costruttore aperto senza parametri.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var child = new Child();
+System.Console.WriteLine(child.Label);
+System.Console.WriteLine(((Parent)child).Label);
+class Parent { public string Label => "Parent"; }
+class Child : Parent { public new string Label => "Child"; }
+```
+
+Risultato:
+
+```text
+Child
+Parent
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

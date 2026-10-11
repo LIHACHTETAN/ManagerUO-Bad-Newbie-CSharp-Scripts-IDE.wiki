@@ -6,6 +6,32 @@
 
 Fügt eine Urheberrechtswarnung hinzu. Die Warnung selbst stoppt die Kompilierung nicht, sofern Warnungen nicht als Fehler interpretiert werden.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#warning Review this example
+System.Console.WriteLine("Ready");
+```
+
+Ergebnis:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

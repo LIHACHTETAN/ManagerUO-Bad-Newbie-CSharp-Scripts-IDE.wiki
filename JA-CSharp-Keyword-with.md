@@ -6,6 +6,34 @@
 
 レコード、構造体、または匿名オブジェクトの変更されたコピーを作成します。埋め込みリンクは表面的にコピーされます。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var original = new Item("ore", 1);
+var copy = original with { Count = 3 };
+System.Console.WriteLine($"{original.Count}:{copy.Count}");
+record Item(string Name, int Count);
+```
+
+結果:
+
+```text
+1:3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

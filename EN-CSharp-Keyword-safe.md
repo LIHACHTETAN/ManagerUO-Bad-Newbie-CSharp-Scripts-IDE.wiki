@@ -6,6 +6,27 @@
 
 Preview modifier of the updated memory safety model: the author explicitly marks the declaration as not requiring an unsafe context of the caller.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+class ManagedValue { public int Count { get; set; } }
+```
+
+This short example uses C# 14. It does not implement the preview construct `safe`, which is unavailable here.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

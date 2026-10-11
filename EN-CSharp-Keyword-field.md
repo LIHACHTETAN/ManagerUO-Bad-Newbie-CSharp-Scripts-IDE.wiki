@@ -6,6 +6,34 @@
 
 Refers to an automatically generated property field inside its accessor. Allows you to combine automatic storage with verification.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item();
+item.Count = -2;
+System.Console.WriteLine(item.Count);
+class Item { public int Count { get; set => field = System.Math.Max(0, value); } }
+```
+
+Result:
+
+```text
+0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

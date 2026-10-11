@@ -6,6 +6,33 @@
 
 跳到可用區域中的標籤、案例或預設值。小心使用：任意的轉換會使閱讀變得困難。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+goto finished;
+finished:
+System.Console.WriteLine("Done");
+```
+
+結果:
+
+```text
+Done
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

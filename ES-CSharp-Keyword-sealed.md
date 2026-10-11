@@ -6,6 +6,32 @@
 
 Prohíbe la herencia de clases o la anulación adicional del miembro de anulación.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new FinalItem().Name);
+sealed class FinalItem { public string Name => "Final"; }
+```
+
+Resultado:
+
+```text
+Final
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

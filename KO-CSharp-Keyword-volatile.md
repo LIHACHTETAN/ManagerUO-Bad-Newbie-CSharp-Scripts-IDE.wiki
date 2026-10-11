@@ -6,6 +6,32 @@
 
 스레드 간 필드의 읽기 및 쓰기 가시성 규칙을 정의합니다. counter++ 원자성 같은 복합 연산을 만들지 않습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new State().Stopped);
+class State { public volatile bool Stopped = false; }
+```
+
+결과:
+
+```text
+False
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

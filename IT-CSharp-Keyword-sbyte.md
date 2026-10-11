@@ -6,6 +6,32 @@
 
 Un intero con segno 8 bit, da −128 a 127.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+sbyte amount = 12;
+System.Console.WriteLine(amount + 2);
+```
+
+Risultato:
+
+```text
+14
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

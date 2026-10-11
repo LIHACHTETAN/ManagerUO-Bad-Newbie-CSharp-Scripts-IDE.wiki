@@ -6,6 +6,32 @@
 
 一致する整数のオーバーフローのチェックを無効にします。結果は型の範囲に切り捨てられます。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = int.MaxValue;
+System.Console.WriteLine(unchecked(value + 1));
+```
+
+結果:
+
+```text
+-2147483648
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

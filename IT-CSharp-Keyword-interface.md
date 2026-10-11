@@ -6,6 +6,34 @@
 
 Dichiara un contratto di tipo. Supporta membri di istanza, implementazioni predefinite e membri astratti statici.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+ILabel item = new Item();
+System.Console.WriteLine(item.Label);
+interface ILabel { string Label { get; } }
+class Item : ILabel { public string Label => "Ore"; }
+```
+
+Risultato:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

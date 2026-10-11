@@ -73,7 +73,7 @@ int UO.ApiNameExists(object? arg0);
 <a name="uo-apinameexists-傳回值"></a>
 ### 傳回值
 
-若註冊存在則int1，否則0。與 true/false 或 1/0 的比較是可以接受的。結果並不確認遊戲物件的存在、操作的成功或伺服器的解析。
+`int`：`1` 表示名稱已註冊，`0` 表示未註冊。在 C# 中請使用 `result != 0` 或 `result == 0`。不能將 `int` 與 `true` 或 `false` 比較。註冊不代表伺服器已完成動作。
 
 <a name="uo-apinameexists-行為"></a>
 ### 行為
@@ -82,6 +82,18 @@ int UO.ApiNameExists(object? arg0);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-apinameexists-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.ApiNameExists("UO.GetType");
+UO.Print("ApiNameExists: " + Convert.ToString(result));
+```
 
 <a name="uo-apinameexists-1-uoapinameexists---1---直接脚本"></a>
 #### 1。 UO.ApiNameExists - 1 - 直接脚本
@@ -97,9 +109,7 @@ return UO.ApiNameExists("UO.GetType");
 <a name="uo-apinameexists-2-uoapinameexists--2--腳本函數"></a>
 #### 2。 UO.ApiNameExists — 2 — 腳本函數
 
-**參數與執行流程：**
-
-- 第二個範例測試 C# 或儲存參數選擇器。 Int(value)存在，Int()不存在；backpack是一個選擇器。腳本根據顯示的呼叫傳回1或「1:0」。
+這裡只檢查原生名稱的註冊。`Convert.ToInt32` 是 .NET 方法，不是 UO API 項目，所以 `ApiNameExists` 傳回 `0`。該方法仍可在一般 C# 中使用。
 
 ```csharp
 return await RunScenarioAsync();
@@ -114,9 +124,7 @@ async Task<object?> RunScenarioAsync()
 <a name="uo-apinameexists-3-uoapinameexists---3---場景類"></a>
 #### 3。 UO.ApiNameExists - 3 - 場景類
 
-**參數與執行流程：**
-
-- 第三個範例包含完整的輔助函數。它將刪除的簡短形式或不受支援的數量與可用形式進行比較。參數名稱、第一、第二和計數傳遞名稱/計數不變。呼叫檢查的結果是0，值檢查的結果是0:1。
+分別將數值結果與 `0` 比較，再以 `&&` 結合兩個 `bool` 值。這些名稱的結果是 `false`。
 
 ```csharp
 return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
@@ -144,7 +152,7 @@ class ScriptScenario
 
     dynamic HasBoth(dynamic first, dynamic second)
     {
-        return UO.ApiNameExists(first) && UO.ApiNameExists(second);
+        return UO.ApiNameExists(first) != 0 && UO.ApiNameExists(second) != 0;
     }
 }
 ```
@@ -173,7 +181,7 @@ int UO.ApiParameterExists(object? arg0);
 <a name="uo-apiparameterexists-傳回值"></a>
 ### 傳回值
 
-若註冊存在則int1，否則0。與 true/false 或 1/0 的比較是可以接受的。結果並不確認遊戲物件的存在、操作的成功或伺服器的解析。
+`int`：`1` 表示名稱已註冊，`0` 表示未註冊。在 C# 中請使用 `result != 0` 或 `result == 0`。不能將 `int` 與 `true` 或 `false` 比較。註冊不代表伺服器已完成動作。
 
 <a name="uo-apiparameterexists-行為"></a>
 ### 行為
@@ -182,6 +190,18 @@ int UO.ApiParameterExists(object? arg0);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-apiparameterexists-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.ApiParameterExists("backpack");
+UO.Print("ApiParameterExists: " + Convert.ToString(result));
+```
 
 <a name="uo-apiparameterexists-1-uoapiparameterexists---1---直接脚本"></a>
 #### 1。 UO.ApiParameterExists - 1 - 直接脚本
@@ -197,9 +217,7 @@ return UO.ApiParameterExists("UO.GetHP");
 <a name="uo-apiparameterexists-2-uoapiparameterexists--2--腳本函數"></a>
 #### 2。 UO.ApiParameterExists — 2 — 腳本函數
 
-**參數與執行流程：**
-
-- 第二個範例測試 C# 或儲存參數選擇器。 Int(value)存在，Int()不存在；backpack是一個選擇器。腳本根據顯示的呼叫傳回1或「1:0」。
+檢查已註冊的 `backpack` 選擇器，結果為 `1`。這不是檢查 C# 方法的參數，也不能證明遊戲世界中存在背包。
 
 ```csharp
 return await RunScenarioAsync();
@@ -274,7 +292,7 @@ int UO.ApiSignatureExists(object? arg0, object? arg1);
 <a name="uo-apisignatureexists-傳回值"></a>
 ### 傳回值
 
-若註冊存在則int1，否則0。與 true/false 或 1/0 的比較是可以接受的。結果並不確認遊戲物件的存在、操作的成功或伺服器的解析。
+`int`：`1` 表示名稱已註冊，`0` 表示未註冊。在 C# 中請使用 `result != 0` 或 `result == 0`。不能將 `int` 與 `true` 或 `false` 比較。註冊不代表伺服器已完成動作。
 
 <a name="uo-apisignatureexists-行為"></a>
 ### 行為
@@ -283,6 +301,18 @@ int UO.ApiSignatureExists(object? arg0, object? arg1);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-apisignatureexists-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.ApiSignatureExists("UO.GetType", 1);
+UO.Print("ApiSignatureExists: " + Convert.ToString(result));
+```
 
 <a name="uo-apisignatureexists-1-uoapisignatureexists---1---直接脚本"></a>
 #### 1。 UO.ApiSignatureExists - 1 - 直接脚本
@@ -298,15 +328,13 @@ return UO.ApiSignatureExists("UO.GetType",1);
 <a name="uo-apisignatureexists-2-uoapisignatureexists--2--腳本函數"></a>
 #### 2。 UO.ApiSignatureExists — 2 — 腳本函數
 
-**參數與執行流程：**
-
-- 第二個範例測試 C# 或儲存參數選擇器。 Int(value)存在，Int()不存在；backpack是一個選擇器。腳本根據顯示的呼叫傳回1或「1:0」。
+檢查 `UO.FindType` 的一個參數和零個參數形式。結果是字串 `"1:0"`；零參數形式未註冊。
 
 ```csharp
 return await RunScenarioAsync();
 async Task<object?> RunScenarioAsync()
 {
-    return Convert.ToString(UO.ApiSignatureExists("Int", 1)) + ":" + Convert.ToString(UO.ApiSignatureExists("Int", 0));
+    return Convert.ToString(UO.ApiSignatureExists("UO.FindType", 1)) + ":" + Convert.ToString(UO.ApiSignatureExists("UO.FindType", 0));
     return null;
 }
 ```
@@ -386,6 +414,18 @@ dynamic UO.ClientInfo();
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-clientinfo-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.ClientInfo();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-clientinfo-1讀取所有三個字段---直接腳本"></a>
 #### 1。讀取所有三個字段 - 直接腳本
@@ -511,6 +551,18 @@ void - 無回傳值。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-dump-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.Dump");
+UO.Dump();
+```
+
 <a name="uo-dump-1最後一個目標的快照---直接腳本"></a>
 #### 1。最後一個目標的快照 - 直接腳本
 
@@ -613,6 +665,18 @@ Array [ClientPath:string, CurrentProfilePath:string, GameServerAddress:string, G
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-extendedinfo-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.ExtendedInfo();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-extendedinfo-1輸出字段---直接腳本"></a>
 #### 1。輸出字段 - 直接腳本
@@ -719,6 +783,18 @@ string — 你的角色名稱；所有其他參數的字串文字 UNKNOWN。如�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getinfo-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetInfo("character");
+UO.Print("GetInfo: " + Convert.ToString(result));
+```
+
 <a name="uo-getinfo-1角色名稱-直接腳本"></a>
 #### 1。角色名稱-直接腳本
 
@@ -815,6 +891,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-help-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.Help");
+UO.Help();
+```
 
 <a name="uo-help-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
@@ -915,6 +1003,18 @@ void - 無回傳值。結果不能指定為serial、graphic/type、數量或true
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-info-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.Info");
+UO.Info();
+```
 
 <a name="uo-info-1來自腳本的有關您自己的資訊---直接腳本"></a>
 #### 1。來自腳本的有關您自己的資訊 - 直接腳本
@@ -1035,6 +1135,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-infocolor-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.InfoColor");
+UO.InfoColor();
+```
+
 <a name="uo-infocolor-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -1140,6 +1252,18 @@ void - 不回傳任何內容。結果不應解釋為伺服器或bool的確認。
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-infogump-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.InfoGump");
+UO.InfoGump();
+```
 
 <a name="uo-infogump-1開啟檢查器-直接腳本"></a>
 #### 1。開啟檢查器-直接腳本
@@ -1248,6 +1372,18 @@ void - 不回傳任何內容。結果不應解釋為伺服器或bool的確認。
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-infogumps-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.InfoGumps");
+UO.InfoGumps();
+```
 
 <a name="uo-infogumps-1開啟檢查器-直接腳本"></a>
 #### 1。開啟檢查器-直接腳本
@@ -1359,6 +1495,18 @@ void - 無回傳值。結果不能指定為serial、graphic/type、數量或true
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-infotile-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.InfoTile");
+UO.InfoTile();
+```
+
 <a name="uo-infotile-1人物下的地面直接腳本"></a>
 #### 1。人物下的地面——直接腳本
 
@@ -1459,6 +1607,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-version-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.Version");
+UO.Version();
+```
 
 <a name="uo-version-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本

@@ -6,6 +6,32 @@
 
 Un entero de 8 bits sin signo, de 0 a 255.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+byte amount = 12;
+System.Console.WriteLine(amount + 2);
+```
+
+Resultado:
+
+```text
+14
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

@@ -6,6 +6,34 @@
 
 聲明一則訊息，外部程式碼使用 += 訂閱並使用 -= 取消訂閱。此呼叫通常屬於所有者類型。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var source = new Source();
+source.Changed += () => System.Console.WriteLine("Changed");
+source.Raise();
+class Source { public event System.Action? Changed; public void Raise() => Changed?.Invoke(); }
+```
+
+結果:
+
+```text
+Changed
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

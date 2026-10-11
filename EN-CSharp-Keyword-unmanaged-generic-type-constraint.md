@@ -6,6 +6,35 @@
 
 The where T : unmanaged constraint allows only value types without managed references in their composition. It allows you to use sizeof(T) and T* in an allowed unsafe context. This is a type constraint, not a function call convention. It is not combined with separate struct or new().
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Size<T>() where T : unmanaged
+{
+    unsafe { return sizeof(T); }
+}
+System.Console.WriteLine(Size<int>());
+```
+
+Result:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

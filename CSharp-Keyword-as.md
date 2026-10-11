@@ -6,6 +6,33 @@
 
 Намагається перетворити посилання або nullable-значення; повертає null, якщо перетворення не підходить.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+object value = "ore";
+string? text = value as string;
+System.Console.WriteLine(text ?? "Missing");
+```
+
+Результат:
+
+```text
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

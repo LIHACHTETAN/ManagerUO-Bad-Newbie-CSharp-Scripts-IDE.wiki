@@ -84,14 +84,14 @@ Supprime les propriétés spécifiées du jeu d'éléments ignorés spécifié p
 Renvoie la liste des ignorés actuelle (remplie avec Ignore , effacée avec IgnoreReset ).
 
 <a id="api-uo-ignore"></a>
-### [UO.Ignore](FR-UO-Topic-search#uo-ignore)
+### [UO.Ignore](FR-UO-Topic-search-Part-2#uo-ignore)
 
 [Rechercher](FR-UO-Topic-search)
 
 Ajoute l'objet spécifié à la liste des ignorés.
 
 <a id="api-uo-ignoreoff"></a>
-### [UO.IgnoreOff](FR-UO-Topic-search#uo-ignoreoff)
+### [UO.IgnoreOff](FR-UO-Topic-search-Part-2#uo-ignoreoff)
 
 [Rechercher](FR-UO-Topic-search)
 

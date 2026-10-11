@@ -6,6 +6,32 @@
 
 Déclare une fonction anonyme ou un membre concis au corps d'expression. Les paramètres et le type de résultat sont déduits du contexte lorsque cela est possible.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Func<int, int> twice = value => value * 2;
+System.Console.WriteLine(twice(4));
+```
+
+Résultat:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

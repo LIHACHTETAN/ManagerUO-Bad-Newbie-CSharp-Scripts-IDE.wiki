@@ -6,6 +6,34 @@
 
 Вычисляет сумму, разницу, произведение, долю и остаток. Целочисленное деление отбрасывает дробную часть; unary +/− задает знак.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(7 / 2);
+double quotient = 7.0 / 2;
+System.Console.WriteLine(quotient.ToString(System.Globalization.CultureInfo.InvariantCulture));
+```
+
+Результат:
+
+```text
+3
+3.5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

@@ -12,6 +12,288 @@
 
 ---
 
+<a name="uo-setrunmounttimer"></a>
+## UO.SetRunMountTimer
+
+[Українська](UO-Topic-movement-Part-2#uo-setrunmounttimer) · [Русский](RU-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [English](EN-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [Deutsch](DE-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [Français](FR-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [Italiano](IT-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [Español](ES-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [日本語](JA-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [한국어](KO-UO-Topic-movement-Part-2#uo-setrunmounttimer)
+
+<a name="uo-setrunmounttimer-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.SetRunMountTimer(object? arg0);
+```
+
+馬に乗って走るときのステップ間隔を設定します。意図的に速度を落としたり、標準速度に戻したりする場合に使用します。このコマンドでは、標準テンポを超えて動きを速くすることはできません。
+
+<a name="uo-setrunmounttimer-引数"></a>
+### 引数
+
+- `Value` — 必要な整数のミリ秒。範囲 100..2000; 0 や負の値を含む小さな値は 100 まで増加し、大きな値は 2000 まで減少します。
+
+<a name="uo-setrunmounttimer-戻り値"></a>
+### 戻り値
+
+void - 値がありません。別回線でお電話ください。適用された間隔を読み取るには、UO.GetRunMountTimer() を使用します。これはサーバーによるステップの確認ではありません。
+
+<a name="uo-setrunmounttimer-動作"></a>
+### 動作
+
+- 設定はライディングモードに適用されます。標準および最小許容値は 100 ミリ秒です。上限は 2000 ミリ秒です。他の 3 つのモードには個別の設定があります。
+- これはキャラクターのローカル移動間隔であり、ping、FPS、経路探索タイムアウト、または測定されたサーバー ステップ継続時間ではありません。数値を大きくすると動きが遅くなります。標準間隔より短くしても、パケットの送信速度は向上しません。
+- チーム自体は移動を開始せず、マウントに乗り、歩行/走行モードを変更しません。モードは運転中に選択されます。サーバーによって指定された速度モードとフライトは、クライアントによっても考慮されます。
+- この設定は、このクライアントの移動に一般的なものです。手動制御、マップ ルート、その他のスクリプトで使用できます。一時的に変更し、前の値を保持し、操作後に復元します。複数の手順から 1 つのモードを同時に変更しないでください。
+- ターンや逸脱ステップは通常の動きとは異なります。サーバーの確認や通信の遅延、障害などにより実際の時間が長くなる可能性があります。クライアントは、欠落したフレームを補うために一連の高速化されたステップを送信しません。
+- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
+
+<a name="uo-setrunmounttimer-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-setrunmounttimer-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.SetRunMountTimer");
+UO.SetRunMountTimer(100);
+```
+
+<a name="uo-setrunmounttimer-1標準テンポに戻す---直接スクリプト"></a>
+#### 1。標準テンポに戻す - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 値=100 — ミリ秒。この呼び出しはその後の移動を設定しますが、ルートは開始されません。
+
+```csharp
+UO.SetRunMountTimer(100);
+```
+
+<a name="uo-setrunmounttimer-2-1-つのモーション-リクエストを一時的に遅くする---スクリプト機能"></a>
+#### 2。 1 つのモーション リクエストを一時的に遅くする - スクリプト機能
+
+**引数と実行の流れ：**
+
+- 値=200 は、標準間隔に 100 ミリ秒を追加します。この変更は騎馬走行にのみ適用されます。たとえば、自由な方向を選択します。
+- UO.Step は Direction=2 および Running=true を取得します。コード 7 は方向転換のみを意味します。他のコードはtrue/falseではありません。 `finally` は、通常のシャットダウンまたはエラー処理時に以前の設定を復元します。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var previous = UO.GetRunMountTimer();
+    try
+    {
+        UO.SetRunMountTimer(200);
+        var stepResult = UO.Step(2, true);
+        if (Truth(stepResult != 7))
+        {
+            UO.Print("Step was not confirmed: " + Convert.ToString(stepResult));
+        }
+    }
+    finally
+    {
+        UO.SetRunMountTimer(previous);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-setrunmounttimer-3値が低すぎる場合の保護をチェックする---スクリプト-クラス"></a>
+#### 3。値が低すぎる場合の保護をチェックする - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 適用後の値=1は100と等しくなります。この例では文字は移動せず、元の間隔に戻します。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var previous = UO.GetRunMountTimer();
+        try
+        {
+            UO.SetRunMountTimer(1);
+            var applied = UO.GetRunMountTimer();
+            UO.Print("Applied delay, ms: " + Convert.ToString(applied));
+        }
+        finally
+        {
+            UO.SetRunMountTimer(previous);
+        }
+
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-setrununmounttimer"></a>
+## UO.SetRunUnmountTimer
+
+[Українська](UO-Topic-movement-Part-2#uo-setrununmounttimer) · [Русский](RU-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [English](EN-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [Deutsch](DE-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [Français](FR-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [Italiano](IT-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [Español](ES-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [日本語](JA-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [한국어](KO-UO-Topic-movement-Part-2#uo-setrununmounttimer)
+
+<a name="uo-setrununmounttimer-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.SetRunUnmountTimer(object? arg0);
+```
+
+歩く歩幅の間隔を設定します。意図的に速度を落としたり、標準速度に戻したりする場合に使用します。このコマンドでは、標準テンポを超えて動きを速くすることはできません。
+
+<a name="uo-setrununmounttimer-引数"></a>
+### 引数
+
+- `Value` — 必要な整数のミリ秒。範囲 200..2000; 0 や負の値を含む小さな値は 200 まで増加し、大きな値は 2000 まで減少します。
+
+<a name="uo-setrununmounttimer-戻り値"></a>
+### 戻り値
+
+void - 値がありません。別回線でお電話ください。適用された間隔を読み取るには、UO.GetRunUnmountTimer() を使用します。これはサーバーによるステップの確認ではありません。
+
+<a name="uo-setrununmounttimer-動作"></a>
+### 動作
+
+- この設定は歩行モードに適用されます。標準および最小許容値は 200 ミリ秒です。上限は 2000 ミリ秒です。他の 3 つのモードには個別の設定があります。
+- これはキャラクターのローカル移動間隔であり、ping、FPS、経路探索タイムアウト、または測定されたサーバー ステップ継続時間ではありません。数値を大きくすると動きが遅くなります。標準間隔より短くしても、パケットの送信速度は向上しません。
+- チーム自体は移動を開始せず、マウントに乗り、歩行/走行モードを変更しません。モードは運転中に選択されます。サーバーによって指定された速度モードとフライトは、クライアントによっても考慮されます。
+- この設定は、このクライアントの移動に一般的なものです。手動制御、マップ ルート、その他のスクリプトで使用できます。一時的に変更し、前の値を保持し、操作後に復元します。複数の手順から 1 つのモードを同時に変更しないでください。
+- ターンや逸脱ステップは通常の動きとは異なります。サーバーの確認や通信の遅延、障害などにより実際の時間が長くなる可能性があります。クライアントは、欠落したフレームを補うために一連の高速化されたステップを送信しません。
+- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
+
+<a name="uo-setrununmounttimer-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-setrununmounttimer-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.SetRunUnmountTimer");
+UO.SetRunUnmountTimer(200);
+```
+
+<a name="uo-setrununmounttimer-1標準テンポに戻す---直接スクリプト"></a>
+#### 1。標準テンポに戻す - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 値=200 — ミリ秒。この呼び出しはその後の移動を設定しますが、ルートは開始されません。
+
+```csharp
+UO.SetRunUnmountTimer(200);
+```
+
+<a name="uo-setrununmounttimer-2-1-つのモーション-リクエストを一時的に遅くする---スクリプト機能"></a>
+#### 2。 1 つのモーション リクエストを一時的に遅くする - スクリプト機能
+
+**引数と実行の流れ：**
+
+- 値=300 は、標準間隔に 100 ミリ秒を追加します。この変更は徒歩でのランニングにのみ適用されます。たとえば、自由な方向を選択します。
+- UO.Step は Direction=2 および Running=true を取得します。コード 7 は方向転換のみを意味します。他のコードはtrue/falseではありません。 `finally` は、通常のシャットダウンまたはエラー処理時に以前の設定を復元します。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var previous = UO.GetRunUnMountTimer();
+    try
+    {
+        UO.SetRunUnmountTimer(300);
+        var stepResult = UO.Step(2, true);
+        if (Truth(stepResult != 7))
+        {
+            UO.Print("Step was not confirmed: " + Convert.ToString(stepResult));
+        }
+    }
+    finally
+    {
+        UO.SetRunUnmountTimer(previous);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-setrununmounttimer-3値が低すぎる場合の保護をチェックする---スクリプト-クラス"></a>
+#### 3。値が低すぎる場合の保護をチェックする - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 適用後の値=1は200と等しくなります。この例では文字は移動せず、元の間隔に戻します。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var previous = UO.GetRunUnMountTimer();
+        try
+        {
+            UO.SetRunUnmountTimer(1);
+            var applied = UO.GetRunUnMountTimer();
+            UO.Print("Applied delay, ms: " + Convert.ToString(applied));
+        }
+        finally
+        {
+            UO.SetRunUnmountTimer(previous);
+        }
+
+        return null;
+    }
+}
+```
+
+---
+
 <a name="uo-setwalkmounttimer"></a>
 ## UO.SetWalkMountTimer
 
@@ -50,6 +332,18 @@ void - 値がありません。別回線でお電話ください。適用され�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-setwalkmounttimer-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.SetWalkMountTimer");
+UO.SetWalkMountTimer(200);
+```
 
 <a name="uo-setwalkmounttimer-1標準テンポに戻す---直接スクリプト"></a>
 #### 1。標準テンポに戻す - 直接スクリプト
@@ -180,6 +474,18 @@ void - 値がありません。別回線でお電話ください。適用され�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-setwalkunmounttimer-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.SetWalkUnmountTimer");
+UO.SetWalkUnmountTimer(400);
+```
+
 <a name="uo-setwalkunmounttimer-1標準テンポに戻す---直接スクリプト"></a>
 #### 1。標準テンポに戻す - 直接スクリプト
 
@@ -307,6 +613,18 @@ int: 7 — ステップが確認されるか、ターンのみが実行されま
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-step-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.Step(2, false);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-step-1ステップイースト---ダイレクトスクリプト"></a>
 #### 1。ステップイースト - ダイレクトスクリプト
@@ -455,6 +773,18 @@ waitForAck なしの int: 0..255 — 有効な 0 を含む、送信されたリ�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-stepq-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.StepQ(2, false);
+UO.Print("StepQ: " + Convert.ToString(result));
+```
+
 <a name="uo-stepq-1待たずにシーケンスを取得---直接スクリプト"></a>
 #### 1。待たずにシーケンスを取得 - 直接スクリプト
 
@@ -594,6 +924,18 @@ int は現在格納されている値です。引数なしの場合は読み取�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-movebetweentwocorners-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.moveBetweenTwoCorners();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-movebetweentwocorners-1設定読み取り---直接スクリプト"></a>
 #### 1。設定読み取り - 直接スクリプト
 
@@ -703,6 +1045,18 @@ int は現在格納されている値です。引数なしの場合は読み取�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-movecheckstamina-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.moveCheckStamina();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-movecheckstamina-1設定読み取り---直接スクリプト"></a>
 #### 1。設定読み取り - 直接スクリプト
 
@@ -811,6 +1165,18 @@ int は現在格納されている値です。引数なしの場合は読み取�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-moveexitondisconnect-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.moveExitOnDisconnect();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-moveexitondisconnect-1設定読み取り---直接スクリプト"></a>
 #### 1。設定読み取り - 直接スクリプト
 
@@ -918,6 +1284,18 @@ int は現在格納されている値です。引数なしの場合は読み取�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-moveheuristicmult-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.moveHeuristicMult();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-moveheuristicmult-1設定読み取り---直接スクリプト"></a>
 #### 1。設定読み取り - 直接スクリプト
@@ -1029,6 +1407,18 @@ int は現在格納されている値です。引数なしの場合は読み取�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-moveopendoor-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.moveOpenDoor();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-moveopendoor-1設定読み取り---直接スクリプト"></a>
 #### 1。設定読み取り - 直接スクリプト
 
@@ -1136,6 +1526,18 @@ int は現在格納されている値です。引数なしの場合は読み取�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-movethroughcorner-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.moveThroughCorner();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-movethroughcorner-1設定読み取り---直接スクリプト"></a>
 #### 1。設定読み取り - 直接スクリプト
@@ -1246,6 +1648,18 @@ int は現在格納されている値です。引数なしの場合は読み取�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-movethroughnpc-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.moveThroughNPC();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-movethroughnpc-1設定読み取り---直接スクリプト"></a>
 #### 1。設定読み取り - 直接スクリプト
 
@@ -1353,6 +1767,18 @@ int は現在格納されている値です。引数なしの場合は読み取�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-moveturncost-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.moveTurnCost();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-moveturncost-1設定読み取り---直接スクリプト"></a>
 #### 1。設定読み取り - 直接スクリプト

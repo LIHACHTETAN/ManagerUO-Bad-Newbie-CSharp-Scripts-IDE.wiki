@@ -6,6 +6,32 @@
 
 Aggiunge un avviso di copyright. L'avviso stesso non interrompe la compilazione, se gli avvisi non vengono interpretati come errori.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#warning Review this example
+System.Console.WriteLine("Ready");
+```
+
+Risultato:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

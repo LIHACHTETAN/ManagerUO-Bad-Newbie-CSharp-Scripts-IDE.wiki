@@ -35,7 +35,7 @@ Legge il valore registrato dello stato corrente del carattere/client o del runti
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](IT-UO-Topic-character#uo-gethidden)
+### [UO.GetHidden](IT-UO-Topic-character-Part-2#uo-gethidden)
 
 [Carattere](IT-UO-Topic-character)
 
@@ -56,14 +56,14 @@ Legge il valore registrato dello stato corrente del carattere/client o del runti
 il cellulare è nascosto, usa IsHidden .
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](IT-UO-Topic-character-Part-2#uo-isalive)
+### [UO.IsAlive](IT-UO-Topic-character-Part-3#uo-isalive)
 
 [Carattere](IT-UO-Topic-character)
 
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](IT-UO-Topic-character-Part-2#uo-isdead)
+### [UO.IsDead](IT-UO-Topic-character-Part-3#uo-isdead)
 
 [Carattere](IT-UO-Topic-character)
 

@@ -6,6 +6,34 @@
 
 Фільтрує елементи LINQ-запиту логічною умовою. Не є generic-обмеженням.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values where n > 1 select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Результат:
+
+```text
+2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

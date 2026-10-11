@@ -6,6 +6,37 @@
 
 Останавливает компиляцию с авторской ошибкой, если директива принадлежит активной ветке. Примеры показывают условия умышленного отказа.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#define CONFIGURED
+#if !CONFIGURED
+#error Missing configuration
+#endif
+System.Console.WriteLine("Configured");
+```
+
+Этот пример компилируется: CONFIGURED определён, поэтому ветка с #error неактивна. Намеренно ошибочные примеры ниже остаются отмеченными.
+
+Результат:
+
+```text
+Configured
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

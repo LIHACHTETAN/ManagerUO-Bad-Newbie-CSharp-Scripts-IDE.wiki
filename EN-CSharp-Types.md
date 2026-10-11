@@ -19,6 +19,32 @@
 
 Value types include numbers, `bool`, `char`, structures, and enumerations. Classes, arrays, strings, interfaces, and delegates are reference types. Assigning to a structure copies its value; reference assignment can leave two variables with one object.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+string name = "Ore";
+bool ready = true;
+System.Console.WriteLine($"{name}:{count}:{ready}");
+```
+
+Result:
+
+```text
+Ore:3:True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int hp = 50;
 double fraction = hp / 100.0;
@@ -37,3 +63,4 @@ UO.Print(restored.ToString());
 ```
 
 Official documentation: [All built-in types - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/built-in-types).
+

@@ -4,7 +4,33 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-Combines images: both must match. This is a pattern combinator, not a logical operator &&.
+Combines patterns: both must match. This is a pattern combinator, separate from the Boolean operator `&&`.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = 15;
+System.Console.WriteLine(value is > 10 and < 20);
+```
+
+Result:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

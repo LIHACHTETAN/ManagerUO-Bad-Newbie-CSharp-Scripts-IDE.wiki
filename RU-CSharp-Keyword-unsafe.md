@@ -6,6 +6,39 @@
 
 Позволяет pointer-синтаксис в определенной области. Компиляция обычного проекта требует AllowUnsafeBlocks.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    int value = 3;
+    int* pointer = &value;
+    *pointer = 7;
+    System.Console.WriteLine(value);
+}
+```
+
+В проекте включите `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>`. Указатель действителен только в показанной области.
+
+Результат:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

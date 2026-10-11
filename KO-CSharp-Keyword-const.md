@@ -6,6 +6,32 @@
 
 컴파일 타임에 알려진 값을 선언합니다. 발표 후에도 변경되지 않습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+const int Limit = 3;
+System.Console.WriteLine(Limit);
+```
+
+결과:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

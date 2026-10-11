@@ -6,6 +6,36 @@
 
 Active l'attente dans le membre appelable. La méthode peut renvoyer une Task, Task<T>, ValueTask ou une séquence asynchrone ; async ne démarre pas lui-même un thread séparé.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+async System.Threading.Tasks.Task<int> ReadAsync()
+{
+    await System.Threading.Tasks.Task.Delay(1);
+    return 7;
+}
+System.Console.WriteLine(await ReadAsync());
+```
+
+Résultat:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

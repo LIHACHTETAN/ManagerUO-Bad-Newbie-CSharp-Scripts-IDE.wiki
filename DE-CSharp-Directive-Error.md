@@ -6,6 +6,37 @@
 
 Stoppt die Kompilierung mit einem Autorenfehler, wenn die Direktive zum aktiven Zweig gehört. Die Beispiele zeigen Bedingungen für eine absichtliche Ablehnung.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#define CONFIGURED
+#if !CONFIGURED
+#error Missing configuration
+#endif
+System.Console.WriteLine("Configured");
+```
+
+Dieses Beispiel wird kompiliert: CONFIGURED ist definiert, deshalb ist der #error-Zweig inaktiv. Die absichtlich fehlerhaften Beispiele darunter bleiben gekennzeichnet.
+
+Ergebnis:
+
+```text
+Configured
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

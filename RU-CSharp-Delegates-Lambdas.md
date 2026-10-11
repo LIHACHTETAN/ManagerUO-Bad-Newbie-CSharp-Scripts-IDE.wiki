@@ -6,6 +6,30 @@
 
 Делегат хранит вызываемую функцию определённой сигнатуры. `Action` не возвращает результат, `Func` возвращает его, `Predicate<T>` возвращает `bool`. Лямбда записывается как `arguments => expression` или блок. Захваченная переменная принадлежит замыканию, поэтому изменение её значения влияет на последующие вызовы.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Func<int, int> twice = value => value * 2;
+System.Console.WriteLine(twice(4));
+```
+
+Результат:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 Func<int, int, int> add = (left, right) => left + right;
 Action<string> report = text => UO.Print(text);
@@ -23,3 +47,4 @@ UO.Print($"Count={count}");
 Метод можно передать как method group, когда его сигнатура соответствует делегату. `static`-лямбда не захватывает локальный контекст. Для возвращающей задачу лямбды используйте `Func<Task>` или `Func<T,Task>` и ожидайте задачу; `async void` оставляют обработчикам событий, требующим `void`.
 
 Официальная документация: [Делегаты, лямбды и замыкания — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions).
+

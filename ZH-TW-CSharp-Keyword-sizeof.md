@@ -6,6 +6,31 @@
 
 返回非托管类型的大小（以字节为单位）。某些原語不需要不安全的上下文。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(sizeof(int));
+```
+
+結果:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

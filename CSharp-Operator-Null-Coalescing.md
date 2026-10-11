@@ -6,6 +6,33 @@
 
 ?? обирає запасне значення лише при null; ??= записує його, лише якщо ліва частина ще null.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = null;
+name ??= "Player";
+System.Console.WriteLine(name);
+```
+
+Результат:
+
+```text
+Player
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

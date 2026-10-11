@@ -6,6 +6,34 @@
 
 ^1 bezeichnet das letzte Element. Der Bereich schließt den rechten Rand aus; .. unbounded bedeutet das gesamte unterstützte Objekt.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] values = [10, 20, 30];
+System.Console.WriteLine(values[^1]);
+System.Console.WriteLine(string.Join(",", values[..2]));
+```
+
+Ergebnis:
+
+```text
+30
+10,20
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

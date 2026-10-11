@@ -6,6 +6,32 @@
 
 La méthode ne renvoie pas de valeur. Un appel est utilisé comme une déclaration ; return termine la méthode sans résultat.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Report() { System.Console.WriteLine("Ready"); }
+Report();
+```
+
+Résultat:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

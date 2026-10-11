@@ -6,6 +6,34 @@
 
 Déclare un contrat de type. Prend en charge les membres d'instance, les implémentations par défaut et les membres abstraits statiques.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+ILabel item = new Item();
+System.Console.WriteLine(item.Label);
+interface ILabel { string Label { get; } }
+class Item : ILabel { public string Label => "Ore"; }
+```
+
+Résultat:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

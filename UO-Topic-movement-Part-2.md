@@ -12,6 +12,288 @@
 
 ---
 
+<a name="uo-setrunmounttimer"></a>
+## UO.SetRunMountTimer
+
+[Українська](UO-Topic-movement-Part-2#uo-setrunmounttimer) · [Русский](RU-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [English](EN-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [Deutsch](DE-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [Français](FR-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [Italiano](IT-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [Español](ES-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [日本語](JA-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [한국어](KO-UO-Topic-movement-Part-2#uo-setrunmounttimer)
+
+<a name="uo-setrunmounttimer-c-сигнатури"></a>
+### C#-сигнатури
+
+```csharp
+void UO.SetRunMountTimer(object? arg0);
+```
+
+Задає інтервал кроку бігу верхи. Використовуйте для сповільнення або повернення до стандартної швидкості. Прискорити рух понад стандартний темп цієї команди не можна.
+
+<a name="uo-setrunmounttimer-параметри"></a>
+### Параметри
+
+- `Value` — Обов'язкове ціле число мілісекунд. Діапазон 100..2000; менші значення, включаючи 0 і негативні, піднімаються до 100, великі зменшуються до 2000.
+
+<a name="uo-setrunmounttimer-повернене-значення"></a>
+### Повернене значення
+
+void - значення немає. Викликайте окремим рядком. Щоб прочитати застосований інтервал, використовуйте UO.GetRunMountTimer(). Не підтвердження кроку сервером.
+
+<a name="uo-setrunmounttimer-поведінка"></a>
+### Поведінка
+
+- Налаштування відноситься до режиму бігу верхи. Стандартне та мінімально дозволене значення - 100 мс; верхня межа - 2000 мс. Інші три режими мають окремі налаштування.
+- Це локальний інтервал руху персонажа, а не ping, FPS, тайм-аут пошуку шляху або виміряна тривалість серверного кроку. Збільшення числа уповільнює рух; Зменшення нижче стандартного інтервалу не прискорює надсилання пакетів.
+- Команда сама не починає рух, не сідає на їздову тварину і не змінює режим ходьби/бігу. Режим вибирається під час руху; заданий сервером режим швидкості та політ також враховуються клієнтом.
+- Налаштування є загальним для руху цього клієнта: його можуть використовувати ручне керування, маршрут карти та інші скрипти. Тимчасово змінюючи її, збережіть колишнє значення та відновіть після операції; не змінюйте один режим одночасно з кількох процедур.
+- Поворот та відхилений крок відрізняються від звичайного переміщення. Серверне підтвердження, затримки зв'язку та перешкоди можуть збільшити фактичний час. Клієнт не відправляє серію прискорених кроків, щоб наздогнати пропущені кадри.
+- У звичайному клієнтському host ці дані стану беруться з GetPersistentState менеджера та загальні для скриптів/чату/макросів одного світу/профілю, а не належать одному скрипту. Інший процес або явно окремий InjectionRuntimeState має інший стан. Завантаження/очищення профілю може його замінити; збережені serial все одно перевіряються по завантаженому світу.
+
+<a name="uo-setrunmounttimer-самостійні-c-скрипти"></a>
+### Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-setrunmounttimer-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
+
+```csharp
+UO.Print("Calling UO.SetRunMountTimer");
+UO.SetRunMountTimer(100);
+```
+
+<a name="uo-setrunmounttimer-1-відновити-стандартний-темп--прямий-скрипт"></a>
+#### 1. Відновити стандартний темп – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Value = 100 - мілісекунди. Виклик налаштовує рух, але не починає маршрут.
+
+```csharp
+UO.SetRunMountTimer(100);
+```
+
+<a name="uo-setrunmounttimer-2-тимчасово-уповільнити-один-запит-руху--функція-сценарію"></a>
+#### 2. Тимчасово уповільнити один запит руху – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Value=200 додає 100 мс до стандартного інтервалу. Зміна діє тільки на бігу верхи. Наприклад, виберіть вільний напрямок.
+- UO.Step отримує Direction=2 та Running=true. Код 7 може означати лише поворот; інші коди не є true/false. `finally` відновлює попереднє налаштування при звичайному завершенні або обробці помилки.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var previous = UO.GetRunMountTimer();
+    try
+    {
+        UO.SetRunMountTimer(200);
+        var stepResult = UO.Step(2, true);
+        if (Truth(stepResult != 7))
+        {
+            UO.Print("Step was not confirmed: " + Convert.ToString(stepResult));
+        }
+    }
+    finally
+    {
+        UO.SetRunMountTimer(previous);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-setrunmounttimer-3-перевірити-захист-від-малого-значення---клас-сценарію"></a>
+#### 3. Перевірити захист від малого значення - клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Після Value=1 applied дорівнює 100. Приклад не рухає персонажа та відновлює вихідний інтервал.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var previous = UO.GetRunMountTimer();
+        try
+        {
+            UO.SetRunMountTimer(1);
+            var applied = UO.GetRunMountTimer();
+            UO.Print("Applied delay, ms: " + Convert.ToString(applied));
+        }
+        finally
+        {
+            UO.SetRunMountTimer(previous);
+        }
+
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-setrununmounttimer"></a>
+## UO.SetRunUnmountTimer
+
+[Українська](UO-Topic-movement-Part-2#uo-setrununmounttimer) · [Русский](RU-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [English](EN-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [Deutsch](DE-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [Français](FR-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [Italiano](IT-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [Español](ES-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [日本語](JA-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [한국어](KO-UO-Topic-movement-Part-2#uo-setrununmounttimer)
+
+<a name="uo-setrununmounttimer-c-сигнатури"></a>
+### C#-сигнатури
+
+```csharp
+void UO.SetRunUnmountTimer(object? arg0);
+```
+
+Задає інтервал кроку бігу пішки. Використовуйте для сповільнення або повернення до стандартної швидкості. Прискорити рух понад стандартний темп цієї команди не можна.
+
+<a name="uo-setrununmounttimer-параметри"></a>
+### Параметри
+
+- `Value` — Обов'язкове ціле число мілісекунд. Діапазон 200..2000; менші значення, включаючи 0 і негативні, піднімаються до 200, великі зменшуються до 2000.
+
+<a name="uo-setrununmounttimer-повернене-значення"></a>
+### Повернене значення
+
+void - значення немає. Викликайте окремим рядком. Щоб прочитати застосований інтервал, використовуйте UO.GetRunUnmountTimer(). Не підтвердження кроку сервером.
+
+<a name="uo-setrununmounttimer-поведінка"></a>
+### Поведінка
+
+- Налаштування відноситься до режиму бігу пішки. Стандартне та мінімально дозволене значення - 200 мс; верхня межа - 2000 мс. Інші три режими мають окремі налаштування.
+- Це локальний інтервал руху персонажа, а не ping, FPS, тайм-аут пошуку шляху або виміряна тривалість серверного кроку. Збільшення числа уповільнює рух; Зменшення нижче стандартного інтервалу не прискорює надсилання пакетів.
+- Команда сама не починає рух, не сідає на їздову тварину і не змінює режим ходьби/бігу. Режим вибирається під час руху; заданий сервером режим швидкості та політ також враховуються клієнтом.
+- Налаштування є загальним для руху цього клієнта: його можуть використовувати ручне керування, маршрут карти та інші скрипти. Тимчасово змінюючи її, збережіть колишнє значення та відновіть після операції; не змінюйте один режим одночасно з кількох процедур.
+- Поворот та відхилений крок відрізняються від звичайного переміщення. Серверне підтвердження, затримки зв'язку та перешкоди можуть збільшити фактичний час. Клієнт не відправляє серію прискорених кроків, щоб наздогнати пропущені кадри.
+- У звичайному клієнтському host ці дані стану беруться з GetPersistentState менеджера та загальні для скриптів/чату/макросів одного світу/профілю, а не належать одному скрипту. Інший процес або явно окремий InjectionRuntimeState має інший стан. Завантаження/очищення профілю може його замінити; збережені serial все одно перевіряються по завантаженому світу.
+
+<a name="uo-setrununmounttimer-самостійні-c-скрипти"></a>
+### Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-setrununmounttimer-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
+
+```csharp
+UO.Print("Calling UO.SetRunUnmountTimer");
+UO.SetRunUnmountTimer(200);
+```
+
+<a name="uo-setrununmounttimer-1-відновити-стандартний-темп--прямий-скрипт"></a>
+#### 1. Відновити стандартний темп – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Value = 200 - мілісекунди. Виклик налаштовує рух, але не починає маршрут.
+
+```csharp
+UO.SetRunUnmountTimer(200);
+```
+
+<a name="uo-setrununmounttimer-2-тимчасово-уповільнити-один-запит-руху--функція-сценарію"></a>
+#### 2. Тимчасово уповільнити один запит руху – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Value=300 додає 100 мс до стандартного інтервалу. Зміна діє тільки на бігу пішки. Наприклад, виберіть вільний напрямок.
+- UO.Step отримує Direction=2 та Running=true. Код 7 може означати лише поворот; інші коди не є true/false. `finally` відновлює попереднє налаштування при звичайному завершенні або обробці помилки.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var previous = UO.GetRunUnMountTimer();
+    try
+    {
+        UO.SetRunUnmountTimer(300);
+        var stepResult = UO.Step(2, true);
+        if (Truth(stepResult != 7))
+        {
+            UO.Print("Step was not confirmed: " + Convert.ToString(stepResult));
+        }
+    }
+    finally
+    {
+        UO.SetRunUnmountTimer(previous);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-setrununmounttimer-3-перевірити-захист-від-малого-значення---клас-сценарію"></a>
+#### 3. Перевірити захист від малого значення - клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Після Value=1 applied дорівнює 200. Приклад не рухає персонажа та відновлює вихідний інтервал.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var previous = UO.GetRunUnMountTimer();
+        try
+        {
+            UO.SetRunUnmountTimer(1);
+            var applied = UO.GetRunUnMountTimer();
+            UO.Print("Applied delay, ms: " + Convert.ToString(applied));
+        }
+        finally
+        {
+            UO.SetRunUnmountTimer(previous);
+        }
+
+        return null;
+    }
+}
+```
+
+---
+
 <a name="uo-setwalkmounttimer"></a>
 ## UO.SetWalkMountTimer
 
@@ -50,6 +332,18 @@ void - значення немає. Викликайте окремим рядк
 ### Самостійні C#-скрипти
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-setwalkmounttimer-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
+
+```csharp
+UO.Print("Calling UO.SetWalkMountTimer");
+UO.SetWalkMountTimer(200);
+```
 
 <a name="uo-setwalkmounttimer-1-відновити-стандартний-темп--прямий-скрипт"></a>
 #### 1. Відновити стандартний темп – прямий скрипт
@@ -180,6 +474,18 @@ void - значення немає. Викликайте окремим рядк
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
 
+<a name="uo-setwalkunmounttimer-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
+
+```csharp
+UO.Print("Calling UO.SetWalkUnmountTimer");
+UO.SetWalkUnmountTimer(400);
+```
+
 <a name="uo-setwalkunmounttimer-1-відновити-стандартний-темп--прямий-скрипт"></a>
 #### 1. Відновити стандартний темп – прямий скрипт
 
@@ -307,6 +613,18 @@ int: 7 - підтверджений крок або виконаний тіль�
 ### Самостійні C#-скрипти
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-step-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
+
+```csharp
+object? result = UO.Step(2, false);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-step-1-крок-на-схід--прямий-скрипт"></a>
 #### 1. Крок на схід – прямий скрипт
@@ -455,6 +773,18 @@ int без waitForAck: 0..255 — sequence надісланого запиту, 
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
 
+<a name="uo-stepq-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
+
+```csharp
+var result = UO.StepQ(2, false);
+UO.Print("StepQ: " + Convert.ToString(result));
+```
+
 <a name="uo-stepq-1-отримати-sequence-без-очікування---прямий-скрипт"></a>
 #### 1. Отримати sequence без очікування - прямий скрипт
 
@@ -594,6 +924,18 @@ int — поточне збережене значення. Без аргуме�
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
 
+<a name="uo-movebetweentwocorners-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
+
+```csharp
+object? result = UO.moveBetweenTwoCorners();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-movebetweentwocorners-1-прочитати-налаштування--прямий-скрипт"></a>
 #### 1. Прочитати налаштування — прямий скрипт
 
@@ -703,6 +1045,18 @@ int — поточне збережене значення. Без аргуме�
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
 
+<a name="uo-movecheckstamina-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
+
+```csharp
+object? result = UO.moveCheckStamina();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-movecheckstamina-1-прочитати-налаштування--прямий-скрипт"></a>
 #### 1. Прочитати налаштування — прямий скрипт
 
@@ -811,6 +1165,18 @@ int — поточне збережене значення. Без аргуме�
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
 
+<a name="uo-moveexitondisconnect-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
+
+```csharp
+object? result = UO.moveExitOnDisconnect();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-moveexitondisconnect-1-прочитати-налаштування--прямий-скрипт"></a>
 #### 1. Прочитати налаштування — прямий скрипт
 
@@ -918,6 +1284,18 @@ int — поточне збережене значення. Без аргуме�
 ### Самостійні C#-скрипти
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-moveheuristicmult-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
+
+```csharp
+object? result = UO.moveHeuristicMult();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-moveheuristicmult-1-прочитати-налаштування--прямий-скрипт"></a>
 #### 1. Прочитати налаштування — прямий скрипт
@@ -1029,6 +1407,18 @@ int — поточне збережене значення. Без аргуме�
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
 
+<a name="uo-moveopendoor-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
+
+```csharp
+object? result = UO.moveOpenDoor();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-moveopendoor-1-прочитати-налаштування--прямий-скрипт"></a>
 #### 1. Прочитати налаштування — прямий скрипт
 
@@ -1136,6 +1526,18 @@ int — поточне збережене значення. Без аргуме�
 ### Самостійні C#-скрипти
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-movethroughcorner-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
+
+```csharp
+object? result = UO.moveThroughCorner();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-movethroughcorner-1-прочитати-налаштування--прямий-скрипт"></a>
 #### 1. Прочитати налаштування — прямий скрипт
@@ -1246,6 +1648,18 @@ int — поточне збережене значення. Без аргуме�
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
 
+<a name="uo-movethroughnpc-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
+
+```csharp
+object? result = UO.moveThroughNPC();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-movethroughnpc-1-прочитати-налаштування--прямий-скрипт"></a>
 #### 1. Прочитати налаштування — прямий скрипт
 
@@ -1353,6 +1767,18 @@ int — поточне збережене значення. Без аргуме�
 ### Самостійні C#-скрипти
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-moveturncost-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
+
+```csharp
+object? result = UO.moveTurnCost();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-moveturncost-1-прочитати-налаштування--прямий-скрипт"></a>
 #### 1. Прочитати налаштування — прямий скрипт

@@ -6,6 +6,31 @@
 
 Implicit string[] parameter of the top-level program. In a regular Main, such a parameter name is a convention, not a required word.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(args.Length == 0 ? "No arguments" : args[0]);
+```
+
+Result:
+
+```text
+No arguments
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

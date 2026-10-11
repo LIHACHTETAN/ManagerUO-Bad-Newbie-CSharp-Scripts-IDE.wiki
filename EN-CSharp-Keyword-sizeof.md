@@ -6,6 +6,31 @@
 
 Returns the size of the unmanaged type in bytes. No unsafe context is required for certain primitives.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(sizeof(int));
+```
+
+Result:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

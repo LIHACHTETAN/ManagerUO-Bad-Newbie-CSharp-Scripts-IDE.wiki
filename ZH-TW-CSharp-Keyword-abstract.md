@@ -6,6 +6,34 @@
 
 指示未直接實例化的類，或非抽象後代所需的未實現成員。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Shape shape = new Square();
+System.Console.WriteLine(shape.Area);
+abstract class Shape { public abstract int Area { get; } }
+class Square : Shape { public override int Area => 4; }
+```
+
+結果:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

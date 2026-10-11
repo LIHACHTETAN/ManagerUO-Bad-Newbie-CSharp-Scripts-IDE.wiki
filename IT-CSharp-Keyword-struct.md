@@ -6,6 +6,35 @@
 
 Dichiara il valore type: l'assegnazione copia il valore. Piccole strutture immutabili sono convenienti per coordinate e risultati.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Point original = new() { X = 2 };
+Point copy = original;
+copy.X = 9;
+System.Console.WriteLine($"{original.X}:{copy.X}");
+struct Point { public int X; }
+```
+
+Risultato:
+
+```text
+2:9
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

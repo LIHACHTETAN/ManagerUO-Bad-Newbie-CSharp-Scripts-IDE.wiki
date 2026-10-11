@@ -33,3 +33,7 @@ Monaco 편집기는 Eclipse Theia 셸에서 실행됩니다. Roslyn은 컴파일
 편집기 파일과 자동 실행 세트는 별도로 관리됩니다. 다음에 관리자 프로필을 시작할 때 실행하려면 이 프로필의 스크립트 세트에 지원되는 스크립트를 저장하세요.
 
 [프로그램 구조](KO-CSharp-Structure) · [설명서 C#](KO-CSharp-Language-Manual) · [완전 참고 C#](KO-CSharp-Complete-Reference) · [게임 명령어](KO-UO-API-by-Topic)
+
+<!-- CSharp-ENTRY-START -->
+일반 `.cs` 또는 `.csproj` 코드에서는 어셈블리에 ICSharpScript가 있어도 Main이나 최상위 문이 우선합니다. 실행 가능한 진입점이 없으면 public이고 추상 형식이 아니며 public 매개 변수 없는 생성자가 있는 `ICSharpScript` 클래스를 하나 제공해야 합니다. 일반 코드는 전달받은 컨텍스트나 CSharpScriptContext.Current를 통해 게임 API를 사용하며 선언되지 않은 전역 `UO` 변수를 자동으로 받지 않습니다.
+<!-- CSharp-ENTRY-END -->

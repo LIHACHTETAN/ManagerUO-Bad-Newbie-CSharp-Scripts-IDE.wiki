@@ -6,6 +6,36 @@
 
 Seleziona un ramo per valore o immagine; switch espressione restituisce il risultato.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int state = 1;
+switch (state)
+{
+    case 1: System.Console.WriteLine("Ready"); break;
+    default: System.Console.WriteLine("Unknown"); break;
+}
+```
+
+Risultato:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

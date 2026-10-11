@@ -6,6 +6,33 @@
 
 型パラメーターの要件を指定します: 基本クラス、インターフェイス、クラス/構造体、new()、notnull、アンマネージ、およびその他の許可される組み合わせ。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Create<T>() where T : new() => new T();
+System.Console.WriteLine(Create<Item>().Name);
+class Item { public string Name => "Ore"; }
+```
+
+結果:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

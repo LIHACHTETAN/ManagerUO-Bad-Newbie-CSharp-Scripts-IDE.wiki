@@ -6,6 +6,34 @@
 
 합계, 차이, 곱, 몫, 나머지를 계산합니다. 정수 나누기는 소수 부분을 버립니다. 단항 +/−는 부호를 설정합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(7 / 2);
+double quotient = 7.0 / 2;
+System.Console.WriteLine(quotient.ToString(System.Globalization.CultureInfo.InvariantCulture));
+```
+
+결과:
+
+```text
+3
+3.5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

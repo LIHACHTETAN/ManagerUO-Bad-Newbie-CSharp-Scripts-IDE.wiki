@@ -6,6 +6,34 @@
 
 Un bucle con una acción inicial, una condición y una acción después de cada iteración.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+for (int i = 0; i < 3; i++)
+    System.Console.WriteLine(i);
+```
+
+Resultado:
+
+```text
+0
+1
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

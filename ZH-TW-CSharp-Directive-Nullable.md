@@ -6,6 +6,33 @@
 
 管理可為空的註釋和可為空的警告。不在運轉時插入自動 null 檢查。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#nullable enable
+string? name = null;
+System.Console.WriteLine(name ?? "Unknown");
+```
+
+結果:
+
+```text
+Unknown
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

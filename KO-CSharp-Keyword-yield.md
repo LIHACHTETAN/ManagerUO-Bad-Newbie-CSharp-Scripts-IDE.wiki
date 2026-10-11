@@ -6,6 +6,37 @@
 
 반복자 메서드를 생성합니다. 항복 반환은 다음 요소를 발행합니다. Yield Break는 시퀀스를 종료합니다. 반복하는 동안 코드가 실행됩니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Collections.Generic.IEnumerable<int> Numbers()
+{
+    yield return 1;
+    yield return 2;
+}
+foreach (int value in Numbers()) System.Console.WriteLine(value);
+```
+
+결과:
+
+```text
+1
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

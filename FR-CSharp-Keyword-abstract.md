@@ -6,6 +6,34 @@
 
 Indique une classe qui n’est pas instanciée directement ou un membre non implémenté requis pour un descendant non abstrait.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Shape shape = new Square();
+System.Console.WriteLine(shape.Area);
+abstract class Shape { public abstract int Area { get; } }
+class Square : Shape { public override int Area => 4; }
+```
+
+Résultat:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

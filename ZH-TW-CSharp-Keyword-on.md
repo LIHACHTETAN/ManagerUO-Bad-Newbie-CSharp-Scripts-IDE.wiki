@@ -6,6 +6,34 @@
 
 指定左鍵LINQ連接在等於之前。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values join other in new[] { 2 } on n equals other select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+結果:
+
+```text
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

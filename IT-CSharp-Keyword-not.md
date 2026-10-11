@@ -6,6 +6,32 @@
 
 Nega la corrispondenza delle immagini. Ha una priorità più alta di and e or.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = null;
+System.Console.WriteLine(name is not null);
+```
+
+Risultato:
+
+```text
+False
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

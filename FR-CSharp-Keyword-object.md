@@ -6,6 +6,32 @@
 
 Type d'objet de base .NET. La valeur type lorsqu'elle est affectée à object est compressée.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+object value = 7;
+if (value is int number) System.Console.WriteLine(number + 1);
+```
+
+Résultat:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

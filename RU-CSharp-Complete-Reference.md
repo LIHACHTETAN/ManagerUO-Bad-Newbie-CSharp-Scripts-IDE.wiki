@@ -6,6 +6,33 @@
 
 [Практическое руководство](RU-CSharp-Language-Manual) · [Структура программы](RU-CSharp-Structure) · [Группы UO](RU-UO-API-by-Topic)
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 2;
+count += 3;
+System.Console.WriteLine(count);
+```
+
+Результат:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Ключевые слова и контексты
 
 | Конструкция | Объяснения и примеры | Статус |

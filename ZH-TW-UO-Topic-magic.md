@@ -98,6 +98,18 @@ void UO.AddGate(object? arg0);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-addgate-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.AddGate");
+UO.AddGate("0x40012345");
+```
+
 <a name="uo-addgate-1將-id-儲存為遺留數據無需打開大門---直接腳本"></a>
 #### 1。將 ID 儲存為遺留數據，無需打開大門。 - 直接腳本
 
@@ -198,6 +210,18 @@ void UO.AddRecall(object? arg0);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-addrecall-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.AddRecall");
+UO.AddRecall("0x40012345");
+```
 
 <a name="uo-addrecall-1將值儲存為相容性數據不執行-recall---直接腳本"></a>
 #### 1。將值儲存為相容性數據，不執行 Recall。 - 直接腳本
@@ -301,6 +325,18 @@ int: 1/true——客戶端接受了請求；0/false - 名稱無法識別或請�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-cast-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Cast("Cure");
+UO.Print("Cast: " + Convert.ToString(result));
+```
 
 <a name="uo-cast-1治癒用滑鼠選擇目標-直接腳本"></a>
 #### 1。治癒：用滑鼠選擇目標-直接腳本
@@ -473,6 +509,18 @@ int 1 — 客戶端呼叫目前的主要/次要能力； 0 - 無角色，未知I
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-castability-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.CastAbility(UO.GetAbilityID("Armor Ignore"));
+UO.Print("CastAbility: " + Convert.ToString(result));
+```
+
 <a name="uo-castability-1解決能力名稱---直接腳本"></a>
 #### 1。解決能力名稱 - 直接腳本
 
@@ -585,6 +633,18 @@ int/boolean result 1 — 用戶端接受了 Cast 請求； 0 — 請求被拒絕
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-casttoobject-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.CastToObject("Heal", "self");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-casttoobject-1善待自己---直接腳本"></a>
 #### 1。善待自己 - 直接腳本
 
@@ -695,6 +755,18 @@ int: 1 - 伺服器報告此ID的活動狀態； 0 - 現在沒有這樣的活動�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-isactivespellability-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.IsActiveSpellAbility(402);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-isactivespellability-1使用-id-檢查狀態---直接腳本"></a>
 #### 1。使用 ID 檢查狀態 - 直接腳本
@@ -840,6 +912,18 @@ int — 標記 UO.Timer 從運行時開始算起十分之一秒。 0 — 標記�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-ticksspell-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.TicksSpell();
+UO.Print("TicksSpell: " + Convert.ToString(result));
+```
 
 <a name="uo-ticksspell-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本

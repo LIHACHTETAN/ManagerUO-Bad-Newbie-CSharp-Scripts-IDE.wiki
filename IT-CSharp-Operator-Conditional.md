@@ -6,6 +6,33 @@
 
 Calcola solo uno dei due rami sotto la condizione bool e restituisce il risultato. Supporta anche il rif condizionale.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int health = 30;
+string label = health < 50 ? "Low" : "Ready";
+System.Console.WriteLine(label);
+```
+
+Risultato:
+
+```text
+Low
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

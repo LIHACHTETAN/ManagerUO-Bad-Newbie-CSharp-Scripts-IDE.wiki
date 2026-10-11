@@ -6,6 +6,36 @@
 
 Gibt das unterstützte Vorgangsverhalten für den benutzerdefinierten Typ an. Die Anzahl der Parameter und die Statik-/Instanzform hängen vom Operator ab.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var sum = new Count(2) + new Count(3);
+System.Console.WriteLine(sum.Value);
+readonly record struct Count(int Value)
+{
+    public static Count operator +(Count a, Count b) => new(a.Value + b.Value);
+}
+```
+
+Ergebnis:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

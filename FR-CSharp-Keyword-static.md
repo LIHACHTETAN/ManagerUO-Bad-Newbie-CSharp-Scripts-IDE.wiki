@@ -6,6 +6,32 @@
 
 Lie un membre à un type au lieu d'une instance. la classe statique ne contient que des membres statiques ; lambda statique ne capture pas les variables locales.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(Tools.Double(4));
+static class Tools { public static int Double(int x) => x * 2; }
+```
+
+Résultat:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

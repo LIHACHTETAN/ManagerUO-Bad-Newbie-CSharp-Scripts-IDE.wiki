@@ -6,6 +6,32 @@
 
 클래스 상속이나 재정의 멤버 추가 재정의를 금지합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new FinalItem().Name);
+sealed class FinalItem { public string Name => "Final"; }
+```
+
+결과:
+
+```text
+Final
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

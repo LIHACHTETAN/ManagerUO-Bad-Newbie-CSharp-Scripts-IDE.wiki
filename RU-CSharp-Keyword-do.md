@@ -6,6 +6,32 @@
 
 Выполнение тела цикла перед проверкой условия, следовательно, по меньшей мере один раз.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 5;
+do { System.Console.WriteLine(count); } while (count < 0);
+```
+
+Результат:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

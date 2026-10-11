@@ -6,6 +6,34 @@
 
 Un type natif peut surcharger les opérateurs autorisés, déclarer des conversions et spécifier des comparaisons. Une telle opération doit avoir un sens clair. `partial` combine les déclarations de type en une seule compilation ; une partie n'est pas automatiquement exécutée en tant que projet autonome.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var sum = new Count(2) + new Count(3);
+System.Console.WriteLine(sum.Value);
+readonly record struct Count(int Value)
+{
+    public static Count operator +(Count a, Count b) => new(a.Value + b.Value);
+}
+```
+
+Résultat:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 readonly record struct Amount(int Value)
 {
@@ -30,3 +58,4 @@ UO.Print(counter.Value.ToString());
 ```
 
 Documentation officielle : [Surcharge d'opérateur et types partiels - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/operator-overloading).
+

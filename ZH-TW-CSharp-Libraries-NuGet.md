@@ -6,6 +6,29 @@
 
 函式庫`.dll`包含編譯類型。常規的`.csproj`可以引用另一個項目、本地庫或NuGet包。 `using` 連線名稱但不加入缺少的組件；此依賴項必須在啟動時可供編譯器使用。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(System.Math.Abs(-3));
+```
+
+結果:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```xml
 <ItemGroup>
   <ProjectReference Include="../Shared/Shared.csproj" />
@@ -20,3 +43,4 @@
 對於`.csx`腳本，有用於程序集引用的`#r`指令和用於來源腳本的`#load`（如果由主機配置）。遊戲API的連接方法和使用者項目輸入點在IDE模板中分別描述。不要在庫內創建第二個獨立的遊戲會話物件。
 
 官方文件：[函式庫、專案和NuGet - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/)。
+

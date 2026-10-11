@@ -6,6 +6,32 @@
 
 Обмежує видимість типу поточним вихідним файлом. Це модифікатор верхньорівневого типу, а не члена класу.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(Helper.Double(3));
+file static class Helper { public static int Double(int x) => x * 2; }
+```
+
+Результат:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

@@ -6,6 +6,33 @@
 
 Оголошує тип callable-посилання або анонімний метод; delegate* описує function pointer в unsafe-коді.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Twice twice = value => value * 2;
+System.Console.WriteLine(twice(4));
+delegate int Twice(int value);
+```
+
+Результат:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

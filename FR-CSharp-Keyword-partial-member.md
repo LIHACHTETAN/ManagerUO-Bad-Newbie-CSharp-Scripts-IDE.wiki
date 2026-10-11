@@ -6,6 +6,33 @@
 
 Un membre partiel a une déclaration et une implémentation distinctes à l'intérieur du type partiel. La mise en œuvre est obligatoire pour la méthode et la propriété publiques données ; sa signature doit correspondre à l'annonce. Les propriétés partielles sont prises en charge à partir de C# 13. Le projet compile toutes les parties ensemble.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item().Read());
+partial class Item { public partial int Read(); }
+partial class Item { public partial int Read() => 7; }
+```
+
+Résultat:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

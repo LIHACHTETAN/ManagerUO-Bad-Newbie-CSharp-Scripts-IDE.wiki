@@ -106,6 +106,18 @@ void：沒有價值。啟動 AllPrice 報告啟動。發送的價格行表示回
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-allprice-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.AllPrice");
+UO.AllPrice();
+```
+
 <a name="uo-allprice-1任何類型的後續項目均價---直接腳本"></a>
 #### 1。任何類型的後續項目均價 - 直接腳本
 
@@ -233,6 +245,18 @@ void - 無值。在單獨的一行上調用，不帶 var result = 且不帶 if�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-autobuy-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.AutoBuy");
+UO.AutoBuy(0x0F7A, -1, 1);
+```
+
 <a name="uo-autobuy-1準備購買一單位試劑-直接腳本"></a>
 #### 1。準備購買一單位試劑-直接腳本
 
@@ -348,6 +372,18 @@ void - 無值。在單獨的一行上調用，不帶 var result = 且不帶 if�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-autobuyex-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.AutoBuyEx");
+UO.AutoBuyEx(0x0F7A, -1, 1, 5, "");
+```
+
 <a name="uo-autobuyex-1準備購買一單位試劑-直接腳本"></a>
 #### 1。準備購買一單位試劑-直接腳本
 
@@ -460,6 +496,18 @@ void - 無值。在單獨的一行上調用，不帶 var result = 且不帶 if�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-autosell-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.AutoSell");
+UO.AutoSell(0x0F51, -1, 1);
+```
 
 <a name="uo-autosell-1允許出售一把匕首---直接腳本"></a>
 #### 1。允許出售一把匕首 - 直接腳本
@@ -580,6 +628,18 @@ void - 無值。在單獨的一行上調用，不帶 var result = 且不帶 if�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-buy-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.Buy");
+UO.Buy(0x0F7A);
+```
+
 <a name="uo-buy-1準備購買一單位試劑-直接腳本"></a>
 #### 1。準備購買一單位試劑-直接腳本
 
@@ -687,6 +747,18 @@ void - 無回傳值。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-clearshoplist-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.ClearShopList");
+UO.ClearShopList();
+```
+
 <a name="uo-clearshoplist-1清除狀態-直接腳本"></a>
 #### 1。清除狀態-直接腳本
 
@@ -791,6 +863,18 @@ int — 目前延遲（以毫秒為單位）。 setter寫入的值僅限於0…6
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getautobuydelay-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetAutoBuyDelay();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getautobuydelay-1顯示目前延遲-直接腳本"></a>
 #### 1。顯示目前延遲-直接腳本
@@ -907,6 +991,18 @@ int — 目前延遲（以毫秒為單位）。 setter寫入的值僅限於0…6
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getautoselldelay-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetAutoSellDelay();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getautoselldelay-1顯示目前延遲-直接腳本"></a>
 #### 1。顯示目前延遲-直接腳本
 
@@ -1020,6 +1116,18 @@ int — uint Item.Price 到 int 未經檢查的轉換。缺少的物品給出0�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getprice-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetPrice(UO.LastTarget());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getprice-1所選商品的價格---直接腳本"></a>
 #### 1。所選商品的價格 - 直接腳本
 
@@ -1132,6 +1240,18 @@ string 數組 — 字串數組，來自 0 的索引。每行：serial|graphic|hu
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getshoplist-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetShopList();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getshoplist-1解析第一個位置---直接腳本"></a>
 #### 1。解析第一個位置 - 直接腳本
@@ -1321,6 +1441,18 @@ void：沒有價值。啟動 MassPriceMove 啟用手動樣品等待。轉帳和�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-masspricemove-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.MassPriceMove");
+UO.MassPriceMove();
+```
+
 <a name="uo-masspricemove-1移動50與價格堆疊用滑鼠確定類型-直接腳本"></a>
 #### 1。移動50與價格堆疊，用滑鼠確定類型-直接腳本
 
@@ -1454,6 +1586,18 @@ void - 無值。在單獨的一行上調用，不帶 var result = 且不帶 if�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-sell-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.Sell");
+UO.Sell(0x0F51);
+```
+
 <a name="uo-sell-1允許出售一把匕首---直接腳本"></a>
 #### 1。允許出售一把匕首 - 直接腳本
 
@@ -1563,6 +1707,18 @@ void - 沒有回傳值：既沒有true/false，也沒有金額，也沒有購買
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-sendshopreply-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SendShopReply");
+UO.SendShopReply("");
+```
 
 <a name="uo-sendshopreply-1最多选择第一个位置的三个单元---直接脚本"></a>
 #### 1。最多选择第一个位置的三个单元 - 直接脚本
@@ -1738,6 +1894,18 @@ void - 無回傳值。作為單獨的一行調用，然後使用GetAutoBuyDelay(
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-setautobuydelay-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SetAutoBuyDelay");
+UO.SetAutoBuyDelay(350);
+```
+
 <a name="uo-setautobuydelay-1設定間隔350-ms---直接腳本"></a>
 #### 1。設定間隔350 ms - 直接腳本
 
@@ -1853,6 +2021,18 @@ void - 無回傳值。作為單獨的一行調用，然後使用GetAutoSellDelay
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-setautoselldelay-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SetAutoSellDelay");
+UO.SetAutoSellDelay(350);
+```
+
 <a name="uo-setautoselldelay-1設定間隔350-ms---直接腳本"></a>
 #### 1。設定間隔350 ms - 直接腳本
 
@@ -1966,6 +2146,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-shop-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.Shop");
+UO.Shop();
+```
+
 <a name="uo-shop-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -2069,6 +2261,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-vendormenu-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.VendorMenu");
+UO.VendorMenu("lasttarget");
+```
 
 <a name="uo-vendormenu-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本

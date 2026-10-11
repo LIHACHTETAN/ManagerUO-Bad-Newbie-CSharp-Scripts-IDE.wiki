@@ -6,6 +6,33 @@
 
 Iterates the sequence elements; await foreach reads an asynchronous sequence.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string[] names = ["ore", "wood"];
+foreach (string name in names) System.Console.WriteLine(name);
+```
+
+Result:
+
+```text
+ore
+wood
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

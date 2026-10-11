@@ -6,6 +6,32 @@
 
 Interpolation calculates insets in a string; verbatim preserves backslashes; raw-literal facilitates nested quotes and multi-line text.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+System.Console.WriteLine($"Count={count}");
+```
+
+Result:
+
+```text
+Count=3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

@@ -6,6 +6,34 @@
 
 変数への参照を渡すか返します。 ref ローカル、ref フィールド、および ref 構造体を宣言します。有効期間ルールでは、ローカル変数への参照を返すことはできません。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Add(ref int value) { value += 2; }
+int count = 3;
+Add(ref count);
+System.Console.WriteLine(count);
+```
+
+結果:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

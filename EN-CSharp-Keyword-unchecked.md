@@ -6,6 +6,32 @@
 
 Disables checking for matching integer overflows; the result is truncated to the type range.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = int.MaxValue;
+System.Console.WriteLine(unchecked(value + 1));
+```
+
+Result:
+
+```text
+-2147483648
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

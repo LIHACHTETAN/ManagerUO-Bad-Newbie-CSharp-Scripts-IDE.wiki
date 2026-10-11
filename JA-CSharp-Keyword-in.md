@@ -6,6 +6,33 @@
 
 パラメータでは読み取り専用リンクを渡します。一般的な宣言に反変性を設定します。 foreach で、LINQ はシーケンスから要素を分離します。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Double(in int value) => value * 2;
+int count = 3;
+System.Console.WriteLine(Double(in count));
+```
+
+結果:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

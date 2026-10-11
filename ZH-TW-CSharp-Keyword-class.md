@@ -6,6 +6,33 @@
 
 聲明帶有資料、建構子和行為的參考型別。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var player = new Player();
+System.Console.WriteLine(player.Name);
+class Player { public string Name = "Archer"; }
+```
+
+結果:
+
+```text
+Archer
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

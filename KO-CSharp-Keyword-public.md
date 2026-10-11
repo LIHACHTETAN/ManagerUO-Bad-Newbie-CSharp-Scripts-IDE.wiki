@@ -6,6 +6,32 @@
 
 외부 형식에도 액세스할 수 있는 경우 해당 형식이나 멤버를 외부에서 액세스할 수 있도록 만듭니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Player().Name);
+public class Player { public string Name => "Archer"; }
+```
+
+결과:
+
+```text
+Archer
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

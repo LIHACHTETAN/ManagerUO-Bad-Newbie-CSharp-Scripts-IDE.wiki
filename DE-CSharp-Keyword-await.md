@@ -6,6 +6,32 @@
 
 Wartet asynchron auf eine erwartbare Operation und empfängt deren Ergebnis; Beim Warten treten Betriebsfehler auf.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+await System.Threading.Tasks.Task.Delay(1);
+System.Console.WriteLine("Done");
+```
+
+Ergebnis:
+
+```text
+Done
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

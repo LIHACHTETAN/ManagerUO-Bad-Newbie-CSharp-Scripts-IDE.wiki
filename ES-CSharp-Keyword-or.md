@@ -6,6 +6,32 @@
 
 Combina imágenes alternativas. Este es un combinador de patrones, no un operador lógico ||.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = 2;
+System.Console.WriteLine(value is 1 or 2);
+```
+
+Resultado:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

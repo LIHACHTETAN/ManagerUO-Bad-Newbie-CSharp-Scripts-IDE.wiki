@@ -6,6 +6,35 @@
 
 聲明擴充塊：現有類型的方法、屬性和其他受支援的成員。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine("ore".Size);
+static class TextTools
+{
+    extension(string text) { public int Size => text.Length; }
+}
+```
+
+結果:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

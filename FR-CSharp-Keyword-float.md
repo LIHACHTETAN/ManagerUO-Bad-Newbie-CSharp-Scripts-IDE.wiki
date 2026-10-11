@@ -6,6 +6,33 @@
 
 32 nombre binaire à virgule flottante de bits ; arithmétique approximative.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+float amount = 12.5F;
+var result = amount + 2;
+System.Console.WriteLine(result.ToString(System.Globalization.CultureInfo.InvariantCulture));
+```
+
+Résultat:
+
+```text
+14.5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

@@ -6,6 +6,36 @@
 
 Создает объект; как модификатор явно скрывает унаследованный член; как generic-ограничение требует открытый конструктор без параметров.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var child = new Child();
+System.Console.WriteLine(child.Label);
+System.Console.WriteLine(((Parent)child).Label);
+class Parent { public string Label => "Parent"; }
+class Child : Parent { public new string Label => "Child"; }
+```
+
+Результат:
+
+```text
+Child
+Parent
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

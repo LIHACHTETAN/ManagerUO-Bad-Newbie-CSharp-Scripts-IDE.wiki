@@ -6,6 +6,39 @@
 
 &는 주소를 가져오고, *는 포인터의 이름을 변경하고, -> 포인터 대상의 멤버에 액세스합니다. 안전하지 않은 메모리 수명 준수가 필요합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    int value = 3;
+    int* pointer = &value;
+    *pointer = 7;
+    System.Console.WriteLine(value);
+}
+```
+
+프로젝트에서 `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>`를 활성화하세요. 포인터는 표시된 범위 내에서만 유효합니다.
+
+결과:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

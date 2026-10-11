@@ -6,6 +6,34 @@
 
 Especifica la dirección ascendente de la clave de orden. Esta es la dirección predeterminada, pero se puede escribir explícitamente.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values orderby n ascending select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Resultado:
+
+```text
+1,2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

@@ -99,6 +99,18 @@ Enregistre un hook de menu persistant : lorsqu'un menu du serveur avec une lég
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-automenu-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.AutoMenu");
+UO.AutoMenu("Choose material", "Copper");
+```
+
 <a name="uo-automenu-1-attendez-un-menu-avec-le-titre-choisir-le-matériau-et-sélectionnez-lélément-avec-le-texte-cuivre---scénario-direct"></a>
 #### 1. Attendez un menu avec le titre "Choisir le matériau" et sélectionnez l'élément avec le texte "Cuivre". - scénario direct
 
@@ -199,6 +211,18 @@ void - aucune valeur de retour.
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-cancelallmenuhooks-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.CancelAllMenuHooks");
+UO.CancelAllMenuHooks();
+```
+
 <a name="uo-cancelallmenuhooks-1-supprimer-tous-les-hooks---script-direct"></a>
 #### 1. Supprimer tous les hooks - script direct
 
@@ -296,6 +320,18 @@ void - aucune valeur de retour.
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-cancelmenu-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.CancelMenu");
+UO.CancelMenu();
+```
 
 <a name="uo-cancelmenu-1-supprimer-tous-les-hooks---script-direct"></a>
 #### 1. Supprimer tous les hooks - script direct
@@ -395,6 +431,18 @@ void - aucune valeur de retour.
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-clearcontextmenu-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.ClearContextMenu");
+UO.ClearContextMenu();
+```
+
 <a name="uo-clearcontextmenu-1-état-clair---script-direct"></a>
 #### 1. État clair - script direct
 
@@ -492,6 +540,18 @@ void - aucune valeur de retour.
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-closemenu-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.CloseMenu");
+UO.CloseMenu();
+```
 
 <a name="uo-closemenu-1-annuler-les-menus-ouverts---script-direct"></a>
 #### 1. Annuler les menus ouverts - script direct
@@ -594,6 +654,18 @@ void - aucune valeur de retour.
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-consoleentryreply-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.ConsoleEntryReply");
+UO.ConsoleEntryReply("reply");
+```
+
 <a name="uo-consoleentryreply-1-réponse-à-linvite---script-direct"></a>
 #### 1. Réponse à l'invite - script direct
 
@@ -691,6 +763,18 @@ void - aucune valeur de retour.
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-consoleentryunicodereply-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.ConsoleEntryUnicodeReply");
+UO.ConsoleEntryUnicodeReply("reply");
+```
+
 <a name="uo-consoleentryunicodereply-1-réponse-à-linvite---script-direct"></a>
 #### 1. Réponse à l'invite - script direct
 
@@ -787,6 +871,18 @@ Tableau de chaînes de ServerMenus.Context.GetYokoItems(); s'il n'y a pas de mod
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getcontextmenu-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetContextMenu();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getcontextmenu-1-lire-le-menu-actuel---script-direct"></a>
 #### 1. Lire le menu actuel - script direct
@@ -900,6 +996,18 @@ Tableau de chaînes. Lignes de nom/description de l'article GetYokoItems. L'abse
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getlastmenuitems-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetLastMenuItems();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getlastmenuitems-1-afficher-tous-les-éléments---script-direct"></a>
 #### 1. Afficher tous les éléments - script direct
@@ -1016,6 +1124,18 @@ Tableau de chaînes. Lignes de nom/description de l'article GetYokoItems. L'abse
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-getmenuitems-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetMenuItems("");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getmenuitems-1-afficher-tous-les-éléments---script-direct"></a>
 #### 1. Afficher tous les éléments - script direct
 
@@ -1130,6 +1250,18 @@ Tableau de chaînes. Chaînes graphicHex|hueHex|index|name, par exemple 0x0001|0
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getmenuitemsex-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetMenuItemsEx("");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getmenuitemsex-1-afficher-tous-les-éléments---script-direct"></a>
 #### 1. Afficher tous les éléments - script direct
@@ -1246,6 +1378,18 @@ Indicateur numérique int : 1 - _manager.HasMenuHooks, 0 - pas de crochets. Le 
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-menuhookpresent-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.MenuHookPresent();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-menuhookpresent-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -1347,6 +1491,18 @@ Indicateur numérique int : 1 - il y a un menu serveur, 0 - non.
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-menupresent-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.MenuPresent();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-menupresent-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
@@ -1456,6 +1612,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-requestcontextmenu-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.RequestContextMenu");
+UO.RequestContextMenu(UO.GetSerial("lasttarget"));
+```
 
 <a name="uo-requestcontextmenu-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
@@ -1578,6 +1746,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-setcontextmenuhook-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.SetContextMenuHook");
+UO.SetContextMenuHook(0, 0);
+```
+
 <a name="uo-setcontextmenuhook-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -1690,6 +1870,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-waitmenu-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.WaitMenu");
+UO.WaitMenu("Craft", "Tools");
+```
+
 <a name="uo-waitmenu-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -1787,6 +1979,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-waittextentry-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.WaitTextEntry");
+UO.WaitTextEntry("Example");
+```
 
 <a name="uo-waittextentry-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
@@ -1904,6 +2108,18 @@ Indicateur numérique int : 1 - au moins menuCount différentes occurrences son
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-waitingformenu-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.WaitingForMenu(3000);
+UO.Print("WaitingForMenu: " + Convert.ToString(result));
+```
+
 <a name="uo-waitingformenu-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -2007,6 +2223,18 @@ Indicateur numérique int : 1 - ServerMenus a au moins un menu, 0 - n'en a pas.
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-waitingmenu-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.WaitingMenu();
+UO.Print("WaitingMenu: " + Convert.ToString(result));
+```
 
 <a name="uo-waitingmenu-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct

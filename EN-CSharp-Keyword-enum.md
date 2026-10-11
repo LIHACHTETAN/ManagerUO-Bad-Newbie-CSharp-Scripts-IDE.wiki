@@ -6,6 +6,33 @@
 
 Declare named integer values. Flags describes independent bits, but does not automatically check whether the values ​​are valid.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+State state = State.Ready;
+System.Console.WriteLine(state);
+enum State { Idle, Ready }
+```
+
+Result:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

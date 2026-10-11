@@ -6,6 +6,32 @@
 
 類型的通用限制必須不可為空。违规行为是通过可空分析来评估的，而不是自动运行时排除。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Echo<T>(T value) where T : notnull => value;
+System.Console.WriteLine(Echo("ore"));
+```
+
+結果:
+
+```text
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

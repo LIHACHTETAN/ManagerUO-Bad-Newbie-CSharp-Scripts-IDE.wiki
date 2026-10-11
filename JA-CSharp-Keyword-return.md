@@ -6,6 +6,32 @@
 
 現在のメソッドまたは関数を終了します。非void メソッドの結果を返します。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Double(int value) { return value * 2; }
+System.Console.WriteLine(Double(4));
+```
+
+結果:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

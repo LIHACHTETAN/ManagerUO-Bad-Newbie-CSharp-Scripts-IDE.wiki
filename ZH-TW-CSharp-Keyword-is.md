@@ -6,6 +6,32 @@
 
 檢查值的類型或影像，並將對應部分綁定到變數。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+object value = 7;
+if (value is int number) System.Console.WriteLine(number + 1);
+```
+
+結果:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

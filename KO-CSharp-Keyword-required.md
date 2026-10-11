@@ -6,6 +6,33 @@
 
 생성자가 SetsRequiredMembers로 표시되지 않는 한 초기화 중에 멤버를 호출해야 합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item { Name = "Ore" };
+System.Console.WriteLine(item.Name);
+class Item { public required string Name { get; init; } }
+```
+
+결과:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

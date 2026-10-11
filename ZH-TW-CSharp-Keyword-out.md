@@ -6,6 +6,32 @@
 
 允許方法將結果寫入參數；該方法必須在正常返回之前分配它。在泛型类型中，设置协方差。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+if (int.TryParse("12", out int number))
+    System.Console.WriteLine(number);
+```
+
+結果:
+
+```text
+12
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

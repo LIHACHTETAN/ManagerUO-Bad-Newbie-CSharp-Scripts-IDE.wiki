@@ -6,6 +6,32 @@
 
 Binds a member to a type instead of an instance. static class contains only static members; static lambda does not capture local variables.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(Tools.Double(4));
+static class Tools { public static int Double(int x) => x * 2; }
+```
+
+Result:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

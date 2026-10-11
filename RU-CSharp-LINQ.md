@@ -6,6 +6,32 @@
 
 LINQ обрабатывает последовательности: `Where` фильтрует, `Select` преобразует, `OrderBy` сортирует, `GroupBy` группирует, `Any`/`All` проверяют условие, `Count`/`Sum` агрегируют. Многие операции выполняются отложенно, когда результат перечисляют; `ToArray` и `ToList` фиксируют снимок.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var selected = values.Where(value => value > 1);
+System.Console.WriteLine(string.Join(",", selected));
+```
+
+Результат:
+
+```text
+2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int[] amounts = [1, 5, 2, 10];
 var selected = amounts.Where(value => value >= 5).OrderBy(value => value).ToArray();
@@ -31,3 +57,4 @@ foreach (var total in totals)
 `First` бросает исключение, если элемента нет; `FirstOrDefault` возвращает значение по умолчанию. Повторное перечисление отложенного запроса может снова читать изменившиеся данные, поэтому снимок игрового списка делайте осознанно.
 
 Официальная документация: [LINQ, выборка и преобразование данных — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/linq/).
+

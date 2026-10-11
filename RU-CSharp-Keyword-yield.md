@@ -6,6 +6,37 @@
 
 Создает iterator-метод: yield return выдает следующий элемент; yield break завершает последовательность. Код выполняется при переборе.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Collections.Generic.IEnumerable<int> Numbers()
+{
+    yield return 1;
+    yield return 2;
+}
+foreach (int value in Numbers()) System.Console.WriteLine(value);
+```
+
+Результат:
+
+```text
+1
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

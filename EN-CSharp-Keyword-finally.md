@@ -6,6 +6,33 @@
 
 Performs final actions on try exit, particularly during an exception. Not guaranteed in the event of a crash.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+try { System.Console.WriteLine("Work"); }
+finally { System.Console.WriteLine("Cleanup"); }
+```
+
+Result:
+
+```text
+Work
+Cleanup
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

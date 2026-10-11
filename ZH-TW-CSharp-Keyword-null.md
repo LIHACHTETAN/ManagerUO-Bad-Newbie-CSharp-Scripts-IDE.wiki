@@ -6,6 +6,32 @@
 
 缺少引用或可為 null 的值。不是空字串或數字0。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = null;
+System.Console.WriteLine(name ?? "Unknown");
+```
+
+結果:
+
+```text
+Unknown
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

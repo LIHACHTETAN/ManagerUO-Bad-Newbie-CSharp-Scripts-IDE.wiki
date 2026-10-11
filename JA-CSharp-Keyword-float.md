@@ -6,6 +6,33 @@
 
 32 ビットの浮動小数点 2 進数。近似算術。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+float amount = 12.5F;
+var result = amount + 2;
+System.Console.WriteLine(result.ToString(System.Globalization.CultureInfo.InvariantCulture));
+```
+
+結果:
+
+```text
+14.5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

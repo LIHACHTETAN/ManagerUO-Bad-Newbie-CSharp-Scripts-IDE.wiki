@@ -6,6 +6,34 @@
 
 Указывает участки, которые редактор может свернуть. Не создает новую область видимости и не влияет на runtime-поведение.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#region Report
+int count = 3;
+System.Console.WriteLine(count);
+#endregion
+```
+
+Результат:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

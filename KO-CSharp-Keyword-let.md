@@ -6,6 +6,34 @@
 
 LINQ 쿼리의 각 요소에 대한 중간 값을 계산하고 이름을 지정합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values let doubled = n * 2 select doubled;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+결과:
+
+```text
+2,4,6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

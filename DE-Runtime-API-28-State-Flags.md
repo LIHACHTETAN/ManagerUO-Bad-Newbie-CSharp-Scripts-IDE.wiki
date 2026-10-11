@@ -35,7 +35,7 @@ Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuel
 Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](DE-UO-Topic-character#uo-gethidden)
+### [UO.GetHidden](DE-UO-Topic-character-Part-2#uo-gethidden)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -56,14 +56,14 @@ Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuel
 Wenn das Mobiltelefon ausgeblendet ist, verwenden Sie IsHidden .
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](DE-UO-Topic-character-Part-2#uo-isalive)
+### [UO.IsAlive](DE-UO-Topic-character-Part-3#uo-isalive)
 
 [Charakter](DE-UO-Topic-character)
 
 Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](DE-UO-Topic-character-Part-2#uo-isdead)
+### [UO.IsDead](DE-UO-Topic-character-Part-3#uo-isdead)
 
 [Charakter](DE-UO-Topic-character)
 

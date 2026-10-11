@@ -6,6 +6,36 @@
 
 현재 인스턴스, 이 클래스의 생성자, 인덱서 또는 확장 메서드 매개 변수를 나타냅니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item(7).Count);
+class Item
+{
+    public int Count;
+    public Item(int count) { this.Count = count; }
+}
+```
+
+결과:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

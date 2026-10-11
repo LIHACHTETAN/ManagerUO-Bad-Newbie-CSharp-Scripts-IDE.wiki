@@ -4,7 +4,33 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-Denies image matching. Has a higher priority than and and or.
+Negates a pattern. It binds more tightly than the pattern combinators `and` and `or`.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = null;
+System.Console.WriteLine(name is not null);
+```
+
+Result:
+
+```text
+False
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

@@ -6,6 +6,32 @@
 
 Позволяет доступ в пределах того же сборника. protected internal добавляет доступ потомков из других сборников.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(Helper.Double(3));
+internal static class Helper { internal static int Double(int x) => x * 2; }
+```
+
+Результат:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

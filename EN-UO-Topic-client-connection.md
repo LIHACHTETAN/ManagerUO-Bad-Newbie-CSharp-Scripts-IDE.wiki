@@ -100,6 +100,18 @@ Numeric flag int: 1 (condition met) - fresh response received; 0 (condition not 
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-checklag-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.CheckLag();
+UO.Print("CheckLag: " + Convert.ToString(result));
+```
+
 <a name="uo-checklag-1-checklag---1---direct-script"></a>
 #### 1. CheckLag - 1 - direct script
 
@@ -231,6 +243,18 @@ void - no return value.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-closeuo-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.CloseUO");
+UO.CloseUO();
+```
+
 <a name="uo-closeuo-1-terminate-client---direct-script"></a>
 #### 1. Terminate Client - Direct Script
 
@@ -346,6 +370,18 @@ void - no return value.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-connect-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.Connect");
+UO.Connect();
+```
+
 <a name="uo-connect-1-connect---direct-script"></a>
 #### 1. Connect - direct script
 
@@ -455,6 +491,18 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-connected-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.Connected();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-connected-1-do-not-perform-the-game-skill-offline---direct-script"></a>
 #### 1. Do not perform the game skill offline - direct script
@@ -603,6 +651,18 @@ double: number of days from 1899-12-30, fractional part - time of day (OLE Autom
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-connectedtime-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.ConnectedTime();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-connectedtime-1-request-the-very-first-input---direct-script"></a>
 #### 1. Request the very first input - direct script
 
@@ -739,6 +799,18 @@ void - no return value.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-disconnect-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.Disconnect");
+UO.Disconnect();
+```
+
 <a name="uo-disconnect-1-disconnect-session---direct-script"></a>
 #### 1. Disconnect session - direct script
 
@@ -847,6 +919,18 @@ double: number of days from 1899-12-30 with fractional part of the day. After th
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-disconnectedtime-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.DisconnectedTime();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-disconnectedtime-1-estimate-the-duration-of-a-completed-connection---direct-script"></a>
 #### 1. Estimate the duration of a completed connection - direct script
@@ -1002,6 +1086,18 @@ string — Settings.GlobalSettings.IP or an empty string if there is no value.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-gameserveripstring-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GameServerIPString();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-gameserveripstring-1-read-address---direct-script"></a>
 #### 1. Read address - direct script
 
@@ -1111,6 +1207,18 @@ Array of strings. There are no known names and the current character is an empty
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getcharslistforshard-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetCharsListForShard();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getcharslistforshard-1-print-names---direct-script"></a>
 #### 1. Print names - direct script
@@ -1227,6 +1335,18 @@ int, milliseconds. Value >= 0 – measurement; 0 ms are also acceptable. -1 - no
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getping-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetPing();
+UO.Print("GetPing: " + Convert.ToString(result));
+```
 
 <a name="uo-getping-1-getping---1---direct-script"></a>
 #### 1. GetPing - 1 - direct script
@@ -1392,6 +1512,18 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-isonline-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.IsOnline();
+UO.Print("IsOnline: " + Convert.ToString(result));
+```
+
 <a name="uo-isonline-1-do-not-perform-the-game-skill-offline---direct-script"></a>
 #### 1. Do not perform the game skill offline - direct script
 
@@ -1540,6 +1672,18 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-online-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.Online();
+UO.Print("Online: " + Convert.ToString(result));
+```
+
 <a name="uo-online-1-do-not-perform-the-game-skill-offline---direct-script"></a>
 #### 1. Do not perform the game skill offline - direct script
 
@@ -1685,6 +1829,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-resend-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.Resend");
+UO.Resend();
+```
+
 <a name="uo-resend-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -1789,6 +1945,18 @@ string — text of the bridge field.ShardName; without available data, an empty 
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-shardname-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.ShardName();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-shardname-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
@@ -1898,6 +2066,18 @@ string — text of the bridge field.CurrentProfilePath; without available data, 
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-shardpath-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.ShardPath();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-shardpath-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script

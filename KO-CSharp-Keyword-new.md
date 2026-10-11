@@ -6,6 +6,36 @@
 
 객체를 생성합니다. 수정자가 상속된 멤버를 명시적으로 숨기는 방법 일반 제약 조건에는 매개 변수가 없는 개방형 생성자가 필요하기 때문입니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var child = new Child();
+System.Console.WriteLine(child.Label);
+System.Console.WriteLine(((Parent)child).Label);
+class Parent { public string Label => "Parent"; }
+class Child : Parent { public new string Label => "Child"; }
+```
+
+결과:
+
+```text
+Child
+Parent
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

@@ -6,6 +6,33 @@
 
 У параметрі передає read-only посилання; у generic-декларації задає контраваріантність; у foreach і LINQ відділяє елемент від послідовності.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Double(in int value) => value * 2;
+int count = 3;
+System.Console.WriteLine(Double(in count));
+```
+
+Результат:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

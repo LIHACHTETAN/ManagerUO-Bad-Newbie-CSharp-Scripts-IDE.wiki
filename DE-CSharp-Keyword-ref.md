@@ -6,6 +6,34 @@
 
 Übergibt einen Verweis auf eine Variable oder gibt ihn zurück. deklariert ref local, ref field und ref struct. Lebenszeitregeln erlauben es Ihnen nicht, einen Verweis auf eine lokale Variable zurückzugeben.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Add(ref int value) { value += 2; }
+int count = 3;
+Add(ref count);
+System.Console.WriteLine(count);
+```
+
+Ergebnis:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

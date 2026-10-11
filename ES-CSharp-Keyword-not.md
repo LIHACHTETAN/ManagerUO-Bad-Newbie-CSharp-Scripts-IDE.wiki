@@ -6,6 +6,32 @@
 
 Niega la coincidencia de imágenes. Tiene una prioridad mayor que y y o.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = null;
+System.Console.WriteLine(name is not null);
+```
+
+Resultado:
+
+```text
+False
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

@@ -6,6 +6,32 @@
 
 A dot selects a member, () calls a callable, [] reads an element or an indexer. ?. and ?[] terminate access at null.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = null;
+System.Console.WriteLine(name?.Length ?? 0);
+```
+
+Result:
+
+```text
+0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

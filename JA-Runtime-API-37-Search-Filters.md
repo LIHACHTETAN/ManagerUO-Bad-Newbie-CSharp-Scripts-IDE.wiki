@@ -84,14 +84,14 @@ AddJournalIgnore を介して設定された無視されたログ メッセー�
 現在の無視リストを返します ( Ignore で埋められ、 IgnoreReset でクリアされます)。
 
 <a id="api-uo-ignore"></a>
-### [UO.Ignore](JA-UO-Topic-search#uo-ignore)
+### [UO.Ignore](JA-UO-Topic-search-Part-2#uo-ignore)
 
 [検索](JA-UO-Topic-search)
 
 指定されたオブジェクトを無視リストに追加します。
 
 <a id="api-uo-ignoreoff"></a>
-### [UO.IgnoreOff](JA-UO-Topic-search#uo-ignoreoff)
+### [UO.IgnoreOff](JA-UO-Topic-search-Part-2#uo-ignoreoff)
 
 [検索](JA-UO-Topic-search)
 

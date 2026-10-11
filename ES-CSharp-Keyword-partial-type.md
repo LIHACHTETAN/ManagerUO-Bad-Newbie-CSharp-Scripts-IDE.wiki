@@ -6,6 +6,33 @@
 
 parcial combina múltiples declaraciones del mismo tipo en tiempo de compilación. Las piezas deben pertenecer al mismo ensamblaje y espacio de nombres y tener un nombre de tipo coherente. De esta manera puede separar datos y comportamiento entre archivos fuente; No se trata de unos pocos tipos separados.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item().Name);
+partial class Item { public string Name => GetName(); }
+partial class Item { private string GetName() => "Ore"; }
+```
+
+Resultado:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

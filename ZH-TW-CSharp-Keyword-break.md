@@ -6,6 +6,36 @@
 
 終止最近的循環或開關。沒有完成整個方法。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+for (int i = 0; i < 5; i++)
+{
+    if (i == 2) break;
+    System.Console.WriteLine(i);
+}
+```
+
+結果:
+
+```text
+0
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

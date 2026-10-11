@@ -6,6 +6,36 @@
 
 컴파일러가 명시적 캐스트 없이 적용할 수 있는 사용자 지정 변환을 선언합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Count count = 7;
+System.Console.WriteLine(count.Value);
+readonly record struct Count(int Value)
+{
+    public static implicit operator Count(int value) => new(value);
+}
+```
+
+결과:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

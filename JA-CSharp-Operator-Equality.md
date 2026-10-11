@@ -6,6 +6,33 @@
 
 等しいか不等かをチェックします。クラスの場合、通常の比較では参照がチェックされることがよくあります。 string とレコードは値による動作を持ちます。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string first = "ore";
+string second = new string(['o', 'r', 'e']);
+System.Console.WriteLine(first == second);
+```
+
+結果:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

@@ -33,3 +33,7 @@ Monaco 編輯器在 Eclipse Theia shell 中運作。 Roslyn 提供編譯檢查�
 編輯器檔案和自動運行集是分開管理的。若要在下次啟動管理器設定檔時執行，請將支援的腳本儲存在此設定檔的腳本集中。
 
 [程式結構](ZH-TW-CSharp-Structure) · [說明書C#](ZH-TW-CSharp-Language-Manual) ​​· [完整參考C#](ZH-TW-CSharp-Complete-Reference) · [遊戲指令](ZH-TW-UO-API-by-Topic)
+
+<!-- CSharp-ENTRY-START -->
+一般 `.cs` 或 `.csproj` 程式碼以 `Main` 或最上層陳述式為優先，即使組件也包含 `ICSharpScript`。若沒有可執行的進入點，必須提供一個公開、非抽象且有公開無參數建構函式的 `ICSharpScript` 類別。一般程式碼透過傳入的內容或 `CSharpScriptContext.Current` 存取遊戲 API，不會自動取得未宣告的全域 `UO` 變數。
+<!-- CSharp-ENTRY-END -->

@@ -6,6 +6,33 @@
 
 部分成員在部分類型內有單獨的聲明和實作。對於給定的公共方法和屬性，實現是強制性的；她的簽名必須與廣告相符。從 C# 13 開始支援部分屬性。該專案將所有部分編譯在一起。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item().Read());
+partial class Item { public partial int Read(); }
+partial class Item { public partial int Read() => 7; }
+```
+
+結果:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

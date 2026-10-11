@@ -6,6 +6,32 @@
 
 Disabilita il controllo degli overflow di numeri interi corrispondenti; il risultato viene troncato all'intervallo di tipi.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = int.MaxValue;
+System.Console.WriteLine(unchecked(value + 1));
+```
+
+Risultato:
+
+```text
+-2147483648
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

@@ -6,6 +6,33 @@
 
 ?? seleziona un valore di riserva solo a null; ??= lo scrive solo se la parte sinistra è ancora null.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = null;
+name ??= "Player";
+System.Console.WriteLine(name);
+```
+
+Risultato:
+
+```text
+Player
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

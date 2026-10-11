@@ -105,6 +105,19 @@ string — 저장된 텍스트. 이 런타임의 첫 번째 요청 전, 스트�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-http_body-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+UO.HTTP_Get("https://example.com/");
+object? result = UO.HTTP_Body();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-http_body-1-예상되는-텍스트에만-작업-허용---직접-스크립트"></a>
 #### 1. 예상되는 텍스트에만 작업 허용 - 직접 스크립트
 
@@ -223,6 +236,18 @@ void - 반환 값이 없습니다. 별도의 회선으로 전화하세요. 결�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-http_get-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.HTTP_Get");
+UO.HTTP_Get("https://example.com/");
+```
 
 <a name="uo-http_get-1-json-읽기---범위-확인이-포함된-구성---직접-스크립트"></a>
 #### 1. JSON 읽기 - 범위 확인이 포함된 구성 - 직접 스크립트
@@ -355,6 +380,19 @@ string — 이름: 값 형식의 줄이며 CRLF로 구분됩니다. 첫 번째 �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-http_header-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+UO.HTTP_Get("https://example.com/");
+object? result = UO.HTTP_Header();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-http_header-1-대소문자-구분-없이-응답-헤더-읽기---직접-스크립트"></a>
 #### 1. 대소문자 구분 없이 응답 헤더 읽기 - 직접 스크립트
 
@@ -476,6 +514,18 @@ string — 응답 텍스트; HTTP_Body()를 통해서도 접근할 수 있습니
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-http_post-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.HTTP_Post("https://example.com/", "Hello from C#");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-http_post-1-합의된-서비스-응답-확인---직접-스크립트"></a>
 #### 1. 합의된 서비스 응답 확인 - 직접 스크립트
@@ -614,6 +664,17 @@ dynamic UO.Messenger(object? arg0);
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-messenger-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+```csharp
+dynamic messenger = UO.Messenger("telegram");
+UO.Print(messenger.Provider());
+messenger.Dispose();
+```
 
 <a name="uo-messenger-1-텔레그램-작업-완료-후-알림---직접-스크립트"></a>
 #### 1. 텔레그램: 작업 완료 후 알림 - 직접 스크립트

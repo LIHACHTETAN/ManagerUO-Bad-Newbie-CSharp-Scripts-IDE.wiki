@@ -6,6 +6,33 @@
 
 檢查相等或不相等。對於類，正常的比較經常會檢查引用； string 和記錄具有按值行為。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string first = "ore";
+string second = new string(['o', 'r', 'e']);
+System.Console.WriteLine(first == second);
+```
+
+結果:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

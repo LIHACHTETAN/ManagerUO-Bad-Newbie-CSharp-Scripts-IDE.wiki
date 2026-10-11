@@ -6,6 +6,33 @@
 
 32 número binario de punto flotante de bits; aritmética aproximada.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+float amount = 12.5F;
+var result = amount + 2;
+System.Console.WriteLine(result.ToString(System.Globalization.CultureInfo.InvariantCulture));
+```
+
+Resultado:
+
+```text
+14.5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

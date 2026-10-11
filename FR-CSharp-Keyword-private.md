@@ -6,6 +6,32 @@
 
 Restreint l'accès au type dans lequel le membre est déclaré. private protected est disponible pour les descendants de la même assemblée.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Counter().Read());
+class Counter { private int count = 3; public int Read() => count; }
+```
+
+Résultat:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

@@ -130,6 +130,18 @@ int >= 0. Un Array vide et une valeur d'un autre type donnent 0 : le résultat s
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-getarraylength-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetArrayLength(new[] { 10, 20, 30 });
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getarraylength-1-ajouter-des-quantités-à-partir-dune-liste-limitée---script-direct"></a>
 #### 1. Ajouter des quantités à partir d'une liste limitée - script direct
 
@@ -260,6 +272,18 @@ string — la partie non vide sélectionnée, ou "" s'il n'y a pas d'index. Il s
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getword-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetWord("red green blue", 1);
+UO.Print("GetWord: " + Convert.ToString(result));
+```
 
 <a name="uo-getword-1-uogetword---1---script-direct"></a>
 #### 1. UO.GetWord - 1 - script direct
@@ -407,6 +431,18 @@ int — nombre de pièces non vides. Une chaîne vide et une chaîne délimitée
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getwordcount-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetWordCount("red green blue");
+UO.Print("GetWordCount: " + Convert.ToString(result));
+```
 
 <a name="uo-getwordcount-1-uogetwordcount---1---script-direct"></a>
 #### 1. UO.GetWordCount - 1 - script direct
@@ -563,6 +599,18 @@ int est un entier pseudo-aléatoire. Avec deux arguments min ≤ résultat ≤ m
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-random-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Random(10);
+UO.Print("Random: " + Convert.ToString(result));
+```
 
 <a name="uo-random-1-nombre-aléatoire-de-1-à-6---script-direct"></a>
 #### 1. Nombre aléatoire de 1 à 6 - script direct

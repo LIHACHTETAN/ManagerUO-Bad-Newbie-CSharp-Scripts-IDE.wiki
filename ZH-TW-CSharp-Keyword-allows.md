@@ -6,6 +6,34 @@
 
 允許引用結構反限制允許您將引用結構作為參數傳遞給泛型類型或方法。它不要求每個參數都是 ref 結構。具有這樣的T的程式碼必須遵循連結安全規則並且不能進行裝箱。反限制寫在其他限制之後。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Ignore<T>(T value) where T : allows ref struct { }
+System.Span<int> values = stackalloc int[2];
+Ignore(values);
+System.Console.WriteLine(values.Length);
+```
+
+結果:
+
+```text
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

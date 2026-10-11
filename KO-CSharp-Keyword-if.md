@@ -6,6 +6,32 @@
 
 논리식이 true과 같을 때 블록을 실행합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int health = 30;
+if (health < 50) System.Console.WriteLine("Low");
+```
+
+결과:
+
+```text
+Low
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

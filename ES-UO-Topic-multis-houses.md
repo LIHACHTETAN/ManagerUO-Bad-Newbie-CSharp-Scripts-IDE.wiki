@@ -94,6 +94,19 @@ Matriz<Matriz<int>>. Cada línea contiene campos 9: [0] graphic/type componentes
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getmultiallparts-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+```csharp
+var multis = (object?[])UO.GetMultis();
+if (multis.Length > 0) {
+    var parts = (object?[])UO.GetMultiAllParts(multis[0]);
+    UO.Print("Parts: " + parts.Length);
+}
+```
+
 <a name="uo-getmultiallparts-1-contar-componentes---script-directo"></a>
 #### 1. Contar componentes - script directo
 
@@ -240,6 +253,18 @@ Matriz<Matriz<int>>. Cada línea contiene campos 9: [0] graphic/type componentes
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getmultipartsatposition-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getmultipartsatposition-1-contar-componentes---script-directo"></a>
 #### 1. Contar componentes - script directo
 
@@ -366,6 +391,18 @@ La matriz<int> es serial de elementos del mundo para los cuales IsHouse devuelve
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getmultis-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetMultis();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getmultis-1-obtener-tamaño-de-lista---script-directo"></a>
 #### 1. Obtener tamaño de lista - script directo
@@ -498,6 +535,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-ishouse-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.IsHouse(UO.GetSerial("lasttarget"));
+UO.Print("IsHouse: " + Convert.ToString(result));
+```
 
 <a name="uo-ishouse-1-consulta-el-diseño-seleccionado---guión-directo"></a>
 #### 1. Consulta el diseño seleccionado - guión directo

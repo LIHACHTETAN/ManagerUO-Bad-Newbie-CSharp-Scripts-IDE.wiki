@@ -6,6 +6,32 @@
 
 이니셜라이저에서 지역 변수의 정적 유형을 유추하도록 컴파일러에 요청합니다. 이것은 역동적이지 않습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var count = 3;
+System.Console.WriteLine(count.GetType().Name);
+```
+
+결과:
+
+```text
+Int32
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

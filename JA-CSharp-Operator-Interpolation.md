@@ -6,6 +6,32 @@
 
 補間は文字列内のインセットを計算します。バックスラッシュをそのまま保持します。 raw-literal は、ネストされた引用符と複数行のテキストを容易にします。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+System.Console.WriteLine($"Count={count}");
+```
+
+結果:
+
+```text
+Count=3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

@@ -6,6 +6,32 @@
 
 Lanza o vuelve a lanzar una excepción. tirar; en catch almacena la pila inicial.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+try { throw new System.InvalidOperationException("Stop"); }
+catch (System.InvalidOperationException error) { System.Console.WriteLine(error.Message); }
+```
+
+Resultado:
+
+```text
+Stop
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

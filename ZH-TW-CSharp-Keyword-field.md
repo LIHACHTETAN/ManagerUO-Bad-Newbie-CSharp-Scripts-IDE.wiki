@@ -6,6 +6,34 @@
 
 指在其存取器內自動產生的屬性欄位。允許您將自動儲存與驗證結合。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item();
+item.Count = -2;
+System.Console.WriteLine(item.Count);
+class Item { public int Count { get; set => field = System.Math.Max(0, value); } }
+```
+
+結果:
+
+```text
+0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

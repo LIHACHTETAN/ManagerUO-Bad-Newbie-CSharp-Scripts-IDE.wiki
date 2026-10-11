@@ -6,6 +6,36 @@
 
 Importiert Namen, legt einen Alias ​​fest oder verwaltet eine IDisposable/IAsyncDisposable-Ressource. Der Import selbst fügt die fehlende Abhängigkeit nicht hinzu.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System;
+using (var stream = new System.IO.MemoryStream())
+{
+    stream.WriteByte(65);
+    Console.WriteLine(stream.Length);
+}
+```
+
+Ergebnis:
+
+```text
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

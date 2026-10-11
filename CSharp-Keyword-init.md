@@ -6,6 +6,33 @@
 
 Дозволяє присвоєння властивості під час ініціалізації об’єкта, а не довільне змінення згодом.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item { Name = "Ore" };
+System.Console.WriteLine(item.Name);
+class Item { public required string Name { get; init; } }
+```
+
+Результат:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

@@ -12,6 +12,263 @@
 
 ---
 
+<a name="uo-ignore"></a>
+## UO.Ignore
+
+[Українська](UO-Topic-search-Part-2#uo-ignore) · [Русский](RU-UO-Topic-search-Part-2#uo-ignore) · [English](EN-UO-Topic-search-Part-2#uo-ignore) · [Deutsch](DE-UO-Topic-search-Part-2#uo-ignore) · [Français](FR-UO-Topic-search-Part-2#uo-ignore) · [Italiano](IT-UO-Topic-search-Part-2#uo-ignore) · [Español](ES-UO-Topic-search-Part-2#uo-ignore) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-ignore) · [日本語](JA-UO-Topic-search-Part-2#uo-ignore) · [한국어](KO-UO-Topic-search-Part-2#uo-ignore)
+
+<a name="uo-ignore-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.Ignore(object? arg0);
+void UO.Ignore(object? arg0, object? arg1);
+```
+
+從正常搜尋忽略清單中新增或刪除serial。
+
+<a name="uo-ignore-參數"></a>
+### 參數
+
+- `id` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
+- `ObjID` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
+- `stateValue` — 可選模式。數字0關閉，非零開啟。 「off」、「false」（不區分大小寫）和「0」行被關閉；任何其他行包括。沒有模式參數 - 新增。
+
+<a name="uo-ignore-傳回值"></a>
+### 傳回值
+
+void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服器的操作。
+
+<a name="uo-ignore-行為"></a>
+### 行為
+
+- Ignore(id) 呼叫bridge.Ignore(serial)，它將serial加到State.IgnoredSerials。 Ignore(id,stateValue) ​​選擇Ignore 或 Unignore。任何非空字串都不能被視為 true：列出的轉義詞將單獨處理。
+- 這是一個搜尋過濾器，而不是隱藏或刪除物件。 AddIgnoreList 類型的命名過濾器單獨儲存。
+- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+
+<a name="uo-ignore-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-ignore-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.Ignore");
+UO.Ignore("lasttarget");
+```
+
+<a name="uo-ignore-1直接呼叫-直接腳本"></a>
+#### 1。直接呼叫-直接腳本
+
+**參數與執行流程：**
+
+- 從正常搜尋忽略清單中新增或刪除serial。
+
+```csharp
+UO.Ignore("lasttarget");
+```
+
+<a name="uo-ignore-2明確選項---腳本函數"></a>
+#### 2。明確選項 - 腳本函數
+
+**參數與執行流程：**
+
+- Ignore(id) 呼叫bridge.Ignore(serial)，它將serial加到State.IgnoredSerials。 Ignore(id,stateValue) ​​選擇Ignore 或 Unignore。任何非空字串都不能被視為 true：列出的轉義詞將單獨處理。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Ignore("lasttarget", "off");
+    return null;
+}
+```
+
+<a name="uo-ignore-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- 這是一個搜尋過濾器，而不是隱藏或刪除物件。 AddIgnoreList 類型的命名過濾器單獨儲存。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var id = UO.GetSerial("lasttarget");
+        if (Truth(UO.Exists(id)))
+        {
+            UO.Ignore(id, 1);
+            UO.Print(UO.GetIgnoreList());
+            UO.Ignore(id, 0);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-ignoreoff"></a>
+## UO.IgnoreOff
+
+[Українська](UO-Topic-search-Part-2#uo-ignoreoff) · [Русский](RU-UO-Topic-search-Part-2#uo-ignoreoff) · [English](EN-UO-Topic-search-Part-2#uo-ignoreoff) · [Deutsch](DE-UO-Topic-search-Part-2#uo-ignoreoff) · [Français](FR-UO-Topic-search-Part-2#uo-ignoreoff) · [Italiano](IT-UO-Topic-search-Part-2#uo-ignoreoff) · [Español](ES-UO-Topic-search-Part-2#uo-ignoreoff) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-ignoreoff) · [日本語](JA-UO-Topic-search-Part-2#uo-ignoreoff) · [한국어](KO-UO-Topic-search-Part-2#uo-ignoreoff)
+
+<a name="uo-ignoreoff-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.IgnoreOff(object? arg0);
+```
+
+從正常忽略清單中刪除一個serial。
+
+<a name="uo-ignoreoff-參數"></a>
+### 參數
+
+- `id` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
+- `ObjID` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
+- `serialOrName` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
+
+<a name="uo-ignoreoff-傳回值"></a>
+### 傳回值
+
+void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服器的操作。
+
+<a name="uo-ignoreoff-行為"></a>
+### 行為
+
+- Bridge.Unignore 從 State.IgnoredSerials 中刪除 ID。其他serial和命名的AddIgnoreList過濾器不會被清除；物品並沒有從世界上消失。
+- 搜尋過濾器的本機變更；資料包不發送。
+- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+
+<a name="uo-ignoreoff-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-ignoreoff-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.IgnoreOff");
+UO.IgnoreOff(UO.GetSerial("lasttarget"));
+```
+
+<a name="uo-ignoreoff-1直接呼叫-直接腳本"></a>
+#### 1。直接呼叫-直接腳本
+
+**參數與執行流程：**
+
+- 從正常忽略清單中刪除一個serial。
+
+```csharp
+var id = UO.GetSerial("lasttarget");
+if (Truth(UO.Exists(id)))
+{
+    UO.IgnoreOff(id);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-ignoreoff-2明確選項---腳本函數"></a>
+#### 2。明確選項 - 腳本函數
+
+**參數與執行流程：**
+
+- Bridge.Unignore 從 State.IgnoredSerials 中刪除 ID。其他serial和命名的AddIgnoreList過濾器不會被清除；物品並沒有從世界上消失。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("self");
+    if (Truth(UO.Exists(id)))
+    {
+        UO.IgnoreOff(id);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-ignoreoff-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- 搜尋過濾器的本機變更；資料包不發送。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyToLoaded(UO.GetSerial("lasttarget"));
+        return null;
+    }
+
+    void ApplyToLoaded(dynamic id)
+    {
+        if (Truth(UO.Exists(id)))
+        {
+            UO.IgnoreOff(id);
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
 <a name="uo-ignorereset"></a>
 ## UO.IgnoreReset
 
@@ -47,6 +304,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-ignorereset-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.IgnoreReset");
+UO.IgnoreReset();
+```
 
 <a name="uo-ignorereset-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
@@ -153,6 +422,18 @@ void：無回傳值。不要將呼叫分配給變量，也不要在 true/1 上�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-infofindlist-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.InfoFindList");
+UO.InfoFindList();
+```
 
 <a name="uo-infofindlist-1檢查已建立的規則---直接腳本"></a>
 #### 1。檢查已建立的規則 - 直接腳本
@@ -281,6 +562,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-mfgi-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.MFGI");
+UO.MFGI();
+```
+
 <a name="uo-mfgi-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -385,6 +678,18 @@ void - 無值。在沒有 var 結果 = 且沒有檢查 =true 的情況下在單�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-selectignorelist-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SelectIgnoreList");
+UO.SelectIgnoreList("SORT");
+```
 
 <a name="uo-selectignorelist-1切換排序模式-直接腳本"></a>
 #### 1。切換排序模式-直接腳本
@@ -511,6 +816,18 @@ void - 無回傳值。使用單獨的線路撥打電話；它不是 true/false �
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-setbadlocation-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SetBadLocation");
+UO.SetBadLocation(UO.GetX() + 1, UO.GetY());
+```
+
 <a name="uo-setbadlocation-1從計算中排除相鄰單元格---直接腳本"></a>
 #### 1。從計算中排除相鄰單元格 - 直接腳本
 
@@ -623,6 +940,18 @@ void - 無回傳值。使用單獨的線路撥打電話；它不是 true/false �
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-setbadobject-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SetBadObject");
+UO.SetBadObject(0x398C, 0xFFFF, 1);
+```
 
 <a name="uo-setbadobject-1繞過某種類型的物件---直接腳本"></a>
 #### 1。繞過某種類型的物件 - 直接腳本

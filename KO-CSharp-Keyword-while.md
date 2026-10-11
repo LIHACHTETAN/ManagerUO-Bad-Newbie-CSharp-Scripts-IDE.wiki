@@ -6,6 +6,33 @@
 
 각 반복 전에 조건을 확인하므로 본문이 한 번 실행되지 않을 수 있습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 0;
+while (count < 2) System.Console.WriteLine(count++);
+```
+
+결과:
+
+```text
+0
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

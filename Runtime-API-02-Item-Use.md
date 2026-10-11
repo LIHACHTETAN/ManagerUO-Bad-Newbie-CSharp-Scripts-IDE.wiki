@@ -7,14 +7,14 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-useitemonmobile"></a>
-### [UO.UseItemOnMobile](UO-Topic-items#uo-useitemonmobile)
+### [UO.UseItemOnMobile](UO-Topic-items-Part-2#uo-useitemonmobile)
 
 [Предмети](UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-useobject"></a>
-### [UO.UseObject](UO-Topic-items#uo-useobject)
+### [UO.UseObject](UO-Topic-items-Part-2#uo-useobject)
 
 [Предмети](UO-Topic-items)
 

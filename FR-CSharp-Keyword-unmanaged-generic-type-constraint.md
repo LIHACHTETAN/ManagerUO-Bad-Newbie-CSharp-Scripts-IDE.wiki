@@ -6,6 +6,35 @@
 
 La contrainte Where T : non gérée autorise uniquement les types valeur sans références gérées dans leur composition. Il vous permet d'utiliser sizeof(T) et T* dans un contexte non sécurisé autorisé. Il s'agit d'une contrainte de type, pas d'une convention d'appel de fonction. Il n'est pas combiné avec une structure séparée ou un new().
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Size<T>() where T : unmanaged
+{
+    unsafe { return sizeof(T); }
+}
+System.Console.WriteLine(Size<int>());
+```
+
+Résultat:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

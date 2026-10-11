@@ -6,6 +6,35 @@
 
 확장 블록(기존 유형에 대해 메서드, 속성 및 기타 지원되는 멤버)을 선언합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine("ore".Size);
+static class TextTools
+{
+    extension(string text) { public int Size => text.Length; }
+}
+```
+
+결과:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

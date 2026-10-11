@@ -84,14 +84,14 @@
 傳回目前忽略清單（用 Ignore 填充，用 IgnoreReset 清除）。
 
 <a id="api-uo-ignore"></a>
-### [UO.Ignore](ZH-TW-UO-Topic-search#uo-ignore)
+### [UO.Ignore](ZH-TW-UO-Topic-search-Part-2#uo-ignore)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
 將指定物件新增至忽略清單。
 
 <a id="api-uo-ignoreoff"></a>
-### [UO.IgnoreOff](ZH-TW-UO-Topic-search#uo-ignoreoff)
+### [UO.IgnoreOff](ZH-TW-UO-Topic-search-Part-2#uo-ignoreoff)
 
 [搜尋](ZH-TW-UO-Topic-search)
 

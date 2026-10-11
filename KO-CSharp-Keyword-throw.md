@@ -6,6 +6,32 @@
 
 예외를 던지거나 다시 던집니다. 던지다; catch에는 초기 스택이 저장됩니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+try { throw new System.InvalidOperationException("Stop"); }
+catch (System.InvalidOperationException error) { System.Console.WriteLine(error.Message); }
+```
+
+결과:
+
+```text
+Stop
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

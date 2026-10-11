@@ -6,6 +6,32 @@
 
 泛型型別或方法接收型別參數，例如 `T`。編譯器檢查對這些類型的呼叫。約束`where`描述必要的屬性：基底類型、介面、`class`、`struct`、`notnull`、`unmanaged`或可存取的建構子`new()`。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Echo<T>(T value) => value;
+System.Console.WriteLine(Echo(7));
+System.Console.WriteLine(Echo("ore"));
+```
+
+結果:
+
+```text
+7
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 T FirstOrFallback<T>(IReadOnlyList<T> values, T fallback)
 {
@@ -32,3 +58,4 @@ UO.Print(store.Count.ToString());
 泛型介面和委託的`in`和`out`表達了逆變和協變；這是與 `in`/`out` 方法的參數不同的詞語用法。它們指定相容引用類型的有效轉換。
 
 官方文件：[類型泛型與限制 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generics)。
+

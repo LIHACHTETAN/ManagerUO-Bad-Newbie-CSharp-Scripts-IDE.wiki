@@ -6,6 +6,32 @@
 
 Атрибут хранит метаданные объявления; он не обязательно выполняет действие сам. Reflection читает информацию о типах и членах во время выполнения. `nameof` возвращает имя элемента, `typeof` — объект `Type`. `dynamic` откладывает связывание операции до запуска.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Type type = typeof(string);
+System.Console.WriteLine(type.Name);
+System.Console.WriteLine(type.IsValueType);
+```
+
+Результат:
+
+```text
+String
+False
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 sealed class Example
 {
@@ -26,3 +52,4 @@ UO.Print($"{value.Name}: {value.Amount}");
 Reflection и dynamic не дают доступа к игровым данным, которых клиент не получил. При вызове неизвестного члена через dynamic ошибка возникает во время выполнения; обычный типизированный код чаще обнаруживает её до запуска.
 
 Официальная документация: [Атрибуты, reflection и dynamic — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/).
+

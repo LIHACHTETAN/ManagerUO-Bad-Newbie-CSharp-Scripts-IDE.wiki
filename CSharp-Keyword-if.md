@@ -6,6 +6,32 @@
 
 Виконує блок, коли логічний вираз дорівнює true.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int health = 30;
+if (health < 50) System.Console.WriteLine("Low");
+```
+
+Результат:
+
+```text
+Low
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

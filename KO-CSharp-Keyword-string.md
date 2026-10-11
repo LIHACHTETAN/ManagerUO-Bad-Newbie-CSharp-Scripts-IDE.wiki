@@ -6,6 +6,32 @@
 
 코드 요소의 변하지 않는 순서 UTF-16. 문자열 작업은 새 문자열을 반환합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string name = "Player";
+System.Console.WriteLine($"Hello, {name}!");
+```
+
+결과:
+
+```text
+Hello, Player!
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

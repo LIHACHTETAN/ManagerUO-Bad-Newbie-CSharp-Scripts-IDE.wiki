@@ -6,6 +6,33 @@
 
 Berechnet nur einen der beiden Zweige unter der Bedingung bool und gibt sein Ergebnis zurück. Unterstützt auch bedingte Referenzen.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int health = 30;
+string label = health < 50 ? "Low" : "Ready";
+System.Console.WriteLine(label);
+```
+
+Ergebnis:
+
+```text
+Low
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

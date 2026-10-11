@@ -6,6 +6,31 @@
 
 The names are case sensitive: `value` and `Value` are different identifiers. The keyword can be used as a name with `@`, for example `@event`. Spaces typically separate tokens, and `{ }` defines a block. Comments `//` continue to the end of the line, `/* */` span several lines.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+// A statement ends with a semicolon.
+int count = 3;
+System.Console.WriteLine(count);
+```
+
+Result:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 // A short local report.
 int @event = 1;
@@ -25,3 +50,4 @@ UO.Print($"{graphic}, {mask}, {large}, {letter}, {ready}");
 ```
 
 Official documentation: [Syntax, comments and names - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/).
+

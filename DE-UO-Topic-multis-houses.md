@@ -94,6 +94,19 @@ Array<Array<int>>. Jede Zeile enthält 9 Felder: [0] graphic/type Komponenten, [
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getmultiallparts-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+```csharp
+var multis = (object?[])UO.GetMultis();
+if (multis.Length > 0) {
+    var parts = (object?[])UO.GetMultiAllParts(multis[0]);
+    UO.Print("Parts: " + parts.Length);
+}
+```
+
 <a name="uo-getmultiallparts-1-komponenten-zählen--direktes-skript"></a>
 #### 1. Komponenten zählen – direktes Skript
 
@@ -240,6 +253,18 @@ Array<Array<int>>. Jede Zeile enthält 9 Felder: [0] graphic/type Komponenten, [
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getmultipartsatposition-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getmultipartsatposition-1-komponenten-zählen--direktes-skript"></a>
 #### 1. Komponenten zählen – direktes Skript
 
@@ -366,6 +391,18 @@ Array<int> ist serial von Weltelementen, für die IsHouse 1 zurückgibt. Ein lee
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-getmultis-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetMultis();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getmultis-1-listengröße-abrufen--direktes-skript"></a>
 #### 1. Listengröße abrufen – direktes Skript
@@ -498,6 +535,18 @@ Das Ergebnis des Befehls ist ein numerisches Flag: 1 bedeutet eine erfüllte Bed
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-ishouse-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.IsHouse(UO.GetSerial("lasttarget"));
+UO.Print("IsHouse: " + Convert.ToString(result));
+```
 
 <a name="uo-ishouse-1-überprüfen-sie-das-ausgewählte-design--direktes-skript"></a>
 #### 1. Überprüfen Sie das ausgewählte Design – direktes Skript

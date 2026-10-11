@@ -6,6 +6,31 @@
 
 `if`接受`bool`。根據合約，透過明確比較來查看比賽隊伍的數值結果，例如`result != 0`；如果沒有命令說明，請勿將任何零視為錯誤。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int health = 80;
+if (health < 50) System.Console.WriteLine("Low");
+else System.Console.WriteLine("Ready");
+```
+
+結果:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int hp = UO.GetHP();
 if (hp > 50)
@@ -37,3 +62,4 @@ UO.Print(label);
 ```
 
 官方文件：[條件與切換 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements)。
+

@@ -6,6 +6,30 @@
 
 Il metodo dichiara il tipo di risultato, il nome e i parametri. `void` significa nessun risultato; altri metodi restituiscono un valore tramite `return`. I sovraccarichi differiscono nei parametri. I parametri nominati e facoltativi si riferiscono alla dichiarazione del metodo specifico.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Double(int value) => value * 2;
+System.Console.WriteLine(Double(4));
+```
+
+Risultato:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 string MakeMessage(string name, int count = 1)
 {
@@ -32,3 +56,4 @@ UO.Print($"Current={current}, parsed={parsed}, result={result}");
 ```
 
 Documentazione ufficiale: [Metodi, parametri e funzioni locali - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/methods).
+

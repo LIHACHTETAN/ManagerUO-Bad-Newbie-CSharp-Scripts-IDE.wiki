@@ -6,6 +6,34 @@
 
 La desactivación/restauración de advertencias cambia las advertencias seleccionadas. suma de comprobación especifica la suma de comprobación de la información de depuración de la fuente generada.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#pragma warning disable CS0168
+int unused;
+#pragma warning restore CS0168
+System.Console.WriteLine("Ready");
+```
+
+Resultado:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

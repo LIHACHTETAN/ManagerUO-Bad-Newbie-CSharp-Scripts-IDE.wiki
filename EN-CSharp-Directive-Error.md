@@ -6,6 +6,37 @@
 
 Stops the compilation with an author error if the directive belongs to the active branch. The examples show conditions for intentional rejection.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#define CONFIGURED
+#if !CONFIGURED
+#error Missing configuration
+#endif
+System.Console.WriteLine("Configured");
+```
+
+This example compiles: CONFIGURED is defined, so the #error branch is inactive. The deliberately failing examples below remain labelled.
+
+Result:
+
+```text
+Configured
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

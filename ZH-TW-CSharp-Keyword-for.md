@@ -6,6 +6,34 @@
 
 具有初始操作、條件和每次迭代後的操作的循環。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+for (int i = 0; i < 3; i++)
+    System.Console.WriteLine(i);
+```
+
+結果:
+
+```text
+0
+1
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

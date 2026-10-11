@@ -6,6 +6,32 @@
 
 Dichiara un valore noto in fase di compilazione; dopo l'annuncio, non è cambiato.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+const int Limit = 3;
+System.Console.WriteLine(Limit);
+```
+
+Risultato:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

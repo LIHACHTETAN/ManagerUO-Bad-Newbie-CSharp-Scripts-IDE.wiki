@@ -6,6 +6,32 @@
 
 Un élément de code 16-bit UTF-16. Le symbole est écrit entre guillemets simples ; un caractère Unicode peut être composé de plusieurs éléments.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+char letter = 'A';
+System.Console.WriteLine((int)letter);
+```
+
+Résultat:
+
+```text
+65
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

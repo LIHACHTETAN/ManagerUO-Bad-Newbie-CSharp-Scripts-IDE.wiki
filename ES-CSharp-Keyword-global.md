@@ -6,6 +6,31 @@
 
 El calificador global:: inicia la búsqueda desde el espacio de nombres raíz; global usando importa nombres en todos los archivos del proyecto.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+global::System.Console.WriteLine("Root namespace");
+```
+
+Resultado:
+
+```text
+Root namespace
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

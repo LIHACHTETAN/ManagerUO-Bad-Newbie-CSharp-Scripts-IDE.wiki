@@ -17,6 +17,31 @@
 
 La divisione intera elimina la parte frazionaria. `&&` e `||` valutano il secondo operando solo quando necessario. Le parentesi rendono esplicito l'ordine di espressione. `&` e `|` possono essere applicati anche a `bool`, valutando entrambi gli operandi.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(2 + 3 * 4);
+System.Console.WriteLine((2 + 3) * 4);
+```
+
+Risultato:
+
+```text
+14
+20
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int hp = 50;
 int maximum = 100;
@@ -33,3 +58,4 @@ UO.Print($"Mask={flags}, enabled={hasFlag}");
 ```
 
 Documentazione ufficiale: [Operatori e valutazione - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/).
+

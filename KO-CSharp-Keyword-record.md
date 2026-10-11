@@ -6,6 +6,34 @@
 
 값, 형식 및 지원을 기준으로 생성된 비교를 사용하여 유형을 선언합니다. 레코드 클래스 - 참조; 레코드 구조체 — 값 type.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var first = new Item("ore");
+var second = new Item("ore");
+System.Console.WriteLine(first == second);
+record Item(string Name);
+```
+
+결과:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

@@ -22,6 +22,32 @@
 
 공식 문서: [전체 Microsoft 언어 참조 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/).
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+if (count > 0) System.Console.WriteLine($"Count={count}");
+```
+
+결과:
+
+```text
+Count=3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 완전한 디자인 참고서
 
 [C#](KO-CSharp-Complete-Reference) 구성에 대한 전체 참조 - 별도의 완전한 예가 포함된 키워드, 연산자 및 지시어.

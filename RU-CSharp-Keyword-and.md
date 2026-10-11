@@ -6,6 +6,32 @@
 
 Сочетает образы: должны соответствовать оба. Это pattern комбинатор, а не логический оператор &&.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = 15;
+System.Console.WriteLine(value is > 10 and < 20);
+```
+
+Результат:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

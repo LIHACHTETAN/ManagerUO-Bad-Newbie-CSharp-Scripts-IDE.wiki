@@ -12,6 +12,263 @@
 
 ---
 
+<a name="uo-ignore"></a>
+## UO.Ignore
+
+[Українська](UO-Topic-search-Part-2#uo-ignore) · [Русский](RU-UO-Topic-search-Part-2#uo-ignore) · [English](EN-UO-Topic-search-Part-2#uo-ignore) · [Deutsch](DE-UO-Topic-search-Part-2#uo-ignore) · [Français](FR-UO-Topic-search-Part-2#uo-ignore) · [Italiano](IT-UO-Topic-search-Part-2#uo-ignore) · [Español](ES-UO-Topic-search-Part-2#uo-ignore) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-ignore) · [日本語](JA-UO-Topic-search-Part-2#uo-ignore) · [한국어](KO-UO-Topic-search-Part-2#uo-ignore)
+
+<a name="uo-ignore-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+void UO.Ignore(object? arg0);
+void UO.Ignore(object? arg0, object? arg1);
+```
+
+Agrega o elimina serial de la lista de ignorados de búsqueda normal.
+
+<a name="uo-ignore-parámetros"></a>
+### Parámetros
+
+- `id` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
+- `ObjID` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
+- `stateValue` — Modo opcional. El número 0 se apaga, el número distinto de cero se enciende. Las líneas "off", "false" (no distingue entre mayúsculas y minúsculas) y exactamente "0" están desactivadas; cualquier otra línea incluye. Sin un argumento de modo: agregue.
+
+<a name="uo-ignore-valor-devuelto"></a>
+### Valor devuelto
+
+void - sin valor. Llame en una línea separada; la finalización no confirma la acción del servidor.
+
+<a name="uo-ignore-comportamiento"></a>
+### Comportamiento
+
+- Ignore(id) llama al puente.Ignore(serial), lo que agrega serial al Estado.IgnoredSerials. Ignore(id,stateValue) selecciona Ignore o Dejar de ignorar. Cualquier cadena que no esté vacía no puede considerarse verdadera: las palabras de escape enumeradas se procesan por separado.
+- Este es un filtro de búsqueda, no oculta ni elimina un objeto. Los filtros con nombre de tipos AddIgnoreList se almacenan por separado.
+- En un host de cliente normal, estos datos de estado se toman del administrador GetPersistentState y son comunes a los scripts/chat/macros del mismo mundo/perfil, y no pertenecen a un solo script. Otro proceso o un InjectionRuntimeState aparentemente separado tiene un estado diferente. Cargar/borrar un perfil puede reemplazarlo; guardados serial todavía se comparan con el mundo cargado.
+
+<a name="uo-ignore-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-ignore-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.Ignore");
+UO.Ignore("lasttarget");
+```
+
+<a name="uo-ignore-1-llamada-directa---guión-directo"></a>
+#### 1. Llamada directa - guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- Agrega o elimina serial de la lista de ignorados de búsqueda normal.
+
+```csharp
+UO.Ignore("lasttarget");
+```
+
+<a name="uo-ignore-2-opción-explícita-función-de-script"></a>
+#### 2. Opción explícita: función de script
+
+**Parámetros y flujo de ejecución:**
+
+- Ignore(id) llama al puente.Ignore(serial), lo que agrega serial al Estado.IgnoredSerials. Ignore(id,stateValue) selecciona Ignore o Dejar de ignorar. Cualquier cadena que no esté vacía no puede considerarse verdadera: las palabras de escape enumeradas se procesan por separado.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Ignore("lasttarget", "off");
+    return null;
+}
+```
+
+<a name="uo-ignore-3-función-auxiliar-completa-clase-de-script"></a>
+#### 3. Función auxiliar completa: clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- Este es un filtro de búsqueda, no oculta ni elimina un objeto. Los filtros con nombre de tipos AddIgnoreList se almacenan por separado.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var id = UO.GetSerial("lasttarget");
+        if (Truth(UO.Exists(id)))
+        {
+            UO.Ignore(id, 1);
+            UO.Print(UO.GetIgnoreList());
+            UO.Ignore(id, 0);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-ignoreoff"></a>
+## UO.IgnoreOff
+
+[Українська](UO-Topic-search-Part-2#uo-ignoreoff) · [Русский](RU-UO-Topic-search-Part-2#uo-ignoreoff) · [English](EN-UO-Topic-search-Part-2#uo-ignoreoff) · [Deutsch](DE-UO-Topic-search-Part-2#uo-ignoreoff) · [Français](FR-UO-Topic-search-Part-2#uo-ignoreoff) · [Italiano](IT-UO-Topic-search-Part-2#uo-ignoreoff) · [Español](ES-UO-Topic-search-Part-2#uo-ignoreoff) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-ignoreoff) · [日本語](JA-UO-Topic-search-Part-2#uo-ignoreoff) · [한국어](KO-UO-Topic-search-Part-2#uo-ignoreoff)
+
+<a name="uo-ignoreoff-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+void UO.IgnoreOff(object? arg0);
+```
+
+Elimina un serial de la lista de ignorados normal.
+
+<a name="uo-ignoreoff-parámetros"></a>
+### Parámetros
+
+- `id` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
+- `ObjID` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
+- `serialOrName` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
+
+<a name="uo-ignoreoff-valor-devuelto"></a>
+### Valor devuelto
+
+void - sin valor. Llame en una línea separada; la finalización no confirma la acción del servidor.
+
+<a name="uo-ignoreoff-comportamiento"></a>
+### Comportamiento
+
+- Bridge.Unignore elimina ID del Estado.IgnoredSerials. Otros filtros serial y con nombre AddIgnoreList no se borran; Los elementos no se eliminan del mundo.
+- Cambio local de filtro de búsqueda; Los paquetes no se envían.
+- En un host de cliente normal, estos datos de estado se toman del administrador GetPersistentState y son comunes a los scripts/chat/macros del mismo mundo/perfil, y no pertenecen a un solo script. Otro proceso o un InjectionRuntimeState aparentemente separado tiene un estado diferente. Cargar/borrar un perfil puede reemplazarlo; guardados serial todavía se comparan con el mundo cargado.
+
+<a name="uo-ignoreoff-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-ignoreoff-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.IgnoreOff");
+UO.IgnoreOff(UO.GetSerial("lasttarget"));
+```
+
+<a name="uo-ignoreoff-1-llamada-directa---guión-directo"></a>
+#### 1. Llamada directa - guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- Elimina un serial de la lista de ignorados normal.
+
+```csharp
+var id = UO.GetSerial("lasttarget");
+if (Truth(UO.Exists(id)))
+{
+    UO.IgnoreOff(id);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-ignoreoff-2-opción-explícita-función-de-script"></a>
+#### 2. Opción explícita: función de script
+
+**Parámetros y flujo de ejecución:**
+
+- Bridge.Unignore elimina ID del Estado.IgnoredSerials. Otros filtros serial y con nombre AddIgnoreList no se borran; Los elementos no se eliminan del mundo.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("self");
+    if (Truth(UO.Exists(id)))
+    {
+        UO.IgnoreOff(id);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-ignoreoff-3-función-auxiliar-completa-clase-de-script"></a>
+#### 3. Función auxiliar completa: clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- Cambio local de filtro de búsqueda; Los paquetes no se envían.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyToLoaded(UO.GetSerial("lasttarget"));
+        return null;
+    }
+
+    void ApplyToLoaded(dynamic id)
+    {
+        if (Truth(UO.Exists(id)))
+        {
+            UO.IgnoreOff(id);
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
 <a name="uo-ignorereset"></a>
 ## UO.IgnoreReset
 
@@ -47,6 +304,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-ignorereset-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.IgnoreReset");
+UO.IgnoreReset();
+```
 
 <a name="uo-ignorereset-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
@@ -153,6 +422,18 @@ void: Sin valor de retorno. No asigne la llamada a una variable y no la pruebe e
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-infofindlist-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.InfoFindList");
+UO.InfoFindList();
+```
 
 <a name="uo-infofindlist-1-verificar-reglas-creadas---script-directo"></a>
 #### 1. Verificar reglas creadas - script directo
@@ -281,6 +562,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-mfgi-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.MFGI");
+UO.MFGI();
+```
+
 <a name="uo-mfgi-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -385,6 +678,18 @@ void - sin valor. Úselo en una línea separada sin var resultado = y sin marcar
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-selectignorelist-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.SelectIgnoreList");
+UO.SelectIgnoreList("SORT");
+```
 
 <a name="uo-selectignorelist-1-cambiar-modo-de-clasificación-guión-directo"></a>
 #### 1. Cambiar modo de clasificación: guión directo
@@ -511,6 +816,18 @@ void: sin valor de retorno. Llame en una línea separada; no es true/false ni el
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-setbadlocation-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.SetBadLocation");
+UO.SetBadLocation(UO.GetX() + 1, UO.GetY());
+```
+
 <a name="uo-setbadlocation-1-excluir-la-celda-vecina-del-cálculo-secuencia-de-comandos-directa"></a>
 #### 1. Excluir la celda vecina del cálculo: secuencia de comandos directa
 
@@ -623,6 +940,18 @@ void: sin valor de retorno. Llame en una línea separada; no es true/false ni el
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-setbadobject-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.SetBadObject");
+UO.SetBadObject(0x398C, 0xFFFF, 1);
+```
 
 <a name="uo-setbadobject-1-omitir-objetos-de-cierto-tipo-script-directo"></a>
 #### 1. Omitir objetos de cierto tipo: script directo

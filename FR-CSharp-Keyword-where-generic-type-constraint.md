@@ -6,6 +6,33 @@
 
 Spécifie les exigences des paramètres de type : classe de base, interface, classe/struct, new(), notnull, non géré et autres combinaisons autorisées.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Create<T>() where T : new() => new T();
+System.Console.WriteLine(Create<Item>().Name);
+class Item { public string Name => "Ore"; }
+```
+
+Résultat:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

@@ -6,6 +6,35 @@
 
 where T : 非託管約束僅允許其組合中沒有託管引用的值類型。它允許您在允許的不安全上下文中使用 sizeof(T) 和 T*。這是類型約束，而不是函數呼叫約定。它不與單獨的 struct 或 new() 組合。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Size<T>() where T : unmanaged
+{
+    unsafe { return sizeof(T); }
+}
+System.Console.WriteLine(Size<int>());
+```
+
+結果:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

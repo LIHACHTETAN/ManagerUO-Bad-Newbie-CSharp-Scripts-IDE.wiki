@@ -6,6 +6,33 @@
 
 Керує nullable-анотаціями та nullable-попередженнями. Не вставляє автоматичні перевірки null під час виконання.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#nullable enable
+string? name = null;
+System.Console.WriteLine(name ?? "Unknown");
+```
+
+Результат:
+
+```text
+Unknown
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

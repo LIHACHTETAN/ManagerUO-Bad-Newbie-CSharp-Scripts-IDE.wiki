@@ -6,6 +6,33 @@
 
 호출 가능한 참조 유형 또는 익명 메서드를 선언합니다. 대리자*는 안전하지 않은 코드의 함수 포인터를 설명합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Twice twice = value => value * 2;
+System.Console.WriteLine(twice(4));
+delegate int Twice(int value);
+```
+
+결과:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

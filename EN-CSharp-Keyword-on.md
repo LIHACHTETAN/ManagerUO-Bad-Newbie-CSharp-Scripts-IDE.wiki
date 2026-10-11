@@ -6,6 +6,34 @@
 
 Specifies the left key LINQ join before equals.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values join other in new[] { 2 } on n equals other select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Result:
+
+```text
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

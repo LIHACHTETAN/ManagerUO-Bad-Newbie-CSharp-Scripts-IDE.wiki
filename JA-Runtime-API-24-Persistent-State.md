@@ -490,7 +490,7 @@ Operates on the active C#/ClassicUO runtime, network or profile state through th
 現在の実装では、正確な文字列「character」を受け取り、その文字の名前を返します。その他の値の場合は、文字列「UNKNOWN」を返します。これは、Info ウィンドウ コマンドでも、汎用の任意のプロパティ クエリでもありません。
 
 <a id="api-uo-getint"></a>
-### [UO.GetInt](JA-UO-Topic-character#uo-getint)
+### [UO.GetInt](JA-UO-Topic-character-Part-2#uo-getint)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -756,14 +756,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-isfemale"></a>
-### [UO.IsFemale](JA-UO-Topic-character-Part-2#uo-isfemale)
+### [UO.IsFemale](JA-UO-Topic-character-Part-3#uo-isfemale)
 
 [キャラクター](JA-UO-Topic-character)
 
 true 選択したキャラクターまたはクリーチャーに女性の性別フラグが設定されている場合。それ以外の場合は、false。
 
 <a id="api-uo-isflying"></a>
-### [UO.IsFlying](JA-UO-Topic-character-Part-2#uo-isflying)
+### [UO.IsFlying](JA-UO-Topic-character-Part-3#uo-isflying)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -1057,14 +1057,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 この実装では、find distance (検索距離)、grablay (ミリ秒単位のキャリー遅延)、equipfordress (Dress での装備モード) の 3 つの名前付き設定のみが変更されます。名前は大文字と小文字を区別せずに比較されます。数値オーバーロードと文字列オーバーロードは同じパスを使用します。文字列は 0x/0X をサポートし、無効な数値は 0 になります。不明な名前は設定を変更せず、エラーも引き起こしません。これは、すべての 310 ランタイム値の汎用セッターではありません。
 
 <a id="api-uo-setarextparams"></a>
-### [UO.SetARExtParams](JA-UO-Topic-character-Part-3#uo-setarextparams)
+### [UO.SetARExtParams](JA-UO-Topic-character-Part-4#uo-setarextparams)
 
 [キャラクター](JA-UO-Topic-character)
 
 The values are no longer stored as inert runtime-only strings. C# passes them into the actual ClassicUO reconnect selection pipeline:
 
 <a id="api-uo-setarm"></a>
-### [UO.SetArm](JA-UO-Topic-character-Part-3#uo-setarm)
+### [UO.SetArm](JA-UO-Topic-character-Part-4#uo-setarm)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -1155,14 +1155,14 @@ season_num に従って季節を設定します。 0 - デフォルト (現在) 
 Controls automatic diagnostic output to the Info Window. When silent mode is disabled (`false`), Gump description/query helpers may both return their data and mirror the lines into the Info Window. When silent mode is enabled (`true`), those helpers return data without automatic Info Window output.
 
 <a id="api-uo-setstatlockstate"></a>
-### [UO.SetStatLockState](JA-UO-Topic-character-Part-3#uo-setstatlockstate)
+### [UO.SetStatLockState](JA-UO-Topic-character-Part-4#uo-setstatlockstate)
 
 [キャラクター](JA-UO-Topic-character)
 
 キャラクターの特性のロック状態を変更するリクエストをサーバーに送信します。
 
 <a id="api-uo-setstatstate"></a>
-### [UO.SetStatState](JA-UO-Topic-character-Part-3#uo-setstatstate)
+### [UO.SetStatState](JA-UO-Topic-character-Part-4#uo-setstatstate)
 
 [キャラクター](JA-UO-Topic-character)
 

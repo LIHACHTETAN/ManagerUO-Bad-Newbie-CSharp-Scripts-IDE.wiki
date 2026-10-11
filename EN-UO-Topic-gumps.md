@@ -105,6 +105,18 @@ Adds the numeric ID gump to the local exception list used by `UO.GetGumpInfo`.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-addgumpignorebyid-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.AddGumpIgnoreByID");
+UO.AddGumpIgnoreByID(123);
+```
+
 <a name="uo-addgumpignorebyid-1-eliminate-gump-with-id-123-from-the-result-of-uogetgumpinfo---direct-script"></a>
 #### 1. Eliminate gump with ID 123 from the result of UO.GetGumpInfo. - direct script
 
@@ -200,6 +212,18 @@ Adds serial gump to the local exception list used by `UO.GetGumpInfo`.
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-addgumpignorebyserial-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.AddGumpIgnoreBySerial");
+UO.AddGumpIgnoreBySerial(1073741824);
+```
 
 <a name="uo-addgumpignorebyserial-1-eliminate-gump-with-serial-1073741824-from-the-result-uogetgumpinfo---direct-script"></a>
 #### 1. Eliminate gump with serial 1073741824 from the result UO.GetGumpInfo. - direct script
@@ -299,6 +323,18 @@ void - no return value.
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-cancelgump-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.CancelGump");
+UO.CancelGump();
+```
 
 <a name="uo-cancelgump-1-close-last-gump---direct-script"></a>
 #### 1. Close last gump - direct script
@@ -403,6 +439,18 @@ void - no return value.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-cleargumpsignore-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.ClearGumpsIgnore");
+UO.ClearGumpsIgnore();
+```
+
 <a name="uo-cleargumpsignore-1-clear-state---direct-script"></a>
 #### 1. Clear state - direct script
 
@@ -500,6 +548,18 @@ void - no return value.
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-closeclientgump-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.CloseClientGump");
+UO.CloseClientGump(UO.GetGumpID(0));
+```
 
 <a name="uo-closeclientgump-1-close-first-gump-by-id---direct-script"></a>
 #### 1. Close first gump by ID - direct script
@@ -618,6 +678,18 @@ The type of the result depends on the identifier. int: buttonlen — number of r
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getgump-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetGump("gumpid");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getgump-1-read-id-of-the-selected-window---direct-script"></a>
 #### 1. Read ID of the selected window - direct script
@@ -741,6 +813,18 @@ Array<string> - descriptions of regular buttons. [] - invalid index or no matchi
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getgumpbuttonsdescription-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetGumpButtonsDescription(0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getgumpbuttonsdescription-1-read-first-line---direct-script"></a>
 #### 1. Read first line - direct script
 
@@ -862,6 +946,18 @@ int >= 0 — number of windows, not the index of the last window. 0 — the list
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getgumpcount-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetGumpCount();
+UO.Print("GetGumpCount: " + Convert.ToString(result));
+```
+
 <a name="uo-getgumpcount-1-check-for-server-windows---direct-script"></a>
 #### 1. Check for server windows - direct script
 
@@ -981,6 +1077,18 @@ Array<string> - descriptions of all living elements, including nested ones. [] -
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getgumpfulllines-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetGumpFullLines(0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getgumpfulllines-1-read-first-line---direct-script"></a>
 #### 1. Read first line - direct script
@@ -1104,6 +1212,18 @@ int — 32-bit window type identifier GumpID. 0 is an invalid index (serial=0 ma
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getgumpid-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetGumpID(0);
+UO.Print("GetGumpID: " + Convert.ToString(result));
+```
+
 <a name="uo-getgumpid-1-show-id-in-hex---direct-script"></a>
 #### 1. Show ID in hex - direct script
 
@@ -1222,6 +1342,18 @@ Array - exactly five elements: [0] int serial; [1] int GumpID; [2] Array<string>
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getgumpinfo-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetGumpInfo(0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getgumpinfo-1-read-both-id---direct-script"></a>
 #### 1. Read both ID - direct script
@@ -1359,6 +1491,18 @@ int — 32-bit serial of the window instance/owner. 0 is an invalid index (seria
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getgumpserial-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetGumpSerial(0);
+UO.Print("GetGumpSerial: " + Convert.ToString(result));
+```
+
 <a name="uo-getgumpserial-1-show-id-in-hex---direct-script"></a>
 #### 1. Show ID in hex - direct script
 
@@ -1471,6 +1615,18 @@ Array<string> - descriptions of text elements and buttons. [] - invalid index or
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getgumpshortlines-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetGumpShortLines(0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getgumpshortlines-1-read-first-line---direct-script"></a>
 #### 1. Read first line - direct script
@@ -1595,6 +1751,18 @@ Array<string> — non-empty texts of labels, HTML, input fields and switch label
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getgumptextlines-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetGumpTextLines(0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getgumptextlines-1-read-first-line---direct-script"></a>
 #### 1. Read first line - direct script
 
@@ -1715,6 +1883,18 @@ int >= 0 — number of windows, not the index of the last window. 0 — the list
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getgumpscount-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetGumpsCount();
+UO.Print("GetGumpsCount: " + Convert.ToString(result));
+```
 
 <a name="uo-getgumpscount-1-check-for-windows---direct-script"></a>
 #### 1. Check for windows - direct script
@@ -1841,6 +2021,18 @@ void - returns nothing: neither success, nor a new value, nor server confirmatio
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-gumpautocheckbox-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.GumpAutoCheckBox");
+UO.GumpAutoCheckBox(33, 1);
+```
+
 <a name="uo-gumpautocheckbox-1-immediate-filling---direct-script"></a>
 #### 1. Immediate filling - direct script
 
@@ -1942,6 +2134,18 @@ void - returns nothing: neither success, nor a new value, nor server confirmatio
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-gumpautoradiobutton-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.GumpAutoRadiobutton");
+UO.GumpAutoRadiobutton(33, 1);
+```
 
 <a name="uo-gumpautoradiobutton-1-immediate-filling---direct-script"></a>
 #### 1. Immediate filling - direct script
@@ -2046,6 +2250,18 @@ void - returns nothing: neither success, nor a new value, nor server confirmatio
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-gumpautotextentry-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.GumpAutoTextEntry");
+UO.GumpAutoTextEntry(33, "500");
+```
+
 <a name="uo-gumpautotextentry-1-immediate-filling---direct-script"></a>
 #### 1. Immediate filling - direct script
 
@@ -2148,6 +2364,18 @@ int — 1, if the corresponding window exists now; 0 otherwise. Does not return 
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-gumpexists-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GumpExists(0x87654321);
+UO.Print("GumpExists: " + Convert.ToString(result));
+```
 
 <a name="uo-gumpexists-1-check-known-id---direct-script"></a>
 #### 1. Check known ID - direct script
@@ -2264,6 +2492,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-gumpobject-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.GumpObject");
+UO.GumpObject(0);
+```
+
 <a name="uo-gumpobject-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -2378,6 +2618,18 @@ int — 1, if the list is not empty; 0 if empty. This is a sign of availability,
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-isgump-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.IsGump();
+UO.Print("IsGump: " + Convert.ToString(result));
+```
 
 <a name="uo-isgump-1-conditional-read---direct-script"></a>
 #### 1. Conditional Read - Direct Script
@@ -2495,6 +2747,18 @@ int — 1, if the window exists and CanCloseWithRightClick is enabled; otherwise
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-isgumpcanbeclosed-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.IsGumpCanBeClosed(0);
+UO.Print("IsGumpCanBeClosed: " + Convert.ToString(result));
+```
+
 <a name="uo-isgumpcanbeclosed-1-conditional-close---direct-script"></a>
 #### 1. Conditional close - direct script
 
@@ -2608,6 +2872,18 @@ The type of the result depends on the identifier. int: buttonlen — number of r
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-lastgump-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.LastGump("gumpid");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-lastgump-1-read-id-of-the-selected-window---direct-script"></a>
 #### 1. Read ID of the selected window - direct script
@@ -2733,6 +3009,18 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-numgumpbutton-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.NumGumpButton(0, 77);
+UO.Print("NumGumpButton: " + Convert.ToString(result));
+```
+
 <a name="uo-numgumpbutton-1-press-a-well-known-button---direct-script"></a>
 #### 1. Press a well-known button - direct script
 
@@ -2853,6 +3141,18 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-numgumpcheckbox-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.NumGumpCheckBox(0, 33, 1);
+UO.Print("NumGumpCheckBox: " + Convert.ToString(result));
+```
+
 <a name="uo-numgumpcheckbox-1-set-the-value-and-check-the-result---direct-script"></a>
 #### 1. Set the value and check the result - direct script
 
@@ -2969,6 +3269,18 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-numgumpradiobutton-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.NumGumpRadiobutton(0, 33, 1);
+UO.Print("NumGumpRadiobutton: " + Convert.ToString(result));
+```
 
 <a name="uo-numgumpradiobutton-1-set-the-value-and-check-the-result---direct-script"></a>
 #### 1. Set the value and check the result - direct script
@@ -3087,6 +3399,18 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-numgumptextentry-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.NumGumpTextEntry(0, 33, "500");
+UO.Print("NumGumpTextEntry: " + Convert.ToString(result));
+```
+
 <a name="uo-numgumptextentry-1-set-the-value-and-check-the-result---direct-script"></a>
 #### 1. Set the value and check the result - direct script
 
@@ -3199,6 +3523,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-selectgump-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.SelectGump");
+UO.SelectGump(0);
+```
 
 <a name="uo-selectgump-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
@@ -3323,6 +3659,18 @@ int — 1, if a live server gump is found and the response is called; 0 if the w
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-sendgumpselect-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.SendGumpSelect(100);
+UO.Print("SendGumpSelect: " + Convert.ToString(result));
+```
 
 <a name="uo-sendgumpselect-1-reply-to-selected-window---direct-script"></a>
 #### 1. Reply to selected window - direct script
@@ -3455,6 +3803,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-setgump-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.SetGump");
+UO.SetGump("checkbox", 0, 1);
+```
 
 <a name="uo-setgump-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
@@ -3604,6 +3964,18 @@ void - returns nothing: neither success, nor a new value, nor server confirmatio
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-waitgump-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.WaitGump");
+UO.WaitGump(100);
+```
+
 <a name="uo-waitgump-1-one-answer---direct-script"></a>
 #### 1. One answer - direct script
 
@@ -3713,6 +4085,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-waitgumpcheck-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.WaitGumpCheck");
+UO.WaitGumpCheck(0, 1);
+```
 
 <a name="uo-waitgumpcheck-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
@@ -3837,6 +4221,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-waitgumpentry-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.WaitGumpEntry");
+UO.WaitGumpEntry(0, "Example");
+```
 
 <a name="uo-waitgumpentry-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script

@@ -6,6 +6,32 @@
 
 代替画像を結合します。これはパターン コンビネータであり、論理演算子 || ではありません。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = 2;
+System.Console.WriteLine(value is 1 or 2);
+```
+
+結果:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

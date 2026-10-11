@@ -6,6 +6,31 @@
 
 Объявляет член, реализуемый вне C#-кода; типично для native interop через DllImport. extern alias задает внешний assembly-псевдоним.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+class NativeMethods
+{
+    [System.Runtime.InteropServices.DllImport("kernel32.dll")]
+    public static extern uint GetCurrentProcessId();
+}
+```
+
+Только объявление: код компилируется как библиотека; для запуска нужен вызов из Main.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

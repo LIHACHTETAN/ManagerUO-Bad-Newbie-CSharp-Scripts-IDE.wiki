@@ -6,6 +6,32 @@
 
 Создает или повторно выбрасывает исключение. throw; в catch сохраняет исходный стек.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+try { throw new System.InvalidOperationException("Stop"); }
+catch (System.InvalidOperationException error) { System.Console.WriteLine(error.Message); }
+```
+
+Результат:
+
+```text
+Stop
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

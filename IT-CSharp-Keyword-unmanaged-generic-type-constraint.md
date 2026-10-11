@@ -6,6 +6,35 @@
 
 Il vincolo where T: non gestito consente solo tipi di valore senza riferimenti gestiti nella loro composizione. Ti consente di utilizzare sizeof(T) e T* in un contesto non sicuro consentito. Si tratta di un vincolo di tipo, non di una convenzione di chiamata di funzione. Non è combinato con una struttura separata o new().
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Size<T>() where T : unmanaged
+{
+    unsafe { return sizeof(T); }
+}
+System.Console.WriteLine(Size<int>());
+```
+
+Risultato:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

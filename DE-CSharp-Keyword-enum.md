@@ -6,6 +6,33 @@
 
 Deklarieren Sie benannte Ganzzahlwerte. Flags beschreiben unabhängige Bits, prüfen jedoch nicht automatisch, ob die Werte gültig sind.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+State state = State.Ready;
+System.Console.WriteLine(state);
+enum State { Idle, Ready }
+```
+
+Ergebnis:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

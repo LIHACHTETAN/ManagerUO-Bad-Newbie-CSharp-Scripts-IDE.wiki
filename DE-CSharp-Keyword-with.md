@@ -6,6 +6,34 @@
 
 Erstellt eine geänderte Kopie eines Datensatzes, einer Struktur oder eines anonymen Objekts. Eingebettete Links werden oberflächlich kopiert.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var original = new Item("ore", 1);
+var copy = original with { Count = 3 };
+System.Console.WriteLine($"{original.Count}:{copy.Count}");
+record Item(string Name, int Count);
+```
+
+Ergebnis:
+
+```text
+1:3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

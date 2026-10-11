@@ -6,6 +6,33 @@
 
 Si riferisce a un membro della classe base o al relativo costruttore.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Child().Label);
+class Parent { public virtual string Label => "Parent"; }
+class Child : Parent { public override string Label => base.Label + "/Child"; }
+```
+
+Risultato:
+
+```text
+Parent/Child
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

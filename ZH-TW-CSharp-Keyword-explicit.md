@@ -6,6 +6,36 @@
 
 聲明需要明確強制轉換的自訂轉換；可能會遺失資料或驗證登入。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Count count = (Count)7;
+System.Console.WriteLine(count.Value);
+readonly record struct Count(int Value)
+{
+    public static explicit operator Count(int value) => new(value);
+}
+```
+
+結果:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

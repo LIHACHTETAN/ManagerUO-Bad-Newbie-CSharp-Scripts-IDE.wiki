@@ -6,6 +6,34 @@
 
 LINQ クエリの要素を論理条件でフィルターします。一般的な制限ではありません。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values where n > 1 select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+結果:
+
+```text
+2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

@@ -90,6 +90,18 @@ void - 값이 없습니다. 이는 true/false 또는 서버 확인이 아닌 쓰
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-bookcleartext-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.BookClearText");
+UO.BookClearText();
+```
+
 <a name="uo-bookcleartext-1-직접-신청---직접-스크립트"></a>
 #### 1. 직접 신청 - 직접 스크립트
 
@@ -198,6 +210,18 @@ string — 페이지 줄은 개행 문자로 구분되며 끝에 빈 줄이 없�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-bookgetpagetext-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.BookGetPageText(1);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-bookgetpagetext-1-직접-신청---직접-스크립트"></a>
 #### 1. 직접 신청 - 직접 스크립트
@@ -322,6 +346,18 @@ void - 값이 없습니다. 이는 true/false 또는 서버 확인이 아닌 쓰
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-booksetheader-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.BookSetHeader");
+UO.BookSetHeader("Mining route", "Alice");
+```
+
 <a name="uo-booksetheader-1-직접-신청---직접-스크립트"></a>
 #### 1. 직접 신청 - 직접 스크립트
 
@@ -437,6 +473,18 @@ void - 값이 없습니다. 이는 true/false 또는 서버 확인이 아닌 쓰
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-booksetpagetext-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.BookSetPageText");
+UO.BookSetPageText(2, "Camp A");
+```
 
 <a name="uo-booksetpagetext-1-직접-신청---직접-스크립트"></a>
 #### 1. 직접 신청 - 직접 스크립트
@@ -582,6 +630,18 @@ void - 값이 없습니다. 이는 true/false 또는 서버 확인이 아닌 쓰
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-booksettext-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.BookSetText");
+UO.BookSetText("Camp A\nReturn home");
+```
 
 <a name="uo-booksettext-1-직접-신청---직접-스크립트"></a>
 #### 1. 직접 신청 - 직접 스크립트

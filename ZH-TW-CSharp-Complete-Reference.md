@@ -6,6 +6,33 @@
 
 [實用指南](ZH-TW-CSharp-Language-Manual) · [程式結構](ZH-TW-CSharp-Structure) ​​· [群組UO](ZH-TW-UO-API-by-Topic)
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 2;
+count += 3;
+System.Console.WriteLine(count);
+```
+
+結果:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 關鍵字和上下文
 
 |建築 |解釋與完整範例 |狀態 |

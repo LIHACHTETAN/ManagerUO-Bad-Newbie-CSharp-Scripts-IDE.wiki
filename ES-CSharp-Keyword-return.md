@@ -6,6 +6,32 @@
 
 Termina el método o función actual; devuelve el resultado de un método que no es void.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Double(int value) { return value * 2; }
+System.Console.WriteLine(Double(4));
+```
+
+Resultado:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

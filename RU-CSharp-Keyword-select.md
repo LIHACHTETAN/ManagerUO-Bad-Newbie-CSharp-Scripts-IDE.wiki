@@ -6,6 +6,34 @@
 
 Формирует результат для каждого элемента LINQ-запроса: значение, новый тип или анонимный объект.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values select n * 2;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Результат:
+
+```text
+2,4,6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

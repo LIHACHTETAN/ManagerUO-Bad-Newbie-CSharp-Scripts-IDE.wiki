@@ -12,6 +12,1202 @@
 
 ---
 
+<a name="uo-resistpoison"></a>
+## UO.ResistPoison
+
+[Українська](UO-Topic-character-Part-4#uo-resistpoison) · [Русский](RU-UO-Topic-character-Part-4#uo-resistpoison) · [English](EN-UO-Topic-character-Part-4#uo-resistpoison) · [Deutsch](DE-UO-Topic-character-Part-4#uo-resistpoison) · [Français](FR-UO-Topic-character-Part-4#uo-resistpoison) · [Italiano](IT-UO-Topic-character-Part-4#uo-resistpoison) · [Español](ES-UO-Topic-character-Part-4#uo-resistpoison) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-resistpoison) · [日本語](JA-UO-Topic-character-Part-4#uo-resistpoison) · [한국어](KO-UO-Topic-character-Part-4#uo-resistpoison)
+
+<a name="uo-resistpoison-signatures-c"></a>
+### Signatures C#
+
+```csharp
+int UO.ResistPoison();
+```
+
+Lit le champ de résistance du personnage actuel : poison.
+
+<a name="uo-resistpoison-paramètres"></a>
+### Paramètres
+
+Il n'y a pas de paramètres.
+
+<a name="uo-resistpoison-valeur-de-retour"></a>
+### Valeur de retour
+
+int est la valeur d'état signée, -32768..32767 dans le modèle client. La valeur négative est conservée. 0 peut être une réelle résistance, un manque de données ou un joueur manquant/détruit ; GetResist donne également 0 pour un sélecteur inconnu. Ce n'est pas bool, ID, une limite de compétence ou de résistance. 1 signifie un point, pas un succès.
+
+<a name="uo-resistpoison-comportement"></a>
+### Comportement
+
+- La commande ne prend aucun argument. Utilisez les signatures exactes ci-dessus.
+- La lecture sur le fil de jeu prend Player.PoisonResistance si le joueur actuel existe et n'a pas été détruit ; sinon 0. L'équipement n'est pas trié, les bonus ne sont pas recalculés, le statut n'est pas demandé et il n'y a pas d'attente de mises à jour. Un fantôme présent n'est pas égal à un joueur détruit.
+- Les champs élémentaires sont disponibles en CharacterStatus étendu (0x11), type >= 4. La commande elle-même ne vérifie pas l'époque du serveur. Le statut Compact/ancien sans ces champs quitte le cache précédent ; Le nouveau joueur est initialement 0. La résistance au poison n'est pas un drapeau Poisoned ; Ce n'est pas non plus une compétence de Résistance aux Sorts.
+- CharacterStatus vérifie le corps requis avant de changer le nom, la santé et les propres caractéristiques, puis traduit chaque mot de résistance en un Int16 signé. Un corps obligatoire tronqué ne modifie pas les données précédentes. Le type de queue facultatif 6 conserve les mêmes règles ; les commandes de résistance n'en lisent pas les limites maximales.
+- Chaque appel lit à nouveau les données locales. La variable stocke l'instantané ; les lectures individuelles peuvent recevoir différentes mises à jour du serveur. Un résultat non nul ne teste pas la connexion. Zéro peut être une valeur ou aucune donnée.
+- RegisterCharacterGetterAliases ajoute les fonctions sans argument manquantes et les noms en ligne pour le champ. Les branches de compatibilité existantes lisent le même champ de pont. La casse du nom n'a pas d'importance ; intrinsèque sans parenthèses est lu à nouveau s'il n'est pas remplacé par une variable.
+
+<a name="uo-resistpoison-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-resistpoison-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.ResistPoison();
+UO.Print("ResistPoison: " + Convert.ToString(result));
+```
+
+<a name="uo-resistpoison-1-imprimer-la-valeur-enregistrée---script-direct"></a>
+#### 1. Imprimer la valeur enregistrée - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- value stocke le résultat d’un appel. Convert.ToString formate le numéro du journal. Il n'y a pas d'arguments : vous pouvez lire votre propre personnage.
+
+```csharp
+var value = UO.ResistPoison();
+UO.Print("PoisonResistance: " + Convert.ToString(value));
+```
+
+<a name="uo-resistpoison-2-comparez-deux-images---fonction-de-script"></a>
+#### 2. Comparez deux images - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Entre avant et après, il y a UO.Wait(500) millisecondes ; la différence peut être négative. Les mises à jour intermédiaires peuvent être manquées. La pause fait référence à l'exemple, pas au délai API.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.ResistPoison();
+    await Delay(500);
+    var after = UO.ResistPoison();
+    var difference = after - before;
+    UO.Print("Resistance change: " + Convert.ToString(difference));
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```
+
+<a name="uo-resistpoison-3-fonction-de-test-de-résistance-minimale-complète---classe-de-script"></a>
+#### 3. Fonction de test de résistance minimale complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- minimum=50 est un exemple d'exigence, pas de limite client. ResistanceAtLeast rejette le Player manquant, lit une valeur et renvoie bool : true ou false si valeur >= minimum. The resistance itself is not bool. La fonction est entièrement déclarée ci-dessous.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(Truth(ResistanceAtLeast(50)) == true))
+        {
+            UO.Print("Local resistance requirement met");
+        }
+        else
+        {
+            UO.Print("Requirement not met or no player");
+        }
+
+        return null;
+    }
+
+    dynamic ResistanceAtLeast(dynamic minimum)
+    {
+        if (Truth(UO.Self() == 0))
+        {
+            return false;
+        }
+
+        var value = UO.ResistPoison();
+        return value >= minimum;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-self"></a>
+## UO.Self
+
+[Українська](UO-Topic-character-Part-4#uo-self) · [Русский](RU-UO-Topic-character-Part-4#uo-self) · [English](EN-UO-Topic-character-Part-4#uo-self) · [Deutsch](DE-UO-Topic-character-Part-4#uo-self) · [Français](FR-UO-Topic-character-Part-4#uo-self) · [Italiano](IT-UO-Topic-character-Part-4#uo-self) · [Español](ES-UO-Topic-character-Part-4#uo-self) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-self) · [日本語](JA-UO-Topic-character-Part-4#uo-self) · [한국어](KO-UO-Topic-character-Part-4#uo-self)
+
+<a name="uo-self-signatures-c"></a>
+### Signatures C#
+
+```csharp
+int UO.Self();
+```
+
+Renvoie ID du caractère actuel.
+
+<a name="uo-self-paramètres"></a>
+### Paramètres
+
+Il n'y a pas de paramètres.
+
+<a name="uo-self-valeur-de-retour"></a>
+### Valeur de retour
+
+int - serial/ID, pas graphic/type, couche, nombre d'éléments ou bool. 0—il n'y a aucun objet actuel. Tous les bits 32 serial sont sauvegardés ; vérifiez != 0, pas == true ou > 0. Le résultat enregistré n'est pas lui-même mis à jour. Lit World.Player.Serial ; un joueur disparu ou détruit donne 0. La mort est différente de la suppression : le fantôme présent conserve le ID du personnage.
+
+<a name="uo-self-comportement"></a>
+### Comportement
+
+- Il n'y a pas de paramètres. Lit les données locales via Invoke sur le flux du jeu ; l'annulation du script interrompt l'attente de ce thread. N'envoie pas le colis, n'ouvre pas le conteneur/cible et ne transfère pas l'article.
+- Le self/backpack intégré sans parenthèses est relu à moins qu'il ne soit remplacé par une variable de script. Les noms de chaînes sont traités par la commande de réception. Dans la destination de transport, "self" signifie le sac à dos et UO.Self() renvoie le serial du personnage. Pour le conteneur ID, utilisez explicitement UO.Backpack().
+- World.Clear supprime le joueur ; les lectures ultérieures donnent 0. Entrer dans le monde ou changer de sac équipé peut changer ID. Les lectures individuelles ne sont pas atomiques. Un ID différent de zéro ne prouve pas la connexion, la résolution du serveur ou le chargement du contenu.
+
+<a name="uo-self-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-self-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Self();
+UO.Print("Self: " + Convert.ToString(result));
+```
+
+<a name="uo-self-1-lire-et-afficher-id---script-direct"></a>
+#### 1. Lire et afficher ID - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- id stocke le résultat d'un appel ; HEX formate serial pour le journal. L’exemple ne sélectionne ni n’utilise rien.
+
+```csharp
+var id = UO.Self();
+UO.Print("ID: " + Hex(id));
+
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+```
+
+<a name="uo-self-2-détecter-le-changement-id---fonction-de-script"></a>
+#### 2. Détecter le changement ID - Fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- avant/après sont lus à des intervalles de 250 ms. UO.Wait ajouté à titre d'exemple uniquement. L'égalité signifie un ID final identique ; des changements intermédiaires peuvent être manqués.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.Self();
+    await Delay(250);
+    var after = UO.Self();
+    if (Truth(before != after))
+    {
+        UO.Print("ID changed: " + Hex(after));
+    }
+
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-self-3-fonction-complète-isownserial---classe-de-script"></a>
+#### 3. Fonction complète IsOwnSerial - classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- candidat - enregistré ID LastTarget. IsOwnSerial (candidat) prend un serial et renvoie bool : true pour le propre ID actuel non nul, sinon false. La définition de la fonction est donnée dans son intégralité ; la cible ne change pas.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var candidate = UO.LastTarget();
+        if (Truth(Truth(IsOwnSerial(candidate)) == true))
+        {
+            UO.Print("Own object selected");
+        }
+        else
+        {
+            UO.Print("Different object or no own object");
+        }
+
+        return null;
+    }
+
+    dynamic IsOwnSerial(dynamic candidate)
+    {
+        var current = UO.Self();
+        return Truth(current != 0) && Truth(current == candidate);
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-setarextparams"></a>
+## UO.SetARExtParams
+
+[Українська](UO-Topic-character-Part-4#uo-setarextparams) · [Русский](RU-UO-Topic-character-Part-4#uo-setarextparams) · [English](EN-UO-Topic-character-Part-4#uo-setarextparams) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setarextparams) · [Français](FR-UO-Topic-character-Part-4#uo-setarextparams) · [Italiano](IT-UO-Topic-character-Part-4#uo-setarextparams) · [Español](ES-UO-Topic-character-Part-4#uo-setarextparams) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setarextparams) · [日本語](JA-UO-Topic-character-Part-4#uo-setarextparams) · [한국어](KO-UO-Topic-character-Part-4#uo-setarextparams)
+
+<a name="uo-setarextparams-signatures-c"></a>
+### Signatures C#
+
+```csharp
+void UO.SetARExtParams();
+void UO.SetARExtParams(object? arg0);
+void UO.SetARExtParams(object? arg0, object? arg1);
+void UO.SetARExtParams(object? arg0, object? arg1, object? arg2);
+```
+
+Spécifie un serveur dans la liste des fragments et un caractère pour une connexion ultérieure. Utile lorsque le script doit être reconnecté par un certain personnage du même compte.
+
+<a name="uo-setarextparams-paramètres"></a>
+### Paramètres
+
+- `ShardName` — Nom d'affichage facultatif du serveur dans la liste de connexion, pas IP ou port. Une valeur vide ou manquante est prise par le ShardName actuel. Les espaces autour des bords sont supprimés.
+- `CharName` - Nom facultatif d'un personnage de compte existant. Une valeur vide ou manquante prend le nom self si elle est connue. Il s'agit du nom, pas du numéro d'emplacement ou de serial ; un nom non vide est prioritaire sur un emplacement de profil.
+- `UseAtEveryConnect` - Indicateur facultatif : false/0 par défaut - sélection unique ; true/1 ou autre entier non nul : enregistrez la sélection pour les connexions futures dans cette session.
+
+<a name="uo-setarextparams-valeur-de-retour"></a>
+### Valeur de retour
+
+void - aucune valeur. Il s'agit de configurer l'entrée suivante, sans confirmer la connexion ou l'existence du personnage.
+
+<a name="uo-setarextparams-comportement"></a>
+### Comportement
+
+- Dans le gestionnaire, les noms occasionnels sont enregistrés lors des tentatives de réseau infructueuses et ne sont consommés qu'après l'entrée dans le monde. La prochaine connexion revient aux paramètres du profil. Un choix persistant dure jusqu'à la fin d'un nouveau paramètre ou jusqu'à la fin du propriétaire de la session ; Le fichier de profil du gestionnaire n'est pas écrasé. Le nouveau paramètre lors de la connexion s'applique à la prochaine connexion et n'est pas perdu une fois la connexion en cours terminée.
+- Dans un client graphique distinct, le serveur est enregistré sous LastServerName, le personnage est enregistré sous LastCharacterManager. Après une connexion réussie, le personnage devient également le dernier utilisé : la disponibilité ne signifie pas un retour automatique au caractère précédent. Le remplacement permanent vit dans le processus actuel.
+- La commande elle-même n'active pas la reconnexion automatique et ne rompt pas la connexion. Pour ce faire, SetARStatus, Connect et Disconnect sont utilisés séparément. Les noms doivent être présents dans les listes de serveurs ; la comparaison n'est pas sensible à la casse. Si la saisie automatique des caractères est désactivée dans le gestionnaire, la sélection manuelle demeure. Le nom self peut ne pas être connu hors ligne : spécifiez explicitement les noms. La commande ne modifie pas le compte, le mot de passe, IP, le port et le cryptage ; les valeurs vides sans nom actuel disponible n'effacent pas la sélection précédemment définie.
+
+<a name="uo-setarextparams-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-setarextparams-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.SetARExtParams");
+UO.SetARExtParams("", "", true);
+```
+
+<a name="uo-setarextparams-1-setarextparams---1---script-direct"></a>
+#### 1. SetARExtParams - 1 - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Le premier exemple ne fonctionne qu'en ligne. Les deux lignes vides prennent les noms actuels ; true les enregistre pour les connexions répétées, SetARStatus(true) active la politique de reconnexion automatique. Il n'y a pas de reconnexion immédiate.
+
+```csharp
+if (!(Truth(UO.Connected())))
+{
+    return null;
+}
+UO.SetARExtParams("", "", true);
+UO.SetARStatus(true);
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-setarextparams-2-setarextparams--2--fonction-de-script"></a>
+#### 2. SetARExtParams — 2 — fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Le deuxième exemple sélectionne Exemple de caractère uniquement si ce nom est dans le vrai GetCharsListForShard. Le tableau est indexé avec 0 ; ToLowerInvariant compare les noms sans tenir compte de la casse. false signifie une entrée réussie, après la configuration, la reconnexion automatique est activée et Disconnect est appelé. Remplacez le nom par le vôtre. S'il n'y a pas de nom, la connexion est conservée. La pause automatique peut retarder le retour jusqu'à ce que la connexion soit rétablie.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (!(Truth(UO.Connected())))
+    {
+        return null;
+    }
+
+    var wanted = "Example Character";
+    var names = UO.GetCharsListForShard();
+    var i = 0;
+    while (Truth(i < ArrayLength(names)))
+    {
+        if (Truth(Convert.ToString(names[i]) == Convert.ToString(wanted)))
+        {
+            UO.SetARExtParams("", names[i], false);
+            UO.SetARStatus(true);
+            UO.Disconnect();
+            return null;
+        }
+
+        i += 1;
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-setarextparams-3-setarextparams---3---classe-de-scénario"></a>
+#### 3. SetARExtParams - 3 - classe de scénario
+
+**Paramètres et déroulement de l’exécution :**
+
+- Le troisième exemple est lancé à partir d’un script hors ligne en cours d’exécution. L'exemple de fragment et l'exemple de caractère sont explicitement spécifiés ; remplacez-les par de vrais noms. true préserve la sélection, false dans SetARStatus désactive les tentatives automatiques, Connect demande une entrée. Vous avez besoin des détails du compte enregistrés. Connect n'attend pas que le monde soit prêt ; Un script automatiquement mis en pause n'atteindra pas ces lignes sans reprendre.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(UO.Connected()))
+        {
+            return null;
+        }
+
+        UO.SetARExtParams("Example Shard", "Example Character", true);
+        UO.SetARStatus(false);
+        UO.Connect();
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-setarstatus"></a>
+## UO.SetARStatus
+
+[Українська](UO-Topic-character-Part-4#uo-setarstatus) · [Русский](RU-UO-Topic-character-Part-4#uo-setarstatus) · [English](EN-UO-Topic-character-Part-4#uo-setarstatus) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setarstatus) · [Français](FR-UO-Topic-character-Part-4#uo-setarstatus) · [Italiano](IT-UO-Topic-character-Part-4#uo-setarstatus) · [Español](ES-UO-Topic-character-Part-4#uo-setarstatus) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setarstatus) · [日本語](JA-UO-Topic-character-Part-4#uo-setarstatus) · [한국어](KO-UO-Topic-character-Part-4#uo-setarstatus)
+
+<a name="uo-setarstatus-signatures-c"></a>
+### Signatures C#
+
+```csharp
+void UO.SetARStatus(object? arg0);
+```
+
+Active ou désactive la reconnexion automatique.
+
+<a name="uo-setarstatus-paramètres"></a>
+### Paramètres
+
+- `Value` - 0 s'éteint ; tout entier non nul inclut.
+
+<a name="uo-setarstatus-valeur-de-retour"></a>
+### Valeur de retour
+
+void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confirme pas l'action du serveur.
+
+<a name="uo-setarstatus-comportement"></a>
+### Comportement
+
+- Bridge.SetAutoReconnect modifie le paramètre de reconnexion automatique. La valeur est interprétée comme activée != 0; Il n’y a pas de connexion/déconnexion immédiate au serveur.
+- Modifie le paramètre client. La valeur n'est pas le résultat d'un test de connexion et ne confirme pas le traitement par le serveur.
+
+<a name="uo-setarstatus-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-setarstatus-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.SetARStatus");
+UO.SetARStatus(1);
+```
+
+<a name="uo-setarstatus-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Active ou désactive la reconnexion automatique.
+
+```csharp
+UO.SetARStatus(1);
+```
+
+<a name="uo-setarstatus-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Bridge.SetAutoReconnect modifie le paramètre de reconnexion automatique. La valeur est interprétée comme activée != 0; Il n’y a pas de connexion/déconnexion immédiate au serveur.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetARStatus(0);
+    return null;
+}
+```
+
+<a name="uo-setarstatus-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Modifie le paramètre client. La valeur n'est pas le résultat d'un test de connexion et ne confirme pas le traitement par le serveur.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyMode(1);
+        return null;
+    }
+
+    void ApplyMode(dynamic mode)
+    {
+        UO.SetARStatus(mode);
+    }
+}
+```
+
+---
+
+<a name="uo-setarm"></a>
+## UO.SetArm
+
+[Українська](UO-Topic-character-Part-4#uo-setarm) · [Русский](RU-UO-Topic-character-Part-4#uo-setarm) · [English](EN-UO-Topic-character-Part-4#uo-setarm) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setarm) · [Français](FR-UO-Topic-character-Part-4#uo-setarm) · [Italiano](IT-UO-Topic-character-Part-4#uo-setarm) · [Español](ES-UO-Topic-character-Part-4#uo-setarm) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [日本語](JA-UO-Topic-character-Part-4#uo-setarm) · [한국어](KO-UO-Topic-character-Part-4#uo-setarm)
+
+<a name="uo-setarm-signatures-c"></a>
+### Signatures C#
+
+```csharp
+void UO.SetArm(object? arg0);
+```
+
+Mémorise l'arme et le bouclier actuels dans un ensemble nommé.
+
+<a name="uo-setarm-paramètres"></a>
+### Paramètres
+
+- `name` — Nom de chaîne de l'ensemble, tel que « voyage » ou « bataille ». Les noms ne sont pas sensibles à la casse. Les ensembles de vêtements et d'armes sont conservés séparément : le même nom est autorisé dans les deux cas. Ce n'est pas une chose ID ou un nom de fichier. Seul SetDress autorise l'absence de nom : alors un ensemble séparé est enregistré pour DressSavedSet/EquipDressSet.
+
+<a name="uo-setarm-valeur-de-retour"></a>
+### Valeur de retour
+
+void - aucune valeur. Appelez sur une ligne séparée ; n'attribuez pas le résultat et ne le comparez pas à true. L'enregistrement et la suppression modifient l'entrée et non l'équipement.
+
+<a name="uo-setarm-comportement"></a>
+### Comportement
+
+- Vêtements : couches 3,4,5,6,7,8,10,12,13,14,17,18,19,20,22,23,24. Armes : 1 et 2 uniquement. Les cheveux, la barbe, le sac à dos, l'animal et la banque ne sont pas inclus dans ces ensembles.
+- Les éléments spécifiques serial déjà chargés sont enregistrés dans leurs propres couches. Enregistrer à nouveau le même nom remplace l'entrée. Les calques vides ont également du sens : une fois restaurés, les calques occupés correspondants seront libérés dans leur propre sac à dos. Par conséquent, un ensemble complètement vide enregistré supprime les éléments de ses calques.
+- L'ensemble est stocké dans l'état d'exécution. L'appel lui-même ne crée pas de fichier et ne garantit pas que l'ensemble sera transféré vers un autre profil ou un nouveau runtime. Tout d’abord, enregistrez l’ensemble souhaité dans son état utilisé. Le chargement/sauvegarde de l'état général du client est un mécanisme distinct.
+- [UO.SetDress](FR-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](FR-UO-Topic-character#uo-dress) · [UO.DressSavedSet](FR-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](FR-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](FR-UO-Topic-character#uo-arm) · [UO.DressSpeed](FR-UO-Topic-character#uo-dressspeed)
+- Dans un hôte client standard, ces données d'état sont extraites du gestionnaire GetPersistentState et sont communes aux scripts/chat/macros du même monde/profil, et n'appartiennent pas à un seul script. Un autre processus ou un InjectionRuntimeState apparemment séparé a un état différent. Charger/effacer un profil peut le remplacer ; Les serial enregistrés sont toujours comparés au monde chargé.
+
+<a name="uo-setarm-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-setarm-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.SetArm");
+UO.SetArm("battle");
+```
+
+<a name="uo-setarm-1-utilisation-directe---script-direct"></a>
+#### 1. Utilisation directe - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- La photo est prise maintenant, alors que les choses nécessaires sont déjà en place. Le défi n'équipe pas les objets du sac à dos.
+
+```csharp
+UO.SetArm("battle");
+```
+
+<a name="uo-setarm-2-noms-et-mode-de-requête---fonction-de-script"></a>
+#### 2. Noms et mode de requête - Fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Le même nom est utilisé dans différents référentiels. SetDress() stocke également l'ensemble sans nom séparément ; il ne s'agit pas d'une sélection d'un nom préalablement enregistré.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetArm("battle");
+    UO.SetDress("battle");
+    return null;
+}
+```
+
+<a name="uo-setarm-3-script-dassistance-complet---classe-de-script"></a>
+#### 3. Script d'assistance complet - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- SaveIfReady vérifie la couche de contrôle : 3 - chaussures pour les vêtements, 1 - main droite pour les armes. S'il est vide, l'instantané n'est pas écrasé. Le 1/0 renvoyé appartient à l'assistant, pas SetDress/SetArm.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        return SaveIfReady("battle");
+        return null;
+    }
+
+    dynamic SaveIfReady(dynamic name)
+    {
+        if (Truth(UO.ObjAtLayerEx(1, UO.Self()) == 0))
+        {
+            return 0;
+        }
+
+        UO.SetArm(name);
+        return 1;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-setdress"></a>
+## UO.SetDress
+
+[Українська](UO-Topic-character-Part-4#uo-setdress) · [Русский](RU-UO-Topic-character-Part-4#uo-setdress) · [English](EN-UO-Topic-character-Part-4#uo-setdress) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setdress) · [Français](FR-UO-Topic-character-Part-4#uo-setdress) · [Italiano](IT-UO-Topic-character-Part-4#uo-setdress) · [Español](ES-UO-Topic-character-Part-4#uo-setdress) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [日本語](JA-UO-Topic-character-Part-4#uo-setdress) · [한국어](KO-UO-Topic-character-Part-4#uo-setdress)
+
+<a name="uo-setdress-signatures-c"></a>
+### Signatures C#
+
+```csharp
+void UO.SetDress();
+void UO.SetDress(object? arg0);
+```
+
+Se souvient des vêtements et armures actuellement portés pour une restauration ultérieure.
+
+<a name="uo-setdress-paramètres"></a>
+### Paramètres
+
+- `name` — Nom de chaîne de l'ensemble, tel que « voyage » ou « bataille ». Les noms ne sont pas sensibles à la casse. Les ensembles de vêtements et d'armes sont conservés séparément : le même nom est autorisé dans les deux cas. Ce n'est pas une chose ID ou un nom de fichier. Seul SetDress autorise l'absence de nom : alors un ensemble séparé est enregistré pour DressSavedSet/EquipDressSet.
+
+<a name="uo-setdress-valeur-de-retour"></a>
+### Valeur de retour
+
+void - aucune valeur. Appelez sur une ligne séparée ; n'attribuez pas le résultat et ne le comparez pas à true. L'enregistrement et la suppression modifient l'entrée et non l'équipement.
+
+<a name="uo-setdress-comportement"></a>
+### Comportement
+
+- Vêtements : couches 3,4,5,6,7,8,10,12,13,14,17,18,19,20,22,23,24. Armes : 1 et 2 uniquement. Les cheveux, la barbe, le sac à dos, l'animal et la banque ne sont pas inclus dans ces ensembles.
+- Les éléments spécifiques serial déjà chargés sont enregistrés dans leurs propres couches. Enregistrer à nouveau le même nom remplace l'entrée. Les calques vides ont également du sens : une fois restaurés, les calques occupés correspondants seront libérés dans leur propre sac à dos. Par conséquent, un ensemble complètement vide enregistré supprime les éléments de ses calques.
+- L'ensemble est stocké dans l'état d'exécution. L'appel lui-même ne crée pas de fichier et ne garantit pas que l'ensemble sera transféré vers un autre profil ou un nouveau runtime. Tout d’abord, enregistrez l’ensemble souhaité dans son état utilisé. Le chargement/sauvegarde de l'état général du client est un mécanisme distinct.
+- [UO.SetDress](FR-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](FR-UO-Topic-character#uo-dress) · [UO.DressSavedSet](FR-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](FR-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](FR-UO-Topic-character#uo-arm) · [UO.DressSpeed](FR-UO-Topic-character#uo-dressspeed)
+- Dans un hôte client standard, ces données d'état sont extraites du gestionnaire GetPersistentState et sont communes aux scripts/chat/macros du même monde/profil, et n'appartiennent pas à un seul script. Un autre processus ou un InjectionRuntimeState apparemment séparé a un état différent. Charger/effacer un profil peut le remplacer ; Les serial enregistrés sont toujours comparés au monde chargé.
+
+<a name="uo-setdress-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-setdress-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.SetDress");
+UO.SetDress();
+```
+
+<a name="uo-setdress-1-utilisation-directe---script-direct"></a>
+#### 1. Utilisation directe - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- La photo est prise maintenant, alors que les choses nécessaires sont déjà en place. Le défi n'équipe pas les objets du sac à dos.
+
+```csharp
+UO.SetDress("travel");
+```
+
+<a name="uo-setdress-2-noms-et-mode-de-requête---fonction-de-script"></a>
+#### 2. Noms et mode de requête - Fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Le même nom est utilisé dans différents référentiels. SetDress() stocke également l'ensemble sans nom séparément ; il ne s'agit pas d'une sélection d'un nom préalablement enregistré.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetArm("battle");
+    UO.SetDress("battle");
+    UO.SetDress();
+    return null;
+}
+```
+
+<a name="uo-setdress-3-script-dassistance-complet---classe-de-script"></a>
+#### 3. Script d'assistance complet - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- SaveIfReady vérifie la couche de contrôle : 3 - chaussures pour les vêtements, 1 - main droite pour les armes. S'il est vide, l'instantané n'est pas écrasé. Le 1/0 renvoyé appartient à l'assistant, pas SetDress/SetArm.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        return SaveIfReady("travel");
+        return null;
+    }
+
+    dynamic SaveIfReady(dynamic name)
+    {
+        if (Truth(UO.ObjAtLayerEx(3, UO.Self()) == 0))
+        {
+            return 0;
+        }
+
+        UO.SetDress(name);
+        return 1;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-setdressspeed"></a>
+## UO.SetDressSpeed
+
+[Українська](UO-Topic-character-Part-4#uo-setdressspeed) · [Русский](RU-UO-Topic-character-Part-4#uo-setdressspeed) · [English](EN-UO-Topic-character-Part-4#uo-setdressspeed) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setdressspeed) · [Français](FR-UO-Topic-character-Part-4#uo-setdressspeed) · [Italiano](IT-UO-Topic-character-Part-4#uo-setdressspeed) · [Español](ES-UO-Topic-character-Part-4#uo-setdressspeed) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setdressspeed) · [日本語](JA-UO-Topic-character-Part-4#uo-setdressspeed) · [한국어](KO-UO-Topic-character-Part-4#uo-setdressspeed)
+
+<a name="uo-setdressspeed-signatures-c"></a>
+### Signatures C#
+
+```csharp
+void UO.SetDressSpeed(object? arg0);
+```
+
+Définit une pause entre les demandes de changement de vêtements.
+
+<a name="uo-setdressspeed-paramètres"></a>
+### Paramètres
+
+- `delayms` — int, millisecondes. La valeur est limitée à 10..10000 inclus.
+
+<a name="uo-setdressspeed-valeur-de-retour"></a>
+### Valeur de retour
+
+void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confirme pas l'action du serveur.
+
+<a name="uo-setdressspeed-comportement"></a>
+### Comportement
+
+- SetDressSpeed enregistre l'état.DressSpeed = max(10, min(10000, delayms)). Les opérations sur les ensembles sauvegardés en profitent ; la vitesse des actions autorisées par le serveur ne change pas.
+- Une valeur inférieure à 10 devient 10, une valeur supérieure à 10000 devient 10000. L’équipe ne met ni n’enlève d’objets.
+- Dans un hôte client standard, ces données d'état sont extraites du gestionnaire GetPersistentState et sont communes aux scripts/chat/macros du même monde/profil, et n'appartiennent pas à un seul script. Un autre processus ou un InjectionRuntimeState apparemment séparé a un état différent. Charger/effacer un profil peut le remplacer ; Les serial enregistrés sont toujours comparés au monde chargé.
+
+<a name="uo-setdressspeed-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-setdressspeed-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.SetDressSpeed");
+UO.SetDressSpeed(250);
+```
+
+<a name="uo-setdressspeed-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Définit une pause entre les demandes de changement de vêtements.
+
+```csharp
+UO.SetDressSpeed(250);
+```
+
+<a name="uo-setdressspeed-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- SetDressSpeed enregistre l'état.DressSpeed = max(10, min(10000, delayms)). Les opérations sur les ensembles sauvegardés en profitent ; la vitesse des actions autorisées par le serveur ne change pas.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetDressSpeed(0);
+    UO.Print(UO.DressSpeed());
+    return null;
+}
+```
+
+<a name="uo-setdressspeed-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Une valeur inférieure à 10 devient 10, une valeur supérieure à 10000 devient 10000. L’équipe ne met ni n’enlève d’objets.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.SetDressSpeed(20000);
+        UO.Print(UO.DressSpeed());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-setstatlockstate"></a>
+## UO.SetStatLockState
+
+[Українська](UO-Topic-character-Part-4#uo-setstatlockstate) · [Русский](RU-UO-Topic-character-Part-4#uo-setstatlockstate) · [English](EN-UO-Topic-character-Part-4#uo-setstatlockstate) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setstatlockstate) · [Français](FR-UO-Topic-character-Part-4#uo-setstatlockstate) · [Italiano](IT-UO-Topic-character-Part-4#uo-setstatlockstate) · [Español](ES-UO-Topic-character-Part-4#uo-setstatlockstate) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setstatlockstate) · [日本語](JA-UO-Topic-character-Part-4#uo-setstatlockstate) · [한국어](KO-UO-Topic-character-Part-4#uo-setstatlockstate)
+
+<a name="uo-setstatlockstate-signatures-c"></a>
+### Signatures C#
+
+```csharp
+void UO.SetStatLockState(object? arg0, object? arg1);
+```
+
+Demande un changement de mode caractéristique.
+
+<a name="uo-setstatlockstate-paramètres"></a>
+### Paramètres
+
+- `statNum` - Numéro de caractéristique obligatoire : 0 - Convert.ToString, 1 - DEX, 2 - INT. Ce n'est pas sa valeur actuelle ni le nom de la chaîne.
+- `statState` — Mode obligatoire : 0 — augmentation, 1 — diminution, 2 — blocage. Ce sont trois codes, pas bool ; true/false ne remplacent pas les noms de tous les modes.
+
+<a name="uo-setstatlockstate-valeur-de-retour"></a>
+### Valeur de retour
+
+void - aucune valeur de retour. Le résultat ne peut pas être utilisé comme un succès/échec ou comparé à true. La lecture suivante montre le modèle local, pas la confirmation du serveur.
+
+<a name="uo-setstatlockstate-comportement"></a>
+### Comportement
+
+- Une requête valide envoie un paquet via GameActions et change immédiatement de mode local. Le serveur peut appliquer ses propres restrictions ; Les augmentations de compétences ou de statistiques ne sont pas garanties. Les compétences inconnues, les index/modes invalides et les caractères manquants sont ignorés sans package.
+- Numéro caractéristique obligatoire : 0 - Convert.ToString, 1 - DEX, 2 - INT. Ce n'est pas sa valeur actuelle ni le nom de la chaîne.
+- ExecuteClientApiCompatibility sélectionne la branche de commande. Text lit le sélecteur de compétences, Arg lit les nombres numériques et les modes. Un argument non convertible peut faire échouer l'appel avec une erreur de conversion.
+
+<a name="uo-setstatlockstate-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-setstatlockstate-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.SetStatLockState");
+UO.SetStatLockState(0, 2);
+```
+
+<a name="uo-setstatlockstate-1-lecture-et-sortie---script-direct"></a>
+#### 1. Lecture et sortie - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Dans l'exemple, le sélecteur et, lors de l'enregistrement, le mode sont explicitement spécifiés. La première ligne sélectionne une compétence par nom ou une caractéristique par numéro. Print affiche uniquement le résultat.
+
+```csharp
+var selector = 0;
+var mode = 2;
+UO.SetStatLockState(selector, mode);
+UO.Print(Convert.ToString(UO.GetStatLockState(selector)));
+```
+
+<a name="uo-setstatlockstate-2-appliquer-en-condition-ou-en-comparaison---fonction-script"></a>
+#### 2. Appliquer en condition ou en comparaison - fonction script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Le seuil 95.1 et les modes 0/1/2 sont donnés à titre d'exemple. −1 est vérifié avant de changer de mode. Après l'écriture, seule la copie locale est lue ; il n'attend pas la réponse du serveur.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var selector = 0;
+    var before = UO.GetStatLockState(selector);
+    if (Truth(before >= 0) && Truth(before <= 2))
+    {
+        UO.SetStatLockState(selector, 0);
+        UO.Print(Convert.ToString(UO.GetStatLockState(selector)));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-setstatlockstate-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Tout le code d’assistance est donné ci-dessous Main. Le sélecteur sélectionne une compétence/caractéristique, le mode définit le mode d'enregistrement. ReadValue/ReadMode renvoie le numéro d'origine ; ApplyMode vérifie les arguments, exécute l'action et ne renvoie aucune valeur. UO.Wait(1000) dans l'exemple de lecture sépare deux images.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyMode(0, 2);
+        return null;
+    }
+
+    void ApplyMode(dynamic selector, dynamic mode)
+    {
+        if (Truth(mode < 0) || Truth(mode > 2))
+        {
+            return;
+        }
+
+        if (Truth(UO.GetStatLockState(selector) < 0))
+        {
+            return;
+        }
+
+        UO.SetStatLockState(selector, mode);
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-setstatstate"></a>
+## UO.SetStatState
+
+[Українська](UO-Topic-character-Part-4#uo-setstatstate) · [Русский](RU-UO-Topic-character-Part-4#uo-setstatstate) · [English](EN-UO-Topic-character-Part-4#uo-setstatstate) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setstatstate) · [Français](FR-UO-Topic-character-Part-4#uo-setstatstate) · [Italiano](IT-UO-Topic-character-Part-4#uo-setstatstate) · [Español](ES-UO-Topic-character-Part-4#uo-setstatstate) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setstatstate) · [日本語](JA-UO-Topic-character-Part-4#uo-setstatstate) · [한국어](KO-UO-Topic-character-Part-4#uo-setstatstate)
+
+<a name="uo-setstatstate-signatures-c"></a>
+### Signatures C#
+
+```csharp
+void UO.SetStatState(object? arg0, object? arg1);
+```
+
+Demande un changement de mode caractéristique.
+
+<a name="uo-setstatstate-paramètres"></a>
+### Paramètres
+
+- `statNum` - Numéro de caractéristique obligatoire : 0 - Convert.ToString, 1 - DEX, 2 - INT. Ce n'est pas sa valeur actuelle ni le nom de la chaîne.
+- `statState` — Mode obligatoire : 0 — augmentation, 1 — diminution, 2 — blocage. Ce sont trois codes, pas bool ; true/false ne remplacent pas les noms de tous les modes.
+
+<a name="uo-setstatstate-valeur-de-retour"></a>
+### Valeur de retour
+
+void - aucune valeur de retour. Le résultat ne peut pas être utilisé comme un succès/échec ou comparé à true. La lecture suivante montre le modèle local, pas la confirmation du serveur.
+
+<a name="uo-setstatstate-comportement"></a>
+### Comportement
+
+- Une requête valide envoie un paquet via GameActions et change immédiatement de mode local. Le serveur peut appliquer ses propres restrictions ; Les augmentations de compétences ou de statistiques ne sont pas garanties. Les compétences inconnues, les index/modes invalides et les caractères manquants sont ignorés sans package.
+- Numéro caractéristique obligatoire : 0 - Convert.ToString, 1 - DEX, 2 - INT. Ce n'est pas sa valeur actuelle ni le nom de la chaîne.
+- ExecuteClientApiCompatibility sélectionne la branche de commande. Text lit le sélecteur de compétences, Arg lit les nombres numériques et les modes. Un argument non convertible peut faire échouer l'appel avec une erreur de conversion.
+
+<a name="uo-setstatstate-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-setstatstate-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.SetStatState");
+UO.SetStatState(0, 2);
+```
+
+<a name="uo-setstatstate-1-lecture-et-sortie---script-direct"></a>
+#### 1. Lecture et sortie - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Dans l'exemple, le sélecteur et, lors de l'enregistrement, le mode sont explicitement spécifiés. La première ligne sélectionne une compétence par nom ou une caractéristique par numéro. Print affiche uniquement le résultat.
+
+```csharp
+var selector = 0;
+var mode = 2;
+UO.SetStatState(selector, mode);
+UO.Print(Convert.ToString(UO.GetStatLockState(selector)));
+```
+
+<a name="uo-setstatstate-2-appliquer-en-condition-ou-en-comparaison---fonction-script"></a>
+#### 2. Appliquer en condition ou en comparaison - fonction script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Le seuil 95.1 et les modes 0/1/2 sont donnés à titre d'exemple. −1 est vérifié avant de changer de mode. Après l'écriture, seule la copie locale est lue ; il n'attend pas la réponse du serveur.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var selector = 0;
+    var before = UO.GetStatLockState(selector);
+    if (Truth(before >= 0) && Truth(before <= 2))
+    {
+        UO.SetStatState(selector, 0);
+        UO.Print(Convert.ToString(UO.GetStatLockState(selector)));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-setstatstate-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Tout le code d’assistance est donné ci-dessous Main. Le sélecteur sélectionne une compétence/caractéristique, le mode définit le mode d'enregistrement. ReadValue/ReadMode renvoie le numéro d'origine ; ApplyMode vérifie les arguments, exécute l'action et ne renvoie aucune valeur. UO.Wait(1000) dans l'exemple de lecture sépare deux images.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyMode(0, 2);
+        return null;
+    }
+
+    void ApplyMode(dynamic selector, dynamic mode)
+    {
+        if (Truth(mode < 0) || Truth(mode > 2))
+        {
+            return;
+        }
+
+        if (Truth(UO.GetStatLockState(selector) < 0))
+        {
+            return;
+        }
+
+        UO.SetStatState(selector, mode);
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
 <a name="uo-sex"></a>
 ## UO.Sex
 
@@ -46,6 +1242,18 @@ int - code compatible : 0=humain mâle, 1=humaine femelle, 2=elfe mâle, 3=elfe 
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-sex-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.Sex();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-sex-1-afficher-la-valeur-actuelle-de-votre-personnage---script-direct"></a>
 #### 1. Afficher la valeur actuelle de votre personnage - script direct
@@ -167,6 +1375,18 @@ int est la valeur du champ Stamina, pas un pourcentage ou bool. 0 peut être une
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-stam-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.Stam();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-stam-1-imprimez-la-valeur-de-votre-personnage---script-direct"></a>
 #### 1. Imprimez la valeur de votre personnage - script direct
 
@@ -283,6 +1503,18 @@ int est la valeur du champ Stamina, pas un pourcentage ou bool. 0 peut être une
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-stamina-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Stamina();
+UO.Print("Stamina: " + Convert.ToString(result));
+```
 
 <a name="uo-stamina-1-imprimez-la-valeur-de-votre-personnage---script-direct"></a>
 #### 1. Imprimez la valeur de votre personnage - script direct
@@ -402,6 +1634,18 @@ int — points de statistiques actuels, 0..65535 dans le modèle client ; pas d
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-str-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Str();
+UO.Print("Str: " + Convert.ToString(result));
+```
 
 <a name="uo-str-1-points-de-lecture-et-daffichage---script-direct"></a>
 #### 1. Points de lecture et d'affichage - script direct
@@ -532,6 +1776,18 @@ int — points de statistiques actuels, 0..65535 dans le modèle client ; pas d
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-strength-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Strength();
+UO.Print("Strength: " + Convert.ToString(result));
+```
+
 <a name="uo-strength-1-points-de-lecture-et-daffichage---script-direct"></a>
 #### 1. Points de lecture et d'affichage - script direct
 
@@ -657,6 +1913,18 @@ int — UO.Timer en dixièmes de seconde à partir du début de l'exécution, in
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-ticksdead-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.TicksDead();
+UO.Print("TicksDead: " + Convert.ToString(result));
+```
+
 <a name="uo-ticksdead-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -764,6 +2032,18 @@ void - aucune valeur. Ce n'est pas true/false ou une confirmation du serveur. V�
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-togglefly-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.ToggleFly");
+UO.ToggleFly();
+```
 
 <a name="uo-togglefly-1-activez-le-vol-si-nécessaire-et-vérifiez-le-résultat---script-direct"></a>
 #### 1. Activez le vol si nécessaire et vérifiez le résultat - script direct
@@ -933,6 +2213,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-undress-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Undress();
+UO.Print("Undress: " + Convert.ToString(result));
+```
+
 <a name="uo-undress-1-undress---un-élément-ou-un-calque-sélectionné---script-direct"></a>
 #### 1. Undress - Un élément ou un calque sélectionné - script direct
 
@@ -1096,6 +2388,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-unequip-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Unequip(1);
+UO.Print("Unequip: " + Convert.ToString(result));
+```
+
 <a name="uo-unequip-1-unequip---un-élément-ou-un-calque-sélectionné---script-direct"></a>
 #### 1. Unequip - Un élément ou un calque sélectionné - script direct
 
@@ -1243,6 +2547,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-unequipitems-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.UnequipItems(UO.ObjAtLayerEx(1, "self"));
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-unequipitems-1-unequipitems---un-élément-ou-un-calque-sélectionné---script-direct"></a>
 #### 1. UnequipItems - Un élément ou un calque sélectionné - script direct
@@ -1405,13 +2721,25 @@ void - aucune valeur. Appelez sur une ligne séparée ; n'attribuez pas le rés
 - Les éléments spécifiques serial déjà chargés sont enregistrés dans leurs propres couches. Enregistrer à nouveau le même nom remplace l'entrée. Les calques vides ont également du sens : une fois restaurés, les calques occupés correspondants seront libérés dans leur propre sac à dos. Par conséquent, un ensemble complètement vide enregistré supprime les éléments de ses calques.
 - L'ensemble est stocké dans l'état d'exécution. L'appel lui-même ne crée pas de fichier et ne garantit pas que l'ensemble sera transféré vers un autre profil ou un nouveau runtime. Tout d’abord, enregistrez l’ensemble souhaité dans son état utilisé. Le chargement/sauvegarde de l'état général du client est un mécanisme distinct.
 - La suppression n'affecte que la saisie du nom sélectionné. Les éléments restent sur le personnage, les autres noms et autres types d'ensembles ne sont pas affectés. La suppression d’une entrée manquante est acceptable. UnsetDress et UnsetArm ont un nom requis.
-- [UO.SetDress](FR-UO-Topic-character-Part-3#uo-setdress) · [UO.Dress](FR-UO-Topic-character#uo-dress) · [UO.DressSavedSet](FR-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](FR-UO-Topic-character-Part-3#uo-setarm) · [UO.Arm](FR-UO-Topic-character#uo-arm) · [UO.DressSpeed](FR-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](FR-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](FR-UO-Topic-character#uo-dress) · [UO.DressSavedSet](FR-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](FR-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](FR-UO-Topic-character#uo-arm) · [UO.DressSpeed](FR-UO-Topic-character#uo-dressspeed)
 - Dans un hôte client standard, ces données d'état sont extraites du gestionnaire GetPersistentState et sont communes aux scripts/chat/macros du même monde/profil, et n'appartiennent pas à un seul script. Un autre processus ou un InjectionRuntimeState apparemment séparé a un état différent. Charger/effacer un profil peut le remplacer ; Les serial enregistrés sont toujours comparés au monde chargé.
 
 <a name="uo-unsetarm-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-unsetarm-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.UnsetArm");
+UO.UnsetArm("battle");
+```
 
 <a name="uo-unsetarm-1-utilisation-directe---script-direct"></a>
 #### 1. Utilisation directe - script direct
@@ -1513,13 +2841,25 @@ void - aucune valeur. Appelez sur une ligne séparée ; n'attribuez pas le rés
 - Les éléments spécifiques serial déjà chargés sont enregistrés dans leurs propres couches. Enregistrer à nouveau le même nom remplace l'entrée. Les calques vides ont également du sens : une fois restaurés, les calques occupés correspondants seront libérés dans leur propre sac à dos. Par conséquent, un ensemble complètement vide enregistré supprime les éléments de ses calques.
 - L'ensemble est stocké dans l'état d'exécution. L'appel lui-même ne crée pas de fichier et ne garantit pas que l'ensemble sera transféré vers un autre profil ou un nouveau runtime. Tout d’abord, enregistrez l’ensemble souhaité dans son état utilisé. Le chargement/sauvegarde de l'état général du client est un mécanisme distinct.
 - La suppression n'affecte que la saisie du nom sélectionné. Les éléments restent sur le personnage, les autres noms et autres types d'ensembles ne sont pas affectés. La suppression d’une entrée manquante est acceptable. UnsetDress et UnsetArm ont un nom requis.
-- [UO.SetDress](FR-UO-Topic-character-Part-3#uo-setdress) · [UO.Dress](FR-UO-Topic-character#uo-dress) · [UO.DressSavedSet](FR-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](FR-UO-Topic-character-Part-3#uo-setarm) · [UO.Arm](FR-UO-Topic-character#uo-arm) · [UO.DressSpeed](FR-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](FR-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](FR-UO-Topic-character#uo-dress) · [UO.DressSavedSet](FR-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](FR-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](FR-UO-Topic-character#uo-arm) · [UO.DressSpeed](FR-UO-Topic-character#uo-dressspeed)
 - Dans un hôte client standard, ces données d'état sont extraites du gestionnaire GetPersistentState et sont communes aux scripts/chat/macros du même monde/profil, et n'appartiennent pas à un seul script. Un autre processus ou un InjectionRuntimeState apparemment séparé a un état différent. Charger/effacer un profil peut le remplacer ; Les serial enregistrés sont toujours comparés au monde chargé.
 
 <a name="uo-unsetdress-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-unsetdress-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.UnsetDress");
+UO.UnsetDress("travel");
+```
 
 <a name="uo-unsetdress-1-utilisation-directe---script-direct"></a>
 #### 1. Utilisation directe - script direct
@@ -1626,6 +2966,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-useotherpaperdollscroll-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.UseOtherPaperdollScroll");
+UO.UseOtherPaperdollScroll(UO.GetSerial("lasttarget"));
+```
 
 <a name="uo-useotherpaperdollscroll-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
@@ -1747,6 +3099,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-useselfpaperdollscroll-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.UseSelfPaperdollScroll");
+UO.UseSelfPaperdollScroll();
+```
+
 <a name="uo-useselfpaperdollscroll-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -1858,6 +3222,17 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-wearitem-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+```csharp
+int item = UO.LastTarget();
+if (item != 0)
+    UO.Print("Accepted flag: " + Convert.ToString(UO.WearItem(1, item)));
+```
 
 <a name="uo-wearitem-1-wearitem---un-élément-ou-un-calque-sélectionné---script-direct"></a>
 #### 1. WearItem - Un élément ou un calque sélectionné - script direct
@@ -2029,6 +3404,18 @@ int — poids actuel en pierres, 0..65535 dans le modèle client. 0 peut être u
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-weight-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Weight();
+UO.Print("Weight: " + Convert.ToString(result));
+```
 
 <a name="uo-weight-1-afficher-le-compteur-enregistré---script-direct"></a>
 #### 1. Afficher le compteur enregistré - script direct

@@ -6,6 +6,33 @@
 
 Springt zur Beschriftung, Groß-/Kleinschreibung oder Standardeinstellung im verfügbaren Bereich. Vorsichtig verwenden: Willkürliche Übergänge erschweren das Lesen.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+goto finished;
+finished:
+System.Console.WriteLine("Done");
+```
+
+Ergebnis:
+
+```text
+Done
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

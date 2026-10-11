@@ -73,7 +73,7 @@ Comprueba el registro del nombre de la función nativa que se llama.
 <a name="uo-apinameexists-valor-devuelto"></a>
 ### Valor devuelto
 
-int 1 si existe registro, en caso contrario 0. Las comparaciones con true/false o 1/0 son aceptables. El resultado no confirma la existencia del objeto del juego, el éxito de la acción ni la resolución del servidor.
+`int`: `1` significa que el nombre está registrado; `0`, que no lo está. En C#, usa `result != 0` o `result == 0`. Comparar `int` con `true` o `false` no es válido. El registro no confirma ninguna acción del servidor.
 
 <a name="uo-apinameexists-comportamiento"></a>
 ### Comportamiento
@@ -82,6 +82,18 @@ int 1 si existe registro, en caso contrario 0. Las comparaciones con true/false 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-apinameexists-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.ApiNameExists("UO.GetType");
+UO.Print("ApiNameExists: " + Convert.ToString(result));
+```
 
 <a name="uo-apinameexists-1-uoapinameexists---1---guión-directo"></a>
 #### 1. UO.ApiNameExists - 1 - guión directo
@@ -97,9 +109,7 @@ return UO.ApiNameExists("UO.GetType");
 <a name="uo-apinameexists-2-uoapinameexists--2--función-de-secuencia-de-comandos"></a>
 #### 2. UO.ApiNameExists — 2 — función de secuencia de comandos
 
-**Parámetros y flujo de ejecución:**
-
-- El segundo ejemplo prueba C# o un selector de argumentos almacenados. Int(valor) existe, Int() no; backpack es un selector. El script devuelve 1 o "1:0" según las llamadas mostradas.
+Solo se comprueba el registro de nombres nativos. `Convert.ToInt32` es un método de .NET, no una entrada de la API UO, por lo que `ApiNameExists` devuelve `0`. El método sigue disponible en C# normal.
 
 ```csharp
 return await RunScenarioAsync();
@@ -114,9 +124,7 @@ async Task<object?> RunScenarioAsync()
 <a name="uo-apinameexists-3-uoapinameexists---3---clase-de-escenario"></a>
 #### 3. UO.ApiNameExists - 3 - clase de escenario
 
-**Parámetros y flujo de ejecución:**
-
-- El tercer ejemplo contiene una función auxiliar completa. Compara la forma corta eliminada o la aridad no compatible con la forma disponible. Los parámetros nombre, primero, segundo y recuento pasan nombres/cuentas sin cambios. El resultado es 0 para verificaciones de llamadas y 0:1 para verificaciones de valores.
+Cada resultado numérico se compara con `0`; después, `&&` combina dos valores `bool`. Para estos nombres, el resultado es `false`.
 
 ```csharp
 return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
@@ -144,7 +152,7 @@ class ScriptScenario
 
     dynamic HasBoth(dynamic first, dynamic second)
     {
-        return UO.ApiNameExists(first) && UO.ApiNameExists(second);
+        return UO.ApiNameExists(first) != 0 && UO.ApiNameExists(second) != 0;
     }
 }
 ```
@@ -173,7 +181,7 @@ Comprueba si está registrado un valor de tiempo de ejecución o un objeto con n
 <a name="uo-apiparameterexists-valor-devuelto"></a>
 ### Valor devuelto
 
-int 1 si existe registro, en caso contrario 0. Las comparaciones con true/false o 1/0 son aceptables. El resultado no confirma la existencia del objeto del juego, el éxito de la acción ni la resolución del servidor.
+`int`: `1` significa que el nombre está registrado; `0`, que no lo está. En C#, usa `result != 0` o `result == 0`. Comparar `int` con `true` o `false` no es válido. El registro no confirma ninguna acción del servidor.
 
 <a name="uo-apiparameterexists-comportamiento"></a>
 ### Comportamiento
@@ -182,6 +190,18 @@ int 1 si existe registro, en caso contrario 0. Las comparaciones con true/false 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-apiparameterexists-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.ApiParameterExists("backpack");
+UO.Print("ApiParameterExists: " + Convert.ToString(result));
+```
 
 <a name="uo-apiparameterexists-1-uoapiparameterexists---1---guión-directo"></a>
 #### 1. UO.ApiParameterExists - 1 - guión directo
@@ -197,9 +217,7 @@ return UO.ApiParameterExists("UO.GetHP");
 <a name="uo-apiparameterexists-2-uoapiparameterexists--2--función-de-secuencia-de-comandos"></a>
 #### 2. UO.ApiParameterExists — 2 — función de secuencia de comandos
 
-**Parámetros y flujo de ejecución:**
-
-- El segundo ejemplo prueba C# o un selector de argumentos almacenados. Int(valor) existe, Int() no; backpack es un selector. El script devuelve 1 o "1:0" según las llamadas mostradas.
+Se comprueba el selector registrado `backpack`, que devuelve `1`. Esto no inspecciona los parámetros de los métodos C# ni demuestra que exista una mochila en el mundo del juego.
 
 ```csharp
 return await RunScenarioAsync();
@@ -274,7 +292,7 @@ Prueba el registro de un nombre con el número de argumentos dado.
 <a name="uo-apisignatureexists-valor-devuelto"></a>
 ### Valor devuelto
 
-int 1 si existe registro, en caso contrario 0. Las comparaciones con true/false o 1/0 son aceptables. El resultado no confirma la existencia del objeto del juego, el éxito de la acción ni la resolución del servidor.
+`int`: `1` significa que el nombre está registrado; `0`, que no lo está. En C#, usa `result != 0` o `result == 0`. Comparar `int` con `true` o `false` no es válido. El registro no confirma ninguna acción del servidor.
 
 <a name="uo-apisignatureexists-comportamiento"></a>
 ### Comportamiento
@@ -283,6 +301,18 @@ int 1 si existe registro, en caso contrario 0. Las comparaciones con true/false 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-apisignatureexists-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.ApiSignatureExists("UO.GetType", 1);
+UO.Print("ApiSignatureExists: " + Convert.ToString(result));
+```
 
 <a name="uo-apisignatureexists-1-uoapisignatureexists---1---guión-directo"></a>
 #### 1. UO.ApiSignatureExists - 1 - guión directo
@@ -298,15 +328,13 @@ return UO.ApiSignatureExists("UO.GetType",1);
 <a name="uo-apisignatureexists-2-uoapisignatureexists--2--función-de-secuencia-de-comandos"></a>
 #### 2. UO.ApiSignatureExists — 2 — función de secuencia de comandos
 
-**Parámetros y flujo de ejecución:**
-
-- El segundo ejemplo prueba C# o un selector de argumentos almacenados. Int(valor) existe, Int() no; backpack es un selector. El script devuelve 1 o "1:0" según las llamadas mostradas.
+Se comprueban las formas de `UO.FindType` con uno y cero argumentos. El resultado es la cadena `"1:0"`; la forma sin argumentos no está registrada.
 
 ```csharp
 return await RunScenarioAsync();
 async Task<object?> RunScenarioAsync()
 {
-    return Convert.ToString(UO.ApiSignatureExists("Int", 1)) + ":" + Convert.ToString(UO.ApiSignatureExists("Int", 0));
+    return Convert.ToString(UO.ApiSignatureExists("UO.FindType", 1)) + ":" + Convert.ToString(UO.ApiSignatureExists("UO.FindType", 0));
     return null;
 }
 ```
@@ -386,6 +414,18 @@ Matriz de tres string: [0] - nombre del producto, [1] - versión del cliente en 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-clientinfo-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.ClientInfo();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-clientinfo-1-leer-los-tres-campos-guión-directo"></a>
 #### 1. Leer los tres campos: guión directo
@@ -511,6 +551,18 @@ void: sin valor de retorno.
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-dump-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.Dump");
+UO.Dump();
+```
+
 <a name="uo-dump-1-instantánea-del-último-objetivo-guión-directo"></a>
 #### 1. Instantánea del último objetivo: guión directo
 
@@ -613,6 +665,18 @@ Array [ClientPath:string, CurrentProfilePath:string, GameServerAddress:string, G
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-extendedinfo-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.ExtendedInfo();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-extendedinfo-1-campos-de-salida-script-directo"></a>
 #### 1. Campos de salida: script directo
@@ -719,6 +783,18 @@ string — nombre de tu personaje para personaje; literal de cadena UNKNOWN para
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getinfo-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetInfo("character");
+UO.Print("GetInfo: " + Convert.ToString(result));
+```
+
 <a name="uo-getinfo-1-nombre-del-personaje---guión-directo"></a>
 #### 1. Nombre del personaje - guión directo
 
@@ -815,6 +891,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-help-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.Help");
+UO.Help();
+```
 
 <a name="uo-help-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
@@ -915,6 +1003,18 @@ void: sin valor de retorno. El resultado no se puede asignar como serial, graphi
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-info-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.Info");
+UO.Info();
+```
 
 <a name="uo-info-1-información-sobre-usted-del-guión---guión-directo"></a>
 #### 1. Información sobre usted del guión - guión directo
@@ -1035,6 +1135,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-infocolor-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.InfoColor");
+UO.InfoColor();
+```
+
 <a name="uo-infocolor-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -1140,6 +1252,18 @@ void - no devuelve nada. El resultado no debe interpretarse como una confirmaci�
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-infogump-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.InfoGump");
+UO.InfoGump();
+```
 
 <a name="uo-infogump-1-inspector-abierto---guión-directo"></a>
 #### 1. Inspector abierto - guión directo
@@ -1248,6 +1372,18 @@ void - no devuelve nada. El resultado no debe interpretarse como una confirmaci�
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-infogumps-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.InfoGumps");
+UO.InfoGumps();
+```
 
 <a name="uo-infogumps-1-inspector-abierto---guión-directo"></a>
 #### 1. Inspector abierto - guión directo
@@ -1359,6 +1495,18 @@ void: sin valor de retorno. El resultado no se puede asignar como serial, graphi
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-infotile-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.InfoTile");
+UO.InfoTile();
+```
+
 <a name="uo-infotile-1-el-suelo-bajo-el-personaje---guión-directo"></a>
 #### 1. El suelo bajo el personaje - guión directo
 
@@ -1459,6 +1607,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-version-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.Version");
+UO.Version();
+```
 
 <a name="uo-version-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo

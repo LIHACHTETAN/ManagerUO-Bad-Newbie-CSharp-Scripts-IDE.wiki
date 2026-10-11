@@ -6,6 +6,34 @@
 
 Direktiven beginnen mit `#` am Anfang der Zeile: `#if/#elif/#else/#endif`, `#define`, `#undef`, `#region`, `#endregion`, `#warning`, `#error`, `#line`, `#pragma`, `#nullable`. Sie steuern die Kompilierung oder Diagnose. `#region` organisiert den Editor, erstellt aber keinen Bereich.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#define REPORT
+#if REPORT
+System.Console.WriteLine("Enabled");
+#else
+System.Console.WriteLine("Disabled");
+#endif
+```
+
+Ergebnis:
+
+```text
+Enabled
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 #nullable enable
 string? name = null;
@@ -25,3 +53,4 @@ Ein typisches Projekt definiert `TargetFramework`, `LangVersion`, `Nullable`, `A
 Von den modernen Funktionen von C# sind Rohzeichenfolgen, Sammlungsausdrücke, primäre Konstruktoren, Listenmuster, `required`, erweiterte Ref-Funktionen, Erweiterungen und Eigenschaften mit `field` wichtig. Für genaue Begriffe einer bestimmten Version verwenden Sie die offizielle Geschichte der Sprache. Vorschaufunktionen werden durch einen separaten Projektparameter aktiviert.
 
 Offizielle Dokumentation: [Anweisungen, Sprachversion und Kompilierungsoptionen – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/preprocessor-directives).
+

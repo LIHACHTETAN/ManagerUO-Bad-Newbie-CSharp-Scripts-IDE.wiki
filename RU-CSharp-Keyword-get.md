@@ -6,6 +6,32 @@
 
 Читает значение свойства или индексатора; может производить вычисления.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item().Count);
+class Item { public int Count { get { return 3; } } }
+```
+
+Результат:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

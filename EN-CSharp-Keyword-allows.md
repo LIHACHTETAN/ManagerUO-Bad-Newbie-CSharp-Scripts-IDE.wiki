@@ -6,6 +6,34 @@
 
 The allows ref struct antirestriction allows you to pass a ref struct as an argument to a generic type or method. It does not require that each argument be a ref struct. Code with such a T must follow the rules of link safety and cannot perform boxing. Anti-restrictions are written after other restrictions.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Ignore<T>(T value) where T : allows ref struct { }
+System.Span<int> values = stackalloc int[2];
+Ignore(values);
+System.Console.WriteLine(values.Length);
+```
+
+Result:
+
+```text
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

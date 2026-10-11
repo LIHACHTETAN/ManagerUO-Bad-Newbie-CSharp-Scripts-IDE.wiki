@@ -109,6 +109,8 @@ void - sin resultado; un nombre desconocido CallSub provoca un error y se omite 
 <a name="uo-callsub-comportamiento"></a>
 ### Comportamiento
 
+`UO.FunRunning(name) == 0` también puede ocurrir inmediatamente después de solicitar la cancelación. No significa que el callback anterior haya terminado su bloque `finally`. Otro `CallSub` o `Exec` para el mismo nombre local se omite hasta que el trabajador anterior termina realmente.
+
 - El registro y las tareas pertenecen a la misma ejecución. Otro personaje, perfil o ejecución posterior tiene su propio registro.
 - RegisterRoutine acepta `Action`, `Func<Task>` o un delegado con una serie de argumentos de cadena para Exec. Eliminar el registro no ejecuta el código e impide realizar más búsquedas del nombre.
 - El script principal debe permanecer activo mientras se necesitan sus ayudantes: una vez finalizado, las tareas se cancelan y se liberan los registros y suscripciones.
@@ -124,6 +126,17 @@ Además de los delegados locales, el administrador actual admite entradas C# car
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-callsub-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+```csharp
+RegisterRoutine("Hello", () => UO.Print("Hello from a routine"));
+UO.CallSub("Hello");
+while (UO.FunRunning("Hello") != 0) await WaitAsync(25);
+```
 
 <a name="uo-callsub-1-iniciar-observador-y-continuar-principal---guión-directo"></a>
 #### 1. Iniciar observador y continuar Principal - guión directo
@@ -320,6 +333,18 @@ int YYMMDD: 2026-09-30 -> 260930. No se almacenan delimitadores ni ceros a la iz
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-date-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Date();
+UO.Print("Date: " + Convert.ToString(result));
+```
+
 <a name="uo-date-1-nombra-la-serie-de-recopilación-diaria-de-recursos-guión-directo"></a>
 #### 1. Nombra la serie de recopilación diaria de recursos: guión directo
 
@@ -436,6 +461,8 @@ void: sin resultado. La devolución del control no significa el final del inicio
 <a name="uo-exec-comportamiento"></a>
 ### Comportamiento
 
+`UO.FunRunning(name) == 0` también puede ocurrir inmediatamente después de solicitar la cancelación. No significa que el callback anterior haya terminado su bloque `finally`. Otro `CallSub` o `Exec` para el mismo nombre local se omite hasta que el trabajador anterior termina realmente.
+
 - Primero se verifica el registro local RegisterRoutine. Se admiten "Name args", "exec Name args" y "_exec Name args". El delegado recibe string[]: el argumento 42 sigue siendo la cadena "42" y '00123' conserva los ceros a la izquierda. Las comillas simples o dobles concatenan un argumento con espacios; '' especifica una cadena vacía. Una cotización no cerrada provoca un error. En esta ruta, la barra invertida se mantiene literalmente; No utilice la sintaxis de escape C# dentro del texto de comando escrito previamente.
 - El delegado local se ejecuta de forma asincrónica. Para esperar a que termine, use FunRunning y WaitAsync. Reiniciar el nombre activo no crea una copia y no elimina la pausa. El error de ayuda se pasa al script principal en el punto de control.
 - El administrador actual inicia las entradas de archivos cargadas explícitamente con su propio Args y duración. El solo hecho de aceptar la solicitud de inicio no significa que el archivo haya terminado de funcionar.
@@ -451,6 +478,17 @@ Además de los delegados locales, el administrador actual admite entradas C# car
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-exec-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+```csharp
+RegisterRoutine("Hello", () => UO.Print("Hello from a routine"));
+UO.Exec("exec Hello");
+while (UO.FunRunning("Hello") != 0) await WaitAsync(25);
+```
 
 <a name="uo-exec-1-usar-la-habilidad-seleccionada---guión-directo"></a>
 #### 1. Usar la habilidad seleccionada - guión directo
@@ -588,6 +626,8 @@ int: 1 - se cumple la condición, 0 - no se cumple. Guarde el resultado de una l
 <a name="uo-funrunning-comportamiento"></a>
 ### Comportamiento
 
+`UO.FunRunning(name) == 0` también puede ocurrir inmediatamente después de solicitar la cancelación. No significa que el callback anterior haya terminado su bloque `finally`. Otro `CallSub` o `Exec` para el mismo nombre local se omite hasta que el trabajador anterior termina realmente.
+
 - El registro y las tareas pertenecen a la misma ejecución. Otro personaje, perfil o ejecución posterior tiene su propio registro.
 - RegisterRoutine acepta `Action`, `Func<Task>` o un delegado con una serie de argumentos de cadena para Exec. Eliminar el registro no ejecuta el código e impide realizar más búsquedas del nombre.
 - El script principal debe permanecer activo mientras se necesitan sus ayudantes: una vez finalizado, las tareas se cancelan y se liberan los registros y suscripciones.
@@ -603,6 +643,18 @@ Además de los delegados locales, el administrador actual admite entradas C# car
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-funrunning-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+```csharp
+RegisterRoutine("Hello", async () => await WaitAsync(100));
+UO.CallSub("Hello");
+UO.Print("Running flag: " + UO.FunRunning("Hello"));
+while (UO.FunRunning("Hello") != 0) await WaitAsync(25);
+```
 
 <a name="uo-funrunning-1-ejecutar-observador-registrado-sin-superposición-script-directo"></a>
 #### 1. Ejecutar observador registrado sin superposición: script directo
@@ -746,6 +798,18 @@ int 1 — PauseScriptsOnDisconnect habilitado; 0 - deshabilitado.
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getpausescriptondisconnectstatus-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetPauseScriptOnDisconnectStatus();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getpausescriptondisconnectstatus-1-configuración-de-lectura-guión-directo"></a>
 #### 1. Configuración de lectura: guión directo
 
@@ -851,6 +915,18 @@ string: nombre para mostrar o "" si no hay índice. Un lanzamiento existente tam
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getscriptname-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetScriptName(0);
+UO.Print("GetScriptName: " + Convert.ToString(result));
+```
 
 <a name="uo-getscriptname-1-primera-convocatoria-y-resultado---guión-directo"></a>
 #### 1. Primera convocatoria y resultado - guión directo
@@ -979,6 +1055,18 @@ string: ruta guardada del archivo fuente o "" si no hay índice. Al ejecutar el 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getscriptpath-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetScriptPath(0);
+UO.Print("GetScriptPath: " + Convert.ToString(result));
+```
 
 <a name="uo-getscriptpath-1-primera-convocatoria-y-resultado---guión-directo"></a>
 #### 1. Primera convocatoria y resultado - guión directo
@@ -1112,6 +1200,18 @@ int - código de estado: 0 = no/desconocido, 1 = en ejecución, 2 = pausa. Esto 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getscriptstate-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetScriptState(0);
+UO.Print("GetScriptState: " + Convert.ToString(result));
+```
 
 <a name="uo-getscriptstate-1-primera-convocatoria-y-resultado---guión-directo"></a>
 #### 1. Primera convocatoria y resultado - guión directo
@@ -1256,6 +1356,18 @@ int >= 0: número de ejecuciones activas, incluidas las pausadas. Esta es una ca
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getscriptscount-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetScriptsCount();
+UO.Print("GetScriptsCount: " + Convert.ToString(result));
+```
+
 <a name="uo-getscriptscount-1-primera-convocatoria-y-resultado---guión-directo"></a>
 #### 1. Primera convocatoria y resultado - guión directo
 
@@ -1382,6 +1494,18 @@ Matriz de int: índices 0..N-1 o una matriz vacía. Los elementos son números, 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getscriptslist-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetScriptsList();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getscriptslist-1-primera-convocatoria-y-resultado---guión-directo"></a>
 #### 1. Primera convocatoria y resultado - guión directo
@@ -1528,6 +1652,18 @@ int: 1 (true) si Process.Start devolvió un objeto de proceso; en caso contrario
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-launch-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Launch("loot-report.txt");
+UO.Print("Launch: " + Convert.ToString(result));
+```
+
 <a name="uo-launch-1-abra-un-informe-de-minería-listo-para-usar-guión-directo"></a>
 #### 1. Abra un informe de minería listo para usar: guión directo
 
@@ -1638,6 +1774,17 @@ void: sin valor de retorno. No compares la llamada con true/1. Verifique la cond
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-pauseresumescript-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+```csharp
+for (int index = 0; index < UO.GetScriptsCount(); index++)
+    if (UO.GetScriptName(index) == "Worker")
+    { UO.PauseResumeScript(index); break; }
+```
 
 <a name="uo-pauseresumescript-1-alternar-pausa-por-nombre---guión-directo"></a>
 #### 1. Alternar pausa por nombre - guión directo
@@ -1826,6 +1973,17 @@ Además de los delegados locales, el administrador actual admite entradas C# car
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-setevent-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+```csharp
+RegisterRoutine("HealthChanged", () => UO.Print("HP changed"));
+UO.SetEvent("ChangeHitPoints", true, false, "HealthChanged");
+await WaitAsync(5000);
+```
 
 <a name="uo-setevent-1-cancelar-un-objetivo-incompleto-una-vez-después-de-la-muerte---guión-directo"></a>
 #### 1. Cancelar un objetivo incompleto una vez después de la muerte - guión directo
@@ -2020,6 +2178,17 @@ Además de los delegados locales, el administrador actual admite entradas C# car
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-seteventproc-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+```csharp
+RegisterRoutine("HealthChanged", () => UO.Print("HP changed"));
+UO.SetEventProc("ChangeHitPoints", "HealthChanged");
+await WaitAsync(5000);
+```
+
 <a name="uo-seteventproc-1-supervise-los-cambios-de-estado-durante-10-segundos-secuencia-de-comandos-directa"></a>
 #### 1. Supervise los cambios de estado durante 10 segundos: secuencia de comandos directa
 
@@ -2204,6 +2373,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-setpausescriptondisconnectstatus-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.SetPauseScriptOnDisconnectStatus");
+UO.SetPauseScriptOnDisconnectStatus(1);
+```
+
 <a name="uo-setpausescriptondisconnectstatus-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -2306,6 +2487,17 @@ void: sin valor de retorno. No compares la llamada con true/1. Verifique la cond
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-setscriptname-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+```csharp
+for (int index = 0; index < UO.GetScriptsCount(); index++)
+    if (UO.GetScriptName(index) == "Worker")
+    { UO.SetScriptName(index, "Worker renamed"); break; }
+```
 
 <a name="uo-setscriptname-1-dale-a-la-tarea-un-nombre-claro-guión-directo"></a>
 #### 1. Dale a la tarea un nombre claro: guión directo
@@ -2474,6 +2666,18 @@ int: número de ejecuciones activas desde la ejecución aceptada; 65535 (0xFFFF)
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-startscript-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.StartScript("Scripts/Worker.csx");
+UO.Print("StartScript: " + Convert.ToString(result));
+```
+
 <a name="uo-startscript-1-primera-convocatoria-y-resultado---guión-directo"></a>
 #### 1. Primera convocatoria y resultado - guión directo
 
@@ -2616,6 +2820,18 @@ void: sin valor de retorno. No compares la llamada con true/1. Verifique la cond
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-stopallscripts-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.StopAllScripts");
+UO.StopAllScripts();
+```
+
 <a name="uo-stopallscripts-1-parada-general-incondicional---guión-directo"></a>
 #### 1. Parada general incondicional - guión directo
 
@@ -2727,6 +2943,17 @@ void: sin valor de retorno. No compares la llamada con true/1. Verifique la cond
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-stopscript-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+```csharp
+for (int index = 0; index < UO.GetScriptsCount(); index++)
+    if (UO.GetScriptName(index) == "Worker")
+    { UO.StopScript(index); break; }
+```
 
 <a name="uo-stopscript-1-detener-un-procedimiento---guión-directo"></a>
 #### 1. Detener un procedimiento - guión directo
@@ -2902,6 +3129,16 @@ Además de los delegados locales, el administrador actual admite entradas C# car
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-subexists-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+```csharp
+RegisterRoutine("Hello", () => UO.Print("Hello"));
+UO.Print("Registered flag: " + UO.SubExists("Hello"));
+```
 
 <a name="uo-subexists-1-ejecute-el-procedimiento-opcional-disponible-script-directo"></a>
 #### 1. Ejecute el procedimiento opcional disponible: script directo
@@ -3080,7 +3317,7 @@ void UO.Terminate(object? arg0);
 <a name="uo-terminate-parámetros"></a>
 ### Parámetros
 
-- `subrutineName` - Cadena opcional: nombre del procedimiento en ejecución, por ejemplo Harvest; o la clave exacta del directorio, por ejemplo, Harvest.csx::Main. El caso no es importante. "todos" significa detener todo y equivale a UO.TerminateAll(). Una cadena vacía, como ningún argumento, selecciona el último procedimiento en ejecución. Un nombre desconocido y no vacío no detiene nada.
+- `subrutineName` — Cadena opcional. Sin argumento o con una cadena vacía se selecciona el último archivo iniciado; "all" solicita cancelar todas las ejecuciones. Para los archivos C#, usa una clave exacta del catálogo, por ejemplo `harvest.csx::Main`. Un nombre de callback local como `Harvest` solo funciona tras registrarlo explícitamente con `RegisterRoutine`. Un archivo tiene una entrada `Main`; los métodos de clase no se convierten automáticamente en procedimientos ejecutables independientes.
 
 <a name="uo-terminate-valor-devuelto"></a>
 ### Valor devuelto
@@ -3089,6 +3326,8 @@ void: el comando no devuelve un número y no espera a que finalice el subproceso
 
 <a name="uo-terminate-comportamiento"></a>
 ### Comportamiento
+
+`UO.FunRunning(name) == 0` también puede ocurrir inmediatamente después de solicitar la cancelación. No significa que el callback anterior haya terminado su bloque `finally`. Otro `CallSub` o `Exec` para el mismo nombre local se omite hasta que el trabajador anterior termina realmente.
 
 - UO.Terminate() selecciona procedimientos por orden de ejecución en lugar de por nombre, línea del editor, hora de la última acción u orden de visualización. También se considera en ejecución un procedimiento pausado.
 - El objetivo local perteneciente a esta carrera se borra y la ruta automática restante se cancela. La cancelación de movimiento se realiza en el hilo del juego; si la ruta ya ha sido reemplazada por otro recorrido o usuario, el propietario anterior no la detiene. Los pasos enviados al servidor no se recuperan.
@@ -3100,29 +3339,33 @@ void: el comando no devuelve un número y no espera a que finalice el subproceso
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+Para los archivos C#, usa una clave exacta del catálogo, por ejemplo `harvest.csx::Main`. Un nombre de callback local como `Harvest` solo funciona tras registrarlo explícitamente con `RegisterRoutine`. Un archivo tiene una entrada `Main`; los métodos de clase no se convierten automáticamente en procedimientos ejecutables independientes.
+
+<a name="uo-terminate-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+```csharp
+UO.Terminate("harvest.csx::Main");
+UO.Print("Cancellation requested for harvest.csx::Main");
+```
+
 <a name="uo-terminate-1-dejar-de-cosechar-por-nombre-dejando-otros-procedimientos---guión-directo"></a>
 #### 1. Dejar de cosechar por nombre, dejando otros procedimientos - guión directo
 
-**Parámetros y flujo de ejecución:**
-
-- El parámetro único subrutineName recibe el valor procedureName, que es la cadena Harvest.
-- Todos los procedimientos que se ejecutan simultáneamente con el nombre Harvest reciben cancelación, incluso de diferentes archivos. Se continúa ejecutando un procedimiento con un nombre diferente, como Sanar.
-- Print indica que se ha enviado una solicitud de cancelación, en lugar de confirmar la finalización de todos los hilos. Este método de utilidad debe poder ejecutarse; cuando la prohibición de procedimientos paralelos esté habilitada, use el mismo UO.Terminate("Harvest") directamente en la macro de comando.
+Esto solicita la cancelación de `harvest.csx::Main` que ya se está ejecutando. El mensaje no confirma el fin de su bloque `finally` ni revierte acciones de juego ya realizadas.
 
 ```csharp
-var procedureName = "Harvest";
+var procedureName = "harvest.csx::Main";
 UO.Terminate(procedureName);
-UO.Print("Cancellation requested for Harvest");
+UO.Print("Cancellation requested for harvest.csx::Main");
 ```
 
 <a name="uo-terminate-2-seleccione-principal-solo-desde-un-archivo-específico---función-de-script"></a>
 #### 2. Seleccione Principal solo desde un archivo específico - función de script
 
-**Parámetros y flujo de ejecución:**
-
-- El parámetro subrutineName recibe la clave completa Harvest.csx::Main: el nombre del archivo relativo a la carga automática, dos dos puntos y el nombre del procedimiento.
-- Reemplace la clave de ejemplo con la clave exacta de su procedimiento. Para el segundo anuncio con el mismo nombre, el directorio puede contener el sufijo #2.
-- Esta clave no coincide con heal.csx::Main: el otro archivo sigue ejecutándose. Si no se encuentra la clave, no se selecciona ningún procedimiento aleatorio.
+La clave exacta `harvest.csx::Main` es distinta de `heal.csx::Main`. Sustitúyela por la clave de tu archivo cargado. Sufijos arbitrarios como `#2` no crean otra entrada.
 
 ```csharp
 return await RunScenarioAsync();
@@ -3138,11 +3381,7 @@ async Task<object?> RunScenarioAsync()
 <a name="uo-terminate-3-formulario-de-consola-compatible-a-través-de-exec---clase-de-script"></a>
 #### 3. Formulario de consola compatible a través de Exec - clase de script
 
-**Parámetros y flujo de ejecución:**
-
-- UO.Exec recibe un parámetro de comando de cadena. Dentro de la línea, terminar es un comando y Harvest es su único argumento con el nombre del procedimiento.
-- Esta es la misma solicitud de detención que UO.Terminate("Harvest"). En el chat del juego, el prefijo estándar es terminar Harvest.
-- No agregue el nombre del archivo en lugar del nombre del procedimiento sin ::; separador. Para una selección precisa, utilice el formulario del ejemplo anterior.
+La cadena `terminate harvest.csx::Main` pasa la misma clave mediante `UO.Exec`. Una clave con espacios debe ir entre comillas dentro de la cadena del comando.
 
 ```csharp
 return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
@@ -3164,7 +3403,7 @@ class ScriptScenario
 
     async public Task<object?> RunScenarioAsync()
     {
-        var command = "terminate Harvest";
+        var command = "terminate harvest.csx::Main";
         UO.Exec(command);
         UO.Print("Stop command sent");
         return null;
@@ -3223,6 +3462,18 @@ void: sin resultado. El comando solicita la cancelación de todas las ejecucione
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-terminateall-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.TerminateAll");
+UO.TerminateAll();
+```
 
 <a name="uo-terminateall-1-evite-que-todos-los-scripts-se-revisen-dentro-de-un-script-en-funcionamiento-script-directo"></a>
 #### 1. Evite que todos los scripts se revisen dentro de un script en funcionamiento: script directo
@@ -3364,6 +3615,18 @@ int HHMMSS, 0..235959 con minutos y segundos válidos. 07:29:35 -> 72935; median
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-time-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Time();
+UO.Print("Time: " + Convert.ToString(result));
+```
+
 <a name="uo-time-1-mostrar-campos-de-tiempo-individuales---script-directo"></a>
 #### 1. Mostrar campos de tiempo individuales - script directo
 
@@ -3501,6 +3764,18 @@ int 0..2147483647; la unidad es 100 ms. En 399 se devolverá ms 3. Esta es la le
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-timer-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Timer();
+UO.Print("Timer: " + Convert.ToString(result));
+```
 
 <a name="uo-timer-1-medir-la-duración-de-una-operación---script-directo"></a>
 #### 1. Medir la duración de una operación - script directo
@@ -3662,6 +3937,18 @@ await WaitAsync(100);
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-wait-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.Wait");
+UO.Wait(250);
+```
+
 <a name="uo-wait-1-uowait---1---guión-directo"></a>
 #### 1. UO.Wait - 1 - guión directo
 
@@ -3798,6 +4085,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-waiting-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Waiting();
+UO.Print("Waiting: " + Convert.ToString(result));
+```
 
 <a name="uo-waiting-1-preparación-del-cheque---guión-directo"></a>
 #### 1. Preparación del cheque - guión directo

@@ -6,6 +6,34 @@
 
 Declara un tipo con comparación generada por valor, formato y con soporte. clase de registro — referencia; estructura de registro - valor type.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var first = new Item("ore");
+var second = new Item("ore");
+System.Console.WriteLine(first == second);
+record Item(string Name);
+```
+
+Resultado:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

@@ -6,6 +6,34 @@
 
 Exécute un bloc d'exclusion mutuelle sur l'objet donné ou System.Threading.Lock. N'autorise pas l'attente dans un bloc bloqué.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var gate = new object();
+int count = 0;
+lock (gate) { count++; }
+System.Console.WriteLine(count);
+```
+
+Résultat:
+
+```text
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

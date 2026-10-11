@@ -6,6 +6,32 @@
 
 Restrizione generica per un tipo che non deve essere nullable. Le violazioni vengono valutate dall'analisi dei nullable e non dall'esclusione automatica del runtime.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Echo<T>(T value) where T : notnull => value;
+System.Console.WriteLine(Echo("ore"));
+```
+
+Risultato:
+
+```text
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

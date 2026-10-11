@@ -6,6 +6,33 @@
 
 在嘗試退出時執行最終操作，特別是在異常期間。發生碰撞時無法保證。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+try { System.Console.WriteLine("Work"); }
+finally { System.Console.WriteLine("Cleanup"); }
+```
+
+結果:
+
+```text
+Work
+Cleanup
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

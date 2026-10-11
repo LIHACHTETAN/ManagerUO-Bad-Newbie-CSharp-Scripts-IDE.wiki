@@ -6,6 +6,33 @@ In sich geschlossene Beispiele beschreiben häufige C# 14: einzelne `.cs`-Progra
 
 [Praktischer Leitfaden](DE-CSharp-Language-Manual) · [Programmstruktur](DE-CSharp-Structure) · [Gruppen UO](DE-UO-API-by-Topic)
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 2;
+count += 3;
+System.Console.WriteLine(count);
+```
+
+Ergebnis:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Schlüsselwörter und Kontexte
 
 | Bau | Erklärungen und vollständige Beispiele | Status |

@@ -6,6 +6,32 @@
 
 Ein 16-Bit-Codeelement UTF-16. Das Symbol wird in einfache Anführungszeichen geschrieben; Ein Unicode-Zeichen kann aus mehreren Elementen bestehen.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+char letter = 'A';
+System.Console.WriteLine((int)letter);
+```
+
+Ergebnis:
+
+```text
+65
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

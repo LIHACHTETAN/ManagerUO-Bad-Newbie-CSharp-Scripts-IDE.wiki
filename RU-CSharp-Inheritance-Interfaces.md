@@ -6,6 +6,32 @@
 
 Класс имеет один базовый класс и может реализовывать несколько интерфейсов. `virtual` разрешает переопределение, `override` реализует его, `abstract` требует реализации наследником, `sealed` ограничивает наследование. `base` обращается к базовой реализации; `new` скрывает член и не заменяет `override`.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+ILabel item = new Item();
+System.Console.WriteLine(item.Label);
+interface ILabel { string Label { get; } }
+class Item : ILabel { public string Label => "Ore"; }
+```
+
+Результат:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 interface IDescription
 {
@@ -46,3 +72,4 @@ UO.Print(new TimedJob("Search").Report());
 Интерфейсы описывают контракт, а не готовую игровую операцию. Явная реализация интерфейса позволяет разделить одноимённые члены. Современный C# поддерживает default-реализации и статические абстрактные члены интерфейсов в подходящих generic-контрактах.
 
 Официальная документация: [Наследование, интерфейсы и полиморфизм — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/inheritance).
+

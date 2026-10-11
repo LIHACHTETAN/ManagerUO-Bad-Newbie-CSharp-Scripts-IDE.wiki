@@ -6,6 +6,32 @@
 
 適切なタイプの例外を処理します。 when は例外をフィルタリングできます。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+try { int.Parse("not a number"); }
+catch (System.FormatException) { System.Console.WriteLine("Invalid"); }
+```
+
+結果:
+
+```text
+Invalid
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

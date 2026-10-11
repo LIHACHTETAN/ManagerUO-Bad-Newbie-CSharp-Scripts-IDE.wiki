@@ -6,6 +6,32 @@
 
 Один 16-битовый кодовый элемент UTF-16. Символ записывают в одинарных кавычках; один Unicode-символ может состоять из нескольких частей.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+char letter = 'A';
+System.Console.WriteLine((int)letter);
+```
+
+Результат:
+
+```text
+65
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

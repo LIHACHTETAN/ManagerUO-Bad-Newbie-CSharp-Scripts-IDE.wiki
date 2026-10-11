@@ -6,6 +6,34 @@
 
 Замінює успадковану virtual або abstract реалізацію. Виклик залишається поліморфним.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Animal animal = new Dog();
+System.Console.WriteLine(animal.Sound());
+class Animal { public virtual string Sound() => "?"; }
+class Dog : Animal { public override string Sound() => "Woof"; }
+```
+
+Результат:
+
+```text
+Woof
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

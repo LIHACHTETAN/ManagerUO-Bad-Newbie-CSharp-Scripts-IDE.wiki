@@ -6,6 +6,33 @@
 
 Переходит к метке, case или default в доступной области. Применяется осторожно: произвольные переходы усложняют чтение.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+goto finished;
+finished:
+System.Console.WriteLine("Done");
+```
+
+Результат:
+
+```text
+Done
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

@@ -6,6 +6,32 @@
 
 Делает тип или член доступным снаружи, если доступны также его внешние типы.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Player().Name);
+public class Player { public string Name => "Archer"; }
+```
+
+Результат:
+
+```text
+Archer
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

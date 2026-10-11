@@ -6,6 +6,32 @@
 
 停用檢查匹配的整數溢位；結果被截斷為類型範圍。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = int.MaxValue;
+System.Console.WriteLine(unchecked(value + 1));
+```
+
+結果:
+
+```text
+-2147483648
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

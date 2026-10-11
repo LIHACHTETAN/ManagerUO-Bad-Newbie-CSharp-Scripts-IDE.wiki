@@ -6,6 +6,33 @@
 
 設定前一個if的錯誤結果的分支； else if 新增以下檢查。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int health = 80;
+if (health < 50) System.Console.WriteLine("Low");
+else System.Console.WriteLine("Ready");
+```
+
+結果:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

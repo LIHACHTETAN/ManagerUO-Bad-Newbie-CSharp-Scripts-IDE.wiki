@@ -6,6 +6,34 @@
 
 LINQ シーケンスを 1 つ以上のキーで並べ替えます。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values orderby n descending select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+結果:
+
+```text
+3,2,1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

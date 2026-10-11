@@ -4,7 +4,33 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-Delays the selection of supported operations until execution. Missing member errors occur at startup.
+Defers binding of supported operations until runtime. Accessing a missing member fails when that operation executes.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+dynamic text = "ore";
+System.Console.WriteLine(text.ToUpperInvariant());
+```
+
+Result:
+
+```text
+ORE
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

@@ -90,6 +90,18 @@ void - nessun valore. Questa è una richiesta di scrittura, non true/false o una
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-bookcleartext-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.BookClearText");
+UO.BookClearText();
+```
+
 <a name="uo-bookcleartext-1-applicazione-diretta---sceneggiatura-diretta"></a>
 #### 1. Applicazione diretta - sceneggiatura diretta
 
@@ -198,6 +210,18 @@ string — righe di pagina separate da un carattere di nuova riga, senza righe v
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-bookgetpagetext-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.BookGetPageText(1);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-bookgetpagetext-1-applicazione-diretta---sceneggiatura-diretta"></a>
 #### 1. Applicazione diretta - sceneggiatura diretta
@@ -322,6 +346,18 @@ void - nessun valore. Questa è una richiesta di scrittura, non true/false o una
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-booksetheader-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.BookSetHeader");
+UO.BookSetHeader("Mining route", "Alice");
+```
+
 <a name="uo-booksetheader-1-applicazione-diretta---sceneggiatura-diretta"></a>
 #### 1. Applicazione diretta - sceneggiatura diretta
 
@@ -437,6 +473,18 @@ void - nessun valore. Questa è una richiesta di scrittura, non true/false o una
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-booksetpagetext-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.BookSetPageText");
+UO.BookSetPageText(2, "Camp A");
+```
 
 <a name="uo-booksetpagetext-1-applicazione-diretta---sceneggiatura-diretta"></a>
 #### 1. Applicazione diretta - sceneggiatura diretta
@@ -582,6 +630,18 @@ void - nessun valore. Questa è una richiesta di scrittura, non true/false o una
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-booksettext-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.BookSetText");
+UO.BookSetText("Camp A\nReturn home");
+```
 
 <a name="uo-booksettext-1-applicazione-diretta---sceneggiatura-diretta"></a>
 #### 1. Applicazione diretta - sceneggiatura diretta

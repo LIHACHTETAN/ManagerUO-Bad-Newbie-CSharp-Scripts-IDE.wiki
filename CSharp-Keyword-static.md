@@ -6,6 +6,32 @@
 
 Прив’язує член до типу замість екземпляра. static class містить лише static члени; static lambda не захоплює локальні змінні.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(Tools.Double(4));
+static class Tools { public static int Double(int x) => x * 2; }
+```
+
+Результат:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

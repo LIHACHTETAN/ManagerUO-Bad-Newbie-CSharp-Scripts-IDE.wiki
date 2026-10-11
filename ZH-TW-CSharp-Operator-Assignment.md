@@ -6,6 +6,33 @@
 
 將值儲存在變數或可寫入成員中。複合表格應用運算並記錄結果，而不重複左側的計算。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 2;
+count += 3;
+System.Console.WriteLine(count);
+```
+
+結果:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

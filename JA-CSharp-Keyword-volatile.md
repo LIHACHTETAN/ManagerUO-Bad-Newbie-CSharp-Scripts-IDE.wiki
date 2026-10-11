@@ -6,6 +6,32 @@
 
 スレッド間のフィールドの読み取りおよび書き込み可視性ルールを定義します。 counter++ のような複合操作をアトミックにしません。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new State().Stopped);
+class State { public volatile bool Stopped = false; }
+```
+
+結果:
+
+```text
+False
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

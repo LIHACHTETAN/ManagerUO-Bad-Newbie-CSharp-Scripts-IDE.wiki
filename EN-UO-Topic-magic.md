@@ -98,6 +98,18 @@ void UO.AddGate(object? arg0);
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-addgate-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.AddGate");
+UO.AddGate("0x40012345");
+```
+
 <a name="uo-addgate-1-save-the-id-as-legacy-data-without-opening-the-gate---direct-script"></a>
 #### 1. Save the ID as legacy data without opening the gate. - direct script
 
@@ -198,6 +210,18 @@ void UO.AddRecall(object? arg0);
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-addrecall-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.AddRecall");
+UO.AddRecall("0x40012345");
+```
 
 <a name="uo-addrecall-1-save-the-value-as-compatibility-data-do-not-run-recall---direct-script"></a>
 #### 1. Save the value as compatibility data, do not run Recall. - direct script
@@ -301,6 +325,18 @@ int: 1/true—the client accepted the request; 0/false - the name is not recogni
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-cast-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.Cast("Cure");
+UO.Print("Cast: " + Convert.ToString(result));
+```
 
 <a name="uo-cast-1-cure-select-target-with-mouse---direct-script"></a>
 #### 1. Cure: select target with mouse - direct script
@@ -473,6 +509,18 @@ int 1 — the client called the current primary/secondary ability; 0 - no charac
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-castability-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.CastAbility(UO.GetAbilityID("Armor Ignore"));
+UO.Print("CastAbility: " + Convert.ToString(result));
+```
+
 <a name="uo-castability-1-resolve-ability-name---direct-script"></a>
 #### 1. Resolve Ability Name - Direct Script
 
@@ -585,6 +633,18 @@ int/boolean result 1 — the client accepted the Cast request; 0 — request rej
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-casttoobject-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.CastToObject("Heal", "self");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-casttoobject-1-treat-yourself---direct-script"></a>
 #### 1. Treat yourself - direct script
 
@@ -695,6 +755,18 @@ int: 1 - the server reported the active state of this ID; 0 - there is no such a
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-isactivespellability-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.IsActiveSpellAbility(402);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-isactivespellability-1-checking-status-using-id---direct-script"></a>
 #### 1. Checking status using ID - direct script
@@ -840,6 +912,18 @@ int — mark UO.Timer in tenths of a second from the start of runtime. 0 - the m
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-ticksspell-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.TicksSpell();
+UO.Print("TicksSpell: " + Convert.ToString(result));
+```
 
 <a name="uo-ticksspell-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script

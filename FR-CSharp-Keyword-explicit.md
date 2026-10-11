@@ -6,6 +6,36 @@
 
 Déclare une transformation personnalisée qui nécessite une conversion explicite ; peut perdre des données ou vérifier la connexion.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Count count = (Count)7;
+System.Console.WriteLine(count.Value);
+readonly record struct Count(int Value)
+{
+    public static explicit operator Count(int value) => new(value);
+}
+```
+
+Résultat:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

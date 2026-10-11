@@ -124,6 +124,18 @@ Adds a local text filter for ClassicUO game log entries.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-addjournalignore-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.AddJournalIgnore");
+UO.AddJournalIgnore("You see");
+```
+
 <a name="uo-addjournalignore-1-hide-new-posts-containing-this-phrase---direct-script"></a>
 #### 1. Hide new posts containing this phrase. - direct script
 
@@ -222,6 +234,18 @@ A call to a method with a return type `void` is written as a standalone statemen
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-addtojournal-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.AddToJournal");
+UO.AddToJournal("Script started");
+```
 
 <a name="uo-addtojournal-1-brief-report---direct-script"></a>
 #### 1. Brief report - direct script
@@ -343,6 +367,18 @@ A call to a method with a return type `void` is written as a standalone statemen
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-addtosystemjournal-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.AddToSystemJournal");
+UO.AddToSystemJournal("Script started");
+```
 
 <a name="uo-addtosystemjournal-1-brief-report---direct-script"></a>
 #### 1. Brief report - direct script
@@ -469,6 +505,18 @@ A call to a method with a return type `void` is written as a standalone statemen
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-addtosystemjournalex-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.AddToSystemJournalEx");
+UO.AddToSystemJournalEx("Route started", 0xFF8800, -1, 12, "Consolas");
+```
+
 <a name="uo-addtosystemjournalex-1-uoaddtosystemjournalex---1---direct-script"></a>
 #### 1. UO.AddToSystemJournalEx - 1 - direct script
 
@@ -584,6 +632,18 @@ void - no return value.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-changejournallength-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.ChangeJournalLength");
+UO.ChangeJournalLength(100);
+```
+
 <a name="uo-changejournallength-1-history-on-100-records---direct-script"></a>
 #### 1. History on 100 records - direct script
 
@@ -680,6 +740,18 @@ void - no return value. Does not return the number of rows deleted. The hit coun
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-clearjournal-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.ClearJournal");
+UO.ClearJournal();
+```
 
 <a name="uo-clearjournal-1-clear-selected-log-area---direct-script"></a>
 #### 1. Clear selected log area - direct script
@@ -788,6 +860,18 @@ void - no return value.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-clearjournalignore-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.ClearJournalIgnore");
+UO.ClearJournalIgnore();
+```
+
 <a name="uo-clearjournalignore-1-clear-state---direct-script"></a>
 #### 1. Clear state - direct script
 
@@ -886,6 +970,18 @@ void - no return value. Does not return the number of rows deleted. The hit coun
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-clearsystemjournal-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.ClearSystemJournal");
+UO.ClearSystemJournal();
+```
 
 <a name="uo-clearsystemjournal-1-clear-selected-log-area---direct-script"></a>
 #### 1. Clear selected log area - direct script
@@ -995,6 +1091,18 @@ void - no return value. Does not return the number of rows deleted. The hit coun
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-deletejournal-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.DeleteJournal");
+UO.DeleteJournal();
+```
 
 <a name="uo-deletejournal-1-clear-selected-log-area---direct-script"></a>
 #### 1. Clear selected log area - direct script
@@ -1118,6 +1226,18 @@ int - index from 0 in the list of non-empty alternatives through |: success|fail
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-foundedparamid-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.FoundedParamId();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-foundedparamid-1-two-outcomes---direct-script"></a>
 #### 1. Two outcomes - direct script
@@ -1248,6 +1368,18 @@ string — text of the selected entry; empty line with no selection. Blank text 
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getfoundedtext-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetFoundedText();
+UO.Print("GetFoundedText: " + Convert.ToString(result));
+```
+
 <a name="uo-getfoundedtext-1-read-field-after-search---direct-script"></a>
 #### 1. Read field after search - direct script
 
@@ -1372,6 +1504,18 @@ string — UO hue in 0x0044 format (4 hex digits). No choice - 0x0000; hue=0 is 
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getfoundedtextcolor-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetFoundedTextColor();
+UO.Print("GetFoundedTextColor: " + Convert.ToString(result));
+```
+
 <a name="uo-getfoundedtextcolor-1-read-field-after-search---direct-script"></a>
 #### 1. Read field after search - direct script
 
@@ -1495,6 +1639,18 @@ int - index from 0 in the list of non-empty alternatives through |: success|fail
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getfoundedtextid-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetFoundedTextID();
+UO.Print("GetFoundedTextID: " + Convert.ToString(result));
+```
 
 <a name="uo-getfoundedtextid-1-two-outcomes---direct-script"></a>
 #### 1. Two outcomes - direct script
@@ -1624,6 +1780,18 @@ int is the current index from 0 (newest row). -1 means that there is no choice o
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getfoundedtextindex-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetFoundedTextIndex();
+UO.Print("GetFoundedTextIndex: " + Convert.ToString(result));
+```
+
 <a name="uo-getfoundedtextindex-1-index-of-the-found-record---direct-script"></a>
 #### 1. Index of the found record - direct script
 
@@ -1748,6 +1916,18 @@ string — serial of the author in the format 0x00001234 (8 hex digits). No choi
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getfoundedtextserial-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetFoundedTextSerial();
+UO.Print("GetFoundedTextSerial: " + Convert.ToString(result));
+```
+
 <a name="uo-getfoundedtextserial-1-read-field-after-search---direct-script"></a>
 #### 1. Read field after search - direct script
 
@@ -1871,6 +2051,18 @@ int — recording moment in milliseconds from the start of runtime, compatible w
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getfoundedtexttimer-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetFoundedTextTimer();
+UO.Print("GetFoundedTextTimer: " + Convert.ToString(result));
+```
 
 <a name="uo-getfoundedtexttimer-1-read-field-after-search---direct-script"></a>
 #### 1. Read field after search - direct script
@@ -1997,6 +2189,18 @@ string — text of the line, or an empty line if the index is incorrect/the jour
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getjournal-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetJournal(0);
+UO.Print("GetJournal: " + Convert.ToString(result));
+```
+
 <a name="uo-getjournal-1-the-last-line-and-its-author-is-a-direct-script"></a>
 #### 1. The last line and its author is a direct script
 
@@ -2118,6 +2322,18 @@ string — UO hue like 0x0044; if the index 0x0000 is incorrect. This is not RGB
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getjournalcolor-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetJournalColor(0);
+UO.Print("GetJournalColor: " + Convert.ToString(result));
+```
+
 <a name="uo-getjournalcolor-1-new-record-field---direct-script"></a>
 #### 1. New record field - direct script
 
@@ -2232,6 +2448,18 @@ string — author's serial as 0x00001234; if the index 0x00000000 is incorrect.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getjournalserial-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetJournalSerial(0);
+UO.Print("GetJournalSerial: " + Convert.ToString(result));
+```
+
 <a name="uo-getjournalserial-1-new-record-field---direct-script"></a>
 #### 1. New record field - direct script
 
@@ -2344,6 +2572,18 @@ int: -1 when the magazine is empty; otherwise the number of stored records minus
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-highjournal-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.HighJournal();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-highjournal-1-check-for-entries---direct-script"></a>
 #### 1. Check for entries - direct script
@@ -2476,6 +2716,18 @@ Now() provides the host of the current execution: this is an integer number of m
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-injournal-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.InJournal("You see");
+UO.Print("InJournal: " + Convert.ToString(result));
+```
 
 <a name="uo-injournal-1-check-message-case-sensitive---direct-script"></a>
 #### 1. Check message case sensitive - direct script
@@ -2649,6 +2901,18 @@ Now() provides the host of the current execution: this is an integer number of m
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-injournalbetweentimes-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.InJournalBetweenTimes("You see", 0, Now());
+UO.Print("InJournalBetweenTimes: " + Convert.ToString(result));
+```
+
 <a name="uo-injournalbetweentimes-1-check-messages-after-action---direct-script"></a>
 #### 1. Check messages after action - direct script
 
@@ -2771,6 +3035,18 @@ string — text of the line, or an empty line if the index is incorrect/the jour
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-journal-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.Journal(0);
+UO.Print("Journal: " + Convert.ToString(result));
+```
+
 <a name="uo-journal-1-the-last-line-and-its-author-is-a-direct-script"></a>
 #### 1. The last line and its author is a direct script
 
@@ -2892,6 +3168,18 @@ string — UO hue like 0x0044; if the index 0x0000 is incorrect. This is not RGB
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-journalcolor-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.JournalColor(0);
+UO.Print("JournalColor: " + Convert.ToString(result));
+```
+
 <a name="uo-journalcolor-1-new-record-field---direct-script"></a>
 #### 1. New record field - direct script
 
@@ -3005,6 +3293,18 @@ string — author's serial as 0x00001234; if the index 0x00000000 is incorrect.
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-journalserial-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.JournalSerial(0);
+UO.Print("JournalSerial: " + Convert.ToString(result));
+```
 
 <a name="uo-journalserial-1-new-record-field---direct-script"></a>
 #### 1. New record field - direct script
@@ -3120,6 +3420,18 @@ int — record label in milliseconds from the start of runtime, compatible with 
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-journaltimer-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.JournalTimer(0);
+UO.Print("JournalTimer: " + Convert.ToString(result));
+```
+
 <a name="uo-journaltimer-1-new-record-field---direct-script"></a>
 #### 1. New record field - direct script
 
@@ -3234,6 +3546,18 @@ string — text of the new entry; empty string if there is no log or the entry i
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-lastjournalmessage-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.LastJournalMessage();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-lastjournalmessage-1-read-and-save-text---direct-script"></a>
 #### 1. Read and save text - direct script
@@ -3353,6 +3677,18 @@ string — text of the new entry; empty string if there is no log or the entry i
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-lastmessage-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.LastMessage();
+UO.Print("LastMessage: " + Convert.ToString(result));
+```
+
 <a name="uo-lastmessage-1-read-and-save-text---direct-script"></a>
 #### 1. Read and save text - direct script
 
@@ -3470,6 +3806,18 @@ int is the number of matching records in the last checked area. 0 if there are n
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-linecount-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.LineCount();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-linecount-1-all-matches-are-direct-script"></a>
 #### 1. All matches are direct script
 
@@ -3574,6 +3922,18 @@ int — 32-bit serial of the author. No choice - 0. The most significant bit may
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-lineid-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.LineID();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-lineid-1-read-field-after-search---direct-script"></a>
 #### 1. Read field after search - direct script
@@ -3698,6 +4058,18 @@ int is the current index from 0 (newest row). -1 means that there is no choice o
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-lineindex-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.LineIndex();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-lineindex-1-index-of-the-found-record---direct-script"></a>
 #### 1. Index of the found record - direct script
 
@@ -3820,6 +4192,18 @@ int - code MessageType: 0 Regular, 1 System, 2 Emote, 3 Limit3Spell, 6 Label, 7 
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-linemsgtype-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.LineMsgType();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-linemsgtype-1-read-field-after-search---direct-script"></a>
 #### 1. Read field after search - direct script
@@ -3944,6 +4328,18 @@ string — the name of the author of the selected entry, for example System or t
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-linename-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.LineName();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-linename-1-read-field-after-search---direct-script"></a>
 #### 1. Read field after search - direct script
 
@@ -4066,6 +4462,18 @@ int — UO hue of the selected record (0…65535); no choice 0. Zero is acceptab
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-linetextcolor-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.LineTextColor();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-linetextcolor-1-read-field-after-search---direct-script"></a>
 #### 1. Read field after search - direct script
@@ -4190,6 +4598,18 @@ int — UO font ID of the selected record (0…255 in the client); no choice 0. 
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-linetextfont-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.LineTextFont();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-linetextfont-1-read-field-after-search---direct-script"></a>
 #### 1. Read field after search - direct script
 
@@ -4312,6 +4732,18 @@ double — OLE Automation Date, number of days from 30.12.1899, the fractional p
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-linetime-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.LineTime();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-linetime-1-read-field-after-search---direct-script"></a>
 #### 1. Read field after search - direct script
@@ -4436,6 +4868,18 @@ int - category TextType of the client: 0 CLIENT, 1 SYSTEM, 2 OBJECT, 3 GUILD_ALL
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-linetype-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.LineType();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-linetype-1-read-field-after-search---direct-script"></a>
 #### 1. Read field after search - direct script
 
@@ -4556,6 +5000,18 @@ int: -1 when the magazine is empty; otherwise 0 is the index of the newest avail
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-lowjournal-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.LowJournal();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-lowjournal-1-check-for-entries---direct-script"></a>
 #### 1. Check for entries - direct script
@@ -4679,6 +5135,18 @@ void - no return value. If the index is invalid, the two-argument form does not 
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-setjournalline-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.SetJournalLine");
+UO.SetJournalLine(0);
+```
+
 <a name="uo-setjournalline-1-mark-last-line---direct-script"></a>
 #### 1. Mark last line - direct script
 
@@ -4794,6 +5262,18 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-waitjournalline-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.WaitJournalLine(Now(), "success|failed", 3000);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-waitjournalline-1-waiting-after-a-saved-label---direct-script"></a>
 #### 1. Waiting after a saved label - direct script
@@ -4926,6 +5406,18 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-waitjournallinesystem-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.WaitJournalLineSystem(Now(), "success|failed", 3000);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-waitjournallinesystem-1-waiting-after-a-saved-label---direct-script"></a>
 #### 1. Waiting after a saved label - direct script
@@ -5061,6 +5553,18 @@ void - no return value, do not assign the call to a variable. When completed, Ge
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-waitingforjournaltext-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.WaitingForJournalText");
+UO.WaitingForJournalText(Now(), 2000, "notice");
+```
 
 <a name="uo-waitingforjournaltext-1-expect-one-substring---direct-script"></a>
 #### 1. Expect one substring - direct script

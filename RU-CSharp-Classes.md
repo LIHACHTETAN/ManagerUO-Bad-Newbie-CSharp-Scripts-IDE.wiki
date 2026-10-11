@@ -6,6 +6,31 @@
 
 Класс описывает состояние и поведение объекта. `new` создаёт экземпляр, конструктор задаёт начальное состояние, поля хранят данные, свойства управляют доступом, методы выполняют действия. `this` обозначает текущий экземпляр.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var player = new Player();
+System.Console.WriteLine(player.Name);
+class Player { public string Name = "Archer"; }
+```
+
+Результат:
+
+```text
+Archer
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 sealed class Report
 {
@@ -37,3 +62,4 @@ writer.Send("A class uses the current session API");
 ```
 
 Официальная документация: [Классы, объекты и конструкторы — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/classes).
+

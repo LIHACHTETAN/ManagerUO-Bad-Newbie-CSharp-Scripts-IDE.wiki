@@ -6,6 +6,36 @@
 
 가장 가까운 루프나 스위치를 종료합니다. 전체 방법을 완료하지 않습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+for (int i = 0; i < 5; i++)
+{
+    if (i == 2) break;
+    System.Console.WriteLine(i);
+}
+```
+
+결과:
+
+```text
+0
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

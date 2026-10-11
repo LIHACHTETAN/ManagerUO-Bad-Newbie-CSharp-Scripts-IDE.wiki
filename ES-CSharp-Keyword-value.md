@@ -6,6 +6,34 @@
 
 Un parámetro set/init/add/remove implícito con el valor pasado por la llamada.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item();
+item.Count = -2;
+System.Console.WriteLine(item.Count);
+class Item { private int count; public int Count { get => count; set => count = System.Math.Max(0, value); } }
+```
+
+Resultado:
+
+```text
+0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

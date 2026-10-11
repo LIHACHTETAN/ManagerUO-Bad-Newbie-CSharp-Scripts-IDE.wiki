@@ -6,6 +6,32 @@
 
 Метод не повертає значення. Виклик використовується як оператор; return завершує метод без результату.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Report() { System.Console.WriteLine("Ready"); }
+Report();
+```
+
+Результат:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

@@ -123,6 +123,18 @@ int - serial/ID，而非 graphic/type、圖層、項目數或 bool。 0—當前
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-backpack-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Backpack();
+UO.Print("Backpack: " + Convert.ToString(result));
+```
+
 <a name="uo-backpack-1讀取並輸出id直接腳本"></a>
 #### 1。讀取並輸出ID－直接腳本
 
@@ -250,6 +262,18 @@ string UO.ContainerOf(object? arg0);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-containerof-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.ContainerOf("backpack");
+UO.Print("ContainerOf: " + Convert.ToString(result));
+```
+
 <a name="uo-containerof-1找出物品的容器---直接腳本"></a>
 #### 1。找出物品的容器 - 直接腳本
 
@@ -375,6 +399,18 @@ void - 無回傳值。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-containeroff-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.ContainerOff");
+UO.ContainerOff();
+```
+
 <a name="uo-containeroff-1重置分配---直接脚本"></a>
 #### 1。重置分配 - 直接脚本
 
@@ -475,6 +511,18 @@ dynamic UO.GetContent(object? arg0);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getcontent-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetContent("backpack");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getcontent-1取得清單大小---直接腳本"></a>
 #### 1。取得清單大小 - 直接腳本
@@ -620,6 +668,18 @@ int - serial 容器/角色擁有者。對於地面上的物品，它是0或-1（
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getparent-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetParent("backpack");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getparent-1找出物品的容器---直接腳本"></a>
 #### 1。找出物品的容器 - 直接腳本
 
@@ -747,6 +807,18 @@ int，永远是0。这个零是有效的地面指示符，不是false，不是�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-ground-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Ground();
+UO.Print("Ground: " + Convert.ToString(result));
+```
 
 <a name="uo-ground-1讀取土地符號---直接腳本"></a>
 #### 1。讀取土地符號 - 直接腳本
@@ -909,6 +981,18 @@ int 1 - 已知項目在其 graphic 資料中具有容器屬性。 int 0 - 沒有
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-iscontainer-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.IsContainer(UO.GetSerial("lastobject"));
+UO.Print("IsContainer: " + Convert.ToString(result));
+```
+
 <a name="uo-iscontainer-1檢查上次使用的項目---直接腳本"></a>
 #### 1。檢查上次使用的項目 - 直接腳本
 
@@ -1031,6 +1115,18 @@ int — 已儲存serial； 0 表示未安裝serial。它不是bool，也不是gr
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-lastcontainer-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.LastContainer();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-lastcontainer-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -1142,6 +1238,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-opencontainer-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.OpenContainer");
+UO.OpenContainer("lasttarget");
+```
 
 <a name="uo-opencontainer-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
@@ -1255,6 +1363,18 @@ void：無回傳值。如果 UO.SetCatchBag(...)，則不能使用 var 結果 = 
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-setcatchbag-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SetCatchBag");
+UO.SetCatchBag();
+```
+
 <a name="uo-setcatchbag-1明確分配你的背包---直接腳本"></a>
 #### 1。明確分配你的背包 - 直接腳本
 
@@ -1365,6 +1485,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-setreceivingcontainer-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SetReceivingContainer");
+UO.SetReceivingContainer();
+```
+
 <a name="uo-setreceivingcontainer-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -1470,6 +1602,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-unsetcatchbag-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.UnsetCatchBag");
+UO.UnsetCatchBag();
+```
+
 <a name="uo-unsetcatchbag-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -1569,6 +1713,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-unsetreceivingcontainer-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.UnsetReceivingContainer");
+UO.UnsetReceivingContainer();
+```
 
 <a name="uo-unsetreceivingcontainer-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本

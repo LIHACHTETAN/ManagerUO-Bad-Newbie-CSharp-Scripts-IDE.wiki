@@ -6,6 +6,32 @@
 
 A generic type or method receives type parameters, for example `T`. The compiler checks calls to these types. Constraints `where` describe the necessary properties: base type, interface, `class`, `struct`, `notnull`, `unmanaged`, or accessible constructor `new()`.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Echo<T>(T value) => value;
+System.Console.WriteLine(Echo(7));
+System.Console.WriteLine(Echo("ore"));
+```
+
+Result:
+
+```text
+7
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 T FirstOrFallback<T>(IReadOnlyList<T> values, T fallback)
 {
@@ -32,3 +58,4 @@ UO.Print(store.Count.ToString());
 `in` and `out` for generic interfaces and delegates express contravariance and covariance; this is a different use of words than the parameters of the `in`/`out` method. They specify valid conversions of compatible reference types.
 
 Official Documentation: [Type Generics and Constraints - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generics).
+

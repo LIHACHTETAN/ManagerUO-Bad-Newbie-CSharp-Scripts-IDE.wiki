@@ -6,6 +6,34 @@
 
 Неявный параметр set/init/add/remove со значением, передаваемым вызовом.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item();
+item.Count = -2;
+System.Console.WriteLine(item.Count);
+class Item { private int count; public int Count { get => count; set => count = System.Math.Max(0, value); } }
+```
+
+Результат:
+
+```text
+0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

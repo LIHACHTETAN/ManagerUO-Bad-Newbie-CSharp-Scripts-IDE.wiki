@@ -6,6 +6,33 @@
 
 Eine Dezimalzahl für Berechnungen, bei denen die Dezimaldarstellung wichtig ist.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+decimal amount = 12.5M;
+var result = amount + 2;
+System.Console.WriteLine(result.ToString(System.Globalization.CultureInfo.InvariantCulture));
+```
+
+Ergebnis:
+
+```text
+14.5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

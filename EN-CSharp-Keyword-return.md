@@ -6,6 +6,32 @@
 
 Terminates the current method or function; returns the result for a non-void method.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Double(int value) { return value * 2; }
+System.Console.WriteLine(Double(4));
+```
+
+Result:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

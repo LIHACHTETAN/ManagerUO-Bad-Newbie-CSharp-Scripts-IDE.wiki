@@ -6,6 +6,32 @@
 
 Alloca un buffer nello stack della chiamata corrente; consente il formato puntatore o span. La dimensione del buffer deve essere limitata.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Span<int> values = stackalloc int[] { 2, 3 };
+System.Console.WriteLine(values[0] + values[1]);
+```
+
+Risultato:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

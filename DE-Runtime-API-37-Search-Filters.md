@@ -84,14 +84,14 @@ Entfernt die angegebenen Eigenschaften aus dem angegebenen Ignoriersatz für die
 Gibt die aktuelle Ignorierliste zurück (gefüllt mit Ignore , gelöscht mit IgnoreReset ).
 
 <a id="api-uo-ignore"></a>
-### [UO.Ignore](DE-UO-Topic-search#uo-ignore)
+### [UO.Ignore](DE-UO-Topic-search-Part-2#uo-ignore)
 
 [Suchen](DE-UO-Topic-search)
 
 Fügt das angegebene Objekt zur Ignorierliste hinzu.
 
 <a id="api-uo-ignoreoff"></a>
-### [UO.IgnoreOff](DE-UO-Topic-search#uo-ignoreoff)
+### [UO.IgnoreOff](DE-UO-Topic-search-Part-2#uo-ignoreoff)
 
 [Suchen](DE-UO-Topic-search)
 

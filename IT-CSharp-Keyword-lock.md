@@ -6,6 +6,34 @@
 
 Esegue un blocco di mutua esclusione sull'oggetto specificato o su System.Threading.Lock. Non consente l'attesa in un blocco bloccato.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var gate = new object();
+int count = 0;
+lock (gate) { count++; }
+System.Console.WriteLine(count);
+```
+
+Risultato:
+
+```text
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

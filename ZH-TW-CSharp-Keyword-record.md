@@ -6,6 +6,34 @@
 
 聲明一個類型，該類型具有按值、格式和支援產生的比較。記錄類別－參考；記錄結構體－值type。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var first = new Item("ore");
+var second = new Item("ore");
+System.Console.WriteLine(first == second);
+record Item(string Name);
+```
+
+結果:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

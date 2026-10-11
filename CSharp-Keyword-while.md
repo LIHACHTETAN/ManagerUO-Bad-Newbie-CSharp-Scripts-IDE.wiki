@@ -6,6 +6,33 @@
 
 Перевіряє умову перед кожною ітерацією, тому тіло може не виконатися жодного разу.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 0;
+while (count < 2) System.Console.WriteLine(count++);
+```
+
+Результат:
+
+```text
+0
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

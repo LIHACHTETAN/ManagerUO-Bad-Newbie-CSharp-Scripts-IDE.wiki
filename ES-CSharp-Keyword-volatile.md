@@ -6,6 +6,32 @@
 
 Define las reglas de visibilidad de lectura y escritura de un campo entre subprocesos. No hace que una operación compuesta como counter++ sea atómica.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new State().Stopped);
+class State { public volatile bool Stopped = false; }
+```
+
+Resultado:
+
+```text
+False
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

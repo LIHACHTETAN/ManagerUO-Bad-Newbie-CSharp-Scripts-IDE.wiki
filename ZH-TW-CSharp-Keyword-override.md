@@ -6,6 +6,34 @@
 
 替換繼承的虛擬或抽象實作。挑戰仍然是多態的。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Animal animal = new Dog();
+System.Console.WriteLine(animal.Sound());
+class Animal { public virtual string Sound() => "?"; }
+class Dog : Animal { public override string Sound() => "Woof"; }
+```
+
+結果:
+
+```text
+Woof
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

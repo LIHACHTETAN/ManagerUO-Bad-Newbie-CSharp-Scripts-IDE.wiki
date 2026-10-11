@@ -6,6 +6,33 @@
 
 Dichiara un tipo di riferimento richiamabile o un metodo anonimo; delegate* descrive un puntatore a funzione in codice non sicuro.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Twice twice = value => value * 2;
+System.Console.WriteLine(twice(4));
+delegate int Twice(int value);
+```
+
+Risultato:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

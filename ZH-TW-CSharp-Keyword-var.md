@@ -6,6 +6,32 @@
 
 要求編譯器從局部變數的初始值設定項推斷其靜態類型。這不是動態的。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var count = 3;
+System.Console.WriteLine(count.GetType().Name);
+```
+
+結果:
+
+```text
+Int32
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

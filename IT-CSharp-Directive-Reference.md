@@ -6,6 +6,48 @@
 
 La direttiva script aggiunge un assembly gestito già pronto per la compilazione dello script. La libreria deve esistere nel percorso specificato.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.csx)
+
+Salvare questo esempio separatamente come `Example.csx`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.csx`:
+
+```csharp
+#r "Library.dll"
+UO.Print(Demo.Number.Value.ToString());
+```
+
+`Library.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+namespace Demo; public static class Number { public static int Value => 7; }
+```
+
+`Library.csproj`:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>net10.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup><ItemGroup><Compile Include="Library.cs" /></ItemGroup></Project>
+```
+
+```powershell
+dotnet build Library.csproj -o .
+```
+
+Risultato:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

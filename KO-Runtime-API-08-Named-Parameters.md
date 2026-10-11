@@ -168,14 +168,14 @@ FindType , FindTypeEx 또는 FindTypesArrayEx 를 통해 찾은 마지막 개체
 캐릭터가 가질 수 있는 애완동물/팔로워의 최대 수를 반환합니다.
 
 <a id="api-uo-self"></a>
-### [UO.Self](KO-UO-Topic-character-Part-3#uo-self)
+### [UO.Self](KO-UO-Topic-character-Part-4#uo-self)
 
 [캐릭터](KO-UO-Topic-character)
 
 현재 캐릭터(플레이어)의 serial(ID)를 반환합니다.
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](KO-UO-Topic-world-geometry#uo-worldnum)
+### [UO.WorldNum](KO-UO-Topic-world-geometry-Part-2#uo-worldnum)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 

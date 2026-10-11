@@ -6,6 +6,32 @@
 
 クラスの継承やオーバーライドメンバーのさらなるオーバーライドを禁止します。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new FinalItem().Name);
+sealed class FinalItem { public string Name => "Final"; }
+```
+
+結果:
+
+```text
+Final
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

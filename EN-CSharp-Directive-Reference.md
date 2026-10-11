@@ -6,6 +6,48 @@
 
 The script directive adds a ready-made managed assembly for script compilation. The library must exist in the specified path.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.csx)
+
+Save this example separately as `Example.csx`. Run it independently of the other examples on this page.
+
+`Example.csx`:
+
+```csharp
+#r "Library.dll"
+UO.Print(Demo.Number.Value.ToString());
+```
+
+`Library.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+namespace Demo; public static class Number { public static int Value => 7; }
+```
+
+`Library.csproj`:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>net10.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup><ItemGroup><Compile Include="Library.cs" /></ItemGroup></Project>
+```
+
+```powershell
+dotnet build Library.csproj -o .
+```
+
+Result:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

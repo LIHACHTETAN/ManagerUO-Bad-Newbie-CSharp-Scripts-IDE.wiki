@@ -6,6 +6,32 @@
 
 Secuencia invariable de elementos de código UTF-16. Las operaciones de cadenas devuelven cadenas nuevas.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string name = "Player";
+System.Console.WriteLine($"Hello, {name}!");
+```
+
+Resultado:
+
+```text
+Hello, Player!
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

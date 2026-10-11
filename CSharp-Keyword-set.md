@@ -6,6 +6,34 @@
 
 Записує значення властивості або індексатора. Нове значення доступне як value.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item();
+item.Count = 7;
+System.Console.WriteLine(item.Count);
+class Item { public int Count { get; set; } }
+```
+
+Результат:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

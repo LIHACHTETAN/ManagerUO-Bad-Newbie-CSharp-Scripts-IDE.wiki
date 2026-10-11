@@ -6,6 +6,33 @@
 
 Überprüft die Bedingung vor jeder Iteration, sodass der Hauptteil möglicherweise nicht einmal ausgeführt wird.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 0;
+while (count < 2) System.Console.WriteLine(count++);
+```
+
+Ergebnis:
+
+```text
+0
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

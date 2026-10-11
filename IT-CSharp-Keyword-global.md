@@ -6,6 +6,31 @@
 
 Il qualificatore global:: avvia la ricerca dallo spazio dei nomi root; globale utilizzando i nomi delle importazioni in tutti i file di progetto.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+global::System.Console.WriteLine("Root namespace");
+```
+
+Risultato:
+
+```text
+Root namespace
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

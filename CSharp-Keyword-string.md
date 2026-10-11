@@ -6,6 +6,32 @@
 
 Незмінна послідовність кодових елементів UTF-16. Строкові операції повертають нові рядки.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string name = "Player";
+System.Console.WriteLine($"Hello, {name}!");
+```
+
+Результат:
+
+```text
+Hello, Player!
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

@@ -6,6 +6,31 @@
 
 Declara un miembro implementado fuera del código C#; típico de la interoperabilidad nativa a través de DllImport. alias externo especifica un alias de ensamblaje externo.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+class NativeMethods
+{
+    [System.Runtime.InteropServices.DllImport("kernel32.dll")]
+    public static extern uint GetCurrentProcessId();
+}
+```
+
+Solo declaración: este código se compila como biblioteca; llámelo desde Main para ejecutarlo.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

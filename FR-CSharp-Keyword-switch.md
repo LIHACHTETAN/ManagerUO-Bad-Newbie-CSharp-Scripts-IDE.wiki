@@ -6,6 +6,36 @@
 
 Sélectionne une branche par valeur ou image ; L'expression switch renvoie le résultat.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int state = 1;
+switch (state)
+{
+    case 1: System.Console.WriteLine("Ready"); break;
+    default: System.Console.WriteLine("Unknown"); break;
+}
+```
+
+Résultat:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

@@ -6,6 +6,32 @@
 
 `public`, `private`, `protected`, `internal`, `protected internal` и `private protected` задают доступность. `static` относится к типу, `readonly` ограничивает запись поля, `const` задаёт константу. Свойство использует `get`, `set` или `init`; индексатор предоставляет доступ через `[]`.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item();
+item.Count = 7;
+System.Console.WriteLine(item.Count);
+class Item { public int Count { get; set; } }
+```
+
+Результат:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 sealed class Config
 {
@@ -42,3 +68,4 @@ UO.Print(counters["items"].ToString());
 `required` требует заполнить член при создании объекта. Инициализаторы объектов и коллекций не заменяют проверки допустимых игровых значений. Частичные типы `partial` объединяют несколько объявлений при компиляции одного проекта.
 
 Официальная документация: [Поля, свойства, индексаторы и модификаторы — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties).
+

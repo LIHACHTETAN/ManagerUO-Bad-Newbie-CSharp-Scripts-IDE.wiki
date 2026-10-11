@@ -6,6 +6,33 @@
 
 迭代序列元素； wait foreach 讀取非同步序列。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string[] names = ["ore", "wood"];
+foreach (string name in names) System.Console.WriteLine(name);
+```
+
+結果:
+
+```text
+ore
+wood
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

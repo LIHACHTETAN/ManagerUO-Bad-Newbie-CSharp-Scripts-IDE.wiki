@@ -6,6 +6,31 @@
 
 Eine Klasse beschreibt den Zustand und das Verhalten eines Objekts. `new` erstellt eine Instanz, der Konstruktor legt den Anfangszustand fest, Felder speichern Daten, Eigenschaften steuern den Zugriff, Methoden führen Aktionen aus. `this` bezeichnet die aktuelle Instanz.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var player = new Player();
+System.Console.WriteLine(player.Name);
+class Player { public string Name = "Archer"; }
+```
+
+Ergebnis:
+
+```text
+Archer
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 sealed class Report
 {
@@ -37,3 +62,4 @@ writer.Send("A class uses the current session API");
 ```
 
 Offizielle Dokumentation: [Klassen, Objekte und Konstruktoren – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/classes).
+

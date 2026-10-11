@@ -6,6 +6,32 @@
 
 終止目前方法或函數；傳回非void方法的結果。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Double(int value) { return value * 2; }
+System.Console.WriteLine(Double(4));
+```
+
+結果:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

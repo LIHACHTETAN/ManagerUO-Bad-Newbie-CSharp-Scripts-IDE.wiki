@@ -6,6 +6,33 @@
 
 클래스 자체와 해당 하위 항목에 대한 액세스를 허용합니다. 인스턴스 액세스 규칙은 링크 유형에 따라 다릅니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Child().Read());
+class Parent { protected int Count = 3; }
+class Child : Parent { public int Read() => Count; }
+```
+
+결과:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

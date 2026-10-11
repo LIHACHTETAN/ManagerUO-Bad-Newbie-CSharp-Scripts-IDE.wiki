@@ -6,6 +6,33 @@
 
 참조 또는 null 허용 값을 변환하려고 시도합니다. 변환이 맞지 않으면 null를 반환합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+object value = "ore";
+string? text = value as string;
+System.Console.WriteLine(text ?? "Missing");
+```
+
+결과:
+
+```text
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

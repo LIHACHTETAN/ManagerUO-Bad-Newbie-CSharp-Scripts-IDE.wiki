@@ -4,7 +4,34 @@
 
 [Довідник C#](CSharp-Complete-Reference) · [Практичне керівництво](CSharp-Language-Manual)
 
-Задає початкове значення типу, резервну гілку switch або реалізацію методу інтерфейсу.
+`default` дає початкове значення типу або задає резервну гілку `switch`. Обмеження `where T : default` застосовується до перевизначення generic-методу або явної реалізації інтерфейсу; воно не оголошує тіло методу інтерфейсу.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = default;
+string? name = default;
+System.Console.WriteLine($"{count}:{name is null}");
+```
+
+Результат:
+
+```text
+0:True
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Синтаксис
 

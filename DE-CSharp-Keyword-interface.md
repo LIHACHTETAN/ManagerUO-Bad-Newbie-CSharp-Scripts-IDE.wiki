@@ -6,6 +6,34 @@
 
 Deklariert einen Typvertrag. Unterstützt Instanzmitglieder, Standardimplementierungen und statische abstrakte Mitglieder.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+ILabel item = new Item();
+System.Console.WriteLine(item.Label);
+interface ILabel { string Label { get; } }
+class Item : ILabel { public string Label => "Ore"; }
+```
+
+Ergebnis:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

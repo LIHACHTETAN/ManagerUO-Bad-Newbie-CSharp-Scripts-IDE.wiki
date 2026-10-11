@@ -168,14 +168,14 @@ Operates on the active C#/ClassicUO runtime, network or profile state through th
 傳回角色可以擁有的寵物/追隨者的最大數量。
 
 <a id="api-uo-self"></a>
-### [UO.Self](ZH-TW-UO-Topic-character-Part-3#uo-self)
+### [UO.Self](ZH-TW-UO-Topic-character-Part-4#uo-self)
 
 [人物](ZH-TW-UO-Topic-character)
 
 返回目前角色（玩家）的serial（ID）。
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](ZH-TW-UO-Topic-world-geometry#uo-worldnum)
+### [UO.WorldNum](ZH-TW-UO-Topic-world-geometry-Part-2#uo-worldnum)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 

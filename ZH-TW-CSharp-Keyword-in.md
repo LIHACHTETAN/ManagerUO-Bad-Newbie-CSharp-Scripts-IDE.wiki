@@ -6,6 +6,33 @@
 
 參數中傳遞一個唯讀連結；在通用宣告中設定逆變；在 foreach 和 LINQ 中將元素與序列分開。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Double(in int value) => value * 2;
+int count = 3;
+System.Console.WriteLine(Double(in count));
+```
+
+結果:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

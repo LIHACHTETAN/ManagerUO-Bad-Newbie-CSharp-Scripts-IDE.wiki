@@ -112,14 +112,14 @@ Reads an item/container in the specified layer for the specified loaded characte
 Returns the serial number (ID) of the item equipped in the specified layer of the given mobile.
 
 <a id="api-uo-setdress"></a>
-### [UO.SetDress](EN-UO-Topic-character-Part-3#uo-setdress)
+### [UO.SetDress](EN-UO-Topic-character-Part-4#uo-setdress)
 
 [Character](EN-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-setdressspeed"></a>
-### [UO.SetDressSpeed](EN-UO-Topic-character-Part-3#uo-setdressspeed)
+### [UO.SetDressSpeed](EN-UO-Topic-character-Part-4#uo-setdressspeed)
 
 [Character](EN-UO-Topic-character)
 

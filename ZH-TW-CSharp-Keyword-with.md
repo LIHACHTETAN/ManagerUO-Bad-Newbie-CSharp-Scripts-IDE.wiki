@@ -6,6 +6,34 @@
 
 建立記錄、結構或匿名物件的修改副本。嵌入的連結是表面複製的。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var original = new Item("ore", 1);
+var copy = original with { Count = 3 };
+System.Console.WriteLine($"{original.Count}:{copy.Count}");
+record Item(string Name, int Count);
+```
+
+結果:
+
+```text
+1:3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

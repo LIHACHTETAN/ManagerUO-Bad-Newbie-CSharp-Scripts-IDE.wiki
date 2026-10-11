@@ -161,7 +161,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-userstaticexists"></a>
-### [UO.UserStaticExists](KO-UO-Topic-world-geometry#uo-userstaticexists)
+### [UO.UserStaticExists](KO-UO-Topic-world-geometry-Part-2#uo-userstaticexists)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 

@@ -6,6 +6,32 @@
 
 Crea una stringa con il nome del simbolo in fase di compilazione; utile per riportare e verificare le argomentazioni.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+System.Console.WriteLine(nameof(count));
+```
+
+Risultato:
+
+```text
+count
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

@@ -6,6 +6,34 @@
 
 Продовжує запит після group/select або називає результат group join.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values group n by n % 2 into groups select groups.Count();
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Результат:
+
+```text
+2,1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

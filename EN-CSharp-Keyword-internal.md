@@ -6,6 +6,32 @@
 
 Allows access within the same assembly. protected internal adds access to descendants from other assemblies.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(Helper.Double(3));
+internal static class Helper { internal static int Double(int x) => x * 2; }
+```
+
+Result:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

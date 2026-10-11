@@ -6,6 +6,36 @@
 
 現在の反復の残りをスキップし、次の反復に進みます。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+for (int i = 0; i < 3; i++)
+{
+    if (i == 1) continue;
+    System.Console.WriteLine(i);
+}
+```
+
+結果:
+
+```text
+0
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

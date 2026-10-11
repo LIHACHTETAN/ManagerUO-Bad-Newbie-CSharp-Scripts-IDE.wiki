@@ -6,6 +6,32 @@
 
 Limita l'accesso al tipo in cui è dichiarato il membro. la protezione privata è disponibile per i discendenti nello stesso assembly.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Counter().Read());
+class Counter { private int count = 3; public int Read() => count; }
+```
+
+Risultato:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

@@ -6,6 +6,33 @@
 
 基本クラスのメンバーまたはそのコンストラクターを参照します。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Child().Label);
+class Parent { public virtual string Label => "Parent"; }
+class Child : Parent { public override string Label => base.Label + "/Child"; }
+```
+
+結果:
+
+```text
+Parent/Child
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

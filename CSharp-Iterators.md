@@ -6,6 +6,35 @@
 
 Метод з `yield return` повертає елементи під час перебору, а `yield break` завершує послідовність. Його тіло зазвичай починає виконуватися не під час створення послідовності, а під час її перебору. `IAsyncEnumerable<T>` підтримує асинхронне отримання елементів через `await foreach`.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Collections.Generic.IEnumerable<int> Numbers()
+{
+    yield return 1;
+    yield return 2;
+}
+foreach (int value in Numbers()) System.Console.WriteLine(value);
+```
+
+Результат:
+
+```text
+1
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 IEnumerable<int> Range(int count)
 {
@@ -35,3 +64,4 @@ await foreach (int tick in Ticks())
 Не повертайте за межі активного сценарію послідовність, яка пізніше звернеться до його ігрового API. При перерахуванні дані джерела можуть змінитися; `ToArray` фіксує знімок.
 
 Офіційна документація: [Ітератори, yield та async-послідовності – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/iterators).
+

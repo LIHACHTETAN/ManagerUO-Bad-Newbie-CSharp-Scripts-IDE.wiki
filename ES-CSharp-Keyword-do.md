@@ -6,6 +6,32 @@
 
 Ejecuta el cuerpo del bucle antes de comprobar la condición, es decir, al menos una vez.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 5;
+do { System.Console.WriteLine(count); } while (count < 0);
+```
+
+Resultado:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

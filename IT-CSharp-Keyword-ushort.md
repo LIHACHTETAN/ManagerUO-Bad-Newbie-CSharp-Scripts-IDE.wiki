@@ -6,6 +6,32 @@
 
 Un numero intero a 16 bit senza segno.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+ushort amount = 12;
+System.Console.WriteLine(amount + 2);
+```
+
+Risultato:
+
+```text
+14
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

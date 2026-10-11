@@ -6,6 +6,33 @@
 
 부분 멤버에는 부분 유형 내에 별도의 선언과 구현이 있습니다. 지정된 공용 메서드 및 속성에 대한 구현은 필수입니다. 그녀의 서명이 광고와 일치해야 합니다. 부분 속성은 C# 13부터 지원됩니다. 프로젝트는 모든 부분을 함께 컴파일합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item().Read());
+partial class Item { public partial int Read(); }
+partial class Item { public partial int Read() => 7; }
+```
+
+결과:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

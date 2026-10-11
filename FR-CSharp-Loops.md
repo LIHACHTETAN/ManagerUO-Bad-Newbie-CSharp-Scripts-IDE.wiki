@@ -6,6 +6,32 @@
 
 `for` spécifie l'action initiale, la condition et le changement ; `foreach` parcourt la séquence ; `while` vérifie la condition avant l'itération ; `do` - après. `break` termine la boucle, `continue` passe à l'itération suivante, `return` quitte la méthode ou le script.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+for (int i = 0; i < 3; i++)
+    System.Console.WriteLine(i);
+```
+
+Résultat:
+
+```text
+0
+1
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 for (int attempt = 1; attempt <= 3; attempt++)
 {
@@ -39,3 +65,4 @@ do
 Les scripts d'arrière-plan infinis doivent avoir une condition d'arrêt et d'attente claire lorsqu'ils attendent un état externe. `goto` existe dans le langage, mais les boucles et méthodes régulières sont généralement plus claires.
 
 Documentation officielle : [Boucles, interruption, continuation et retour - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements).
+

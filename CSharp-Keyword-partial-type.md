@@ -6,6 +6,33 @@
 
 partial об’єднує кілька оголошень одного типу під час компіляції. Частини мають належати до тієї самої збірки й простору імен та містити узгоджене ім’я типу. Так можна розділити дані та поведінку між вихідними файлами; це не кілька окремих типів.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item().Name);
+partial class Item { public string Name => GetName(); }
+partial class Item { private string GetName() => "Ore"; }
+```
+
+Результат:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

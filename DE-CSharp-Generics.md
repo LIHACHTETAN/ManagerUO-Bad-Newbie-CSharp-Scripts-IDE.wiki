@@ -6,6 +6,32 @@
 
 Ein generischer Typ oder eine generische Methode empfängt Typparameter, zum Beispiel `T`. Der Compiler prüft Aufrufe dieser Typen. Einschränkungen `where` beschreiben die notwendigen Eigenschaften: Basistyp, Schnittstelle, `class`, `struct`, `notnull`, `unmanaged` oder zugänglicher Konstruktor `new()`.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Echo<T>(T value) => value;
+System.Console.WriteLine(Echo(7));
+System.Console.WriteLine(Echo("ore"));
+```
+
+Ergebnis:
+
+```text
+7
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 T FirstOrFallback<T>(IReadOnlyList<T> values, T fallback)
 {
@@ -32,3 +58,4 @@ UO.Print(store.Count.ToString());
 `in` und `out` für generische Schnittstellen und Delegaten drücken Kontravarianz und Kovarianz aus; Dies ist eine andere Verwendung von Wörtern als die Parameter der Methode `in`/`out`. Sie geben gültige Konvertierungen kompatibler Referenztypen an.
 
 Offizielle Dokumentation: [Typgenerika und -einschränkungen – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generics).
+

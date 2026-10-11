@@ -6,6 +6,31 @@
 
 `if` приймає `bool`. Числовий результат ігрової команди перевіряйте явним порівнянням згідно з її контрактом, наприклад `result != 0`; не вважайте будь-якою нуль помилкою без опису команди.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int health = 80;
+if (health < 50) System.Console.WriteLine("Low");
+else System.Console.WriteLine("Ready");
+```
+
+Результат:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int hp = UO.GetHP();
 if (hp > 50)
@@ -37,3 +62,4 @@ UO.Print(label);
 ```
 
 Офіційна документація: [Умови та switch - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements).
+

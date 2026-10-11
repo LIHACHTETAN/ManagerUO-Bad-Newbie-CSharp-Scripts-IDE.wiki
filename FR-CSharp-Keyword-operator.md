@@ -6,6 +6,36 @@
 
 Spécifie le comportement de fonctionnement pris en charge pour le type personnalisé. Le nombre de paramètres et la forme statique/instance dépendent de l'opérateur.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var sum = new Count(2) + new Count(3);
+System.Console.WriteLine(sum.Value);
+readonly record struct Count(int Value)
+{
+    public static Count operator +(Count a, Count b) => new(a.Value + b.Value);
+}
+```
+
+Résultat:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

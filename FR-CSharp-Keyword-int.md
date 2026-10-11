@@ -6,6 +6,32 @@
 
 Entier de bits 32 signé ; un choix typique pour les comptoirs.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int amount = 12;
+System.Console.WriteLine(amount + 2);
+```
+
+Résultat:
+
+```text
+14
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

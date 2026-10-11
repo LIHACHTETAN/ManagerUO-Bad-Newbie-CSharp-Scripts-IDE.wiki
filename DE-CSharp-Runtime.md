@@ -4,8 +4,9 @@
 
 Der Quellcode kompiliert Roslyn. Das kompilierte Skript führt das übliche .NET 10/CoreCLR aus.
 
-
-Der vorbereitete Code kann über mehrere Sitzungen hinweg verwendet werden, Spielobjekte und Argumente werden jedoch für jede Ausführung separat übergeben. Der Kompilierungscache führt keine Zeichen zusammen.
+<!-- CSharp-CACHE-START -->
+Ein statisches Feld gehört zum Typ und wird innerhalb einer Ausführung von dessen Instanzen gemeinsam verwendet. Jeder Start von `.csx`, `.cs` oder `.csproj` isoliert benutzerdefinierte Typen und ihre statischen Felder; der Cache für kompilierten Code bewahrt diese Felder nicht zwischen Starts. Statische Daten gemeinsamer .NET- und Hostbibliotheken bleiben gemeinsam: Speichern Sie dort keine charakterbezogenen Daten.
+<!-- CSharp-CACHE-END -->
 
 Rückgängig-Punkte werden zu kontrollierten Anweisungen und Schleifen hinzugefügt. `finally` speichert die Ressourcenfreigabe. Ein blockierender Drittanbieteranruf, der die Stornierung nicht unterstützt, wird nicht automatisch stornierbar. Für lange Wartezeiten verwenden Sie `WaitAsync` und für native asynchrone Vorgänge übergeben Sie `Cancellation`.
 

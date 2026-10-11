@@ -6,6 +6,38 @@
 
 managed в типе delegate* задает управляемое соглашение вызова; это также вариант по умолчанию. Адрес получают оператором & от статического метода. Объявление и вызов указателя выполняются в контексте unsafe; проект должен разрешать unsafe-блоки. Указатель на функцию не является объектом делегата.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    delegate* managed<int, int> twice = &Twice;
+    System.Console.WriteLine(twice(4));
+}
+static int Twice(int value) => value * 2;
+```
+
+В проекте включите `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>`. Указатель действителен только в показанной области.
+
+Результат:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

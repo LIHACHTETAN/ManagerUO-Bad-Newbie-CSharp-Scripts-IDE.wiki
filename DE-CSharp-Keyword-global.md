@@ -6,6 +6,31 @@
 
 Der global::-Qualifizierer startet die Suche im Root-Namespace; global using importiert Namen in alle Projektdateien.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+global::System.Console.WriteLine("Root namespace");
+```
+
+Ergebnis:
+
+```text
+Root namespace
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

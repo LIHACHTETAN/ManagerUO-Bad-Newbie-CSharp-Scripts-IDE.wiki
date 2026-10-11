@@ -6,6 +6,34 @@
 
 Передает или возвращает ссылку на переменную; объявляет ref local, ref field и ref struct. Правила времени жизни не позволяют вернуть ссылку на локальную переменную.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Add(ref int value) { value += 2; }
+int count = 3;
+Add(ref count);
+System.Console.WriteLine(count);
+```
+
+Результат:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

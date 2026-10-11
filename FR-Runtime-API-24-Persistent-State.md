@@ -490,7 +490,7 @@ Renvoie un paramètre d'objet (personnage du joueur par défaut) - type d'objet
 Dans l'implémentation actuelle, il prend la chaîne exacte « caractère » et renvoie le nom de son caractère. Pour toute autre valeur, renvoie la chaîne "UNKNOWN". Il ne s'agit pas d'une commande de fenêtre Info, ni d'une requête de propriété arbitraire à usage général.
 
 <a id="api-uo-getint"></a>
-### [UO.GetInt](FR-UO-Topic-character#uo-getint)
+### [UO.GetInt](FR-UO-Topic-character-Part-2#uo-getint)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -756,14 +756,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-isfemale"></a>
-### [UO.IsFemale](FR-UO-Topic-character-Part-2#uo-isfemale)
+### [UO.IsFemale](FR-UO-Topic-character-Part-3#uo-isfemale)
 
 [Personnage](FR-UO-Topic-character)
 
 true si le personnage ou la créature sélectionné a le drapeau de genre féminin défini ; sinon false.
 
 <a id="api-uo-isflying"></a>
-### [UO.IsFlying](FR-UO-Topic-character-Part-2#uo-isflying)
+### [UO.IsFlying](FR-UO-Topic-character-Part-3#uo-isflying)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -1057,14 +1057,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Dans cette implémentation, seuls trois paramètres nommés sont modifiés : finddistance (distance de recherche), grabdelay (délai de transport en ms), equipfordress (mode d'équipement à Dress). Les noms sont comparés sans tenir compte de la casse. Les surcharges numériques et de chaînes utilisent le même chemin ; la chaîne prend en charge 0x/0X, le nombre invalide devient 0. Un nom inconnu ne modifie pas les paramètres et ne provoque pas d'erreur. Il ne s'agit pas d'un paramètre universel de toutes les valeurs d'exécution 310.
 
 <a id="api-uo-setarextparams"></a>
-### [UO.SetARExtParams](FR-UO-Topic-character-Part-3#uo-setarextparams)
+### [UO.SetARExtParams](FR-UO-Topic-character-Part-4#uo-setarextparams)
 
 [Personnage](FR-UO-Topic-character)
 
 The values are no longer stored as inert runtime-only strings. C# passes them into the actual ClassicUO reconnect selection pipeline:
 
 <a id="api-uo-setarm"></a>
-### [UO.SetArm](FR-UO-Topic-character-Part-3#uo-setarm)
+### [UO.SetArm](FR-UO-Topic-character-Part-4#uo-setarm)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -1155,14 +1155,14 @@ Enregistre le drapeau local showZ (0/1). Ce drapeau n'est pas lié au rendu : la
 Controls automatic diagnostic output to the Info Window. When silent mode is disabled (`false`), Gump description/query helpers may both return their data and mirror the lines into the Info Window. When silent mode is enabled (`true`), those helpers return data without automatic Info Window output.
 
 <a id="api-uo-setstatlockstate"></a>
-### [UO.SetStatLockState](FR-UO-Topic-character-Part-3#uo-setstatlockstate)
+### [UO.SetStatLockState](FR-UO-Topic-character-Part-4#uo-setstatlockstate)
 
 [Personnage](FR-UO-Topic-character)
 
 Envoie une requête au serveur pour modifier l'état de verrouillage des caractéristiques d'un personnage.
 
 <a id="api-uo-setstatstate"></a>
-### [UO.SetStatState](FR-UO-Topic-character-Part-3#uo-setstatstate)
+### [UO.SetStatState](FR-UO-Topic-character-Part-4#uo-setstatstate)
 
 [Personnage](FR-UO-Topic-character)
 

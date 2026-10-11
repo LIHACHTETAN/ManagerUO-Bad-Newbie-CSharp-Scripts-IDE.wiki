@@ -80,6 +80,18 @@ string: 指定された IP または DNS はプロキシ名です。直接結合
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-proxyip-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.ProxyIP();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-proxyip-1-uoproxyip---1---直接スクリプト"></a>
 #### 1。 UO.ProxyIP - 1 - 直接スクリプト
 
@@ -214,6 +226,18 @@ int: 1..65535 に設定されたプロキシ ポート。 0 直接接続用。�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-proxyport-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.ProxyPort();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-proxyport-1-uoproxyport---1---直接スクリプト"></a>
 #### 1。 UO.ProxyPort - 1 - 直接スクリプト
 
@@ -339,6 +363,18 @@ dynamic UO.UseProxy();
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-useproxy-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.UseProxy();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-useproxy-1-uouseproxy---1---直接スクリプト"></a>
 #### 1。 UO.UseProxy - 1 - 直接スクリプト

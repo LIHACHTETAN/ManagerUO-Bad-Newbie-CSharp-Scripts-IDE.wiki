@@ -112,14 +112,14 @@ Liest ein Element/Container in der angegebenen Ebene für das angegebene geladen
 Gibt die Seriennummer (ID) des Gegenstands zurück, der in der angegebenen Schicht des angegebenen Mobiltelefons ausgerüstet ist.
 
 <a id="api-uo-setdress"></a>
-### [UO.SetDress](DE-UO-Topic-character-Part-3#uo-setdress)
+### [UO.SetDress](DE-UO-Topic-character-Part-4#uo-setdress)
 
 [Charakter](DE-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-setdressspeed"></a>
-### [UO.SetDressSpeed](DE-UO-Topic-character-Part-3#uo-setdressspeed)
+### [UO.SetDressSpeed](DE-UO-Topic-character-Part-4#uo-setdressspeed)
 
 [Charakter](DE-UO-Topic-character)
 

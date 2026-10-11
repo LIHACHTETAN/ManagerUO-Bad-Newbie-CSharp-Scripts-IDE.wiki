@@ -6,6 +6,33 @@
 
 Controlla la condizione prima di ogni iterazione, quindi il corpo potrebbe non essere eseguito una volta.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 0;
+while (count < 2) System.Console.WriteLine(count++);
+```
+
+Risultato:
+
+```text
+0
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

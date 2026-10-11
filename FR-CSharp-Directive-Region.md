@@ -6,6 +6,34 @@
 
 Indique les zones que l'éditeur peut réduire. Ne crée pas de nouvelle étendue et n’affecte pas le comportement d’exécution.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#region Report
+int count = 3;
+System.Console.WriteLine(count);
+#endregion
+```
+
+Résultat:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

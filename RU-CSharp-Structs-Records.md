@@ -6,6 +6,32 @@
 
 `struct` — тип значения; `class` — ссылочный тип. `record` задаёт тип с удобной семантикой равенства по данным; возможны `record class` и `record struct`. `with` создаёт копию записи с изменёнными членами, сохраняя исходный объект.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var original = new Item("ore", 1);
+var copy = original with { Count = 3 };
+System.Console.WriteLine($"{original.Count}:{copy.Count}");
+record Item(string Name, int Count);
+```
+
+Результат:
+
+```text
+1:3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 record Position(int X, int Y);
 var first = new Position(10, 20);
@@ -24,3 +50,4 @@ UO.Print($"{x}, {y}");
 Кортеж группирует несколько значений без отдельного объявления класса. Имена его элементов улучшают чтение, но не создают независимый новый тип. Для собственных типов различайте ссылочное равенство, `Equals` и перегруженный оператор `==`.
 
 Официальная документация: [Структуры, записи, кортежи и сравнение — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/record).
+

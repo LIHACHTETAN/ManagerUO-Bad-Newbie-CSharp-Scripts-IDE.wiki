@@ -35,7 +35,7 @@
 讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](ZH-TW-UO-Topic-character#uo-gethidden)
+### [UO.GetHidden](ZH-TW-UO-Topic-character-Part-2#uo-gethidden)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -56,14 +56,14 @@
 手機被隱藏，使用IsHidden。
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](ZH-TW-UO-Topic-character-Part-2#uo-isalive)
+### [UO.IsAlive](ZH-TW-UO-Topic-character-Part-3#uo-isalive)
 
 [人物](ZH-TW-UO-Topic-character)
 
 讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](ZH-TW-UO-Topic-character-Part-2#uo-isdead)
+### [UO.IsDead](ZH-TW-UO-Topic-character-Part-3#uo-isdead)
 
 [人物](ZH-TW-UO-Topic-character)
 

@@ -6,6 +6,34 @@
 
 和、差、積、商、余りを計算します。整数の除算では小数部分が切り捨てられます。単項 +/− は符号を設定します。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(7 / 2);
+double quotient = 7.0 / 2;
+System.Console.WriteLine(quotient.ToString(System.Globalization.CultureInfo.InvariantCulture));
+```
+
+結果:
+
+```text
+3
+3.5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

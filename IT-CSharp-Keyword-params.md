@@ -6,6 +6,37 @@
 
 Consente chiamate con un numero diverso di argomenti; passa un array o un modulo di raccolta supportato. È l'ultimo parametro del metodo.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Sum(params int[] values)
+{
+    int total = 0;
+    foreach (int value in values) total += value;
+    return total;
+}
+System.Console.WriteLine(Sum(1, 2, 3));
+```
+
+Risultato:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

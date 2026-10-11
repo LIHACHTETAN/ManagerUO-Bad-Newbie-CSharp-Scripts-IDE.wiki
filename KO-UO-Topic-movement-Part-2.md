@@ -12,6 +12,288 @@
 
 ---
 
+<a name="uo-setrunmounttimer"></a>
+## UO.SetRunMountTimer
+
+[Українська](UO-Topic-movement-Part-2#uo-setrunmounttimer) · [Русский](RU-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [English](EN-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [Deutsch](DE-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [Français](FR-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [Italiano](IT-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [Español](ES-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [日本語](JA-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [한국어](KO-UO-Topic-movement-Part-2#uo-setrunmounttimer)
+
+<a name="uo-setrunmounttimer-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.SetRunMountTimer(object? arg0);
+```
+
+말을 타고 달리는 걸음 간격을 설정합니다. 의도적으로 속도를 줄이거나 표준 속도로 돌아갈 때 사용합니다. 이 명령을 사용하면 표준 템포 이상으로 이동 속도를 높일 수 없습니다.
+
+<a name="uo-setrunmounttimer-매개변수"></a>
+### 매개변수
+
+- `Value` — 필수 정수 밀리초입니다. 범위 100..2000; 0 및 음수 값을 포함한 작은 값은 100로 올라가고, 큰 값은 2000로 감소합니다.
+
+<a name="uo-setrunmounttimer-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 적용된 간격을 읽으려면 UO.GetRunMountTimer()를 사용하세요. 이는 서버에서 단계를 확인하는 것이 아닙니다.
+
+<a name="uo-setrunmounttimer-동작"></a>
+### 동작
+
+- 설정은 라이딩 모드에 적용됩니다. 표준 및 최소 허용 값은 100 ms입니다. 상한은 2000ms입니다. 다른 세 가지 모드에는 별도의 설정이 있습니다.
+- 이는 핑, FPS, 경로 찾기 시간 초과 또는 측정된 서버 단계 지속 시간이 아닌 캐릭터의 로컬 이동 간격입니다. 숫자를 늘리면 움직임이 느려집니다. 표준 간격 아래로 줄이면 패킷 전송 속도가 빨라지지 않습니다.
+- 팀 자체는 움직이지 않고, 탈것을 장착하지 않으며, 걷기/달리기 모드를 변경하지 않습니다. 운전 중에 모드가 선택됩니다. 서버에서 지정한 속도 모드와 비행도 클라이언트에서 고려됩니다.
+- 설정은 이 클라이언트의 이동에 대한 일반적인 것입니다. 수동 제어, 지도 경로 및 기타 스크립트에서 사용할 수 있습니다. 일시적으로 변경하여 이전 값을 유지하고 작업 후 복원합니다. 여러 절차에서 동시에 하나의 모드를 변경하지 마십시오.
+- 회전 및 이탈 단계는 일반적인 동작과 다릅니다. 서버 확인, 통신 지연 및 장애로 인해 실제 시간이 늘어날 수 있습니다. 클라이언트는 누락된 프레임을 따라잡기 위해 일련의 가속화된 단계를 보내지 않습니다.
+- 일반 클라이언트 호스트에서 이 상태 데이터는 GetPersistentState 관리자에서 가져오며 동일한 월드/프로필의 스크립트/채팅/매크로에 공통되며 하나의 스크립트에 속하지 않습니다. 다른 프로세스 또는 명백히 별도의 InjectionRuntimeState가 다른 상태를 갖습니다. 프로필을 로드/삭제하면 프로필을 대체할 수 있습니다. 저장된 serial는 여전히 로드된 세계와 비교하여 확인됩니다.
+
+<a name="uo-setrunmounttimer-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-setrunmounttimer-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.SetRunMountTimer");
+UO.SetRunMountTimer(100);
+```
+
+<a name="uo-setrunmounttimer-1-표준-템포-복원---직접-스크립트"></a>
+#### 1. 표준 템포 복원 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 값=100 — 밀리초. 호출은 후속 이동을 설정하지만 경로를 시작하지는 않습니다.
+
+```csharp
+UO.SetRunMountTimer(100);
+```
+
+<a name="uo-setrunmounttimer-2-하나의-모션-요청을-일시적으로-느리게---스크립트-기능"></a>
+#### 2. 하나의 모션 요청을 일시적으로 느리게 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 값=200은 표준 간격에 100ms를 추가합니다. 변경 사항은 승마에만 적용됩니다. 예를 들어 자유 방향을 선택합니다.
+- UO.Step은 Direction=2 및 Running=true을 얻습니다. 코드 7는 회전만을 의미할 수 있습니다. 다른 코드는 true/false가 아닙니다. `finally` 정상 종료 또는 오류 처리 시 이전 설정을 복원합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var previous = UO.GetRunMountTimer();
+    try
+    {
+        UO.SetRunMountTimer(200);
+        var stepResult = UO.Step(2, true);
+        if (Truth(stepResult != 7))
+        {
+            UO.Print("Step was not confirmed: " + Convert.ToString(stepResult));
+        }
+    }
+    finally
+    {
+        UO.SetRunMountTimer(previous);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-setrunmounttimer-3-너무-낮은-값에-대한-보호-확인---스크립트-클래스"></a>
+#### 3. 너무 낮은 값에 대한 보호 확인 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 적용된 값=1 이후는 100과 같습니다. 이 예에서는 문자를 이동하지 않고 원래 간격을 복원합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var previous = UO.GetRunMountTimer();
+        try
+        {
+            UO.SetRunMountTimer(1);
+            var applied = UO.GetRunMountTimer();
+            UO.Print("Applied delay, ms: " + Convert.ToString(applied));
+        }
+        finally
+        {
+            UO.SetRunMountTimer(previous);
+        }
+
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-setrununmounttimer"></a>
+## UO.SetRunUnmountTimer
+
+[Українська](UO-Topic-movement-Part-2#uo-setrununmounttimer) · [Русский](RU-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [English](EN-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [Deutsch](DE-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [Français](FR-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [Italiano](IT-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [Español](ES-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [日本語](JA-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [한국어](KO-UO-Topic-movement-Part-2#uo-setrununmounttimer)
+
+<a name="uo-setrununmounttimer-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.SetRunUnmountTimer(object? arg0);
+```
+
+걷는 보폭 간격을 설정합니다. 의도적으로 속도를 줄이거나 표준 속도로 돌아갈 때 사용합니다. 이 명령을 사용하면 표준 템포 이상으로 이동 속도를 높일 수 없습니다.
+
+<a name="uo-setrununmounttimer-매개변수"></a>
+### 매개변수
+
+- `Value` — 필수 정수 밀리초입니다. 범위 200..2000; 0 및 음수 값을 포함한 작은 값은 200로 올라가고, 큰 값은 2000로 감소합니다.
+
+<a name="uo-setrununmounttimer-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 적용된 간격을 읽으려면 UO.GetRunUnmountTimer()를 사용하세요. 이는 서버에서 단계를 확인하는 것이 아닙니다.
+
+<a name="uo-setrununmounttimer-동작"></a>
+### 동작
+
+- 설정은 걷기 모드에 적용됩니다. 표준 및 최소 허용 값은 200 ms입니다. 상한은 2000ms입니다. 다른 세 가지 모드에는 별도의 설정이 있습니다.
+- 이는 핑, FPS, 경로 찾기 시간 초과 또는 측정된 서버 단계 지속 시간이 아닌 캐릭터의 로컬 이동 간격입니다. 숫자를 늘리면 움직임이 느려집니다. 표준 간격 아래로 줄이면 패킷 전송 속도가 빨라지지 않습니다.
+- 팀 자체는 움직이지 않고, 탈것을 장착하지 않으며, 걷기/달리기 모드를 변경하지 않습니다. 운전 중에 모드가 선택됩니다. 서버에서 지정한 속도 모드와 비행도 클라이언트에서 고려됩니다.
+- 설정은 이 클라이언트의 이동에 대한 일반적인 것입니다. 수동 제어, 지도 경로 및 기타 스크립트에서 사용할 수 있습니다. 일시적으로 변경하여 이전 값을 유지하고 작업 후 복원합니다. 여러 절차에서 동시에 하나의 모드를 변경하지 마십시오.
+- 회전 및 이탈 단계는 일반적인 동작과 다릅니다. 서버 확인, 통신 지연 및 장애로 인해 실제 시간이 늘어날 수 있습니다. 클라이언트는 누락된 프레임을 따라잡기 위해 일련의 가속화된 단계를 보내지 않습니다.
+- 일반 클라이언트 호스트에서 이 상태 데이터는 GetPersistentState 관리자에서 가져오며 동일한 월드/프로필의 스크립트/채팅/매크로에 공통되며 하나의 스크립트에 속하지 않습니다. 다른 프로세스 또는 명백히 별도의 InjectionRuntimeState가 다른 상태를 갖습니다. 프로필을 로드/삭제하면 프로필을 대체할 수 있습니다. 저장된 serial는 여전히 로드된 세계와 비교하여 확인됩니다.
+
+<a name="uo-setrununmounttimer-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-setrununmounttimer-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.SetRunUnmountTimer");
+UO.SetRunUnmountTimer(200);
+```
+
+<a name="uo-setrununmounttimer-1-표준-템포-복원---직접-스크립트"></a>
+#### 1. 표준 템포 복원 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 값=200 — 밀리초. 호출은 후속 이동을 설정하지만 경로를 시작하지는 않습니다.
+
+```csharp
+UO.SetRunUnmountTimer(200);
+```
+
+<a name="uo-setrununmounttimer-2-하나의-모션-요청을-일시적으로-느리게---스크립트-기능"></a>
+#### 2. 하나의 모션 요청을 일시적으로 느리게 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 값=300은 표준 간격에 100ms를 추가합니다. 변경 사항은 도보로 달리는 경우에만 적용됩니다. 예를 들어 자유 방향을 선택합니다.
+- UO.Step은 Direction=2 및 Running=true을 얻습니다. 코드 7는 회전만을 의미할 수 있습니다. 다른 코드는 true/false가 아닙니다. `finally` 정상 종료 또는 오류 처리 시 이전 설정을 복원합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var previous = UO.GetRunUnMountTimer();
+    try
+    {
+        UO.SetRunUnmountTimer(300);
+        var stepResult = UO.Step(2, true);
+        if (Truth(stepResult != 7))
+        {
+            UO.Print("Step was not confirmed: " + Convert.ToString(stepResult));
+        }
+    }
+    finally
+    {
+        UO.SetRunUnmountTimer(previous);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-setrununmounttimer-3-너무-낮은-값에-대한-보호-확인---스크립트-클래스"></a>
+#### 3. 너무 낮은 값에 대한 보호 확인 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 적용된 값=1 이후는 200과 같습니다. 이 예에서는 문자를 이동하지 않고 원래 간격을 복원합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var previous = UO.GetRunUnMountTimer();
+        try
+        {
+            UO.SetRunUnmountTimer(1);
+            var applied = UO.GetRunUnMountTimer();
+            UO.Print("Applied delay, ms: " + Convert.ToString(applied));
+        }
+        finally
+        {
+            UO.SetRunUnmountTimer(previous);
+        }
+
+        return null;
+    }
+}
+```
+
+---
+
 <a name="uo-setwalkmounttimer"></a>
 ## UO.SetWalkMountTimer
 
@@ -50,6 +332,18 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 적용된 �
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-setwalkmounttimer-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.SetWalkMountTimer");
+UO.SetWalkMountTimer(200);
+```
 
 <a name="uo-setwalkmounttimer-1-표준-템포-복원---직접-스크립트"></a>
 #### 1. 표준 템포 복원 - 직접 스크립트
@@ -180,6 +474,18 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 적용된 �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-setwalkunmounttimer-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.SetWalkUnmountTimer");
+UO.SetWalkUnmountTimer(400);
+```
+
 <a name="uo-setwalkunmounttimer-1-표준-템포-복원---직접-스크립트"></a>
 #### 1. 표준 템포 복원 - 직접 스크립트
 
@@ -307,6 +613,18 @@ int: 7 — 단계가 확인되거나 회전만 수행됩니다. 5 — 서버가 
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-step-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.Step(2, false);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-step-1-step-east---직접-스크립트"></a>
 #### 1. Step East - 직접 스크립트
@@ -455,6 +773,18 @@ int waitForAck 없음: 0..255 — 유효한 0를 포함하여 전송된 요청�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-stepq-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.StepQ(2, false);
+UO.Print("StepQ: " + Convert.ToString(result));
+```
+
 <a name="uo-stepq-1-기다리지-않고-시퀀스-가져오기---직접-스크립트"></a>
 #### 1. 기다리지 않고 시퀀스 가져오기 - 직접 스크립트
 
@@ -594,6 +924,18 @@ int - 현재 저장된 값. 인수 없이는 읽기만 합니다. 인수를 사�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-movebetweentwocorners-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.moveBetweenTwoCorners();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-movebetweentwocorners-1-읽기-설정---직접-스크립트"></a>
 #### 1. 읽기 설정 - 직접 스크립트
 
@@ -703,6 +1045,18 @@ int - 현재 저장된 값. 인수 없이는 읽기만 합니다. 인수를 사�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-movecheckstamina-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.moveCheckStamina();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-movecheckstamina-1-읽기-설정---직접-스크립트"></a>
 #### 1. 읽기 설정 - 직접 스크립트
 
@@ -811,6 +1165,18 @@ int - 현재 저장된 값. 인수 없이는 읽기만 합니다. 인수를 사�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-moveexitondisconnect-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.moveExitOnDisconnect();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-moveexitondisconnect-1-읽기-설정---직접-스크립트"></a>
 #### 1. 읽기 설정 - 직접 스크립트
 
@@ -918,6 +1284,18 @@ int - 현재 저장된 값. 인수 없이는 읽기만 합니다. 인수를 사�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-moveheuristicmult-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.moveHeuristicMult();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-moveheuristicmult-1-읽기-설정---직접-스크립트"></a>
 #### 1. 읽기 설정 - 직접 스크립트
@@ -1029,6 +1407,18 @@ int - 현재 저장된 값. 인수 없이는 읽기만 합니다. 인수를 사�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-moveopendoor-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.moveOpenDoor();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-moveopendoor-1-읽기-설정---직접-스크립트"></a>
 #### 1. 읽기 설정 - 직접 스크립트
 
@@ -1136,6 +1526,18 @@ int - 현재 저장된 값. 인수 없이는 읽기만 합니다. 인수를 사�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-movethroughcorner-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.moveThroughCorner();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-movethroughcorner-1-읽기-설정---직접-스크립트"></a>
 #### 1. 읽기 설정 - 직접 스크립트
@@ -1246,6 +1648,18 @@ int - 현재 저장된 값. 인수 없이는 읽기만 합니다. 인수를 사�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-movethroughnpc-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.moveThroughNPC();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-movethroughnpc-1-읽기-설정---직접-스크립트"></a>
 #### 1. 읽기 설정 - 직접 스크립트
 
@@ -1353,6 +1767,18 @@ int - 현재 저장된 값. 인수 없이는 읽기만 합니다. 인수를 사�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-moveturncost-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.moveTurnCost();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-moveturncost-1-읽기-설정---직접-스크립트"></a>
 #### 1. 읽기 설정 - 직접 스크립트

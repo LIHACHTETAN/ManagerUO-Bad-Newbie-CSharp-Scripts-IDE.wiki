@@ -6,6 +6,33 @@
 
 Declara un tipo de referencia invocable o un método anónimo; delegado* describe un puntero de función en código inseguro.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Twice twice = value => value * 2;
+System.Console.WriteLine(twice(4));
+delegate int Twice(int value);
+```
+
+Resultado:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

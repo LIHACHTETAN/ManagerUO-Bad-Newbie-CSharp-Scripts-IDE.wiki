@@ -6,6 +6,34 @@
 
 Власний тип може перевантажувати дозволені оператори, оголошувати перетворення та задавати порівняння. Така операція повинна мати зрозуміле значення. `partial` поєднує оголошення типу при одній компіляції; одна частина не виконується як самостійний проект автоматично.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var sum = new Count(2) + new Count(3);
+System.Console.WriteLine(sum.Value);
+readonly record struct Count(int Value)
+{
+    public static Count operator +(Count a, Count b) => new(a.Value + b.Value);
+}
+```
+
+Результат:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 readonly record struct Amount(int Value)
 {
@@ -30,3 +58,4 @@ UO.Print(counter.Value.ToString());
 ```
 
 Офіційна документація: [Перевантаження операторів та partial-типи - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/operator-overloading).
+

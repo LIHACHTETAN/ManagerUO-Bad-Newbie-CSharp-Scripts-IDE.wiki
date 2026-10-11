@@ -4,7 +4,34 @@
 
 [ディレクトリ C#](JA-CSharp-Complete-Reference) · [実践的な指導](JA-CSharp-Language-Manual)
 
-タイプ、フォールバック スイッチ ブランチ、またはインターフェイス メソッド実装の初期値を指定します。
+`default` は型の既定値を生成するか、`switch` の既定の分岐を指定します。`where T : default` 制約はジェネリックメソッドのオーバーライドまたは明示的なインターフェイス実装に使用し、インターフェイスメソッドの本体を宣言するものではありません。
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = default;
+string? name = default;
+System.Console.WriteLine($"{count}:{name is null}");
+```
+
+結果:
+
+```text
+0:True
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## 構文
 

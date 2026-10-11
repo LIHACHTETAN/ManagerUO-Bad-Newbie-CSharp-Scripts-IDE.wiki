@@ -6,6 +6,34 @@
 
 형식 계약을 선언합니다. 인스턴스 멤버, 기본 구현 및 정적 추상 멤버를 지원합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+ILabel item = new Item();
+System.Console.WriteLine(item.Label);
+interface ILabel { string Label { get; } }
+class Item : ILabel { public string Label => "Ore"; }
+```
+
+결과:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

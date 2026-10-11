@@ -6,6 +6,31 @@
 
 Devuelve el tamaño del tipo no administrado en bytes. No se requiere ningún contexto inseguro para determinadas primitivas.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(sizeof(int));
+```
+
+Resultado:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

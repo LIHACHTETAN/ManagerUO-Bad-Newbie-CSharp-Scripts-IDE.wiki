@@ -6,6 +6,33 @@
 
 集合表達式需要目標類型； spread 新增另一個序列的元素。不要將傳播範圍與範圍混淆。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] first = [1, 2];
+int[] all = [.. first, 3];
+System.Console.WriteLine(string.Join(",", all));
+```
+
+結果:
+
+```text
+1,2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

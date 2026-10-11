@@ -6,6 +6,32 @@
 
 인스턴스 대신 형식에 멤버를 바인딩합니다. 정적 클래스에는 정적 멤버만 포함됩니다. 정적 람다는 지역 변수를 캡처하지 않습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(Tools.Double(4));
+static class Tools { public static int Double(int x) => x * 2; }
+```
+
+결과:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

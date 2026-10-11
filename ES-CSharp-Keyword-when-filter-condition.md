@@ -6,6 +6,35 @@
 
 Filtra una excepción de captura o agrega una condición a la rama de coincidencia de patrones.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+try { throw new System.Exception("sample"); }
+catch (System.Exception error) when (error.Message == "sample")
+{
+    System.Console.WriteLine("Matched");
+}
+```
+
+Resultado:
+
+```text
+Matched
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

@@ -73,7 +73,7 @@ Controlla la registrazione del nome della funzione nativa richiamata.
 <a name="uo-apinameexists-valore-restituito"></a>
 ### Valore restituito
 
-int 1 se la registrazione esiste, altrimenti 0. I confronti con true/false o 1/0 sono accettabili. Il risultato non conferma l'esistenza dell'oggetto del gioco, il successo dell'azione o la risoluzione del server.
+`int`: `1` indica che il nome è registrato, `0` che non lo è. In C# usa `result != 0` o `result == 0`. Confrontare `int` con `true` o `false` non è valido. La registrazione non conferma un’azione del server.
 
 <a name="uo-apinameexists-comportamento"></a>
 ### Comportamento
@@ -82,6 +82,18 @@ int 1 se la registrazione esiste, altrimenti 0. I confronti con true/false o 1/0
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-apinameexists-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.ApiNameExists("UO.GetType");
+UO.Print("ApiNameExists: " + Convert.ToString(result));
+```
 
 <a name="uo-apinameexists-1-uoapinameexists---1---sceneggiatura-diretta"></a>
 #### 1. UO.ApiNameExists - 1 - sceneggiatura diretta
@@ -97,9 +109,7 @@ return UO.ApiNameExists("UO.GetType");
 <a name="uo-apinameexists-2-uoapinameexists--2--funzione-di-script"></a>
 #### 2. UO.ApiNameExists — 2 — funzione di script
 
-**Parametri e flusso di esecuzione:**
-
-- Il secondo esempio testa C# o un selettore di argomenti memorizzati. Int(valore) esiste, Int() no; backpack è un selettore. Lo script restituisce 1 o "1:0" a seconda delle chiamate mostrate.
+Si verifica solo la registrazione dei nomi nativi. `Convert.ToInt32` è un metodo .NET, non una voce dell’API UO, quindi `ApiNameExists` restituisce `0`. Il metodo resta disponibile nel normale C#.
 
 ```csharp
 return await RunScenarioAsync();
@@ -114,9 +124,7 @@ async Task<object?> RunScenarioAsync()
 <a name="uo-apinameexists-3-uoapinameexists---3---classe-dello-scenario"></a>
 #### 3. UO.ApiNameExists - 3 - classe dello scenario
 
-**Parametri e flusso di esecuzione:**
-
-- Il terzo esempio contiene una funzione di supporto completa. Confronta la forma breve rimossa o l'arità non supportata con la forma disponibile. I parametri nome, primo, secondo e conteggio passano i nomi/conteggi invariati. Il risultato è 0 per i controlli di chiamata e 0:1 per i controlli di valore.
+Ogni risultato numerico viene confrontato con `0`; poi `&&` combina due valori `bool`. Per questi nomi il risultato è `false`.
 
 ```csharp
 return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
@@ -144,7 +152,7 @@ class ScriptScenario
 
     dynamic HasBoth(dynamic first, dynamic second)
     {
-        return UO.ApiNameExists(first) && UO.ApiNameExists(second);
+        return UO.ApiNameExists(first) != 0 && UO.ApiNameExists(second) != 0;
     }
 }
 ```
@@ -173,7 +181,7 @@ Controlla se è registrato un valore di runtime o un oggetto denominato.
 <a name="uo-apiparameterexists-valore-restituito"></a>
 ### Valore restituito
 
-int 1 se la registrazione esiste, altrimenti 0. I confronti con true/false o 1/0 sono accettabili. Il risultato non conferma l'esistenza dell'oggetto del gioco, il successo dell'azione o la risoluzione del server.
+`int`: `1` indica che il nome è registrato, `0` che non lo è. In C# usa `result != 0` o `result == 0`. Confrontare `int` con `true` o `false` non è valido. La registrazione non conferma un’azione del server.
 
 <a name="uo-apiparameterexists-comportamento"></a>
 ### Comportamento
@@ -182,6 +190,18 @@ int 1 se la registrazione esiste, altrimenti 0. I confronti con true/false o 1/0
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-apiparameterexists-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.ApiParameterExists("backpack");
+UO.Print("ApiParameterExists: " + Convert.ToString(result));
+```
 
 <a name="uo-apiparameterexists-1-uoapiparameterexists---1---sceneggiatura-diretta"></a>
 #### 1. UO.ApiParameterExists - 1 - sceneggiatura diretta
@@ -197,9 +217,7 @@ return UO.ApiParameterExists("UO.GetHP");
 <a name="uo-apiparameterexists-2-uoapiparameterexists--2--funzione-di-script"></a>
 #### 2. UO.ApiParameterExists — 2 — funzione di script
 
-**Parametri e flusso di esecuzione:**
-
-- Il secondo esempio testa C# o un selettore di argomenti memorizzati. Int(valore) esiste, Int() no; backpack è un selettore. Lo script restituisce 1 o "1:0" a seconda delle chiamate mostrate.
+Viene verificato il selettore registrato `backpack`, che restituisce `1`. Non vengono verificati i parametri dei metodi C# né l’esistenza di uno zaino nel mondo di gioco.
 
 ```csharp
 return await RunScenarioAsync();
@@ -274,7 +292,7 @@ Verifica la registrazione di un nome con il numero di argomenti specificato.
 <a name="uo-apisignatureexists-valore-restituito"></a>
 ### Valore restituito
 
-int 1 se la registrazione esiste, altrimenti 0. I confronti con true/false o 1/0 sono accettabili. Il risultato non conferma l'esistenza dell'oggetto del gioco, il successo dell'azione o la risoluzione del server.
+`int`: `1` indica che il nome è registrato, `0` che non lo è. In C# usa `result != 0` o `result == 0`. Confrontare `int` con `true` o `false` non è valido. La registrazione non conferma un’azione del server.
 
 <a name="uo-apisignatureexists-comportamento"></a>
 ### Comportamento
@@ -283,6 +301,18 @@ int 1 se la registrazione esiste, altrimenti 0. I confronti con true/false o 1/0
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-apisignatureexists-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.ApiSignatureExists("UO.GetType", 1);
+UO.Print("ApiSignatureExists: " + Convert.ToString(result));
+```
 
 <a name="uo-apisignatureexists-1-uoapisignatureexists---1---sceneggiatura-diretta"></a>
 #### 1. UO.ApiSignatureExists - 1 - sceneggiatura diretta
@@ -298,15 +328,13 @@ return UO.ApiSignatureExists("UO.GetType",1);
 <a name="uo-apisignatureexists-2-uoapisignatureexists--2--funzione-di-script"></a>
 #### 2. UO.ApiSignatureExists — 2 — funzione di script
 
-**Parametri e flusso di esecuzione:**
-
-- Il secondo esempio testa C# o un selettore di argomenti memorizzati. Int(valore) esiste, Int() no; backpack è un selettore. Lo script restituisce 1 o "1:0" a seconda delle chiamate mostrate.
+Vengono verificate le forme di `UO.FindType` con uno e zero argomenti. Il risultato è la stringa `"1:0"`; la forma senza argomenti non è registrata.
 
 ```csharp
 return await RunScenarioAsync();
 async Task<object?> RunScenarioAsync()
 {
-    return Convert.ToString(UO.ApiSignatureExists("Int", 1)) + ":" + Convert.ToString(UO.ApiSignatureExists("Int", 0));
+    return Convert.ToString(UO.ApiSignatureExists("UO.FindType", 1)) + ":" + Convert.ToString(UO.ApiSignatureExists("UO.FindType", 0));
     return null;
 }
 ```
@@ -386,6 +414,18 @@ Matrice di tre string: [0] - nome del prodotto, [1] - versione del client in ese
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-clientinfo-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.ClientInfo();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-clientinfo-1-leggi-tutti-e-tre-i-campi-script-diretto"></a>
 #### 1. Leggi tutti e tre i campi: script diretto
@@ -511,6 +551,18 @@ void: nessun valore restituito.
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-dump-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.Dump");
+UO.Dump();
+```
+
 <a name="uo-dump-1-istantanea-dellultimo-obiettivo-script-diretto"></a>
 #### 1. Istantanea dell'ultimo obiettivo: script diretto
 
@@ -613,6 +665,18 @@ Array [ClientPath:string, CurrentProfilePath:string, GameServerAddress:string, G
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-extendedinfo-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.ExtendedInfo();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-extendedinfo-1-campi-di-output-script-diretto"></a>
 #### 1. Campi di output: script diretto
@@ -719,6 +783,18 @@ string — nome del tuo personaggio per personaggio; stringa letterale UNKNOWN p
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-getinfo-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.GetInfo("character");
+UO.Print("GetInfo: " + Convert.ToString(result));
+```
+
 <a name="uo-getinfo-1-nome-del-personaggio-sceneggiatura-diretta"></a>
 #### 1. Nome del personaggio: sceneggiatura diretta
 
@@ -815,6 +891,18 @@ void - nessun valore. Chiama su una linea separata; il completamento non conferm
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-help-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.Help");
+UO.Help();
+```
 
 <a name="uo-help-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta
@@ -915,6 +1003,18 @@ void - nessun valore restituito. Il risultato non può essere assegnato come ser
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-info-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.Info");
+UO.Info();
+```
 
 <a name="uo-info-1-informazioni-su-di-te-dalla-sceneggiatura-sceneggiatura-diretta"></a>
 #### 1. Informazioni su di te dalla sceneggiatura: sceneggiatura diretta
@@ -1035,6 +1135,18 @@ void - nessun valore. Chiama su una linea separata; il completamento non conferm
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-infocolor-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.InfoColor");
+UO.InfoColor();
+```
+
 <a name="uo-infocolor-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta
 
@@ -1140,6 +1252,18 @@ void: non restituisce nulla. Il risultato non può essere interpretato come conf
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-infogump-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.InfoGump");
+UO.InfoGump();
+```
 
 <a name="uo-infogump-1-apri-ispettore---script-diretto"></a>
 #### 1. Apri ispettore - script diretto
@@ -1248,6 +1372,18 @@ void: non restituisce nulla. Il risultato non può essere interpretato come conf
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-infogumps-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.InfoGumps");
+UO.InfoGumps();
+```
 
 <a name="uo-infogumps-1-apri-ispettore---script-diretto"></a>
 #### 1. Apri ispettore - script diretto
@@ -1359,6 +1495,18 @@ void - nessun valore restituito. Il risultato non può essere assegnato come ser
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-infotile-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.InfoTile");
+UO.InfoTile();
+```
+
 <a name="uo-infotile-1-il-terreno-sotto-il-personaggio-è-una-sceneggiatura-diretta"></a>
 #### 1. Il terreno sotto il personaggio è una sceneggiatura diretta
 
@@ -1459,6 +1607,18 @@ void - nessun valore. Chiama su una linea separata; il completamento non conferm
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-version-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.Version");
+UO.Version();
+```
 
 <a name="uo-version-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta

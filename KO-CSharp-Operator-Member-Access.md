@@ -6,6 +6,32 @@
 
 점은 멤버를 선택하고, ()는 콜러블을 호출하고, []는 요소나 인덱서를 읽습니다. ?. 그리고 ?[]는 null에서 액세스를 종료합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = null;
+System.Console.WriteLine(name?.Length ?? 0);
+```
+
+결과:
+
+```text
+0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

@@ -6,6 +6,32 @@
 
 有符號32位整數；計數器的典型選擇。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int amount = 12;
+System.Console.WriteLine(amount + 2);
+```
+
+結果:
+
+```text
+14
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

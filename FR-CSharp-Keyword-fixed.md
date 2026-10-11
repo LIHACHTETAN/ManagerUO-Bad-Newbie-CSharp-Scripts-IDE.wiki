@@ -6,6 +6,38 @@
 
 Pendant toute la durée du blocage, il maintient les données gérées immobiles pour pouvoir utiliser le pointeur ; tampon fixe — une déclaration distincte d'un champ de structure.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] values = [3];
+unsafe
+{
+    fixed (int* pointer = values) *pointer = 7;
+}
+System.Console.WriteLine(values[0]);
+```
+
+Activez `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` dans le projet. Le pointeur est valide uniquement dans la portée indiquée.
+
+Résultat:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

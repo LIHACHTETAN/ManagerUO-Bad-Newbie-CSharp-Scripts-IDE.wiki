@@ -6,6 +6,32 @@
 
 동일한 어셈블리 내에서 액세스를 허용합니다. protected 내부는 다른 어셈블리의 하위 항목에 대한 액세스를 추가합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(Helper.Double(3));
+internal static class Helper { internal static int Double(int x) => x * 2; }
+```
+
+결과:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

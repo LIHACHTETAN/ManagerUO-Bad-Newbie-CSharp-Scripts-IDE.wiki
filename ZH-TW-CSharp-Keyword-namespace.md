@@ -6,6 +6,28 @@
 
 組織類型並防止名稱衝突。您可以使用區塊或檔案範圍的聲明。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+namespace MyTools;
+class Item { public string Name => "Ore"; }
+```
+
+僅宣告：此程式碼編譯為程式庫；要執行，請從 Main 呼叫。
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

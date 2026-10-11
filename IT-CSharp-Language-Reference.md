@@ -22,6 +22,32 @@ Il linguaggio C# non è uguale all'intera libreria NET: i singoli spazi dei nomi
 
 Documentazione ufficiale: [Riferimento completo al linguaggio Microsoft - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/).
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+if (count > 0) System.Console.WriteLine($"Count={count}");
+```
+
+Risultato:
+
+```text
+Count=3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Libro di consultazione completo dei progetti
 
 [Riferimento completo dei costrutti C#](IT-CSharp-Complete-Reference) - parole chiave, operatori e direttive con esempi completi separati.

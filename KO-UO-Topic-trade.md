@@ -94,6 +94,18 @@ int: 1 (조건 충족) - 창이 발견되어 닫히고 닫기를 통해 취소 �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-canceltrade-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.CancelTrade(1);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-canceltrade-1-직접-읽기-또는-작업---직접-스크립트"></a>
 #### 1. 직접 읽기 또는 작업 - 직접 스크립트
 
@@ -227,6 +239,18 @@ int: 1 (조건 충족) - 창이 발견되고 자체 계약이 켜져 있습니�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-confirmtrade-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.ConfirmTrade(1);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-confirmtrade-1-직접-읽기-또는-작업---직접-스크립트"></a>
 #### 1. 직접 읽기 또는 작업 - 직접 스크립트
 
@@ -359,6 +383,18 @@ int: 32 비트 serial 컨테이너; 0 창이 없거나 Num.이 잘못된 경우 
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-gettradecontainer-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.GetTradeContainer(1, 1);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-gettradecontainer-1-직접-읽기-또는-작업---직접-스크립트"></a>
 #### 1. 직접 읽기 또는 작업 - 직접 스크립트
 
@@ -478,6 +514,18 @@ int: LocalSerial 창의 serial 문자; 0 창이 없는 경우. 컨테이너도 �
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-gettradeopponent-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.GetTradeOpponent(1);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-gettradeopponent-1-직접-읽기-또는-작업---직접-스크립트"></a>
 #### 1. 직접 읽기 또는 작업 - 직접 스크립트
@@ -603,6 +651,18 @@ string: 거래소 개설 패키지의 이름; 창이나 이름이 없으면 빈 
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-gettradeopponentname-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.GetTradeOpponentName(1);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-gettradeopponentname-1-직접-읽기-또는-작업---직접-스크립트"></a>
 #### 1. 직접 읽기 또는 작업 - 직접 스크립트
 
@@ -724,6 +784,18 @@ int: 1 (조건 충족) - 공개 교환이 있습니다. 0 (조건이 충족되�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-istrade-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.IsTrade();
+UO.Print("IsTrade: " + Convert.ToString(result));
+```
+
 <a name="uo-istrade-1-직접-읽기-또는-작업---직접-스크립트"></a>
 #### 1. 직접 읽기 또는 작업 - 직접 스크립트
 
@@ -841,6 +913,18 @@ int: 1 (조건 충족) - 선택한 확인란이 선택되었습니다. 0 (조건
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-tradecheck-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.TradeCheck(0);
+UO.Print("TradeCheck: " + Convert.ToString(result));
+```
 
 <a name="uo-tradecheck-1-직접-읽기-또는-작업---직접-스크립트"></a>
 #### 1. 직접 읽기 또는 작업 - 직접 스크립트
@@ -964,6 +1048,18 @@ string: "0x40000011" 형식의 16진수; 창이 없으면 "0x00000000"입니다.
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-tradecontainer-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.TradeContainer(0);
+UO.Print("TradeContainer: " + Convert.ToString(result));
+```
+
 <a name="uo-tradecontainer-1-직접-읽기-또는-작업---직접-스크립트"></a>
 #### 1. 직접 읽기 또는 작업 - 직접 스크립트
 
@@ -1083,6 +1179,18 @@ int: 0의 창 수. 이는 bool이 아닌 수량입니다. 이용 가능 여부 �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-tradecount-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.TradeCount();
+UO.Print("TradeCount: " + Convert.ToString(result));
+```
+
 <a name="uo-tradecount-1-직접-읽기-또는-작업---직접-스크립트"></a>
 #### 1. 직접 읽기 또는 작업 - 직접 스크립트
 
@@ -1192,6 +1300,18 @@ string: 저장된 파트너 이름; 창/이름이 없으면 빈 문자열입니�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-tradename-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.TradeName(0);
+UO.Print("TradeName: " + Convert.ToString(result));
+```
 
 <a name="uo-tradename-1-직접-읽기-또는-작업---직접-스크립트"></a>
 #### 1. 직접 읽기 또는 작업 - 직접 스크립트
@@ -1311,6 +1431,18 @@ string: 다른 사람의 컨테이너 ID2의 16진수 serial; 창이 없으면 "
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-tradeopponent-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.TradeOpponent(0);
+UO.Print("TradeOpponent: " + Convert.ToString(result));
+```
 
 <a name="uo-tradeopponent-1-직접-읽기-또는-작업---직접-스크립트"></a>
 #### 1. 직접 읽기 또는 작업 - 직접 스크립트

@@ -17,6 +17,31 @@
 
 La división de números enteros descarta la parte fraccionaria. `&&` y `||` evalúan el segundo operando solo cuando es necesario. Los paréntesis hacen explícito el orden de expresión. `&` y `|` también se pueden aplicar a `bool`, evaluando ambos operandos.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(2 + 3 * 4);
+System.Console.WriteLine((2 + 3) * 4);
+```
+
+Resultado:
+
+```text
+14
+20
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int hp = 50;
 int maximum = 100;
@@ -33,3 +58,4 @@ UO.Print($"Mask={flags}, enabled={hasFlag}");
 ```
 
 Documentación oficial: [Operadores y evaluación - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/).
+

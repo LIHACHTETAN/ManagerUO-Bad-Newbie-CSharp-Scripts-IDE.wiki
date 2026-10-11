@@ -6,6 +6,34 @@
 
 Filtra los elementos de la consulta LINQ por una condición lógica. No es una limitación genérica.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values where n > 1 select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Resultado:
+
+```text
+2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

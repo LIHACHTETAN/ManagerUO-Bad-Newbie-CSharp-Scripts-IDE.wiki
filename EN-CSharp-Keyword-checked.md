@@ -6,6 +6,33 @@
 
 Enables overflow checking for integer arithmetic and corresponding conversions in its lexical context.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = int.MaxValue;
+try { System.Console.WriteLine(checked(value + 1)); }
+catch (System.OverflowException) { System.Console.WriteLine("Overflow"); }
+```
+
+Result:
+
+```text
+Overflow
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

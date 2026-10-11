@@ -6,6 +6,33 @@
 
 参照値または null 許容値を変換しようとします。変換が適合しない場合は、null を返します。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+object value = "ore";
+string? text = value as string;
+System.Console.WriteLine(text ?? "Missing");
+```
+
+結果:
+
+```text
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

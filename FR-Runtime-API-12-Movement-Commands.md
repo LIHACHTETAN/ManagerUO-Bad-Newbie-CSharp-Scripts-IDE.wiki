@@ -224,7 +224,7 @@ Retirez le collier
 Supprime un élément du calque Ring via Unequip.
 
 <a id="api-uo-removeuserstatic"></a>
-### [UO.RemoveUserStatic](FR-UO-Topic-world-geometry#uo-removeuserstatic)
+### [UO.RemoveUserStatic](FR-UO-Topic-world-geometry-Part-2#uo-removeuserstatic)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 

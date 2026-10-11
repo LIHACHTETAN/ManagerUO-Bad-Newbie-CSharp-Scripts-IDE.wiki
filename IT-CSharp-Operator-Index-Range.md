@@ -6,6 +6,34 @@
 
 ^1 denota l'ultimo elemento. L'intervallo esclude il bordo destro; .. illimitato significa l'intero oggetto supportato.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] values = [10, 20, 30];
+System.Console.WriteLine(values[^1]);
+System.Console.WriteLine(string.Join(",", values[..2]));
+```
+
+Risultato:
+
+```text
+30
+10,20
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

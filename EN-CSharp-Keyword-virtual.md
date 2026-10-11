@@ -6,6 +6,34 @@
 
 Allows a descendant to override a method or property via override.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Animal animal = new Dog();
+System.Console.WriteLine(animal.Sound());
+class Animal { public virtual string Sound() => "?"; }
+class Dog : Animal { public override string Sound() => "Woof"; }
+```
+
+Result:
+
+```text
+Woof
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

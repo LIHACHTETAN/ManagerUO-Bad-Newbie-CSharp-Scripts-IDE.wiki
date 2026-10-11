@@ -6,6 +6,32 @@
 
 Просит компилятор вывести статический тип локальной переменной из ее инициализатора. Это не dynamic.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var count = 3;
+System.Console.WriteLine(count.GetType().Name);
+```
+
+Результат:
+
+```text
+Int32
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

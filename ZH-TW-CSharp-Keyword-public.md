@@ -6,6 +6,32 @@
 
 如果類型或成員的外部類型也可訪問，則使該類型或成員可從外部存取。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Player().Name);
+public class Player { public string Name => "Archer"; }
+```
+
+結果:
+
+```text
+Archer
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

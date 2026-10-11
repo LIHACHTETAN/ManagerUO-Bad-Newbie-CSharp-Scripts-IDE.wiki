@@ -6,6 +6,34 @@
 
 Префікс повертає нове значення; постфікс повертає попереднє. Обидві форми змінюють змінну.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 2;
+System.Console.WriteLine(count++);
+System.Console.WriteLine(++count);
+```
+
+Результат:
+
+```text
+2
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

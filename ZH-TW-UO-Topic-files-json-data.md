@@ -130,6 +130,18 @@ int>=0。空數組和另一個值給出0：僅結果無法檢查類型。這是�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getarraylength-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetArrayLength(new[] { 10, 20, 30 });
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getarraylength-1從有限列表中添加數量---直接腳本"></a>
 #### 1。從有限列表中添加數量 - 直接腳本
 
@@ -260,6 +272,18 @@ string — 選定的非空部分，若沒有索引則為「」。這是文本，
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getword-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetWord("red green blue", 1);
+UO.Print("GetWord: " + Convert.ToString(result));
+```
 
 <a name="uo-getword-1-uogetword---1---直接脚本"></a>
 #### 1。 UO.GetWord - 1 - 直接脚本
@@ -407,6 +431,18 @@ int — 非空部分的數量。空字串和僅分隔字串產生 0。這是一�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getwordcount-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetWordCount("red green blue");
+UO.Print("GetWordCount: " + Convert.ToString(result));
+```
 
 <a name="uo-getwordcount-1-uogetwordcount---1---直接脚本"></a>
 #### 1。 UO.GetWordCount - 1 - 直接脚本
@@ -563,6 +599,18 @@ int 是一個偽隨機整數。有兩個參數 min ≤ result ≤ max；兩個�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-random-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Random(10);
+UO.Print("Random: " + Convert.ToString(result));
+```
 
 <a name="uo-random-1從-1-到-6-的隨機數---直接腳本"></a>
 #### 1。從 1 到 6 的隨機數 - 直接腳本

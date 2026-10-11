@@ -6,6 +6,38 @@
 
 Managed dans le type délégué* spécifie un accord d'appel géré ; c'est également l'option par défaut. L'adresse est obtenue par l'opérateur & à partir de la méthode statique. Les déclarations et les appels de pointeurs sont exécutés dans un contexte non sécurisé ; le projet doit autoriser des blocs dangereux. Un pointeur de fonction n’est pas un objet délégué.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    delegate* managed<int, int> twice = &Twice;
+    System.Console.WriteLine(twice(4));
+}
+static int Twice(int value) => value * 2;
+```
+
+Activez `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` dans le projet. Le pointeur est valide uniquement dans la portée indiquée.
+
+Résultat:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

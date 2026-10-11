@@ -6,6 +6,34 @@
 
 Объявляет тип со сгенерированным сравнением по значению, форматированию и поддержке with. record class - ссылочный; record struct - value type.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var first = new Item("ore");
+var second = new Item("ore");
+System.Console.WriteLine(first == second);
+record Item(string Name);
+```
+
+Результат:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

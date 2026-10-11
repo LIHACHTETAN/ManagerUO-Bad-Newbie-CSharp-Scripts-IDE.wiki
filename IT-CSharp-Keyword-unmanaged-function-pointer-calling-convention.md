@@ -6,6 +6,38 @@
 
 non gestito sul tipo delegato* specifica una convenzione di chiamata non gestita. Senza elenco viene utilizzato il contratto di piattaforma; Cdecl può essere specificato esplicitamente tra parentesi quadre. Un metodo statico C# con UnmanagedCallersOnly viene chiamato tramite un puntatore non gestito compatibile invece di una normale chiamata gestita. Il progetto consente blocchi non sicuri.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    delegate* unmanaged[Cdecl]<int, int> twice = &Tools.Twice;
+    System.Console.WriteLine(twice(4));
+}
+static class Tools { [System.Runtime.InteropServices.UnmanagedCallersOnly(CallConvs = new[] { typeof(System.Runtime.CompilerServices.CallConvCdecl) })] public static int Twice(int value) => value * 2; }
+```
+
+Abilitare `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` nel progetto. Il puntatore è valido solo nell’ambito mostrato.
+
+Risultato:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

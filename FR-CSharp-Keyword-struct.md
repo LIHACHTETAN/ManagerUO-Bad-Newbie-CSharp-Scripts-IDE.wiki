@@ -6,6 +6,35 @@
 
 Déclare la valeur type : l'affectation copie la valeur. Les petites structures immuables sont pratiques pour les coordonnées et les résultats.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Point original = new() { X = 2 };
+Point copy = original;
+copy.X = 9;
+System.Console.WriteLine($"{original.X}:{copy.X}");
+struct Point { public int X; }
+```
+
+Résultat:
+
+```text
+2:9
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

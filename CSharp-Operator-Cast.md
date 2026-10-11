@@ -6,6 +6,32 @@
 
 Запитує явне перетворення, зокрема числове, reference cast або користувацький explicit operator. Неможливий reference cast кидає виняток.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+double value = 3.9;
+System.Console.WriteLine((int)value);
+```
+
+Результат:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

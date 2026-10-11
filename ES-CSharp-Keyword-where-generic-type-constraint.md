@@ -6,6 +6,33 @@
 
 Especifica los requisitos de los parámetros de tipo: clase base, interfaz, clase/estructura, new(), notnull, no administrado y otras combinaciones permitidas.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Create<T>() where T : new() => new T();
+System.Console.WriteLine(Create<Item>().Name);
+class Item { public string Name => "Ore"; }
+```
+
+Resultado:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

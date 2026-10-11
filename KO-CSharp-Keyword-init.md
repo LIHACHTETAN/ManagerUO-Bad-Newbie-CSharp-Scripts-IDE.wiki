@@ -6,6 +6,33 @@
 
 나중에 임의로 변경하는 대신 개체가 초기화될 때 속성을 할당할 수 있습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item { Name = "Ore" };
+System.Console.WriteLine(item.Name);
+class Item { public required string Name { get; init; } }
+```
+
+결과:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

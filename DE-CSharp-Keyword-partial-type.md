@@ -6,6 +6,33 @@
 
 Partial kombiniert mehrere Deklarationen desselben Typs zur Kompilierungszeit. Die Teile müssen zur gleichen Baugruppe und zum gleichen Namensraum gehören und einen einheitlichen Typnamen haben. Auf diese Weise können Sie Daten und Verhalten zwischen Quelldateien trennen; es handelt sich nicht um ein paar einzelne Typen.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item().Name);
+partial class Item { public string Name => GetName(); }
+partial class Item { private string GetName() => "Ore"; }
+```
+
+Ergebnis:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

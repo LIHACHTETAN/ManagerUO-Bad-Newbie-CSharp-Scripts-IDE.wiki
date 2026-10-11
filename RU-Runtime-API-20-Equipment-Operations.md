@@ -112,14 +112,14 @@ Looks up the item occupying the requested equipment layer. The direct C# compati
 Возвращает серийный номер (ID) предмета, экипированного в указанном слое заданного мобайла.
 
 <a id="api-uo-setdress"></a>
-### [UO.SetDress](RU-UO-Topic-character-Part-3#uo-setdress)
+### [UO.SetDress](RU-UO-Topic-character-Part-4#uo-setdress)
 
 [Персонаж](RU-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-setdressspeed"></a>
-### [UO.SetDressSpeed](RU-UO-Topic-character-Part-3#uo-setdressspeed)
+### [UO.SetDressSpeed](RU-UO-Topic-character-Part-4#uo-setdressspeed)
 
 [Персонаж](RU-UO-Topic-character)
 

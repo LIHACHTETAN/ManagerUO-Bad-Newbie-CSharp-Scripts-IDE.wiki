@@ -6,6 +6,38 @@
 
 administrado en el tipo delegado* especifica un acuerdo de llamada administrada; esta también es la opción predeterminada. La dirección la obtiene el operador & del método estático. Las declaraciones y llamadas de puntero se ejecutan en un contexto inseguro; el proyecto debe permitir bloques inseguros. Un puntero de función no es un objeto delegado.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    delegate* managed<int, int> twice = &Twice;
+    System.Console.WriteLine(twice(4));
+}
+static int Twice(int value) => value * 2;
+```
+
+Habilite `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` en el proyecto. El puntero solo es válido dentro del ámbito mostrado.
+
+Resultado:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

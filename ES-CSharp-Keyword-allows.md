@@ -6,6 +6,34 @@
 
 La antirestricción permite ref struct le permite pasar una estructura ref como argumento a un tipo o método genérico. No requiere que cada argumento sea una estructura ref. El código con dicha T debe seguir las reglas de seguridad de enlaces y no puede realizar boxeo. Las antirrestricciones se escriben después de otras restricciones.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Ignore<T>(T value) where T : allows ref struct { }
+System.Span<int> values = stackalloc int[2];
+Ignore(values);
+System.Console.WriteLine(values.Length);
+```
+
+Resultado:
+
+```text
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

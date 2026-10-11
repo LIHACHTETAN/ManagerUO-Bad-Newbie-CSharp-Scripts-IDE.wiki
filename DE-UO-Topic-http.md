@@ -105,6 +105,19 @@ string – gespeicherter Text. Vor der ersten Anfrage in dieser Laufzeit, nach G
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-http_body-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+UO.HTTP_Get("https://example.com/");
+object? result = UO.HTTP_Body();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-http_body-1-aktion-nur-mit-erwartetem-text-zulassen--direktes-skript"></a>
 #### 1. Aktion nur mit erwartetem Text zulassen – direktes Skript
 
@@ -223,6 +236,18 @@ void – kein Rückgabewert. Rufen Sie eine separate Leitung an; Das Ergebnis ka
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-http_get-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.HTTP_Get");
+UO.HTTP_Get("https://example.com/");
+```
 
 <a name="uo-http_get-1-json-konfiguration-mit-bereichsprüfung-lesen--direktes-skript"></a>
 #### 1. JSON-Konfiguration mit Bereichsprüfung lesen – direktes Skript
@@ -355,6 +380,19 @@ string – Zeichenfolgen der Form Name: Wert, getrennt durch CRLF. Vor der erste
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-http_header-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+UO.HTTP_Get("https://example.com/");
+object? result = UO.HTTP_Header();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-http_header-1-antwortheader-ohne-berücksichtigung-der-groß-kleinschreibung-lesen--direktes-skript"></a>
 #### 1. Antwortheader ohne Berücksichtigung der Groß-/Kleinschreibung lesen – direktes Skript
 
@@ -476,6 +514,18 @@ string – Antworttext; es ist auch über HTTP_Body() zugänglich. Dies ist nich
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-http_post-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.HTTP_Post("https://example.com/", "Hello from C#");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-http_post-1-überprüfen-sie-die-vereinbarte-antwort-des-dienstes--direktskript"></a>
 #### 1. Überprüfen Sie die vereinbarte Antwort des Dienstes – Direktskript
@@ -614,6 +664,17 @@ Objekt Messenger. Dies ist nicht bool und nicht ID. ID Nachrichten, Absender und
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-messenger-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+```csharp
+dynamic messenger = UO.Messenger("telegram");
+UO.Print(messenger.Provider());
+messenger.Dispose();
+```
 
 <a name="uo-messenger-1-telegramm-benachrichtigung-nach-abschluss-der-arbeiten--direktskript"></a>
 #### 1. Telegramm: Benachrichtigung nach Abschluss der Arbeiten – Direktskript

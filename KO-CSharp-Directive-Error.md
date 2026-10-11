@@ -6,6 +6,37 @@
 
 지시문이 활성 분기에 속하는 경우 작성자 오류로 컴파일을 중지합니다. 예시는 의도적인 거부 조건을 보여줍니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#define CONFIGURED
+#if !CONFIGURED
+#error Missing configuration
+#endif
+System.Console.WriteLine("Configured");
+```
+
+이 예제는 컴파일됩니다. CONFIGURED가 정의되어 #error 분기가 비활성화됩니다. 아래의 의도적으로 실패하는 예제는 계속 표시됩니다.
+
+결과:
+
+```text
+Configured
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

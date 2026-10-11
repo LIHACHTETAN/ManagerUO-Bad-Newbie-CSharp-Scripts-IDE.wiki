@@ -6,6 +6,32 @@
 
 `public`、`private`、`protected`、`internal`、`protected internal`、`private protected` は可用性を指定します。 `static` はタイプを参照し、`readonly` はフィールド入力を制限し、`const` は定数を指定します。プロパティは `get`、`set`、または `init` を使用します。インデクサーは、`[]` 経由でアクセスを提供します。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item();
+item.Count = 7;
+System.Console.WriteLine(item.Count);
+class Item { public int Count { get; set; } }
+```
+
+結果:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 sealed class Config
 {
@@ -42,3 +68,4 @@ UO.Print(counters["items"].ToString());
 `required` では、オブジェクトの作成時にメンバーを設定する必要があります。オブジェクトとコレクションの初期化子は、有効なゲーム値のチェックに代わるものではありません。部分型 `partial` は、単一のプロジェクトをコンパイルするときに複数の宣言を結合します。
 
 公式ドキュメント: [フィールド、プロパティ、インデクサー、および修飾子 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties)。
+

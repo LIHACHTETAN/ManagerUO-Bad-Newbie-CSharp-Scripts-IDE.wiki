@@ -6,6 +6,32 @@
 
 タイプの可視性を現在の出力ファイルに制限します。これはトップレベルの型修飾子であり、クラスのメンバーではありません。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(Helper.Double(3));
+file static class Helper { public static int Double(int x) => x * 2; }
+```
+
+結果:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

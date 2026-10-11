@@ -6,6 +6,34 @@
 
 依邏輯條件過濾LINQ查詢的元素。不是一般限制。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values where n > 1 select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+結果:
+
+```text
+2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

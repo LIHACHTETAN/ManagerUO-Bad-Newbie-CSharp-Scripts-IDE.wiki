@@ -6,6 +6,35 @@
 
 C# 14 null에서는 조건부 액세스가 할당의 왼쪽 부분이 될 수 있습니다. 수신자가 null인 경우 오른쪽 부분은 계산되지 않습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[]? values = null;
+int calls = 0;
+int Compute() { calls++; return 7; }
+values?[0] = Compute();
+System.Console.WriteLine(calls);
+```
+
+결과:
+
+```text
+0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

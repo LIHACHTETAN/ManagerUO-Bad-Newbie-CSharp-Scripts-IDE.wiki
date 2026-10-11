@@ -6,6 +6,33 @@
 
 Manages nullable annotations and nullable warnings. Does not insert automatic null checks at runtime.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#nullable enable
+string? name = null;
+System.Console.WriteLine(name ?? "Unknown");
+```
+
+Result:
+
+```text
+Unknown
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

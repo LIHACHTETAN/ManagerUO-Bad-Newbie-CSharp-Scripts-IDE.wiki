@@ -22,6 +22,32 @@
 
 公式ドキュメント: [完全な Microsoft 言語リファレンス - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/)。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+if (count > 0) System.Console.WriteLine($"Count={count}");
+```
+
+結果:
+
+```text
+Count=3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## デザインの完全なリファレンスブック
 
 [C#](JA-CSharp-Complete-Reference) 構成要素 - キーワード、演算子、ディレクティブと個別の完全な例。

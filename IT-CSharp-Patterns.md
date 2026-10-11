@@ -6,6 +6,30 @@
 
 Il modello controlla contemporaneamente il valore e può recuperare i dati. Sono disponibili modelli per costanti, tipi, proprietà, posizioni, relazioni, elenchi e combinazioni logiche `and`, `or`, `not`. `_` denota un valore scartato.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = 15;
+System.Console.WriteLine(value is > 10 and < 20);
+```
+
+Risultato:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 object value = "backpack";
 if (value is string { Length: > 0 } name)
@@ -26,3 +50,4 @@ UO.Print(shape);
 ```
 
 Documentazione ufficiale: [Corrispondenza dei modelli - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/patterns).
+

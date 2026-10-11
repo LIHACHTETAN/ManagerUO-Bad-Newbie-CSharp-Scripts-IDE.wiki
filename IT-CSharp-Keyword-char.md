@@ -6,6 +6,32 @@
 
 Un elemento di codice a 16 bit UTF-16. Il simbolo è scritto tra virgolette singole; un carattere Unicode può essere costituito da più elementi.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+char letter = 'A';
+System.Console.WriteLine((int)letter);
+```
+
+Risultato:
+
+```text
+65
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

@@ -6,6 +6,33 @@
 
 Gibt die Typparameteranforderungen an: Basisklasse, Schnittstelle, Klasse/Struktur, new(), notnull, nicht verwaltet und andere zulässige Kombinationen.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Create<T>() where T : new() => new T();
+System.Console.WriteLine(Create<Item>().Name);
+class Item { public string Name => "Ore"; }
+```
+
+Ergebnis:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

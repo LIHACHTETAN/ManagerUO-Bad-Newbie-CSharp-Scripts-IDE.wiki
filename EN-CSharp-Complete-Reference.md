@@ -6,6 +6,33 @@ Self-contained examples describe common C# 14: individual `.cs` programs with Ma
 
 [Practical Guide](EN-CSharp-Language-Manual) · [Program Structure](EN-CSharp-Structure) · [Groups UO](EN-UO-API-by-Topic)
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 2;
+count += 3;
+System.Console.WriteLine(count);
+```
+
+Result:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Keywords and contexts
 
 | Construction | Explanations and full examples | Status |

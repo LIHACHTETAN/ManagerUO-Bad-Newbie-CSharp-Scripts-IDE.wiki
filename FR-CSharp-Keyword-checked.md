@@ -6,6 +6,33 @@
 
 Permet la vérification de débordement pour l'arithmétique entière et les conversions correspondantes dans son contexte lexical.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = int.MaxValue;
+try { System.Console.WriteLine(checked(value + 1)); }
+catch (System.OverflowException) { System.Console.WriteLine("Overflow"); }
+```
+
+Résultat:
+
+```text
+Overflow
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

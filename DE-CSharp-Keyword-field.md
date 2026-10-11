@@ -6,6 +6,34 @@
 
 Bezieht sich auf ein automatisch generiertes Eigenschaftsfeld innerhalb seines Accessors. Ermöglicht die Kombination der automatischen Speicherung mit der Überprüfung.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item();
+item.Count = -2;
+System.Console.WriteLine(item.Count);
+class Item { public int Count { get; set => field = System.Math.Max(0, value); } }
+```
+
+Ergebnis:
+
+```text
+0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

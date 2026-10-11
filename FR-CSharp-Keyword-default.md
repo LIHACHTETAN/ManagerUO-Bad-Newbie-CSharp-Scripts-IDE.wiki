@@ -4,7 +4,34 @@
 
 [Manuel C#](FR-CSharp-Complete-Reference) · [Guide pratique](FR-CSharp-Language-Manual)
 
-Spécifie la valeur initiale du type, de la branche de commutateur de secours ou de l'implémentation de la méthode d'interface.
+`default` fournit la valeur par défaut d’un type ou définit la branche de repli de `switch`. La contrainte `where T : default` s’applique à la redéfinition d’une méthode générique ou à une implémentation explicite d’interface ; elle ne déclare pas le corps d’une méthode d’interface.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = default;
+string? name = default;
+System.Console.WriteLine($"{count}:{name is null}");
+```
+
+Résultat:
+
+```text
+0:True
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntaxe
 

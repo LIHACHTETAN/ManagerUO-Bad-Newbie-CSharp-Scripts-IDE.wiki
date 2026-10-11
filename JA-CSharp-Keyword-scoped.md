@@ -6,6 +6,34 @@
 
 スコープ付きは、参照または参照に似たパラメータ値の有効な有効期間を制限します。コンパイラは、設定された有効期間を超えてそのような参照が返されることを許可しません。修飾子はデータを不変にしません。スコープ付き参照により呼び出し元の値を変更できます。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Add(scoped ref int value) { value += 2; }
+int count = 3;
+Add(ref count);
+System.Console.WriteLine(count);
+```
+
+結果:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

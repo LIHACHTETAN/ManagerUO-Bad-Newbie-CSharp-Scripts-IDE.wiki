@@ -6,6 +6,38 @@
 
 Per tutta la durata del blocco mantiene i dati gestiti immobili per la lavorazione tramite puntatore; buffer fisso: una dichiarazione separata di un campo di struttura.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] values = [3];
+unsafe
+{
+    fixed (int* pointer = values) *pointer = 7;
+}
+System.Console.WriteLine(values[0]);
+```
+
+Abilitare `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` nel progetto. Il puntatore è valido solo nell’ambito mostrato.
+
+Risultato:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

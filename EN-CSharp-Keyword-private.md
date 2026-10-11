@@ -6,6 +6,32 @@
 
 Restricts access to the type where the member is declared. private protected is available to descendants in the same assembly.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Counter().Read());
+class Counter { private int count = 3; public int Read() => count; }
+```
+
+Result:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

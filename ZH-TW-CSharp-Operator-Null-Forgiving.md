@@ -6,6 +6,32 @@
 
 告訴可空分析該表達式被視為非null。不檢查該值，也不防止NullReferenceException。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = "ore";
+System.Console.WriteLine(name!.Length);
+```
+
+結果:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

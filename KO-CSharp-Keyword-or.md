@@ -6,6 +6,32 @@
 
 대체 이미지를 결합합니다. 이는 논리 연산자 ||가 아닌 패턴 결합자입니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = 2;
+System.Console.WriteLine(value is 1 or 2);
+```
+
+결과:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

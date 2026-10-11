@@ -6,6 +6,36 @@
 
 Aktiviert das Warten im aufrufbaren Mitglied. Die Methode kann eine Task, Task<T>, ValueTask oder eine asynchrone Sequenz zurückgeben; async startet selbst keinen separaten Thread.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+async System.Threading.Tasks.Task<int> ReadAsync()
+{
+    await System.Threading.Tasks.Task.Delay(1);
+    return 7;
+}
+System.Console.WriteLine(await ReadAsync());
+```
+
+Ergebnis:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

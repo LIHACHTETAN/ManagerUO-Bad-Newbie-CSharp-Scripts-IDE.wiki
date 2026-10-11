@@ -6,6 +6,32 @@
 
 null 許容分析に、式が非 null として扱われることを伝えます。値をチェックせず、NullReferenceException から保護しません。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = "ore";
+System.Console.WriteLine(name!.Length);
+```
+
+結果:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

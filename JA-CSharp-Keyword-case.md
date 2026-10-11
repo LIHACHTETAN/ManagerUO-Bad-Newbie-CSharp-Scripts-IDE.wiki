@@ -6,6 +6,36 @@
 
 switch ステートメントの分岐を宣言します。値、タイプ、パターン、および when 条件をサポートします。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int state = 1;
+switch (state)
+{
+    case 1: System.Console.WriteLine("Ready"); break;
+    default: System.Console.WriteLine("Unknown"); break;
+}
+```
+
+結果:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

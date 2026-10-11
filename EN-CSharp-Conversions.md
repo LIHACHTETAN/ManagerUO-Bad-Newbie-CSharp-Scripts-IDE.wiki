@@ -6,6 +6,30 @@
 
 Implicit conversion is performed without casting if the types allow it. The explicit is written `(Type)value`. Casting a number does not replace parsing a string. `TryParse` allows you to check the text without exception, and `checked` detects integer overflow.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+if (int.TryParse("12", out int count))
+    System.Console.WriteLine(count + 1);
+```
+
+Result:
+
+```text
+13
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int number = 42;
 double wide = number;
@@ -30,3 +54,4 @@ UO.Print(limit.ToString());
 ```
 
 Official documentation: [Value Conversions and Parsing - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/types/casting-and-type-conversions).
+

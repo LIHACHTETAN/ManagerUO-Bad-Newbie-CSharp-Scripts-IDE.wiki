@@ -6,6 +6,34 @@
 
 Prefijo devuelve un nuevo valor; el sufijo devuelve el anterior. Ambas formas modifican la variable.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 2;
+System.Console.WriteLine(count++);
+System.Console.WriteLine(++count);
+```
+
+Resultado:
+
+```text
+2
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

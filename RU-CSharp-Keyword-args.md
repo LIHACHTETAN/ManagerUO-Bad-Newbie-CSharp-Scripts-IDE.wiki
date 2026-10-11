@@ -6,6 +6,31 @@
 
 Неявный string[] параметр верхнеуровневой программы. В обычном Main такое имя параметра является договоренностью, а не обязательным словом.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(args.Length == 0 ? "No arguments" : args[0]);
+```
+
+Результат:
+
+```text
+No arguments
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

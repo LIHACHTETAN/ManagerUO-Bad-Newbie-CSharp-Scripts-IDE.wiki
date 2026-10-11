@@ -6,6 +6,32 @@
 
 允许在同一程序集中进行访问。受保護的內部新增了對其他組件的後代的存取權。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(Helper.Double(3));
+internal static class Helper { internal static int Double(int x) => x * 2; }
+```
+
+結果:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

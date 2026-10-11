@@ -6,6 +6,39 @@
 
 Autorise la syntaxe du pointeur dans la portée spécifiée. La compilation d'un projet normal nécessite AllowUnsafeBlocks.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    int value = 3;
+    int* pointer = &value;
+    *pointer = 7;
+    System.Console.WriteLine(value);
+}
+```
+
+Activez `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` dans le projet. Le pointeur est valide uniquement dans la portée indiquée.
+
+Résultat:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

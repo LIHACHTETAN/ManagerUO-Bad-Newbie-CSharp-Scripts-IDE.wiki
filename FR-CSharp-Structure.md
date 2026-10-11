@@ -6,6 +6,67 @@
 
 Un programme C# se compose de déclarations de type, de méthodes, d'expressions et d'opérateurs. `using` connecte l'espace de noms ; `namespace` organise les types ; la classe stocke les données et le comportement. Le code de la méthode est situé à l'intérieur de `{ }`, les instructions normales se terminent par `;`.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.csx)
+
+Enregistrez cet exemple séparément dans `Example.csx`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.csx`:
+
+```csharp
+UO.Print("Ready");
+await WaitAsync(10);
+UO.Print("Done");
+```
+
+Résultat:
+
+```text
+Ready
+Done
+```
+
+### Exemple simple (Program.cs + Minimal.csproj)
+
+Enregistrez cet exemple séparément dans `Program.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Program.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine("Ready");
+```
+
+`Minimal.csproj`:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup><Compile Include="Program.cs" /></ItemGroup>
+</Project>
+```
+
+```powershell
+dotnet run --project Minimal.csproj
+```
+
+Résultat (Minimal.csproj):
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Scénario simple .csx
 
 Le script intégré reçoit `UO`, `Args`, `Cancellation` et `WaitAsync`. Les instructions sont exécutées de haut en bas. La classe `Program` n'est pas nécessaire.
@@ -72,3 +133,7 @@ internal static class Program
 Structure typique : `MyScript.csproj`, `Program.cs`, `Models/`, `Services/`. Dans un petit scénario, un `.csx` suffit. Dans la classe gaming, API est transmis explicitement via un paramètre ou un champ ; un projet régulier arbitraire ne reçoit pas de `UO` global par lui-même.
 
 Documentation officielle : [Structure du programme et des scripts - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/).
+
+<!-- CSharp-ENTRY-START -->
+Dans le code `.cs` ou `.csproj` ordinaire, `Main` ou les instructions de niveau supérieur ont priorité, même si l’assembly contient `ICSharpScript`. Sans point d’entrée exécutable, fournissez une seule classe `ICSharpScript` publique et non abstraite avec un constructeur public sans paramètre. L’API du jeu est accessible via un contexte transmis ou `CSharpScriptContext.Current`, pas via une variable globale `UO` non déclarée.
+<!-- CSharp-ENTRY-END -->

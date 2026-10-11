@@ -6,6 +6,34 @@
 
 IGrouping<TKey,TElement> のキーによって要素をグループ化します。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values group n by n % 2 into groups select groups.Key;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+結果:
+
+```text
+1,0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

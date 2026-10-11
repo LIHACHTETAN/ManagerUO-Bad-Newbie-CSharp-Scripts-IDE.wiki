@@ -6,6 +6,32 @@
 
 Behandelt eine Ausnahme des entsprechenden Typs; Wann können Ausnahmen gefiltert werden?
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+try { int.Parse("not a number"); }
+catch (System.FormatException) { System.Console.WriteLine("Invalid"); }
+```
+
+Ergebnis:
+
+```text
+Invalid
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

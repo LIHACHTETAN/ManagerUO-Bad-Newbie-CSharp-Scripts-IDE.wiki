@@ -6,6 +6,32 @@
 
 Basisobjekttyp .NET. Der Wert type wird gepackt, wenn er object zugewiesen wird.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+object value = 7;
+if (value is int number) System.Console.WriteLine(number + 1);
+```
+
+Ergebnis:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

@@ -6,6 +6,37 @@
 
 La directive de script charge un autre fichier .csx. Pour un projet standard, utilisez Compile ou ProjectReference.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.csx)
+
+Enregistrez cet exemple séparément dans `Example.csx`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.csx`:
+
+```csharp
+#load "helper.csx"
+UO.Print(Double(4).ToString());
+```
+
+`helper.csx`:
+
+```csharp
+int Double(int value) => value * 2;
+```
+
+Résultat:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

@@ -6,6 +6,27 @@
 
 폐쇄 계층 미리보기 수정자: 직계 하위 항목은 동일한 어셈블리에 속해야 합니다. 컴파일러는 이러한 하위 항목으로 전환의 완전성을 분석할 수 있습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+sealed class Finished { }
+```
+
+이 짧은 예제는 C# 14를 사용합니다. 여기에서 지원되지 않는 미리 보기 구문 `closed`를 구현하지 않습니다.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

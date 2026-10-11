@@ -6,6 +6,36 @@
 
 Дозволяє await у callable-члені. Метод може повертати Task, Task<T>, ValueTask або async-послідовність; async сам не запускає окремий потік.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+async System.Threading.Tasks.Task<int> ReadAsync()
+{
+    await System.Threading.Tasks.Task.Delay(1);
+    return 7;
+}
+System.Console.WriteLine(await ReadAsync());
+```
+
+Результат:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

@@ -6,6 +6,34 @@
 
 Se refiere a un campo de propiedad generado automáticamente dentro de su descriptor de acceso. Le permite combinar el almacenamiento automático con la verificación.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item();
+item.Count = -2;
+System.Console.WriteLine(item.Count);
+class Item { public int Count { get; set => field = System.Math.Max(0, value); } }
+```
+
+Resultado:
+
+```text
+0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

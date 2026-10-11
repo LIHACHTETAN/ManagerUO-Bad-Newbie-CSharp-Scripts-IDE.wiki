@@ -85,6 +85,18 @@ void - 無回傳值。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-boxhack-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.BoxHack");
+UO.BoxHack();
+```
+
 <a name="uo-boxhack-1相容性聲明---直接腳本"></a>
 #### 1。相容性聲明 - 直接腳本
 
@@ -187,6 +199,18 @@ int — 結果 32 位數值；這不是十六進位字串。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-euo2id-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.EUO2ID("B");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-euo2id-1單字母值---直接腳本"></a>
 #### 1。單字母值 - 直接腳本
 
@@ -286,6 +310,18 @@ string 是結果serial 注入的十六進位字串。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-euo2inj-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.EUO2Inj("B");
+UO.Print("EUO2Inj: " + Convert.ToString(result));
+```
+
 <a name="uo-euo2inj-1單字母值---直接腳本"></a>
 #### 1。單字母值 - 直接腳本
 
@@ -384,6 +420,18 @@ int — 結果 32 位數值；這不是十六進位字串。
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-euo2type-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.EUO2Type("B");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-euo2type-1單字母值---直接腳本"></a>
 #### 1。單字母值 - 直接腳本
@@ -485,6 +533,18 @@ int UO.Hex2Int(object? arg0);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-hex2int-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Hex2Int("0x40001234");
+UO.Print("Hex2Int: " + Convert.ToString(result));
+```
+
 <a name="uo-hex2int-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -583,6 +643,18 @@ string 是常用的基數26，其中 A=0..Z=25。零給出“A”。這不是十
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-inj2euo-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Inj2EUO(0);
+UO.Print("Inj2EUO: " + Convert.ToString(result));
+```
 
 <a name="uo-inj2euo-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
@@ -685,6 +757,18 @@ string「0xXXXXXXXX」：八個十六進位數字，所有32位int。負值以�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-int2hex-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Int2Hex(1073746484);
+UO.Print("Int2Hex: " + Convert.ToString(result));
+```
+
 <a name="uo-int2hex-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -785,6 +869,18 @@ int 是第一個被辨識的 32 位數字。沒有符合或號碼不適合 - 0�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-scanint-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.ScanInt("gold=123", 0);
+UO.Print("ScanInt: " + Convert.ToString(result));
+```
+
 <a name="uo-scanint-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -883,6 +979,16 @@ void UO.ShutdownWindows(object? arg0);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-shutdownwindows-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+```csharp
+try { UO.ShutdownWindows(0); }
+catch (Exception error) { UO.Print(error.Message); }
+```
 
 <a name="uo-shutdownwindows-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本

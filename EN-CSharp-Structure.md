@@ -6,6 +6,67 @@
 
 A C#-program consists of type declarations, methods, expressions and operators. `using` connects the namespace; `namespace` organizes types; the class stores data and behavior. The method code is located inside `{ }`, regular statements end with `;`.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.csx)
+
+Save this example separately as `Example.csx`. Run it independently of the other examples on this page.
+
+`Example.csx`:
+
+```csharp
+UO.Print("Ready");
+await WaitAsync(10);
+UO.Print("Done");
+```
+
+Result:
+
+```text
+Ready
+Done
+```
+
+### Simple example (Program.cs + Minimal.csproj)
+
+Save this example separately as `Program.cs`. Run it independently of the other examples on this page.
+
+`Program.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine("Ready");
+```
+
+`Minimal.csproj`:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup><Compile Include="Program.cs" /></ItemGroup>
+</Project>
+```
+
+```powershell
+dotnet run --project Minimal.csproj
+```
+
+Result (Minimal.csproj):
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Simple scenario .csx
 
 The embedded script receives `UO`, `Args`, `Cancellation` and `WaitAsync`. The statements are executed from top to bottom. Class `Program` is not needed.
@@ -19,7 +80,7 @@ UO.Print($"X={UO.GetX()}, Y={UO.GetY()}");
 
 ## Script with custom functions
 
-Declaring a function does not itself run it. The call `ReportPosition()` is made by her body.
+Declaring a function does not execute it. Calling `ReportPosition()` executes its body.
 
 ```csharp
 void ReportPosition()
@@ -72,3 +133,7 @@ internal static class Program
 Typical structure: `MyScript.csproj`, `Program.cs`, `Models/`, `Services/`. In a small scenario, one `.csx` is enough. In the gaming class, API is passed explicitly through a parameter or field; an arbitrary regular project does not receive a global `UO` by itself.
 
 Official documentation: [Program and Script Structure - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/).
+
+<!-- CSharp-ENTRY-START -->
+In ordinary `.cs` or `.csproj` code, `Main` or top-level statements take precedence even when the assembly also contains `ICSharpScript`. Without an executable entry point, provide one public, non-abstract `ICSharpScript` class with a public parameterless constructor. Ordinary code accesses the game API through a supplied context or `CSharpScriptContext.Current`; it does not receive an undeclared global `UO` variable.
+<!-- CSharp-ENTRY-END -->

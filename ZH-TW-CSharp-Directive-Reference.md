@@ -6,6 +6,48 @@
 
 script 指令新增了一個現成的託管程序集用於腳本編譯。該庫必須存在於指定路徑中。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.csx)
+
+請將此範例另存為 `Example.csx`，並與本頁其他範例分開執行。
+
+`Example.csx`:
+
+```csharp
+#r "Library.dll"
+UO.Print(Demo.Number.Value.ToString());
+```
+
+`Library.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+namespace Demo; public static class Number { public static int Value => 7; }
+```
+
+`Library.csproj`:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>net10.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup><ItemGroup><Compile Include="Library.cs" /></ItemGroup></Project>
+```
+
+```powershell
+dotnet build Library.csproj -o .
+```
+
+結果:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

@@ -6,6 +6,27 @@
 
 Vorschaumodifikator des aktualisierten Speichersicherheitsmodells: Der Autor markiert die Deklaration ausdrücklich so, dass kein unsicherer Kontext des Aufrufers erforderlich ist.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+class ManagedValue { public int Count { get; set; } }
+```
+
+Dieses kurze Beispiel verwendet C# 14. Es implementiert nicht das hier nicht verfügbare Preview-Konstrukt `safe`.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

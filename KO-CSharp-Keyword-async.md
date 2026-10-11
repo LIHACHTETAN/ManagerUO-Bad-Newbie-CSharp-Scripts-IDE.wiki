@@ -6,6 +6,36 @@
 
 호출 가능 멤버에서 대기를 활성화합니다. 이 메서드는 Task, Task<T>, ValueTask 또는 비동기 시퀀스를 반환할 수 있습니다. 비동기 자체는 별도의 스레드를 시작하지 않습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+async System.Threading.Tasks.Task<int> ReadAsync()
+{
+    await System.Threading.Tasks.Task.Delay(1);
+    return 7;
+}
+System.Console.WriteLine(await ReadAsync());
+```
+
+결과:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

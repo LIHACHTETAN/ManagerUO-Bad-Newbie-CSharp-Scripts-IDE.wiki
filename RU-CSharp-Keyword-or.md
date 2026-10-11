@@ -6,6 +6,32 @@
 
 Сочетает альтернативные образы. Это pattern комбинатор, а не логический оператор ||.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = 2;
+System.Console.WriteLine(value is 1 or 2);
+```
+
+Результат:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

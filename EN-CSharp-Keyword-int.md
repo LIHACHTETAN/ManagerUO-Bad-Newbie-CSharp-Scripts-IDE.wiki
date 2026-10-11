@@ -6,6 +6,32 @@
 
 Signed 32-bit integer; a typical choice for counters.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int amount = 12;
+System.Console.WriteLine(amount + 2);
+```
+
+Result:
+
+```text
+14
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

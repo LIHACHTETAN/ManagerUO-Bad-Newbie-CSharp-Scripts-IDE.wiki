@@ -4,7 +4,33 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-Makes a type or member externally accessible if its external types are also accessible.
+Makes a type or member accessible from other code, subject to the accessibility of its containing types.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Player().Name);
+public class Player { public string Name => "Archer"; }
+```
+
+Result:
+
+```text
+Archer
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

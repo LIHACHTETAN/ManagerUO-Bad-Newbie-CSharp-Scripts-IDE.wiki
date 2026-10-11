@@ -6,6 +6,39 @@
 
 Un gestore eventi che gestisce l'annullamento dell'iscrizione; il valore contiene un delegato del gestore.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var source = new Source();
+System.Action handler = () => { };
+source.Changed += handler;
+source.Changed -= handler;
+class Source
+{
+    public event System.Action Changed { add { System.Console.WriteLine("Add"); } remove { System.Console.WriteLine("Remove"); } }
+}
+```
+
+Risultato:
+
+```text
+Add
+Remove
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

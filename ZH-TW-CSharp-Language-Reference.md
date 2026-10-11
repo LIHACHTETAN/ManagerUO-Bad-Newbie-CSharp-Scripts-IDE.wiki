@@ -22,6 +22,32 @@
 
 官方文件： [完整的語言參考 Microsoft — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/).
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+if (count > 0) System.Console.WriteLine($"Count={count}");
+```
+
+結果:
+
+```text
+Count=3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 完整的設計參考書
 
 [C#](ZH-TW-CSharp-Complete-Reference) 建構的完整參考 - 關鍵字、運算子和指令以及單獨的完整範例。

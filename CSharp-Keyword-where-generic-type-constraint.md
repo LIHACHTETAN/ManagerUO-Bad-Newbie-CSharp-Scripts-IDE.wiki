@@ -6,6 +6,33 @@
 
 Задає вимоги до параметра типу: базовий клас, інтерфейс, class/struct, new(), notnull, unmanaged та інші дозволені комбінації.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Create<T>() where T : new() => new T();
+System.Console.WriteLine(Create<Item>().Name);
+class Item { public string Name => "Ore"; }
+```
+
+Результат:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

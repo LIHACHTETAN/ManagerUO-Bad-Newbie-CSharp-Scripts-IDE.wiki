@@ -6,6 +6,31 @@
 
 `System.IO` fournit des fichiers, des répertoires et des flux. `Path.Combine` connecte les chemins, `File` fonctionne avec tout le contenu, `Stream` fonctionne avec une séquence d'octets. L'encodage détermine la manière dont le texte est converti. Pour les opérations asynchrones, transmettez un jeton d’annulation.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var counts = new int[] { 2, 3 };
+string json = System.Text.Json.JsonSerializer.Serialize(counts);
+System.Console.WriteLine(json);
+```
+
+Résultat:
+
+```text
+[2,3]
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 using System.IO;
 using System.Text;
@@ -33,3 +58,4 @@ UO.Print(restored?.Mode ?? "missing");
 Le chemin relatif dépend du répertoire de travail du processus. JSON stocke les données et n'exécute pas le code C#. Choisissez une sérialisation adaptée à vos propriétés, constructeurs et paramètres de dénomination.
 
 Documentation officielle : [Fichiers, flux et JSON - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/file-system/).
+

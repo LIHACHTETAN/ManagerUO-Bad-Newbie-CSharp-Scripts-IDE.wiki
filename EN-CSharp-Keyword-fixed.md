@@ -6,6 +6,38 @@
 
 For the duration of the block, it keeps the managed data immobile for working through the pointer; fixed buffer — a separate declaration of a structure field.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] values = [3];
+unsafe
+{
+    fixed (int* pointer = values) *pointer = 7;
+}
+System.Console.WriteLine(values[0]);
+```
+
+Enable `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` in the project. The pointer is valid only within the shown scope.
+
+Result:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

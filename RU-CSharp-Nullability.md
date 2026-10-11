@@ -6,6 +6,30 @@
 
 `T?` для типа значения допускает отсутствие значения, например `int?`. Nullable-аннотации ссылочных типов помогают компилятору находить потенциальное обращение к `null`; они не добавляют автоматическую runtime-проверку. `?.` выполняет условный доступ, `??` задаёт замену, `??=` присваивает при `null`.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = null;
+System.Console.WriteLine(name ?? "Unknown");
+```
+
+Результат:
+
+```text
+Unknown
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 string? name = null;
 string display = name ?? "unknown";
@@ -25,3 +49,4 @@ if (amount is int value)
 Оператор `!` подавляет предупреждение анализа null, но не предотвращает исключение. Для nullable-типа значения проверяйте `HasValue`, используйте шаблон или `GetValueOrDefault`. Отсутствующий объект и числовой ноль — разные состояния.
 
 Официальная документация: [null, nullable-типы и проверки — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/nullable-references).
+

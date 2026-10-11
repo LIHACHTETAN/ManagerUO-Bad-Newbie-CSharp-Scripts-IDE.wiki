@@ -112,6 +112,18 @@ double (Double) - 0,1增量的技能點，例如95,1，而非951。 CapFixed字�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getskillcap-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetSkillCap("Mining");
+UO.Print("GetSkillCap: " + Convert.ToString(result));
+```
+
 <a name="uo-getskillcap-1讀取並輸出-直接腳本"></a>
 #### 1。讀取並輸出-直接腳本
 
@@ -237,6 +249,18 @@ double (Double) - 0,1增量的技能點，例如95,1，而非951。 ValueFixed�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getskillcurrentvalue-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetSkillCurrentValue("Mining");
+UO.Print("GetSkillCurrentValue: " + Convert.ToString(result));
+```
+
 <a name="uo-getskillcurrentvalue-1讀取並輸出-直接腳本"></a>
 #### 1。讀取並輸出-直接腳本
 
@@ -361,6 +385,18 @@ int：0 - 增加，1 - 減少，2 - 阻塞。這是模式碼，不是true/false�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getskilllockstate-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetSkillLockState("Mining");
+UO.Print("GetSkillLockState: " + Convert.ToString(result));
+```
 
 <a name="uo-getskilllockstate-1讀取並輸出-直接腳本"></a>
 #### 1。讀取並輸出-直接腳本
@@ -495,6 +531,18 @@ double (Double) - 0,1增量的技能點，例如95,1，而非951。 BaseFixed字
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getskillvalue-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetSkillValue("Mining");
+UO.Print("GetSkillValue: " + Convert.ToString(result));
+```
+
 <a name="uo-getskillvalue-1讀取並輸出-直接腳本"></a>
 #### 1。讀取並輸出-直接腳本
 
@@ -620,6 +668,18 @@ void - 無回傳值。結果不能用作成功/錯誤或與 true 進行比較。
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-setskilllockstate-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SetSkillLockState");
+UO.SetSkillLockState("Mining", 2);
+```
 
 <a name="uo-setskilllockstate-1讀取並輸出-直接腳本"></a>
 #### 1。讀取並輸出-直接腳本
@@ -754,6 +814,18 @@ void - 無回傳值。結果不能用作成功/錯誤或與 true 進行比較。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-skilllockstate-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SkillLockState");
+UO.SkillLockState("Mining", 2);
+```
+
 <a name="uo-skilllockstate-1讀取並輸出-直接腳本"></a>
 #### 1。讀取並輸出-直接腳本
 
@@ -883,6 +955,18 @@ int： 選項 0/1/2 - 十分之幾的技能點數（951 = 95.1）；選項 3 - �
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-skillval-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.SkillVal("Mining");
+UO.Print("SkillVal: " + Convert.ToString(result));
+```
+
 <a name="uo-skillval-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -996,6 +1080,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-snoop-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.Snoop");
+UO.Snoop();
+```
+
 <a name="uo-snoop-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -1108,6 +1204,18 @@ int 是 IsHidden 處呼叫之間的累積和 max(abs(deltaX),abs(deltaY))。這�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-stealthcnt-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.StealthCnt();
+UO.Print("StealthCnt: " + Convert.ToString(result));
+```
+
 <a name="uo-stealthcnt-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -1216,6 +1324,18 @@ int — 標記 UO.Timer 從運行時開始算起十分之一秒。 0 — 標記�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-ticksskill-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.TicksSkill();
+UO.Print("TicksSkill: " + Convert.ToString(result));
+```
 
 <a name="uo-ticksskill-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
@@ -1330,6 +1450,18 @@ void - 无值；该命令不会返回移动成功或bool。僅更改本地令牌
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-track-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.Track");
+UO.Track();
+```
 
 <a name="uo-track-1直接應用-直接腳本"></a>
 #### 1。直接應用-直接腳本
@@ -1455,6 +1587,18 @@ int: 1/true——客戶端接受了請求；0/false - 未知名稱或本地故�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-useskill-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.UseSkill("Hiding");
+UO.Print("UseSkill: " + Convert.ToString(result));
+```
 
 <a name="uo-useskill-1透過隱藏隱藏---直接腳本"></a>
 #### 1。透過隱藏隱藏 - 直接腳本

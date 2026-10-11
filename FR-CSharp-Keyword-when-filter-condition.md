@@ -6,6 +6,35 @@
 
 Filtre une exception catch ou ajoute une condition à la branche de correspondance de modèle.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+try { throw new System.Exception("sample"); }
+catch (System.Exception error) when (error.Message == "sample")
+{
+    System.Console.WriteLine("Matched");
+}
+```
+
+Résultat:
+
+```text
+Matched
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

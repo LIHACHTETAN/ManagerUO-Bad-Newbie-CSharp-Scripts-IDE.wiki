@@ -6,6 +6,32 @@
 
 Verbietet die Klassenvererbung oder das weitere Überschreiben des Override-Mitglieds.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new FinalItem().Name);
+sealed class FinalItem { public string Name => "Final"; }
+```
+
+Ergebnis:
+
+```text
+Final
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

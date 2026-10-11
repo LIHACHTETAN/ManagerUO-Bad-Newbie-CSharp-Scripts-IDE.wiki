@@ -6,6 +6,31 @@
 
 `DateTime` и `DateTimeOffset` описывают дату и время, `TimeSpan` — интервал, `DateOnly`/`TimeOnly` — отдельные части. Для измерения длительности используйте `Stopwatch`; системные часы могут измениться. Таймер вызывает код по расписанию и не подтверждает игровые события.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var delay = System.TimeSpan.FromMilliseconds(10);
+await System.Threading.Tasks.Task.Delay(delay);
+System.Console.WriteLine("Done");
+```
+
+Результат:
+
+```text
+Done
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 var started = System.Diagnostics.Stopwatch.StartNew();
 await WaitAsync(100);
@@ -21,3 +46,4 @@ UO.Print($"UTC: {now:O}; interval: {interval.TotalMilliseconds} ms");
 Для периодического async-ожидания существует `PeriodicTimer`. Освобождайте таймер при завершении сценария и передавайте `Cancellation` в `WaitForNextTickAsync`. Пауза сценария и ход реального времени — разные вещи.
 
 Официальная документация: [Дата, время, интервалы и таймеры — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/task-asynchronous-programming-model).
+

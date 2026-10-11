@@ -6,6 +6,33 @@
 
 Оголошує іменовані цілочисельні значення. Flags описує незалежні біти, але не перевіряє допустимість значень автоматично.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+State state = State.Ready;
+System.Console.WriteLine(state);
+enum State { Idle, Ready }
+```
+
+Результат:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

@@ -106,6 +106,18 @@ void: nessun valore. Attiva AllPrice segnala l'attivazione. La riga di prezzo in
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-allprice-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.AllPrice");
+UO.AllPrice();
+```
+
 <a name="uo-allprice-1-un-prezzo-per-gli-articoli-successivi-di-qualsiasi-tipo---sceneggiatura-diretta"></a>
 #### 1. Un prezzo per gli articoli successivi di qualsiasi tipo - sceneggiatura diretta
 
@@ -233,6 +245,18 @@ void - nessun valore. Chiamata su una linea separata, senza risultato var = e se
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-autobuy-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.AutoBuy");
+UO.AutoBuy(0x0F7A, -1, 1);
+```
+
 <a name="uo-autobuy-1-preparare-lacquisto-di-una-unità-di-reagente---script-diretto"></a>
 #### 1. Preparare l'acquisto di una unità di reagente - script diretto
 
@@ -348,6 +372,18 @@ void - nessun valore. Chiamata su una linea separata, senza risultato var = e se
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-autobuyex-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.AutoBuyEx");
+UO.AutoBuyEx(0x0F7A, -1, 1, 5, "");
+```
+
 <a name="uo-autobuyex-1-preparare-lacquisto-di-una-unità-di-reagente---script-diretto"></a>
 #### 1. Preparare l'acquisto di una unità di reagente - script diretto
 
@@ -460,6 +496,18 @@ void - nessun valore. Chiamata su una linea separata, senza risultato var = e se
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-autosell-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.AutoSell");
+UO.AutoSell(0x0F51, -1, 1);
+```
 
 <a name="uo-autosell-1-consenti-la-vendita-di-un-pugnale---sceneggiatura-diretta"></a>
 #### 1. Consenti la vendita di un pugnale - sceneggiatura diretta
@@ -580,6 +628,18 @@ void - nessun valore. Chiamata su una linea separata, senza risultato var = e se
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-buy-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.Buy");
+UO.Buy(0x0F7A);
+```
+
 <a name="uo-buy-1-preparare-lacquisto-di-una-unità-di-reagente---script-diretto"></a>
 #### 1. Preparare l'acquisto di una unità di reagente - script diretto
 
@@ -687,6 +747,18 @@ void: nessun valore restituito.
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-clearshoplist-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.ClearShopList");
+UO.ClearShopList();
+```
+
 <a name="uo-clearshoplist-1-stato-chiaro-sceneggiatura-diretta"></a>
 #### 1. Stato chiaro: sceneggiatura diretta
 
@@ -791,6 +863,18 @@ int: ritardo corrente in millisecondi. I valori scritti dal setter sono limitati
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-getautobuydelay-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.GetAutoBuyDelay();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getautobuydelay-1-visualizza-il-ritardo-corrente---script-diretto"></a>
 #### 1. Visualizza il ritardo corrente - script diretto
@@ -907,6 +991,18 @@ int: ritardo corrente in millisecondi. I valori scritti dal setter sono limitati
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-getautoselldelay-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.GetAutoSellDelay();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getautoselldelay-1-visualizza-il-ritardo-corrente---script-diretto"></a>
 #### 1. Visualizza il ritardo corrente - script diretto
 
@@ -1020,6 +1116,18 @@ int: conversione non controllata di uint Item.Price in int. Un elemento mancante
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-getprice-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.GetPrice(UO.LastTarget());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getprice-1-prezzo-dellarticolo-selezionato---sceneggiatura-diretta"></a>
 #### 1. Prezzo dell'articolo selezionato - sceneggiatura diretta
 
@@ -1132,6 +1240,18 @@ Array of string — array di stringhe, indici da 0. Ogni riga: serial|graphic|hu
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-getshoplist-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.GetShopList();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getshoplist-1-analizza-la-prima-posizione-script-diretto"></a>
 #### 1. Analizza la prima posizione: script diretto
@@ -1321,6 +1441,18 @@ void: nessun valore. Attiva MassPriceMove abilita l'attesa manuale del campione.
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-masspricemove-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.MassPriceMove");
+UO.MassPriceMove();
+```
+
 <a name="uo-masspricemove-1-muovi-50-pile-con-prezzo-determinando-il-tipo-con-il-mouse---script-diretto"></a>
 #### 1. Muovi 50 pile con prezzo, determinando il tipo con il mouse - script diretto
 
@@ -1454,6 +1586,18 @@ void - nessun valore. Chiamata su una linea separata, senza risultato var = e se
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-sell-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.Sell");
+UO.Sell(0x0F51);
+```
+
 <a name="uo-sell-1-consenti-la-vendita-di-un-pugnale---sceneggiatura-diretta"></a>
 #### 1. Consenti la vendita di un pugnale - sceneggiatura diretta
 
@@ -1563,6 +1707,18 @@ void - Non è previsto alcun valore di restituzione: né true/false, né l'impor
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-sendshopreply-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.SendShopReply");
+UO.SendShopReply("");
+```
 
 <a name="uo-sendshopreply-1-seleziona-fino-a-tre-unità-della-prima-posizione---sceneggiatura-diretta"></a>
 #### 1. Seleziona fino a tre unità della prima posizione - sceneggiatura diretta
@@ -1738,6 +1894,18 @@ void: nessun valore restituito. Chiama come una linea separata, quindi usa GetAu
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-setautobuydelay-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.SetAutoBuyDelay");
+UO.SetAutoBuyDelay(350);
+```
+
 <a name="uo-setautobuydelay-1-imposta-lintervallo-350-ms---script-diretto"></a>
 #### 1. Imposta l'intervallo 350 ms - script diretto
 
@@ -1853,6 +2021,18 @@ void: nessun valore restituito. Chiama come una linea separata, quindi usa GetAu
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-setautoselldelay-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.SetAutoSellDelay");
+UO.SetAutoSellDelay(350);
+```
+
 <a name="uo-setautoselldelay-1-imposta-lintervallo-350-ms---script-diretto"></a>
 #### 1. Imposta l'intervallo 350 ms - script diretto
 
@@ -1966,6 +2146,18 @@ void - nessun valore. Chiama su una linea separata; il completamento non conferm
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-shop-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.Shop");
+UO.Shop();
+```
+
 <a name="uo-shop-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta
 
@@ -2069,6 +2261,18 @@ void - nessun valore. Chiama su una linea separata; il completamento non conferm
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-vendormenu-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.VendorMenu");
+UO.VendorMenu("lasttarget");
+```
 
 <a name="uo-vendormenu-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta

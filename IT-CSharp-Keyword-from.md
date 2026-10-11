@@ -6,6 +6,34 @@
 
 Avvia una query LINQ o aggiunge l'attraversamento di sequenze annidate. Il nome della variabile di intervallo è disponibile con le seguenti clausole.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Risultato:
+
+```text
+1,2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

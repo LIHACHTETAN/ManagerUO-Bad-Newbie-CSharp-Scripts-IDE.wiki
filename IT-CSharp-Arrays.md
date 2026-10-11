@@ -6,6 +6,32 @@
 
 Un array ha una lunghezza fissa quando viene creato e memorizza elementi dello stesso tipo. L'indice parte da zero. `Length` restituisce il numero di elementi. Un array frastagliato contiene altri array; multidimensionale utilizza più indici.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] counts = [2, 3, 4];
+System.Console.WriteLine(counts[0]);
+System.Console.WriteLine(counts[^1]);
+```
+
+Risultato:
+
+```text
+2
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int[] values = [10, 20, 30, 40];
 int last = values[^1];
@@ -23,3 +49,4 @@ UO.Print($"Grid={grid[1, 2]}, group={groups[0].Length}");
 `^1` denota l'ultimo elemento, l'intervallo di `start..end` non include `end`. Per gli array con contenuto sconosciuto, controlla prima la lunghezza, quindi accedi all'elemento. La creazione di un intervallo di array crea un nuovo array.
 
 Documentazione ufficiale: [Matrici, indici e intervalli - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays).
+

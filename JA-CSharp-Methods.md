@@ -6,6 +6,30 @@
 
 このメソッドは、結果の型、名前、パラメーターを宣言します。 `void` は結果がないことを意味します。他のメソッドは、`return` を介して値を返します。オーバーロードはパラメーターが異なります。名前付きパラメータとオプションのパラメータは、特定のメソッド宣言を参照します。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Double(int value) => value * 2;
+System.Console.WriteLine(Double(4));
+```
+
+結果:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 string MakeMessage(string name, int count = 1)
 {
@@ -32,3 +56,4 @@ UO.Print($"Current={current}, parsed={parsed}, result={result}");
 ```
 
 公式ドキュメント: [メソッド、パラメーター、およびローカル関数 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/methods)。
+

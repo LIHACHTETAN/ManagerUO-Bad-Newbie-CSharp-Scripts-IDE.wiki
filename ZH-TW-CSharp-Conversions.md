@@ -6,6 +6,30 @@
 
 如果類型允許，則執行隱式轉換而不進行強制轉換。顯式寫為`(Type)value`。轉換數字不會取代解析字串。 `TryParse`允許您檢查文字無異常，`checked`偵測整數溢位。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+if (int.TryParse("12", out int count))
+    System.Console.WriteLine(count + 1);
+```
+
+結果:
+
+```text
+13
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int number = 42;
 double wide = number;
@@ -30,3 +54,4 @@ UO.Print(limit.ToString());
 ```
 
 官方文件：[值轉換與解析 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/types/casting-and-type-conversions)。
+

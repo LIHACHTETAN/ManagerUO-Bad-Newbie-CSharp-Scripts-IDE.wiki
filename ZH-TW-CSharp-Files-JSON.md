@@ -6,6 +6,31 @@
 
 `System.IO` 提供檔案、目錄和串流。 `Path.Combine` 連接路徑，`File` 適用於整個內容，`Stream` 適用於位元組序列。編碼決定了文本的轉換方式。對於非同步操作，傳遞取消令牌。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var counts = new int[] { 2, 3 };
+string json = System.Text.Json.JsonSerializer.Serialize(counts);
+System.Console.WriteLine(json);
+```
+
+結果:
+
+```text
+[2,3]
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 using System.IO;
 using System.Text;
@@ -33,3 +58,4 @@ UO.Print(restored?.Mode ?? "missing");
 相對路徑取決於進程的工作目錄。 JSON 儲存數據，不執行C# 程式碼。選擇適合您的屬性、建構函式和命名設定的序列化。
 
 官方文件：[文件、串流和 JSON - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/file-system/)。
+

@@ -6,6 +6,33 @@
 
 partial combina più dichiarazioni dello stesso tipo in fase di compilazione. Le parti devono appartenere allo stesso assembly e spazio dei nomi e avere un nome di tipo coerente. In questo modo puoi separare dati e comportamenti tra i file sorgente; non si tratta di alcuni tipi separati.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item().Name);
+partial class Item { public string Name => GetName(); }
+partial class Item { private string GetName() => "Ore"; }
+```
+
+Risultato:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

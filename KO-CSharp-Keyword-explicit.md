@@ -6,6 +6,36 @@
 
 명시적 캐스트가 필요한 사용자 지정 변환을 선언합니다. 데이터가 손실되거나 로그인이 확인될 수 있습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Count count = (Count)7;
+System.Console.WriteLine(count.Value);
+readonly record struct Count(int Value)
+{
+    public static explicit operator Count(int value) => new(value);
+}
+```
+
+결과:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

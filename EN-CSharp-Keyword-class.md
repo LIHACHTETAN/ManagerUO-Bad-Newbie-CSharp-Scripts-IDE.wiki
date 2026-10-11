@@ -6,6 +6,33 @@
 
 Declare a reference type with data, constructors, and behavior.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var player = new Player();
+System.Console.WriteLine(player.Name);
+class Player { public string Name = "Archer"; }
+```
+
+Result:
+
+```text
+Archer
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

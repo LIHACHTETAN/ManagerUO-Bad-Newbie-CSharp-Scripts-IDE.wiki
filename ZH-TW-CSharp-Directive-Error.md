@@ -6,6 +6,37 @@
 
 如果指令屬於活動分支，則停止編譯並出現作者錯誤。這些例子顯示了故意拒絕的條件。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#define CONFIGURED
+#if !CONFIGURED
+#error Missing configuration
+#endif
+System.Console.WriteLine("Configured");
+```
+
+此範例可編譯：已定義 CONFIGURED，所以 #error 分支未啟用。下方刻意無法編譯的範例仍保留標示。
+
+結果:
+
+```text
+Configured
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

@@ -6,6 +6,34 @@
 
 Warnung deaktivieren/wiederherstellen ändert die ausgewählten Warnungen. Prüfsumme gibt die Prüfsumme für die Debug-Informationen der generierten Quelle an.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#pragma warning disable CS0168
+int unused;
+#pragma warning restore CS0168
+System.Console.WriteLine("Ready");
+```
+
+Ergebnis:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

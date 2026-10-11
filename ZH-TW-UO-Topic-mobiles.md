@@ -123,6 +123,18 @@ int 1 - 加載的mobile具有屬性IsRenamable。 int 0 - 屬性遺失，物件�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-canchangename-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.CanChangeName("self");
+UO.Print("CanChangeName: " + Convert.ToString(result));
+```
+
 <a name="uo-canchangename-1檢查自己的狀態-直接腳本"></a>
 #### 1。檢查自己的狀態-直接腳本
 
@@ -272,6 +284,18 @@ int - 佔用寵物控制槽，客戶端模型中的0..255。 0 可以是真實�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-followers-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Followers();
+UO.Print("Followers: " + Convert.ToString(result));
+```
 
 <a name="uo-followers-1退出前計算可用插槽---直接腳本"></a>
 #### 1。退出前計算可用插槽 - 直接腳本
@@ -434,6 +458,18 @@ int - 最大寵物控制槽位，客戶端模型中的0..255。 0 可以是真�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-followersmax-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.FollowersMax();
+UO.Print("FollowersMax: " + Convert.ToString(result));
+```
+
 <a name="uo-followersmax-1退出前計算可用插槽---直接腳本"></a>
 #### 1。退出前計算可用插槽 - 直接腳本
 
@@ -594,6 +630,18 @@ int - 佔用寵物控制槽，客戶端模型中的0..255。 0 可以是真實�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getfollowers-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetFollowers();
+UO.Print("GetFollowers: " + Convert.ToString(result));
+```
 
 <a name="uo-getfollowers-1退出前計算可用插槽---直接腳本"></a>
 #### 1。退出前計算可用插槽 - 直接腳本
@@ -756,6 +804,18 @@ int - 最大寵物控制槽位，客戶端模型中的0..255。 0 可以是真�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getfollowersmax-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetFollowersMax();
+UO.Print("GetFollowersMax: " + Convert.ToString(result));
+```
+
 <a name="uo-getfollowersmax-1退出前計算可用插槽---直接腳本"></a>
 #### 1。退出前計算可用插槽 - 直接腳本
 
@@ -912,6 +972,18 @@ dynamic UO.GetMobile(object? arg0);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getmobile-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetMobile("self");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getmobile-1讀取角色的姓名和健康狀況---直接腳本"></a>
 #### 1。讀取角色的姓名和健康狀況 - 直接腳本
 
@@ -1049,6 +1121,18 @@ dynamic UO.GetMobiles(object? arg0, object? arg1, object? arg2, object? arg3, ob
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getmobiles-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetMobiles(5, 2, -1, 8, true, false, true, true);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getmobiles-1選擇最接近的盟友並啟用以下---直接腳本"></a>
 #### 1。選擇最接近的盟友並啟用以下 - 直接腳本
@@ -1199,6 +1283,18 @@ int — 0=unknown, 1=innocent, 2=ally, 3=gray, 4=criminal, 5=enemy, 6=murderer, 
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getnotoriety-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetNotoriety();
+UO.Print("GetNotoriety: " + Convert.ToString(result));
+```
+
 <a name="uo-getnotoriety-1顯示你的角色的目前值---直接腳本"></a>
 #### 1。顯示你的角色的目前值 - 直接腳本
 
@@ -1324,6 +1420,18 @@ int - 佔用寵物控制槽，客戶端模型中的0..255。 0 可以是真實�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getpetscurrent-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetPetsCurrent();
+UO.Print("GetPetsCurrent: " + Convert.ToString(result));
+```
 
 <a name="uo-getpetscurrent-1退出前計算可用插槽---直接腳本"></a>
 #### 1。退出前計算可用插槽 - 直接腳本
@@ -1486,6 +1594,18 @@ int - 最大寵物控制槽位，客戶端模型中的0..255。 0 可以是真�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getpetsmax-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetPetsMax();
+UO.Print("GetPetsMax: " + Convert.ToString(result));
+```
+
 <a name="uo-getpetsmax-1退出前計算可用插槽---直接腳本"></a>
 #### 1。退出前計算可用插槽 - 直接腳本
 
@@ -1646,6 +1766,18 @@ int 1 - 已加載，未刪除 mobile。 int 0 - 未知物件serial 或遠端物�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-isnpc-explicit-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.IsNPC(UO.Self());
+UO.Print("IsNPC: " + Convert.ToString(result));
+```
+
 <a name="uo-isnpc-explicit-1檢查自己角色的serial---直接腳本"></a>
 #### 1。檢查自己角色的serial - 直接腳本
 
@@ -1752,6 +1884,18 @@ int 1 - 已加載，未刪除 mobile。 int 0 - 未知物件serial 或遠端物�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-isnpc-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.IsNpc();
+UO.Print("IsNpc: " + Convert.ToString(result));
+```
 
 <a name="uo-isnpc-1測試你自己的性格直接腳本"></a>
 #### 1。測試你自己的性格—直接腳本
@@ -1861,6 +2005,18 @@ int 1 - 加載的mobile具有屬性IsRenamable。 int 0 - 屬性遺失，物件�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-mobilecanberenamed-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.MobileCanBeRenamed("self");
+UO.Print("MobileCanBeRenamed: " + Convert.ToString(result));
+```
 
 <a name="uo-mobilecanberenamed-1檢查自己的狀態-直接腳本"></a>
 #### 1。檢查自己的狀態-直接腳本
@@ -2005,6 +2161,18 @@ int — 0=unknown, 1=innocent, 2=ally, 3=gray, 4=criminal, 5=enemy, 6=murderer, 
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-notoriety-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Notoriety();
+UO.Print("Notoriety: " + Convert.ToString(result));
+```
+
 <a name="uo-notoriety-1顯示你的角色的目前值---直接腳本"></a>
 #### 1。顯示你的角色的目前值 - 直接腳本
 
@@ -2129,6 +2297,18 @@ int - 佔用寵物控制槽，客戶端模型中的0..255。 0 可以是真實�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-petscurrent-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.PetsCurrent();
+UO.Print("PetsCurrent: " + Convert.ToString(result));
+```
 
 <a name="uo-petscurrent-1退出前計算可用插槽---直接腳本"></a>
 #### 1。退出前計算可用插槽 - 直接腳本
@@ -2291,6 +2471,18 @@ int - 最大寵物控制槽位，客戶端模型中的0..255。 0 可以是真�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-petsmax-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.PetsMax();
+UO.Print("PetsMax: " + Convert.ToString(result));
+```
+
 <a name="uo-petsmax-1退出前計算可用插槽---直接腳本"></a>
 #### 1。退出前計算可用插槽 - 直接腳本
 
@@ -2448,6 +2640,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-rename-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.Rename");
+UO.Rename(UO.GetSerial("lasttarget"), "Companion");
+```
+
 <a name="uo-rename-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -2571,6 +2775,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-renamemobile-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.RenameMobile");
+UO.RenameMobile(UO.GetSerial("lasttarget"), "Companion");
+```
 
 <a name="uo-renamemobile-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本

@@ -6,6 +6,31 @@
 
 `if` は `bool` を受け入れます。 `result != 0` など、契約に従って明示的に比較して、出場チームの数値結果を確認します。コマンドの説明がない場合は、ゼロをエラーとみなさないでください。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int health = 80;
+if (health < 50) System.Console.WriteLine("Low");
+else System.Console.WriteLine("Ready");
+```
+
+結果:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int hp = UO.GetHP();
 if (hp > 50)
@@ -37,3 +62,4 @@ UO.Print(label);
 ```
 
 公式ドキュメント: [条件とスイッチ - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements)。
+

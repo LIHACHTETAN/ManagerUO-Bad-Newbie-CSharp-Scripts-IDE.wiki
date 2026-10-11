@@ -6,6 +6,36 @@
 
 Оголошує гілку оператора switch; підтримує значення, типи, образи та when-умови.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int state = 1;
+switch (state)
+{
+    case 1: System.Console.WriteLine("Ready"); break;
+    default: System.Console.WriteLine("Unknown"); break;
+}
+```
+
+Результат:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

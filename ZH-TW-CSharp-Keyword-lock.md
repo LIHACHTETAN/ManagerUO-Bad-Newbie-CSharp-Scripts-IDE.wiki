@@ -6,6 +6,34 @@
 
 在給定物件或 System.Threading.Lock 上執行互斥區塊。不允許在阻塞塊中等待。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var gate = new object();
+int count = 0;
+lock (gate) { count++; }
+System.Console.WriteLine(count);
+```
+
+結果:
+
+```text
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

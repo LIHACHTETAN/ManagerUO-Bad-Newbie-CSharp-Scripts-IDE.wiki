@@ -12,6 +12,263 @@
 
 ---
 
+<a name="uo-ignore"></a>
+## UO.Ignore
+
+[Українська](UO-Topic-search-Part-2#uo-ignore) · [Русский](RU-UO-Topic-search-Part-2#uo-ignore) · [English](EN-UO-Topic-search-Part-2#uo-ignore) · [Deutsch](DE-UO-Topic-search-Part-2#uo-ignore) · [Français](FR-UO-Topic-search-Part-2#uo-ignore) · [Italiano](IT-UO-Topic-search-Part-2#uo-ignore) · [Español](ES-UO-Topic-search-Part-2#uo-ignore) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-ignore) · [日本語](JA-UO-Topic-search-Part-2#uo-ignore) · [한국어](KO-UO-Topic-search-Part-2#uo-ignore)
+
+<a name="uo-ignore-c-сигнатури"></a>
+### C#-сигнатури
+
+```csharp
+void UO.Ignore(object? arg0);
+void UO.Ignore(object? arg0, object? arg1);
+```
+
+Додає або видаляє serial у звичайному списку ігнорування пошуку.
+
+<a name="uo-ignore-параметри"></a>
+### Параметри
+
+- `id` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
+- `ObjID` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
+- `stateValue` — Необов'язковий режим. Число 0 вимикає, ненульове включає. Рядки "off", "false" (без урахування регістру) і рівно "0" вимикають; будь-який інший рядок включає. Без аргументу режиму додати.
+
+<a name="uo-ignore-повернене-значення"></a>
+### Повернене значення
+
+void - значення немає. Викликайте окремим рядком; завершення не підтверджує дію сервера.
+
+<a name="uo-ignore-поведінка"></a>
+### Поведінка
+
+- Ignore(id) викликає bridge.Ignore(serial), що додає serial у State.IgnoredSerials. Ignore(id,stateValue) вибирає Ignore чи Unignore. Не можна вважати будь-який непустий рядок істинним: перелічені вимикаючі слова обробляються окремо.
+- Це фільтр пошуку, не приховування та не видалення об'єкта. Іменовані фільтри типів AddIgnoreList зберігаються окремо.
+- У звичайному клієнтському host ці дані стану беруться з GetPersistentState менеджера та загальні для скриптів/чату/макросів одного світу/профілю, а не належать одному скрипту. Інший процес або явно окремий InjectionRuntimeState має інший стан. Завантаження/очищення профілю може його замінити; збережені serial все одно перевіряються по завантаженому світу.
+
+<a name="uo-ignore-самостійні-c-скрипти"></a>
+### Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-ignore-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
+
+```csharp
+UO.Print("Calling UO.Ignore");
+UO.Ignore("lasttarget");
+```
+
+<a name="uo-ignore-1-прямий-виклик--прямий-скрипт"></a>
+#### 1. Прямий виклик – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Додає або видаляє serial у звичайному списку ігнорування пошуку.
+
+```csharp
+UO.Ignore("lasttarget");
+```
+
+<a name="uo-ignore-2-явний-варіант--функція-сценарію"></a>
+#### 2. Явний варіант – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Ignore(id) викликає bridge.Ignore(serial), що додає serial у State.IgnoredSerials. Ignore(id,stateValue) вибирає Ignore чи Unignore. Не можна вважати будь-який непустий рядок істинним: перелічені вимикаючі слова обробляються окремо.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Ignore("lasttarget", "off");
+    return null;
+}
+```
+
+<a name="uo-ignore-3-повна-допоміжна-функція--клас-сценарію"></a>
+#### 3. Повна допоміжна функція – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Це фільтр пошуку, не приховування та не видалення об'єкта. Іменовані фільтри типів AddIgnoreList зберігаються окремо.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var id = UO.GetSerial("lasttarget");
+        if (Truth(UO.Exists(id)))
+        {
+            UO.Ignore(id, 1);
+            UO.Print(UO.GetIgnoreList());
+            UO.Ignore(id, 0);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-ignoreoff"></a>
+## UO.IgnoreOff
+
+[Українська](UO-Topic-search-Part-2#uo-ignoreoff) · [Русский](RU-UO-Topic-search-Part-2#uo-ignoreoff) · [English](EN-UO-Topic-search-Part-2#uo-ignoreoff) · [Deutsch](DE-UO-Topic-search-Part-2#uo-ignoreoff) · [Français](FR-UO-Topic-search-Part-2#uo-ignoreoff) · [Italiano](IT-UO-Topic-search-Part-2#uo-ignoreoff) · [Español](ES-UO-Topic-search-Part-2#uo-ignoreoff) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-ignoreoff) · [日本語](JA-UO-Topic-search-Part-2#uo-ignoreoff) · [한국어](KO-UO-Topic-search-Part-2#uo-ignoreoff)
+
+<a name="uo-ignoreoff-c-сигнатури"></a>
+### C#-сигнатури
+
+```csharp
+void UO.IgnoreOff(object? arg0);
+```
+
+Забирає один serial зі звичайного списку ігнорування.
+
+<a name="uo-ignoreoff-параметри"></a>
+### Параметри
+
+- `id` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
+- `ObjID` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
+- `serialOrName` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
+
+<a name="uo-ignoreoff-повернене-значення"></a>
+### Повернене значення
+
+void - значення немає. Викликайте окремим рядком; завершення не підтверджує дію сервера.
+
+<a name="uo-ignoreoff-поведінка"></a>
+### Поведінка
+
+- Bridge.Unignore видаляє ID з State.IgnoredSerials. Інші serial та іменовані фільтри AddIgnoreList не очищаються; предмети не видаляються зі світу.
+- локальна зміна фільтра пошуку; пакети не надсилаються.
+- У звичайному клієнтському host ці дані стану беруться з GetPersistentState менеджера та загальні для скриптів/чату/макросів одного світу/профілю, а не належать одному скрипту. Інший процес або явно окремий InjectionRuntimeState має інший стан. Завантаження/очищення профілю може його замінити; збережені serial все одно перевіряються по завантаженому світу.
+
+<a name="uo-ignoreoff-самостійні-c-скрипти"></a>
+### Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-ignoreoff-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
+
+```csharp
+UO.Print("Calling UO.IgnoreOff");
+UO.IgnoreOff(UO.GetSerial("lasttarget"));
+```
+
+<a name="uo-ignoreoff-1-прямий-виклик--прямий-скрипт"></a>
+#### 1. Прямий виклик – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Забирає один serial зі звичайного списку ігнорування.
+
+```csharp
+var id = UO.GetSerial("lasttarget");
+if (Truth(UO.Exists(id)))
+{
+    UO.IgnoreOff(id);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-ignoreoff-2-явний-варіант--функція-сценарію"></a>
+#### 2. Явний варіант – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Bridge.Unignore видаляє ID з State.IgnoredSerials. Інші serial та іменовані фільтри AddIgnoreList не очищаються; предмети не видаляються зі світу.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("self");
+    if (Truth(UO.Exists(id)))
+    {
+        UO.IgnoreOff(id);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-ignoreoff-3-повна-допоміжна-функція--клас-сценарію"></a>
+#### 3. Повна допоміжна функція – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- локальна зміна фільтра пошуку; пакети не надсилаються.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyToLoaded(UO.GetSerial("lasttarget"));
+        return null;
+    }
+
+    void ApplyToLoaded(dynamic id)
+    {
+        if (Truth(UO.Exists(id)))
+        {
+            UO.IgnoreOff(id);
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
 <a name="uo-ignorereset"></a>
 ## UO.IgnoreReset
 
@@ -47,6 +304,18 @@ void - значення немає. Викликайте окремим рядк
 ### Самостійні C#-скрипти
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-ignorereset-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
+
+```csharp
+UO.Print("Calling UO.IgnoreReset");
+UO.IgnoreReset();
+```
 
 <a name="uo-ignorereset-1-прямий-виклик--прямий-скрипт"></a>
 #### 1. Прямий виклик – прямий скрипт
@@ -153,6 +422,18 @@ void: значення, що повертається, немає. Не прив
 ### Самостійні C#-скрипти
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-infofindlist-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
+
+```csharp
+UO.Print("Calling UO.InfoFindList");
+UO.InfoFindList();
+```
 
 <a name="uo-infofindlist-1-перевірити-створені-правила---прямий-скрипт"></a>
 #### 1. Перевірити створені правила - прямий скрипт
@@ -281,6 +562,18 @@ void - значення немає. Викликайте окремим рядк
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
 
+<a name="uo-mfgi-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
+
+```csharp
+UO.Print("Calling UO.MFGI");
+UO.MFGI();
+```
+
 <a name="uo-mfgi-1-прямий-виклик--прямий-скрипт"></a>
 #### 1. Прямий виклик – прямий скрипт
 
@@ -385,6 +678,18 @@ void - значення немає. Використовуйте окремий 
 ### Самостійні C#-скрипти
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-selectignorelist-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
+
+```csharp
+UO.Print("Calling UO.SelectIgnoreList");
+UO.SelectIgnoreList("SORT");
+```
 
 <a name="uo-selectignorelist-1-переключити-режим-сортування--прямий-скрипт"></a>
 #### 1. Переключити режим сортування – прямий скрипт
@@ -511,6 +816,18 @@ void - значення, що повертається немає. Виклик�
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
 
+<a name="uo-setbadlocation-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
+
+```csharp
+UO.Print("Calling UO.SetBadLocation");
+UO.SetBadLocation(UO.GetX() + 1, UO.GetY());
+```
+
 <a name="uo-setbadlocation-1-виключити-сусідню-клітинку-з-розрахунку--прямий-скрипт"></a>
 #### 1. Виключити сусідню клітинку з розрахунку – прямий скрипт
 
@@ -623,6 +940,18 @@ void - значення, що повертається немає. Виклик�
 ### Самостійні C#-скрипти
 
 Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-setbadobject-простий-приклад"></a>
+#### Простий приклад
+
+Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+
+Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
+
+```csharp
+UO.Print("Calling UO.SetBadObject");
+UO.SetBadObject(0x398C, 0xFFFF, 1);
+```
 
 <a name="uo-setbadobject-1-обійти-предмети-певного-типу--прямий-скрипт"></a>
 #### 1. Обійти предмети певного типу – прямий скрипт

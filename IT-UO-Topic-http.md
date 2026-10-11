@@ -105,6 +105,19 @@ string: testo salvato. Prima della prima richiesta in questo runtime, dopo GET n
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-http_body-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+UO.HTTP_Get("https://example.com/");
+object? result = UO.HTTP_Body();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-http_body-1-consenti-azione-solo-con-il-testo-previsto-script-diretto"></a>
 #### 1. Consenti azione solo con il testo previsto: script diretto
 
@@ -223,6 +236,18 @@ void - nessun valore restituito. Chiama su una linea separata; il risultato non 
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-http_get-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.HTTP_Get");
+UO.HTTP_Get("https://example.com/");
+```
 
 <a name="uo-http_get-1-leggi-la-configurazione-json-con-controllo-dellintervallo---script-diretto"></a>
 #### 1. Leggi la configurazione JSON con controllo dell'intervallo - script diretto
@@ -355,6 +380,19 @@ string — stringhe nella forma Nome: valore, separate da CRLF. Prima della prim
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-http_header-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+UO.HTTP_Get("https://example.com/");
+object? result = UO.HTTP_Header();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-http_header-1-leggi-lintestazione-della-risposta-senza-distinzione-tra-maiuscole-e-minuscole-script-diretto"></a>
 #### 1. Leggi l'intestazione della risposta senza distinzione tra maiuscole e minuscole: script diretto
 
@@ -476,6 +514,18 @@ string — testo della risposta; è accessibile anche tramite HTTP_Body(). Quest
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-http_post-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.HTTP_Post("https://example.com/", "Hello from C#");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-http_post-1-controlla-la-risposta-concordata-del-servizio---script-diretto"></a>
 #### 1. Controlla la risposta concordata del servizio - script diretto
@@ -614,6 +664,17 @@ Oggetto Messenger. Questo non è bool e non ID. ID messaggi, mittenti e chat in 
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-messenger-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+```csharp
+dynamic messenger = UO.Messenger("telegram");
+UO.Print(messenger.Provider());
+messenger.Dispose();
+```
 
 <a name="uo-messenger-1-telegram-notifica-al-termine-dei-lavori---script-diretto"></a>
 #### 1. Telegram: notifica al termine dei lavori - script diretto

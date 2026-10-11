@@ -6,6 +6,33 @@
 
 L'expression de collection nécessite un type de cible ; spread ajoute des éléments d’une autre séquence. Ne confondez pas propagation et portée.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] first = [1, 2];
+int[] all = [.. first, 3];
+System.Console.WriteLine(string.Join(",", all));
+```
+
+Résultat:
+
+```text
+1,2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

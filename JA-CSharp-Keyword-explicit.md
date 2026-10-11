@@ -6,6 +6,36 @@
 
 明示的なキャストを必要とするカスタム変換を宣言します。データが失われたり、ログインを確認したりする可能性があります。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Count count = (Count)7;
+System.Console.WriteLine(count.Value);
+readonly record struct Count(int Value)
+{
+    public static explicit operator Count(int value) => new(value);
+}
+```
+
+結果:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

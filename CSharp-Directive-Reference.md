@@ -6,6 +6,48 @@
 
 Скриптова директива додає готову managed-збірку для компіляції сценарію. Бібліотека має існувати за вказаним шляхом.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.csx)
+
+Збережіть цей приклад окремо як `Example.csx`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.csx`:
+
+```csharp
+#r "Library.dll"
+UO.Print(Demo.Number.Value.ToString());
+```
+
+`Library.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+namespace Demo; public static class Number { public static int Value => 7; }
+```
+
+`Library.csproj`:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>net10.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup><ItemGroup><Compile Include="Library.cs" /></ItemGroup></Project>
+```
+
+```powershell
+dotnet build Library.csproj -o .
+```
+
+Результат:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

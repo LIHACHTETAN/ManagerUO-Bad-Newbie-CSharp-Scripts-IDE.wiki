@@ -105,6 +105,19 @@ string — texto guardado. Antes de la primera solicitud en este tiempo de ejecu
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-http_body-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+UO.HTTP_Get("https://example.com/");
+object? result = UO.HTTP_Body();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-http_body-1-permitir-acción-solo-con-el-texto-esperado-guión-directo"></a>
 #### 1. Permitir acción solo con el texto esperado: guión directo
 
@@ -223,6 +236,18 @@ void: sin valor de retorno. Llame en una línea separada; el resultado no se pue
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-http_get-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.HTTP_Get");
+UO.HTTP_Get("https://example.com/");
+```
 
 <a name="uo-http_get-1-leer-json-configuración-con-verificación-de-rango---script-directo"></a>
 #### 1. Leer JSON-configuración con verificación de rango - script directo
@@ -355,6 +380,19 @@ string — líneas del formulario Nombre: valor, separadas por CRLF. Antes de la
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-http_header-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+UO.HTTP_Get("https://example.com/");
+object? result = UO.HTTP_Header();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-http_header-1-leer-el-encabezado-de-respuesta-sin-distinguir-entre-mayúsculas-y-minúsculas-script-directo"></a>
 #### 1. Leer el encabezado de respuesta sin distinguir entre mayúsculas y minúsculas: script directo
 
@@ -476,6 +514,18 @@ string — texto de respuesta; también es accesible a través de HTTP_Body(). E
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-http_post-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.HTTP_Post("https://example.com/", "Hello from C#");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-http_post-1-consulta-la-respuesta-acordada-del-servicio---guión-directo"></a>
 #### 1. Consulta la respuesta acordada del servicio - guión directo
@@ -614,6 +664,17 @@ Objeto Messenger. Esto no es bool ni ID. ID los mensajes, remitentes y chats en 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-messenger-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+```csharp
+dynamic messenger = UO.Messenger("telegram");
+UO.Print(messenger.Provider());
+messenger.Dispose();
+```
 
 <a name="uo-messenger-1-telegram-notificación-después-de-completar-el-trabajo---guión-directo"></a>
 #### 1. Telegram: notificación después de completar el trabajo - guión directo

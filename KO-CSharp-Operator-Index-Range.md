@@ -6,6 +6,34 @@
 
 ^1는 마지막 요소를 나타냅니다. 범위에는 오른쪽 테두리가 제외됩니다. .. unbounded는 지원되는 전체 객체를 의미합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] values = [10, 20, 30];
+System.Console.WriteLine(values[^1]);
+System.Console.WriteLine(string.Join(",", values[..2]));
+```
+
+결과:
+
+```text
+30
+10,20
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

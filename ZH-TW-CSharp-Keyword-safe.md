@@ -6,6 +6,27 @@
 
 更新的記憶體安全模型的預覽修飾符：作者明確地將聲明標記為不需要呼叫者的不安全上下文。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+class ManagedValue { public int Count { get; set; } }
+```
+
+此簡短範例使用 C# 14，並未實作此處不支援的預覽語法 `safe`。
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

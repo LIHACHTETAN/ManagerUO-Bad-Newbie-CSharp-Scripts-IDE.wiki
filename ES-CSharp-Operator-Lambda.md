@@ -6,6 +6,32 @@
 
 Declara una función anónima o un miembro con cuerpo de expresión concisa. Los parámetros y el tipo de resultado se infieren del contexto cuando es posible.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Func<int, int> twice = value => value * 2;
+System.Console.WriteLine(twice(4));
+```
+
+Resultado:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

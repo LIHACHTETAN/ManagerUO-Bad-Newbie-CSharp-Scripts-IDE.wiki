@@ -6,6 +6,32 @@
 
 `public`, `private`, `protected`, `internal`, `protected internal` und `private protected` geben die Verfügbarkeit an. `static` bezieht sich auf einen Typ, `readonly` begrenzt den Feldeintrag, `const` spezifiziert eine Konstante. Die Eigenschaft verwendet `get`, `set` oder `init`; Der Indexer ermöglicht den Zugriff über `[]`.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item();
+item.Count = 7;
+System.Console.WriteLine(item.Count);
+class Item { public int Count { get; set; } }
+```
+
+Ergebnis:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 sealed class Config
 {
@@ -42,3 +68,4 @@ UO.Print(counters["items"].ToString());
 `required` erfordert, dass ein Mitglied ausgefüllt wird, wenn ein Objekt erstellt wird. Objekt- und Sammlungsinitialisierer ersetzen nicht die Überprüfung auf gültige Spielwerte. Teiltypen `partial` kombinieren mehrere Deklarationen beim Kompilieren eines einzelnen Projekts.
 
 Offizielle Dokumentation: [Felder, Eigenschaften, Indexer und Modifikatoren – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties).
+

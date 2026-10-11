@@ -124,6 +124,18 @@ ClassicUO 게임 로그 항목에 대한 로컬 텍스트 필터를 추가합니
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-addjournalignore-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.AddJournalIgnore");
+UO.AddJournalIgnore("You see");
+```
+
 <a name="uo-addjournalignore-1-이-문구가-포함된-새-게시물을-숨깁니다---직접-스크립트"></a>
 #### 1. 이 문구가 포함된 새 게시물을 숨깁니다. - 직접 스크립트
 
@@ -222,6 +234,18 @@ void UO.AddToJournal(object? arg0);
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-addtojournal-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.AddToJournal");
+UO.AddToJournal("Script started");
+```
 
 <a name="uo-addtojournal-1-간략한-보고서---직접-스크립트"></a>
 #### 1. 간략한 보고서 - 직접 스크립트
@@ -343,6 +367,18 @@ void UO.AddToSystemJournal(object? arg0);
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-addtosystemjournal-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.AddToSystemJournal");
+UO.AddToSystemJournal("Script started");
+```
 
 <a name="uo-addtosystemjournal-1-간략한-보고서---직접-스크립트"></a>
 #### 1. 간략한 보고서 - 직접 스크립트
@@ -469,6 +505,18 @@ void UO.AddToSystemJournalEx(object? arg0, object? arg1, object? arg2, object? a
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-addtosystemjournalex-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.AddToSystemJournalEx");
+UO.AddToSystemJournalEx("Route started", 0xFF8800, -1, 12, "Consolas");
+```
+
 <a name="uo-addtosystemjournalex-1-uoaddtosystemjournalex---1---직접-스크립트"></a>
 #### 1. UO.AddToSystemJournalEx - 1 - 직접 스크립트
 
@@ -584,6 +632,18 @@ void - 반환 값이 없습니다.
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-changejournallength-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.ChangeJournalLength");
+UO.ChangeJournalLength(100);
+```
+
 <a name="uo-changejournallength-1-100-레코드-기록---직접-스크립트"></a>
 #### 1. 100 레코드 기록 - 직접 스크립트
 
@@ -680,6 +740,18 @@ void - 반환 값이 없습니다. 삭제된 행 수를 반환하지 않습니�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-clearjournal-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.ClearJournal");
+UO.ClearJournal();
+```
 
 <a name="uo-clearjournal-1-선택한-로그-영역-지우기---직접-스크립트"></a>
 #### 1. 선택한 로그 영역 지우기 - 직접 스크립트
@@ -788,6 +860,18 @@ void - 반환 값이 없습니다.
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-clearjournalignore-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.ClearJournalIgnore");
+UO.ClearJournalIgnore();
+```
+
 <a name="uo-clearjournalignore-1-상태-지우기---직접-스크립트"></a>
 #### 1. 상태 지우기 - 직접 스크립트
 
@@ -886,6 +970,18 @@ void - 반환 값이 없습니다. 삭제된 행 수를 반환하지 않습니�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-clearsystemjournal-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.ClearSystemJournal");
+UO.ClearSystemJournal();
+```
 
 <a name="uo-clearsystemjournal-1-선택한-로그-영역-지우기---직접-스크립트"></a>
 #### 1. 선택한 로그 영역 지우기 - 직접 스크립트
@@ -995,6 +1091,18 @@ void - 반환 값이 없습니다. 삭제된 행 수를 반환하지 않습니�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-deletejournal-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.DeleteJournal");
+UO.DeleteJournal();
+```
 
 <a name="uo-deletejournal-1-선택한-로그-영역-지우기---직접-스크립트"></a>
 #### 1. 선택한 로그 영역 지우기 - 직접 스크립트
@@ -1118,6 +1226,18 @@ int는 |를 통해 비어 있지 않은 대안 목록에 있는 0의 인덱스�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-foundedparamid-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.FoundedParamId();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-foundedparamid-1-두-가지-결과---직접-스크립트"></a>
 #### 1. 두 가지 결과 - 직접 스크립트
@@ -1248,6 +1368,18 @@ string - 선택한 항목의 텍스트입니다. 선택 항목이 없는 빈 줄
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getfoundedtext-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetFoundedText();
+UO.Print("GetFoundedText: " + Convert.ToString(result));
+```
+
 <a name="uo-getfoundedtext-1-검색-후-필드-읽기---직접-스크립트"></a>
 #### 1. 검색 후 필드 읽기 - 직접 스크립트
 
@@ -1372,6 +1504,18 @@ string - UO hue 0x0044 형식(4 16진수). 선택의 여지가 없습니다 - 0x
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getfoundedtextcolor-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetFoundedTextColor();
+UO.Print("GetFoundedTextColor: " + Convert.ToString(result));
+```
+
 <a name="uo-getfoundedtextcolor-1-검색-후-필드-읽기---직접-스크립트"></a>
 #### 1. 검색 후 필드 읽기 - 직접 스크립트
 
@@ -1495,6 +1639,18 @@ int는 |를 통해 비어 있지 않은 대안 목록에 있는 0의 인덱스�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getfoundedtextid-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetFoundedTextID();
+UO.Print("GetFoundedTextID: " + Convert.ToString(result));
+```
 
 <a name="uo-getfoundedtextid-1-두-가지-결과---직접-스크립트"></a>
 #### 1. 두 가지 결과 - 직접 스크립트
@@ -1624,6 +1780,18 @@ int은 0(최신 행)의 현재 인덱스입니다. -1는 선택의 여지가 없
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getfoundedtextindex-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetFoundedTextIndex();
+UO.Print("GetFoundedTextIndex: " + Convert.ToString(result));
+```
+
 <a name="uo-getfoundedtextindex-1-발견된-기록의-색인---직접-스크립트"></a>
 #### 1. 발견된 기록의 색인 - 직접 스크립트
 
@@ -1748,6 +1916,18 @@ string - serial 저자의 0x00001234 형식(8 16진수). 선택의 여지가 없
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getfoundedtextserial-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetFoundedTextSerial();
+UO.Print("GetFoundedTextSerial: " + Convert.ToString(result));
+```
+
 <a name="uo-getfoundedtextserial-1-검색-후-필드-읽기---직접-스크립트"></a>
 #### 1. 검색 후 필드 읽기 - 직접 스크립트
 
@@ -1871,6 +2051,18 @@ int — 런타임 시작부터 순간을 밀리초 단위로 기록하며 Now()�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getfoundedtexttimer-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetFoundedTextTimer();
+UO.Print("GetFoundedTextTimer: " + Convert.ToString(result));
+```
 
 <a name="uo-getfoundedtexttimer-1-검색-후-필드-읽기---직접-스크립트"></a>
 #### 1. 검색 후 필드 읽기 - 직접 스크립트
@@ -1997,6 +2189,18 @@ string — 문자열의 텍스트이거나 색인이 올바르지 않거나 저�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getjournal-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetJournal(0);
+UO.Print("GetJournal: " + Convert.ToString(result));
+```
+
 <a name="uo-getjournal-1-마지막-줄과-그-작성자는-직접-스크립트입니다"></a>
 #### 1. 마지막 줄과 그 작성자는 직접 스크립트입니다.
 
@@ -2118,6 +2322,18 @@ string - UO hue 0x0044; 색인 0x0000가 잘못된 경우. 이것은 RGB이 아�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getjournalcolor-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetJournalColor(0);
+UO.Print("GetJournalColor: " + Convert.ToString(result));
+```
+
 <a name="uo-getjournalcolor-1-새-레코드-필드---직접-스크립트"></a>
 #### 1. 새 레코드 필드 - 직접 스크립트
 
@@ -2232,6 +2448,18 @@ string - serial 저자의 0x00001234; 색인 0x00000000이 잘못된 경우.
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getjournalserial-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetJournalSerial(0);
+UO.Print("GetJournalSerial: " + Convert.ToString(result));
+```
+
 <a name="uo-getjournalserial-1-새-레코드-필드---직접-스크립트"></a>
 #### 1. 새 레코드 필드 - 직접 스크립트
 
@@ -2344,6 +2572,18 @@ int: -1 매거진이 비어 있을 때; 그렇지 않으면 저장된 레코드 
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-highjournal-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.HighJournal();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-highjournal-1-항목-확인---직접-스크립트"></a>
 #### 1. 항목 확인 - 직접 스크립트
@@ -2476,6 +2716,18 @@ Now()는 현재 실행의 호스트를 제공합니다. 이는 로그가 사용�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-injournal-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.InJournal("You see");
+UO.Print("InJournal: " + Convert.ToString(result));
+```
 
 <a name="uo-injournal-1-메시지-대소문자-구분-확인---직접-스크립트"></a>
 #### 1. 메시지 대소문자 구분 확인 - 직접 스크립트
@@ -2649,6 +2901,18 @@ Now()는 현재 실행의 호스트를 제공합니다. 이는 로그가 사용�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-injournalbetweentimes-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.InJournalBetweenTimes("You see", 0, Now());
+UO.Print("InJournalBetweenTimes: " + Convert.ToString(result));
+```
+
 <a name="uo-injournalbetweentimes-1-작업-후-메시지-확인---직접-스크립트"></a>
 #### 1. 작업 후 메시지 확인 - 직접 스크립트
 
@@ -2771,6 +3035,18 @@ string — 문자열의 텍스트이거나 색인이 올바르지 않거나 저�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-journal-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.Journal(0);
+UO.Print("Journal: " + Convert.ToString(result));
+```
+
 <a name="uo-journal-1-마지막-줄과-그-작성자는-직접-스크립트입니다"></a>
 #### 1. 마지막 줄과 그 작성자는 직접 스크립트입니다.
 
@@ -2892,6 +3168,18 @@ string - UO hue 0x0044; 색인 0x0000가 잘못된 경우. 이것은 RGB이 아�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-journalcolor-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.JournalColor(0);
+UO.Print("JournalColor: " + Convert.ToString(result));
+```
+
 <a name="uo-journalcolor-1-새-레코드-필드---직접-스크립트"></a>
 #### 1. 새 레코드 필드 - 직접 스크립트
 
@@ -3005,6 +3293,18 @@ string - serial 저자의 0x00001234; 색인 0x00000000이 잘못된 경우.
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-journalserial-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.JournalSerial(0);
+UO.Print("JournalSerial: " + Convert.ToString(result));
+```
 
 <a name="uo-journalserial-1-새-레코드-필드---직접-스크립트"></a>
 #### 1. 새 레코드 필드 - 직접 스크립트
@@ -3120,6 +3420,18 @@ int — 런타임 시작부터 밀리초 단위로 레이블을 기록하며 Now
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-journaltimer-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.JournalTimer(0);
+UO.Print("JournalTimer: " + Convert.ToString(result));
+```
+
 <a name="uo-journaltimer-1-새-레코드-필드---직접-스크립트"></a>
 #### 1. 새 레코드 필드 - 직접 스크립트
 
@@ -3234,6 +3546,18 @@ string — 새 항목의 텍스트입니다. 로그가 없거나 항목 자체�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-lastjournalmessage-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.LastJournalMessage();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-lastjournalmessage-1-텍스트-읽기-및-저장---직접-스크립트"></a>
 #### 1. 텍스트 읽기 및 저장 - 직접 스크립트
@@ -3353,6 +3677,18 @@ string — 새 항목의 텍스트입니다. 로그가 없거나 항목 자체�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-lastmessage-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.LastMessage();
+UO.Print("LastMessage: " + Convert.ToString(result));
+```
+
 <a name="uo-lastmessage-1-텍스트-읽기-및-저장---직접-스크립트"></a>
 #### 1. 텍스트 읽기 및 저장 - 직접 스크립트
 
@@ -3470,6 +3806,18 @@ int은 마지막으로 확인한 영역에서 일치하는 레코드 수입니�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-linecount-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.LineCount();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-linecount-1-모든-일치-항목은-직접-스크립트입니다"></a>
 #### 1. 모든 일치 항목은 직접 스크립트입니다.
 
@@ -3574,6 +3922,18 @@ int - 작성자의 32비트 serial. 선택의 여지가 없습니다 - 0. 최상
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-lineid-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.LineID();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-lineid-1-검색-후-필드-읽기---직접-스크립트"></a>
 #### 1. 검색 후 필드 읽기 - 직접 스크립트
@@ -3698,6 +4058,18 @@ int은 0(최신 행)의 현재 인덱스입니다. -1는 선택의 여지가 없
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-lineindex-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.LineIndex();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-lineindex-1-발견된-기록의-색인---직접-스크립트"></a>
 #### 1. 발견된 기록의 색인 - 직접 스크립트
 
@@ -3820,6 +4192,18 @@ int - 코드 MessageType: 0 일반, 1 시스템, 2 감정 표현, 3 Limit3Spell,
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-linemsgtype-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.LineMsgType();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-linemsgtype-1-검색-후-필드-읽기---직접-스크립트"></a>
 #### 1. 검색 후 필드 읽기 - 직접 스크립트
@@ -3944,6 +4328,18 @@ string — 선택한 항목의 작성자 이름(예: 시스템 이름 또는 캐
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-linename-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.LineName();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-linename-1-검색-후-필드-읽기---직접-스크립트"></a>
 #### 1. 검색 후 필드 읽기 - 직접 스크립트
 
@@ -4066,6 +4462,18 @@ int - 선택한 항목의 UO hue(0…65535); 선택의 여지가 없습니다 0.
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-linetextcolor-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.LineTextColor();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-linetextcolor-1-검색-후-필드-읽기---직접-스크립트"></a>
 #### 1. 검색 후 필드 읽기 - 직접 스크립트
@@ -4190,6 +4598,18 @@ int — 선택한 레코드의 UO 글꼴 ID(클라이언트에서는 0…255); �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-linetextfont-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.LineTextFont();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-linetextfont-1-검색-후-필드-읽기---직접-스크립트"></a>
 #### 1. 검색 후 필드 읽기 - 직접 스크립트
 
@@ -4312,6 +4732,18 @@ double — OLE 자동화 Date, 30.12.1899의 일수, 소수 부분은 시간을 
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-linetime-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.LineTime();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-linetime-1-검색-후-필드-읽기---직접-스크립트"></a>
 #### 1. 검색 후 필드 읽기 - 직접 스크립트
@@ -4436,6 +4868,18 @@ int - 클라이언트의 카테고리 TextType: 0 CLIENT, 1 SYSTEM, 2 OBJECT, 3 
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-linetype-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.LineType();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-linetype-1-검색-후-필드-읽기---직접-스크립트"></a>
 #### 1. 검색 후 필드 읽기 - 직접 스크립트
 
@@ -4556,6 +5000,18 @@ int: -1 매거진이 비어 있을 때; 그렇지 않으면 0는 사용 가능�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-lowjournal-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.LowJournal();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-lowjournal-1-항목-확인---직접-스크립트"></a>
 #### 1. 항목 확인 - 직접 스크립트
@@ -4679,6 +5135,18 @@ void - 반환 값이 없습니다. 인덱스가 유효하지 않은 경우 두 �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-setjournalline-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.SetJournalLine");
+UO.SetJournalLine(0);
+```
+
 <a name="uo-setjournalline-1-마지막-줄-표시---직접-스크립트"></a>
 #### 1. 마지막 줄 표시 - 직접 스크립트
 
@@ -4794,6 +5262,18 @@ bool - true 텍스트가 발견되면 false 일치하지 않고 긍정적인 시
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-waitjournalline-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.WaitJournalLine(Now(), "success|failed", 3000);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-waitjournalline-1-저장된-라벨-이후-대기---직접-스크립트"></a>
 #### 1. 저장된 라벨 이후 대기 - 직접 스크립트
@@ -4926,6 +5406,18 @@ bool - true 텍스트가 발견되면 false 일치하지 않고 긍정적인 시
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-waitjournallinesystem-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.WaitJournalLineSystem(Now(), "success|failed", 3000);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-waitjournallinesystem-1-저장된-라벨-이후-대기---직접-스크립트"></a>
 #### 1. 저장된 라벨 이후 대기 - 직접 스크립트
@@ -5061,6 +5553,18 @@ void - 반환 값이 없습니다. 호출을 변수에 할당하지 않습니다
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-waitingforjournaltext-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.WaitingForJournalText");
+UO.WaitingForJournalText(Now(), 2000, "notice");
+```
 
 <a name="uo-waitingforjournaltext-1-하나의-하위-문자열이-필요합니다---직접-스크립트"></a>
 #### 1. 하나의 하위 문자열이 필요합니다 - 직접 스크립트

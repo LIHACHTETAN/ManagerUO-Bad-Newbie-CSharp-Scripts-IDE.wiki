@@ -6,6 +6,33 @@
 
 要求在初始化期間呼叫該成員，除非建構函式被標記為SetsRequiredMembers。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item { Name = "Ore" };
+System.Console.WriteLine(item.Name);
+class Item { public required string Name { get; init; } }
+```
+
+結果:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

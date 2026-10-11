@@ -6,6 +6,33 @@
 
 null 허용 주석 및 null 허용 경고를 관리합니다. 런타임 시 자동 null 검사를 삽입하지 않습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#nullable enable
+string? name = null;
+System.Console.WriteLine(name ?? "Unknown");
+```
+
+결과:
+
+```text
+Unknown
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

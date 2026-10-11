@@ -94,6 +94,18 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-canceltrade-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.CancelTrade(1);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-canceltrade-1-direct-reading-or-action---direct-script"></a>
 #### 1. Direct reading or action - direct script
 
@@ -227,6 +239,18 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-confirmtrade-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.ConfirmTrade(1);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-confirmtrade-1-direct-reading-or-action---direct-script"></a>
 #### 1. Direct reading or action - direct script
 
@@ -359,6 +383,18 @@ int: 32 bit serial container; 0 if there is no window or incorrect Num. This is 
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-gettradecontainer-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetTradeContainer(1, 1);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-gettradecontainer-1-direct-reading-or-action---direct-script"></a>
 #### 1. Direct reading or action - direct script
 
@@ -478,6 +514,18 @@ int: serial character from LocalSerial window; 0 if there is no window. Not a co
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-gettradeopponent-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetTradeOpponent(1);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-gettradeopponent-1-direct-reading-or-action---direct-script"></a>
 #### 1. Direct reading or action - direct script
@@ -603,6 +651,18 @@ string: name from the exchange opening package; empty string if there is no wind
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-gettradeopponentname-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetTradeOpponentName(1);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-gettradeopponentname-1-direct-reading-or-action---direct-script"></a>
 #### 1. Direct reading or action - direct script
 
@@ -724,6 +784,18 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-istrade-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.IsTrade();
+UO.Print("IsTrade: " + Convert.ToString(result));
+```
+
 <a name="uo-istrade-1-direct-reading-or-action---direct-script"></a>
 #### 1. Direct reading or action - direct script
 
@@ -841,6 +913,18 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-tradecheck-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.TradeCheck(0);
+UO.Print("TradeCheck: " + Convert.ToString(result));
+```
 
 <a name="uo-tradecheck-1-direct-reading-or-action---direct-script"></a>
 #### 1. Direct reading or action - direct script
@@ -964,6 +1048,18 @@ string: hex of the form "0x40000011"; "0x00000000" if there is no window. This i
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-tradecontainer-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.TradeContainer(0);
+UO.Print("TradeContainer: " + Convert.ToString(result));
+```
+
 <a name="uo-tradecontainer-1-direct-reading-or-action---direct-script"></a>
 #### 1. Direct reading or action - direct script
 
@@ -1083,6 +1179,18 @@ int: number of windows from 0. This is a quantity, not a bool; to check availabi
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-tradecount-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.TradeCount();
+UO.Print("TradeCount: " + Convert.ToString(result));
+```
+
 <a name="uo-tradecount-1-direct-reading-or-action---direct-script"></a>
 #### 1. Direct reading or action - direct script
 
@@ -1192,6 +1300,18 @@ string: saved partner name; empty string if there is no window/name. The contain
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-tradename-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.TradeName(0);
+UO.Print("TradeName: " + Convert.ToString(result));
+```
 
 <a name="uo-tradename-1-direct-reading-or-action---direct-script"></a>
 #### 1. Direct reading or action - direct script
@@ -1311,6 +1431,18 @@ string: hex serial of someone else's container ID2; "0x00000000" if there is no 
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-tradeopponent-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.TradeOpponent(0);
+UO.Print("TradeOpponent: " + Convert.ToString(result));
+```
 
 <a name="uo-tradeopponent-1-direct-reading-or-action---direct-script"></a>
 #### 1. Direct reading or action - direct script

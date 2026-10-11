@@ -6,6 +6,31 @@
 
 A class describes the state and behavior of an object. `new` creates an instance, the constructor sets the initial state, fields store data, properties control access, methods perform actions. `this` denotes the current instance.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var player = new Player();
+System.Console.WriteLine(player.Name);
+class Player { public string Name = "Archer"; }
+```
+
+Result:
+
+```text
+Archer
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 sealed class Report
 {
@@ -37,3 +62,4 @@ writer.Send("A class uses the current session API");
 ```
 
 Official documentation: [Classes, Objects, and Constructors - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/classes).
+

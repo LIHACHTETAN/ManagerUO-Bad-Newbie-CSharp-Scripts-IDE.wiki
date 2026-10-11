@@ -6,6 +6,31 @@
 
 頂層程式的隱式string[]參數。在常規 Main 中，這樣的參數名稱是一種約定，而不是必需的單字。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(args.Length == 0 ? "No arguments" : args[0]);
+```
+
+結果:
+
+```text
+No arguments
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

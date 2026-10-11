@@ -13,7 +13,7 @@
 | X / Y / Z | [UO.GetX](JA-UO-Topic-world-geometry#uo-getx) · [UO.GetY](JA-UO-Topic-world-geometry#uo-gety) · [UO.GetZ](JA-UO-Topic-world-geometry#uo-getz) |
 | Distance | [UO.GetDistance](JA-UO-Topic-world-geometry#uo-getdistance) · [UO.Dist](JA-UO-Topic-world-geometry#uo-dist) |
 | LOS | [UO.CheckLOS](JA-UO-Topic-world-geometry#uo-checklos) · [UO.LOSOptions](JA-UO-Topic-world-geometry#uo-losoptions) |
-| World Number | [UO.WorldNum](JA-UO-Topic-world-geometry#uo-worldnum) |
+| World Number | [UO.WorldNum](JA-UO-Topic-world-geometry-Part-2#uo-worldnum) |
 | World Cells | [UO.GetWorldCell](JA-UO-Topic-world-geometry#uo-getworldcell) · [UO.GetWorldTilesArray](JA-UO-Topic-world-geometry#uo-getworldtilesarray) |
 | Passability | [UO.IsWorldCellPassable](JA-UO-Topic-world-geometry#uo-isworldcellpassable) · [UO.GetNextStepZ](JA-UO-Topic-world-geometry#uo-getnextstepz) |
 | Surface Z | [UO.GetSurfaceZ](JA-UO-Topic-world-geometry#uo-getsurfacez) |
@@ -45,7 +45,7 @@
 
 ### 世界番号
 
-[UO.WorldNum](JA-UO-Topic-world-geometry#uo-worldnum) · [UO.GetWorldNum](JA-UO-Topic-world-geometry#uo-getworldnum)
+[UO.WorldNum](JA-UO-Topic-world-geometry-Part-2#uo-worldnum) · [UO.GetWorldNum](JA-UO-Topic-world-geometry#uo-getworldnum)
 
 ### ワールドセル / 通行可能性
 
@@ -65,7 +65,7 @@
 
 ### クライアントの統計
 
-[UO.AddUserStatic](JA-UO-Topic-world-geometry#uo-adduserstatic) · [UO.ClearUserStatics](JA-UO-Topic-world-geometry#uo-clearuserstatics) · [UO.GetUserStatic](JA-UO-Topic-world-geometry#uo-getuserstatic) · [UO.GetUserStatics](JA-UO-Topic-world-geometry#uo-getuserstatics) · [UO.RemoveUserStatic](JA-UO-Topic-world-geometry#uo-removeuserstatic) · [UO.UserStaticExists](JA-UO-Topic-world-geometry#uo-userstaticexists)
+[UO.AddUserStatic](JA-UO-Topic-world-geometry#uo-adduserstatic) · [UO.ClearUserStatics](JA-UO-Topic-world-geometry#uo-clearuserstatics) · [UO.GetUserStatic](JA-UO-Topic-world-geometry#uo-getuserstatic) · [UO.GetUserStatics](JA-UO-Topic-world-geometry#uo-getuserstatics) · [UO.RemoveUserStatic](JA-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [UO.UserStaticExists](JA-UO-Topic-world-geometry-Part-2#uo-userstaticexists)
 
 ## このトピックに関する例
 
@@ -163,6 +163,18 @@ int UO.AddUserStatic(object? arg0, object? arg1, object? arg2, object? arg3, obj
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-adduserstatic-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.AddUserStatic(0x0CCA, UO.GetWorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-adduserstatic-1ペアをレガシー-データとして保存しますテキスト-staticitem-はパスファインダーの障害物にはなりません---直接スクリプト"></a>
 #### 1。ペアをレガシー データとして保存します。テキスト StaticItem はパスファインダーの障害物にはなりません。 - 直接スクリプト
@@ -273,6 +285,18 @@ int 1 — ローカル光線は X/Y に到達し、最終的な高さは Zto と
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-checklos-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.CheckLOS(UO.X(), UO.Y(), UO.Z(), UO.X() + 1, UO.Y(), UO.Z(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-checklos-1現在のセルの行---直接スクリプト"></a>
 #### 1。現在のセルの行 - 直接スクリプト
 
@@ -378,6 +402,18 @@ void - 戻り値はありません。
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-clearuserstatics-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.ClearUserStatics");
+UO.ClearUserStatics();
+```
+
 <a name="uo-clearuserstatics-1状態のクリア---直接スクリプト"></a>
 #### 1。状態のクリア - 直接スクリプト
 
@@ -477,6 +513,18 @@ dynamic UO.ConvertIntegerToFlags(object? arg0, object? arg1);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-convertintegertoflags-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.ConvertIntegerToFlags(1, 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-convertintegertoflags-1-null-マスク---直接スクリプト"></a>
 #### 1。 Null マスク - 直接スクリプト
@@ -591,6 +639,18 @@ int — セル内の距離。有効な座標では負ではありません。 0 
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-dist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.Dist(100, 100, 103, 104);
+UO.Print("Dist: " + Convert.ToString(result));
+```
 
 <a name="uo-dist-1直接計算---直接スクリプト"></a>
 #### 1。直接計算 - 直接スクリプト
@@ -725,6 +785,18 @@ int - max(abs(x2-x1), abs(y2-y1)): 隣接するセルまでの水平、垂直、
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getdistance-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetDistance("lasttarget");
+UO.Print("GetDistance: " + Convert.ToString(result));
+```
+
 <a name="uo-getdistance-1-check-range-to-target---direct-script"></a>
 #### 1。 Check range to target - direct script
 
@@ -855,6 +927,18 @@ dynamic UO.GetLandTileAt(object? arg0, object? arg1, object? arg2);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getlandtileat-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetLandTileAt(UO.GetX(), UO.GetY());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getlandtileat-1-typez-とレイヤーを個別に読み取る---直接スクリプト"></a>
 #### 1。 type、Z とレイヤーを個別に読み取る - 直接スクリプト
@@ -994,6 +1078,18 @@ dynamic UO.GetLandTileData(object? arg0);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getlandtiledata-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetLandTileData(0x0003);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getlandtiledata-1エントリ名の読み取り---直接スクリプト"></a>
 #### 1。エントリ名の読み取り - 直接スクリプト
@@ -1135,6 +1231,18 @@ Array of entries [graphic, X, Y, Z];すべてのフィールドは int です。
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getlandtilesarray-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetLandTilesArray(UO.GetX(), UO.GetY(), UO.GetX() + 2, UO.GetY() + 2, UO.WorldNum(), 0x0003);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getlandtilesarray-1文字の近くを検索---直接スクリプト"></a>
 #### 1。文字の近くを検索 - 直接スクリプト
@@ -1279,6 +1387,18 @@ Array of entries [graphic, X, Y, Z];すべてのフィールドは int です。
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getlandtilesarrayex-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetLandTilesArrayEx(UO.X(), UO.Y(), UO.X() + 1, UO.Y() + 1, UO.WorldNum(), new[] { 0x0003 });
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getlandtilesarrayex-1文字の近くを検索---直接スクリプト"></a>
 #### 1。文字の近くを検索 - 直接スクリプト
@@ -1429,6 +1549,18 @@ dynamic UO.GetLandscapeTile(object? arg0, object? arg1, object? arg2);
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getlandscapetile-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getlandscapetile-1キャラクターの下の地面を表示---直接スクリプト"></a>
 #### 1。キャラクターの下の地面を表示 - 直接スクリプト
 
@@ -1562,6 +1694,18 @@ int — GetStaticTiles が受信したトリプル graphic/Z/hue の数。現在
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getlayercount-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetLayerCount(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getlayercount-1文字の下のレコードを数える---直接スクリプト"></a>
 #### 1。文字の下のレコードを数える - 直接スクリプト
 
@@ -1679,6 +1823,18 @@ dynamic UO.GetMapCell(object? arg0, object? arg1, object? arg2);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getmapcell-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetMapCell(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getmapcell-1キャラクターの下の地面を読む---直接スクリプト"></a>
 #### 1。キャラクターの下の地面を読む - 直接スクリプト
@@ -1823,6 +1979,18 @@ int — 次のステップの計算された Z。 0 と負の数値は有効な�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getnextstepz-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetNextStepZ(UO.GetX(), UO.GetY(), UO.GetX() + 1, UO.GetY(), UO.WorldNum(), UO.GetZ());
+UO.Print("GetNextStepZ: " + Convert.ToString(result));
+```
+
 <a name="uo-getnextstepz-1東側の階段の推定高さを調べる---直接スクリプト"></a>
 #### 1。東側の階段の推定高さを調べる - 直接スクリプト
 
@@ -1945,6 +2113,18 @@ dynamic UO.GetStaticArt(object? arg0, object? arg1);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getstaticart-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetStaticArt(0x0EED, 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getstaticart-1自分で処理する前にアイコンのサイズを確認する---直接スクリプト"></a>
 #### 1。自分で処理する前にアイコンのサイズを確認する - 直接スクリプト
@@ -2152,6 +2332,18 @@ dynamic UO.GetStaticTileAt(object? arg0, object? arg1, object? arg2, object? arg
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getstatictileat-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetStaticTileAt(UO.GetX(), UO.GetY(), 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getstatictileat-1-typez-とレイヤーを個別に読み取る---直接スクリプト"></a>
 #### 1。 type、Z とレイヤーを個別に読み取る - 直接スクリプト
 
@@ -2301,6 +2493,18 @@ dynamic UO.GetStaticTileData(object? arg0);
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getstatictiledata-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetStaticTileData(0x0CCA);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getstatictiledata-1エントリ名の読み取り---直接スクリプト"></a>
 #### 1。エントリ名の読み取り - 直接スクリプト
 
@@ -2439,6 +2643,18 @@ dynamic UO.GetStaticTiles(object? arg0, object? arg1, object? arg2);
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getstatictiles-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetStaticTiles(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getstatictiles-1セルレコードのカウント---直接スクリプト"></a>
 #### 1。セルレコードのカウント - 直接スクリプト
 
@@ -2572,6 +2788,18 @@ dynamic UO.GetStaticTilesArray(object? arg0, object? arg1, object? arg2, object?
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getstatictilesarray-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetStaticTilesArray(UO.GetX(), UO.GetY(), UO.GetX() + 2, UO.GetY() + 2, UO.WorldNum(), 0x0CCA);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getstatictilesarray-1文字の近くを検索---直接スクリプト"></a>
 #### 1。文字の近くを検索 - 直接スクリプト
@@ -2717,6 +2945,18 @@ dynamic UO.GetStaticTilesArrayEx(object? arg0, object? arg1, object? arg2, objec
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getstatictilesarrayex-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetStaticTilesArrayEx(UO.X(), UO.Y(), UO.X() + 1, UO.Y() + 1, UO.WorldNum(), new[] { 0x0CCA });
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getstatictilesarrayex-1文字の近くを検索---直接スクリプト"></a>
 #### 1。文字の近くを検索 - 直接スクリプト
@@ -2867,6 +3107,18 @@ int - Land.AverageZ、負の高さと 0 を含みます。地図/地面がない
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getsurfacez-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetSurfaceZ(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getsurfacez-1キャラクターの下の平均高さ---直接スクリプト"></a>
 #### 1。キャラクターの下の平均高さ - 直接スクリプト
 
@@ -2997,6 +3249,18 @@ int — タイルデータ フラグの下位 32 ビット。最上位ビット�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-gettileflags-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetTileFlags(1, 0x0CCA);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-gettileflags-1既知の静的-graphic-のプロパティの読み取り---直接スクリプト"></a>
 #### 1。既知の静的 graphic のプロパティの読み取り - 直接スクリプト
 
@@ -3123,6 +3387,18 @@ int は、tiledata からの Z 単位でのグラフィックの高さです。�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-gettileheight-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetTileHeight(1, 0x0CCA);
+UO.Print("GetTileHeight: " + Convert.ToString(result));
+```
+
 <a name="uo-gettileheight-1既知の静的-graphic-のプロパティの読み取り---直接スクリプト"></a>
 #### 1。既知の静的 graphic のプロパティの読み取り - 直接スクリプト
 
@@ -3243,6 +3519,18 @@ int — 機器層 graphic の番号: 例: 1=Rhand、2=Lhand、21=Backpack。グ�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-gettilelayer-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetTileLayer(1, 0x0CCA);
+UO.Print("GetTileLayer: " + Convert.ToString(result));
+```
 
 <a name="uo-gettilelayer-1既知の静的-graphic-のプロパティの読み取り---直接スクリプト"></a>
 #### 1。既知の静的 graphic のプロパティの読み取り - 直接スクリプト
@@ -3369,6 +3657,18 @@ string - ゲームのタイルデータ ファイルからの名前。空の文�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-gettilename-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetTileName(1, 0x0CCA);
+UO.Print("GetTileName: " + Convert.ToString(result));
+```
 
 <a name="uo-gettilename-1既知の静的-graphic-のプロパティの読み取り---直接スクリプト"></a>
 #### 1。既知の静的 graphic のプロパティの読み取り - 直接スクリプト
@@ -3504,6 +3804,18 @@ dynamic UO.GetTileXYM(object? arg0, object? arg1, object? arg2, object? arg3, ob
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-gettilexym-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetTileXYM(UO.GetX(), UO.GetY(), UO.WorldNum(), 0, 65535, "");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-gettilexym-1現在のセルのすべてのグラフは直接スクリプトです"></a>
 #### 1。現在のセルのすべてのグラフは直接スクリプトです
 
@@ -3615,6 +3927,18 @@ string — 保存されたシリアル化されたレコード。不明 ID は�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getuserstatic-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetUserStatic(1);
+UO.Print("GetUserStatic: " + Convert.ToString(result));
+```
+
 <a name="uo-getuserstatic-1直接呼び出し---直接スクリプト"></a>
 #### 1。直接呼び出し - 直接スクリプト
 
@@ -3725,6 +4049,18 @@ ID でソートされた文字列 [id, serializedText] の配列。各 ID は in
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getuserstatics-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetUserStatics();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getuserstatics-1直接呼び出し---直接スクリプト"></a>
 #### 1。直接呼び出し - 直接スクリプト
@@ -3855,6 +4191,18 @@ ArrayLength(結果) - セルの数やルート ステップの数ではなく、
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getworldcell-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetWorldCell(UO.GetX(), UO.GetY());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getworldcell-1レコードのカウントとリスト---直接スクリプト"></a>
 #### 1。レコードのカウントとリスト - 直接スクリプト
@@ -3996,6 +4344,18 @@ int — クライアントの現在のカードのインデックス。通常は
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getworldnum-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetWorldNum();
+UO.Print("GetWorldNum: " + Convert.ToString(result));
+```
+
 <a name="uo-getworldnum-1キャラクターの現在の値を表示---直接スクリプト"></a>
 #### 1。キャラクターの現在の値を表示 - 直接スクリプト
 
@@ -4131,6 +4491,18 @@ ArrayLength(結果) - セルの数やルート ステップの数ではなく、
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getworldtilesarray-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetWorldTilesArray(UO.GetX() - 1, UO.GetY() - 1, UO.GetX() + 1, UO.GetY() + 1, UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getworldtilesarray-1レコードのカウントとリスト---直接スクリプト"></a>
 #### 1。レコードのカウントとリスト - 直接スクリプト
@@ -4284,6 +4656,18 @@ UO.Print($"X = {x}");
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getx-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetX();
+UO.Print("GetX: " + Convert.ToString(result));
+```
+
 <a name="uo-getx-1座標を読み取る---直接スクリプト"></a>
 #### 1。座標を読み取る - 直接スクリプト
 
@@ -4414,6 +4798,18 @@ UO.Print($"Y = {y}");
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-gety-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetY();
+UO.Print("GetY: " + Convert.ToString(result));
+```
 
 <a name="uo-gety-1座標を読み取る---直接スクリプト"></a>
 #### 1。座標を読み取る - 直接スクリプト
@@ -4546,6 +4942,18 @@ UO.Print($"Z = {z}");
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getz-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetZ();
+UO.Print("GetZ: " + Convert.ToString(result));
+```
+
 <a name="uo-getz-1座標を読み取る---直接スクリプト"></a>
 #### 1。座標を読み取る - 直接スクリプト
 
@@ -4666,6 +5074,18 @@ int UO.IsMineTile(object? arg0, object? arg1);
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-isminetile-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.IsMineTile(UO.GetX(), UO.GetY());
+UO.Print("IsMineTile: " + Convert.ToString(result));
+```
+
 <a name="uo-isminetile-1直接呼び出し---直接スクリプト"></a>
 #### 1。直接呼び出し - 直接スクリプト
 
@@ -4776,6 +5196,18 @@ int UO.IsTreeTile(object? arg0, object? arg1);
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-istreetile-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.IsTreeTile(UO.GetX(), UO.GetY());
+UO.Print("IsTreeTile: " + Convert.ToString(result));
+```
+
 <a name="uo-istreetile-1直接呼び出し---直接スクリプト"></a>
 #### 1。直接呼び出し - 直接スクリプト
 
@@ -4885,6 +5317,18 @@ int UO.IsWaterTile(object? arg0, object? arg1);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-iswatertile-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.IsWaterTile(UO.GetX(), UO.GetY());
+UO.Print("IsWaterTile: " + Convert.ToString(result));
+```
 
 <a name="uo-iswatertile-1直接呼び出し---直接スクリプト"></a>
 #### 1。直接呼び出し - 直接スクリプト
@@ -5001,6 +5445,18 @@ dynamic UO.IsWorldCellPassable(object? arg0, object? arg1, object? arg2, object?
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-isworldcellpassable-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.IsWorldCellPassable(UO.GetX(), UO.GetY(), UO.GetZ(), UO.GetX() + 1, UO.GetY(), UO.GetZ(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-isworldcellpassable-1東のセルをチェック---直接スクリプト"></a>
 #### 1。東のセルをチェック - 直接スクリプト
@@ -5150,6 +5606,18 @@ int - 可能な記録後の状態。LosOptions。これはパラメーター コ
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-losoptions-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.LOSOptions();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-losoptions-1直接呼び出し---直接スクリプト"></a>
 #### 1。直接呼び出し - 直接スクリプト
 
@@ -5254,6 +5722,18 @@ string 最初に一致したgraphicの「0xXXXX」; 「0x0000」 - 一致しな�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-privategettile-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.PrivateGetTile(UO.GetX(), UO.GetY(), 0, 0, 65535);
+UO.Print("PrivateGetTile: " + Convert.ToString(result));
+```
 
 <a name="uo-privategettile-1直接呼び出し---直接スクリプト"></a>
 #### 1。直接呼び出し - 直接スクリプト
@@ -5361,6 +5841,18 @@ dynamic UO.ReadStaticsXY(object? arg0, object? arg1, object? arg2);
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-readstaticsxy-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.ReadStaticsXY(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-readstaticsxy-1直接呼び出し---直接スクリプト"></a>
 #### 1。直接呼び出し - 直接スクリプト
 
@@ -5437,345 +5929,6 @@ class ScriptScenario
         return null;
     }
 
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-removeuserstatic"></a>
-## UO.RemoveUserStatic
-
-[Українська](UO-Topic-world-geometry#uo-removeuserstatic) · [Русский](RU-UO-Topic-world-geometry#uo-removeuserstatic) · [English](EN-UO-Topic-world-geometry#uo-removeuserstatic) · [Deutsch](DE-UO-Topic-world-geometry#uo-removeuserstatic) · [Français](FR-UO-Topic-world-geometry#uo-removeuserstatic) · [Italiano](IT-UO-Topic-world-geometry#uo-removeuserstatic) · [Español](ES-UO-Topic-world-geometry#uo-removeuserstatic) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-removeuserstatic) · [日本語](JA-UO-Topic-world-geometry#uo-removeuserstatic) · [한국어](KO-UO-Topic-world-geometry#uo-removeuserstatic)
-
-<a name="uo-removeuserstatic-c-のシグネチャ"></a>
-### C# のシグネチャ
-
-```csharp
-dynamic UO.RemoveUserStatic(object? arg0);
-```
-
-カスタム静的エントリを削除します。 ID.
-
-<a name="uo-removeuserstatic-引数"></a>
-### 引数
-
-- `ID` - int ID、返された AddUserStatic; graphic/type ではありません。
-
-<a name="uo-removeuserstatic-戻り値"></a>
-### 戻り値
-
-数値フラグ int: 1 - レコードが削除されました、0 - ID が見つかりませんでした。
-
-<a name="uo-removeuserstatic-動作"></a>
-### 動作
-
-- 最初の状態。UserStatics。削除します。削除が成功した場合のみ、bridge.RemoveUserStatic(id) が呼び出されます。削除は標準の静的マップ ファイルには適用されません。
-- ローカルのカスタム ジオメトリが現在の状態から削除されます。サーバー項目およびその他の ID 項目は変更されません。
-- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
-
-<a name="uo-removeuserstatic-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-removeuserstatic-1直接呼び出し---直接スクリプト"></a>
-#### 1。直接呼び出し - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- カスタム静的エントリを削除します。 ID.
-
-```csharp
-UO.Print(UO.RemoveUserStatic(1));
-```
-
-<a name="uo-removeuserstatic-2明示的なオプション---スクリプト関数"></a>
-#### 2。明示的なオプション - スクリプト関数
-
-**引数と実行の流れ：**
-
-- 最初の状態。UserStatics。削除します。削除が成功した場合のみ、bridge.RemoveUserStatic(id) が呼び出されます。削除は標準の静的マップ ファイルには適用されません。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.UserStaticExists(1)))
-    {
-        UO.Print(UO.RemoveUserStatic(1));
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-removeuserstatic-3完全なヘルパー関数---スクリプト-クラス"></a>
-#### 3。完全なヘルパー関数 - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- ローカルのカスタム ジオメトリが現在の状態から削除されます。サーバー項目およびその他の ID 項目は変更されません。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var records = UO.GetUserStatics();
-        if (Truth(UO.GetArrayLength(records) > 0))
-        {
-            var id = records[0][0];
-            UO.Print(UO.RemoveUserStatic(id));
-            UO.Print(UO.UserStaticExists(id));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-userstaticexists"></a>
-## UO.UserStaticExists
-
-[Українська](UO-Topic-world-geometry#uo-userstaticexists) · [Русский](RU-UO-Topic-world-geometry#uo-userstaticexists) · [English](EN-UO-Topic-world-geometry#uo-userstaticexists) · [Deutsch](DE-UO-Topic-world-geometry#uo-userstaticexists) · [Français](FR-UO-Topic-world-geometry#uo-userstaticexists) · [Italiano](IT-UO-Topic-world-geometry#uo-userstaticexists) · [Español](ES-UO-Topic-world-geometry#uo-userstaticexists) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-userstaticexists) · [日本語](JA-UO-Topic-world-geometry#uo-userstaticexists) · [한국어](KO-UO-Topic-world-geometry#uo-userstaticexists)
-
-<a name="uo-userstaticexists-c-のシグネチャ"></a>
-### C# のシグネチャ
-
-```csharp
-int UO.UserStaticExists(object? arg0);
-```
-
-ユーザーの静的レコードに ID が存在するかどうかを確認します。
-
-<a name="uo-userstaticexists-引数"></a>
-### 引数
-
-- `id` — int ID AddUserStatic; graphic/type ではなく、serial ではありません。
-
-<a name="uo-userstaticexists-戻り値"></a>
-### 戻り値
-
-数値フラグ int: 1 - キーは状態にあります。 UserStatics、0 - 不在。
-
-<a name="uo-userstaticexists-動作"></a>
-### 動作
-
-- 実行時辞書では ContainsKey のみがチェックされます。マップ上のオブジェクトの可視性、ブリッジ オブジェクトの正常な作成、およびサーバー ワールドはチェックされません。
-- 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
-- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
-
-<a name="uo-userstaticexists-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-userstaticexists-1直接呼び出し---直接スクリプト"></a>
-#### 1。直接呼び出し - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- ユーザーの静的レコードに ID が存在するかどうかを確認します。
-
-```csharp
-UO.Print(UO.UserStaticExists(1));
-```
-
-<a name="uo-userstaticexists-2明示的なオプション---スクリプト関数"></a>
-#### 2。明示的なオプション - スクリプト関数
-
-**引数と実行の流れ：**
-
-- 実行時辞書では ContainsKey のみがチェックされます。マップ上のオブジェクトの可視性、ブリッジ オブジェクトの正常な作成、およびサーバー ワールドはチェックされません。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.UserStaticExists(1)))
-    {
-        UO.Print(UO.GetUserStatic(1));
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-userstaticexists-3完全なヘルパー関数---スクリプト-クラス"></a>
-#### 3。完全なヘルパー関数 - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var records = UO.GetUserStatics();
-        if (Truth(UO.GetArrayLength(records) > 0))
-        {
-            UO.Print(UO.UserStaticExists(records[0][0]));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-worldnum"></a>
-## UO.WorldNum
-
-[Українська](UO-Topic-world-geometry#uo-worldnum) · [Русский](RU-UO-Topic-world-geometry#uo-worldnum) · [English](EN-UO-Topic-world-geometry#uo-worldnum) · [Deutsch](DE-UO-Topic-world-geometry#uo-worldnum) · [Français](FR-UO-Topic-world-geometry#uo-worldnum) · [Italiano](IT-UO-Topic-world-geometry#uo-worldnum) · [Español](ES-UO-Topic-world-geometry#uo-worldnum) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-worldnum) · [日本語](JA-UO-Topic-world-geometry#uo-worldnum) · [한국어](KO-UO-Topic-world-geometry#uo-worldnum)
-
-<a name="uo-worldnum-c-のシグネチャ"></a>
-### C# のシグネチャ
-
-```csharp
-dynamic UO.WorldNum();
-```
-
-クライアントモデルから現在のカード番号を読み取ります。
-
-<a name="uo-worldnum-引数"></a>
-### 引数
-
-パラメータはありません。
-
-<a name="uo-worldnum-戻り値"></a>
-### 戻り値
-
-int — クライアントの現在のカードのインデックス。通常は、0=フェルッカ、1=トランメル、2=イルシェナー、3=マラス、4=トクノ、5=テル・ムールです。ユーザー サーバーは異なるカード セットを使用する場合があります。 0 は本格的なマップであり、エラーの兆候ではありません。
-
-<a name="uo-worldnum-動作"></a>
-### 動作
-
-- 受信済みのローカルデータを読み込みます。このリクエストはステータスをオープンせず、サーバーに更新の送信を強制しません。死亡、マップの遷移、またはオブジェクトの削除後、2 つの呼び出しの間で値が変化する可能性があります。
-- これらは読み取り関数です。結果を変数に代入すると、スナップショットが保存されます。キャラクターの特性は変わりません。名前では大文字と小文字が区別されません。必要な数の引数を指定して、示されている形式を正確に使用してください。
-
-<a name="uo-worldnum-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-worldnum-1キャラクターの現在の値を表示---直接スクリプト"></a>
-#### 1。キャラクターの現在の値を表示 - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- 引数なしの呼び出しは、self を参照します。 valueには現在のカード番号が格納されます。
-- Convert.ToString は出力する数値を変換するもので、結果の意味は変わりません。
-
-```csharp
-var value = UO.WorldNum();
-UO.Print("WorldNum: " + Convert.ToString(value));
-```
-
-<a name="uo-worldnum-2アプリケーション検証での値の使用---スクリプト関数"></a>
-#### 2。アプリケーション検証での値の使用 - スクリプト関数
-
-**引数と実行の流れ：**
-
-- 値は引数なしで 1 回読み取られます。現在のカード番号は、表示される計算または条件に使用されます。
-- 数値しきい値はスクリプト条件の例であり、新しいクライアントの制限ではありません。このフィールドには、上記のサーバー単位と制限が格納されます。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var value = UO.WorldNum();
-    var land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), value);
-    UO.Print("Land record length: " + Convert.ToString(ArrayLength(land)));
-    return null;
-}
-
-int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-```
-
-<a name="uo-worldnum-3変化を-1-秒で監視する---スクリプト-クラス"></a>
-#### 3。変化を 1 秒で監視する - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- 引数なしの両方の呼び出しは、現在の値を読み取ります。 UO.Wait(1000) はショット間にミリ秒単位の一時停止を与えます。
-- 比較される変化は現在のカードの番号です。例は世界を変えることはなく、無限に待つこともありません。この 1 秒以内のイベントは見逃される可能性があります。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var before = UO.WorldNum();
-        await Delay(1000);
-        var after = UO.WorldNum();
-        if (Truth(before != after))
-        {
-            UO.Print("Before: " + Convert.ToString(before) + "; after: " + Convert.ToString(after));
-        }
-
-        return null;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```

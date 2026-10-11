@@ -6,6 +6,32 @@
 
 L'interpolation calcule les insertions dans une chaîne ; verbatim préserve les barres obliques inverses ; Le littéral brut facilite les guillemets imbriqués et le texte multiligne.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+System.Console.WriteLine($"Count={count}");
+```
+
+Résultat:
+
+```text
+Count=3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

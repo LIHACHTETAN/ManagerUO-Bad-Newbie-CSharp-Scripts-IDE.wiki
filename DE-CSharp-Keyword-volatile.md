@@ -6,6 +6,32 @@
 
 Definiert die Lese- und Schreibsichtbarkeitsregeln eines Felds zwischen Threads. Macht eine zusammengesetzte Operation wie counter++ nicht atomar.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new State().Stopped);
+class State { public volatile bool Stopped = false; }
+```
+
+Ergebnis:
+
+```text
+False
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

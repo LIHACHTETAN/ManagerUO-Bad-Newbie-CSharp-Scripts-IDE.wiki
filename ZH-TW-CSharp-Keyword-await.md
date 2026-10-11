@@ -6,6 +6,32 @@
 
 非同步等待可等待操作並接收其結果；等待時出現操作錯誤。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+await System.Threading.Tasks.Task.Delay(1);
+System.Console.WriteLine("Done");
+```
+
+結果:
+
+```text
+Done
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

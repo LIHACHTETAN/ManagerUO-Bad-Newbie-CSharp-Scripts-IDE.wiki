@@ -6,6 +6,32 @@
 
 Hace que un tipo o miembro sea accesible externamente si sus tipos externos también son accesibles.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Player().Name);
+public class Player { public string Name => "Archer"; }
+```
+
+Resultado:
+
+```text
+Archer
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

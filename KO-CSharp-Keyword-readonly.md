@@ -6,6 +6,32 @@
 
 초기화 또는 생성자 후에 필드 교체를 금지합니다. 또한 불변 구조와 읽기 전용 참조 액세스에 대해서도 설명합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item(7).Count);
+class Item { public readonly int Count; public Item(int count) { Count = count; } }
+```
+
+결과:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

@@ -6,6 +6,33 @@
 
 && と ||正しい部分を見逃す可能性があります。 & と |両方を計算します。 ！否定、^ は論理値の違いをチェックします。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+bool ready = true;
+bool stopped = false;
+System.Console.WriteLine(ready && !stopped);
+```
+
+結果:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

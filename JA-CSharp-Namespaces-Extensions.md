@@ -6,6 +6,31 @@
 
 `namespace` はタイプをグループ化し、名前の重複を避けるのに役立ちます。 `using` には名前空間が含まれ、エイリアスは型の別の名前を指定します。`using static` には静的メンバーが含まれます。 `global using`は、通常のプロジェクトのすべてのファイルで有効です。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System;
+Console.WriteLine("ore".Twice());
+static class TextTools { public static string Twice(this string value) => value + value; }
+```
+
+結果:
+
+```text
+oreore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 // PROJECT-EXAMPLE
 using System;
@@ -40,3 +65,4 @@ public static class Example
 ```
 
 公式ドキュメント: [名前空間、使用方法、および拡張メソッド - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods)。
+

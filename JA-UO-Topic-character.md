@@ -10,14 +10,14 @@
 
 |トピック |コマンドと説明 |
 | --- | --- |
-| Identity | [UO.Self](JA-UO-Topic-character-Part-3#uo-self) · [UO.GetSerial](JA-UO-Topic-items#uo-getserial) · [UO.GetName](JA-UO-Topic-items#uo-getname) · [UO.GetTitle](JA-UO-Topic-character-Part-2#uo-gettitle) · [UO.GetSex](JA-UO-Topic-character-Part-2#uo-getsex) · [UO.GetRace](JA-UO-Topic-character-Part-2#uo-getrace) |
-| Stats | [UO.HP](JA-UO-Topic-character-Part-2#uo-hp) · [UO.MaxHP](JA-UO-Topic-character-Part-3#uo-maxhp) · [UO.Mana](JA-UO-Topic-character-Part-3#uo-mana) · [UO.MaxMana](JA-UO-Topic-character-Part-3#uo-maxmana) · [UO.Stamina](JA-UO-Topic-character-Part-4#uo-stamina) · [UO.MaxStamina](JA-UO-Topic-character-Part-3#uo-maxstamina) · UO.Str · [UO.Dex](JA-UO-Topic-character#uo-dex) · [UO.Int](JA-UO-Topic-character-Part-2#uo-int) · [UO.Weight](JA-UO-Topic-character-Part-4#uo-weight) · [UO.MaxWeight](JA-UO-Topic-character-Part-3#uo-maxweight) · [UO.Luck](JA-UO-Topic-character-Part-3#uo-luck) · [UO.GetStatLockState](JA-UO-Topic-character-Part-2#uo-getstatlockstate) · [UO.SetStatLockState](JA-UO-Topic-character-Part-3#uo-setstatlockstate) |
+| Identity | [UO.Self](JA-UO-Topic-character-Part-4#uo-self) · [UO.GetSerial](JA-UO-Topic-items#uo-getserial) · [UO.GetName](JA-UO-Topic-items#uo-getname) · [UO.GetTitle](JA-UO-Topic-character-Part-2#uo-gettitle) · [UO.GetSex](JA-UO-Topic-character-Part-2#uo-getsex) · [UO.GetRace](JA-UO-Topic-character-Part-2#uo-getrace) |
+| Stats | [UO.HP](JA-UO-Topic-character-Part-2#uo-hp) · [UO.MaxHP](JA-UO-Topic-character-Part-3#uo-maxhp) · [UO.Mana](JA-UO-Topic-character-Part-3#uo-mana) · [UO.MaxMana](JA-UO-Topic-character-Part-3#uo-maxmana) · [UO.Stamina](JA-UO-Topic-character-Part-4#uo-stamina) · [UO.MaxStamina](JA-UO-Topic-character-Part-3#uo-maxstamina) · UO.Str · [UO.Dex](JA-UO-Topic-character#uo-dex) · [UO.Int](JA-UO-Topic-character-Part-2#uo-int) · [UO.Weight](JA-UO-Topic-character-Part-4#uo-weight) · [UO.MaxWeight](JA-UO-Topic-character-Part-3#uo-maxweight) · [UO.Luck](JA-UO-Topic-character-Part-3#uo-luck) · [UO.GetStatLockState](JA-UO-Topic-character-Part-2#uo-getstatlockstate) · [UO.SetStatLockState](JA-UO-Topic-character-Part-4#uo-setstatlockstate) |
 | Status | [UO.Alive](JA-UO-Topic-character#uo-alive) · [UO.Dead](JA-UO-Topic-character#uo-dead) · [UO.Hidden](JA-UO-Topic-character-Part-2#uo-hidden) · [UO.Poisoned](JA-UO-Topic-character-Part-3#uo-poisoned) · [UO.Frozen](JA-UO-Topic-character#uo-frozen) · [UO.Paralyzed](JA-UO-Topic-character-Part-3#uo-paralyzed) · [UO.Flying](JA-UO-Topic-character#uo-flying) · [UO.WarMode](JA-UO-Topic-combat#uo-warmode) · [UO.IsYellowHits](JA-UO-Topic-character-Part-3#uo-isyellowhits) |
-| Resists | [UO.PhysicalResist](JA-UO-Topic-character-Part-3#uo-physicalresist) · [UO.GetPhysicalResist](JA-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.ResistPhysical](JA-UO-Topic-character-Part-3#uo-resistphysical) · [UO.GetResistPhysical](JA-UO-Topic-character-Part-2#uo-getresistphysical) · [UO.FireResist](JA-UO-Topic-character#uo-fireresist) · [UO.GetFireResist](JA-UO-Topic-character#uo-getfireresist) · [UO.ResistFire](JA-UO-Topic-character-Part-3#uo-resistfire) · [UO.GetResistFire](JA-UO-Topic-character-Part-2#uo-getresistfire) · [UO.ColdResist](JA-UO-Topic-character#uo-coldresist) · [UO.GetColdResist](JA-UO-Topic-character#uo-getcoldresist) · [UO.ResistCold](JA-UO-Topic-character-Part-3#uo-resistcold) · [UO.GetResistCold](JA-UO-Topic-character-Part-2#uo-getresistcold) · [UO.PoisonResist](JA-UO-Topic-character-Part-3#uo-poisonresist) · [UO.GetPoisonResist](JA-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.ResistPoison](JA-UO-Topic-character-Part-3#uo-resistpoison) · [UO.GetResistPoison](JA-UO-Topic-character-Part-2#uo-getresistpoison) · [UO.EnergyResist](JA-UO-Topic-character#uo-energyresist) · [UO.GetEnergyResist](JA-UO-Topic-character#uo-getenergyresist) · [UO.ResistEnergy](JA-UO-Topic-character-Part-3#uo-resistenergy) · [UO.GetResistEnergy](JA-UO-Topic-character-Part-2#uo-getresistenergy) · [UO.GetResist](JA-UO-Topic-character-Part-2#uo-getresist) |
+| Resists | [UO.PhysicalResist](JA-UO-Topic-character-Part-3#uo-physicalresist) · [UO.GetPhysicalResist](JA-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.ResistPhysical](JA-UO-Topic-character-Part-3#uo-resistphysical) · [UO.GetResistPhysical](JA-UO-Topic-character-Part-2#uo-getresistphysical) · [UO.FireResist](JA-UO-Topic-character#uo-fireresist) · [UO.GetFireResist](JA-UO-Topic-character#uo-getfireresist) · [UO.ResistFire](JA-UO-Topic-character-Part-3#uo-resistfire) · [UO.GetResistFire](JA-UO-Topic-character-Part-2#uo-getresistfire) · [UO.ColdResist](JA-UO-Topic-character#uo-coldresist) · [UO.GetColdResist](JA-UO-Topic-character#uo-getcoldresist) · [UO.ResistCold](JA-UO-Topic-character-Part-3#uo-resistcold) · [UO.GetResistCold](JA-UO-Topic-character-Part-2#uo-getresistcold) · [UO.PoisonResist](JA-UO-Topic-character-Part-3#uo-poisonresist) · [UO.GetPoisonResist](JA-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.ResistPoison](JA-UO-Topic-character-Part-4#uo-resistpoison) · [UO.GetResistPoison](JA-UO-Topic-character-Part-2#uo-getresistpoison) · [UO.EnergyResist](JA-UO-Topic-character#uo-energyresist) · [UO.GetEnergyResist](JA-UO-Topic-character#uo-getenergyresist) · [UO.ResistEnergy](JA-UO-Topic-character-Part-3#uo-resistenergy) · [UO.GetResistEnergy](JA-UO-Topic-character-Part-2#uo-getresistenergy) · [UO.GetResist](JA-UO-Topic-character-Part-2#uo-getresist) |
 |キャラクターレイヤー | [UO.ObjAtLayer](JA-UO-Topic-character-Part-3#uo-objatlayer) · [UO.ObjAtLayerEx](JA-UO-Topic-character-Part-3#uo-objatlayerex) ​​· [UO.GetLayer](JA-UO-Topic-items#uo-getlayer) · [UO.GetEquipment](JA-UO-Topic-character#uo-getequipment) |
 | Equipment | [UO.GetEquipment](JA-UO-Topic-character#uo-getequipment) · [UO.EquipItems](JA-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](JA-UO-Topic-character-Part-4#uo-unequipitems) · [UO.WearItem](JA-UO-Topic-character-Part-4#uo-wearitem) |
-| Dress / Undress | [UO.SetDress](JA-UO-Topic-character-Part-3#uo-setdress) · [UO.Dress](JA-UO-Topic-character#uo-dress) · [UO.Undress](JA-UO-Topic-character-Part-4#uo-undress) · [UO.DressSavedSet](JA-UO-Topic-character#uo-dresssavedset) |
-| Arm / Disarm | [UO.SetArm](JA-UO-Topic-character-Part-3#uo-setarm) · [UO.Arm](JA-UO-Topic-character#uo-arm) · [UO.Disarm](JA-UO-Topic-character#uo-disarm) |
+| Dress / Undress | [UO.SetDress](JA-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](JA-UO-Topic-character#uo-dress) · [UO.Undress](JA-UO-Topic-character-Part-4#uo-undress) · [UO.DressSavedSet](JA-UO-Topic-character#uo-dresssavedset) |
+| Arm / Disarm | [UO.SetArm](JA-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](JA-UO-Topic-character#uo-arm) · [UO.Disarm](JA-UO-Topic-character#uo-disarm) |
 | Mount / Dismount | [UO.Mount](JA-UO-Topic-character-Part-3#uo-mount) · [UO.Dismount](JA-UO-Topic-character#uo-dismount) |
 | Paperdoll | [UO.UseSelfPaperdollScroll](JA-UO-Topic-character-Part-4#uo-useselfpaperdollscroll) · [UO.UseOtherPaperdollScroll](JA-UO-Topic-character-Part-4#uo-useotherpaperdollscroll) |
 
@@ -26,19 +26,19 @@
 
 ### 身元
 
-[UO.Self](JA-UO-Topic-character-Part-3#uo-self) · [UO.CharacterTitle](JA-UO-Topic-character#uo-charactertitle) · [UO.CharName](JA-UO-Topic-character#uo-charname) · [UO.CharTitle](JA-UO-Topic-character#uo-chartitle) · [UO.GetRace](JA-UO-Topic-character-Part-2#uo-getrace) · [UO.GetSex](JA-UO-Topic-character-Part-2#uo-getsex) · [UO.Race](JA-UO-Topic-character-Part-3#uo-race) · [UO.Sex](JA-UO-Topic-character-Part-4#uo-sex) · [UO.IsFemale](JA-UO-Topic-character-Part-2#uo-isfemale) · [UO.GetTitle](JA-UO-Topic-character-Part-2#uo-gettitle)
+[UO.Self](JA-UO-Topic-character-Part-4#uo-self) · [UO.CharacterTitle](JA-UO-Topic-character#uo-charactertitle) · [UO.CharName](JA-UO-Topic-character#uo-charname) · [UO.CharTitle](JA-UO-Topic-character#uo-chartitle) · [UO.GetRace](JA-UO-Topic-character-Part-2#uo-getrace) · [UO.GetSex](JA-UO-Topic-character-Part-2#uo-getsex) · [UO.Race](JA-UO-Topic-character-Part-3#uo-race) · [UO.Sex](JA-UO-Topic-character-Part-4#uo-sex) · [UO.IsFemale](JA-UO-Topic-character-Part-3#uo-isfemale) · [UO.GetTitle](JA-UO-Topic-character-Part-2#uo-gettitle)
 
 ### 統計
 
-[UO.Armor](JA-UO-Topic-character#uo-armor) · [UO.GetArmor](JA-UO-Topic-character#uo-getarmor) · [UO.HP](JA-UO-Topic-character-Part-2#uo-hp) · [UO.GetHP](JA-UO-Topic-character#uo-gethp) · [UO.Life](JA-UO-Topic-character-Part-3#uo-life) · [UO.GetLife](JA-UO-Topic-character-Part-2#uo-getlife) · [UO.MaxHP](JA-UO-Topic-character-Part-3#uo-maxhp) · [UO.GetMaxHP](JA-UO-Topic-character-Part-2#uo-getmaxhp) · [UO.MaxLife](JA-UO-Topic-character-Part-3#uo-maxlife) · [UO.GetMaxLife](JA-UO-Topic-character-Part-2#uo-getmaxlife) · [UO.Mana](JA-UO-Topic-character-Part-3#uo-mana) · [UO.GetMana](JA-UO-Topic-character-Part-2#uo-getmana) · [UO.MaxMana](JA-UO-Topic-character-Part-3#uo-maxmana) · [UO.GetMaxMana](JA-UO-Topic-character-Part-2#uo-getmaxmana) · [UO.Stam](JA-UO-Topic-character-Part-4#uo-stam) · [UO.GetStam](JA-UO-Topic-character-Part-2#uo-getstam) · [UO.Stamina](JA-UO-Topic-character-Part-4#uo-stamina) · [UO.GetStamina](JA-UO-Topic-character-Part-2#uo-getstamina) · [UO.MaxStam](JA-UO-Topic-character-Part-3#uo-maxstam) · [UO.GetMaxStam](JA-UO-Topic-character-Part-2#uo-getmaxstam) · [UO.MaxStamina](JA-UO-Topic-character-Part-3#uo-maxstamina) · [UO.GetMaxStamina](JA-UO-Topic-character-Part-2#uo-getmaxstamina) · UO.Str · [UO.GetStr](JA-UO-Topic-character-Part-2#uo-getstr) · [UO.Strength](JA-UO-Topic-character-Part-4#uo-strength) · [UO.GetStrength](JA-UO-Topic-character-Part-2#uo-getstrength) · [UO.Dex](JA-UO-Topic-character#uo-dex) · [UO.GetDex](JA-UO-Topic-character#uo-getdex) · [UO.Dexterity](JA-UO-Topic-character#uo-dexterity) · [UO.GetDexterity](JA-UO-Topic-character#uo-getdexterity) · [UO.Int](JA-UO-Topic-character-Part-2#uo-int) · [UO.GetInt](JA-UO-Topic-character#uo-getint) · [UO.Intelligence](JA-UO-Topic-character-Part-2#uo-intelligence) · [UO.GetIntelligence](JA-UO-Topic-character-Part-2#uo-getintelligence) · [UO.Weight](JA-UO-Topic-character-Part-4#uo-weight) · [UO.GetWeight](JA-UO-Topic-character-Part-2#uo-getweight) · [UO.MaxWeight](JA-UO-Topic-character-Part-3#uo-maxweight) · [UO.GetMaxWeight](JA-UO-Topic-character-Part-2#uo-getmaxweight) · [UO.Luck](JA-UO-Topic-character-Part-3#uo-luck) · [UO.GetLuck](JA-UO-Topic-character-Part-2#uo-getluck) · [UO.Gold](JA-UO-Topic-character-Part-2#uo-gold) · [UO.GetGold](JA-UO-Topic-character#uo-getgold) · [UO.GetStatLockState](JA-UO-Topic-character-Part-2#uo-getstatlockstate) · [UO.SetStatLockState](JA-UO-Topic-character-Part-3#uo-setstatlockstate) · [UO.SetStatState](JA-UO-Topic-character-Part-3#uo-setstatstate) · [UO.RequestStats](JA-UO-Topic-character-Part-3#uo-requeststats) · [UO.GetStatus](JA-UO-Topic-character-Part-2#uo-getstatus) · [UO.GetPlayerStatusText](JA-UO-Topic-character-Part-2#uo-getplayerstatustext) · [UO.LastStatus](JA-UO-Topic-character-Part-3#uo-laststatus) · [UO.LastStatusX](JA-UO-Topic-character-Part-3#uo-laststatusx) · [UO.LastStatusY](JA-UO-Topic-character-Part-3#uo-laststatusy) · [UO.GetARStatus](JA-UO-Topic-character#uo-getarstatus) · [UO.SetARStatus](JA-UO-Topic-character-Part-3#uo-setarstatus) · [UO.SetARExtParams](JA-UO-Topic-character-Part-3#uo-setarextparams)
+[UO.Armor](JA-UO-Topic-character#uo-armor) · [UO.GetArmor](JA-UO-Topic-character#uo-getarmor) · [UO.HP](JA-UO-Topic-character-Part-2#uo-hp) · [UO.GetHP](JA-UO-Topic-character#uo-gethp) · [UO.Life](JA-UO-Topic-character-Part-3#uo-life) · [UO.GetLife](JA-UO-Topic-character-Part-2#uo-getlife) · [UO.MaxHP](JA-UO-Topic-character-Part-3#uo-maxhp) · [UO.GetMaxHP](JA-UO-Topic-character-Part-2#uo-getmaxhp) · [UO.MaxLife](JA-UO-Topic-character-Part-3#uo-maxlife) · [UO.GetMaxLife](JA-UO-Topic-character-Part-2#uo-getmaxlife) · [UO.Mana](JA-UO-Topic-character-Part-3#uo-mana) · [UO.GetMana](JA-UO-Topic-character-Part-2#uo-getmana) · [UO.MaxMana](JA-UO-Topic-character-Part-3#uo-maxmana) · [UO.GetMaxMana](JA-UO-Topic-character-Part-2#uo-getmaxmana) · [UO.Stam](JA-UO-Topic-character-Part-4#uo-stam) · [UO.GetStam](JA-UO-Topic-character-Part-2#uo-getstam) · [UO.Stamina](JA-UO-Topic-character-Part-4#uo-stamina) · [UO.GetStamina](JA-UO-Topic-character-Part-2#uo-getstamina) · [UO.MaxStam](JA-UO-Topic-character-Part-3#uo-maxstam) · [UO.GetMaxStam](JA-UO-Topic-character-Part-2#uo-getmaxstam) · [UO.MaxStamina](JA-UO-Topic-character-Part-3#uo-maxstamina) · [UO.GetMaxStamina](JA-UO-Topic-character-Part-2#uo-getmaxstamina) · UO.Str · [UO.GetStr](JA-UO-Topic-character-Part-2#uo-getstr) · [UO.Strength](JA-UO-Topic-character-Part-4#uo-strength) · [UO.GetStrength](JA-UO-Topic-character-Part-2#uo-getstrength) · [UO.Dex](JA-UO-Topic-character#uo-dex) · [UO.GetDex](JA-UO-Topic-character#uo-getdex) · [UO.Dexterity](JA-UO-Topic-character#uo-dexterity) · [UO.GetDexterity](JA-UO-Topic-character#uo-getdexterity) · [UO.Int](JA-UO-Topic-character-Part-2#uo-int) · [UO.GetInt](JA-UO-Topic-character-Part-2#uo-getint) · [UO.Intelligence](JA-UO-Topic-character-Part-3#uo-intelligence) · [UO.GetIntelligence](JA-UO-Topic-character-Part-2#uo-getintelligence) · [UO.Weight](JA-UO-Topic-character-Part-4#uo-weight) · [UO.GetWeight](JA-UO-Topic-character-Part-2#uo-getweight) · [UO.MaxWeight](JA-UO-Topic-character-Part-3#uo-maxweight) · [UO.GetMaxWeight](JA-UO-Topic-character-Part-2#uo-getmaxweight) · [UO.Luck](JA-UO-Topic-character-Part-3#uo-luck) · [UO.GetLuck](JA-UO-Topic-character-Part-2#uo-getluck) · [UO.Gold](JA-UO-Topic-character-Part-2#uo-gold) · [UO.GetGold](JA-UO-Topic-character#uo-getgold) · [UO.GetStatLockState](JA-UO-Topic-character-Part-2#uo-getstatlockstate) · [UO.SetStatLockState](JA-UO-Topic-character-Part-4#uo-setstatlockstate) · [UO.SetStatState](JA-UO-Topic-character-Part-4#uo-setstatstate) · [UO.RequestStats](JA-UO-Topic-character-Part-3#uo-requeststats) · [UO.GetStatus](JA-UO-Topic-character-Part-2#uo-getstatus) · [UO.GetPlayerStatusText](JA-UO-Topic-character-Part-2#uo-getplayerstatustext) · [UO.LastStatus](JA-UO-Topic-character-Part-3#uo-laststatus) · [UO.LastStatusX](JA-UO-Topic-character-Part-3#uo-laststatusx) · [UO.LastStatusY](JA-UO-Topic-character-Part-3#uo-laststatusy) · [UO.GetARStatus](JA-UO-Topic-character#uo-getarstatus) · [UO.SetARStatus](JA-UO-Topic-character-Part-4#uo-setarstatus) · [UO.SetARExtParams](JA-UO-Topic-character-Part-4#uo-setarextparams)
 
 ### 状態
 
-[UO.Alive](JA-UO-Topic-character#uo-alive) · [UO.GetAlive](JA-UO-Topic-character#uo-getalive) · [UO.IsAlive](JA-UO-Topic-character-Part-2#uo-isalive) · [UO.Dead](JA-UO-Topic-character#uo-dead) · [UO.GetDead](JA-UO-Topic-character#uo-getdead) · [UO.IsDead](JA-UO-Topic-character-Part-2#uo-isdead) · [UO.Hidden](JA-UO-Topic-character-Part-2#uo-hidden) · [UO.GetHidden](JA-UO-Topic-character#uo-gethidden) · [UO.IsHidden](JA-UO-Topic-character-Part-3#uo-ishidden) · [UO.Poison](JA-UO-Topic-character-Part-3#uo-poison) · [UO.Poisoned](JA-UO-Topic-character-Part-3#uo-poisoned) · [UO.GetPoisoned](JA-UO-Topic-character-Part-2#uo-getpoisoned) · [UO.IsPoisoned](JA-UO-Topic-character-Part-3#uo-ispoisoned) · [UO.Frozen](JA-UO-Topic-character#uo-frozen) · [UO.GetFrozen](JA-UO-Topic-character#uo-getfrozen) · [UO.IsFrozen](JA-UO-Topic-character-Part-3#uo-isfrozen) · [UO.Paralyzed](JA-UO-Topic-character-Part-3#uo-paralyzed) · [UO.GetParalisa](JA-UO-Topic-character-Part-2#uo-getparalisa) · [UO.GetParalysed](JA-UO-Topic-character-Part-2#uo-getparalysed) · [UO.GetParalyzed](JA-UO-Topic-character-Part-2#uo-getparalyzed) · [UO.IsParalysed](JA-UO-Topic-character-Part-3#uo-isparalysed) · [UO.IsParalyzed](JA-UO-Topic-character-Part-3#uo-isparalyzed) · [UO.Flying](JA-UO-Topic-character#uo-flying) · [UO.GetFlying](JA-UO-Topic-character#uo-getflying) · [UO.IsFlying](JA-UO-Topic-character-Part-2#uo-isflying) · [UO.ToggleFly](JA-UO-Topic-character-Part-4#uo-togglefly) · [UO.GetYellowBar](JA-UO-Topic-character-Part-2#uo-getyellowbar) · [UO.IsYellowHits](JA-UO-Topic-character-Part-3#uo-isyellowhits) · [UO.TicksDead](JA-UO-Topic-character-Part-4#uo-ticksdead)
+[UO.Alive](JA-UO-Topic-character#uo-alive) · [UO.GetAlive](JA-UO-Topic-character#uo-getalive) · [UO.IsAlive](JA-UO-Topic-character-Part-3#uo-isalive) · [UO.Dead](JA-UO-Topic-character#uo-dead) · [UO.GetDead](JA-UO-Topic-character#uo-getdead) · [UO.IsDead](JA-UO-Topic-character-Part-3#uo-isdead) · [UO.Hidden](JA-UO-Topic-character-Part-2#uo-hidden) · [UO.GetHidden](JA-UO-Topic-character-Part-2#uo-gethidden) · [UO.IsHidden](JA-UO-Topic-character-Part-3#uo-ishidden) · [UO.Poison](JA-UO-Topic-character-Part-3#uo-poison) · [UO.Poisoned](JA-UO-Topic-character-Part-3#uo-poisoned) · [UO.GetPoisoned](JA-UO-Topic-character-Part-2#uo-getpoisoned) · [UO.IsPoisoned](JA-UO-Topic-character-Part-3#uo-ispoisoned) · [UO.Frozen](JA-UO-Topic-character#uo-frozen) · [UO.GetFrozen](JA-UO-Topic-character#uo-getfrozen) · [UO.IsFrozen](JA-UO-Topic-character-Part-3#uo-isfrozen) · [UO.Paralyzed](JA-UO-Topic-character-Part-3#uo-paralyzed) · [UO.GetParalisa](JA-UO-Topic-character-Part-2#uo-getparalisa) · [UO.GetParalysed](JA-UO-Topic-character-Part-2#uo-getparalysed) · [UO.GetParalyzed](JA-UO-Topic-character-Part-2#uo-getparalyzed) · [UO.IsParalysed](JA-UO-Topic-character-Part-3#uo-isparalysed) · [UO.IsParalyzed](JA-UO-Topic-character-Part-3#uo-isparalyzed) · [UO.Flying](JA-UO-Topic-character#uo-flying) · [UO.GetFlying](JA-UO-Topic-character#uo-getflying) · [UO.IsFlying](JA-UO-Topic-character-Part-3#uo-isflying) · [UO.ToggleFly](JA-UO-Topic-character-Part-4#uo-togglefly) · [UO.GetYellowBar](JA-UO-Topic-character-Part-2#uo-getyellowbar) · [UO.IsYellowHits](JA-UO-Topic-character-Part-3#uo-isyellowhits) · [UO.TicksDead](JA-UO-Topic-character-Part-4#uo-ticksdead)
 
 ### 抵抗する
 
-[UO.PhysicalResist](JA-UO-Topic-character-Part-3#uo-physicalresist) · [UO.GetPhysicalResist](JA-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.ResistPhysical](JA-UO-Topic-character-Part-3#uo-resistphysical) · [UO.GetResistPhysical](JA-UO-Topic-character-Part-2#uo-getresistphysical) · [UO.FireResist](JA-UO-Topic-character#uo-fireresist) · [UO.GetFireResist](JA-UO-Topic-character#uo-getfireresist) · [UO.ResistFire](JA-UO-Topic-character-Part-3#uo-resistfire) · [UO.GetResistFire](JA-UO-Topic-character-Part-2#uo-getresistfire) · [UO.ColdResist](JA-UO-Topic-character#uo-coldresist) · [UO.GetColdResist](JA-UO-Topic-character#uo-getcoldresist) · [UO.ResistCold](JA-UO-Topic-character-Part-3#uo-resistcold) · [UO.GetResistCold](JA-UO-Topic-character-Part-2#uo-getresistcold) · [UO.PoisonResist](JA-UO-Topic-character-Part-3#uo-poisonresist) · [UO.GetPoisonResist](JA-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.ResistPoison](JA-UO-Topic-character-Part-3#uo-resistpoison) · [UO.GetResistPoison](JA-UO-Topic-character-Part-2#uo-getresistpoison) · [UO.EnergyResist](JA-UO-Topic-character#uo-energyresist) · [UO.GetEnergyResist](JA-UO-Topic-character#uo-getenergyresist) · [UO.ResistEnergy](JA-UO-Topic-character-Part-3#uo-resistenergy) · [UO.GetResistEnergy](JA-UO-Topic-character-Part-2#uo-getresistenergy) · [UO.GetResist](JA-UO-Topic-character-Part-2#uo-getresist)
+[UO.PhysicalResist](JA-UO-Topic-character-Part-3#uo-physicalresist) · [UO.GetPhysicalResist](JA-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.ResistPhysical](JA-UO-Topic-character-Part-3#uo-resistphysical) · [UO.GetResistPhysical](JA-UO-Topic-character-Part-2#uo-getresistphysical) · [UO.FireResist](JA-UO-Topic-character#uo-fireresist) · [UO.GetFireResist](JA-UO-Topic-character#uo-getfireresist) · [UO.ResistFire](JA-UO-Topic-character-Part-3#uo-resistfire) · [UO.GetResistFire](JA-UO-Topic-character-Part-2#uo-getresistfire) · [UO.ColdResist](JA-UO-Topic-character#uo-coldresist) · [UO.GetColdResist](JA-UO-Topic-character#uo-getcoldresist) · [UO.ResistCold](JA-UO-Topic-character-Part-3#uo-resistcold) · [UO.GetResistCold](JA-UO-Topic-character-Part-2#uo-getresistcold) · [UO.PoisonResist](JA-UO-Topic-character-Part-3#uo-poisonresist) · [UO.GetPoisonResist](JA-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.ResistPoison](JA-UO-Topic-character-Part-4#uo-resistpoison) · [UO.GetResistPoison](JA-UO-Topic-character-Part-2#uo-getresistpoison) · [UO.EnergyResist](JA-UO-Topic-character#uo-energyresist) · [UO.GetEnergyResist](JA-UO-Topic-character#uo-getenergyresist) · [UO.ResistEnergy](JA-UO-Topic-character-Part-3#uo-resistenergy) · [UO.GetResistEnergy](JA-UO-Topic-character-Part-2#uo-getresistenergy) · [UO.GetResist](JA-UO-Topic-character-Part-2#uo-getresist)
 
 ### 装置
 
@@ -46,11 +46,11 @@
 
 ### Dress / Undress
 
-[UO.Dress](JA-UO-Topic-character#uo-dress) · [UO.Undress](JA-UO-Topic-character-Part-4#uo-undress) · [UO.SetDress](JA-UO-Topic-character-Part-3#uo-setdress) · [UO.UnsetDress](JA-UO-Topic-character-Part-4#uo-unsetdress) · [UO.DressSavedSet](JA-UO-Topic-character#uo-dresssavedset) · [UO.EquipDressSet](JA-UO-Topic-character#uo-equipdressset) · [UO.DressSpeed](JA-UO-Topic-character#uo-dressspeed) · [UO.SetDressSpeed](JA-UO-Topic-character-Part-3#uo-setdressspeed)
+[UO.Dress](JA-UO-Topic-character#uo-dress) · [UO.Undress](JA-UO-Topic-character-Part-4#uo-undress) · [UO.SetDress](JA-UO-Topic-character-Part-4#uo-setdress) · [UO.UnsetDress](JA-UO-Topic-character-Part-4#uo-unsetdress) · [UO.DressSavedSet](JA-UO-Topic-character#uo-dresssavedset) · [UO.EquipDressSet](JA-UO-Topic-character#uo-equipdressset) · [UO.DressSpeed](JA-UO-Topic-character#uo-dressspeed) · [UO.SetDressSpeed](JA-UO-Topic-character-Part-4#uo-setdressspeed)
 
 ### Arm / Disarm
 
-[UO.Arm](JA-UO-Topic-character#uo-arm) · [UO.Disarm](JA-UO-Topic-character#uo-disarm) · [UO.SetArm](JA-UO-Topic-character-Part-3#uo-setarm) · [UO.UnsetArm](JA-UO-Topic-character-Part-4#uo-unsetarm)
+[UO.Arm](JA-UO-Topic-character#uo-arm) · [UO.Disarm](JA-UO-Topic-character#uo-disarm) · [UO.SetArm](JA-UO-Topic-character-Part-4#uo-setarm) · [UO.UnsetArm](JA-UO-Topic-character-Part-4#uo-unsetarm)
 
 ### Mount / Dismount
 
@@ -140,6 +140,18 @@ int UO.Alive(object? arg0);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-alive-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.Alive();
+UO.Print("Alive: " + Convert.ToString(result));
+```
 
 <a name="uo-alive-1自分の状態を確認する---直接スクリプト"></a>
 #### 1。自分の状態を確認する - 直接スクリプト
@@ -268,12 +280,24 @@ void - 値なし。別の回線で電話してください。結果を割り当�
 - 現在と保存されたものとの完全一致 ID 繰り返し使用/育成することなくスキップされました。不足している商品を類似商品と交換することはできません type。 1 つの操作が失敗しても、成功した操作がキャンセルされることはなく、他の操作の試みが妨げられることもありません。自動ロールバックはありません。接続とロードされたものが必要です。取り外すと本物のバックパックになります。
 - UO.Set("equipfordress", 0) はアイテムの使用要求を選択します (初期モード)。ゼロ以外の値 - ピックアップ/装備。目的のウェアラブル レイヤーは両方のモードでチェックされます。すでに着用しているアイテムを繰り返し使用しても切り替えることはできません。 DressSpeed はリクエストが受け入れられた後に有効となり、撤回はさらに DropDelay を考慮します。
 - Dress と Arm は失敗しても void を返します。リクエストが受け入れられたというメッセージは、サーバーによる確認を意味するものではありません。継続が着用に依存する場合は、限定的な期待を持って実際のレイヤーを確認してください。
-- [UO.SetDress](JA-UO-Topic-character-Part-3#uo-setdress) · [UO.Dress](JA-UO-Topic-character#uo-dress) · [UO.DressSavedSet](JA-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](JA-UO-Topic-character-Part-3#uo-setarm) · [UO.Arm](JA-UO-Topic-character#uo-arm) · [UO.DressSpeed](JA-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](JA-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](JA-UO-Topic-character#uo-dress) · [UO.DressSavedSet](JA-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](JA-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](JA-UO-Topic-character#uo-arm) · [UO.DressSpeed](JA-UO-Topic-character#uo-dressspeed)
 
 <a name="uo-arm-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-arm-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.Arm");
+UO.Arm("battle");
+```
 
 <a name="uo-arm-1直接使用---直接スクリプト"></a>
 #### 1。直接使用 - 直接スクリプト
@@ -410,6 +434,18 @@ int は、クライアント モデルの署名付きステータス値 -32768..
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-armor-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.Armor();
+UO.Print("Armor: " + Convert.ToString(result));
+```
+
 <a name="uo-armor-1保存された値を印刷---直接スクリプト"></a>
 #### 1。保存された値を印刷 - 直接スクリプト
 
@@ -535,6 +571,18 @@ string はクライアントに知られている名前です。空の文字列�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-charname-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.CharName();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-charname-1ログイン後にテキストを表示---直接スクリプト"></a>
 #### 1。ログイン後にテキストを表示 - 直接スクリプト
 
@@ -656,6 +704,18 @@ string はクライアントに知られているタイトルです。空の文�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-chartitle-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.CharTitle();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-chartitle-1ログイン後にテキストを表示---直接スクリプト"></a>
 #### 1。ログイン後にテキストを表示 - 直接スクリプト
 
@@ -776,6 +836,18 @@ string はクライアントに知られているタイトルです。空の文�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-charactertitle-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.CharacterTitle();
+UO.Print("CharacterTitle: " + Convert.ToString(result));
+```
 
 <a name="uo-charactertitle-1ログイン後にテキストを表示---直接スクリプト"></a>
 #### 1。ログイン後にテキストを表示 - 直接スクリプト
@@ -901,6 +973,18 @@ int は、クライアント モデルの署名付きステータス値 -32768..
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-coldresist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.ColdResist();
+UO.Print("ColdResist: " + Convert.ToString(result));
+```
 
 <a name="uo-coldresist-1保存された値を印刷---直接スクリプト"></a>
 #### 1。保存された値を印刷 - 直接スクリプト
@@ -1029,6 +1113,18 @@ int UO.Dead(object? arg0);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-dead-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.Dead();
+UO.Print("Dead: " + Convert.ToString(result));
+```
 
 <a name="uo-dead-1自分の状態を確認する---直接スクリプト"></a>
 #### 1。自分の状態を確認する - 直接スクリプト
@@ -1163,6 +1259,18 @@ int — 現在のステータス ポイント、クライアント モデルの 
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-dex-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.Dex();
+UO.Print("Dex: " + Convert.ToString(result));
+```
+
 <a name="uo-dex-1ポイントの読み取りと表示---直接スクリプト"></a>
 #### 1。ポイントの読み取りと表示 - 直接スクリプト
 
@@ -1291,6 +1399,18 @@ int — 現在のステータス ポイント、クライアント モデルの 
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-dexterity-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.Dexterity();
+UO.Print("Dexterity: " + Convert.ToString(result));
+```
 
 <a name="uo-dexterity-1ポイントの読み取りと表示---直接スクリプト"></a>
 #### 1。ポイントの読み取りと表示 - 直接スクリプト
@@ -1421,6 +1541,18 @@ int UO.Disarm();
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-disarm-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.Disarm();
+UO.Print("Disarm: " + Convert.ToString(result));
+```
 
 <a name="uo-disarm-1-disarm---選択された-1-つのアイテムまたはレイヤー---直接スクリプト"></a>
 #### 1。 Disarm - 選択された 1 つのアイテムまたはレイヤー - 直接スクリプト
@@ -1569,6 +1701,18 @@ void - 戻り値はありません。別の回線として呼び出し、結果�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-dismount-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.Dismount");
+UO.Dismount();
+```
+
 <a name="uo-dismount-1マウント解除の要求---直接スクリプト"></a>
 #### 1。マウント解除の要求 - 直接スクリプト
 
@@ -1702,12 +1846,24 @@ void - 値なし。別の回線で電話してください。結果を割り当�
 - 現在と保存されたものとの完全一致 ID 繰り返し使用/育成することなくスキップされました。不足している商品を類似商品と交換することはできません type。 1 つの操作が失敗しても、成功した操作がキャンセルされることはなく、他の操作の試みが妨げられることもありません。自動ロールバックはありません。接続とロードされたものが必要です。取り外すと本物のバックパックになります。
 - UO.Set("equipfordress", 0) はアイテムの使用要求を選択します (初期モード)。ゼロ以外の値 - ピックアップ/装備。目的のウェアラブル レイヤーは両方のモードでチェックされます。すでに着用しているアイテムを繰り返し使用しても切り替えることはできません。 DressSpeed はリクエストが受け入れられた後に有効となり、撤回はさらに DropDelay を考慮します。
 - Dress と Arm は失敗しても void を返します。リクエストが受け入れられたというメッセージは、サーバーによる確認を意味するものではありません。継続が着用に依存する場合は、限定的な期待を持って実際のレイヤーを確認してください。
-- [UO.SetDress](JA-UO-Topic-character-Part-3#uo-setdress) · [UO.Dress](JA-UO-Topic-character#uo-dress) · [UO.DressSavedSet](JA-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](JA-UO-Topic-character-Part-3#uo-setarm) · [UO.Arm](JA-UO-Topic-character#uo-arm) · [UO.DressSpeed](JA-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](JA-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](JA-UO-Topic-character#uo-dress) · [UO.DressSavedSet](JA-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](JA-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](JA-UO-Topic-character#uo-arm) · [UO.DressSpeed](JA-UO-Topic-character#uo-dressspeed)
 
 <a name="uo-dress-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-dress-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.Dress");
+UO.Dress("travel");
+```
 
 <a name="uo-dress-1直接使用---直接スクリプト"></a>
 #### 1。直接使用 - 直接スクリプト
@@ -1840,12 +1996,24 @@ dynamic UO.DressSavedSet();
 - 現在と保存されたものとの完全一致 ID 繰り返し使用/育成することなくスキップされました。不足している商品を類似商品と交換することはできません type。 1 つの操作が失敗しても、成功した操作がキャンセルされることはなく、他の操作の試みが妨げられることもありません。自動ロールバックはありません。接続とロードされたものが必要です。取り外すと本物のバックパックになります。
 - UO.Set("equipfordress", 0) はアイテムの使用要求を選択します (初期モード)。ゼロ以外の値 - ピックアップ/装備。目的のウェアラブル レイヤーは両方のモードでチェックされます。すでに着用しているアイテムを繰り返し使用しても切り替えることはできません。 DressSpeed はリクエストが受け入れられた後に有効となり、撤回はさらに DropDelay を考慮します。
 - Dress と Arm は失敗しても null を返します。リクエストが受け入れられたというメッセージは、サーバーによる確認を意味するものではありません。継続が着用に依存する場合は、限定的な期待を持って実際のレイヤーを確認してください。
-- [UO.SetDress](JA-UO-Topic-character-Part-3#uo-setdress) · [UO.Dress](JA-UO-Topic-character#uo-dress) · [UO.DressSavedSet](JA-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](JA-UO-Topic-character-Part-3#uo-setarm) · [UO.Arm](JA-UO-Topic-character#uo-arm) · [UO.DressSpeed](JA-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](JA-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](JA-UO-Topic-character#uo-dress) · [UO.DressSavedSet](JA-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](JA-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](JA-UO-Topic-character#uo-arm) · [UO.DressSpeed](JA-UO-Topic-character#uo-dressspeed)
 
 <a name="uo-dresssavedset-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-dresssavedset-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.DressSavedSet();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-dresssavedset-1直接使用---直接スクリプト"></a>
 #### 1。直接使用 - 直接スクリプト
@@ -1983,6 +2151,18 @@ dynamic UO.DressSpeed(object? arg0);
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-dressspeed-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.DressSpeed();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-dressspeed-1-dressspeed---1---直接スクリプト"></a>
 #### 1。 DressSpeed - 1 - 直接スクリプト
 
@@ -2097,6 +2277,18 @@ int は、クライアント モデルの署名付きステータス値 -32768..
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-energyresist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.EnergyResist();
+UO.Print("EnergyResist: " + Convert.ToString(result));
+```
 
 <a name="uo-energyresist-1保存された値を印刷---直接スクリプト"></a>
 #### 1。保存された値を印刷 - 直接スクリプト
@@ -2229,6 +2421,17 @@ int UO.Equip(object? arg0, object? arg1);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-equip-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+```csharp
+int item = UO.LastTarget();
+if (item != 0)
+    UO.Print("Accepted flag: " + UO.Equip(1, item));
+```
 
 <a name="uo-equip-1-equip---選択された-1-つのアイテムまたはレイヤー---直接スクリプト"></a>
 #### 1。 Equip - 選択された 1 つのアイテムまたはレイヤー - 直接スクリプト
@@ -2397,12 +2600,24 @@ dynamic UO.EquipDressSet();
 - 現在と保存されたものとの完全一致 ID 繰り返し使用/育成することなくスキップされました。不足している商品を類似商品と交換することはできません type。 1 つの操作が失敗しても、成功した操作がキャンセルされることはなく、他の操作の試みが妨げられることもありません。自動ロールバックはありません。接続とロードされたものが必要です。取り外すと本物のバックパックになります。
 - UO.Set("equipfordress", 0) はアイテムの使用要求を選択します (初期モード)。ゼロ以外の値 - ピックアップ/装備。目的のウェアラブル レイヤーは両方のモードでチェックされます。すでに着用しているアイテムを繰り返し使用しても切り替えることはできません。 DressSpeed はリクエストが受け入れられた後に有効となり、撤回はさらに DropDelay を考慮します。
 - Dress と Arm は失敗しても null を返します。リクエストが受け入れられたというメッセージは、サーバーによる確認を意味するものではありません。継続が着用に依存する場合は、限定的な期待を持って実際のレイヤーを確認してください。
-- [UO.SetDress](JA-UO-Topic-character-Part-3#uo-setdress) · [UO.Dress](JA-UO-Topic-character#uo-dress) · [UO.DressSavedSet](JA-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](JA-UO-Topic-character-Part-3#uo-setarm) · [UO.Arm](JA-UO-Topic-character#uo-arm) · [UO.DressSpeed](JA-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](JA-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](JA-UO-Topic-character#uo-dress) · [UO.DressSavedSet](JA-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](JA-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](JA-UO-Topic-character#uo-arm) · [UO.DressSpeed](JA-UO-Topic-character#uo-dressspeed)
 
 <a name="uo-equipdressset-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-equipdressset-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.EquipDressSet();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-equipdressset-1直接使用---直接スクリプト"></a>
 #### 1。直接使用 - 直接スクリプト
@@ -2543,6 +2758,18 @@ dynamic UO.EquipItems(object? arg0);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-equipitems-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.EquipItems(UO.LastTarget());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-equipitems-1-equipitems---選択された-1-つのアイテムまたはレイヤー---直接スクリプト"></a>
 #### 1。 EquipItems - 選択された 1 つのアイテムまたはレイヤー - 直接スクリプト
@@ -2711,6 +2938,18 @@ void - 戻り値はありません。
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-equiplastweapon-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.EquipLastWeapon");
+UO.EquipLastWeapon();
+```
+
 <a name="uo-equiplastweapon-1武器を復元---直接スクリプト"></a>
 #### 1。武器を復元 - 直接スクリプト
 
@@ -2819,6 +3058,18 @@ void: この C# フォームは値を返しません。その呼び出しを変�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-equipt-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.EquipT");
+UO.EquipT("Rhand", 0x0F51);
+```
 
 <a name="uo-equipt-1文字列レイヤー名でダガーを装備---直接スクリプト"></a>
 #### 1。文字列レイヤー名でダガーを装備 - 直接スクリプト
@@ -2964,6 +3215,18 @@ int UO.Equipt(object? arg0, object? arg1);
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-equipt-integer-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.Equipt(1, 0x0F51);
+UO.Print("Equipt: " + Convert.ToString(result));
+```
+
 <a name="uo-equipt-integer-1-graphic-によるダガー装備のリクエスト---直接スクリプト"></a>
 #### 1。 graphic によるダガー装備のリクエスト - 直接スクリプト
 
@@ -3088,6 +3351,18 @@ int は、クライアント モデルの署名付きステータス値 -32768..
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-fireresist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.FireResist();
+UO.Print("FireResist: " + Convert.ToString(result));
+```
 
 <a name="uo-fireresist-1保存された値を印刷---直接スクリプト"></a>
 #### 1。保存された値を印刷 - 直接スクリプト
@@ -3218,6 +3493,18 @@ int UO.Flying(object? arg0);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-flying-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.Flying();
+UO.Print("Flying: " + Convert.ToString(result));
+```
 
 <a name="uo-flying-1次のスクリプトステップの前にモードをチェック---直接スクリプト"></a>
 #### 1。次のスクリプトステップの前にモードをチェック - 直接スクリプト
@@ -3400,6 +3687,18 @@ int UO.Frozen(object? arg0);
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-frozen-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.Frozen();
+UO.Print("Frozen: " + Convert.ToString(result));
+```
+
 <a name="uo-frozen-1-true---直接スクリプトで自分自身をテストしてください"></a>
 #### 1。 true - 直接スクリプトで自分自身をテストしてください
 
@@ -3546,6 +3845,18 @@ int 1 — 自動再接続が有効になります。 0 — 無効。
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getarstatus-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetARStatus();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getarstatus-1設定読み取り---直接スクリプト"></a>
 #### 1。設定読み取り - 直接スクリプト
 
@@ -3654,6 +3965,18 @@ int UO.GetAlive(object? arg0);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getalive-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetAlive();
+UO.Print("GetAlive: " + Convert.ToString(result));
+```
 
 <a name="uo-getalive-1自分の状態を確認する---直接スクリプト"></a>
 #### 1。自分の状態を確認する - 直接スクリプト
@@ -3788,6 +4111,18 @@ int は、クライアント モデルの署名付きステータス値 -32768..
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getarmor-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetArmor();
+UO.Print("GetArmor: " + Convert.ToString(result));
+```
+
 <a name="uo-getarmor-1保存された値を印刷---直接スクリプト"></a>
 #### 1。保存された値を印刷 - 直接スクリプト
 
@@ -3917,6 +4252,18 @@ int は、クライアント モデルの署名付きステータス値 -32768..
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getcoldresist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetColdResist();
+UO.Print("GetColdResist: " + Convert.ToString(result));
+```
+
 <a name="uo-getcoldresist-1保存された値を印刷---直接スクリプト"></a>
 #### 1。保存された値を印刷 - 直接スクリプト
 
@@ -4044,6 +4391,18 @@ int UO.GetDead(object? arg0);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getdead-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetDead();
+UO.Print("GetDead: " + Convert.ToString(result));
+```
 
 <a name="uo-getdead-1自分の状態を確認する---直接スクリプト"></a>
 #### 1。自分の状態を確認する - 直接スクリプト
@@ -4179,6 +4538,18 @@ int — 現在のステータス ポイント、クライアント モデルの 
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getdex-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetDex();
+UO.Print("GetDex: " + Convert.ToString(result));
+```
 
 <a name="uo-getdex-1ポイントの読み取りと表示---直接スクリプト"></a>
 #### 1。ポイントの読み取りと表示 - 直接スクリプト
@@ -4329,6 +4700,18 @@ int — 現在のステータス ポイント、クライアント モデルの 
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getdexterity-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetDexterity();
+UO.Print("GetDexterity: " + Convert.ToString(result));
+```
+
 <a name="uo-getdexterity-1ポイントの読み取りと表示---直接スクリプト"></a>
 #### 1。ポイントの読み取りと表示 - 直接スクリプト
 
@@ -4458,6 +4841,18 @@ int は、クライアント モデルの署名付きステータス値 -32768..
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getenergyresist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetEnergyResist();
+UO.Print("GetEnergyResist: " + Convert.ToString(result));
+```
+
 <a name="uo-getenergyresist-1保存された値を印刷---直接スクリプト"></a>
 #### 1。保存された値を印刷 - 直接スクリプト
 
@@ -4584,6 +4979,18 @@ dynamic UO.GetEquipment(object? arg0);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getequipment-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetEquipment("self");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getequipment-1リスト-サイズの取得---直接スクリプト"></a>
 #### 1。リスト サイズの取得 - 直接スクリプト
@@ -4719,6 +5126,18 @@ int は、クライアント モデルの署名付きステータス値 -32768..
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getfireresist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetFireResist();
+UO.Print("GetFireResist: " + Convert.ToString(result));
+```
+
 <a name="uo-getfireresist-1保存された値を印刷---直接スクリプト"></a>
 #### 1。保存された値を印刷 - 直接スクリプト
 
@@ -4848,6 +5267,18 @@ int UO.GetFlying(object? arg0);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getflying-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetFlying();
+UO.Print("GetFlying: " + Convert.ToString(result));
+```
 
 <a name="uo-getflying-1次のスクリプトステップの前にモードをチェック---直接スクリプト"></a>
 #### 1。次のスクリプトステップの前にモードをチェック - 直接スクリプト
@@ -5030,6 +5461,18 @@ int UO.GetFrozen(object? arg0);
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getfrozen-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetFrozen();
+UO.Print("GetFrozen: " + Convert.ToString(result));
+```
+
 <a name="uo-getfrozen-1-true---直接スクリプトで自分自身をテストしてください"></a>
 #### 1。 true - 直接スクリプトで自分自身をテストしてください
 
@@ -5178,6 +5621,18 @@ int/double は、負でない合計 0..4294967295 です。 double (Double) を�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getgold-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetGold();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getgold-1受け取った金額を引き出す---直接スクリプト"></a>
 #### 1。受け取った金額を引き出す - 直接スクリプト
 
@@ -5316,6 +5771,18 @@ UO.Print($"HP = {hp}");
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-gethp-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetHP();
+UO.Print("GetHP: " + Convert.ToString(result));
+```
+
 <a name="uo-gethp-1キャラクターの値を出力します---直接スクリプト"></a>
 #### 1。キャラクターの値を出力します - 直接スクリプト
 
@@ -5395,287 +5862,4 @@ class ScriptScenario
 
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
-```
-
----
-
-<a name="uo-gethidden"></a>
-## UO.GetHidden
-
-[Українська](UO-Topic-character#uo-gethidden) · [Русский](RU-UO-Topic-character#uo-gethidden) · [English](EN-UO-Topic-character#uo-gethidden) · [Deutsch](DE-UO-Topic-character#uo-gethidden) · [Français](FR-UO-Topic-character#uo-gethidden) · [Italiano](IT-UO-Topic-character#uo-gethidden) · [Español](ES-UO-Topic-character#uo-gethidden) · [繁體中文](ZH-TW-UO-Topic-character#uo-gethidden) · [日本語](JA-UO-Topic-character#uo-gethidden) · [한국어](KO-UO-Topic-character#uo-gethidden)
-
-<a name="uo-gethidden-c-のシグネチャ"></a>
-### C# のシグネチャ
-
-```csharp
-int UO.GetHidden();
-int UO.GetHidden(object? arg0);
-```
-
-キャラクターのステルス性をテストします。
-
-<a name="uo-gethidden-引数"></a>
-### 引数
-
-- `value` — 次の形式のオプションのオブジェクト: 数値/16 進文字列による serial、self、lasttarget、または登録名 AddObject。これはtypeではありません。引数なしでselfをお読みください。フォームによっては不明なテキストがあると変換エラーが発生します。電話をかける前に名前を確認してください。
-
-<a name="uo-gethidden-戻り値"></a>
-### 戻り値
-
-数値フラグ int: 1 (条件が満たされた)、0 (条件が満たされていない)。これは数値フラグです: C# チェック結果 != 0 または結果 == 0。 int と true/false の直接比較、および if (結果) は許可されません。 1 - mobile には IsHidden があり、0 にはフラグがないか、mobile がありません。これはサーバーのフラグであり、壁の後ろの可視性ではありません。
-
-コマンドの結果は数値フラグです。1 は条件が満たされたことを意味し、0 は条件が満たされていないことを意味します。 var result = command(...) の後、(result != 0) または (result == 0) を確認します。 1 回の呼び出しの結果を保存します。呼び出しを繰り返すと、アクションを再度実行したり、すでに変更された状態を読み取ることができます。
-
-<a name="uo-gethidden-動作"></a>
-### 動作
-
-- ローカル モデルを読み取ります。ターゲットを開いたり、ステータスを要求したり、フラグを変更したり、パケットを送信したりしません。破壊されたオブジェクトは、エントリが辞書から削除される前であっても、紛失したものとみなされます。
-- 結果は別の読み物になります。 Exists と次の挑戦の間に世界は変わるかもしれません。複数のクエリはアトミック スナップショットを形成しません。
-
-<a name="uo-gethidden-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-gethidden-1自分の状態を確認する---直接スクリプト"></a>
-#### 1。自分の状態を確認する - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- 空の括弧は self となります。 active は結果を 1 回保存します。 true と false は 2 つのブランチを定義します。 Print はメッセージの例のみを表示します。
-
-```csharp
-var active = UO.GetHidden();
-if (Truth(Truth(active) == true))
-{
-    UO.Print("State is active");
-}
-else
-{
-    UO.Print("State is inactive or unavailable");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-gethidden-2選択されたオブジェクトと全機能-readstate---スクリプト機能"></a>
-#### 2。選択されたオブジェクトと全機能 ReadState - スクリプト機能
-
-**引数と実行の流れ：**
-
-- lasttarget - 以前に選択したオブジェクト。 Exists は、その存在をチェックします。 obj は唯一のパラメータ ReadState です。この関数はコマンドの結果を変更せずに返します。その定義はコピーされたコードに含まれています。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.Exists("lasttarget")))
-    {
-        var observed = ReadState("lasttarget");
-        UO.Print("State 1/0: " + Convert.ToString(observed));
-    }
-
-    return null;
-}
-
-dynamic ReadState(dynamic obj)
-{
-    return UO.GetHidden(obj);
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-gethidden-3-05-秒後の変化に注目してください---スクリプト-クラス"></a>
-#### 3。 0.5 秒後の変化に注目してください - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- 引数なしの 2 つの呼び出しは、self を読み取り、UO.Wait(500) は 500 ミリ秒を設定します。 2 つの画像を比較します。中間の遷移はスキップされる場合があります。終わりのない待ち時間はありません。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var before = UO.GetHidden();
-        await Delay(500);
-        var after = UO.GetHidden();
-        if (Truth(before != after))
-        {
-            UO.Print("State changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-        }
-
-        return null;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-getint"></a>
-## UO.GetInt
-
-[Українська](UO-Topic-character#uo-getint) · [Русский](RU-UO-Topic-character#uo-getint) · [English](EN-UO-Topic-character#uo-getint) · [Deutsch](DE-UO-Topic-character#uo-getint) · [Français](FR-UO-Topic-character#uo-getint) · [Italiano](IT-UO-Topic-character#uo-getint) · [Español](ES-UO-Topic-character#uo-getint) · [繁體中文](ZH-TW-UO-Topic-character#uo-getint) · [日本語](JA-UO-Topic-character#uo-getint) · [한국어](KO-UO-Topic-character#uo-getint)
-
-<a name="uo-getint-c-のシグネチャ"></a>
-### C# のシグネチャ
-
-```csharp
-int UO.GetInt();
-int UO.GetInt(object? arg0);
-```
-
-キャラクターの現在の知能 (Intelligence、INT) を読み取ります。
-
-<a name="uo-getint-引数"></a>
-### 引数
-
-- `ObjID` — 引数が 1 つ指定された、示されている形式のみの ObjID: serial 文字番号、10 進数/0x 16 進数文字列、「self」、「lasttarget」、または名前 AddObject。 graphic/type 以外のオブジェクトを選択します。引数を指定しないと、現在の文字が読み取られます。
-
-<a name="uo-getint-戻り値"></a>
-### 戻り値
-
-int — 現在のステータス ポイント、クライアント モデルの 0..65535。パーセンテージ、ID、スキル、ロックモード、bool ではありません。 0 は、欠落/削除された文字、またはアクセスできないオブジェクトも意味します。 == true ではなく、数値要件と比較してください。これはステータスの上限や修飾子のない保証された基本値ではありません。
-
-<a name="uo-getint-動作"></a>
-### 動作
-
-- サポートされているのは、self の () と明示的なオブジェクトの (ObjID) です。その他のオプションの引数はありません。
-- Player が存在し、破壊されていない場合は Player.Intelligence を読み取ります。それ以外の場合は、0。死んだキャラクターが存在しても、削除されたオブジェクトではありません。ステータスはHP、マナ、スタミナから計算されません。
-- GetStr/GetInt/GetDex は ObjID を受け入れます。 PlayerMobile データは self でのみ利用可能です。別の serial - 0、ロードされた mobile であっても。他人の特性を置き換えたり推測したりすることはありません。
-- スクリプトによって待機をキャンセルする機能を備えたゲーム ストリームの読み取りを呼び出します。ステータスを問い合わせたり、ターゲットをオープンしたり、パケットを送信したり、特性を変更したり、遅延を追加したりしません。
-- 呼び出しごとに、ローカル データが新たに読み取られます。変数にはスナップショットが保存されます。個々の読み取りは異なるサーバー更新を受信する場合があります。ゼロ以外の結果は接続をテストしません。ゼロには値を指定することも、データを指定しないこともできます。
-- UO と同等の特性名。これがない場合は、大文字と小文字が区別されません: `Int Intelligence GetInt GetIntelligence`。
-- ExecuteClientApiCompatibility.Arg は、まずオブジェクト名を解決し、次に数値を変換します。不明な非数値文字列は、ターゲットではなく変換エラーを引き起こします。 double は int に削減され、Array/void は 0 に削減されます。文字を選択するには、そのような変換ではなく、正しい serial を使用してください。
-
-<a name="uo-getint-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-getint-1ポイントの読み取りと表示---直接スクリプト"></a>
-#### 1。ポイントの読み取りと表示 - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- value には数値結果が格納されます。 Convert.ToStringは雑誌用にフォーマットするだけです。引数やキャラクターのアクションはありません。
-
-```csharp
-var value = UO.GetInt();
-UO.Print("Intelligence: " + Convert.ToString(value));
-```
-
-<a name="uo-getint-2-2-つの画像を比較---スクリプト関数"></a>
-#### 2。 2 つの画像を比較 - スクリプト関数
-
-**引数と実行の流れ：**
-
-- 前後に別々の 1000 ミリ秒。 UO.Wait を例に追加しました。 change=after-before には、正、ゼロ、または負の値を指定できます。それ自体では、すべての中間更新とワールドからの終了を区別しません。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.GetInt();
-    await Delay(1000);
-    var after = UO.GetInt();
-    var change = after - before;
-    UO.Print("Change: " + Convert.ToString(change));
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-```
-
-<a name="uo-getint-3完全な要件検証機能---スクリプト-クラス"></a>
-#### 3。完全な要件検証機能 - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- minimum=80 は要件の一例であり、クライアントの制限ではありません。 AttributeAtLeast(最小) は欠落文字を拒否し、特性を 1 回読み取って bool: true または false (>= 最小の場合) を返します。論理的な意味は、特性自体ではなく、比較によって与えられます。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(AttributeAtLeast(80)) == true))
-        {
-            UO.Print("Requirement met");
-        }
-        else
-        {
-            UO.Print("Requirement not met or no player");
-        }
-
-        return null;
-    }
-
-    dynamic AttributeAtLeast(dynamic minimum)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var value = UO.GetInt();
-        return value >= minimum;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<a name="uo-getint-4-serial-とオブジェクト名で文字を選択---直接スクリプト"></a>
-#### 4。 serial とオブジェクト名で文字を選択 - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- id は UO.Self() の結果であり、type ではありません。 AddObjectは、第2引数が指定されているため、IDをスコープなしでstatSubjectとして格納します。どちらの呼び出しも同じ文字を選択しますが、読み取りはアトミックではありません。
-
-```csharp
-var id = UO.Self();
-if (Truth(id != 0))
-{
-    UO.AddObject("statSubject", id);
-    var direct = UO.GetInt(id);
-    var byName = UO.GetInt("statSubject");
-    UO.Print("Direct: " + Convert.ToString(direct) + "; alias: " + Convert.ToString(byName));
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```

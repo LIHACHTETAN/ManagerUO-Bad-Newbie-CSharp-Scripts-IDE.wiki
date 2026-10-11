@@ -168,14 +168,14 @@ Gibt die aktuelle Anzahl der Haustiere/Anhänger des Charakters zurück.
 Gibt die maximale Anzahl an Haustieren/Anhängern zurück, die ein Charakter haben kann.
 
 <a id="api-uo-self"></a>
-### [UO.Self](DE-UO-Topic-character-Part-3#uo-self)
+### [UO.Self](DE-UO-Topic-character-Part-4#uo-self)
 
 [Charakter](DE-UO-Topic-character)
 
 Gibt serial (ID) des aktuellen Charakters (Spielers) zurück.
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](DE-UO-Topic-world-geometry#uo-worldnum)
+### [UO.WorldNum](DE-UO-Topic-world-geometry-Part-2#uo-worldnum)
 
 [Welt & Geometrie](DE-UO-Topic-world-geometry)
 

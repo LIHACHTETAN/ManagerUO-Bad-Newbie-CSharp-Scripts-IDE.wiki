@@ -6,6 +6,32 @@
 
 Permet à la méthode d'écrire le résultat dans le paramètre ; la méthode doit l'attribuer avant de revenir normalement. Dans le type générique, définit la covariance.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+if (int.TryParse("12", out int number))
+    System.Console.WriteLine(number);
+```
+
+Résultat:
+
+```text
+12
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

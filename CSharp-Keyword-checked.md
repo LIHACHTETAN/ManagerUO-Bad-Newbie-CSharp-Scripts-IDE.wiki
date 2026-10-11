@@ -6,6 +6,33 @@
 
 Увімкнює перевірку переповнення цілочисельної арифметики та відповідних перетворень у своєму лексичному контексті.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = int.MaxValue;
+try { System.Console.WriteLine(checked(value + 1)); }
+catch (System.OverflowException) { System.Console.WriteLine("Overflow"); }
+```
+
+Результат:
+
+```text
+Overflow
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

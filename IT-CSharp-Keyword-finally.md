@@ -6,6 +6,33 @@
 
 Esegue le azioni finali all'uscita dal tentativo, in particolare durante un'eccezione. Non garantito in caso di incidente.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+try { System.Console.WriteLine("Work"); }
+finally { System.Console.WriteLine("Cleanup"); }
+```
+
+Risultato:
+
+```text
+Work
+Cleanup
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

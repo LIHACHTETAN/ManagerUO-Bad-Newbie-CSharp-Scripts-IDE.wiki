@@ -108,6 +108,18 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ne pas utilis
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-canceltarget-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.CancelTarget");
+UO.CancelTarget();
+```
+
 <a name="uo-canceltarget-1-annuler-la-préparation---script-direct"></a>
 #### 1. Annuler la préparation - script direct
 
@@ -220,6 +232,18 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ne pas utilis
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-cancelwaittarget-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.CancelWaitTarget");
+UO.CancelWaitTarget();
+```
 
 <a name="uo-cancelwaittarget-1-annuler-la-préparation---script-direct"></a>
 #### 1. Annuler la préparation - script direct
@@ -334,6 +358,18 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ne pas utilis
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-clientrequestobjecttarget-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.ClientRequestObjectTarget");
+UO.ClientRequestObjectTarget();
+```
 
 <a name="uo-clientrequestobjecttarget-1-sélectionnez-un-élément-ou-un-personnage---script-direct"></a>
 #### 1. Sélectionnez un élément ou un personnage - script direct
@@ -469,6 +505,18 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ne pas utilis
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-clientrequesttiletarget-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.ClientRequestTileTarget");
+UO.ClientRequestTileTarget();
+```
+
 <a name="uo-clientrequesttiletarget-1-lire-les-coordonnées-de-la-tuile-sélectionnée---script-direct"></a>
 #### 1. Lire les coordonnées de la tuile sélectionnée - script direct
 
@@ -595,6 +643,18 @@ Tableau de cinq int : [0]=serial objet (0 près du sol/statique), [1]=graphic/t
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-clienttargetresponse-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.ClientTargetResponse();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-clienttargetresponse-1-sélectionnez-un-élément-ou-un-personnage---script-direct"></a>
 #### 1. Sélectionnez un élément ou un personnage - script direct
@@ -736,6 +796,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-clienttargetresponsepresent-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.ClientTargetResponsePresent();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-clienttargetresponsepresent-1-annuler-est-une-réponse-mais-pas-un-objet--script-simple"></a>
 #### 1. Annuler est une réponse, mais pas un objet – script simple
 
@@ -866,6 +938,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-iswaittargetactive-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.IsWaitTargetActive();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-iswaittargetactive-1-préparation-du-chèque---script-direct"></a>
 #### 1. Préparation du chèque - script direct
 
@@ -985,6 +1069,18 @@ int - serial/ID, pas type et non bool. 0 signifie l'absence d'un but-objet ; le 
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-lasttarget-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.LastTarget();
+UO.Print("LastTarget: " + Convert.ToString(result));
+```
 
 <a name="uo-lasttarget-1-lire-la-valeur-stockée---script-direct"></a>
 #### 1. Lire la valeur stockée - script direct
@@ -1113,6 +1209,18 @@ int est la coordonnée enregistrée de X, pas un pixel de l'écran. Avant/après
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-lasttargetx-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.LastTargetX();
+UO.Print("LastTargetX: " + Convert.ToString(result));
+```
+
 <a name="uo-lasttargetx-1-lire-la-valeur-stockée---script-direct"></a>
 #### 1. Lire la valeur stockée - script direct
 
@@ -1238,6 +1346,18 @@ int est la coordonnée enregistrée de Y, pas un pixel de l'écran. Avant/après
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-lasttargety-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.LastTargetY();
+UO.Print("LastTargetY: " + Convert.ToString(result));
+```
+
 <a name="uo-lasttargety-1-lire-la-valeur-stockée---script-direct"></a>
 #### 1. Lire la valeur stockée - script direct
 
@@ -1361,6 +1481,18 @@ Sans arguments string "graphic X Y Z" avec champs décimaux ; avec index - int 
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-lasttile-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.LastTile();
+UO.Print("LastTile: " + Convert.ToString(result));
+```
+
 <a name="uo-lasttile-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -1476,6 +1608,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-target-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.Target");
+UO.Target();
+```
+
 <a name="uo-target-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -1588,6 +1732,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-targetbyresource-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.TargetByResource");
+UO.TargetByResource("self", "0x0E21");
+```
+
 <a name="uo-targetbyresource-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -1691,6 +1847,18 @@ int - 32 bit ID du curseur, pas serial du dernier objet. S'il n'y a pas de curse
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-targetid-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.TargetID();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-targetid-1-imprimer-id-du-curseur-actif---script-direct"></a>
 #### 1. Imprimer ID du curseur actif - script direct
@@ -1813,6 +1981,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-targetpresent-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.TargetPresent();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-targetpresent-1-afficher-létat---script-direct"></a>
 #### 1. Afficher l'état - script direct
 
@@ -1929,6 +2109,18 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ne pas utilis
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-targettoobject-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.TargetToObject");
+UO.TargetToObject("self");
+```
 
 <a name="uo-targettoobject-1-répondre-à-open-sight---script-direct"></a>
 #### 1. Répondre à open Sight - script direct
@@ -2054,6 +2246,18 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ne pas utilis
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-targettotile-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.TargetToTile");
+UO.TargetToTile(0x0CCA, 1445, 1690, 0);
+```
+
 <a name="uo-targettotile-1-répondre-à-open-sight---script-direct"></a>
 #### 1. Répondre à open Sight - script direct
 
@@ -2177,6 +2381,18 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ne pas utilis
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-targettoxyz-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.TargetToXYZ");
+UO.TargetToXYZ(1445, 1690, 0);
+```
+
 <a name="uo-targettoxyz-1-répondre-à-open-sight---script-direct"></a>
 #### 1. Répondre à open Sight - script direct
 
@@ -2296,6 +2512,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-targeting-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Targeting();
+UO.Print("Targeting: " + Convert.ToString(result));
+```
+
 <a name="uo-targeting-1-afficher-létat---script-direct"></a>
 #### 1. Afficher l'état - script direct
 
@@ -2412,6 +2640,18 @@ int — la valeur de UO.Timer au moment de la préparation, en dixièmes de seco
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-tickstarget-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.TicksTarget();
+UO.Print("TicksTarget: " + Convert.ToString(result));
+```
+
 <a name="uo-tickstarget-1-rappelez-vous-le-moment-de-la-préparation---script-direct"></a>
 #### 1. Rappelez-vous le moment de la préparation - script direct
 
@@ -2525,6 +2765,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-waitforclienttargetresponse-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.WaitForClientTargetResponse(5000);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-waitforclienttargetresponse-1-sélectionnez-un-élément-ou-un-personnage---script-direct"></a>
 #### 1. Sélectionnez un élément ou un personnage - script direct
@@ -2668,6 +2920,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-waitfortarget-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.WaitForTarget(3000);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-waitfortarget-1-attendez-la-vue-des-compétences---script-direct"></a>
 #### 1. Attendez la vue des compétences - script direct
 
@@ -2794,6 +3058,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-waittarget-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.WaitTarget");
+UO.WaitTarget("self");
+```
+
 <a name="uo-waittarget-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -2895,6 +3171,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-waittargetground-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.WaitTargetGround");
+UO.WaitTargetGround("0x0E21");
+```
+
 <a name="uo-waittargetground-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -2995,6 +3283,18 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ne pas utilis
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-waittargetlast-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.WaitTargetLast");
+UO.WaitTargetLast();
+```
 
 <a name="uo-waittargetlast-1-préparer-la-cible---script-direct"></a>
 #### 1. Préparer la cible - script direct
@@ -3116,6 +3416,18 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ne pas utilis
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-waittargetobject-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.WaitTargetObject");
+UO.WaitTargetObject("self");
+```
 
 <a name="uo-waittargetobject-1-pré-sélectionnez-vous-pour-une-compétence---script-direct"></a>
 #### 1. Pré-sélectionnez-vous pour une compétence - script direct
@@ -3239,6 +3551,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-waittargetobjecttype-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.WaitTargetObjectType");
+UO.WaitTargetObjectType("self", "0x0E21");
+```
+
 <a name="uo-waittargetobjecttype-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -3339,6 +3663,18 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ne pas utilis
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-waittargetself-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.WaitTargetSelf");
+UO.WaitTargetSelf();
+```
 
 <a name="uo-waittargetself-1-préparer-la-cible---script-direct"></a>
 #### 1. Préparer la cible - script direct
@@ -3466,6 +3802,18 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ne pas utilis
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-waittargettile-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.WaitTargetTile");
+UO.WaitTargetTile("lasttile");
+```
+
 <a name="uo-waittargettile-1-coordonnées-sans-graphic---script-direct"></a>
 #### 1. Coordonnées sans graphic - script direct
 
@@ -3569,6 +3917,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-waittargettype-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.WaitTargetType");
+UO.WaitTargetType("0x0E21");
+```
 
 <a name="uo-waittargettype-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
@@ -3675,6 +4035,18 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ne pas utilis
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-waittargetxyz-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.WaitTargetXYZ");
+UO.WaitTargetXYZ(1445, 1690, 0);
+```
 
 <a name="uo-waittargetxyz-1-spécifier-un-point-dans-le-monde---script-direct"></a>
 #### 1. Spécifier un point dans le monde - script direct

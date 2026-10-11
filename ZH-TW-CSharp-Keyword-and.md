@@ -6,6 +6,32 @@
 
 組合影像：兩者必須匹配。这是一个模式组合器，而不是逻辑运算符 &&。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = 15;
+System.Console.WriteLine(value is > 10 and < 20);
+```
+
+結果:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

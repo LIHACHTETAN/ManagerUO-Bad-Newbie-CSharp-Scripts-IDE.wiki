@@ -90,6 +90,18 @@ void - 無值。這是一個寫入請求，而不是true/false或伺服器確認
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-bookcleartext-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.BookClearText");
+UO.BookClearText();
+```
+
 <a name="uo-bookcleartext-1直接應用-直接腳本"></a>
 #### 1。直接應用-直接腳本
 
@@ -198,6 +210,18 @@ string — 由換行符號分隔的頁行，最後沒有空白行。如果工作
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-bookgetpagetext-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.BookGetPageText(1);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-bookgetpagetext-1直接應用-直接腳本"></a>
 #### 1。直接應用-直接腳本
@@ -322,6 +346,18 @@ void - 無值。這是一個寫入請求，而不是true/false或伺服器確認
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-booksetheader-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.BookSetHeader");
+UO.BookSetHeader("Mining route", "Alice");
+```
+
 <a name="uo-booksetheader-1直接應用-直接腳本"></a>
 #### 1。直接應用-直接腳本
 
@@ -437,6 +473,18 @@ void - 無值。這是一個寫入請求，而不是true/false或伺服器確認
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-booksetpagetext-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.BookSetPageText");
+UO.BookSetPageText(2, "Camp A");
+```
 
 <a name="uo-booksetpagetext-1直接應用-直接腳本"></a>
 #### 1。直接應用-直接腳本
@@ -582,6 +630,18 @@ void - 無值。這是一個寫入請求，而不是true/false或伺服器確認
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-booksettext-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.BookSetText");
+UO.BookSetText("Camp A\nReturn home");
+```
 
 <a name="uo-booksettext-1直接應用-直接腳本"></a>
 #### 1。直接應用-直接腳本

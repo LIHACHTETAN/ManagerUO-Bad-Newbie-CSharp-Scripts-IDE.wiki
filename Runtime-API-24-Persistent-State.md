@@ -490,7 +490,7 @@ Operates on the active C#/ClassicUO runtime, network or profile state through th
 У поточній реалізації приймає точний рядок "character" та повертає ім'я свого персонажа. Для будь-якого іншого значення повертає рядок "UNKNOWN". Це не команда вікна Info та не універсальний запит довільної властивості.
 
 <a id="api-uo-getint"></a>
-### [UO.GetInt](UO-Topic-character#uo-getint)
+### [UO.GetInt](UO-Topic-character-Part-2#uo-getint)
 
 [Персонаж](UO-Topic-character)
 
@@ -756,14 +756,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-isfemale"></a>
-### [UO.IsFemale](UO-Topic-character-Part-2#uo-isfemale)
+### [UO.IsFemale](UO-Topic-character-Part-3#uo-isfemale)
 
 [Персонаж](UO-Topic-character)
 
 true, якщо для обраного персонажа або істоти встановлено прапор жіночої статі; інакше false.
 
 <a id="api-uo-isflying"></a>
-### [UO.IsFlying](UO-Topic-character-Part-2#uo-isflying)
+### [UO.IsFlying](UO-Topic-character-Part-3#uo-isflying)
 
 [Персонаж](UO-Topic-character)
 
@@ -1057,14 +1057,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 У цій реалізації змінює лише три іменовані настройки: finddistance (відстань пошуку), grabdelay (затримка перенесення в мс), equipfordress (режим екіпірування при Dress). Імена порівнюються без урахування регістру. Числове та рядкове навантаження використовують один шлях; рядок підтримує 0x/0X, неправильне число перетворюється на 0. Невідоме ім'я не змінює налаштування та не викликає помилки. Це не універсальний setter всіх 310 runtime значень.
 
 <a id="api-uo-setarextparams"></a>
-### [UO.SetARExtParams](UO-Topic-character-Part-3#uo-setarextparams)
+### [UO.SetARExtParams](UO-Topic-character-Part-4#uo-setarextparams)
 
 [Персонаж](UO-Topic-character)
 
 The values are no longer stored as inert runtime-only strings. C# passes them into the actual ClassicUO reconnect selection pipeline:
 
 <a id="api-uo-setarm"></a>
-### [UO.SetArm](UO-Topic-character-Part-3#uo-setarm)
+### [UO.SetArm](UO-Topic-character-Part-4#uo-setarm)
 
 [Персонаж](UO-Topic-character)
 
@@ -1155,14 +1155,14 @@ Registers a repeating handler through the same live-state event engine as `UO.Se
 Controls automatic diagnostic output to the Info Window. When silent mode is disabled (`false`), Gump description/query helpers may both return their data and mirror the lines into the Info Window. When silent mode is enabled (`true`), those helpers return data without automatic Info Window output.
 
 <a id="api-uo-setstatlockstate"></a>
-### [UO.SetStatLockState](UO-Topic-character-Part-3#uo-setstatlockstate)
+### [UO.SetStatLockState](UO-Topic-character-Part-4#uo-setstatlockstate)
 
 [Персонаж](UO-Topic-character)
 
 Надсилає серверу запит на зміну стану блокування характеристики персонажа.
 
 <a id="api-uo-setstatstate"></a>
-### [UO.SetStatState](UO-Topic-character-Part-3#uo-setstatstate)
+### [UO.SetStatState](UO-Topic-character-Part-4#uo-setstatstate)
 
 [Персонаж](UO-Topic-character)
 

@@ -6,6 +6,39 @@
 
 購読解除を処理するイベント ハンドラー。値にはハンドラーデリゲートが含まれます。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var source = new Source();
+System.Action handler = () => { };
+source.Changed += handler;
+source.Changed -= handler;
+class Source
+{
+    public event System.Action Changed { add { System.Console.WriteLine("Add"); } remove { System.Console.WriteLine("Remove"); } }
+}
+```
+
+結果:
+
+```text
+Add
+Remove
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

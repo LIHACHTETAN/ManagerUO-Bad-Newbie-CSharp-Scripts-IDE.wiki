@@ -6,6 +6,30 @@
 
 형식에서 허용하는 경우 캐스팅 없이 암시적 변환이 수행됩니다. 명시적인 내용은 `(Type)value`로 작성됩니다. 숫자를 캐스팅한다고 해서 문자열 구문 분석이 대체되는 것은 아닙니다. `TryParse`을 사용하면 예외 없이 텍스트를 확인할 수 있으며, `checked`는 정수 오버플로를 감지합니다.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+if (int.TryParse("12", out int count))
+    System.Console.WriteLine(count + 1);
+```
+
+결과:
+
+```text
+13
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int number = 42;
 double wide = number;
@@ -30,3 +54,4 @@ UO.Print(limit.ToString());
 ```
 
 공식 문서: [값 변환 및 구문 분석 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/types/casting-and-type-conversions).
+

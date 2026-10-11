@@ -4,7 +4,37 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-Declares a custom transformation that requires an explicit cast; may lose data or verify login.
+Declares a user-defined conversion that requires an explicit cast. It may validate input or lose information.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Count count = (Count)7;
+System.Console.WriteLine(count.Value);
+readonly record struct Count(int Value)
+{
+    public static explicit operator Count(int value) => new(value);
+}
+```
+
+Result:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

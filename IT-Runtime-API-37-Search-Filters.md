@@ -84,14 +84,14 @@ Rimuove le proprietà specificate dal set da ignorare specificato per la ricerca
 Restituisce l'elenco corrente da ignorare (riempito con Ignore , cancellato con IgnoreReset ).
 
 <a id="api-uo-ignore"></a>
-### [UO.Ignore](IT-UO-Topic-search#uo-ignore)
+### [UO.Ignore](IT-UO-Topic-search-Part-2#uo-ignore)
 
 [Cerca](IT-UO-Topic-search)
 
 Aggiunge l'oggetto specificato all'elenco da ignorare.
 
 <a id="api-uo-ignoreoff"></a>
-### [UO.IgnoreOff](IT-UO-Topic-search#uo-ignoreoff)
+### [UO.IgnoreOff](IT-UO-Topic-search-Part-2#uo-ignoreoff)
 
 [Cerca](IT-UO-Topic-search)
 

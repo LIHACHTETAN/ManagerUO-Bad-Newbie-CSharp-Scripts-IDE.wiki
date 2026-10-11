@@ -90,6 +90,18 @@ void - no value. This is a write request, not true/false or a server confirmatio
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-bookcleartext-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.BookClearText");
+UO.BookClearText();
+```
+
 <a name="uo-bookcleartext-1-direct-application---direct-script"></a>
 #### 1. Direct application - direct script
 
@@ -198,6 +210,18 @@ string — page lines separated by a newline character, without empty lines at t
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-bookgetpagetext-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.BookGetPageText(1);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-bookgetpagetext-1-direct-application---direct-script"></a>
 #### 1. Direct application - direct script
@@ -322,6 +346,18 @@ void - no value. This is a write request, not true/false or a server confirmatio
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-booksetheader-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.BookSetHeader");
+UO.BookSetHeader("Mining route", "Alice");
+```
+
 <a name="uo-booksetheader-1-direct-application---direct-script"></a>
 #### 1. Direct application - direct script
 
@@ -437,6 +473,18 @@ void - no value. This is a write request, not true/false or a server confirmatio
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-booksetpagetext-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.BookSetPageText");
+UO.BookSetPageText(2, "Camp A");
+```
 
 <a name="uo-booksetpagetext-1-direct-application---direct-script"></a>
 #### 1. Direct application - direct script
@@ -582,6 +630,18 @@ void - no value. This is a write request, not true/false or a server confirmatio
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-booksettext-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.BookSetText");
+UO.BookSetText("Camp A\nReturn home");
+```
 
 <a name="uo-booksettext-1-direct-application---direct-script"></a>
 #### 1. Direct application - direct script

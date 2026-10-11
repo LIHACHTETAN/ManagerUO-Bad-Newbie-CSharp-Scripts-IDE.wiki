@@ -6,6 +6,34 @@
 
 Berechnet Summe, Differenz, Produkt, Quotient und Rest. Bei der Ganzzahldivision wird der Bruchteil verworfen; unary +/− setzt das Vorzeichen.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(7 / 2);
+double quotient = 7.0 / 2;
+System.Console.WriteLine(quotient.ToString(System.Globalization.CultureInfo.InvariantCulture));
+```
+
+Ergebnis:
+
+```text
+3
+3.5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

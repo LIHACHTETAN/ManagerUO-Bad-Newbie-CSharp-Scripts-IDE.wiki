@@ -6,6 +6,34 @@
 
 Створює змінену копію record, struct або анонімного об’єкта. Вкладені посилання копіюються поверхнево.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var original = new Item("ore", 1);
+var copy = original with { Count = 3 };
+System.Console.WriteLine($"{original.Count}:{copy.Count}");
+record Item(string Name, int Count);
+```
+
+Результат:
+
+```text
+1:3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

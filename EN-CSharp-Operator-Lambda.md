@@ -4,7 +4,33 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-Declares an anonymous function or a concise expression-bodied member. The parameters and result type are inferred from the context when possible.
+`=>` introduces an expression lambda or the body of an expression-bodied member. Parameter and result types can be inferred from the context when appropriate.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Func<int, int> twice = value => value * 2;
+System.Console.WriteLine(twice(4));
+```
+
+Result:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

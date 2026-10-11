@@ -4,7 +4,34 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-In the parameter passes a read-only link; sets contravariance in the generic declaration; in foreach and LINQ separates the element from the sequence.
+Passes a read-only reference when used on a parameter; declares contravariance on a generic type parameter; separates the item from its sequence in foreach and LINQ.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Double(in int value) => value * 2;
+int count = 3;
+System.Console.WriteLine(Double(in count));
+```
+
+Result:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

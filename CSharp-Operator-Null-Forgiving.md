@@ -6,6 +6,32 @@
 
 Повідомляє nullable-аналізу, що вираз розглядається як non-null. Не перевіряє значення і не захищає від NullReferenceException.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = "ore";
+System.Console.WriteLine(name!.Length);
+```
+
+Результат:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

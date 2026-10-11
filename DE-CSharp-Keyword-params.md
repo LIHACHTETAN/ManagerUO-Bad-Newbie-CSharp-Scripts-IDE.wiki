@@ -6,6 +6,37 @@
 
 Ermöglicht Aufrufe mit unterschiedlicher Anzahl von Argumenten; übergibt ein Array oder eine unterstützte Sammlungsform. Ist der letzte Parameter der Methode.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Sum(params int[] values)
+{
+    int total = 0;
+    foreach (int value in values) total += value;
+    return total;
+}
+System.Console.WriteLine(Sum(1, 2, 3));
+```
+
+Ergebnis:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

@@ -6,6 +6,34 @@
 
 Calcola somma, differenza, prodotto, quoziente e resto. La divisione intera scarta la parte frazionaria; unario +/− imposta il segno.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(7 / 2);
+double quotient = 7.0 / 2;
+System.Console.WriteLine(quotient.ToString(System.Globalization.CultureInfo.InvariantCulture));
+```
+
+Risultato:
+
+```text
+3
+3.5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

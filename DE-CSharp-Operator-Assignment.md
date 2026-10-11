@@ -6,6 +6,33 @@
 
 Speichert den Wert in einer Variablen oder einem beschreibbaren Element. Zusammengesetzte Formulare wenden die Operation an und zeichnen das Ergebnis auf, ohne die Berechnung der linken Seite zu duplizieren.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 2;
+count += 3;
+System.Console.WriteLine(count);
+```
+
+Ergebnis:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

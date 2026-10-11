@@ -6,6 +6,34 @@
 
 Позначає клас, який не створюється безпосередньо, або член без реалізації, обов’язковий для не-abstract нащадка.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Shape shape = new Square();
+System.Console.WriteLine(shape.Area);
+abstract class Shape { public abstract int Area { get; } }
+class Square : Shape { public override int Area => 4; }
+```
+
+Результат:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

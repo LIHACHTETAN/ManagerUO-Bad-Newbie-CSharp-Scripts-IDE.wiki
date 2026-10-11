@@ -6,6 +6,36 @@
 
 Crea un objeto; cómo un modificador oculta explícitamente un miembro heredado; ya que la restricción genérica requiere un constructor abierto sin parámetros.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var child = new Child();
+System.Console.WriteLine(child.Label);
+System.Console.WriteLine(((Parent)child).Label);
+class Parent { public string Label => "Parent"; }
+class Child : Parent { public new string Label => "Child"; }
+```
+
+Resultado:
+
+```text
+Child
+Parent
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

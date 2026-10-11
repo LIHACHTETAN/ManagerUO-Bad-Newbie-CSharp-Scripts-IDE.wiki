@@ -6,6 +6,31 @@
 
 `System.IO` stellt Dateien, Verzeichnisse und Streams bereit. `Path.Combine` verbindet Pfade, `File` funktioniert mit gesamten Inhalten, `Stream` funktioniert mit einer Folge von Bytes. Die Kodierung bestimmt, wie der Text konvertiert wird. Übergeben Sie für asynchrone Vorgänge ein Abbruchtoken.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var counts = new int[] { 2, 3 };
+string json = System.Text.Json.JsonSerializer.Serialize(counts);
+System.Console.WriteLine(json);
+```
+
+Ergebnis:
+
+```text
+[2,3]
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 using System.IO;
 using System.Text;
@@ -33,3 +58,4 @@ UO.Print(restored?.Mode ?? "missing");
 Der relative Pfad hängt vom Arbeitsverzeichnis des Prozesses ab. JSON speichert Daten und führt keinen C#-Code aus. Wählen Sie eine Serialisierung, die Ihren Eigenschaften, Konstruktoren und Benennungseinstellungen entspricht.
 
 Offizielle Dokumentation: [Dateien, Streams und JSON – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/file-system/).
+

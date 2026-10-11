@@ -6,6 +6,39 @@
 
 구독 취소를 처리하는 이벤트 핸들러입니다. 값에는 처리기 대리자가 포함되어 있습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var source = new Source();
+System.Action handler = () => { };
+source.Changed += handler;
+source.Changed -= handler;
+class Source
+{
+    public event System.Action Changed { add { System.Console.WriteLine("Add"); } remove { System.Console.WriteLine("Remove"); } }
+}
+```
+
+결과:
+
+```text
+Add
+Remove
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

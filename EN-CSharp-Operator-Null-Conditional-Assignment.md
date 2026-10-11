@@ -6,6 +6,35 @@
 
 In C# 14 null-conditional access can be the left part of the assignment. If receiver is null, the right part is not calculated.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[]? values = null;
+int calls = 0;
+int Compute() { calls++; return 7; }
+values?[0] = Compute();
+System.Console.WriteLine(calls);
+```
+
+Result:
+
+```text
+0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

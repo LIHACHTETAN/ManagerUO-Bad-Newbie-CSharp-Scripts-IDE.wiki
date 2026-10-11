@@ -6,6 +6,35 @@
 
 値 type を宣言: 代入により値がコピーされます。小さな不変構造は、座標と結果に便利です。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Point original = new() { X = 2 };
+Point copy = original;
+copy.X = 9;
+System.Console.WriteLine($"{original.X}:{copy.X}");
+struct Point { public int X; }
+```
+
+結果:
+
+```text
+2:9
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

@@ -109,6 +109,8 @@ void - 결과가 없습니다. 알 수 없는 이름 CallSub로 인해 오류가
 <a name="uo-callsub-동작"></a>
 ### 동작
 
+`UO.FunRunning(name) == 0`은 취소 요청 직후에도 나타날 수 있습니다. 이전 callback의 `finally` 블록이 끝났다는 뜻은 아닙니다. 이전 작업자가 실제로 종료할 때까지 같은 로컬 이름에 대한 다른 `CallSub` 또는 `Exec`는 건너뜁니다.
+
 - 등록과 작업은 동일한 실행에 속합니다. 다른 캐릭터, 프로필 또는 후속 실행에는 자체 레지스트리가 있습니다.
 - RegisterRoutine는 `Action`, `Func<Task>` 또는 Exec에 대한 문자열 인수 배열이 있는 대리자를 허용합니다. 등록을 제거하면 코드가 실행되지 않으며 더 이상 이름을 검색할 수 없습니다.
 - 도우미가 필요한 동안 기본 스크립트는 활성 상태로 유지되어야 합니다. 완료 후에는 작업이 취소되고 등록 및 구독이 해제됩니다.
@@ -124,6 +126,17 @@ void - 결과가 없습니다. 알 수 없는 이름 CallSub로 인해 오류가
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-callsub-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+```csharp
+RegisterRoutine("Hello", () => UO.Print("Hello from a routine"));
+UO.CallSub("Hello");
+while (UO.FunRunning("Hello") != 0) await WaitAsync(25);
+```
 
 <a name="uo-callsub-1-관찰자를-시작하고-main---직접-스크립트를-계속합니다"></a>
 #### 1. 관찰자를 시작하고 Main - 직접 스크립트를 계속합니다.
@@ -320,6 +333,18 @@ int YYMMDD: 2026-09-30 -> 260930. 구분 기호나 선행 0이 저장되어 있�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-date-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.Date();
+UO.Print("Date: " + Convert.ToString(result));
+```
+
 <a name="uo-date-1-일일-자원-수집-시리즈-이름-지정---직접-스크립트"></a>
 #### 1. 일일 자원 수집 시리즈 이름 지정 - 직접 스크립트
 
@@ -436,6 +461,8 @@ void: 결과가 없습니다. 제어권을 반환한다고 해서 게임 시작�
 <a name="uo-exec-동작"></a>
 ### 동작
 
+`UO.FunRunning(name) == 0`은 취소 요청 직후에도 나타날 수 있습니다. 이전 callback의 `finally` 블록이 끝났다는 뜻은 아닙니다. 이전 작업자가 실제로 종료할 때까지 같은 로컬 이름에 대한 다른 `CallSub` 또는 `Exec`는 건너뜁니다.
+
 - 로컬 레지스트리 RegisterRoutine가 먼저 확인됩니다. "Name args", "exec Name args" 및 "_exec Name args"가 지원됩니다. 대리자는 string[]를 받습니다. 인수 42는 문자열 "42"로 유지되고 '00123'은 선행 0을 유지합니다. 작은따옴표나 큰따옴표는 인수를 공백으로 연결합니다. ''는 빈 문자열을 지정합니다. 닫히지 않은 견적으로 인해 오류가 발생합니다. 이 경로에서는 백슬래시가 그대로 유지됩니다. 미리 작성된 명령 텍스트 내에서는 C# 이스케이프 구문을 사용하지 마세요.
 - 로컬 대리자는 비동기적으로 실행됩니다. 완료될 때까지 기다리려면 FunRunning 및 WaitAsync를 사용하세요. 활성 이름을 다시 시작해도 복사본이 생성되지 않으며 일시 중지가 제거되지 않습니다. 도우미 오류는 체크포인트에서 기본 스크립트로 전달됩니다.
 - 명시적으로 로드된 파일 항목은 자체 Args 및 수명을 사용하여 현재 관리자에 의해 시작됩니다. 시작 요청을 수락한다고 해서 파일 작업이 완료된 것은 아닙니다.
@@ -451,6 +478,17 @@ void: 결과가 없습니다. 제어권을 반환한다고 해서 게임 시작�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-exec-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+```csharp
+RegisterRoutine("Hello", () => UO.Print("Hello from a routine"));
+UO.Exec("exec Hello");
+while (UO.FunRunning("Hello") != 0) await WaitAsync(25);
+```
 
 <a name="uo-exec-1-선택한-스킬-사용---직접-스크립트"></a>
 #### 1. 선택한 스킬 사용 - 직접 스크립트
@@ -588,6 +626,8 @@ int: 1 - 조건이 충족됨, 0 - 충족되지 않음. 여러 검사에 필요�
 <a name="uo-funrunning-동작"></a>
 ### 동작
 
+`UO.FunRunning(name) == 0`은 취소 요청 직후에도 나타날 수 있습니다. 이전 callback의 `finally` 블록이 끝났다는 뜻은 아닙니다. 이전 작업자가 실제로 종료할 때까지 같은 로컬 이름에 대한 다른 `CallSub` 또는 `Exec`는 건너뜁니다.
+
 - 등록과 작업은 동일한 실행에 속합니다. 다른 캐릭터, 프로필 또는 후속 실행에는 자체 레지스트리가 있습니다.
 - RegisterRoutine는 `Action`, `Func<Task>` 또는 Exec에 대한 문자열 인수 배열이 있는 대리자를 허용합니다. 등록을 제거하면 코드가 실행되지 않으며 더 이상 이름을 검색할 수 없습니다.
 - 도우미가 필요한 동안 기본 스크립트는 활성 상태로 유지되어야 합니다. 완료 후에는 작업이 취소되고 등록 및 구독이 해제됩니다.
@@ -603,6 +643,18 @@ int: 1 - 조건이 충족됨, 0 - 충족되지 않음. 여러 검사에 필요�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-funrunning-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+```csharp
+RegisterRoutine("Hello", async () => await WaitAsync(100));
+UO.CallSub("Hello");
+UO.Print("Running flag: " + UO.FunRunning("Hello"));
+while (UO.FunRunning("Hello") != 0) await WaitAsync(25);
+```
 
 <a name="uo-funrunning-1-오버레이-없이-등록된-관찰자-실행---직접-스크립트"></a>
 #### 1. 오버레이 없이 등록된 관찰자 실행 - 직접 스크립트
@@ -746,6 +798,18 @@ int 1 — PauseScriptsOnDisconnect 활성화; 0 - 비활성화되었습니다.
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getpausescriptondisconnectstatus-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.GetPauseScriptOnDisconnectStatus();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getpausescriptondisconnectstatus-1-읽기-설정---직접-스크립트"></a>
 #### 1. 읽기 설정 - 직접 스크립트
 
@@ -851,6 +915,18 @@ string: 표시 이름 또는 색인이 없는 경우 ""입니다. 기존 실행�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getscriptname-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetScriptName(0);
+UO.Print("GetScriptName: " + Convert.ToString(result));
+```
 
 <a name="uo-getscriptname-1-첫-번째-호출-및-결과---직접-스크립트"></a>
 #### 1. 첫 번째 호출 및 결과 - 직접 스크립트
@@ -979,6 +1055,18 @@ string: 원본 파일의 저장된 경로 또는 색인이 없는 경우 ""입�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getscriptpath-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetScriptPath(0);
+UO.Print("GetScriptPath: " + Convert.ToString(result));
+```
 
 <a name="uo-getscriptpath-1-첫-번째-호출-및-결과---직접-스크립트"></a>
 #### 1. 첫 번째 호출 및 결과 - 직접 스크립트
@@ -1112,6 +1200,18 @@ int - 상태 코드: 0 = 알 수 없음/알 수 없음, 1 = 실행 중, 2 = 일�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getscriptstate-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetScriptState(0);
+UO.Print("GetScriptState: " + Convert.ToString(result));
+```
 
 <a name="uo-getscriptstate-1-첫-번째-호출-및-결과---직접-스크립트"></a>
 #### 1. 첫 번째 호출 및 결과 - 직접 스크립트
@@ -1256,6 +1356,18 @@ int >= 0: 일시 중지된 실행을 포함한 활성 실행 수입니다. 이�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getscriptscount-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetScriptsCount();
+UO.Print("GetScriptsCount: " + Convert.ToString(result));
+```
+
 <a name="uo-getscriptscount-1-첫-번째-호출-및-결과---직접-스크립트"></a>
 #### 1. 첫 번째 호출 및 결과 - 직접 스크립트
 
@@ -1382,6 +1494,18 @@ int 배열: 인덱스 0..N-1 또는 빈 배열. 요소는 이름이나 텍스트
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getscriptslist-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.GetScriptsList();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getscriptslist-1-첫-번째-호출-및-결과---직접-스크립트"></a>
 #### 1. 첫 번째 호출 및 결과 - 직접 스크립트
@@ -1528,6 +1652,18 @@ int: 1 (true) Process.Start가 프로세스 객체를 반환한 경우; 그렇�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-launch-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.Launch("loot-report.txt");
+UO.Print("Launch: " + Convert.ToString(result));
+```
+
 <a name="uo-launch-1-미리-만들어진-마이닝-보고서-열기---직접-스크립트"></a>
 #### 1. 미리 만들어진 마이닝 보고서 열기 - 직접 스크립트
 
@@ -1638,6 +1774,17 @@ void - 반환 값이 없습니다. 호출을 true/1와 비교하지 마세요. G
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-pauseresumescript-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+```csharp
+for (int index = 0; index < UO.GetScriptsCount(); index++)
+    if (UO.GetScriptName(index) == "Worker")
+    { UO.PauseResumeScript(index); break; }
+```
 
 <a name="uo-pauseresumescript-1-이름으로-일시중지-전환---직접-스크립트"></a>
 #### 1. 이름으로 일시중지 전환 - 직접 스크립트
@@ -1826,6 +1973,17 @@ C#에서 핸들러는 명시적으로 등록되어야 합니다: RegisterRoutine
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-setevent-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+```csharp
+RegisterRoutine("HealthChanged", () => UO.Print("HP changed"));
+UO.SetEvent("ChangeHitPoints", true, false, "HealthChanged");
+await WaitAsync(5000);
+```
 
 <a name="uo-setevent-1-사망-후-불완전한-대상을-한-번-취소---직접-스크립트"></a>
 #### 1. 사망 후 불완전한 대상을 한 번 취소 - 직접 스크립트
@@ -2020,6 +2178,17 @@ C#에서 핸들러는 명시적으로 등록되어야 합니다: RegisterRoutine
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-seteventproc-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+```csharp
+RegisterRoutine("HealthChanged", () => UO.Print("HP changed"));
+UO.SetEventProc("ChangeHitPoints", "HealthChanged");
+await WaitAsync(5000);
+```
+
 <a name="uo-seteventproc-1-10초-동안-상태-변화-모니터링---직접-스크립트"></a>
 #### 1. 10초 동안 상태 변화 모니터링 - 직접 스크립트
 
@@ -2204,6 +2373,18 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-setpausescriptondisconnectstatus-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.SetPauseScriptOnDisconnectStatus");
+UO.SetPauseScriptOnDisconnectStatus(1);
+```
+
 <a name="uo-setpausescriptondisconnectstatus-1-직접-통화---직접-스크립트"></a>
 #### 1. 직접 통화 - 직접 스크립트
 
@@ -2306,6 +2487,17 @@ void - 반환 값이 없습니다. 호출을 true/1와 비교하지 마세요. G
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-setscriptname-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+```csharp
+for (int index = 0; index < UO.GetScriptsCount(); index++)
+    if (UO.GetScriptName(index) == "Worker")
+    { UO.SetScriptName(index, "Worker renamed"); break; }
+```
 
 <a name="uo-setscriptname-1-작업에-명확한-이름을-지정하세요---직접-스크립트"></a>
 #### 1. 작업에 명확한 이름을 지정하세요 - 직접 스크립트
@@ -2474,6 +2666,18 @@ int: 실행이 승인된 후 활성 실행 횟수; 65535 (0xFFFF) = 시작 오�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-startscript-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.StartScript("Scripts/Worker.csx");
+UO.Print("StartScript: " + Convert.ToString(result));
+```
+
 <a name="uo-startscript-1-첫-번째-호출-및-결과---직접-스크립트"></a>
 #### 1. 첫 번째 호출 및 결과 - 직접 스크립트
 
@@ -2616,6 +2820,18 @@ void - 반환 값이 없습니다. 호출을 true/1와 비교하지 마세요. G
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-stopallscripts-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.StopAllScripts");
+UO.StopAllScripts();
+```
+
 <a name="uo-stopallscripts-1-무조건-일반-중지---직접-스크립트"></a>
 #### 1. 무조건 일반 중지 - 직접 스크립트
 
@@ -2727,6 +2943,17 @@ void - 반환 값이 없습니다. 호출을 true/1와 비교하지 마세요. G
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-stopscript-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+```csharp
+for (int index = 0; index < UO.GetScriptsCount(); index++)
+    if (UO.GetScriptName(index) == "Worker")
+    { UO.StopScript(index); break; }
+```
 
 <a name="uo-stopscript-1-하나의-프로시저-중지---직접-스크립트"></a>
 #### 1. 하나의 프로시저 중지 - 직접 스크립트
@@ -2902,6 +3129,16 @@ int: 1 - 조건이 충족됨, 0 - 충족되지 않음. 여러 검사에 필요�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-subexists-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+```csharp
+RegisterRoutine("Hello", () => UO.Print("Hello"));
+UO.Print("Registered flag: " + UO.SubExists("Hello"));
+```
 
 <a name="uo-subexists-1-사용-가능한-선택적-절차-실행---직접-스크립트"></a>
 #### 1. 사용 가능한 선택적 절차 실행 - 직접 스크립트
@@ -3080,7 +3317,7 @@ void UO.Terminate(object? arg0);
 <a name="uo-terminate-매개변수"></a>
 ### 매개변수
 
-- `subrutineName` - 선택적 문자열: 실행 중인 프로시저의 이름(예: Harvest) 또는 디렉터리의 정확한 키(예: Harvest.csx::Main)입니다. 사례는 중요하지 않습니다. "all"은 모두 중지를 의미하며 UO.TerminateAll()와 같습니다. 인수가 없는 것처럼 빈 문자열은 마지막으로 실행 중인 프로시저를 선택합니다. 알 수 없는 비어 있지 않은 이름은 아무것도 중지하지 않습니다.
+- `subrutineName` — 선택적 문자열입니다. 인수가 없거나 빈 문자열이면 마지막으로 시작한 파일을 선택하며, "all"은 모든 실행의 취소를 요청합니다. C# 파일은 `harvest.csx::Main`과 같은 카탈로그의 정확한 키를 사용하세요. `Harvest` 같은 로컬 callback 이름은 `RegisterRoutine`으로 명시적으로 등록한 후에만 작동합니다. 파일에는 하나의 `Main` 진입점이 있으며 클래스의 각 메서드가 자동으로 별도 실행 가능한 프로시저가 되지는 않습니다.
 
 <a name="uo-terminate-반환값"></a>
 ### 반환값
@@ -3089,6 +3326,8 @@ void: 명령은 숫자를 반환하지 않으며 작업자 스레드가 종료�
 
 <a name="uo-terminate-동작"></a>
 ### 동작
+
+`UO.FunRunning(name) == 0`은 취소 요청 직후에도 나타날 수 있습니다. 이전 callback의 `finally` 블록이 끝났다는 뜻은 아닙니다. 이전 작업자가 실제로 종료할 때까지 같은 로컬 이름에 대한 다른 `CallSub` 또는 `Exec`는 건너뜁니다.
 
 - UO.Terminate()는 이름, 편집기 줄, 마지막 작업 시간 또는 표시 순서가 아닌 실행 순서로 프로시저를 선택합니다. 일시 중지된 프로시저도 실행 중인 것으로 간주됩니다.
 - 이 런에 속한 로컬 목표가 지워지고 나머지 자동 경로가 취소됩니다. 모션 취소는 게임 스레드에서 수행됩니다. 경로가 이미 다른 실행이나 사용자로 대체된 경우 이전 소유자는 경로를 중지하지 않습니다. 서버로 전송된 단계는 회수되지 않습니다.
@@ -3100,29 +3339,33 @@ void: 명령은 숫자를 반환하지 않으며 작업자 스레드가 종료�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+C# 파일은 `harvest.csx::Main`과 같은 카탈로그의 정확한 키를 사용하세요. `Harvest` 같은 로컬 callback 이름은 `RegisterRoutine`으로 명시적으로 등록한 후에만 작동합니다. 파일에는 하나의 `Main` 진입점이 있으며 클래스의 각 메서드가 자동으로 별도 실행 가능한 프로시저가 되지는 않습니다.
+
+<a name="uo-terminate-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+```csharp
+UO.Terminate("harvest.csx::Main");
+UO.Print("Cancellation requested for harvest.csx::Main");
+```
+
 <a name="uo-terminate-1-이름으로-수집을-중지하고-다른-절차는-그대로-유지---직접-스크립트"></a>
 #### 1. 이름으로 수집을 중지하고 다른 절차는 그대로 유지 - 직접 스크립트
 
-**매개변수와 실행 흐름:**
-
-- 단일 매개변수 subrutineName는 Harvest 문자열인 procedureName 값을 받습니다.
-- Harvest라는 이름으로 동시에 실행되는 모든 프로시저는 다른 파일을 포함하여 취소를 받습니다. Heal과 같은 다른 이름의 프로시저가 계속 실행됩니다.
-- Print는 모든 스레드의 완료를 확인하는 것이 아니라 취소 요청이 전송되었음을 나타냅니다. 이 유틸리티 메소드는 실행 가능해야 합니다. 병렬 프로시저 금지가 활성화되면 명령 매크로에서 동일한 UO.Terminate("Harvest")를 직접 사용하십시오.
+이미 실행 중인 `harvest.csx::Main`의 취소를 요청합니다. 메시지는 `finally`의 완료를 확인하거나 이미 수행된 게임 동작을 되돌리지 않습니다.
 
 ```csharp
-var procedureName = "Harvest";
+var procedureName = "harvest.csx::Main";
 UO.Terminate(procedureName);
-UO.Print("Cancellation requested for Harvest");
+UO.Print("Cancellation requested for harvest.csx::Main");
 ```
 
 <a name="uo-terminate-2-특정-파일에서만-main-선택---스크립트-기능"></a>
 #### 2. 특정 파일에서만 Main 선택 - 스크립트 기능
 
-**매개변수와 실행 흐름:**
-
-- subrutineName 매개변수는 전체 키 Harvest.csx::Main(자동 로드와 관련된 파일 이름, 두 개의 콜론 및 프로시저 이름)을 받습니다.
-- 예제 키를 프로시저의 정확한 키로 바꾸십시오. 동일한 이름의 두 번째 광고의 경우 디렉터리에 접미사 #2가 포함될 수 있습니다.
-- 이 키는 heal.csx::Main과 일치하지 않습니다. 다른 파일은 계속 실행 중입니다. 키를 찾을 수 없으면 무작위 절차가 선택되지 않습니다.
+정확한 키 `harvest.csx::Main`은 `heal.csx::Main`과 다릅니다. 자신의 로드된 파일 키로 바꾸세요. `#2` 같은 임의 접미사는 다른 진입점을 만들지 않습니다.
 
 ```csharp
 return await RunScenarioAsync();
@@ -3138,11 +3381,7 @@ async Task<object?> RunScenarioAsync()
 <a name="uo-terminate-3-exec를-통한-호환-가능한-콘솔-형식---스크립트-클래스"></a>
 #### 3. Exec를 통한 호환 가능한 콘솔 형식 - 스크립트 클래스
 
-**매개변수와 실행 흐름:**
-
-- UO.Exec는 하나의 문자열 명령 매개변수를 받습니다. 줄 내에서 종료는 명령이고 Harvest는 프로시저 이름이 포함된 유일한 인수입니다.
-- UO.Terminate("Harvest")와 동일한 중지 요청입니다. 게임 채팅에서 표준 접두사는 ​​,terminate Harvest입니다.
-- ::; 없이 프로시저 이름 대신 파일 이름을 추가하지 마십시오. 분리 기호. 정확한 선택을 위해 이전 예의 형식을 사용합니다.
+문자열 `terminate harvest.csx::Main`은 `UO.Exec`를 통해 같은 키를 전달합니다. 공백을 포함한 키는 명령 문자열 안에서 따옴표로 묶어야 합니다.
 
 ```csharp
 return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
@@ -3164,7 +3403,7 @@ class ScriptScenario
 
     async public Task<object?> RunScenarioAsync()
     {
-        var command = "terminate Harvest";
+        var command = "terminate harvest.csx::Main";
         UO.Exec(command);
         UO.Print("Stop command sent");
         return null;
@@ -3223,6 +3462,18 @@ void: 결과가 없습니다. 이 명령은 모든 현재 실행 취소를 요�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-terminateall-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.TerminateAll");
+UO.TerminateAll();
+```
 
 <a name="uo-terminateall-1-작업-스크립트-내부를-확인하는-모든-스크립트-중지---직접-스크립트"></a>
 #### 1. 작업 스크립트 내부를 확인하는 모든 스크립트 중지 - 직접 스크립트
@@ -3364,6 +3615,18 @@ int HHMMSS, 0..235959(유효한 분과 초 포함) 07:29:35 -> 72935; 자정 -> 
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-time-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.Time();
+UO.Print("Time: " + Convert.ToString(result));
+```
+
 <a name="uo-time-1-개별-시간-필드-표시---직접-스크립트"></a>
 #### 1. 개별 시간 필드 표시 - 직접 스크립트
 
@@ -3501,6 +3764,18 @@ int 0..2147483647; 단위는 100 ms입니다. 399ms 3에서 반환됩니다. 이
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-timer-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.Timer();
+UO.Print("Timer: " + Convert.ToString(result));
+```
 
 <a name="uo-timer-1-작업-기간-측정---직접-스크립트"></a>
 #### 1. 작업 기간 측정 - 직접 스크립트
@@ -3662,6 +3937,18 @@ await WaitAsync(100);
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-wait-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.Wait");
+UO.Wait(250);
+```
+
 <a name="uo-wait-1-uowait---1---직접-스크립트"></a>
 #### 1. UO.Wait - 1 - 직접 스크립트
 
@@ -3798,6 +4085,18 @@ int 1 - 취소되지 않은 지연된 물체, 타일 또는 다음 광경의 ​
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-waiting-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.Waiting();
+UO.Print("Waiting: " + Convert.ToString(result));
+```
 
 <a name="uo-waiting-1-준비-확인---직접-스크립트"></a>
 #### 1. 준비 확인 - 직접 스크립트

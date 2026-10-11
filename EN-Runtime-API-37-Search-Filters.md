@@ -84,14 +84,14 @@ Removes the specified properties from the specified ignore set for the search.
 Returns the current ignore list (filled with Ignore , cleared with IgnoreReset ).
 
 <a id="api-uo-ignore"></a>
-### [UO.Ignore](EN-UO-Topic-search#uo-ignore)
+### [UO.Ignore](EN-UO-Topic-search-Part-2#uo-ignore)
 
 [Search](EN-UO-Topic-search)
 
 Adds the specified object to the ignore list.
 
 <a id="api-uo-ignoreoff"></a>
-### [UO.IgnoreOff](EN-UO-Topic-search#uo-ignoreoff)
+### [UO.IgnoreOff](EN-UO-Topic-search-Part-2#uo-ignoreoff)
 
 [Search](EN-UO-Topic-search)
 

@@ -224,7 +224,7 @@ Removes the corresponding client-side overlay from `WorldMapGump` and from C# ru
 Снимает предмет со слоя Ring через Unequip.
 
 <a id="api-uo-removeuserstatic"></a>
-### [UO.RemoveUserStatic](RU-UO-Topic-world-geometry#uo-removeuserstatic)
+### [UO.RemoveUserStatic](RU-UO-Topic-world-geometry-Part-2#uo-removeuserstatic)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 

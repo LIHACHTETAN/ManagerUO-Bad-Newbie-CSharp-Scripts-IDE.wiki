@@ -4,7 +4,31 @@
 
 [Manual C#](EN-CSharp-Language-Manual) · [Examples UO](EN-Runtime-API-Alphabetical-Index)
 
-The template simultaneously checks the value and can retrieve the data. Templates for constants, types, properties, positions, relations, lists, and logical combinations `and`, `or`, `not` are available. `_` denotes a discarded value.
+A pattern tests a value and can extract data. C# supports constant, type, property, positional, relational and list patterns, combined with `and`, `or` and `not`. `_` is a discard pattern.
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = 15;
+System.Console.WriteLine(value is > 10 and < 20);
+```
+
+Result:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ```csharp
 object value = "backpack";
@@ -26,3 +50,4 @@ UO.Print(shape);
 ```
 
 Official documentation: [Pattern Matching - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/patterns).
+

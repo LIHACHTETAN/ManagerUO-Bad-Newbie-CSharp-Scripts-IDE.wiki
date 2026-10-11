@@ -6,6 +6,34 @@
 
 Выполнение блока с взаимным исключением для заданного объекта или System.Threading.Lock. Не позволяет await в блокированном блоке.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var gate = new object();
+int count = 0;
+lock (gate) { count++; }
+System.Console.WriteLine(count);
+```
+
+Результат:
+
+```text
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

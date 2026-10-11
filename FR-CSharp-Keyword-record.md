@@ -6,6 +6,34 @@
 
 Déclare un type avec comparaison générée par valeur, formatage et avec prise en charge. classe d'enregistrement - référence ; structure d'enregistrement - valeur type.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var first = new Item("ore");
+var second = new Item("ore");
+System.Console.WriteLine(first == second);
+record Item(string Name);
+```
+
+Résultat:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

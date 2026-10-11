@@ -6,6 +6,33 @@ Des exemples autonomes décrivent des programmes C# 14 courants : des programme
 
 [Guide pratique](FR-CSharp-Language-Manual) · [Structure du programme](FR-CSharp-Structure) · [Groupes UO](FR-UO-API-by-Topic)
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 2;
+count += 3;
+System.Console.WriteLine(count);
+```
+
+Résultat:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Mots-clés et contextes
 
 | Construction | Explications et exemples complets | Statut |

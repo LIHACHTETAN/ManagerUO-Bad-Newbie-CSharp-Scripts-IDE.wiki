@@ -6,6 +6,32 @@
 
 Generic-ограничение для типа, который должен быть non-nullable. Нарушения оцениваются nullable анализом, а не автоматическим runtime исключением.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Echo<T>(T value) where T : notnull => value;
+System.Console.WriteLine(Echo("ore"));
+```
+
+Результат:
+
+```text
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

@@ -6,6 +6,34 @@
 
 警告禁用/恢復更改選定的警告。 checksum 指定生成源的调试信息的校验和。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#pragma warning disable CS0168
+int unused;
+#pragma warning restore CS0168
+System.Console.WriteLine("Ready");
+```
+
+結果:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

@@ -6,6 +6,35 @@
 
 Оголошує блок розширень: методи, властивості та інші підтримувані члени для існуючого типу.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine("ore".Size);
+static class TextTools
+{
+    extension(string text) { public int Size => text.Length; }
+}
+```
+
+Результат:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

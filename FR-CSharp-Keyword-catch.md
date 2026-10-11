@@ -6,6 +6,32 @@
 
 Gère une exception du type approprié ; quand peut filtrer les exceptions.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+try { int.Parse("not a number"); }
+catch (System.FormatException) { System.Console.WriteLine("Invalid"); }
+```
+
+Résultat:
+
+```text
+Invalid
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

@@ -6,6 +6,31 @@
 
 `namespace` regroupe les types et permet d'éviter les noms en double. `using` inclut un espace de noms, alias spécifie un nom différent pour le type, `using static` inclut des membres statiques. `global using` est valable dans tous les fichiers d'un projet normal.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System;
+Console.WriteLine("ore".Twice());
+static class TextTools { public static string Twice(this string value) => value + value; }
+```
+
+Résultat:
+
+```text
+oreore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 // PROJECT-EXAMPLE
 using System;
@@ -40,3 +65,4 @@ public static class Example
 ```
 
 Documentation officielle : [Espaces de noms, méthodes d'utilisation et d'extension - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods).
+

@@ -6,6 +6,34 @@
 
 지시문은 줄 시작 부분에서 `#`로 시작합니다: `#if/#elif/#else/#endif`, `#define`, `#undef`, `#region`, `#endregion`, `#warning`, `#error`, `#line`, `#pragma`, `#nullable`. 컴파일이나 진단을 제어합니다. `#region` 편집기를 구성하지만 범위를 생성하지는 않습니다.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#define REPORT
+#if REPORT
+System.Console.WriteLine("Enabled");
+#else
+System.Console.WriteLine("Disabled");
+#endif
+```
+
+결과:
+
+```text
+Enabled
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 #nullable enable
 string? name = null;
@@ -25,3 +53,4 @@ UO.Print("Regular configuration");
 C#의 최신 기능 중에서 원시 문자열, 컬렉션 표현식, 기본 생성자, 목록 패턴, `required`, 고급 참조 기능, `field`을 사용한 확장 및 속성이 중요합니다. 특정 버전의 정확한 용어를 보려면 해당 언어의 공식 역사를 사용하세요. 미리보기 기능은 별도의 프로젝트 매개변수로 활성화됩니다.
 
 공식 문서: [지시문, 언어 버전 및 컴파일 옵션 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/preprocessor-directives).
+

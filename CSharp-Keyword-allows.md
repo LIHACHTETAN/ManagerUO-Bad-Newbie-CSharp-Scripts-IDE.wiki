@@ -6,6 +6,34 @@
 
 Антиобмеження allows ref struct дозволяє передавати ref struct як аргумент узагальненого типу або методу. Воно не вимагає, щоб кожен аргумент був ref struct. Код із таким T має дотримуватися правил безпеки посилань і не може виконувати boxing. Антиобмеження пишуть після інших обмежень.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Ignore<T>(T value) where T : allows ref struct { }
+System.Span<int> values = stackalloc int[2];
+Ignore(values);
+System.Console.WriteLine(values.Length);
+```
+
+Результат:
+
+```text
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

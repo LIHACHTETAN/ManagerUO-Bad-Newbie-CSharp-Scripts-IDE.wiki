@@ -6,6 +6,38 @@
 
 委託* 類型上的非託管指定非託管呼叫約定。沒有清單，則使用平台協定； Cdecl 可以在方括號中明確指定。具有 UnmanagedCallersOnly 的靜態 C# 方法是透過相容的非託管指標而不是普通的託管呼叫來呼叫的。該項目允許不安全的區塊。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    delegate* unmanaged[Cdecl]<int, int> twice = &Tools.Twice;
+    System.Console.WriteLine(twice(4));
+}
+static class Tools { [System.Runtime.InteropServices.UnmanagedCallersOnly(CallConvs = new[] { typeof(System.Runtime.CompilerServices.CallConvCdecl) })] public static int Twice(int value) => value * 2; }
+```
+
+請在專案中啟用 `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>`。指標僅在所示範圍內有效。
+
+結果:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

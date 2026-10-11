@@ -6,6 +6,31 @@
 
 C# コードの外で実装されたメンバーを宣言します。 DllImport を介したネイティブ相互運用では一般的です。 extern alias は、外部アセンブリのエイリアスを指定します。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+class NativeMethods
+{
+    [System.Runtime.InteropServices.DllImport("kernel32.dll")]
+    public static extern uint GetCurrentProcessId();
+}
+```
+
+宣言のみです。このコードはライブラリとしてコンパイルされます。実行するには Main から呼び出してください。
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

@@ -6,6 +6,33 @@
 
 && y || puede pasar por alto la parte correcta; & y | calcular ambos. ! niega, ^ comprueba la diferencia de valores lógicos.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+bool ready = true;
+bool stopped = false;
+System.Console.WriteLine(ready && !stopped);
+```
+
+Resultado:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

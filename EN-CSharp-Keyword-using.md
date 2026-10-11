@@ -6,6 +6,36 @@
 
 Imports names, sets an alias, or manages an IDisposable/IAsyncDisposable resource. The import itself does not add the missing dependency.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System;
+using (var stream = new System.IO.MemoryStream())
+{
+    stream.WriteByte(65);
+    Console.WriteLine(stream.Length);
+}
+```
+
+Result:
+
+```text
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

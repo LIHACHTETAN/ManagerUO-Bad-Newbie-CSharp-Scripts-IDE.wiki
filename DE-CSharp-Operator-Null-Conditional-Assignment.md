@@ -6,6 +6,35 @@
 
 In C# 14 null-Conditional Access kann der linke Teil der Zuweisung sein. Wenn der Empfänger null ist, wird der rechte Teil nicht berechnet.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[]? values = null;
+int calls = 0;
+int Compute() { calls++; return 7; }
+values?[0] = Compute();
+System.Console.WriteLine(calls);
+```
+
+Ergebnis:
+
+```text
+0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

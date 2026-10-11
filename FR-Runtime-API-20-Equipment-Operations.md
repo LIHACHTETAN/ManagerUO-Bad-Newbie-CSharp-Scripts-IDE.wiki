@@ -112,14 +112,14 @@ Lit un élément/conteneur dans le calque spécifié pour le caractère chargé 
 Renvoie le numéro de série (ID) de l'élément équipé dans la couche spécifiée du mobile donné.
 
 <a id="api-uo-setdress"></a>
-### [UO.SetDress](FR-UO-Topic-character-Part-3#uo-setdress)
+### [UO.SetDress](FR-UO-Topic-character-Part-4#uo-setdress)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-setdressspeed"></a>
-### [UO.SetDressSpeed](FR-UO-Topic-character-Part-3#uo-setdressspeed)
+### [UO.SetDressSpeed](FR-UO-Topic-character-Part-4#uo-setdressspeed)
 
 [Personnage](FR-UO-Topic-character)
 

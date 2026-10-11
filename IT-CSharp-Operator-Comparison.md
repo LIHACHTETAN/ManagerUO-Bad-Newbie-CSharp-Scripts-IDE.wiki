@@ -6,6 +6,32 @@
 
 Confronta l'ordine dei valori numerici e restituisce bool. Gli operatori possono essere dichiarati per i tipi di utente.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+System.Console.WriteLine(count > 2);
+```
+
+Risultato:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

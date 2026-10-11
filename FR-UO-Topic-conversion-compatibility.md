@@ -85,6 +85,18 @@ void - aucune valeur de retour.
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-boxhack-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.BoxHack");
+UO.BoxHack();
+```
+
 <a name="uo-boxhack-1-avis-de-compatibilité---script-direct"></a>
 #### 1. Avis de compatibilité - Script direct
 
@@ -187,6 +199,18 @@ int — la valeur numérique 32-bit résultante ; ce n'est pas une chaîne hexa
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-euo2id-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.EUO2ID("B");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-euo2id-1-valeur-dune-seule-lettre---écriture-directe"></a>
 #### 1. Valeur d'une seule lettre - écriture directe
 
@@ -286,6 +310,18 @@ string est la chaîne hexadécimale de l'injection du serial résultant.
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-euo2inj-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.EUO2Inj("B");
+UO.Print("EUO2Inj: " + Convert.ToString(result));
+```
+
 <a name="uo-euo2inj-1-valeur-dune-seule-lettre---écriture-directe"></a>
 #### 1. Valeur d'une seule lettre - écriture directe
 
@@ -384,6 +420,18 @@ int — la valeur numérique 32-bit résultante ; ce n'est pas une chaîne hexa
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-euo2type-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.EUO2Type("B");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-euo2type-1-valeur-dune-seule-lettre---écriture-directe"></a>
 #### 1. Valeur d'une seule lettre - écriture directe
@@ -485,6 +533,18 @@ int avec les bits 32 ; l'hexagone 0xFFFFFFFF donne -1. double est tronqué à z
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-hex2int-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Hex2Int("0x40001234");
+UO.Print("Hex2Int: " + Convert.ToString(result));
+```
+
 <a name="uo-hex2int-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -583,6 +643,18 @@ string sont les chiffres de base habituels 26 avec A=0..Z=25. Zéro donne "A". C
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-inj2euo-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Inj2EUO(0);
+UO.Print("Inj2EUO: " + Convert.ToString(result));
+```
 
 <a name="uo-inj2euo-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
@@ -685,6 +757,18 @@ string "0xXXXXXXX" : huit chiffres hexadécimaux, tous 32 bits int. Une valeur 
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-int2hex-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Int2Hex(1073746484);
+UO.Print("Int2Hex: " + Convert.ToString(result));
+```
+
 <a name="uo-int2hex-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -785,6 +869,18 @@ int est le premier nombre de bits 32 reconnu. Il n'y a pas de correspondance ou 
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-scanint-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.ScanInt("gold=123", 0);
+UO.Print("ScanInt: " + Convert.ToString(result));
+```
+
 <a name="uo-scanint-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -883,6 +979,16 @@ Il n'y a pas de résultat normal : NativeSubrutineException avec le message "sh
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-shutdownwindows-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+```csharp
+try { UO.ShutdownWindows(0); }
+catch (Exception error) { UO.Print(error.Message); }
+```
 
 <a name="uo-shutdownwindows-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct

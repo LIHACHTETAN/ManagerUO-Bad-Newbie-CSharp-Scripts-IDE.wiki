@@ -6,6 +6,32 @@
 
 Дозволяє методу записати результат у параметр; метод має присвоїти його перед нормальним поверненням. У generic-типі задає коваріантність.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+if (int.TryParse("12", out int number))
+    System.Console.WriteLine(number);
+```
+
+Результат:
+
+```text
+12
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

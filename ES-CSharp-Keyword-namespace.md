@@ -6,6 +6,28 @@
 
 Organiza tipos y evita conflictos de nombres. Puede utilizar una declaración de ámbito de bloque o archivo.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+namespace MyTools;
+class Item { public string Name => "Ore"; }
+```
+
+Solo declaración: este código se compila como biblioteca; llámelo desde Main para ejecutarlo.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

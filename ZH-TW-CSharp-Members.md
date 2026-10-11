@@ -6,6 +6,32 @@
 
 `public`、`private`、`protected`、`internal`、`protected internal` 和 `private protected` 指定可用性。 `static`指類型，`readonly`限製字段條目，`const`指定常數。此屬性使用`get`、`set`或`init`；索引器透過`[]`提供存取。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item();
+item.Count = 7;
+System.Console.WriteLine(item.Count);
+class Item { public int Count { get; set; } }
+```
+
+結果:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 sealed class Config
 {
@@ -42,3 +68,4 @@ UO.Print(counters["items"].ToString());
 `required` 要求在建立物件時填入成員。物件和集合初始值設定項不會取代對有效遊戲值的檢查。部分類型`partial`在編譯單一專案時組合多個宣告。
 
 官方文件：[欄位、屬性、索引器和修飾符 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties)。
+

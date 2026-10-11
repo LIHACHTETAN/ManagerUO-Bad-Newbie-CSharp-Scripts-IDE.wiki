@@ -6,6 +6,34 @@
 
 アクセサー内で自動的に生成されたプロパティ フィールドを参照します。自動ストレージと検証を組み合わせることができます。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var item = new Item();
+item.Count = -2;
+System.Console.WriteLine(item.Count);
+class Item { public int Count { get; set => field = System.Math.Max(0, value); } }
+```
+
+結果:
+
+```text
+0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

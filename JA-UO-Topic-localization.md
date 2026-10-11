@@ -88,6 +88,18 @@ string — 改行で区切られたプロパティの名前とテキスト、ま
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getcliloc-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetCliloc("backpack");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getcliloc-1バックパック内のアイテムのプロパティ---直接スクリプト"></a>
 #### 1。バックパック内のアイテムのプロパティ - 直接スクリプト
 
@@ -210,6 +222,18 @@ string — Params からの置換を含む翻訳されたテンプレート。 c
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getclilocbyid-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetClilocByID(1042971, "");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getclilocbyid-1ワイルドカードなしのテンプレート---直接スクリプト"></a>
 #### 1。ワイルドカードなしのテンプレート - 直接スクリプト
 
@@ -322,6 +346,18 @@ int — 現在のプロセスの Encoding.Default.CodePage。これは .NET エ�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getusercodepage-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetUserCodepage();
+UO.Print("GetUserCodepage: " + Convert.ToString(result));
+```
 
 <a name="uo-getusercodepage-1直接呼び出し---直接スクリプト"></a>
 #### 1。直接呼び出し - 直接スクリプト

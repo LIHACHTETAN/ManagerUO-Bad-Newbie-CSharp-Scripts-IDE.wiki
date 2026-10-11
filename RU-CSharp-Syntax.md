@@ -6,6 +6,31 @@
 
 Имена чувствительны к регистру: `value` и `Value` — разные идентификаторы. Ключевое слово можно использовать как имя с `@`, например `@event`. Пробелы обычно разделяют токены, а `{ }` задают блок. Комментарии `//` продолжаются до конца строки, `/* */` занимают несколько строк.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+// A statement ends with a semicolon.
+int count = 3;
+System.Console.WriteLine(count);
+```
+
+Результат:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 // A short local report.
 int @event = 1;
@@ -25,3 +50,4 @@ UO.Print($"{graphic}, {mask}, {large}, {letter}, {ready}");
 ```
 
 Официальная документация: [Синтаксис, комментарии и имена — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/).
+

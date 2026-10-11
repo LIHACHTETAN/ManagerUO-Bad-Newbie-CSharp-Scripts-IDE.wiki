@@ -99,6 +99,18 @@ There are no parameters.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-activatehandle-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.ActivateHandle");
+UO.ActivateHandle();
+```
+
 <a name="uo-activatehandle-1-request-that-the-client-window-be-brought-to-the-foreground---direct-script"></a>
 #### 1. Request that the client window be brought to the foreground. - direct script
 
@@ -210,6 +222,18 @@ The figure remains in the client collection until it is deleted/purged or the pr
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-addfigure-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.AddFigure(new object?[] { 0, 0, UO.X(), UO.Y(), UO.X() + 3, UO.Y(), 0, 0, 255 });
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-addfigure-1-red-outline-of-a-rectangle-on-the-game-map---direct-script"></a>
 #### 1. Red outline of a rectangle on the game map - direct script
@@ -349,6 +373,18 @@ A call to a method with a return type `void` is written as a standalone statemen
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-charprint-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.CharPrint");
+UO.CharPrint(0x0044, "Ready");
+```
+
 <a name="uo-charprint-1-uocharprint---1---direct-script"></a>
 #### 1. UO.CharPrint - 1 - direct script
 
@@ -466,6 +502,18 @@ Without argument int 1/0; the form with an argument returns null.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-circletrans-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.CircleTrans();
+UO.Print("CircleTrans: " + Convert.ToString(result));
+```
+
 <a name="uo-circletrans-1-read-setting---direct-script"></a>
 #### 1. Read setting - direct script
 
@@ -566,6 +614,18 @@ void - no return value.
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-clearfigures-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.ClearFigures");
+UO.ClearFigures();
+```
 
 <a name="uo-clearfigures-1-clear-state---direct-script"></a>
 #### 1. Clear state - direct script
@@ -676,6 +736,18 @@ void - no return value.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-clearinfowindow-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.ClearInfoWindow");
+UO.ClearInfoWindow();
+```
+
 <a name="uo-clearinfowindow-1-clear-state---direct-script"></a>
 #### 1. Clear state - direct script
 
@@ -779,6 +851,18 @@ int 1 after transmitting the bridge command. The historical result does not conf
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-clienthide-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.ClientHide(0x40001234);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-clienthide-1-hide-item-by-known-id---direct-script"></a>
 #### 1. Hide item by known ID - direct script
@@ -898,6 +982,18 @@ void - no return value.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-clientmarkchar-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.ClientMarkChar");
+UO.ClientMarkChar(1, "self");
+```
+
 <a name="uo-clientmarkchar-1-update-lasttarget---direct-script"></a>
 #### 1. Update LastTarget - direct script
 
@@ -1001,6 +1097,17 @@ A call to a method with a return type `void` is written as a standalone statemen
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-clientprint-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement and has no return value (`void`). The message text appears directly in the call.
+
+```csharp
+UO.ClientPrint("Hello from C#");
+```
 
 <a name="uo-clientprint-1-brief-report---direct-script"></a>
 #### 1. Brief report - direct script
@@ -1128,6 +1235,18 @@ A call to a method with a return type `void` is written as a standalone statemen
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-clientprintex-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.ClientPrintEx");
+UO.ClientPrintEx(UO.Hex2Int(UO.GetSerial("self")), 0x0044, 3, "Ready");
+```
+
 <a name="uo-clientprintex-1-uoclientprintex---1---direct-script"></a>
 #### 1. UO.ClientPrintEx - 1 - direct script
 
@@ -1247,6 +1366,18 @@ void - no value. The call is written on a separate line, without var result = an
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-closeclientuiwindow-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.CloseClientUIWindow");
+UO.CloseClientUIWindow(0, "self");
+```
 
 <a name="uo-closeclientuiwindow-1-remove-your-paper-doll---direct-script"></a>
 #### 1. Remove your paper doll - direct script
@@ -1372,6 +1503,18 @@ void - no return value.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-closehandle-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.CloseHandle");
+UO.CloseHandle();
+```
+
 <a name="uo-closehandle-1-terminate-client---direct-script"></a>
 #### 1. Terminate Client - Direct Script
 
@@ -1486,6 +1629,18 @@ void - returns nothing. The result cannot be interpreted as server confirmation 
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-closesimplegump-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.CloseSimpleGump");
+UO.CloseSimpleGump(0);
+```
 
 <a name="uo-closesimplegump-1-close-the-first-window---direct-script"></a>
 #### 1. Close the first window - direct script
@@ -1603,6 +1758,17 @@ A call to a method with a return type `void` is written as a standalone statemen
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-colorprint-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement and has no return value (`void`). The message text appears directly in the call.
+
+```csharp
+UO.ColorPrint(0x0044, "Hello from C#");
+```
 
 <a name="uo-colorprint-1-brief-report---direct-script"></a>
 #### 1. Brief report - direct script
@@ -1725,6 +1891,18 @@ A call to a method with a return type `void` is written as a standalone statemen
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-concolor-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.ConColor");
+UO.ConColor(0x0044);
+```
+
 <a name="uo-concolor-1-uoconcolor---1---direct-script"></a>
 #### 1. UO.ConColor - 1 - direct script
 
@@ -1837,6 +2015,17 @@ A call to a method with a return type `void` is written as a standalone statemen
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-consoleprint-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement and has no return value (`void`). The message text appears directly in the call.
+
+```csharp
+UO.ConsolePrint("Hello from C#");
+```
 
 <a name="uo-consoleprint-1-brief-report---direct-script"></a>
 #### 1. Brief report - direct script
@@ -1959,6 +2148,18 @@ void - no return value.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-fillinfowindow-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.FillInfoWindow");
+UO.FillInfoWindow("Status ready");
+```
+
 <a name="uo-fillinfowindow-1-show-line---direct-script"></a>
 #### 1. Show line - direct script
 
@@ -2058,6 +2259,18 @@ void - no return value.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-fillnewwindow-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.FillNewWindow");
+UO.FillNewWindow("Status ready");
+```
+
 <a name="uo-fillnewwindow-1-show-line---direct-script"></a>
 #### 1. Show line - direct script
 
@@ -2156,6 +2369,18 @@ void: no result, old color or success sign. To revert your customization later, 
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-fontcolor-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.FontColor");
+UO.FontColor(0x0021);
+```
 
 <a name="uo-fontcolor-1-highlight-inventory-alert---direct-script"></a>
 #### 1. Highlight Inventory Alert - Direct Script
@@ -2284,6 +2509,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-helprequest-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.HelpRequest");
+UO.HelpRequest();
+```
+
 <a name="uo-helprequest-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -2399,6 +2636,18 @@ void - no return value. The result cannot be assigned as serial, graphic/type, q
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-hide-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.Hide");
+UO.Hide();
+```
 
 <a name="uo-hide-1-hide-an-item-in-an-open-chest---direct-script"></a>
 #### 1. Hide an item in an open chest - direct script
@@ -2538,6 +2787,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-morph-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.Morph");
+UO.Morph("0x0190");
+```
+
 <a name="uo-morph-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -2635,6 +2896,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-openide-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.OpenIDE");
+UO.OpenIDE();
+```
 
 <a name="uo-openide-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
@@ -2744,6 +3017,17 @@ UO.Print($"Position: {UO.GetX()}, {UO.GetY()}");
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-print-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement and has no return value (`void`). The message text appears directly in the call.
+
+```csharp
+UO.Print("Hello from C#");
+```
 
 <a name="uo-print-1-brief-report---direct-script"></a>
 #### 1. Brief report - direct script
@@ -2867,6 +3151,16 @@ int — the result of bridge.RemoveMapFigure: 1/0 by the presence of a removed f
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-removefigure-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+```csharp
+var id = UO.AddFigure(new object?[] { 0, 0, UO.X(), UO.Y(), UO.X() + 3, UO.Y(), 0, 0, 255 });
+UO.Print("Removed flag: " + Convert.ToString(UO.RemoveFigure(id)));
+```
+
 <a name="uo-removefigure-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -2986,6 +3280,17 @@ A call to a method with a return type `void` is written as a standalone statemen
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-serverprint-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement and has no return value (`void`). The message text appears directly in the call.
+
+```csharp
+UO.ServerPrint("Hello from C#");
+```
 
 <a name="uo-serverprint-1-brief-report---direct-script"></a>
 #### 1. Brief report - direct script
@@ -3108,6 +3413,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-setshowz-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.SetShowZ");
+UO.SetShowZ(1);
+```
+
 <a name="uo-setshowz-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -3210,6 +3527,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-setsilentmode-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.SetSilentMode");
+UO.SetSilentMode(1);
+```
+
 <a name="uo-setsilentmode-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -3311,6 +3640,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-showjournal-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.ShowJournal");
+UO.ShowJournal();
+```
 
 <a name="uo-showjournal-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
@@ -3417,6 +3758,18 @@ Numeric flag int: 1 - image file saved, 0 - capture/write error. Without a graph
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-snap-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.Snap();
+UO.Print("Snap: " + Convert.ToString(result));
+```
+
 <a name="uo-snap-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -3513,6 +3866,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-textclear-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.TextClear");
+UO.TextClear();
+```
 
 <a name="uo-textclear-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
@@ -3613,6 +3978,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-textclose-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.TextClose");
+UO.TextClose();
+```
 
 <a name="uo-textclose-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
@@ -3715,6 +4092,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-textopen-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.TextOpen");
+UO.TextOpen();
+```
+
 <a name="uo-textopen-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -3814,6 +4203,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-textprint-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.TextPrint");
+UO.TextPrint("Example");
+```
 
 <a name="uo-textprint-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
@@ -3920,6 +4321,18 @@ Numeric flag int: 1 - parsing was successful and bridge. SetMapFigure returned a
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-updatefigure-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+```csharp
+object?[] figure = { 0, 0, UO.X(), UO.Y(), UO.X() + 3, UO.Y(), 0, 0, 255 };
+var id = UO.AddFigure(figure);
+figure[8] = 65280;
+UO.Print("Updated flag: " + Convert.ToString(UO.UpdateFigure(id, figure)));
+```
 
 <a name="uo-updatefigure-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script

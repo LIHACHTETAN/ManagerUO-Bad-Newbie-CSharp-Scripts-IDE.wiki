@@ -6,6 +6,27 @@
 
 업데이트된 메모리 안전 모델의 미리보기 수정자: 작성자는 호출자의 안전하지 않은 컨텍스트를 요구하지 않는 것으로 선언을 명시적으로 표시합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+class ManagedValue { public int Count { get; set; } }
+```
+
+이 짧은 예제는 C# 14를 사용합니다. 여기에서 지원되지 않는 미리 보기 구문 `safe`를 구현하지 않습니다.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

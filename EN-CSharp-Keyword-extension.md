@@ -6,6 +6,35 @@
 
 Declares an extension block: methods, properties, and other supported members for an existing type.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine("ore".Size);
+static class TextTools
+{
+    extension(string text) { public int Size => text.Length; }
+}
+```
+
+Result:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

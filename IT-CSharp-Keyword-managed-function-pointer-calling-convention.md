@@ -6,6 +6,38 @@
 
 gestito nel tipo delegate* specifica un contratto di chiamata gestita; questa è anche l'opzione predefinita. L'indirizzo è ottenuto dall'operatore & dal metodo statico. Le dichiarazioni e le chiamate dei puntatori vengono eseguite in un contesto non sicuro; il progetto deve consentire blocchi non sicuri. Un puntatore a funzione non è un oggetto delegato.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    delegate* managed<int, int> twice = &Twice;
+    System.Console.WriteLine(twice(4));
+}
+static int Twice(int value) => value * 2;
+```
+
+Abilitare `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` nel progetto. Il puntatore è valido solo nell’ambito mostrato.
+
+Risultato:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

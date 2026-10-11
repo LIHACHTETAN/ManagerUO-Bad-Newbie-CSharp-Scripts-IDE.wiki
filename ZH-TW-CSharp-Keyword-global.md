@@ -6,6 +6,31 @@
 
 global:: 限定詞從根命名空間開始搜尋；全域 using 將名稱匯入到所有專案檔案。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+global::System.Console.WriteLine("Root namespace");
+```
+
+結果:
+
+```text
+Root namespace
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

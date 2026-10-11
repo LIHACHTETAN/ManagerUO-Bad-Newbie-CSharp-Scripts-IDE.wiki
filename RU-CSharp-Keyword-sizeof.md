@@ -6,6 +6,31 @@
 
 Возвращает размер unmanaged-типа в байтах. Для определенных примитивов не нуждается в unsafe-контексте.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(sizeof(int));
+```
+
+Результат:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

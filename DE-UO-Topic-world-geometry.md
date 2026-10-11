@@ -13,7 +13,7 @@ Koordinaten, Entfernungen, Sichtlinie, Geländegängigkeit und Kartendaten. Das 
 | X / Y / Z | [UO.GetX](DE-UO-Topic-world-geometry#uo-getx) · [UO.GetY](DE-UO-Topic-world-geometry#uo-gety) · [UO.GetZ](DE-UO-Topic-world-geometry#uo-getz) |
 | Distance | [UO.GetDistance](DE-UO-Topic-world-geometry#uo-getdistance) · [UO.Dist](DE-UO-Topic-world-geometry#uo-dist) |
 | LOS | [UO.CheckLOS](DE-UO-Topic-world-geometry#uo-checklos) · [UO.LOSOptions](DE-UO-Topic-world-geometry#uo-losoptions) |
-| World Number | [UO.WorldNum](DE-UO-Topic-world-geometry#uo-worldnum) |
+| World Number | [UO.WorldNum](DE-UO-Topic-world-geometry-Part-2#uo-worldnum) |
 | World Cells | [UO.GetWorldCell](DE-UO-Topic-world-geometry#uo-getworldcell) · [UO.GetWorldTilesArray](DE-UO-Topic-world-geometry#uo-getworldtilesarray) |
 | Passability | [UO.IsWorldCellPassable](DE-UO-Topic-world-geometry#uo-isworldcellpassable) · [UO.GetNextStepZ](DE-UO-Topic-world-geometry#uo-getnextstepz) |
 | Surface Z | [UO.GetSurfaceZ](DE-UO-Topic-world-geometry#uo-getsurfacez) |
@@ -45,7 +45,7 @@ Koordinaten, Entfernungen, Sichtlinie, Geländegängigkeit und Kartendaten. Das 
 
 ### Weltnummer
 
-[UO.WorldNum](DE-UO-Topic-world-geometry#uo-worldnum) · [UO.GetWorldNum](DE-UO-Topic-world-geometry#uo-getworldnum)
+[UO.WorldNum](DE-UO-Topic-world-geometry-Part-2#uo-worldnum) · [UO.GetWorldNum](DE-UO-Topic-world-geometry#uo-getworldnum)
 
 ### Weltzellen / Passierbarkeit
 
@@ -65,7 +65,7 @@ Koordinaten, Entfernungen, Sichtlinie, Geländegängigkeit und Kartendaten. Das 
 
 ### Client-Statik
 
-[UO.AddUserStatic](DE-UO-Topic-world-geometry#uo-adduserstatic) · [UO.ClearUserStatics](DE-UO-Topic-world-geometry#uo-clearuserstatics) · [UO.GetUserStatic](DE-UO-Topic-world-geometry#uo-getuserstatic) · [UO.GetUserStatics](DE-UO-Topic-world-geometry#uo-getuserstatics) · [UO.RemoveUserStatic](DE-UO-Topic-world-geometry#uo-removeuserstatic) · [UO.UserStaticExists](DE-UO-Topic-world-geometry#uo-userstaticexists)
+[UO.AddUserStatic](DE-UO-Topic-world-geometry#uo-adduserstatic) · [UO.ClearUserStatics](DE-UO-Topic-world-geometry#uo-clearuserstatics) · [UO.GetUserStatic](DE-UO-Topic-world-geometry#uo-getuserstatic) · [UO.GetUserStatics](DE-UO-Topic-world-geometry#uo-getuserstatics) · [UO.RemoveUserStatic](DE-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [UO.UserStaticExists](DE-UO-Topic-world-geometry-Part-2#uo-userstaticexists)
 
 ## Beispiele zum Thema
 
@@ -163,6 +163,18 @@ Diese Einträge sind lokal für den Skript-Client: Sie erstellen kein Spielobjek
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-adduserstatic-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.AddUserStatic(0x0CCA, UO.GetWorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-adduserstatic-1-speichern-sie-das-paar-als-legacy-daten-text-staticitem-stellt-kein-hindernis-für-den-pfadfinder-dar---direktes-drehbuch"></a>
 #### 1. Speichern Sie das Paar als Legacy-Daten. Text StaticItem stellt kein Hindernis für den Pfadfinder dar. - direktes Drehbuch
@@ -273,6 +285,18 @@ int 1 – der lokale Strahl hat X/Y erreicht und die endgültige Höhe weicht vo
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-checklos-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.CheckLOS(UO.X(), UO.Y(), UO.Z(), UO.X() + 1, UO.Y(), UO.Z(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-checklos-1-zeile-in-der-aktuellen-zelle--direktes-skript"></a>
 #### 1. Zeile in der aktuellen Zelle – direktes Skript
 
@@ -378,6 +402,18 @@ void – kein Rückgabewert.
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-clearuserstatics-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
+
+```csharp
+UO.Print("Calling UO.ClearUserStatics");
+UO.ClearUserStatics();
+```
+
 <a name="uo-clearuserstatics-1-status-löschen--direktes-skript"></a>
 #### 1. Status löschen – direktes Skript
 
@@ -477,6 +513,18 @@ Array von Zeichenfolgen mit dem Namen ungleich Null TileFlag, deren Bits vollst�
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-convertintegertoflags-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.ConvertIntegerToFlags(1, 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-convertintegertoflags-1-nullmaske--direktes-skript"></a>
 #### 1. Nullmaske – direktes Skript
@@ -591,6 +639,18 @@ int – Abstand in Zellen, nicht negativ für gültige Koordinaten. 0 bedeutet d
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-dist-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.Dist(100, 100, 103, 104);
+UO.Print("Dist: " + Convert.ToString(result));
+```
 
 <a name="uo-dist-1-direkte-berechnung--direktes-skript"></a>
 #### 1. Direkte Berechnung – direktes Skript
@@ -725,6 +785,18 @@ int - max(abs(x2-x1), abs(y2-y1)): Horizontal, vertikal und diagonal zu einer be
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getdistance-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetDistance("lasttarget");
+UO.Print("GetDistance: " + Convert.ToString(result));
+```
+
 <a name="uo-getdistance-1-bereich-zum-ziel-prüfen--direktes-skript"></a>
 #### 1. Bereich zum Ziel prüfen – direktes Skript
 
@@ -855,6 +927,18 @@ Ein leeres Array `[]` bedeutet keinen Eintrag oder eine unzugängliche Karte/Zel
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-getlandtileat-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetLandTileAt(UO.GetX(), UO.GetY());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getlandtileat-1-lesen-sie-type-z-und-schichten-sie-sie-separat--direktes-skript"></a>
 #### 1. Lesen Sie type, Z und schichten Sie sie separat – direktes Skript
@@ -994,6 +1078,18 @@ Für ein ungültiges graphic gibt es keine Referenzeigenschaften: Es wird ein ku
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-getlandtiledata-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetLandTileData(0x0003);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getlandtiledata-1-eintragsnamen-lesen--direktes-skript"></a>
 #### 1. Eintragsnamen lesen – direktes Skript
@@ -1135,6 +1231,18 @@ Array von Einträgen [graphic, X, Y, Z]; alle Felder int. graphic – type der E
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-getlandtilesarray-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetLandTilesArray(UO.GetX(), UO.GetY(), UO.GetX() + 2, UO.GetY() + 2, UO.WorldNum(), 0x0003);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getlandtilesarray-1-suche-in-der-nähe-eines-zeichens--direktes-skript"></a>
 #### 1. Suche in der Nähe eines Zeichens – direktes Skript
@@ -1279,6 +1387,18 @@ Array von Einträgen [graphic, X, Y, Z]; alle Felder int. graphic – type der E
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-getlandtilesarrayex-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetLandTilesArrayEx(UO.X(), UO.Y(), UO.X() + 1, UO.Y() + 1, UO.WorldNum(), new[] { 0x0003 });
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getlandtilesarrayex-1-suche-in-der-nähe-eines-zeichens--direktes-skript"></a>
 #### 1. Suche in der Nähe eines Zeichens – direktes Skript
@@ -1429,6 +1549,18 @@ Array aus drei int: `[0] graphic` - type-Ländern; `[1] z` — Welthöhe der Erd
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getlandscapetile-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getlandscapetile-1-zeigen-sie-den-boden-unter-der-figur--direktes-drehbuch"></a>
 #### 1. Zeigen Sie den Boden unter der Figur – direktes Drehbuch
 
@@ -1562,6 +1694,18 @@ int – Anzahl der von GetStaticTiles empfangenen Tripel graphic/Z/hue. Im aktue
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getlayercount-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetLayerCount(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getlayercount-1-datensätze-unter-einem-zeichen-zählen--direktes-skript"></a>
 #### 1. Datensätze unter einem Zeichen zählen – direktes Skript
 
@@ -1679,6 +1823,18 @@ Array aus drei int: [0] graphic/type Ländern, [1] Welt Z Basenland, [2] kleiner
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-getmapcell-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetMapCell(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getmapcell-1-lesen-sie-den-boden-unter-der-figur--direktes-drehbuch"></a>
 #### 1. Lesen Sie den Boden unter der Figur – direktes Drehbuch
@@ -1823,6 +1979,18 @@ int – berechnetes Z des nächsten Schritts; 0 und negative Zahlen sind gültig
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getnextstepz-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetNextStepZ(UO.GetX(), UO.GetY(), UO.GetX() + 1, UO.GetY(), UO.WorldNum(), UO.GetZ());
+UO.Print("GetNextStepZ: " + Convert.ToString(result));
+```
+
 <a name="uo-getnextstepz-1-finden-sie-die-geschätzte-höhe-der-östlichen-stufe-heraus--direktes-skript"></a>
 #### 1. Finden Sie die geschätzte Höhe der östlichen Stufe heraus – direktes Skript
 
@@ -1945,6 +2113,18 @@ Array ist ein eindimensionales Array int, jedes Element 0..255 repräsentiert ei
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-getstaticart-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetStaticArt(0x0EED, 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getstaticart-1-überprüfen-sie-die-symbolgröße-bevor-sie-es-selbst-bearbeiten--direktes-skript"></a>
 #### 1. Überprüfen Sie die Symbolgröße, bevor Sie es selbst bearbeiten – direktes Skript
@@ -2152,6 +2332,18 @@ Ein leeres Array `[]` bedeutet keinen Eintrag oder eine unzugängliche Karte/Zel
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getstatictileat-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetStaticTileAt(UO.GetX(), UO.GetY(), 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getstatictileat-1-lesen-sie-type-z-und-schichten-sie-sie-separat--direktes-skript"></a>
 #### 1. Lesen Sie type, Z und schichten Sie sie separat – direktes Skript
 
@@ -2301,6 +2493,18 @@ Für ein ungültiges graphic gibt es keine Referenzeigenschaften: Es wird ein ku
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getstatictiledata-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetStaticTileData(0x0CCA);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getstatictiledata-1-eintragsnamen-lesen--direktes-skript"></a>
 #### 1. Eintragsnamen lesen – direktes Skript
 
@@ -2439,6 +2643,18 @@ Array ist eine flache Folge von int-Tripeln `[graphic0, z0, hue0, graphic1, z1, 
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getstatictiles-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetStaticTiles(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getstatictiles-1-zelldatensätze-zählen--direktes-skript"></a>
 #### 1. Zelldatensätze zählen – direktes Skript
 
@@ -2572,6 +2788,18 @@ Array-Einträge [graphic, X, Y, Z, hue]; alle Felder int. graphic – type, Z �
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-getstatictilesarray-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetStaticTilesArray(UO.GetX(), UO.GetY(), UO.GetX() + 2, UO.GetY() + 2, UO.WorldNum(), 0x0CCA);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getstatictilesarray-1-suche-in-der-nähe-eines-zeichens--direktes-skript"></a>
 #### 1. Suche in der Nähe eines Zeichens – direktes Skript
@@ -2717,6 +2945,18 @@ Array-Einträge [graphic, X, Y, Z, hue]; alle Felder int. graphic – type, Z �
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-getstatictilesarrayex-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetStaticTilesArrayEx(UO.X(), UO.Y(), UO.X() + 1, UO.Y() + 1, UO.WorldNum(), new[] { 0x0CCA });
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getstatictilesarrayex-1-suche-in-der-nähe-eines-zeichens--direktes-skript"></a>
 #### 1. Suche in der Nähe eines Zeichens – direktes Skript
@@ -2867,6 +3107,18 @@ int – Land.AverageZ, einschließlich negativer Höhe und 0. Wenn keine Karte/B
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getsurfacez-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetSurfaceZ(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getsurfacez-1-durchschnittliche-höhe-unter-dem-zeichen--direktes-skript"></a>
 #### 1. Durchschnittliche Höhe unter dem Zeichen – direktes Skript
 
@@ -2997,6 +3249,18 @@ int – niedrige 32 Bits der Tiledata-Flags. Das höchstwertige gesetzte Bit fü
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-gettileflags-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetTileFlags(1, 0x0CCA);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-gettileflags-1-eigenschaft-des-bekannten-statischen-graphic-lesen--direktes-skript"></a>
 #### 1. Eigenschaft des bekannten statischen graphic lesen – direktes Skript
 
@@ -3123,6 +3387,18 @@ int ist die Höhe der Grafik in Z-Einheiten aus Tiledata. Dies ist die Höhengr�
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-gettileheight-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetTileHeight(1, 0x0CCA);
+UO.Print("GetTileHeight: " + Convert.ToString(result));
+```
+
 <a name="uo-gettileheight-1-eigenschaft-des-bekannten-statischen-graphic-lesen--direktes-skript"></a>
 #### 1. Eigenschaft des bekannten statischen graphic lesen – direktes Skript
 
@@ -3243,6 +3519,18 @@ int — Nummer der Ausrüstungsschicht graphic: zum Beispiel 1=Rhand, 2=Lhand, 2
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-gettilelayer-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetTileLayer(1, 0x0CCA);
+UO.Print("GetTileLayer: " + Convert.ToString(result));
+```
 
 <a name="uo-gettilelayer-1-eigenschaft-des-bekannten-statischen-graphic-lesen--direktes-skript"></a>
 #### 1. Eigenschaft des bekannten statischen graphic lesen – direktes Skript
@@ -3369,6 +3657,18 @@ string – Name aus Spieldateien, Tiledata. Eine leere Zeichenfolge bedeutet ein
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-gettilename-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetTileName(1, 0x0CCA);
+UO.Print("GetTileName: " + Convert.ToString(result));
+```
 
 <a name="uo-gettilename-1-eigenschaft-des-bekannten-statischen-graphic-lesen--direktes-skript"></a>
 #### 1. Eigenschaft des bekannten statischen graphic lesen – direktes Skript
@@ -3504,6 +3804,18 @@ Array int mit flachen Quadern [graphic,x,y,z,graphic,x,y,z,...]. Der Kartenfehle
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-gettilexym-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetTileXYM(UO.GetX(), UO.GetY(), UO.WorldNum(), 0, 65535, "");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-gettilexym-1-alle-diagramme-der-aktuellen-zelle-sind-ein-direktes-skript"></a>
 #### 1. Alle Diagramme der aktuellen Zelle sind ein direktes Skript
 
@@ -3615,6 +3927,18 @@ string – gespeicherter serialisierter Datensatz; unbekannt ID ergibt eine leer
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getuserstatic-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetUserStatic(1);
+UO.Print("GetUserStatic: " + Convert.ToString(result));
+```
+
 <a name="uo-getuserstatic-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
 
@@ -3725,6 +4049,18 @@ Array von Strings [id, serializedText], sortiert nach ID. Jede ID ist int, seria
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-getuserstatics-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetUserStatics();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getuserstatics-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
@@ -3855,6 +4191,18 @@ ArrayLength(Ergebnis) – die Anzahl der Datensätze, nicht die Anzahl der Zelle
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-getworldcell-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetWorldCell(UO.GetX(), UO.GetY());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getworldcell-1-datensätze-zählen-und-auflisten--direktes-skript"></a>
 #### 1. Datensätze zählen und auflisten – direktes Skript
@@ -3996,6 +4344,18 @@ int – Index der aktuellen Karte des Kunden, normalerweise 0=Felucca, 1=Trammel
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getworldnum-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetWorldNum();
+UO.Print("GetWorldNum: " + Convert.ToString(result));
+```
+
 <a name="uo-getworldnum-1-zeigen-sie-den-aktuellen-wert-ihres-charakters-an--direktes-skript"></a>
 #### 1. Zeigen Sie den aktuellen Wert Ihres Charakters an – direktes Skript
 
@@ -4131,6 +4491,18 @@ ArrayLength(Ergebnis) – die Anzahl der Datensätze, nicht die Anzahl der Zelle
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-getworldtilesarray-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.GetWorldTilesArray(UO.GetX() - 1, UO.GetY() - 1, UO.GetX() + 1, UO.GetY() + 1, UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getworldtilesarray-1-datensätze-zählen-und-auflisten--direktes-skript"></a>
 #### 1. Datensätze zählen und auflisten – direktes Skript
@@ -4284,6 +4656,18 @@ UO.Print($"X = {x}");
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getx-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetX();
+UO.Print("GetX: " + Convert.ToString(result));
+```
+
 <a name="uo-getx-1-lesen-sie-ihr-koordinaten-direktskript"></a>
 #### 1. Lesen Sie Ihr Koordinaten-Direktskript
 
@@ -4414,6 +4798,18 @@ UO.Print($"Y = {y}");
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-gety-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetY();
+UO.Print("GetY: " + Convert.ToString(result));
+```
 
 <a name="uo-gety-1-lesen-sie-ihr-koordinaten-direktskript"></a>
 #### 1. Lesen Sie Ihr Koordinaten-Direktskript
@@ -4546,6 +4942,18 @@ UO.Print($"Z = {z}");
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-getz-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.GetZ();
+UO.Print("GetZ: " + Convert.ToString(result));
+```
+
 <a name="uo-getz-1-lesen-sie-ihr-koordinaten-direktskript"></a>
 #### 1. Lesen Sie Ihr Koordinaten-Direktskript
 
@@ -4666,6 +5074,18 @@ Numerisches Flag int: 1 – ein der Bedingung entsprechendes Objekt wurde gefund
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-isminetile-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.IsMineTile(UO.GetX(), UO.GetY());
+UO.Print("IsMineTile: " + Convert.ToString(result));
+```
+
 <a name="uo-isminetile-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
 
@@ -4776,6 +5196,18 @@ Numerisches Flag int: 1 – ein der Bedingung entsprechendes Objekt wurde gefund
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-istreetile-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.IsTreeTile(UO.GetX(), UO.GetY());
+UO.Print("IsTreeTile: " + Convert.ToString(result));
+```
+
 <a name="uo-istreetile-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
 
@@ -4885,6 +5317,18 @@ Numerisches Flag int: 1 – ein der Bedingung entsprechendes Objekt wurde gefund
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-iswatertile-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.IsWaterTile(UO.GetX(), UO.GetY());
+UO.Print("IsWaterTile: " + Convert.ToString(result));
+```
 
 <a name="uo-iswatertile-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
@@ -5001,6 +5445,18 @@ Array aus zwei int: [0] – Passierbarkeit, 1 (Bedingung erfüllt), 0 (Bedingung
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-isworldcellpassable-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.IsWorldCellPassable(UO.GetX(), UO.GetY(), UO.GetZ(), UO.GetX() + 1, UO.GetY(), UO.GetZ(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-isworldcellpassable-1-überprüfen-sie-die-zelle-im-osten--direktes-skript"></a>
 #### 1. Überprüfen Sie die Zelle im Osten – direktes Skript
@@ -5150,6 +5606,18 @@ int - Zustand.LosOptions nach möglicher Aufnahme. Dies ist ein Parametercode/ei
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-losoptions-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.LOSOptions();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-losoptions-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
 
@@ -5254,6 +5722,18 @@ string „0xXXXX“ des ersten passenden graphic; „0x0000“ – kein Treffer 
 ### Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-privategettile-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+var result = UO.PrivateGetTile(UO.GetX(), UO.GetY(), 0, 0, 65535);
+UO.Print("PrivateGetTile: " + Convert.ToString(result));
+```
 
 <a name="uo-privategettile-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
@@ -5361,6 +5841,18 @@ Array int, Tripel [graphic, Z, hue, graphic, Z, hue, ...]. Keine Zuordnung/Nicht
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
 
+<a name="uo-readstaticsxy-einfaches-beispiel"></a>
+#### Einfaches Beispiel
+
+Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
+
+Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
+
+```csharp
+object? result = UO.ReadStaticsXY(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-readstaticsxy-1-direkter-aufruf--direktes-skript"></a>
 #### 1. Direkter Aufruf – direktes Skript
 
@@ -5437,345 +5929,6 @@ class ScriptScenario
         return null;
     }
 
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-removeuserstatic"></a>
-## UO.RemoveUserStatic
-
-[Українська](UO-Topic-world-geometry#uo-removeuserstatic) · [Русский](RU-UO-Topic-world-geometry#uo-removeuserstatic) · [English](EN-UO-Topic-world-geometry#uo-removeuserstatic) · [Deutsch](DE-UO-Topic-world-geometry#uo-removeuserstatic) · [Français](FR-UO-Topic-world-geometry#uo-removeuserstatic) · [Italiano](IT-UO-Topic-world-geometry#uo-removeuserstatic) · [Español](ES-UO-Topic-world-geometry#uo-removeuserstatic) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-removeuserstatic) · [日本語](JA-UO-Topic-world-geometry#uo-removeuserstatic) · [한국어](KO-UO-Topic-world-geometry#uo-removeuserstatic)
-
-<a name="uo-removeuserstatic-c-signaturen"></a>
-### C#-Signaturen
-
-```csharp
-dynamic UO.RemoveUserStatic(object? arg0);
-```
-
-Löscht den statischen Benutzerdatensatz unter ID.
-
-<a name="uo-removeuserstatic-parameter"></a>
-### Parameter
-
-- `ID` - int ID, zurückgegeben AddUserStatic; nicht graphic/type.
-
-<a name="uo-removeuserstatic-rückgabewert"></a>
-### Rückgabewert
-
-Numerisches Flag int: 1 – der Datensatz wurde gelöscht, 0 – ID fehlte.
-
-<a name="uo-removeuserstatic-verhalten"></a>
-### Verhalten
-
-- Erster Zustand.UserStatics.Remove; Nur wenn der Löschvorgang erfolgreich ist, wird bridge.RemoveUserStatic(id) aufgerufen. Das Löschen gilt nicht für standardmäßige statische Kartendateien.
-- Die lokale benutzerdefinierte Geometrie wird aus dem aktuellen Status entfernt. Serverelemente und andere ID-Elemente ändern sich nicht.
-- In einem regulären Client-Host werden diese Statusdaten vom GetPersistentState-Manager übernommen und gelten für Skripte/Chat/Makros derselben Welt/dieselben Profils und gehören nicht zu einem einzigen Skript. Ein anderer Prozess oder ein scheinbar separater InjectionRuntimeState hat einen anderen Zustand. Das Laden/Löschen eines Profils kann es ersetzen; Die gespeicherten serial werden weiterhin mit der geladenen Welt verglichen.
-
-<a name="uo-removeuserstatic-eigenständige-c-skripte"></a>
-### Eigenständige C#-Skripte
-
-Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
-
-<a name="uo-removeuserstatic-1-direkter-aufruf--direktes-skript"></a>
-#### 1. Direkter Aufruf – direktes Skript
-
-**Parameter und Ablauf:**
-
-- Löscht den statischen Benutzerdatensatz unter ID.
-
-```csharp
-UO.Print(UO.RemoveUserStatic(1));
-```
-
-<a name="uo-removeuserstatic-2-explizite-option--skriptfunktion"></a>
-#### 2. Explizite Option – Skriptfunktion
-
-**Parameter und Ablauf:**
-
-- Erster Zustand.UserStatics.Remove; Nur wenn der Löschvorgang erfolgreich ist, wird bridge.RemoveUserStatic(id) aufgerufen. Das Löschen gilt nicht für standardmäßige statische Kartendateien.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.UserStaticExists(1)))
-    {
-        UO.Print(UO.RemoveUserStatic(1));
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-removeuserstatic-3-vollständige-hilfsfunktion--skriptklasse"></a>
-#### 3. Vollständige Hilfsfunktion – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- Die lokale benutzerdefinierte Geometrie wird aus dem aktuellen Status entfernt. Serverelemente und andere ID-Elemente ändern sich nicht.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var records = UO.GetUserStatics();
-        if (Truth(UO.GetArrayLength(records) > 0))
-        {
-            var id = records[0][0];
-            UO.Print(UO.RemoveUserStatic(id));
-            UO.Print(UO.UserStaticExists(id));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-userstaticexists"></a>
-## UO.UserStaticExists
-
-[Українська](UO-Topic-world-geometry#uo-userstaticexists) · [Русский](RU-UO-Topic-world-geometry#uo-userstaticexists) · [English](EN-UO-Topic-world-geometry#uo-userstaticexists) · [Deutsch](DE-UO-Topic-world-geometry#uo-userstaticexists) · [Français](FR-UO-Topic-world-geometry#uo-userstaticexists) · [Italiano](IT-UO-Topic-world-geometry#uo-userstaticexists) · [Español](ES-UO-Topic-world-geometry#uo-userstaticexists) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-userstaticexists) · [日本語](JA-UO-Topic-world-geometry#uo-userstaticexists) · [한국어](KO-UO-Topic-world-geometry#uo-userstaticexists)
-
-<a name="uo-userstaticexists-c-signaturen"></a>
-### C#-Signaturen
-
-```csharp
-int UO.UserStaticExists(object? arg0);
-```
-
-Überprüft das Vorhandensein von ID in statischen Benutzerdatensätzen.
-
-<a name="uo-userstaticexists-parameter"></a>
-### Parameter
-
-- `id` — int ID AddUserStatic; nicht graphic/type und nicht serial.
-
-<a name="uo-userstaticexists-rückgabewert"></a>
-### Rückgabewert
-
-Numerisches Flag int: 1 – der Schlüssel ist im Zustand. UserStatics, 0 – fehlt.
-
-<a name="uo-userstaticexists-verhalten"></a>
-### Verhalten
-
-- Im Laufzeitwörterbuch wird nur ContainsKey überprüft. Die Sichtbarkeit eines Objekts auf der Karte, die erfolgreiche Erstellung eines Brückenobjekts und die Serverwelt werden nicht überprüft.
-- Liest den aktuellen lokalen Status. Es gibt kein Paket, Ziel oder automatische Aktualisierung; Einzelne Lesevorgänge können unterschiedliche Zustände aufweisen.
-- In einem regulären Client-Host werden diese Statusdaten vom GetPersistentState-Manager übernommen und gelten für Skripte/Chat/Makros derselben Welt/dieselben Profils und gehören nicht zu einem einzigen Skript. Ein anderer Prozess oder ein scheinbar separater InjectionRuntimeState hat einen anderen Zustand. Das Laden/Löschen eines Profils kann es ersetzen; Die gespeicherten serial werden weiterhin mit der geladenen Welt verglichen.
-
-<a name="uo-userstaticexists-eigenständige-c-skripte"></a>
-### Eigenständige C#-Skripte
-
-Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
-
-<a name="uo-userstaticexists-1-direkter-aufruf--direktes-skript"></a>
-#### 1. Direkter Aufruf – direktes Skript
-
-**Parameter und Ablauf:**
-
-- Überprüft das Vorhandensein von ID in statischen Benutzerdatensätzen.
-
-```csharp
-UO.Print(UO.UserStaticExists(1));
-```
-
-<a name="uo-userstaticexists-2-explizite-option--skriptfunktion"></a>
-#### 2. Explizite Option – Skriptfunktion
-
-**Parameter und Ablauf:**
-
-- Im Laufzeitwörterbuch wird nur ContainsKey überprüft. Die Sichtbarkeit eines Objekts auf der Karte, die erfolgreiche Erstellung eines Brückenobjekts und die Serverwelt werden nicht überprüft.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.UserStaticExists(1)))
-    {
-        UO.Print(UO.GetUserStatic(1));
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-userstaticexists-3-vollständige-hilfsfunktion--skriptklasse"></a>
-#### 3. Vollständige Hilfsfunktion – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- Liest den aktuellen lokalen Status. Es gibt kein Paket, Ziel oder automatische Aktualisierung; Einzelne Lesevorgänge können unterschiedliche Zustände aufweisen.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var records = UO.GetUserStatics();
-        if (Truth(UO.GetArrayLength(records) > 0))
-        {
-            UO.Print(UO.UserStaticExists(records[0][0]));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-worldnum"></a>
-## UO.WorldNum
-
-[Українська](UO-Topic-world-geometry#uo-worldnum) · [Русский](RU-UO-Topic-world-geometry#uo-worldnum) · [English](EN-UO-Topic-world-geometry#uo-worldnum) · [Deutsch](DE-UO-Topic-world-geometry#uo-worldnum) · [Français](FR-UO-Topic-world-geometry#uo-worldnum) · [Italiano](IT-UO-Topic-world-geometry#uo-worldnum) · [Español](ES-UO-Topic-world-geometry#uo-worldnum) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-worldnum) · [日本語](JA-UO-Topic-world-geometry#uo-worldnum) · [한국어](KO-UO-Topic-world-geometry#uo-worldnum)
-
-<a name="uo-worldnum-c-signaturen"></a>
-### C#-Signaturen
-
-```csharp
-dynamic UO.WorldNum();
-```
-
-Liest die aktuelle Kartennummer vom Client-Modell.
-
-<a name="uo-worldnum-parameter"></a>
-### Parameter
-
-Es gibt keine Parameter.
-
-<a name="uo-worldnum-rückgabewert"></a>
-### Rückgabewert
-
-int – Index der aktuellen Karte des Kunden, normalerweise 0=Felucca, 1=Trammel, 2=Ilshenar, 3=Malas, 4=Tokuno, 5=Ter Mur. Der Benutzerserver verwendet möglicherweise einen anderen Kartensatz. 0 ist eine vollwertige Karte, kein Anzeichen eines Fehlers.
-
-<a name="uo-worldnum-verhalten"></a>
-### Verhalten
-
-- Bereits empfangene lokale Daten werden gelesen. Die Anfrage öffnet den Status nicht und zwingt den Server nicht, ein Update zu senden. Nach einem Tod, einem Kartenübergang oder einer Objektlöschung können sich die Werte zwischen zwei Aufrufen ändern.
-- Dabei handelt es sich um Lesefunktionen: Durch Zuweisen des Ergebnisses zu einer Variablen wird der Snapshot gespeichert. Die Eigenschaften des Charakters werden dadurch nicht verändert. Bei Namen wird die Groß-/Kleinschreibung nicht beachtet. Verwenden Sie genau die angezeigte Form mit der erforderlichen Anzahl von Argumenten.
-
-<a name="uo-worldnum-eigenständige-c-skripte"></a>
-### Eigenständige C#-Skripte
-
-Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
-
-<a name="uo-worldnum-1-zeigen-sie-den-aktuellen-wert-ihres-charakters-an--direktes-skript"></a>
-#### 1. Zeigen Sie den aktuellen Wert Ihres Charakters an – direktes Skript
-
-**Parameter und Ablauf:**
-
-- Der Aufruf ohne Argumente bezieht sich auf self. Im Wert wird die aktuelle Kartennummer gespeichert.
-- Convert.ToString wandelt die auszugebende Zahl um und ändert die Bedeutung des Ergebnisses nicht.
-
-```csharp
-var value = UO.WorldNum();
-UO.Print("WorldNum: " + Convert.ToString(value));
-```
-
-<a name="uo-worldnum-2-wert-in-der-anwendungsvalidierung-verwenden--skriptfunktion"></a>
-#### 2. Wert in der Anwendungsvalidierung verwenden – Skriptfunktion
-
-**Parameter und Ablauf:**
-
-- Der Wert wird einmal ohne Argumente gelesen. Die aktuelle Kartennummer wird in der angezeigten Berechnung bzw. Bedingung verwendet.
-- Numerische Schwellenwerte sind Beispiele für Skriptbedingungen und keine neuen Client-Grenzwerte. Das Feld speichert die oben beschriebenen Servereinheiten und Einschränkungen.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var value = UO.WorldNum();
-    var land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), value);
-    UO.Print("Land record length: " + Convert.ToString(ArrayLength(land)));
-    return null;
-}
-
-int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-```
-
-<a name="uo-worldnum-3-sehen-sie-sich-die-veränderung-in-einer-sekunde-an--skriptunterricht"></a>
-#### 3. Sehen Sie sich die Veränderung in einer Sekunde an – Skriptunterricht
-
-**Parameter und Ablauf:**
-
-- Beide Aufrufe ohne Argument lesen ihren aktuellen Wert. UO.Wait(1000) gibt eine Pause in Millisekunden zwischen den Aufnahmen.
-- Die verglichene Änderung ist die Nummer der aktuellen Karte. Ein Beispiel ändert nichts auf der Welt und wartet nicht endlos. Ereignisse innerhalb dieser Sekunde können übersehen werden.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var before = UO.WorldNum();
-        await Delay(1000);
-        var after = UO.WorldNum();
-        if (Truth(before != after))
-        {
-            UO.Print("Before: " + Convert.ToString(before) + "; after: " + Convert.ToString(after));
-        }
-
-        return null;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```

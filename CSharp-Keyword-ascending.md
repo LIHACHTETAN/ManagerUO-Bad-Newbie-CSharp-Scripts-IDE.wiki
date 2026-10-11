@@ -6,6 +6,34 @@
 
 Задає зростаючий напрямок ключа orderby. Це напрямок за замовчуванням, але його можна записати явно.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values orderby n ascending select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Результат:
+
+```text
+1,2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

@@ -7,14 +7,14 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-useitemonmobile"></a>
-### [UO.UseItemOnMobile](EN-UO-Topic-items#uo-useitemonmobile)
+### [UO.UseItemOnMobile](EN-UO-Topic-items-Part-2#uo-useitemonmobile)
 
 [Items](EN-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-useobject"></a>
-### [UO.UseObject](EN-UO-Topic-items#uo-useobject)
+### [UO.UseObject](EN-UO-Topic-items-Part-2#uo-useobject)
 
 [Items](EN-UO-Topic-items)
 

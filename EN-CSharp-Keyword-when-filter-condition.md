@@ -6,6 +6,35 @@
 
 Filters a catch exception or adds a condition to the pattern matching branch.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+try { throw new System.Exception("sample"); }
+catch (System.Exception error) when (error.Message == "sample")
+{
+    System.Console.WriteLine("Matched");
+}
+```
+
+Result:
+
+```text
+Matched
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

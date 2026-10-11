@@ -6,6 +6,32 @@
 
 このメソッドは値を返しません。呼び出しはステートメントとして使用されます。 return は結果を返さずにメソッドを終了します。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Report() { System.Console.WriteLine("Ready"); }
+Report();
+```
+
+結果:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

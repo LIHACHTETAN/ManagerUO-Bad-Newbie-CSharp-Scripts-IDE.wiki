@@ -6,6 +6,38 @@
 
 delegate* タイプでの管理は、管理された通話協定を指定します。これはデフォルトのオプションでもあります。アドレスは、静的メソッドから & 演算子によって取得されます。ポインターの宣言と呼び出しは安全でないコンテキストで実行されます。プロジェクトでは安全でないブロックを許可する必要があります。関数ポインターはデリゲート オブジェクトではありません。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    delegate* managed<int, int> twice = &Twice;
+    System.Console.WriteLine(twice(4));
+}
+static int Twice(int value) => value * 2;
+```
+
+プロジェクトで `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` を有効にしてください。ポインターは示されたスコープ内でのみ有効です。
+
+結果:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

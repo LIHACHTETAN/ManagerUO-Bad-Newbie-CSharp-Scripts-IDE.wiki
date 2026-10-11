@@ -6,6 +6,32 @@
 
 Оголошує анонімну функцію або стислий expression-bodied член. Параметри та тип результату виводяться з контексту, якщо це можливо.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Func<int, int> twice = value => value * 2;
+System.Console.WriteLine(twice(4));
+```
+
+Результат:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

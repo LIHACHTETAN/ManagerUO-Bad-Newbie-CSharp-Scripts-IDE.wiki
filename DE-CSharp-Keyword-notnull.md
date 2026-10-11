@@ -6,6 +6,32 @@
 
 Generische Einschränkung für einen Typ, der keine NULL-Werte zulassen darf. Verstöße werden durch eine Nullable-Analyse ausgewertet, nicht durch einen automatischen Laufzeitausschluss.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Echo<T>(T value) where T : notnull => value;
+System.Console.WriteLine(Echo("ore"));
+```
+
+Ergebnis:
+
+```text
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

@@ -6,6 +6,32 @@
 
 處理整數位。 >> 對於有符號，此值儲存符號； >>> 執行無符號補零移位。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int flags = 1 | 2;
+System.Console.WriteLine(flags & 2);
+```
+
+結果:
+
+```text
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

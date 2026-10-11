@@ -6,6 +6,39 @@
 
 Consente la sintassi del puntatore nell'ambito specificato. La compilazione di un progetto normale richiede AllowUnsafeBlocks.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    int value = 3;
+    int* pointer = &value;
+    *pointer = 7;
+    System.Console.WriteLine(value);
+}
+```
+
+Abilitare `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` nel progetto. Il puntatore è valido solo nell’ambito mostrato.
+
+Risultato:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

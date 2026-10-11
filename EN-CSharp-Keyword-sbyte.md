@@ -6,6 +6,32 @@
 
 A signed 8-bit integer, from −128 to 127.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+sbyte amount = 12;
+System.Console.WriteLine(amount + 2);
+```
+
+Result:
+
+```text
+14
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

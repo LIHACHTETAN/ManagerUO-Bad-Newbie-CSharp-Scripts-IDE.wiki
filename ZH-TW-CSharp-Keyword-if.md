@@ -6,6 +6,32 @@
 
 當邏輯表達式等於true時執行塊。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int health = 30;
+if (health < 50) System.Console.WriteLine("Low");
+```
+
+結果:
+
+```text
+Low
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

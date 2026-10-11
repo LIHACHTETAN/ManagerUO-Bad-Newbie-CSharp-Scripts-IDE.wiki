@@ -6,6 +6,36 @@
 
 Salta il resto dell'iterazione corrente e passa a quella successiva.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+for (int i = 0; i < 3; i++)
+{
+    if (i == 1) continue;
+    System.Console.WriteLine(i);
+}
+```
+
+Risultato:
+
+```text
+0
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

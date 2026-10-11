@@ -12,6 +12,266 @@
 
 ---
 
+<a name="uo-useitemonmobile"></a>
+## UO.UseItemOnMobile
+
+[Українська](UO-Topic-items-Part-2#uo-useitemonmobile) · [Русский](RU-UO-Topic-items-Part-2#uo-useitemonmobile) · [English](EN-UO-Topic-items-Part-2#uo-useitemonmobile) · [Deutsch](DE-UO-Topic-items-Part-2#uo-useitemonmobile) · [Français](FR-UO-Topic-items-Part-2#uo-useitemonmobile) · [Italiano](IT-UO-Topic-items-Part-2#uo-useitemonmobile) · [Español](ES-UO-Topic-items-Part-2#uo-useitemonmobile) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-useitemonmobile) · [日本語](JA-UO-Topic-items-Part-2#uo-useitemonmobile) · [한국어](KO-UO-Topic-items-Part-2#uo-useitemonmobile)
+
+<a name="uo-useitemonmobile-firme-c"></a>
+### Firme C#
+
+```csharp
+void UO.UseItemOnMobile(object? arg0, object? arg1);
+```
+
+Prepara il bersaglio del personaggio e usa l'oggetto.
+
+<a name="uo-useitemonmobile-parametri"></a>
+### Parametri
+
+- `ItemSerial` — Oggetto seriale/ID: int, stringa numerica/esadecimale o alias stabilito, ad esempio "lasttarget". Questo non è graphic/type. Controllare l'oggetto caricato prima di agire.
+- `TargetSerial` — Oggetto seriale/ID: int, stringa numerica/esadecimale o alias stabilito, ad esempio "lasttarget". Questo non è graphic/type. Controllare l'oggetto caricato prima di agire.
+
+<a name="uo-useitemonmobile-valore-restituito"></a>
+### Valore restituito
+
+void - nessun valore. Chiama su una linea separata; il completamento non conferma l'azione del server.
+
+<a name="uo-useitemonmobile-comportamento"></a>
+### Comportamento
+
+- ExecuteClientApiCompatibility chiama prima il bridge.WaitTargetObject(TargetSerial), poi il bridge.UseObject(ItemSerial). Gli argomenti non vengono scambiati. Queste chiamate bridge dirette non aggiornano il runtime TicksTarget/TicksUse.
+- Non controlla il tipo di destinazione/elemento e non attende il cursore. Preparare il bersaglio prima dell'uso impedisce di perdere un bersaglio che arriva rapidamente, ma il server determina comunque se l'azione è valida.
+
+<a name="uo-useitemonmobile-script-c-autonomi"></a>
+### Script C# autonomi
+
+Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-useitemonmobile-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.UseItemOnMobile");
+UO.UseItemOnMobile("0x40001234", "self");
+```
+
+<a name="uo-useitemonmobile-1-chiamata-diretta---sceneggiatura-diretta"></a>
+#### 1. Chiamata diretta - sceneggiatura diretta
+
+**Parametri e flusso di esecuzione:**
+
+- Prepara il bersaglio del personaggio e usa l'oggetto.
+
+```csharp
+UO.UseItemOnMobile("0x40001234", "self");
+```
+
+<a name="uo-useitemonmobile-2-opzione-esplicita-funzione-dello-script"></a>
+#### 2. Opzione esplicita: funzione dello script
+
+**Parametri e flusso di esecuzione:**
+
+- ExecuteClientApiCompatibility chiama prima il bridge.WaitTargetObject(TargetSerial), poi il bridge.UseObject(ItemSerial). Gli argomenti non vengono scambiati. Queste chiamate bridge dirette non aggiornano il runtime TicksTarget/TicksUse.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var item = UO.GetSerial("lastobject");
+    var mobile = UO.GetSerial("lasttarget");
+    if (Truth(UO.Exists(item)) && Truth(UO.Exists(mobile)))
+    {
+        UO.UseItemOnMobile(item, mobile);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-useitemonmobile-3-funzione-di-supporto-completa-classe-di-script"></a>
+#### 3. Funzione di supporto completa: classe di script
+
+**Parametri e flusso di esecuzione:**
+
+- Non controlla il tipo di destinazione/elemento e non attende il cursore. Preparare il bersaglio prima dell'uso impedisce di perdere un bersaglio che arriva rapidamente, ma il server determina comunque se l'azione è valida.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var item = UO.GetSerial("lastobject");
+        if (Truth(UO.Exists(item)))
+        {
+            UO.UseItemOnMobile(item, "self");
+            UO.Print(UO.Waiting());
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-useobject"></a>
+## UO.UseObject
+
+[Українська](UO-Topic-items-Part-2#uo-useobject) · [Русский](RU-UO-Topic-items-Part-2#uo-useobject) · [English](EN-UO-Topic-items-Part-2#uo-useobject) · [Deutsch](DE-UO-Topic-items-Part-2#uo-useobject) · [Français](FR-UO-Topic-items-Part-2#uo-useobject) · [Italiano](IT-UO-Topic-items-Part-2#uo-useobject) · [Español](ES-UO-Topic-items-Part-2#uo-useobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-useobject) · [日本語](JA-UO-Topic-items-Part-2#uo-useobject) · [한국어](KO-UO-Topic-items-Part-2#uo-useobject)
+
+<a name="uo-useobject-firme-c"></a>
+### Firme C#
+
+```csharp
+void UO.UseObject(object? arg0);
+```
+
+Richiede l'utilizzo di un oggetto da serial. Chiamate del bridge GameActions.DoubleClick; L'elemento non è stato cercato type.
+
+<a name="uo-useobject-parametri"></a>
+### Parametri
+
+- `id` — Oggetto seriale/ID: int, stringa numerica/esadecimale o alias stabilito, ad esempio "lasttarget". Questo non è graphic/type. Controllare l'oggetto caricato prima di agire.
+- `ObjID` — Oggetto seriale/ID: int, stringa numerica/esadecimale o alias stabilito, ad esempio "lasttarget". Questo non è graphic/type. Controllare l'oggetto caricato prima di agire.
+- `serialOrName` — Oggetto seriale/ID: int, stringa numerica/esadecimale o alias stabilito, ad esempio "lasttarget". Questo non è graphic/type. Controllare l'oggetto caricato prima di agire.
+
+<a name="uo-useobject-valore-restituito"></a>
+### Valore restituito
+
+void - nessun valore. Chiama su una linea separata; il completamento non conferma l'azione del server.
+
+<a name="uo-useobject-comportamento"></a>
+### Comportamento
+
+- GetObject consente l'alias; il nome sconosciuto dà -1. Dopo la chiamata, il runtime aggiorna TicksUse con il valore di UO.Timer; Questo è il momento della richiesta, non della conferma da parte del server.
+- Bridge invia la richiesta sullo streaming del gioco. Si applicano le regole del server; Non è prevista l'attesa di conferma.
+
+<a name="uo-useobject-script-c-autonomi"></a>
+### Script C# autonomi
+
+Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-useobject-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.UseObject");
+UO.UseObject(UO.GetSerial("lasttarget"));
+```
+
+<a name="uo-useobject-1-chiamata-diretta---sceneggiatura-diretta"></a>
+#### 1. Chiamata diretta - sceneggiatura diretta
+
+**Parametri e flusso di esecuzione:**
+
+- Richiede l'utilizzo di un oggetto da serial. Chiamate del bridge GameActions.DoubleClick; L'elemento non è stato cercato type.
+
+```csharp
+var id = UO.GetSerial("lasttarget");
+if (Truth(UO.Exists(id)))
+{
+    UO.UseObject(id);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-useobject-2-opzione-esplicita-funzione-dello-script"></a>
+#### 2. Opzione esplicita: funzione dello script
+
+**Parametri e flusso di esecuzione:**
+
+- GetObject consente l'alias; il nome sconosciuto dà -1. Dopo la chiamata, il runtime aggiorna TicksUse con il valore di UO.Timer; Questo è il momento della richiesta, non della conferma da parte del server.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("self");
+    if (Truth(UO.Exists(id)))
+    {
+        UO.UseObject(id);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-useobject-3-funzione-di-supporto-completa-classe-di-script"></a>
+#### 3. Funzione di supporto completa: classe di script
+
+**Parametri e flusso di esecuzione:**
+
+- Bridge invia la richiesta sullo streaming del gioco. Si applicano le regole del server; Non è prevista l'attesa di conferma.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyToLoaded(UO.GetSerial("lasttarget"));
+        return null;
+    }
+
+    void ApplyToLoaded(dynamic id)
+    {
+        if (Truth(UO.Exists(id)))
+        {
+            UO.UseObject(id);
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
 <a name="uo-usetype"></a>
 ## UO.UseType
 
@@ -56,12 +316,24 @@ int - serial dell'articolo per il quale viene chiamato UseObject; 0 se non ci so
 - L'altezza dei proprietari e dei contenitori condivisi viene calcolata una volta per chiamata per evitare di ripetere l'attraversamento per ogni stack. Una catena di contenitori circolare o eccessivamente profonda (collegamenti 128 senza radice trovata) non viene utilizzata come corrispondenza di altezza.
 - Mantiene una registrazione compatibile comune di due object?: instrada una chiamata al bridge.UseType utilizzando FindType sullo zaino, aggiornando Trova* e selezionando il primo risultato. Per una forma compatta prevedibile, utilizzare int/string anziché conversioni implicite di tipi di valore inappropriati.
 - UseObject invia un'azione di lancio, ma il comando non attende il bersaglio, la guarigione, il bere, l'apertura di una finestra o il guasto del server. L'intervallo di ricerca non estende l'intervallo di utilizzo consentito dal server.
-- Se non c'è corrispondenza, il modulo compatto stampa il messaggio e restituisce 0. Se non è presente alcun carattere/collegamento, il risultato non deve essere considerato permesso di agire. Per ID preciso utilizzare [UO.UseObject](IT-UO-Topic-items#uo-useobject).
+- Se non c'è corrispondenza, il modulo compatto stampa il messaggio e restituisce 0. Se non è presente alcun carattere/collegamento, il risultato non deve essere considerato permesso di agire. Per ID preciso utilizzare [UO.UseObject](IT-UO-Topic-items-Part-2#uo-useobject).
 
 <a name="uo-usetype-script-c-autonomi"></a>
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-usetype-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.UseType(0x0F0C);
+UO.Print("UseType: " + Convert.ToString(result));
+```
 
 <a name="uo-usetype-1-applica-una-pozione-curativa-da-uno-zaino---sceneggiatura-diretta"></a>
 #### 1. Applica una pozione curativa da uno zaino - sceneggiatura diretta
@@ -220,6 +492,18 @@ void - nessun valore. Chiama su una linea separata; il completamento non conferm
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-useworldobject-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.UseWorldObject");
+UO.UseWorldObject(UO.GetSerial("lasttarget"));
+```
+
 <a name="uo-useworldobject-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta
 
@@ -341,6 +625,18 @@ void - nessun valore. Chiama su una linea separata; il completamento non conferm
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-userobject-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.UserObject");
+UO.UserObject(UO.GetSerial("lasttarget"));
+```
 
 <a name="uo-userobject-1-chiamata-diretta---sceneggiatura-diretta"></a>
 #### 1. Chiamata diretta - sceneggiatura diretta

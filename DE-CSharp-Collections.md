@@ -6,6 +6,31 @@
 
 Sammlungen werden durch Operationen ausgewählt: `List<T>` speichert eine geordnete veränderbare Liste, `Dictionary<TKey,TValue>` – Werte nach Schlüssel, `HashSet<T>` – eindeutige Werte, `Queue<T>` – Reihenfolge FIFO, `Stack<T>` – LIFO. Der generische Parameter gibt den Elementtyp an.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var counts = new System.Collections.Generic.List<int> { 2, 3 };
+counts.Add(4);
+System.Console.WriteLine(counts.Count);
+```
+
+Ergebnis:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 var visited = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 visited.Add("backpack");
@@ -32,3 +57,4 @@ UO.Print(queue.Dequeue());
 Ändern Sie eine reguläre Sammlung während ihres `foreach` nicht ohne einen geeigneten Algorithmus. Für den gleichzeitigen Betrieb von Threads gibt es separate gleichzeitige Sammlungen. Sie allein machen den Spielbetrieb nicht threadsicher.
 
 Offizielle Dokumentation: [Liste, Wörterbuch, HashSet, Warteschlangen und Stapel – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/collections).
+

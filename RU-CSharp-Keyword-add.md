@@ -6,6 +6,39 @@
 
 Аксесор события, обрабатывающий подписку; value содержит делегат нового обработчика.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var source = new Source();
+System.Action handler = () => { };
+source.Changed += handler;
+source.Changed -= handler;
+class Source
+{
+    public event System.Action Changed { add { System.Console.WriteLine("Add"); } remove { System.Console.WriteLine("Remove"); } }
+}
+```
+
+Результат:
+
+```text
+Add
+Remove
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

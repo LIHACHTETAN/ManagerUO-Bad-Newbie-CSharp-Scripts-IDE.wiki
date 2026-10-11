@@ -6,6 +6,35 @@
 
 Filtra un'eccezione catch o aggiunge una condizione al ramo di corrispondenza del modello.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+try { throw new System.Exception("sample"); }
+catch (System.Exception error) when (error.Message == "sample")
+{
+    System.Console.WriteLine("Matched");
+}
+```
+
+Risultato:
+
+```text
+Matched
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

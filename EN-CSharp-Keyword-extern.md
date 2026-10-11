@@ -6,6 +6,31 @@
 
 Declares a member implemented outside the C# code; typical for native interop via DllImport. extern alias specifies an external assembly alias.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+class NativeMethods
+{
+    [System.Runtime.InteropServices.DllImport("kernel32.dll")]
+    public static extern uint GetCurrentProcessId();
+}
+```
+
+Declaration only: this code compiles as a library; call it from Main to run it.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

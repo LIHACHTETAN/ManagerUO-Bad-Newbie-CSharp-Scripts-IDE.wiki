@@ -6,6 +6,33 @@
 
 Обращается к члену базового класса или его конструктору.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Child().Label);
+class Parent { public virtual string Label => "Parent"; }
+class Child : Parent { public override string Label => base.Label + "/Child"; }
+```
+
+Результат:
+
+```text
+Parent/Child
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

@@ -6,6 +6,33 @@
 
 && та || можуть пропустити праву частину; & і | обчислюють обидві. ! заперечує, ^ перевіряє різність логічних значень.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+bool ready = true;
+bool stopped = false;
+System.Console.WriteLine(ready && !stopped);
+```
+
+Результат:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

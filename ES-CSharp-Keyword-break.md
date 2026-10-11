@@ -6,6 +6,36 @@
 
 Termina el bucle o interruptor más cercano. No completa todo el método.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+for (int i = 0; i < 5; i++)
+{
+    if (i == 2) break;
+    System.Console.WriteLine(i);
+}
+```
+
+Resultado:
+
+```text
+0
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

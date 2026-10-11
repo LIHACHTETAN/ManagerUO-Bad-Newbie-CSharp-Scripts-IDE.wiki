@@ -6,6 +6,32 @@
 
 Restriction générique pour un type qui doit être non nullable. Les violations sont évaluées par une analyse nullable, et non par une exclusion automatique de l'exécution.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Echo<T>(T value) where T : notnull => value;
+System.Console.WriteLine(Echo("ore"));
+```
+
+Résultat:
+
+```text
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

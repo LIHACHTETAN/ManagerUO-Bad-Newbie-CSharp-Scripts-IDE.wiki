@@ -94,6 +94,19 @@ Tableau<Array<int>>. Chaque ligne contient 9 champs : [0] graphic/type composan
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-getmultiallparts-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+```csharp
+var multis = (object?[])UO.GetMultis();
+if (multis.Length > 0) {
+    var parts = (object?[])UO.GetMultiAllParts(multis[0]);
+    UO.Print("Parts: " + parts.Length);
+}
+```
+
 <a name="uo-getmultiallparts-1-compter-les-composants---script-direct"></a>
 #### 1. Compter les composants - script direct
 
@@ -240,6 +253,18 @@ Tableau<Array<int>>. Chaque ligne contient 9 champs : [0] graphic/type composan
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-getmultipartsatposition-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getmultipartsatposition-1-compter-les-composants---script-direct"></a>
 #### 1. Compter les composants - script direct
 
@@ -366,6 +391,18 @@ Array<int> est serial d'éléments du monde pour lesquels IsHouse renvoie 1. Un 
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getmultis-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetMultis();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getmultis-1-obtenir-la-taille-de-la-liste---script-direct"></a>
 #### 1. Obtenir la taille de la liste - script direct
@@ -498,6 +535,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-ishouse-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.IsHouse(UO.GetSerial("lasttarget"));
+UO.Print("IsHouse: " + Convert.ToString(result));
+```
 
 <a name="uo-ishouse-1-vérifiez-le-design-sélectionné---script-direct"></a>
 #### 1. Vérifiez le design sélectionné - script direct

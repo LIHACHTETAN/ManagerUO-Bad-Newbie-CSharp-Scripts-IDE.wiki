@@ -17,6 +17,31 @@
 
 Цілочисельне розподіл відкидає дробову частину. `&&` та `||` обчислюють другий операнд тільки за необхідності. Дужки роблять порядок вираження явним. `&` і `|` можуть застосовуватися також до `bool`, обчислюючи обидва операнди.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(2 + 3 * 4);
+System.Console.WriteLine((2 + 3) * 4);
+```
+
+Результат:
+
+```text
+14
+20
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int hp = 50;
 int maximum = 100;
@@ -33,3 +58,4 @@ UO.Print($"Mask={flags}, enabled={hasFlag}");
 ```
 
 Офіційна документація: [Оператори та порядок обчислення – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/).
+

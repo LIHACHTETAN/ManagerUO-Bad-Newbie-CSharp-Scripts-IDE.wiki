@@ -6,6 +6,32 @@
 
 Un punto seleziona un membro, () chiama un callable, [] legge un elemento o un indicizzatore. ?. e ?[] termina l'accesso a null.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = null;
+System.Console.WriteLine(name?.Length ?? 0);
+```
+
+Risultato:
+
+```text
+0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

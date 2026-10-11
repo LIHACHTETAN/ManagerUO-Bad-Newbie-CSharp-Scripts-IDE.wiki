@@ -6,6 +6,27 @@
 
 閉じた階層プレビュー修飾子: 直接の子孫は同じアセンブリに属している必要があります。コンパイラは、そのような子孫によるスイッチの完全性を分析できます。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+sealed class Finished { }
+```
+
+この短い例は C# 14 を使用します。ここでは非対応のプレビュー構文 `closed` は実装していません。
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

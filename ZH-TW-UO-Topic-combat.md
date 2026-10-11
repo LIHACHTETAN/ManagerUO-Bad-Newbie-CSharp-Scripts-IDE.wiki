@@ -120,6 +120,18 @@ void - 沒有值。將 UO.Attack(enemy) 寫在單獨的行上，而不是 var re
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-attack-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.Attack");
+UO.Attack(UO.LastTarget());
+```
+
 <a name="uo-attack-1檢查後攻擊最後選擇的即時目標---直接腳本"></a>
 #### 1。檢查後攻擊最後選擇的即時目標 - 直接腳本
 
@@ -290,6 +302,18 @@ int - serial 選擇mobile，或當沒有適當的目標或classMask 無效時選
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-attacknearest-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.AttackNearest(5, 5);
+UO.Print("AttackNearest: " + Convert.ToString(result));
+```
 
 <a name="uo-attacknearest-1五個牢房中最近的敵人簡短形式---直接腳本"></a>
 #### 1。五個牢房中最近的敵人：簡短形式 - 直接腳本
@@ -498,6 +522,18 @@ void UO.BandageSelf();
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-bandageself-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.BandageSelf");
+UO.BandageSelf();
+```
+
 <a name="uo-bandageself-1使用背包中找到的繃帶為自己身上一次---直接腳本"></a>
 #### 1。使用背包中找到的繃帶為自己身上一次。 - 直接腳本
 
@@ -607,6 +643,18 @@ int — 已刪除規則的數量。名字1意味著刪除，0－沒有這樣的�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-clearclassmask-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.ClearClassMask();
+UO.Print("ClearClassMask: " + Convert.ToString(result));
+```
 
 <a name="uo-clearclassmask-1刪除臨時類別並使用剩餘的一個---直接腳本"></a>
 #### 1。刪除臨時類別並使用剩餘的一個 - 直接腳本
@@ -733,6 +781,18 @@ int 1..AbilityData.Abilities.Length - 已知能力； 0 是未知名稱、空規
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getabilityid-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetAbilityID("Armor Ignore");
+UO.Print("GetAbilityID: " + Convert.ToString(result));
+```
+
 <a name="uo-getabilityid-1解析名稱---直接腳本"></a>
 #### 1。解析名稱 - 直接腳本
 
@@ -831,6 +891,18 @@ string 目錄名稱。如果ID小於1或大於目錄長度，則傳回空字串�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getabilityname-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetAbilityName(1);
+UO.Print("GetAbilityName: " + Convert.ToString(result));
+```
 
 <a name="uo-getabilityname-1名字---直接腳本"></a>
 #### 1。名字 - 直接腳本
@@ -939,6 +1011,18 @@ string是啟動技能的英文名稱，例如ArmorIgnore。如果沒有啟動任
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getactiveability-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetActiveAbility();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getactiveability-1展現主動能力直接腳本"></a>
 #### 1。展現主動能力－直接腳本
@@ -1055,6 +1139,18 @@ Bridge 讀取 Player.Abilities，應用 ((byte)value & 0x7F)，以原始順序�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getweaponabilities-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetWeaponAbilities();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getweaponabilities-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -1168,6 +1264,18 @@ int 1 - 加載的mobile具有屬性InWarMode。 int 0 - 屬性遺失，物件不
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-iswarmode-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.IsWarMode("self");
+UO.Print("IsWarMode: " + Convert.ToString(result));
+```
 
 <a name="uo-iswarmode-1檢查自己的狀態-直接腳本"></a>
 #### 1。檢查自己的狀態-直接腳本
@@ -1312,6 +1420,18 @@ int — 已儲存serial； 0 表示未安裝serial。它不是bool，也不是gr
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-lastattack-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.LastAttack();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-lastattack-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -1429,6 +1549,18 @@ int 1 - 規則已檢查並記錄。無效的類型/名稱/空的必需群組/不
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-setclassmask-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.SetClassMask("simple_sword", 0x0F5E);
+UO.Print("SetClassMask: " + Convert.ToString(result));
+```
 
 <a name="uo-setclassmask-1-dtmh自己的無鏈皮膚-直接腳本"></a>
 #### 1。 DTMH：自己的無鏈皮膚-直接腳本
@@ -1610,6 +1742,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-setwarmode-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SetWarMode");
+UO.SetWarMode(1);
+```
+
 <a name="uo-setwarmode-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -1714,6 +1858,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-specmove-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.Specmove");
+UO.Specmove(0);
+```
 
 <a name="uo-specmove-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
@@ -1825,6 +1981,18 @@ int UO.UseAbility(object? arg0);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-useability-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.UseAbility("Armor Ignore");
+UO.Print("UseAbility: " + Convert.ToString(result));
+```
 
 <a name="uo-useability-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
@@ -1940,6 +2108,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-useprimaryability-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.UsePrimaryAbility");
+UO.UsePrimaryAbility();
+```
+
 <a name="uo-useprimaryability-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -2040,6 +2220,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-usesecondaryability-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.UseSecondaryAbility");
+UO.UseSecondaryAbility();
+```
+
 <a name="uo-usesecondaryability-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -2139,6 +2331,18 @@ void UO.WarMode(object? arg0);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-warmode-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.WarMode();
+UO.Print("WarMode: " + Convert.ToString(result));
+```
 
 <a name="uo-warmode-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
@@ -2241,6 +2445,18 @@ int — 已儲存serial； 0 表示未安裝serial。它不是bool，也不是gr
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-wartargetid-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.WarTargetID();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-wartargetid-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本

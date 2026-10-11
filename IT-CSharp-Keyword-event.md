@@ -6,6 +6,34 @@
 
 Dichiara un messaggio a cui il codice esterno si iscrive con += e annulla l'iscrizione con -=. La chiamata appartiene solitamente al tipo proprietario.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var source = new Source();
+source.Changed += () => System.Console.WriteLine("Changed");
+source.Raise();
+class Source { public event System.Action? Changed; public void Raise() => Changed?.Invoke(); }
+```
+
+Risultato:
+
+```text
+Changed
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

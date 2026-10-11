@@ -94,6 +94,19 @@ dynamic UO.GetMultiAllParts(object? arg0);
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getmultiallparts-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+```csharp
+var multis = (object?[])UO.GetMultis();
+if (multis.Length > 0) {
+    var parts = (object?[])UO.GetMultiAllParts(multis[0]);
+    UO.Print("Parts: " + parts.Length);
+}
+```
+
 <a name="uo-getmultiallparts-1-구성요소-계산---직접-스크립트"></a>
 #### 1. 구성요소 계산 - 직접 스크립트
 
@@ -240,6 +253,18 @@ dynamic UO.GetMultiPartsAtPosition(object? arg0, object? arg1);
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getmultipartsatposition-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getmultipartsatposition-1-구성요소-계산---직접-스크립트"></a>
 #### 1. 구성요소 계산 - 직접 스크립트
 
@@ -366,6 +391,18 @@ dynamic UO.GetMultis();
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getmultis-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.GetMultis();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getmultis-1-목록-크기-가져오기---직접-스크립트"></a>
 #### 1. 목록 크기 가져오기 - 직접 스크립트
@@ -498,6 +535,18 @@ int 1 - IsMulti 속성을 가진 아이템. int 0 - 일반 개체, mobile, 알 �
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-ishouse-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.IsHouse(UO.GetSerial("lasttarget"));
+UO.Print("IsHouse: " + Convert.ToString(result));
+```
 
 <a name="uo-ishouse-1-선택한-디자인-확인---다이렉트-스크립트"></a>
 #### 1. 선택한 디자인 확인 - 다이렉트 스크립트

@@ -6,6 +6,33 @@
 
 Ermöglicht die Überlaufprüfung für Ganzzahlarithmetik und entsprechende Konvertierungen im lexikalischen Kontext.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = int.MaxValue;
+try { System.Console.WriteLine(checked(value + 1)); }
+catch (System.OverflowException) { System.Console.WriteLine("Overflow"); }
+```
+
+Ergebnis:
+
+```text
+Overflow
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

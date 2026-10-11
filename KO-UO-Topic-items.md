@@ -12,7 +12,7 @@
 | --- | --- |
 | Item Properties | [UO.GetSerial](KO-UO-Topic-items#uo-getserial) · [UO.GetType](KO-UO-Topic-items#uo-gettype) · [UO.GetGraphic](KO-UO-Topic-items#uo-getgraphic) · [UO.GetColor](KO-UO-Topic-items#uo-getcolor) · [UO.GetQuantity](KO-UO-Topic-items#uo-getquantity) · [UO.GetName](KO-UO-Topic-items#uo-getname) · [UO.GetTooltip](KO-UO-Topic-items#uo-gettooltip) · [UO.ContainerOf](KO-UO-Topic-containers#uo-containerof) · [UO.GetParent](KO-UO-Topic-containers#uo-getparent) · [UO.GetLayer](KO-UO-Topic-items#uo-getlayer) · [UO.IsMovable](KO-UO-Topic-items#uo-ismovable) · [UO.GetX](KO-UO-Topic-world-geometry#uo-getx) · [UO.GetY](KO-UO-Topic-world-geometry#uo-gety) · [UO.GetZ](KO-UO-Topic-world-geometry#uo-getz) |
 | 아이템 찾기 | [UO.FindType](KO-UO-Topic-search#uo-findtype) · [UO.FindTypeEx](KO-UO-Topic-search#uo-findtypeex) · [UO.FindTypesArrayEx](KO-UO-Topic-search#uo-findtypesarrayex) · [UO.FindItem](KO-UO-Topic-search#uo-finditem) · [UO.FindAnyType](KO-UO-Topic-search#uo-findanytype) · [UO.FindAtCoord](KO-UO-Topic-search#uo-findatcoord) · [UO.FindList](KO-UO-Topic-search#uo-findlist) · [UO.FindDistance](KO-UO-Topic-search#uo-finddistance) · [UO.FindVertical](KO-UO-Topic-search#uo-findvertical) |
-| 아이템 사용 | [UO.UseObject](KO-UO-Topic-items#uo-useobject) · [UO.UseType](KO-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](KO-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](KO-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](KO-UO-Topic-items#uo-useitemonmobile) |
+| 아이템 사용 | [UO.UseObject](KO-UO-Topic-items-Part-2#uo-useobject) · [UO.UseType](KO-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](KO-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](KO-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](KO-UO-Topic-items-Part-2#uo-useitemonmobile) |
 | Moving 아이템 | [UO.Grab](KO-UO-Topic-items#uo-grab) · [UO.Drag](KO-UO-Topic-items#uo-drag) · [UO.Drop](KO-UO-Topic-items#uo-drop) · [UO.MoveItem](KO-UO-Topic-items#uo-moveitem) · [UO.MoveItems](KO-UO-Topic-items#uo-moveitems) · [UO.MassMove](KO-UO-Topic-items#uo-massmove) · [UO.EmptyContainer](KO-UO-Topic-items#uo-emptycontainer) |
 | Ground 아이템 | [UO.GetWorldItems](KO-UO-Topic-search#uo-getworlditems) · [UO.FindType](KO-UO-Topic-search#uo-findtype) · [UO.CountGround](KO-UO-Topic-search#uo-countground) · [UO.MoveItem](KO-UO-Topic-items#uo-moveitem) |
 | 컨테이너 품목 | [UO.GetContent](KO-UO-Topic-containers#uo-getcontent) · [UO.FindTypeEx](KO-UO-Topic-search#uo-findtypeex) · [UO.OpenContainer](KO-UO-Topic-containers#uo-opencontainer) |
@@ -28,7 +28,7 @@
 
 ### 아이템 사용
 
-[UO.UseObject](KO-UO-Topic-items#uo-useobject) · [UO.UseType](KO-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](KO-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](KO-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](KO-UO-Topic-items#uo-useitemonmobile) · [UO.ClickOnObject](KO-UO-Topic-items#uo-clickonobject) · [UO.TicksUse](KO-UO-Topic-items#uo-ticksuse)
+[UO.UseObject](KO-UO-Topic-items-Part-2#uo-useobject) · [UO.UseType](KO-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](KO-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](KO-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](KO-UO-Topic-items-Part-2#uo-useitemonmobile) · [UO.ClickOnObject](KO-UO-Topic-items#uo-clickonobject) · [UO.TicksUse](KO-UO-Topic-items#uo-ticksuse)
 
 ### Moving 아이템
 
@@ -111,6 +111,18 @@ void UO.AddObject(object? arg0, object? arg1);
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-addobject-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.AddObject");
+UO.AddObject("target");
+```
 
 <a name="uo-addobject-1-알려진-항목의-serial를-편리한-이름으로-저장하세요---직접-스크립트"></a>
 #### 1. 알려진 항목의 serial를 편리한 이름으로 저장하세요. - 직접 스크립트
@@ -213,6 +225,18 @@ void - 반환 값이 없습니다. var 결과 = 및 true/1와의 비교 없이 �
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-addtype-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.AddType");
+UO.AddType("my_tool");
+```
 
 <a name="uo-addtype-1-발견된-금-더미-하나-올리기---직접-스크립트"></a>
 #### 1. 발견된 금 더미 하나 올리기 - 직접 스크립트
@@ -353,6 +377,18 @@ void - 반환 값이 없습니다.
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-clickonobject-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.ClickOnObject");
+UO.ClickOnObject("self");
+```
+
 <a name="uo-clickonobject-1-캐릭터-클릭---직접-스크립트"></a>
 #### 1. 캐릭터 클릭 - 직접 스크립트
 
@@ -463,6 +499,18 @@ void - 반환 값이 없습니다.
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-deleteobject-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.DeleteObject");
+UO.DeleteObject("temporary");
+```
+
 <a name="uo-deleteobject-1-생성된-이름-삭제---직접-스크립트"></a>
 #### 1. 생성된 이름 삭제 - 직접 스크립트
 
@@ -572,6 +620,18 @@ void UO.Drag(object? arg0, object? arg1, object? arg2, object? arg3);
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-drag-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.Drag("lasttarget");
+UO.Print("Drag: " + Convert.ToString(result));
+```
 
 <a name="uo-drag-1-전체-스택을-집어-배낭에-넣습니다---직접-스크립트"></a>
 #### 1. 전체 스택을 집어 배낭에 넣습니다 - 직접 스크립트
@@ -709,6 +769,18 @@ int 1 — 클라이언트가 상승을 수락했습니다. 0 - 항목을 찾을 
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-dragitem-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.DragItem("lasttarget", 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-dragitem-1-전체-스택-올리기---직접-스크립트"></a>
 #### 1. 전체 스택 올리기 - 직접 스크립트
 
@@ -845,6 +917,18 @@ int 1—클라이언트가 전체 전송 요청을 수락했습니다. 0 - 실�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-drop-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.Drop("lasttarget");
+UO.Print("Drop: " + Convert.ToString(result));
+```
+
 <a name="uo-drop-1-전체-스택이-당신의-발-아래에-있습니다---직접-스크립트"></a>
 #### 1. 전체 스택이 당신의 발 아래에 있습니다 - 직접 스크립트
 
@@ -944,6 +1028,18 @@ int 0/1 — 가능한 녹화 후 현재 상태; 두 형식 모두 숫자를 반�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-dropcheckcoord-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.DropCheckCoord();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-dropcheckcoord-1-플래그-읽기---직접-스크립트"></a>
 #### 1. 플래그 읽기 - 직접 스크립트
@@ -1045,6 +1141,18 @@ dynamic UO.DropDelay(object? arg0);
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-dropdelay-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.DropDelay();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-dropdelay-1-읽기-지연---직접-스크립트"></a>
 #### 1. 읽기 지연 - 직접 스크립트
@@ -1148,6 +1256,18 @@ int 1 — 클라이언트가 전송 요청을 수락했습니다. 0 - 완료되�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-drophere-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.DropHere(UO.LastTarget());
+UO.Print("DropHere: " + Convert.ToString(result));
+```
 
 <a name="uo-drophere-1-알려진-항목-던지기---직접-스크립트"></a>
 #### 1. 알려진 항목 던지기 - 직접 스크립트
@@ -1267,6 +1387,18 @@ int 1 - 재설정이 전송되었으며 커서가 삭제됨으로 표시됩니�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-dropitem-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.DropItem("backpack", -1, -1, 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-dropitem-1-자동-배낭-공간---직접-스크립트"></a>
 #### 1. 자동 배낭 공간 - 직접 스크립트
@@ -1389,6 +1521,18 @@ void - 반환 값이 없습니다.
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-dye-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.Dye");
+UO.Dye(UO.LastObject());
+```
+
 <a name="uo-dye-1-염색-아이템-사용---다이렉트-스크립트"></a>
 #### 1. 염색 아이템 사용 - 다이렉트 스크립트
 
@@ -1507,6 +1651,18 @@ void - 반환 값이 없습니다.
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-easyobject-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.EasyObject");
+UO.EasyObject("last-used");
+```
+
 <a name="uo-easyobject-1-마지막-개체-저장---직접-스크립트"></a>
 #### 1. 마지막 개체 저장 - 직접 스크립트
 
@@ -1613,6 +1769,18 @@ int: 1 소스가 비어 있지 않았고 선택한 각 직접 항목에 대해 �
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-emptycontainer-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.EmptyContainer(350);
+UO.Print("EmptyContainer: " + Convert.ToString(result));
+```
 
 <a name="uo-emptycontainer-1-조준경이-있는-상자나-시체를-선택하고-배낭으로-옮깁니다---직접-스크립트"></a>
 #### 1. 조준경이 있는 상자나 시체를 선택하고 배낭으로 옮깁니다. - 직접 스크립트
@@ -1767,6 +1935,18 @@ int 1 - serial는 이제 로드된 항목 또는 mobile로 확인됩니다. int 
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-exists-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.Exists("backpack");
+UO.Print("Exists: " + Convert.ToString(result));
+```
+
 <a name="uo-exists-1-배낭이-사용-가능한지-확인---직접-스크립트"></a>
 #### 1. 배낭이 사용 가능한지 확인 - 직접 스크립트
 
@@ -1892,6 +2072,18 @@ void - 반환 값이 없습니다.
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-forget-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.Forget");
+UO.Forget("temporary");
+```
+
 <a name="uo-forget-1-임시-이름-삭제---직접-스크립트"></a>
 #### 1. 임시 이름 삭제 - 직접 스크립트
 
@@ -1992,6 +2184,18 @@ string — 모바일용 제목 필드의 텍스트입니다. 제목을 알 수 �
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getaltname-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.GetAltName("self");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getaltname-1-캐릭터-이름---직접-스크립트"></a>
 #### 1. 캐릭터 이름 - 직접 스크립트
@@ -2115,6 +2319,18 @@ string 형식 "0x0481" - 코드 hue/color, 0x 뒤의 4자리 16진수. 누락된
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getcolor-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetColor("lastobject");
+UO.Print("GetColor: " + Convert.ToString(result));
+```
+
 <a name="uo-getcolor-1-마지막-항목의-색상-알아보기---직접-스크립트"></a>
 #### 1. 마지막 항목의 색상 알아보기 - 직접 스크립트
 
@@ -2232,6 +2448,18 @@ int - 원본 Entity.Flags. 알 수 없거나 누락된 엔터티가 0를 반환�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getflags-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetFlags("self");
+UO.Print("GetFlags: " + Convert.ToString(result));
+```
+
 <a name="uo-getflags-1-스스로-플래그-지정---직접-스크립트"></a>
 #### 1. 스스로 플래그 지정 - 직접 스크립트
 
@@ -2339,6 +2567,18 @@ string "0x0EED" 형식 - 그래픽 type/body 개체. 이는 고유한 ID/serial�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getgraphic-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetGraphic();
+UO.Print("GetGraphic: " + Convert.ToString(result));
+```
 
 <a name="uo-getgraphic-1-찾은-항목의-type-확인---직접-스크립트"></a>
 #### 1. 찾은 항목의 type 확인 - 직접 스크립트
@@ -2454,6 +2694,18 @@ string는 "Rhand", "Lhand", "Hat", "Bpack" 또는 "Mount"과 같은 레이어 �
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getlayer-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetLayer("backpack");
+UO.Print("GetLayer: " + Convert.ToString(result));
+```
 
 <a name="uo-getlayer-1-오른손에-있는-객체의-레이어-결정---직접-스크립트"></a>
 #### 1. 오른손에 있는 객체의 레이어 결정 - 직접 스크립트
@@ -2588,6 +2840,18 @@ int 1 - 로드됨 mobile에는 IsParalyzed 속성이 있습니다. int 0 - 속�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getlocked-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetLocked("self");
+UO.Print("GetLocked: " + Convert.ToString(result));
+```
 
 <a name="uo-getlocked-1-자신의-상태를-확인하세요---직접-스크립트"></a>
 #### 1. 자신의 상태를 확인하세요 - 직접 스크립트
@@ -2727,6 +2991,18 @@ string — 객체 이름. 알 수 없는 개체 또는 아직 획득되지 않�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getname-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetName();
+UO.Print("GetName: " + Convert.ToString(result));
+```
+
 <a name="uo-getname-1-캐릭터-이름-인쇄---직접-스크립트"></a>
 #### 1. 캐릭터 이름 인쇄 - 직접 스크립트
 
@@ -2846,6 +3122,18 @@ int — 특정 항목의 금액 필드입니다. 1000 단위 스택은 일반적
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getquantity-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetQuantity("lastobject");
+UO.Print("GetQuantity: " + Convert.ToString(result));
+```
 
 <a name="uo-getquantity-1-발견된-스택의-크기-보기---직접-스크립트"></a>
 #### 1. 발견된 스택의 크기 보기 - 직접 스크립트
@@ -2974,6 +3262,18 @@ string UO.GetSerial(object? arg0);
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-getserial-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.GetSerial();
+UO.Print("GetSerial: " + Convert.ToString(result));
+```
+
 <a name="uo-getserial-1-캐릭터의-id-얻기---직접-스크립트"></a>
 #### 1. 캐릭터의 ID 얻기 - 직접 스크립트
 
@@ -3087,6 +3387,18 @@ string — 속성의 이름과 텍스트를 줄 바꿈으로 구분하거나 비
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-gettooltip-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.GetTooltip("backpack");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-gettooltip-1-배낭에-있는-아이템의-속성---직접-스크립트"></a>
 #### 1. 배낭에 있는 아이템의 속성 - 직접 스크립트
@@ -3210,6 +3522,18 @@ Array<Array>는 속성 행의 단일 스냅샷입니다. 각 줄은 [clilocID:in
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-gettooltiprec-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.GetTooltipRec("lasttarget");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-gettooltiprec-1-모든-부동산-번호-보기---직접-스크립트"></a>
 #### 1. 모든 부동산 번호 보기 - 직접 스크립트
@@ -3353,6 +3677,18 @@ int - 아이템의 graphic/type 또는 캐릭터의 body(예: 골드의 경우 0
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-gettype-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.GetType("lastobject");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-gettype-1-숫자-type를-상수와-비교---직접-스크립트"></a>
 #### 1. 숫자 type를 상수와 비교 - 직접 스크립트
 
@@ -3481,6 +3817,18 @@ int UO.Grab(object? arg0, object? arg1, object? arg2, object? arg3);
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-grab-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.Grab();
+UO.Print("Grab: " + Convert.ToString(result));
+```
+
 <a name="uo-grab-1-직접-통화---직접-스크립트"></a>
 #### 1. 직접 통화 - 직접 스크립트
 
@@ -3595,6 +3943,18 @@ int 1 - 아이템이 제거되지 않고, 멀티가 되지 않으며, 지상에 
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-ismovable-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.IsMovable(UO.GetSerial("lastobject"));
+UO.Print("IsMovable: " + Convert.ToString(result));
+```
 
 <a name="uo-ismovable-1-이동하지-않고-마지막-항목-확인---직접-스크립트"></a>
 #### 1. 이동하지 않고 마지막 항목 확인 - 직접 스크립트
@@ -3722,6 +4082,18 @@ int 1 - serial는 이제 로드된 항목 또는 mobile로 확인됩니다. int 
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-isobjectexists-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.IsObjectExists("backpack");
+UO.Print("IsObjectExists: " + Convert.ToString(result));
+```
+
 <a name="uo-isobjectexists-1-배낭이-사용-가능한지-확인---직접-스크립트"></a>
 #### 1. 배낭이 사용 가능한지 확인 - 직접 스크립트
 
@@ -3848,6 +4220,18 @@ int — 저장됨 serial; 0은 serial이 설치되지 않았음을 의미합니�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-lastobject-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.LastObject();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-lastobject-1-직접-통화---직접-스크립트"></a>
 #### 1. 직접 통화 - 직접 스크립트
 
@@ -3968,6 +4352,18 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-makefakeitem-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.MakeFakeItem");
+UO.MakeFakeItem(0x0E21);
+```
+
 <a name="uo-makefakeitem-1-직접-통화---직접-스크립트"></a>
 #### 1. 직접 통화 - 직접 스크립트
 
@@ -4081,6 +4477,18 @@ void: 값이 없습니다. MassMove 활성화는 수동 환승 대기를 활성�
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-massmove-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.MassMove");
+UO.MassMove(350, 0);
+```
 
 <a name="uo-massmove-1-수-제한-없이-마우스-전송-활성화---직접-스크립트"></a>
 #### 1. 수 제한 없이 마우스 전송 활성화 - 직접 스크립트
@@ -4309,6 +4717,18 @@ int 1 — 클라이언트가 캡처 및 재설정 요청을 수락했습니다. 
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-moveitem-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.MoveItem("lasttarget");
+UO.Print("MoveItem: " + Convert.ToString(result));
+```
+
 <a name="uo-moveitem-1-배낭-속-아이템-전체가-다이렉트-스크립트입니다"></a>
 #### 1. 배낭 속 아이템 전체가 다이렉트 스크립트입니다
 
@@ -4471,6 +4891,18 @@ dynamic UO.MoveItems(object? arg0, object? arg1, object? arg2, object? arg3, obj
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-moveitems-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+object? result = UO.MoveItems("lasttarget", 0x0EED, -1, "backpack", -1, -1, 0, 350);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-moveitems-1-선택한-상자에서-배낭으로-금을-모으십시오---직접-스크립트"></a>
 #### 1. 선택한 상자에서 배낭으로 금을 모으십시오 - 직접 스크립트
 
@@ -4620,6 +5052,18 @@ string은 클라이언트에게 알려진 이름입니다. 빈 문자열은 비�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-name-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.Name();
+UO.Print("Name: " + Convert.ToString(result));
+```
+
 <a name="uo-name-1-로그인-후-텍스트-표시---직접-스크립트"></a>
 #### 1. 로그인 후 텍스트 표시 - 직접 스크립트
 
@@ -4742,6 +5186,18 @@ int 1 - ItemHold.활성화된 세트; 0 - 설치되지 않았습니다. 이는 I
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-picking-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.Picking();
+UO.Print("Picking: " + Convert.ToString(result));
+```
 
 <a name="uo-picking-1-상태-표시---직접-스크립트"></a>
 #### 1. 상태 표시 - 직접 스크립트
@@ -4868,6 +5324,18 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-receiveobjectname-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.ReceiveObjectName");
+UO.ReceiveObjectName("lasttarget");
+```
+
 <a name="uo-receiveobjectname-1-직접-통화---직접-스크립트"></a>
 #### 1. 직접 통화 - 직접 스크립트
 
@@ -4979,6 +5447,18 @@ int — 런타임 시작부터 10분의 1초 안에 UO.Timer를 표시합니다.
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-ticksuse-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.TicksUse();
+UO.Print("TicksUse: " + Convert.ToString(result));
+```
+
 <a name="uo-ticksuse-1-직접-통화---직접-스크립트"></a>
 #### 1. 직접 통화 - 직접 스크립트
 
@@ -5083,6 +5563,18 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 ### 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-updateobject-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
+
+```csharp
+UO.Print("Calling UO.UpdateObject");
+UO.UpdateObject(UO.GetSerial("lasttarget"));
+```
 
 <a name="uo-updateobject-1-직접-통화---직접-스크립트"></a>
 #### 1. 직접 통화 - 직접 스크립트
@@ -5207,6 +5699,18 @@ int - 발견된 첫 번째 개체의 serial는 UseObject 또는 0에 전달됩�
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
 
+<a name="uo-usefromground-간단한-예제"></a>
+#### 간단한 예제
+
+이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
+
+한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
+
+```csharp
+var result = UO.UseFromGround(0x0E75);
+UO.Print("UseFromGround: " + Convert.ToString(result));
+```
+
 <a name="uo-usefromground-1-표준-유형의-누워있는-배낭-열기---직접-스크립트"></a>
 #### 1. 표준 유형의 누워있는 배낭 열기 - 직접 스크립트
 
@@ -5315,242 +5819,6 @@ class ScriptScenario
     }
 
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-useitemonmobile"></a>
-## UO.UseItemOnMobile
-
-[Українська](UO-Topic-items#uo-useitemonmobile) · [Русский](RU-UO-Topic-items#uo-useitemonmobile) · [English](EN-UO-Topic-items#uo-useitemonmobile) · [Deutsch](DE-UO-Topic-items#uo-useitemonmobile) · [Français](FR-UO-Topic-items#uo-useitemonmobile) · [Italiano](IT-UO-Topic-items#uo-useitemonmobile) · [Español](ES-UO-Topic-items#uo-useitemonmobile) · [繁體中文](ZH-TW-UO-Topic-items#uo-useitemonmobile) · [日本語](JA-UO-Topic-items#uo-useitemonmobile) · [한국어](KO-UO-Topic-items#uo-useitemonmobile)
-
-<a name="uo-useitemonmobile-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-void UO.UseItemOnMobile(object? arg0, object? arg1);
-```
-
-캐릭터의 타겟을 준비하고 아이템을 사용합니다.
-
-<a name="uo-useitemonmobile-매개변수"></a>
-### 매개변수
-
-- `ItemSerial` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
-- `TargetSerial` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
-
-<a name="uo-useitemonmobile-반환값"></a>
-### 반환값
-
-void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
-
-<a name="uo-useitemonmobile-동작"></a>
-### 동작
-
-- ExecuteClientApiCompatibility 먼저 브리지WaitTargetObject(TargetSerial)를 호출한 다음 브리지UseObject(ItemSerial)를 호출합니다. 인수는 교환되지 않습니다. 이러한 직접 브리지 호출은 TicksTarget/TicksUse 런타임을 업데이트하지 않습니다.
-- 대상/항목 유형을 확인하지 않으며 커서를 기다리지 않습니다. 사용하기 전에 대상을 준비하면 빠르게 도착하는 대상이 누락되는 것을 방지할 수 있지만 서버는 여전히 해당 작업이 유효한지 여부를 판단합니다.
-
-<a name="uo-useitemonmobile-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-useitemonmobile-1-직접-통화---직접-스크립트"></a>
-#### 1. 직접 통화 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 캐릭터의 타겟을 준비하고 아이템을 사용합니다.
-
-```csharp
-UO.UseItemOnMobile("0x40001234", "self");
-```
-
-<a name="uo-useitemonmobile-2-명시적-옵션---스크립트-기능"></a>
-#### 2. 명시적 옵션 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- ExecuteClientApiCompatibility 먼저 브리지WaitTargetObject(TargetSerial)를 호출한 다음 브리지UseObject(ItemSerial)를 호출합니다. 인수는 교환되지 않습니다. 이러한 직접 브리지 호출은 TicksTarget/TicksUse 런타임을 업데이트하지 않습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var item = UO.GetSerial("lastobject");
-    var mobile = UO.GetSerial("lasttarget");
-    if (Truth(UO.Exists(item)) && Truth(UO.Exists(mobile)))
-    {
-        UO.UseItemOnMobile(item, mobile);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-useitemonmobile-3-전체-도우미-기능---스크립트-클래스"></a>
-#### 3. 전체 도우미 기능 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- 대상/항목 유형을 확인하지 않으며 커서를 기다리지 않습니다. 사용하기 전에 대상을 준비하면 빠르게 도착하는 대상이 누락되는 것을 방지할 수 있지만 서버는 여전히 해당 작업이 유효한지 여부를 판단합니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var item = UO.GetSerial("lastobject");
-        if (Truth(UO.Exists(item)))
-        {
-            UO.UseItemOnMobile(item, "self");
-            UO.Print(UO.Waiting());
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-useobject"></a>
-## UO.UseObject
-
-[Українська](UO-Topic-items#uo-useobject) · [Русский](RU-UO-Topic-items#uo-useobject) · [English](EN-UO-Topic-items#uo-useobject) · [Deutsch](DE-UO-Topic-items#uo-useobject) · [Français](FR-UO-Topic-items#uo-useobject) · [Italiano](IT-UO-Topic-items#uo-useobject) · [Español](ES-UO-Topic-items#uo-useobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-useobject) · [日本語](JA-UO-Topic-items#uo-useobject) · [한국어](KO-UO-Topic-items#uo-useobject)
-
-<a name="uo-useobject-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-void UO.UseObject(object? arg0);
-```
-
-serial로 객체의 사용을 요청합니다. 브리지 통화 GameActions.DoubleClick; type 항목이 검색되지 않습니다.
-
-<a name="uo-useobject-매개변수"></a>
-### 매개변수
-
-- `id` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
-- `ObjID` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
-- `serialOrName` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
-
-<a name="uo-useobject-반환값"></a>
-### 반환값
-
-void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
-
-<a name="uo-useobject-동작"></a>
-### 동작
-
-- GetObject는 별칭을 허용합니다. 알 수 없는 이름은 -1를 제공합니다. 호출 후 런타임은 TicksUse를 UO.Timer 값으로 업데이트합니다. 서버의 확인이 아닌 요청의 순간입니다.
-- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
-
-<a name="uo-useobject-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-useobject-1-직접-통화---직접-스크립트"></a>
-#### 1. 직접 통화 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- serial로 객체의 사용을 요청합니다. 브리지 통화 GameActions.DoubleClick; type 항목이 검색되지 않습니다.
-
-```csharp
-var id = UO.GetSerial("lasttarget");
-if (Truth(UO.Exists(id)))
-{
-    UO.UseObject(id);
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-useobject-2-명시적-옵션---스크립트-기능"></a>
-#### 2. 명시적 옵션 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- GetObject는 별칭을 허용합니다. 알 수 없는 이름은 -1를 제공합니다. 호출 후 런타임은 TicksUse를 UO.Timer 값으로 업데이트합니다. 서버의 확인이 아닌 요청의 순간입니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var id = UO.GetSerial("self");
-    if (Truth(UO.Exists(id)))
-    {
-        UO.UseObject(id);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-useobject-3-전체-도우미-기능---스크립트-클래스"></a>
-#### 3. 전체 도우미 기능 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        ApplyToLoaded(UO.GetSerial("lasttarget"));
-        return null;
-    }
-
-    void ApplyToLoaded(dynamic id)
-    {
-        if (Truth(UO.Exists(id)))
-        {
-            UO.UseObject(id);
-        }
-    }
-
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```

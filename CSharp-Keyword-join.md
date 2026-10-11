@@ -6,6 +6,34 @@
 
 Поєднує дві послідовності за рівними ключами; join ... into створює групове приєднання.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values join other in new[] { 2 } on n equals other select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Результат:
+
+```text
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

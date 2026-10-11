@@ -6,6 +6,38 @@
 
 unmanaged в типе delegate* задает неуправляемое соглашение вызова. Без списка используется сделка платформы; в квадратных скобках можно явно указать Cdecl. Статический C#-метод с UnmanagedCallersOnly вызывают через совместимый неуправляемый указатель, а не обычным управляемым вызовом. Проект разрешает unsafe-блоки.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    delegate* unmanaged[Cdecl]<int, int> twice = &Tools.Twice;
+    System.Console.WriteLine(twice(4));
+}
+static class Tools { [System.Runtime.InteropServices.UnmanagedCallersOnly(CallConvs = new[] { typeof(System.Runtime.CompilerServices.CallConvCdecl) })] public static int Twice(int value) => value * 2; }
+```
+
+В проекте включите `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>`. Указатель действителен только в показанной области.
+
+Результат:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

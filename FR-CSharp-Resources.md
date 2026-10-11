@@ -6,6 +6,34 @@
 
 `IDisposable.Dispose` libère une ressource lorsqu'elle n'est plus nécessaire. `using` associe la version à la zone de code ; `await using` attend `IAsyncDisposable.DisposeAsync`. Le garbage collector libère la mémoire gérée et ne remplace pas la fermeture des fichiers et autres ressources externes en temps opportun.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System;
+using (var stream = new System.IO.MemoryStream())
+{
+    stream.WriteByte(65);
+    Console.WriteLine(stream.Length);
+}
+```
+
+Résultat:
+
+```text
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 {
     using var stream = new System.IO.MemoryStream();
@@ -35,3 +63,4 @@ UO.Print(lease.Released.ToString());
 ```
 
 Documentation officielle : [Ressources de version : `IDisposable`, `using` et `await using` - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/using).
+

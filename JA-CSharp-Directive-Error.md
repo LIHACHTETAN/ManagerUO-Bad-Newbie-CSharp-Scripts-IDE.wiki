@@ -6,6 +6,37 @@
 
 ディレクティブがアクティブなブランチに属している場合、作成者エラーでコンパイルを停止します。例は、意図的な拒否の条件を示しています。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#define CONFIGURED
+#if !CONFIGURED
+#error Missing configuration
+#endif
+System.Console.WriteLine("Configured");
+```
+
+この例はコンパイルできます。CONFIGURED が定義されているため、#error の分岐は無効です。下にある意図的に失敗する例には引き続き表示を付けています。
+
+結果:
+
+```text
+Configured
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

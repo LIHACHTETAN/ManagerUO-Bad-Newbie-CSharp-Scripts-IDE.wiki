@@ -6,6 +6,38 @@
 
 managed in the delegate* type specifies a managed call agreement; this is also the default option. The address is obtained by the & operator from the static method. Pointer declarations and calls are executed in an unsafe context; the project must allow unsafe blocks. A function pointer is not a delegate object.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    delegate* managed<int, int> twice = &Twice;
+    System.Console.WriteLine(twice(4));
+}
+static int Twice(int value) => value * 2;
+```
+
+Enable `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` in the project. The pointer is valid only within the shown scope.
+
+Result:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

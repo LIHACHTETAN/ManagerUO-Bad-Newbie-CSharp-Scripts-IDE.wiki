@@ -6,6 +6,33 @@
 
 Passe à l'étiquette, au cas ou à la valeur par défaut dans la zone disponible. A utiliser avec précaution : les transitions arbitraires rendent la lecture difficile.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+goto finished;
+finished:
+System.Console.WriteLine("Done");
+```
+
+Résultat:
+
+```text
+Done
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

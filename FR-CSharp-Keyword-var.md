@@ -6,6 +6,32 @@
 
 Demande au compilateur de déduire le type statique d'une variable locale à partir de son initialiseur. Ce n’est pas dynamique.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var count = 3;
+System.Console.WriteLine(count.GetType().Name);
+```
+
+Résultat:
+
+```text
+Int32
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

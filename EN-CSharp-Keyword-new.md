@@ -4,7 +4,37 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-Creates an object; how a modifier explicitly hides an inherited member; as the generic constraint requires an open constructor with no parameters.
+Creates an object; as a modifier it explicitly hides an inherited member; as a generic constraint it requires a public parameterless constructor.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var child = new Child();
+System.Console.WriteLine(child.Label);
+System.Console.WriteLine(((Parent)child).Label);
+class Parent { public string Label => "Parent"; }
+class Child : Parent { public new string Label => "Child"; }
+```
+
+Result:
+
+```text
+Child
+Parent
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

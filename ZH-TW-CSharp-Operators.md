@@ -17,6 +17,31 @@
 
 整數除法會丟棄小數部分。 `&&` 和 `||` 僅在必要時評估第二個操作數。括號使表達式的順序變得明確。 `&` 和 `|` 也可以應用在`bool`，計算兩個操作數。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(2 + 3 * 4);
+System.Console.WriteLine((2 + 3) * 4);
+```
+
+結果:
+
+```text
+14
+20
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int hp = 50;
 int maximum = 100;
@@ -33,3 +58,4 @@ UO.Print($"Mask={flags}, enabled={hasFlag}");
 ```
 
 官方文件：[算子與評估 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)。
+

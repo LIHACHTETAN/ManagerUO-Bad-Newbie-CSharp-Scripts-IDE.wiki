@@ -6,6 +6,34 @@
 
 Gibt eine Klasse an, die nicht direkt instanziiert wird, oder ein nicht implementiertes Mitglied, das für einen nicht abstrakten Nachkommen erforderlich ist.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Shape shape = new Square();
+System.Console.WriteLine(shape.Area);
+abstract class Shape { public abstract int Area { get; } }
+class Square : Shape { public override int Area => 4; }
+```
+
+Ergebnis:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

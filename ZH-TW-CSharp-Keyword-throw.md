@@ -6,6 +6,32 @@
 
 拋出或重新拋出異常。扔;在 catch 中儲存初始堆疊。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+try { throw new System.InvalidOperationException("Stop"); }
+catch (System.InvalidOperationException error) { System.Console.WriteLine(error.Message); }
+```
+
+結果:
+
+```text
+Stop
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

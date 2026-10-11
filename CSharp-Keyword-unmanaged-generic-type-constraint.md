@@ -6,6 +6,35 @@
 
 Обмеження where T : unmanaged дозволяє лише типи значень без керованих посилань у їхньому складі. Воно дає змогу використовувати sizeof(T) та T* у дозволеному unsafe-контексті. Це обмеження типу, а не угода виклику функції. Його не поєднують з окремими struct або new().
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Size<T>() where T : unmanaged
+{
+    unsafe { return sizeof(T); }
+}
+System.Console.WriteLine(Size<int>());
+```
+
+Результат:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

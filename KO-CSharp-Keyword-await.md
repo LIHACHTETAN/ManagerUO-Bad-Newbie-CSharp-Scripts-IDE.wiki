@@ -6,6 +6,32 @@
 
 대기 가능한 작업을 비동기적으로 기다리고 해당 결과를 받습니다. 대기할 때 작업 오류가 나타납니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+await System.Threading.Tasks.Task.Delay(1);
+System.Console.WriteLine("Done");
+```
+
+결과:
+
+```text
+Done
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

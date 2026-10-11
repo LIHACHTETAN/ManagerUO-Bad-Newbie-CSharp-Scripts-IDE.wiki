@@ -6,6 +6,32 @@
 
 Беззнаковое 8-битовое целое число, от 0 до 255.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+byte amount = 12;
+System.Console.WriteLine(amount + 2);
+```
+
+Результат:
+
+```text
+14
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

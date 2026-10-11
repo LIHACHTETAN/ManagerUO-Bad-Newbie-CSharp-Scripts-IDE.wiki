@@ -4,7 +4,34 @@
 
 [Manuale C#](IT-CSharp-Complete-Reference) · [Guida pratica](IT-CSharp-Language-Manual)
 
-Specifica il valore iniziale del tipo, del ramo dell'interruttore di fallback o dell'implementazione del metodo di interfaccia.
+`default` produce il valore predefinito di un tipo o definisce il ramo di riserva di `switch`. Il vincolo `where T : default` si applica alla ridefinizione di un metodo generico o all’implementazione esplicita di un’interfaccia; non dichiara il corpo di un metodo di interfaccia.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = default;
+string? name = default;
+System.Console.WriteLine($"{count}:{name is null}");
+```
+
+Risultato:
+
+```text
+0:True
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Sintassi
 

@@ -224,7 +224,7 @@ Rimuovi la collana
 Rimuove un oggetto dal livello Anello tramite Unequip.
 
 <a id="api-uo-removeuserstatic"></a>
-### [UO.RemoveUserStatic](IT-UO-Topic-world-geometry#uo-removeuserstatic)
+### [UO.RemoveUserStatic](IT-UO-Topic-world-geometry-Part-2#uo-removeuserstatic)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 

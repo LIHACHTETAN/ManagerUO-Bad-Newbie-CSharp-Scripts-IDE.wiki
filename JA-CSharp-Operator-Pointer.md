@@ -6,6 +6,39 @@
 
 & アドレスを取得します。 * ポインターの名前を変更します。 -> ポインター ターゲットのメンバーにアクセスします。安全ではないメモリ寿命のコンプライアンスが必要です。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    int value = 3;
+    int* pointer = &value;
+    *pointer = 7;
+    System.Console.WriteLine(value);
+}
+```
+
+プロジェクトで `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` を有効にしてください。ポインターは示されたスコープ内でのみ有効です。
+
+結果:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

@@ -6,6 +6,34 @@
 
 L’antirestriction makes ref struct vous permet de transmettre une ref struct comme argument à un type ou une méthode générique. Il n’est pas nécessaire que chaque argument soit une structure ref. Le code avec un tel T doit suivre les règles de sécurité des liens et ne peut pas effectuer de boxe. Les anti-restrictions sont écrites après d'autres restrictions.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Ignore<T>(T value) where T : allows ref struct { }
+System.Span<int> values = stackalloc int[2];
+Ignore(values);
+System.Console.WriteLine(values.Length);
+```
+
+Résultat:
+
+```text
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

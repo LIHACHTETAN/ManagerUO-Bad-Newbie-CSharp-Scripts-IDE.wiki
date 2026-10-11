@@ -6,6 +6,32 @@
 
 Знаковое 16-битовое целое число.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+short amount = 12;
+System.Console.WriteLine(amount + 2);
+```
+
+Результат:
+
+```text
+14
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

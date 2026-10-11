@@ -88,6 +88,18 @@ string — name and text of properties, separated by line feed, or only the non-
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getcliloc-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetCliloc("backpack");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getcliloc-1-properties-of-an-item-in-a-backpack---direct-script"></a>
 #### 1. Properties of an item in a backpack - direct script
 
@@ -210,6 +222,18 @@ string - translated template with substitutions from Params. If there is no clil
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getclilocbyid-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetClilocByID(1042971, "");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getclilocbyid-1-template-without-wildcards---direct-script"></a>
 #### 1. Template without wildcards - direct script
 
@@ -322,6 +346,18 @@ int — Encoding.Default.CodePage of the current process. This is the .NET encod
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getusercodepage-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetUserCodepage();
+UO.Print("GetUserCodepage: " + Convert.ToString(result));
+```
 
 <a name="uo-getusercodepage-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script

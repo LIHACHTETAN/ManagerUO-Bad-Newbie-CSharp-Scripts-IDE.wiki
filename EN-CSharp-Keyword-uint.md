@@ -6,6 +6,32 @@
 
 An unsigned 32-bit integer.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+uint amount = 12U;
+System.Console.WriteLine(amount + 2);
+```
+
+Result:
+
+```text
+14
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

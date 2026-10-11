@@ -6,6 +6,36 @@
 
 Rappresenta l'istanza corrente, il costruttore, l'indicizzatore o il parametro del metodo di estensione di questa classe.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item(7).Count);
+class Item
+{
+    public int Count;
+    public Item(int count) { this.Count = count; }
+}
+```
+
+Risultato:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

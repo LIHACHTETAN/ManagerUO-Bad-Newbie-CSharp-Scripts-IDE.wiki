@@ -6,6 +6,31 @@
 
 global:: 修飾子は、ルート名前空間から検索を開始します。 global using は、すべてのプロジェクト ファイルに名前をインポートします。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+global::System.Console.WriteLine("Root namespace");
+```
+
+結果:
+
+```text
+Root namespace
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

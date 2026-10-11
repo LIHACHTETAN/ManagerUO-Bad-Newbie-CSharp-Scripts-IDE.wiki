@@ -6,6 +6,34 @@
 
 指示編輯器可以折疊的區域。不建立新作用域，也不影響執行階段行為。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#region Report
+int count = 3;
+System.Console.WriteLine(count);
+#endregion
+```
+
+結果:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

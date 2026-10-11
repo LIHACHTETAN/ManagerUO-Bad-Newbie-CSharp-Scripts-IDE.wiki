@@ -6,6 +6,32 @@
 
 Generic-тип или метод получает параметры типов, например `T`. Компилятор проверяет обращения к этим типам. Ограничения `where` описывают необходимые свойства: базовый тип, интерфейс, `class`, `struct`, `notnull`, `unmanaged` или доступный конструктор `new()`.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Echo<T>(T value) => value;
+System.Console.WriteLine(Echo(7));
+System.Console.WriteLine(Echo("ore"));
+```
+
+Результат:
+
+```text
+7
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 T FirstOrFallback<T>(IReadOnlyList<T> values, T fallback)
 {
@@ -32,3 +58,4 @@ UO.Print(store.Count.ToString());
 `in` и `out` у generic-интерфейсов и делегатов выражают контравариантность и ковариантность; это другое применение слов, чем параметры метода `in`/`out`. Они задают допустимые преобразования совместимых ссылочных типов.
 
 Официальная документация: [Обобщения и ограничения типов — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generics).
+

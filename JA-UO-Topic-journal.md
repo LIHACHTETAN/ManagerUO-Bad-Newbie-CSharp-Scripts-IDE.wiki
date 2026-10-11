@@ -124,6 +124,18 @@ ClassicUO ゲーム ログ エントリ用のローカル テキスト フィル
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-addjournalignore-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.AddJournalIgnore");
+UO.AddJournalIgnore("You see");
+```
+
 <a name="uo-addjournalignore-1このフレーズを含む新しい投稿を非表示にします---直接スクリプト"></a>
 #### 1。このフレーズを含む新しい投稿を非表示にします。 - 直接スクリプト
 
@@ -222,6 +234,18 @@ void UO.AddToJournal(object? arg0);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-addtojournal-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.AddToJournal");
+UO.AddToJournal("Script started");
+```
 
 <a name="uo-addtojournal-1簡単なレポート---直接スクリプト"></a>
 #### 1。簡単なレポート - 直接スクリプト
@@ -343,6 +367,18 @@ void UO.AddToSystemJournal(object? arg0);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-addtosystemjournal-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.AddToSystemJournal");
+UO.AddToSystemJournal("Script started");
+```
 
 <a name="uo-addtosystemjournal-1簡単なレポート---直接スクリプト"></a>
 #### 1。簡単なレポート - 直接スクリプト
@@ -469,6 +505,18 @@ void UO.AddToSystemJournalEx(object? arg0, object? arg1, object? arg2, object? a
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-addtosystemjournalex-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.AddToSystemJournalEx");
+UO.AddToSystemJournalEx("Route started", 0xFF8800, -1, 12, "Consolas");
+```
+
 <a name="uo-addtosystemjournalex-1-uoaddtosystemjournalex---1---直接スクリプト"></a>
 #### 1。 UO.AddToSystemJournalEx - 1 - 直接スクリプト
 
@@ -584,6 +632,18 @@ void - 戻り値はありません。
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-changejournallength-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.ChangeJournalLength");
+UO.ChangeJournalLength(100);
+```
+
 <a name="uo-changejournallength-1-100-レコードの履歴---直接スクリプト"></a>
 #### 1。 100 レコードの履歴 - 直接スクリプト
 
@@ -680,6 +740,18 @@ void - 戻り値はありません。削除された行数は返されません�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-clearjournal-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.ClearJournal");
+UO.ClearJournal();
+```
 
 <a name="uo-clearjournal-1選択したログ領域をクリア---直接スクリプト"></a>
 #### 1。選択したログ領域をクリア - 直接スクリプト
@@ -788,6 +860,18 @@ void - 戻り値はありません。
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-clearjournalignore-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.ClearJournalIgnore");
+UO.ClearJournalIgnore();
+```
+
 <a name="uo-clearjournalignore-1状態のクリア---直接スクリプト"></a>
 #### 1。状態のクリア - 直接スクリプト
 
@@ -886,6 +970,18 @@ void - 戻り値はありません。削除された行数は返されません�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-clearsystemjournal-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.ClearSystemJournal");
+UO.ClearSystemJournal();
+```
 
 <a name="uo-clearsystemjournal-1選択したログ領域をクリア---直接スクリプト"></a>
 #### 1。選択したログ領域をクリア - 直接スクリプト
@@ -995,6 +1091,18 @@ void - 戻り値はありません。削除された行数は返されません�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-deletejournal-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.DeleteJournal");
+UO.DeleteJournal();
+```
 
 <a name="uo-deletejournal-1選択したログ領域をクリア---直接スクリプト"></a>
 #### 1。選択したログ領域をクリア - 直接スクリプト
@@ -1118,6 +1226,18 @@ int は空ではない代替案のリストの 0 から |: success|failed まで
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-foundedparamid-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.FoundedParamId();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-foundedparamid-1-2-つの結果---直接スクリプト"></a>
 #### 1。 2 つの結果 - 直接スクリプト
@@ -1248,6 +1368,18 @@ string — 選択したエントリのテキスト。何も選択されていな
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getfoundedtext-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetFoundedText();
+UO.Print("GetFoundedText: " + Convert.ToString(result));
+```
+
 <a name="uo-getfoundedtext-1検索後にフィールドを読み取る---直接スクリプト"></a>
 #### 1。検索後にフィールドを読み取る - 直接スクリプト
 
@@ -1372,6 +1504,18 @@ string - UO hue (0x0044 形式 (4 16 進数))。選択の余地はありませ�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getfoundedtextcolor-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetFoundedTextColor();
+UO.Print("GetFoundedTextColor: " + Convert.ToString(result));
+```
+
 <a name="uo-getfoundedtextcolor-1検索後にフィールドを読み取る---直接スクリプト"></a>
 #### 1。検索後にフィールドを読み取る - 直接スクリプト
 
@@ -1495,6 +1639,18 @@ int は空ではない代替案のリストの 0 から |: success|failed まで
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getfoundedtextid-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetFoundedTextID();
+UO.Print("GetFoundedTextID: " + Convert.ToString(result));
+```
 
 <a name="uo-getfoundedtextid-1-2-つの結果---直接スクリプト"></a>
 #### 1。 2 つの結果 - 直接スクリプト
@@ -1624,6 +1780,18 @@ int は、0 (最新の行) からの現在のインデックスです。 -1 は�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getfoundedtextindex-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetFoundedTextIndex();
+UO.Print("GetFoundedTextIndex: " + Convert.ToString(result));
+```
+
 <a name="uo-getfoundedtextindex-1見つかったレコードのインデックス---直接スクリプト"></a>
 #### 1。見つかったレコードのインデックス - 直接スクリプト
 
@@ -1748,6 +1916,18 @@ string UO.GetFoundedTextSerial();
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getfoundedtextserial-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetFoundedTextSerial();
+UO.Print("GetFoundedTextSerial: " + Convert.ToString(result));
+```
+
 <a name="uo-getfoundedtextserial-1検索後にフィールドを読み取る---直接スクリプト"></a>
 #### 1。検索後にフィールドを読み取る - 直接スクリプト
 
@@ -1871,6 +2051,18 @@ int — ランタイムの開始からの瞬間をミリ秒単位で記録しま
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getfoundedtexttimer-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetFoundedTextTimer();
+UO.Print("GetFoundedTextTimer: " + Convert.ToString(result));
+```
 
 <a name="uo-getfoundedtexttimer-1検索後にフィールドを読み取る---直接スクリプト"></a>
 #### 1。検索後にフィールドを読み取る - 直接スクリプト
@@ -1997,6 +2189,18 @@ string — 文字列のテキスト。インデックスが正しくない場合
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getjournal-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetJournal(0);
+UO.Print("GetJournal: " + Convert.ToString(result));
+```
+
 <a name="uo-getjournal-1-the-last-line-and-its-author-is-a-direct-script"></a>
 #### 1。 The last line and its author is a direct script
 
@@ -2118,6 +2322,18 @@ string - UO hue を 0x0044 として。インデックス 0x0000 が間違って
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getjournalcolor-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetJournalColor(0);
+UO.Print("GetJournalColor: " + Convert.ToString(result));
+```
+
 <a name="uo-getjournalcolor-1新しいレコードフィールド---ダイレクトスクリプト"></a>
 #### 1。新しいレコードフィールド - ダイレクトスクリプト
 
@@ -2232,6 +2448,18 @@ string - serial は 0x00001234 として作成されます。インデックス 
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getjournalserial-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetJournalSerial(0);
+UO.Print("GetJournalSerial: " + Convert.ToString(result));
+```
+
 <a name="uo-getjournalserial-1新しいレコードフィールド---ダイレクトスクリプト"></a>
 #### 1。新しいレコードフィールド - ダイレクトスクリプト
 
@@ -2344,6 +2572,18 @@ int: マガジンが空の場合は -1。それ以外の場合は、保存され
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-highjournal-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.HighJournal();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-highjournal-1エントリのチェック---直接スクリプト"></a>
 #### 1。エントリのチェック - 直接スクリプト
@@ -2476,6 +2716,18 @@ Now() は、現在の実行のホストを提供します。これは、ログ�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-injournal-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.InJournal("You see");
+UO.Print("InJournal: " + Convert.ToString(result));
+```
 
 <a name="uo-injournal-1メッセージの大文字と小文字を区別してチェック---直接スクリプト"></a>
 #### 1。メッセージの大文字と小文字を区別してチェック - 直接スクリプト
@@ -2649,6 +2901,18 @@ Now() は、現在の実行のホストを提供します。これは、ログ�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-injournalbetweentimes-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.InJournalBetweenTimes("You see", 0, Now());
+UO.Print("InJournalBetweenTimes: " + Convert.ToString(result));
+```
+
 <a name="uo-injournalbetweentimes-1アクション後のメッセージを確認する---直接スクリプト"></a>
 #### 1。アクション後のメッセージを確認する - 直接スクリプト
 
@@ -2771,6 +3035,18 @@ string — 文字列のテキスト。インデックスが正しくない場合
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-journal-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.Journal(0);
+UO.Print("Journal: " + Convert.ToString(result));
+```
+
 <a name="uo-journal-1-the-last-line-and-its-author-is-a-direct-script"></a>
 #### 1。 The last line and its author is a direct script
 
@@ -2892,6 +3168,18 @@ string - UO hue を 0x0044 として。インデックス 0x0000 が間違って
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-journalcolor-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.JournalColor(0);
+UO.Print("JournalColor: " + Convert.ToString(result));
+```
+
 <a name="uo-journalcolor-1新しいレコードフィールド---ダイレクトスクリプト"></a>
 #### 1。新しいレコードフィールド - ダイレクトスクリプト
 
@@ -3005,6 +3293,18 @@ string - serial は 0x00001234 として作成されます。インデックス 
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-journalserial-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.JournalSerial(0);
+UO.Print("JournalSerial: " + Convert.ToString(result));
+```
 
 <a name="uo-journalserial-1新しいレコードフィールド---ダイレクトスクリプト"></a>
 #### 1。新しいレコードフィールド - ダイレクトスクリプト
@@ -3120,6 +3420,18 @@ int — ランタイムの開始からのミリ秒単位のレコード ラベ�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-journaltimer-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.JournalTimer(0);
+UO.Print("JournalTimer: " + Convert.ToString(result));
+```
+
 <a name="uo-journaltimer-1新しいレコードフィールド---ダイレクトスクリプト"></a>
 #### 1。新しいレコードフィールド - ダイレクトスクリプト
 
@@ -3234,6 +3546,18 @@ string — 新しいエントリのテキスト。ログがない場合、また
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-lastjournalmessage-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.LastJournalMessage();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-lastjournalmessage-1-read-and-save-text---direct-script"></a>
 #### 1。 Read and save text - direct script
@@ -3353,6 +3677,18 @@ string — 新しいエントリのテキスト。ログがない場合、また
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-lastmessage-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.LastMessage();
+UO.Print("LastMessage: " + Convert.ToString(result));
+```
+
 <a name="uo-lastmessage-1-read-and-save-text---direct-script"></a>
 #### 1。 Read and save text - direct script
 
@@ -3470,6 +3806,18 @@ int は、最後にチェックされた領域内の一致するレコードの�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-linecount-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.LineCount();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-linecount-1すべてのマッチは直接スクリプトです"></a>
 #### 1。すべてのマッチは直接スクリプトです
 
@@ -3574,6 +3922,18 @@ dynamic UO.LineID();
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-lineid-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.LineID();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-lineid-1検索後にフィールドを読み取る---直接スクリプト"></a>
 #### 1。検索後にフィールドを読み取る - 直接スクリプト
@@ -3698,6 +4058,18 @@ int は、0 (最新の行) からの現在のインデックスです。 -1 は�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-lineindex-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.LineIndex();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-lineindex-1見つかったレコードのインデックス---直接スクリプト"></a>
 #### 1。見つかったレコードのインデックス - 直接スクリプト
 
@@ -3820,6 +4192,18 @@ int - コード MessageType: 0 レギュラー、1 システム、2 エモート
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-linemsgtype-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.LineMsgType();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-linemsgtype-1検索後にフィールドを読み取る---直接スクリプト"></a>
 #### 1。検索後にフィールドを読み取る - 直接スクリプト
@@ -3944,6 +4328,18 @@ string — 選択したエントリの作成者の名前 (システム名やキ�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-linename-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.LineName();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-linename-1検索後にフィールドを読み取る---直接スクリプト"></a>
 #### 1。検索後にフィールドを読み取る - 直接スクリプト
 
@@ -4066,6 +4462,18 @@ dynamic UO.LineTextColor();
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-linetextcolor-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.LineTextColor();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-linetextcolor-1検索後にフィールドを読み取る---直接スクリプト"></a>
 #### 1。検索後にフィールドを読み取る - 直接スクリプト
@@ -4190,6 +4598,18 @@ int — 選択したレコードの UO フォント ID (クライアントでは
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-linetextfont-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.LineTextFont();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-linetextfont-1検索後にフィールドを読み取る---直接スクリプト"></a>
 #### 1。検索後にフィールドを読み取る - 直接スクリプト
 
@@ -4312,6 +4732,18 @@ double — OLE 自動化 Date、30.12.1899 からの日数、小数部は時刻�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-linetime-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.LineTime();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-linetime-1検索後にフィールドを読み取る---直接スクリプト"></a>
 #### 1。検索後にフィールドを読み取る - 直接スクリプト
@@ -4436,6 +4868,18 @@ int - クライアントのカテゴリ TextType: 0 CLIENT、1 SYSTEM、2 OBJECT
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-linetype-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.LineType();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-linetype-1検索後にフィールドを読み取る---直接スクリプト"></a>
 #### 1。検索後にフィールドを読み取る - 直接スクリプト
 
@@ -4556,6 +5000,18 @@ int: マガジンが空の場合は -1。それ以外の場合、0 は利用可�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-lowjournal-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.LowJournal();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-lowjournal-1エントリのチェック---直接スクリプト"></a>
 #### 1。エントリのチェック - 直接スクリプト
@@ -4679,6 +5135,18 @@ void - 戻り値はありません。インデックスが無効な場合、2 �
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-setjournalline-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.SetJournalLine");
+UO.SetJournalLine(0);
+```
+
 <a name="uo-setjournalline-1最後の行をマーク---直接スクリプト"></a>
 #### 1。最後の行をマーク - 直接スクリプト
 
@@ -4794,6 +5262,18 @@ dynamic UO.WaitJournalLine(object? arg0, object? arg1, object? arg2);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-waitjournalline-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.WaitJournalLine(Now(), "success|failed", 3000);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-waitjournalline-1ラベルの保存後に待機---直接スクリプト"></a>
 #### 1。ラベルの保存後に待機 - 直接スクリプト
@@ -4926,6 +5406,18 @@ dynamic UO.WaitJournalLineSystem(object? arg0, object? arg1, object? arg2);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-waitjournallinesystem-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.WaitJournalLineSystem(Now(), "success|failed", 3000);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-waitjournallinesystem-1ラベルの保存後に待機---直接スクリプト"></a>
 #### 1。ラベルの保存後に待機 - 直接スクリプト
@@ -5061,6 +5553,18 @@ void - 戻り値なし。呼び出しを変数に割り当てません。完了�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-waitingforjournaltext-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.WaitingForJournalText");
+UO.WaitingForJournalText(Now(), 2000, "notice");
+```
 
 <a name="uo-waitingforjournaltext-1-1-つの部分文字列が必要です---直接スクリプト"></a>
 #### 1。 1 つの部分文字列が必要です - 直接スクリプト

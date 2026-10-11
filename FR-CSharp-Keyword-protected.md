@@ -6,6 +6,33 @@
 
 Permet d'accéder à la classe elle-même et à ses descendants. Les règles d'accès aux instances dépendent du type de lien.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Child().Read());
+class Parent { protected int Count = 3; }
+class Child : Parent { public int Read() => Count; }
+```
+
+Résultat:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

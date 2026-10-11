@@ -6,6 +6,35 @@
 
 La restricción donde T: no administrada solo permite tipos de valores sin referencias administradas en su composición. Le permite usar sizeof(T) y T* en un contexto inseguro permitido. Esta es una restricción de tipo, no una convención de llamada a función. No se combina con estructuras separadas o nuevas ().
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Size<T>() where T : unmanaged
+{
+    unsafe { return sizeof(T); }
+}
+System.Console.WriteLine(Size<int>());
+```
+
+Resultado:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

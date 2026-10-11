@@ -19,6 +19,32 @@
 
 値のタイプには、数値、`bool`、`char`、構造体、列挙型が含まれます。クラス、配列、文​​字列、インターフェイス、およびデリゲートは参照型です。構造体に代入すると、その値がコピーされます。参照割り当てでは、2 つの変数を 1 つのオブジェクトに残すことができます。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+string name = "Ore";
+bool ready = true;
+System.Console.WriteLine($"{name}:{count}:{ready}");
+```
+
+結果:
+
+```text
+Ore:3:True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int hp = 50;
 double fraction = hp / 100.0;
@@ -37,3 +63,4 @@ UO.Print(restored.ToString());
 ```
 
 公式ドキュメント: [すべての組み込み型 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/built-in-types)。
+

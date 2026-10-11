@@ -6,6 +6,32 @@
 
 Prohibits class inheritance or further overriding of the override member.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new FinalItem().Name);
+sealed class FinalItem { public string Name => "Final"; }
+```
+
+Result:
+
+```text
+Final
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

@@ -6,6 +6,30 @@
 
 Die implizite Konvertierung wird ohne Umwandlung durchgeführt, sofern die Typen dies zulassen. Das Explizite wird `(Type)value` geschrieben. Das Umwandeln einer Zahl ersetzt nicht das Parsen einer Zeichenfolge. Mit `TryParse` können Sie den Text ausnahmslos überprüfen, und `checked` erkennt einen Ganzzahlüberlauf.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+if (int.TryParse("12", out int count))
+    System.Console.WriteLine(count + 1);
+```
+
+Ergebnis:
+
+```text
+13
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int number = 42;
 double wide = number;
@@ -30,3 +54,4 @@ UO.Print(limit.ToString());
 ```
 
 Offizielle Dokumentation: [Wertkonvertierungen und Parsing – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/types/casting-and-type-conversions).
+

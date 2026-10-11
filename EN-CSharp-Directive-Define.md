@@ -4,7 +4,38 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-#define declares a local character, #undef overrides it. Directives are placed before the first normal file token.
+`#define` defines a file-local conditional-compilation symbol; `#undef` removes that definition. Place these directives before the first ordinary token in the file.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#define REPORT
+#undef REPORT
+#if REPORT
+System.Console.WriteLine("Enabled");
+#else
+System.Console.WriteLine("Disabled");
+#endif
+```
+
+Result:
+
+```text
+Disabled
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

@@ -6,6 +6,36 @@
 
 현재 반복의 나머지 부분을 건너뛰고 다음 반복으로 이동합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+for (int i = 0; i < 3; i++)
+{
+    if (i == 1) continue;
+    System.Console.WriteLine(i);
+}
+```
+
+결과:
+
+```text
+0
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

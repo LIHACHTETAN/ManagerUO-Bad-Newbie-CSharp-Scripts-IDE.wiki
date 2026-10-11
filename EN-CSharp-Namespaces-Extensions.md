@@ -4,7 +4,32 @@
 
 [Manual C#](EN-CSharp-Language-Manual) · [Examples UO](EN-Runtime-API-Alphabetical-Index)
 
-`namespace` groups types and helps avoid duplicate names. `using` includes a namespace, alias specifies a different name for the type, `using static` includes static members. `global using` is valid in all files of a normal project.
+`namespace` groups types and helps avoid name collisions. `using` imports names; an alias provides another name for a namespace or type, and `using static` imports static members. `global using` applies throughout a regular project.
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System;
+Console.WriteLine("ore".Twice());
+static class TextTools { public static string Twice(this string value) => value + value; }
+```
+
+Result:
+
+```text
+oreore
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ```csharp
 // PROJECT-EXAMPLE
@@ -40,3 +65,4 @@ public static class Example
 ```
 
 Official documentation: [Namespaces, using and extension methods - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods).
+

@@ -17,6 +17,31 @@
 
 Bei der Ganzzahldivision wird der Bruchteil verworfen. `&&` und `||` werten den zweiten Operanden nur bei Bedarf aus. Klammern machen die Reihenfolge des Ausdrucks deutlich. `&` und `|` können auch auf `bool` angewendet werden, wobei beide Operanden ausgewertet werden.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(2 + 3 * 4);
+System.Console.WriteLine((2 + 3) * 4);
+```
+
+Ergebnis:
+
+```text
+14
+20
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int hp = 50;
 int maximum = 100;
@@ -33,3 +58,4 @@ UO.Print($"Mask={flags}, enabled={hasFlag}");
 ```
 
 Offizielle Dokumentation: [Operatoren und Evaluierung – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/).
+

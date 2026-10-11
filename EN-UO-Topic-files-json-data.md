@@ -130,6 +130,18 @@ int >= 0. An empty Array and a value of another kind give 0: the result alone ca
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getarraylength-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetArrayLength(new[] { 10, 20, 30 });
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getarraylength-1-add-quantities-from-a-limited-list---direct-script"></a>
 #### 1. Add quantities from a limited list - direct script
 
@@ -260,6 +272,18 @@ string — the selected non-empty part, or "" if there is no index. This is text
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getword-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetWord("red green blue", 1);
+UO.Print("GetWord: " + Convert.ToString(result));
+```
 
 <a name="uo-getword-1-uogetword---1---direct-script"></a>
 #### 1. UO.GetWord - 1 - direct script
@@ -407,6 +431,18 @@ int — number of non-empty parts. An empty string and a delimited-only string y
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getwordcount-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetWordCount("red green blue");
+UO.Print("GetWordCount: " + Convert.ToString(result));
+```
 
 <a name="uo-getwordcount-1-uogetwordcount---1---direct-script"></a>
 #### 1. UO.GetWordCount - 1 - direct script
@@ -563,6 +599,18 @@ int is one pseudo-random integer. With two arguments min ≤ result ≤ max; bot
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-random-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.Random(10);
+UO.Print("Random: " + Convert.ToString(result));
+```
 
 <a name="uo-random-1-random-number-from-1-to-6---direct-script"></a>
 #### 1. Random number from 1 to 6 - direct script

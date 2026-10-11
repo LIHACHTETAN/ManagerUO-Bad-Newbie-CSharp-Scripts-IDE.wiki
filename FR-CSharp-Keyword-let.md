@@ -6,6 +6,34 @@
 
 Calcule une valeur intermédiaire pour chaque élément de la requête LINQ et lui donne un nom.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values let doubled = n * 2 select doubled;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Résultat:
+
+```text
+2,4,6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

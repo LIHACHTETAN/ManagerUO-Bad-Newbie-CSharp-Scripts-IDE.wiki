@@ -6,6 +6,32 @@
 
 Запрашивает явное преобразование, в частности числовое, reference cast или пользовательский explicit operator. Невозможный reference cast бросает исключение.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+double value = 3.9;
+System.Console.WriteLine((int)value);
+```
+
+Результат:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

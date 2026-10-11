@@ -168,14 +168,14 @@ Restituisce il numero attuale di animali domestici/seguaci del personaggio.
 Restituisce il numero massimo di animali/seguaci che un personaggio può avere.
 
 <a id="api-uo-self"></a>
-### [UO.Self](IT-UO-Topic-character-Part-3#uo-self)
+### [UO.Self](IT-UO-Topic-character-Part-4#uo-self)
 
 [Carattere](IT-UO-Topic-character)
 
 Restituisce serial (ID) del personaggio corrente (giocatore).
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](IT-UO-Topic-world-geometry#uo-worldnum)
+### [UO.WorldNum](IT-UO-Topic-world-geometry-Part-2#uo-worldnum)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 

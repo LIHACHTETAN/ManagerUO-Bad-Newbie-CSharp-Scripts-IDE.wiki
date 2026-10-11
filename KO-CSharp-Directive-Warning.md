@@ -6,6 +6,32 @@
 
 저작권 경고를 추가합니다. 경고가 오류로 해석되지 않는 경우 경고 자체는 컴파일을 중지하지 않습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#warning Review this example
+System.Console.WriteLine("Ready");
+```
+
+결과:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

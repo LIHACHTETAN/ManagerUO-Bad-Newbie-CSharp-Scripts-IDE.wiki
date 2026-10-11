@@ -6,6 +6,33 @@
 
 매개변수에는 읽기 전용 링크가 전달됩니다. 일반 선언에서 반공변성을 설정합니다. foreach 및 LINQ에서는 요소를 시퀀스에서 분리합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Double(in int value) => value * 2;
+int count = 3;
+System.Console.WriteLine(Double(in count));
+```
+
+결과:
+
+```text
+6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

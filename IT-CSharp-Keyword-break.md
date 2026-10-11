@@ -6,6 +6,36 @@
 
 Termina il loop o l'interruttore più vicino. Non completa l'intero metodo.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+for (int i = 0; i < 5; i++)
+{
+    if (i == 2) break;
+    System.Console.WriteLine(i);
+}
+```
+
+Risultato:
+
+```text
+0
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

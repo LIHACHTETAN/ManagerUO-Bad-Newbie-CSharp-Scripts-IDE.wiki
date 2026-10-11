@@ -6,6 +6,36 @@
 
 Terminates the nearest loop or switch. Does not complete the entire method.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+for (int i = 0; i < 5; i++)
+{
+    if (i == 2) break;
+    System.Console.WriteLine(i);
+}
+```
+
+Result:
+
+```text
+0
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

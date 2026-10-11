@@ -6,6 +6,34 @@
 
 Оголошує повідомлення, на яке зовнішній код підписується через += і відписується через -=. Виклик зазвичай належить типу-власнику.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var source = new Source();
+source.Changed += () => System.Console.WriteLine("Changed");
+source.Raise();
+class Source { public event System.Action? Changed; public void Raise() => Changed?.Invoke(); }
+```
+
+Результат:
+
+```text
+Changed
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

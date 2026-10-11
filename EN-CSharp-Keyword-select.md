@@ -6,6 +6,34 @@
 
 Generates a result for each element of a LINQ query: the value itself, a new type, or an anonymous object.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values select n * 2;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Result:
+
+```text
+2,4,6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

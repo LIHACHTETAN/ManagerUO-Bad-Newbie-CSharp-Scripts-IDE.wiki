@@ -35,7 +35,7 @@
 現在のキャラクター/クライアントの状態またはランタイムの登録値を読み取ります。タイプは署名で指定されます。書き込むには、適切な Set メソッドが登録されている場合はそれを使用します。
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](JA-UO-Topic-character#uo-gethidden)
+### [UO.GetHidden](JA-UO-Topic-character-Part-2#uo-gethidden)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -56,14 +56,14 @@
 携帯電話は非表示になっています。 IsHidden を使用してください。
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](JA-UO-Topic-character-Part-2#uo-isalive)
+### [UO.IsAlive](JA-UO-Topic-character-Part-3#uo-isalive)
 
 [キャラクター](JA-UO-Topic-character)
 
 現在のキャラクター/クライアントの状態またはランタイムの登録値を読み取ります。タイプは署名で指定されます。書き込むには、適切な Set メソッドが登録されている場合はそれを使用します。
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](JA-UO-Topic-character-Part-2#uo-isdead)
+### [UO.IsDead](JA-UO-Topic-character-Part-3#uo-isdead)
 
 [キャラクター](JA-UO-Topic-character)
 

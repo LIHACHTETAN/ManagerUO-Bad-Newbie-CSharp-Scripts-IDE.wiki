@@ -6,6 +6,34 @@
 
 하나 이상의 키를 기준으로 LINQ 시퀀스를 정렬합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values orderby n descending select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+결과:
+
+```text
+3,2,1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

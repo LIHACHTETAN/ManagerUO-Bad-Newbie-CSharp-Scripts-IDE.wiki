@@ -6,6 +6,34 @@
 
 ^1表示最後一個元素。此範圍不包括右邊框； ..無界意味著整個支援的物件。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] values = [10, 20, 30];
+System.Console.WriteLine(values[^1]);
+System.Console.WriteLine(string.Join(",", values[..2]));
+```
+
+結果:
+
+```text
+30
+10,20
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

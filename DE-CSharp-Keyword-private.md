@@ -6,6 +6,32 @@
 
 Beschränkt den Zugriff auf den Typ, in dem der Member deklariert ist. private protected ist für Nachkommen in derselben Assembly verfügbar.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Counter().Read());
+class Counter { private int count = 3; public int Read() => count; }
+```
+
+Ergebnis:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

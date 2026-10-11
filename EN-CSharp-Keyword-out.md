@@ -6,6 +6,32 @@
 
 Allows the method to write the result to the parameter; the method must assign it before returning normally. In the generic type, sets the covariance.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+if (int.TryParse("12", out int number))
+    System.Console.WriteLine(number);
+```
+
+Result:
+
+```text
+12
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

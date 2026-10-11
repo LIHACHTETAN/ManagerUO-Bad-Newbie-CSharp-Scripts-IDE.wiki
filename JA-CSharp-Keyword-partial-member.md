@@ -6,6 +6,33 @@
 
 部分メンバーには、部分型内に別個の宣言と実装があります。指定されたパブリック メソッドとプロパティの実装は必須です。彼女の署名は広告と一致する必要があります。 C# 13 から始まる部分的なプロパティがサポートされています。プロジェクトはすべての部分をまとめてコンパイルします。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item().Read());
+partial class Item { public partial int Read(); }
+partial class Item { public partial int Read() => 7; }
+```
+
+結果:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

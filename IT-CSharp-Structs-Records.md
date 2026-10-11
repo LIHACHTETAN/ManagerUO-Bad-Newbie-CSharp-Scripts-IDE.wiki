@@ -6,6 +6,32 @@
 
 `struct` — tipo di valore; `class` è un tipo di riferimento. `record` specifica un tipo con una comoda semantica di uguaglianza dei dati; `record class` e `record struct` sono possibili. `with` crea una copia del record con i membri modificati, preservando l'oggetto originale.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var original = new Item("ore", 1);
+var copy = original with { Count = 3 };
+System.Console.WriteLine($"{original.Count}:{copy.Count}");
+record Item(string Name, int Count);
+```
+
+Risultato:
+
+```text
+1:3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 record Position(int X, int Y);
 var first = new Position(10, 20);
@@ -24,3 +50,4 @@ UO.Print($"{x}, {y}");
 Una tupla raggruppa più valori senza una dichiarazione di classe separata. I nomi dei suoi elementi migliorano la leggibilità, ma non creano un nuovo tipo indipendente. Per i tipi nativi, distinguere tra l'uguaglianza di riferimento, `Equals`, e l'operatore sovraccaricato `==`.
 
 Documentazione ufficiale: [Strutture, record, tuple e confronto - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/record).
+

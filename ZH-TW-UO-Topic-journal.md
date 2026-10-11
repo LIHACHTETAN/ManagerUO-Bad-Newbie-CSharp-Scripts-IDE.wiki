@@ -124,6 +124,18 @@ void UO.AddJournalIgnore(object? arg0);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-addjournalignore-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.AddJournalIgnore");
+UO.AddJournalIgnore("You see");
+```
+
 <a name="uo-addjournalignore-1隱藏包含此短語的新貼文---直接腳本"></a>
 #### 1。隱藏包含此短語的新貼文。 - 直接腳本
 
@@ -222,6 +234,18 @@ void UO.AddToJournal(object? arg0);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-addtojournal-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.AddToJournal");
+UO.AddToJournal("Script started");
+```
 
 <a name="uo-addtojournal-1簡短報告-直接腳本"></a>
 #### 1。簡短報告-直接腳本
@@ -343,6 +367,18 @@ void UO.AddToSystemJournal(object? arg0);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-addtosystemjournal-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.AddToSystemJournal");
+UO.AddToSystemJournal("Script started");
+```
 
 <a name="uo-addtosystemjournal-1簡短報告-直接腳本"></a>
 #### 1。簡短報告-直接腳本
@@ -469,6 +505,18 @@ void UO.AddToSystemJournalEx(object? arg0, object? arg1, object? arg2, object? a
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-addtosystemjournalex-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.AddToSystemJournalEx");
+UO.AddToSystemJournalEx("Route started", 0xFF8800, -1, 12, "Consolas");
+```
+
 <a name="uo-addtosystemjournalex-1-uoaddtosystemjournalex---1---直接脚本"></a>
 #### 1。 UO.AddToSystemJournalEx - 1 - 直接脚本
 
@@ -584,6 +632,18 @@ void - 無回傳值。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-changejournallength-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.ChangeJournalLength");
+UO.ChangeJournalLength(100);
+```
+
 <a name="uo-changejournallength-1-100記錄歷史---直接腳本"></a>
 #### 1。 100記錄歷史 - 直接腳本
 
@@ -680,6 +740,18 @@ void - 無回傳值。不傳回刪除的行數。重置點擊計數器和當前�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-clearjournal-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.ClearJournal");
+UO.ClearJournal();
+```
 
 <a name="uo-clearjournal-1清除選定的日誌區域---直接腳本"></a>
 #### 1。清除選定的日誌區域 - 直接腳本
@@ -788,6 +860,18 @@ void - 無回傳值。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-clearjournalignore-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.ClearJournalIgnore");
+UO.ClearJournalIgnore();
+```
+
 <a name="uo-clearjournalignore-1清除狀態-直接腳本"></a>
 #### 1。清除狀態-直接腳本
 
@@ -886,6 +970,18 @@ void - 無回傳值。不傳回刪除的行數。重置點擊計數器和當前�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-clearsystemjournal-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.ClearSystemJournal");
+UO.ClearSystemJournal();
+```
 
 <a name="uo-clearsystemjournal-1清除選定的日誌區域---直接腳本"></a>
 #### 1。清除選定的日誌區域 - 直接腳本
@@ -995,6 +1091,18 @@ void - 無回傳值。不傳回刪除的行數。重置點擊計數器和當前�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-deletejournal-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.DeleteJournal");
+UO.DeleteJournal();
+```
 
 <a name="uo-deletejournal-1清除選定的日誌區域---直接腳本"></a>
 #### 1。清除選定的日誌區域 - 直接腳本
@@ -1118,6 +1226,18 @@ int 是非空替代清單中0 到 |: success|failed 的索引，給出 0 表示�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-foundedparamid-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.FoundedParamId();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-foundedparamid-1兩種結果直接腳本"></a>
 #### 1。兩種結果—直接腳本
@@ -1248,6 +1368,18 @@ string — 所選條目的文字；沒有選擇的空白行。現有條目可以
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getfoundedtext-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetFoundedText();
+UO.Print("GetFoundedText: " + Convert.ToString(result));
+```
+
 <a name="uo-getfoundedtext-1搜尋後讀取字段---直接腳本"></a>
 #### 1。搜尋後讀取字段 -​​ 直接腳本
 
@@ -1372,6 +1504,18 @@ string - UO hue 採用 0x0044 格式（4 十六進位數字）。別無選擇 - 
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getfoundedtextcolor-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetFoundedTextColor();
+UO.Print("GetFoundedTextColor: " + Convert.ToString(result));
+```
+
 <a name="uo-getfoundedtextcolor-1搜尋後讀取字段---直接腳本"></a>
 #### 1。搜尋後讀取字段 -​​ 直接腳本
 
@@ -1495,6 +1639,18 @@ int 是非空替代清單中0 到 |: success|failed 的索引，給出 0 表示�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getfoundedtextid-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetFoundedTextID();
+UO.Print("GetFoundedTextID: " + Convert.ToString(result));
+```
 
 <a name="uo-getfoundedtextid-1兩種結果直接腳本"></a>
 #### 1。兩種結果—直接腳本
@@ -1624,6 +1780,18 @@ int 是0（最新行）的目前索引。 -1表示沒有選擇或所選條目已
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getfoundedtextindex-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetFoundedTextIndex();
+UO.Print("GetFoundedTextIndex: " + Convert.ToString(result));
+```
+
 <a name="uo-getfoundedtextindex-1找到的記錄的索引---直接腳本"></a>
 #### 1。找到的記錄的索引 - 直接腳本
 
@@ -1748,6 +1916,18 @@ string UO.GetFoundedTextSerial();
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getfoundedtextserial-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetFoundedTextSerial();
+UO.Print("GetFoundedTextSerial: " + Convert.ToString(result));
+```
+
 <a name="uo-getfoundedtextserial-1搜尋後讀取字段---直接腳本"></a>
 #### 1。搜尋後讀取字段 -​​ 直接腳本
 
@@ -1871,6 +2051,18 @@ int — 從運行時開始記錄時刻（以毫秒為單位），與 Now() 相�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getfoundedtexttimer-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetFoundedTextTimer();
+UO.Print("GetFoundedTextTimer: " + Convert.ToString(result));
+```
 
 <a name="uo-getfoundedtexttimer-1搜尋後讀取字段---直接腳本"></a>
 #### 1。搜尋後讀取字段 -​​ 直接腳本
@@ -1997,6 +2189,18 @@ string — 字串的文本，如果索引不正確/日誌為空，則為空字�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getjournal-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetJournal(0);
+UO.Print("GetJournal: " + Convert.ToString(result));
+```
+
 <a name="uo-getjournal-1最後一行及其作者是直接腳本"></a>
 #### 1。最後一行及其作者是直接腳本
 
@@ -2118,6 +2322,18 @@ string - UO hue 為 0x0044；若索引0x0000不正確。這不是RGB。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getjournalcolor-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetJournalColor(0);
+UO.Print("GetJournalColor: " + Convert.ToString(result));
+```
+
 <a name="uo-getjournalcolor-1新記錄字段-直接腳本"></a>
 #### 1。新記錄字段-直接腳本
 
@@ -2232,6 +2448,18 @@ string UO.GetJournalSerial(object? arg0);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getjournalserial-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetJournalSerial(0);
+UO.Print("GetJournalSerial: " + Convert.ToString(result));
+```
+
 <a name="uo-getjournalserial-1新記錄字段-直接腳本"></a>
 #### 1。新記錄字段-直接腳本
 
@@ -2344,6 +2572,18 @@ int：-1當彈匣空時；否則儲存的記錄數減去1就是最舊的可用�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-highjournal-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.HighJournal();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-highjournal-1檢查條目---直接腳本"></a>
 #### 1。檢查條目 - 直接腳本
@@ -2476,6 +2716,18 @@ Now() 提供目前執行的主機：這是日誌使用的相同本機時鐘的�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-injournal-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.InJournal("You see");
+UO.Print("InJournal: " + Convert.ToString(result));
+```
 
 <a name="uo-injournal-1檢查訊息區分大小寫---直接腳本"></a>
 #### 1。檢查訊息區分大小寫 - 直接腳本
@@ -2649,6 +2901,18 @@ Now() 提供目前執行的主機：這是日誌使用的相同本機時鐘的�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-injournalbetweentimes-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.InJournalBetweenTimes("You see", 0, Now());
+UO.Print("InJournalBetweenTimes: " + Convert.ToString(result));
+```
+
 <a name="uo-injournalbetweentimes-1操作後檢查訊息---直接腳本"></a>
 #### 1。操作後檢查訊息 - 直接腳本
 
@@ -2771,6 +3035,18 @@ string — 字串的文本，如果索引不正確/日誌為空，則為空字�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-journal-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Journal(0);
+UO.Print("Journal: " + Convert.ToString(result));
+```
+
 <a name="uo-journal-1最後一行及其作者是直接腳本"></a>
 #### 1。最後一行及其作者是直接腳本
 
@@ -2892,6 +3168,18 @@ string - UO hue 為 0x0044；若索引0x0000不正確。這不是RGB。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-journalcolor-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.JournalColor(0);
+UO.Print("JournalColor: " + Convert.ToString(result));
+```
+
 <a name="uo-journalcolor-1新記錄字段-直接腳本"></a>
 #### 1。新記錄字段-直接腳本
 
@@ -3005,6 +3293,18 @@ string UO.JournalSerial(object? arg0);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-journalserial-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.JournalSerial(0);
+UO.Print("JournalSerial: " + Convert.ToString(result));
+```
 
 <a name="uo-journalserial-1新記錄字段-直接腳本"></a>
 #### 1。新記錄字段-直接腳本
@@ -3120,6 +3420,18 @@ int — 從運行時開始以毫秒為單位記錄標籤，與 Now() 相容。 0
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-journaltimer-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.JournalTimer(0);
+UO.Print("JournalTimer: " + Convert.ToString(result));
+```
+
 <a name="uo-journaltimer-1新記錄字段-直接腳本"></a>
 #### 1。新記錄字段-直接腳本
 
@@ -3234,6 +3546,18 @@ string — 新條目的文本；如果沒有日誌或條目本身包含空文本
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-lastjournalmessage-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.LastJournalMessage();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-lastjournalmessage-1讀取和儲存文字---直接腳本"></a>
 #### 1。讀取和儲存文字 - 直接腳本
@@ -3353,6 +3677,18 @@ string — 新條目的文本；如果沒有日誌或條目本身包含空文本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-lastmessage-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.LastMessage();
+UO.Print("LastMessage: " + Convert.ToString(result));
+```
+
 <a name="uo-lastmessage-1讀取和儲存文字---直接腳本"></a>
 #### 1。讀取和儲存文字 - 直接腳本
 
@@ -3470,6 +3806,18 @@ int是最後檢查區域中匹配記錄的數量。 0 如果沒有匹配項；�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-linecount-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.LineCount();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-linecount-1所有比賽都是直接腳本"></a>
 #### 1。所有比賽都是直接腳本
 
@@ -3574,6 +3922,18 @@ dynamic UO.LineID();
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-lineid-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.LineID();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-lineid-1搜尋後讀取字段---直接腳本"></a>
 #### 1。搜尋後讀取字段 -​​ 直接腳本
@@ -3698,6 +4058,18 @@ int 是0（最新行）的目前索引。 -1表示沒有選擇或所選條目已
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-lineindex-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.LineIndex();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-lineindex-1找到的記錄的索引---直接腳本"></a>
 #### 1。找到的記錄的索引 - 直接腳本
 
@@ -3820,6 +4192,18 @@ int — 程式碼 MessageType: 0 Regular, 1 System, 2 Emote, 3 Limit3Spell, 6 La
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-linemsgtype-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.LineMsgType();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-linemsgtype-1搜尋後讀取字段---直接腳本"></a>
 #### 1。搜尋後讀取字段 -​​ 直接腳本
@@ -3944,6 +4328,18 @@ string — 所選條目的作者姓名，例如 System 或角色的姓名；沒�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-linename-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.LineName();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-linename-1搜尋後讀取字段---直接腳本"></a>
 #### 1。搜尋後讀取字段 -​​ 直接腳本
 
@@ -4066,6 +4462,18 @@ dynamic UO.LineTextColor();
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-linetextcolor-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.LineTextColor();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-linetextcolor-1搜尋後讀取字段---直接腳本"></a>
 #### 1。搜尋後讀取字段 -​​ 直接腳本
@@ -4190,6 +4598,18 @@ int — 所選記錄的UO字體ID（客戶端中為0…255）；沒有選擇0。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-linetextfont-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.LineTextFont();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-linetextfont-1搜尋後讀取字段---直接腳本"></a>
 #### 1。搜尋後讀取字段 -​​ 直接腳本
 
@@ -4312,6 +4732,18 @@ double — OLE 自動化 Date，距離 30.12.1899 的天數，小數部分指定
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-linetime-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.LineTime();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-linetime-1搜尋後讀取字段---直接腳本"></a>
 #### 1。搜尋後讀取字段 -​​ 直接腳本
@@ -4436,6 +4868,18 @@ int - 類別 TextType 客戶： 0 CLIENT, 1 SYSTEM, 2 OBJECT, 3 GUILD_ALLY。別
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-linetype-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.LineType();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-linetype-1搜尋後讀取字段---直接腳本"></a>
 #### 1。搜尋後讀取字段 -​​ 直接腳本
 
@@ -4556,6 +5000,18 @@ int：-1當彈匣空時；否則0是最新可用記錄的索引。 Journal/GetJo
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-lowjournal-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.LowJournal();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-lowjournal-1檢查條目---直接腳本"></a>
 #### 1。檢查條目 - 直接腳本
@@ -4679,6 +5135,18 @@ void - 無回傳值。如果索引無效，則雙參數形式不會改變任何�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-setjournalline-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SetJournalLine");
+UO.SetJournalLine(0);
+```
+
 <a name="uo-setjournalline-1標記最後一行---直接腳本"></a>
 #### 1。標記最後一行 - 直接腳本
 
@@ -4794,6 +5262,18 @@ bool - true（如果找到文字），false（如果存在未匹配的正超時�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-waitjournalline-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.WaitJournalLine(Now(), "success|failed", 3000);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-waitjournalline-1儲存標籤後等待---直接腳本"></a>
 #### 1。儲存標籤後等待 - 直接腳本
@@ -4926,6 +5406,18 @@ bool - true（如果找到文字），false（如果存在未匹配的正超時�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-waitjournallinesystem-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.WaitJournalLineSystem(Now(), "success|failed", 3000);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-waitjournallinesystem-1儲存標籤後等待---直接腳本"></a>
 #### 1。儲存標籤後等待 - 直接腳本
@@ -5061,6 +5553,18 @@ void - 無回傳值，不要將呼叫指派給變數。完成後，GetFoundedTex
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-waitingforjournaltext-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.WaitingForJournalText");
+UO.WaitingForJournalText(Now(), 2000, "notice");
+```
 
 <a name="uo-waitingforjournaltext-1期望一個子字串---直接腳本"></a>
 #### 1。期望一個子字串 - 直接腳本

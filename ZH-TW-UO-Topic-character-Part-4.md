@@ -12,6 +12,1202 @@
 
 ---
 
+<a name="uo-resistpoison"></a>
+## UO.ResistPoison
+
+[Українська](UO-Topic-character-Part-4#uo-resistpoison) · [Русский](RU-UO-Topic-character-Part-4#uo-resistpoison) · [English](EN-UO-Topic-character-Part-4#uo-resistpoison) · [Deutsch](DE-UO-Topic-character-Part-4#uo-resistpoison) · [Français](FR-UO-Topic-character-Part-4#uo-resistpoison) · [Italiano](IT-UO-Topic-character-Part-4#uo-resistpoison) · [Español](ES-UO-Topic-character-Part-4#uo-resistpoison) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-resistpoison) · [日本語](JA-UO-Topic-character-Part-4#uo-resistpoison) · [한국어](KO-UO-Topic-character-Part-4#uo-resistpoison)
+
+<a name="uo-resistpoison-c-簽章"></a>
+### C# 簽章
+
+```csharp
+int UO.ResistPoison();
+```
+
+讀取目前角色的抗性場：毒。
+
+<a name="uo-resistpoison-參數"></a>
+### 參數
+
+沒有參數。
+
+<a name="uo-resistpoison-傳回值"></a>
+### 傳回值
+
+int 是簽章狀態值，客戶端模型中的 -32768..32767。負值被保留。 0可以是真正的抵抗，缺乏數據或失踪/被毀壞的玩家；對於未知選擇器，GetResist 還給出 0。這不是bool、ID、技能或阻力極限。 1表示一分，不是成功。
+
+<a name="uo-resistpoison-行為"></a>
+### 行為
+
+- 此指令不帶參數。使用上面的確切簽名。
+- 如果目前Player存在且尚未被銷毀，則在遊戲執行緒上讀取需要Player.PoisonResistance；否則0。設備不排序，獎金不重新計算，狀態不要求，並且沒有等待更新。存在的鬼魂不等於被摧毀的玩家。
+- 元素場有擴展 CharacterStatus (0x11)、type >= 4。該命令本身不檢查伺服器紀元。沒有這些欄位的 Compact/old 狀態會離開先前的快取；新玩家原本是0。抗毒不是Poisoned標誌；這也不是抵抗法術的技能。
+- CharacterStatus在更改名字、健康狀況和自身特徵之前檢查所需的身體，然後將每個抵抗詞翻譯成帶符號的Int16。修剪後的強制主體不會改變先前的資料。可選尾部type6保留相同的規則；電阻指令不會從中讀取最大限制。
+- 每次呼叫都會重新讀取本地資料。變數儲存快照；各個讀取可能會收到不同的伺服器更新。非零結果不會測試連線。零可以是一個值，也可以沒有資料。
+- RegisterCharacterGetterAliases 新增了缺少的無參數函數和欄位的內聯名稱。現有的相容性分支讀取相同的橋接字段。名稱的大小寫並不重要；如果沒有被變數覆蓋，則再次讀取不帶括號的內在函數。
+
+<a name="uo-resistpoison-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-resistpoison-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.ResistPoison();
+UO.Print("ResistPoison: " + Convert.ToString(result));
+```
+
+<a name="uo-resistpoison-1列印已儲存的值---直接腳本"></a>
+#### 1。列印已儲存的值 - 直接腳本
+
+**參數與執行流程：**
+
+- value 儲存一次呼叫的結果。 Convert.ToString 格式化日誌的數字。沒有任何爭論：你可以讀懂自己的個性。
+
+```csharp
+var value = UO.ResistPoison();
+UO.Print("PoisonResistance: " + Convert.ToString(value));
+```
+
+<a name="uo-resistpoison-2比較兩個圖像---腳本函數"></a>
+#### 2。比較兩個圖像 - 腳本函數
+
+**參數與執行流程：**
+
+- 前後有UO.Wait(500)毫秒；差異可以是負數。可能會錯過臨時更新。暫停指的是範例，而不是延遲API。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.ResistPoison();
+    await Delay(500);
+    var after = UO.ResistPoison();
+    var difference = after - before;
+    UO.Print("Resistance change: " + Convert.ToString(difference));
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```
+
+<a name="uo-resistpoison-3完整的最小電阻測試功能-腳本類"></a>
+#### 3。完整的最小電阻測試功能-腳本類
+
+**參數與執行流程：**
+
+- 最小值 =50 是要求的範例，而不是客戶端限制。 ResistanceAtLeast 拒絕遺失的玩家，讀取一個值並回傳 bool: true 或 false 如果值 >= 最小值。电阻本身不是bool。該函數的完整聲明如下。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(Truth(ResistanceAtLeast(50)) == true))
+        {
+            UO.Print("Local resistance requirement met");
+        }
+        else
+        {
+            UO.Print("Requirement not met or no player");
+        }
+
+        return null;
+    }
+
+    dynamic ResistanceAtLeast(dynamic minimum)
+    {
+        if (Truth(UO.Self() == 0))
+        {
+            return false;
+        }
+
+        var value = UO.ResistPoison();
+        return value >= minimum;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-self"></a>
+## UO.Self
+
+[Українська](UO-Topic-character-Part-4#uo-self) · [Русский](RU-UO-Topic-character-Part-4#uo-self) · [English](EN-UO-Topic-character-Part-4#uo-self) · [Deutsch](DE-UO-Topic-character-Part-4#uo-self) · [Français](FR-UO-Topic-character-Part-4#uo-self) · [Italiano](IT-UO-Topic-character-Part-4#uo-self) · [Español](ES-UO-Topic-character-Part-4#uo-self) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-self) · [日本語](JA-UO-Topic-character-Part-4#uo-self) · [한국어](KO-UO-Topic-character-Part-4#uo-self)
+
+<a name="uo-self-c-簽章"></a>
+### C# 簽章
+
+```csharp
+int UO.Self();
+```
+
+傳回目前字元的ID。
+
+<a name="uo-self-參數"></a>
+### 參數
+
+沒有參數。
+
+<a name="uo-self-傳回值"></a>
+### 傳回值
+
+int - serial/ID，而非 graphic/type、圖層、項目數或 bool。 0—當前沒有物件。所有32位serial均被保存；檢查 != 0，而不是 == true 或 > 0。儲存的結果不會自行更新。讀取 World.Player.Serial；失蹤或被摧毀的玩家給予0。死亡與移除不同：存在的鬼魂保留了角色的ID。
+
+<a name="uo-self-行為"></a>
+### 行為
+
+- 沒有參數。通过游戏流上的Invoke读取本地数据；取消脚本会中断对该线程的等待。不发送包裹，不打开容器/目标，也不转移物品。
+- 除非被腳本變數覆蓋，否則將再次讀取不含括號的內建self/backpack。字串名稱由接收命令處理。在攜帶目的地中，「self」表示背包，UO.Self()返回角色的serial。對於 ID 容器，明確使用 UO.Backpack()。
+- World.Clear 移除玩家；隨後的讀數產生0。進入世界或更換裝備包都可以改變ID。單獨的讀取不是原子的。非零 ID 不證明連線、伺服器解析或內容載入。
+
+<a name="uo-self-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-self-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Self();
+UO.Print("Self: " + Convert.ToString(result));
+```
+
+<a name="uo-self-1讀取並輸出id直接腳本"></a>
+#### 1。讀取並輸出ID－直接腳本
+
+**參數與執行流程：**
+
+- id 儲存一次呼叫的結果； HEX 將 serial 格式化為日誌。此範例沒有選擇或使用任何內容。
+
+```csharp
+var id = UO.Self();
+UO.Print("ID: " + Hex(id));
+
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+```
+
+<a name="uo-self-2檢測變化id---腳本函數"></a>
+#### 2。檢測變化ID - 腳本函數
+
+**參數與執行流程：**
+
+- before/after 以250 ms 的間隔讀取。 UO.Wait 僅作為範例添加。相等意味著最終的ID相同；中間的變化可能會被錯過。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.Self();
+    await Delay(250);
+    var after = UO.Self();
+    if (Truth(before != after))
+    {
+        UO.Print("ID changed: " + Hex(after));
+    }
+
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-self-3全功能isownserial腳本類"></a>
+#### 3。全功能IsOwnSerial——腳本類
+
+**參數與執行流程：**
+
+- 候選人 - 已保存IDLastTarget。 IsOwnSerial（候選者）取 1 serial 並回傳 bool：true 為目前非零自己的 ID，否則為 false。完整給出了函數定義；目標不變。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var candidate = UO.LastTarget();
+        if (Truth(Truth(IsOwnSerial(candidate)) == true))
+        {
+            UO.Print("Own object selected");
+        }
+        else
+        {
+            UO.Print("Different object or no own object");
+        }
+
+        return null;
+    }
+
+    dynamic IsOwnSerial(dynamic candidate)
+    {
+        var current = UO.Self();
+        return Truth(current != 0) && Truth(current == candidate);
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-setarextparams"></a>
+## UO.SetARExtParams
+
+[Українська](UO-Topic-character-Part-4#uo-setarextparams) · [Русский](RU-UO-Topic-character-Part-4#uo-setarextparams) · [English](EN-UO-Topic-character-Part-4#uo-setarextparams) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setarextparams) · [Français](FR-UO-Topic-character-Part-4#uo-setarextparams) · [Italiano](IT-UO-Topic-character-Part-4#uo-setarextparams) · [Español](ES-UO-Topic-character-Part-4#uo-setarextparams) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setarextparams) · [日本語](JA-UO-Topic-character-Part-4#uo-setarextparams) · [한국어](KO-UO-Topic-character-Part-4#uo-setarextparams)
+
+<a name="uo-setarextparams-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.SetARExtParams();
+void UO.SetARExtParams(object? arg0);
+void UO.SetARExtParams(object? arg0, object? arg1);
+void UO.SetARExtParams(object? arg0, object? arg1, object? arg2);
+```
+
+指定分片清單中的伺服器和用於後續登入的字元。當腳本需要由同一帳戶的某個角色重新連結時很有用。
+
+<a name="uo-setarextparams-參數"></a>
+### 參數
+
+- `ShardName` — 登入清單中伺服器的選用顯示名稱，而非 IP 或連接埠。目前 ShardName 取空值或缺失值。邊緣周圍的空白被刪除。
+- `CharName` - 現有帳戶角色的可選名稱。若已知，空值或缺失值的名稱為 self。這是名稱，不是槽號或serial；非空名稱優先於設定檔槽。
+- `UseAtEveryConnect` - 可選標誌：預設為false/0 - 一次性選擇；true/1 或其他非零整數 - 儲存選擇以供將來在此會話中登入。
+
+<a name="uo-setarextparams-傳回值"></a>
+### 傳回值
+
+void - 沒有值。這是設定下一個輸入，而不是確認角色的連接或存在。
+
+<a name="uo-setarextparams-行為"></a>
+### 行為
+
+- 在管理器中，隨機數在失敗的網路嘗試中保存，並且僅在進入世界後才被消耗。下一次連線將返回設定檔設定。持久選擇將持續到新設定或會話擁有者結束為止；管理員設定檔不會被覆蓋。登入時的新設定適用於下次登錄，並且在目前登入完成後不會遺失。
+- 在單獨的圖形客戶端中，伺服器儲存為LastServerName，角色儲存為LastCharacterManager。成功登入後，該角色也將成為最後使用的角色：可處置並不意味著自動返回前一個角色。永久覆蓋存在於目前進程中。
+- 該命令本身不會啟用自動重新連接，也不會中斷連接。為此，分別使用 SetARStatus、Connect 和 Disconnect。名稱必須出現在伺服器清單中；比較不區分大小寫。如果在管理員中停用自動字元輸入，則仍保留手動選擇。離線時可能無法辨識名稱 self：明確指定名稱。此指令不會改變帳號、密碼、IP、連接埠和加密方式；沒有可用目前名稱的空值不會清除先前設定的選擇。
+
+<a name="uo-setarextparams-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-setarextparams-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SetARExtParams");
+UO.SetARExtParams("", "", true);
+```
+
+<a name="uo-setarextparams-1-setarextparams---1---直接脚本"></a>
+#### 1。 SetARExtParams - 1 - 直接脚本
+
+**參數與執行流程：**
+
+- 第一個範例僅適用於線上。兩個空白行採用目前名稱； true 儲存它們以供重複登錄，SetARStatus(true) 啟用自動重新連接策略。不會立即重新連線。
+
+```csharp
+if (!(Truth(UO.Connected())))
+{
+    return null;
+}
+UO.SetARExtParams("", "", true);
+UO.SetARStatus(true);
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-setarextparams-2-setarextparams--2--腳本函數"></a>
+#### 2。 SetARExtParams — 2 — 腳本函數
+
+**參數與執行流程：**
+
+- 僅當該名稱位於真實的 GetCharsListForShard 中時，第二個範例才選擇範例字元。此數組的索引為0； ToLowerInvariant 以不區分大小寫的方式比較名稱。 false表示一次輸入成功，配置後自動重連，呼叫Disconnect。將名稱替換為您的名稱。如果沒有名稱，則保留連線。自動暫停可能會延遲返回，直到連線恢復。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (!(Truth(UO.Connected())))
+    {
+        return null;
+    }
+
+    var wanted = "Example Character";
+    var names = UO.GetCharsListForShard();
+    var i = 0;
+    while (Truth(i < ArrayLength(names)))
+    {
+        if (Truth(Convert.ToString(names[i]) == Convert.ToString(wanted)))
+        {
+            UO.SetARExtParams("", names[i], false);
+            UO.SetARStatus(true);
+            UO.Disconnect();
+            return null;
+        }
+
+        i += 1;
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-setarextparams-3-setarextparams---3---場景類"></a>
+#### 3。 SetARExtParams - 3 - 場景類
+
+**參數與執行流程：**
+
+- 第三個範例是從執行的離線腳本啟動的。明確指定範例碎片和範例字元；將其替換為真實姓名。 true 保留選擇，SetARStatus 中的 false 停用自動重試，Connect 要求一個輸入。您需要儲存的帳戶詳細資料。 Connect 不會等待世界準備好；而是會等待世界準備好。自動暫停的腳本在不恢復的情況下不會到達這些行。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(UO.Connected()))
+        {
+            return null;
+        }
+
+        UO.SetARExtParams("Example Shard", "Example Character", true);
+        UO.SetARStatus(false);
+        UO.Connect();
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-setarstatus"></a>
+## UO.SetARStatus
+
+[Українська](UO-Topic-character-Part-4#uo-setarstatus) · [Русский](RU-UO-Topic-character-Part-4#uo-setarstatus) · [English](EN-UO-Topic-character-Part-4#uo-setarstatus) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setarstatus) · [Français](FR-UO-Topic-character-Part-4#uo-setarstatus) · [Italiano](IT-UO-Topic-character-Part-4#uo-setarstatus) · [Español](ES-UO-Topic-character-Part-4#uo-setarstatus) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setarstatus) · [日本語](JA-UO-Topic-character-Part-4#uo-setarstatus) · [한국어](KO-UO-Topic-character-Part-4#uo-setarstatus)
+
+<a name="uo-setarstatus-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.SetARStatus(object? arg0);
+```
+
+啟用或停用自動重新連線。
+
+<a name="uo-setarstatus-參數"></a>
+### 參數
+
+- `Value` - 0 關閉；任何非零整數包括。
+
+<a name="uo-setarstatus-傳回值"></a>
+### 傳回值
+
+void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服器的操作。
+
+<a name="uo-setarstatus-行為"></a>
+### 行為
+
+- Bridge.SetAutoReconnect 更改自動重連設定。該值被解釋為啟用！ = 0；沒有立即登入/登出伺服器。
+- 更改客戶端設定。該值不是連接測試的結果，並且不確認伺服器的處理。
+
+<a name="uo-setarstatus-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-setarstatus-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SetARStatus");
+UO.SetARStatus(1);
+```
+
+<a name="uo-setarstatus-1直接呼叫-直接腳本"></a>
+#### 1。直接呼叫-直接腳本
+
+**參數與執行流程：**
+
+- 啟用或停用自動重新連線。
+
+```csharp
+UO.SetARStatus(1);
+```
+
+<a name="uo-setarstatus-2明確選項---腳本函數"></a>
+#### 2。明確選項 - 腳本函數
+
+**參數與執行流程：**
+
+- Bridge.SetAutoReconnect 更改自動重連設定。該值被解釋為啟用！ = 0；沒有立即登入/登出伺服器。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetARStatus(0);
+    return null;
+}
+```
+
+<a name="uo-setarstatus-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- 更改客戶端設定。該值不是連接測試的結果，並且不確認伺服器的處理。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyMode(1);
+        return null;
+    }
+
+    void ApplyMode(dynamic mode)
+    {
+        UO.SetARStatus(mode);
+    }
+}
+```
+
+---
+
+<a name="uo-setarm"></a>
+## UO.SetArm
+
+[Українська](UO-Topic-character-Part-4#uo-setarm) · [Русский](RU-UO-Topic-character-Part-4#uo-setarm) · [English](EN-UO-Topic-character-Part-4#uo-setarm) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setarm) · [Français](FR-UO-Topic-character-Part-4#uo-setarm) · [Italiano](IT-UO-Topic-character-Part-4#uo-setarm) · [Español](ES-UO-Topic-character-Part-4#uo-setarm) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [日本語](JA-UO-Topic-character-Part-4#uo-setarm) · [한국어](KO-UO-Topic-character-Part-4#uo-setarm)
+
+<a name="uo-setarm-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.SetArm(object? arg0);
+```
+
+記得命名集中當前的武器和盾牌。
+
+<a name="uo-setarm-參數"></a>
+### 參數
+
+- `name` — 集合的字串名稱，例如「旅行」或「戰鬥」。名稱不區分大小寫。服裝和武器套裝分開存放：兩者允許使用相同的名稱。這不是 ID 的東西或檔名。只有SetDress允許沒有名稱：然後為DressSavedSet/EquipDressSet記錄一個單獨的集合。
+
+<a name="uo-setarm-傳回值"></a>
+### 傳回值
+
+void - 无值。使用單獨的線路撥打電話；不要分配結果或將其與true進行比較。儲存和刪除會更改條目，而不是設備。
+
+<a name="uo-setarm-行為"></a>
+### 行為
+
+- 服裝：層數3,4,5,6,7,8,10,12,13,14,17,18,19,20,22,23,24。武器：僅限1和2。頭髮、鬍鬚、背包、動物和銀行不包含在這些套裝中。
+- 具體的serial已經加載的東西都記錄在自己的層中。再次儲存相同的名稱會取代該條目。空層也有意義：當恢復時，相應的佔用層將被釋放到自己的背包中。因此，已儲存的完全空集會從其圖層中刪除內容。
+- 此集合儲存在運行時狀態中。呼叫本身不會建立文件，也不保證該集將被傳輸到另一個設定檔或新的運行時。首先，將所需的集合儲存為其使用狀態。載入/保存客戶端的一般狀態是一個單獨的機制。
+- [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](ZH-TW-UO-Topic-character#uo-arm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed)
+- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+
+<a name="uo-setarm-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-setarm-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SetArm");
+UO.SetArm("battle");
+```
+
+<a name="uo-setarm-1直接使用-直接腳本"></a>
+#### 1。直接使用-直接腳本
+
+**參數與執行流程：**
+
+- 照片是現在拍攝的，當時必要的東西已經穿上了。挑戰不裝備背包中的物品。
+
+```csharp
+UO.SetArm("battle");
+```
+
+<a name="uo-setarm-2名稱和查詢模式---腳本功能"></a>
+#### 2。名稱和查詢模式 - 腳本功能
+
+**參數與執行流程：**
+
+- 不同的儲存庫中使用相同的名稱。 SetDress()也单独存储未命名集合；它不是对以前记录的名称的选择。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetArm("battle");
+    UO.SetDress("battle");
+    return null;
+}
+```
+
+<a name="uo-setarm-3完整的幫助程序腳本---腳本類"></a>
+#### 3。完整的幫助程序腳本 - 腳本類
+
+**參數與執行流程：**
+
+- SaveIfReady 檢查控制層：3 - 鞋子用於衣服，1 - 右手用於武器。如果為空，則不會覆蓋快照。回傳的1/0屬於助手，而非SetDress/SetArm。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        return SaveIfReady("battle");
+        return null;
+    }
+
+    dynamic SaveIfReady(dynamic name)
+    {
+        if (Truth(UO.ObjAtLayerEx(1, UO.Self()) == 0))
+        {
+            return 0;
+        }
+
+        UO.SetArm(name);
+        return 1;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-setdress"></a>
+## UO.SetDress
+
+[Українська](UO-Topic-character-Part-4#uo-setdress) · [Русский](RU-UO-Topic-character-Part-4#uo-setdress) · [English](EN-UO-Topic-character-Part-4#uo-setdress) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setdress) · [Français](FR-UO-Topic-character-Part-4#uo-setdress) · [Italiano](IT-UO-Topic-character-Part-4#uo-setdress) · [Español](ES-UO-Topic-character-Part-4#uo-setdress) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [日本語](JA-UO-Topic-character-Part-4#uo-setdress) · [한국어](KO-UO-Topic-character-Part-4#uo-setdress)
+
+<a name="uo-setdress-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.SetDress();
+void UO.SetDress(object? arg0);
+```
+
+記住目前穿著的衣服和盔甲以供後續修復。
+
+<a name="uo-setdress-參數"></a>
+### 參數
+
+- `name` — 集合的字串名稱，例如「旅行」或「戰鬥」。名稱不區分大小寫。服裝和武器套裝分開存放：兩者允許使用相同的名稱。這不是 ID 的東西或檔名。只有SetDress允許沒有名稱：然後為DressSavedSet/EquipDressSet記錄一個單獨的集合。
+
+<a name="uo-setdress-傳回值"></a>
+### 傳回值
+
+void - 无值。使用單獨的線路撥打電話；不要分配結果或將其與true進行比較。儲存和刪除會更改條目，而不是設備。
+
+<a name="uo-setdress-行為"></a>
+### 行為
+
+- 服裝：層數3,4,5,6,7,8,10,12,13,14,17,18,19,20,22,23,24。武器：僅限1和2。頭髮、鬍鬚、背包、動物和銀行不包含在這些套裝中。
+- 具體的serial已經加載的東西都記錄在自己的層中。再次儲存相同的名稱會取代該條目。空層也有意義：當恢復時，相應的佔用層將被釋放到自己的背包中。因此，已儲存的完全空集會從其圖層中刪除內容。
+- 此集合儲存在運行時狀態中。呼叫本身不會建立文件，也不保證該集將被傳輸到另一個設定檔或新的運行時。首先，將所需的集合儲存為其使用狀態。載入/保存客戶端的一般狀態是一個單獨的機制。
+- [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](ZH-TW-UO-Topic-character#uo-arm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed)
+- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+
+<a name="uo-setdress-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-setdress-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SetDress");
+UO.SetDress();
+```
+
+<a name="uo-setdress-1直接使用-直接腳本"></a>
+#### 1。直接使用-直接腳本
+
+**參數與執行流程：**
+
+- 照片是現在拍攝的，當時必要的東西已經穿上了。挑戰不裝備背包中的物品。
+
+```csharp
+UO.SetDress("travel");
+```
+
+<a name="uo-setdress-2名稱和查詢模式---腳本功能"></a>
+#### 2。名稱和查詢模式 - 腳本功能
+
+**參數與執行流程：**
+
+- 不同的儲存庫中使用相同的名稱。 SetDress()也单独存储未命名集合；它不是对以前记录的名称的选择。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetArm("battle");
+    UO.SetDress("battle");
+    UO.SetDress();
+    return null;
+}
+```
+
+<a name="uo-setdress-3完整的幫助程序腳本---腳本類"></a>
+#### 3。完整的幫助程序腳本 - 腳本類
+
+**參數與執行流程：**
+
+- SaveIfReady 檢查控制層：3 - 鞋子用於衣服，1 - 右手用於武器。如果為空，則不會覆蓋快照。回傳的1/0屬於助手，而非SetDress/SetArm。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        return SaveIfReady("travel");
+        return null;
+    }
+
+    dynamic SaveIfReady(dynamic name)
+    {
+        if (Truth(UO.ObjAtLayerEx(3, UO.Self()) == 0))
+        {
+            return 0;
+        }
+
+        UO.SetDress(name);
+        return 1;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-setdressspeed"></a>
+## UO.SetDressSpeed
+
+[Українська](UO-Topic-character-Part-4#uo-setdressspeed) · [Русский](RU-UO-Topic-character-Part-4#uo-setdressspeed) · [English](EN-UO-Topic-character-Part-4#uo-setdressspeed) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setdressspeed) · [Français](FR-UO-Topic-character-Part-4#uo-setdressspeed) · [Italiano](IT-UO-Topic-character-Part-4#uo-setdressspeed) · [Español](ES-UO-Topic-character-Part-4#uo-setdressspeed) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setdressspeed) · [日本語](JA-UO-Topic-character-Part-4#uo-setdressspeed) · [한국어](KO-UO-Topic-character-Part-4#uo-setdressspeed)
+
+<a name="uo-setdressspeed-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.SetDressSpeed(object? arg0);
+```
+
+在換衣服請求之間設定暫停。
+
+<a name="uo-setdressspeed-參數"></a>
+### 參數
+
+- `delayms` - int，毫秒。該值僅限於10..10000（含）。
+
+<a name="uo-setdressspeed-傳回值"></a>
+### 傳回值
+
+void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服器的操作。
+
+<a name="uo-setdressspeed-行為"></a>
+### 行為
+
+- SetDressSpeed 保存狀態。 DressSpeed = max(10, min(10000, 延遲))。保存集的操作利用了這一點；伺服器允許的操作速度不會改變。
+- 小於10的值變為10，大於10000的值變為10000。團隊不穿脫物品。
+- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+
+<a name="uo-setdressspeed-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-setdressspeed-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SetDressSpeed");
+UO.SetDressSpeed(250);
+```
+
+<a name="uo-setdressspeed-1直接呼叫-直接腳本"></a>
+#### 1。直接呼叫-直接腳本
+
+**參數與執行流程：**
+
+- 在換衣服請求之間設定暫停。
+
+```csharp
+UO.SetDressSpeed(250);
+```
+
+<a name="uo-setdressspeed-2明確選項---腳本函數"></a>
+#### 2。明確選項 - 腳本函數
+
+**參數與執行流程：**
+
+- SetDressSpeed 保存狀態。 DressSpeed = max(10, min(10000, 延遲))。保存集的操作利用了這一點；伺服器允許的操作速度不會改變。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetDressSpeed(0);
+    UO.Print(UO.DressSpeed());
+    return null;
+}
+```
+
+<a name="uo-setdressspeed-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- 小於10的值變為10，大於10000的值變為10000。團隊不穿脫物品。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.SetDressSpeed(20000);
+        UO.Print(UO.DressSpeed());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-setstatlockstate"></a>
+## UO.SetStatLockState
+
+[Українська](UO-Topic-character-Part-4#uo-setstatlockstate) · [Русский](RU-UO-Topic-character-Part-4#uo-setstatlockstate) · [English](EN-UO-Topic-character-Part-4#uo-setstatlockstate) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setstatlockstate) · [Français](FR-UO-Topic-character-Part-4#uo-setstatlockstate) · [Italiano](IT-UO-Topic-character-Part-4#uo-setstatlockstate) · [Español](ES-UO-Topic-character-Part-4#uo-setstatlockstate) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setstatlockstate) · [日本語](JA-UO-Topic-character-Part-4#uo-setstatlockstate) · [한국어](KO-UO-Topic-character-Part-4#uo-setstatlockstate)
+
+<a name="uo-setstatlockstate-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.SetStatLockState(object? arg0, object? arg1);
+```
+
+請求更改特徵模式。
+
+<a name="uo-setstatlockstate-參數"></a>
+### 參數
+
+- `statNum` - 強制特徵編號：0 - 轉換ToString、1 - DEX、2 - INT。這不是它的目前值，也不是字串的名稱。
+- `statState` — 強制模式：0 — 增加，1 — 減少，2 — 阻止。這是三個程式碼，不是 bool； true/false 不會取代所有模式的名稱。
+
+<a name="uo-setstatlockstate-傳回值"></a>
+### 傳回值
+
+void - 無回傳值。結果不能用作成功/錯誤或與 true 進行比較。隨後的讀取顯示的是本機模型，而不是伺服器的確認。
+
+<a name="uo-setstatlockstate-行為"></a>
+### 行為
+
+- 有效請求透過GameActions發送一個資料包並立即更改本地模式。伺服器可以應用自己的限制；不能保證技能或統計資料的提高。如果沒有包，未知的技能、無效的索引/模式和遺失的字元將被忽略。
+- 強制特徵編號：0 - 轉換.ToString、1 - DEX、2 - INT。這不是它的目前值，也不是字串的名稱。
+- ExecuteClientApiCompatibility 選擇指令分支。 Text 讀取技能選擇器，Arg 讀取數字和模式。不可轉換的參數可能會使呼叫失敗並出現轉換錯誤。
+
+<a name="uo-setstatlockstate-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-setstatlockstate-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SetStatLockState");
+UO.SetStatLockState(0, 2);
+```
+
+<a name="uo-setstatlockstate-1讀取並輸出-直接腳本"></a>
+#### 1。讀取並輸出-直接腳本
+
+**參數與執行流程：**
+
+- 在範例中，選擇器和錄製時的模式均已明確指定。第一行按名稱選擇技能或按數字選擇特徵。 Print 僅顯示結果。
+
+```csharp
+var selector = 0;
+var mode = 2;
+UO.SetStatLockState(selector, mode);
+UO.Print(Convert.ToString(UO.GetStatLockState(selector)));
+```
+
+<a name="uo-setstatlockstate-2應用條件或比較---腳本函數"></a>
+#### 2。應用條件或比較 - 腳本函數
+
+**參數與執行流程：**
+
+- 以閾值95.1和模式0/1/2為例。 −1 在改變模式之前被檢查。寫入後，只讀取本機副本；它不等待伺服器回應。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var selector = 0;
+    var before = UO.GetStatLockState(selector);
+    if (Truth(before >= 0) && Truth(before <= 2))
+    {
+        UO.SetStatLockState(selector, 0);
+        UO.Print(Convert.ToString(UO.GetStatLockState(selector)));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-setstatlockstate-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- 所有幫助程序代碼都在 Main 下面給出。選擇器選擇技能/特性，模式設定錄製模式。 ReadValue/ReadMode 傳回原數； ApplyMode 檢查參數，執行操作，且不傳回值。閱讀範例中的UO.Wait(1000)將兩張圖片分開。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyMode(0, 2);
+        return null;
+    }
+
+    void ApplyMode(dynamic selector, dynamic mode)
+    {
+        if (Truth(mode < 0) || Truth(mode > 2))
+        {
+            return;
+        }
+
+        if (Truth(UO.GetStatLockState(selector) < 0))
+        {
+            return;
+        }
+
+        UO.SetStatLockState(selector, mode);
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-setstatstate"></a>
+## UO.SetStatState
+
+[Українська](UO-Topic-character-Part-4#uo-setstatstate) · [Русский](RU-UO-Topic-character-Part-4#uo-setstatstate) · [English](EN-UO-Topic-character-Part-4#uo-setstatstate) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setstatstate) · [Français](FR-UO-Topic-character-Part-4#uo-setstatstate) · [Italiano](IT-UO-Topic-character-Part-4#uo-setstatstate) · [Español](ES-UO-Topic-character-Part-4#uo-setstatstate) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setstatstate) · [日本語](JA-UO-Topic-character-Part-4#uo-setstatstate) · [한국어](KO-UO-Topic-character-Part-4#uo-setstatstate)
+
+<a name="uo-setstatstate-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.SetStatState(object? arg0, object? arg1);
+```
+
+請求更改特徵模式。
+
+<a name="uo-setstatstate-參數"></a>
+### 參數
+
+- `statNum` - 強制特徵編號：0 - 轉換ToString、1 - DEX、2 - INT。這不是它的目前值，也不是字串的名稱。
+- `statState` — 強制模式：0 — 增加，1 — 減少，2 — 阻止。這是三個程式碼，不是 bool； true/false 不會取代所有模式的名稱。
+
+<a name="uo-setstatstate-傳回值"></a>
+### 傳回值
+
+void - 無回傳值。結果不能用作成功/錯誤或與 true 進行比較。隨後的讀取顯示的是本機模型，而不是伺服器的確認。
+
+<a name="uo-setstatstate-行為"></a>
+### 行為
+
+- 有效請求透過GameActions發送一個資料包並立即更改本地模式。伺服器可以應用自己的限制；不能保證技能或統計資料的提高。如果沒有包，未知的技能、無效的索引/模式和遺失的字元將被忽略。
+- 強制特徵編號：0 - 轉換.ToString、1 - DEX、2 - INT。這不是它的目前值，也不是字串的名稱。
+- ExecuteClientApiCompatibility 選擇指令分支。 Text 讀取技能選擇器，Arg 讀取數字和模式。不可轉換的參數可能會使呼叫失敗並出現轉換錯誤。
+
+<a name="uo-setstatstate-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-setstatstate-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SetStatState");
+UO.SetStatState(0, 2);
+```
+
+<a name="uo-setstatstate-1讀取並輸出-直接腳本"></a>
+#### 1。讀取並輸出-直接腳本
+
+**參數與執行流程：**
+
+- 在範例中，選擇器和錄製時的模式均已明確指定。第一行按名稱選擇技能或按數字選擇特徵。 Print 僅顯示結果。
+
+```csharp
+var selector = 0;
+var mode = 2;
+UO.SetStatState(selector, mode);
+UO.Print(Convert.ToString(UO.GetStatLockState(selector)));
+```
+
+<a name="uo-setstatstate-2應用條件或比較---腳本函數"></a>
+#### 2。應用條件或比較 - 腳本函數
+
+**參數與執行流程：**
+
+- 以閾值95.1和模式0/1/2為例。 −1 在改變模式之前被檢查。寫入後，只讀取本機副本；它不等待伺服器回應。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var selector = 0;
+    var before = UO.GetStatLockState(selector);
+    if (Truth(before >= 0) && Truth(before <= 2))
+    {
+        UO.SetStatState(selector, 0);
+        UO.Print(Convert.ToString(UO.GetStatLockState(selector)));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-setstatstate-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- 所有幫助程序代碼都在 Main 下面給出。選擇器選擇技能/特性，模式設定錄製模式。 ReadValue/ReadMode 傳回原數； ApplyMode 檢查參數，執行操作，且不傳回值。閱讀範例中的UO.Wait(1000)將兩張圖片分開。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyMode(0, 2);
+        return null;
+    }
+
+    void ApplyMode(dynamic selector, dynamic mode)
+    {
+        if (Truth(mode < 0) || Truth(mode > 2))
+        {
+            return;
+        }
+
+        if (Truth(UO.GetStatLockState(selector) < 0))
+        {
+            return;
+        }
+
+        UO.SetStatState(selector, mode);
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
 <a name="uo-sex"></a>
 ## UO.Sex
 
@@ -46,6 +1242,18 @@ int - 相容代碼：0=人類男性，1=人類女性，2=精靈男性，3=精靈
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-sex-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.Sex();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-sex-1顯示你的角色的目前值---直接腳本"></a>
 #### 1。顯示你的角色的目前值 - 直接腳本
@@ -167,6 +1375,18 @@ int 是Stamina 欄位的值，而不是百分比或bool。 0 可以是實值或�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-stam-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.Stam();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-stam-1列印你的角色的值---直接腳本"></a>
 #### 1。列印你的角色的值 - 直接腳本
 
@@ -283,6 +1503,18 @@ int 是Stamina 欄位的值，而不是百分比或bool。 0 可以是實值或�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-stamina-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Stamina();
+UO.Print("Stamina: " + Convert.ToString(result));
+```
 
 <a name="uo-stamina-1列印你的角色的值---直接腳本"></a>
 #### 1。列印你的角色的值 - 直接腳本
@@ -402,6 +1634,18 @@ int — 當前統計點，客戶端模型中的0..65535；不是百分比、ID�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-str-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Str();
+UO.Print("Str: " + Convert.ToString(result));
+```
 
 <a name="uo-str-1讀取並顯示點---直接腳本"></a>
 #### 1。讀取並顯示點 - 直接腳本
@@ -532,6 +1776,18 @@ int — 當前統計點，客戶端模型中的0..65535；不是百分比、ID�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-strength-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Strength();
+UO.Print("Strength: " + Convert.ToString(result));
+```
+
 <a name="uo-strength-1讀取並顯示點---直接腳本"></a>
 #### 1。讀取並顯示點 - 直接腳本
 
@@ -657,6 +1913,18 @@ int — UO.Timer 從運行時開始算起的十分之一秒，最初為 0。不�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-ticksdead-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.TicksDead();
+UO.Print("TicksDead: " + Convert.ToString(result));
+```
+
 <a name="uo-ticksdead-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -764,6 +2032,18 @@ void - 沒有價值。這不是true/false或伺服器確認。處理完伺服器
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-togglefly-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.ToggleFly");
+UO.ToggleFly();
+```
 
 <a name="uo-togglefly-1如有必要啟用飛行並檢查結果---直接腳本"></a>
 #### 1。如有必要，啟用飛行並檢查結果 - 直接腳本
@@ -933,6 +2213,18 @@ int UO.Undress();
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-undress-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Undress();
+UO.Print("Undress: " + Convert.ToString(result));
+```
+
 <a name="uo-undress-1-undress---一個選定的項目或圖層---直接腳本"></a>
 #### 1。 Undress - 一個選定的項目或圖層 - 直接腳本
 
@@ -1096,6 +2388,18 @@ int UO.Unequip(object? arg0);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-unequip-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Unequip(1);
+UO.Print("Unequip: " + Convert.ToString(result));
+```
+
 <a name="uo-unequip-1-unequip---一個選定的項目或圖層---直接腳本"></a>
 #### 1。 Unequip - 一個選定的項目或圖層 - 直接腳本
 
@@ -1243,6 +2547,18 @@ dynamic UO.UnequipItems(object? arg0);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-unequipitems-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.UnequipItems(UO.ObjAtLayerEx(1, "self"));
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-unequipitems-1-unequipitems---一個選定的項目或圖層---直接腳本"></a>
 #### 1。 UnequipItems - 一個選定的項目或圖層 - 直接腳本
@@ -1405,13 +2721,25 @@ void - 无值。使用單獨的線路撥打電話；不要分配結果或將其�
 - 具體的serial已經加載的東西都記錄在自己的層中。再次儲存相同的名稱會取代該條目。空層也有意義：當恢復時，相應的佔用層將被釋放到自己的背包中。因此，已儲存的完全空集會從其圖層中刪除內容。
 - 此集合儲存在運行時狀態中。呼叫本身不會建立文件，也不保證該集將被傳輸到另一個設定檔或新的運行時。首先，將所需的集合儲存為其使用狀態。載入/保存客戶端的一般狀態是一個單獨的機制。
 - 刪除僅影響所選名稱的條目。物品保留在角色上，其他名稱和其他類型的套裝不受影響。重新刪除遺失的條目是可以接受的。 UnsetDress 和 UnsetArm 需要一個名稱。
-- [UO.SetDress](ZH-TW-UO-Topic-character-Part-3#uo-setdress) · [UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-3#uo-setarm) · [UO.Arm](ZH-TW-UO-Topic-character#uo-arm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](ZH-TW-UO-Topic-character#uo-arm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed)
 - 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
 
 <a name="uo-unsetarm-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-unsetarm-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.UnsetArm");
+UO.UnsetArm("battle");
+```
 
 <a name="uo-unsetarm-1直接使用-直接腳本"></a>
 #### 1。直接使用-直接腳本
@@ -1513,13 +2841,25 @@ void - 无值。使用單獨的線路撥打電話；不要分配結果或將其�
 - 具體的serial已經加載的東西都記錄在自己的層中。再次儲存相同的名稱會取代該條目。空層也有意義：當恢復時，相應的佔用層將被釋放到自己的背包中。因此，已儲存的完全空集會從其圖層中刪除內容。
 - 此集合儲存在運行時狀態中。呼叫本身不會建立文件，也不保證該集將被傳輸到另一個設定檔或新的運行時。首先，將所需的集合儲存為其使用狀態。載入/保存客戶端的一般狀態是一個單獨的機制。
 - 刪除僅影響所選名稱的條目。物品保留在角色上，其他名稱和其他類型的套裝不受影響。重新刪除遺失的條目是可以接受的。 UnsetDress 和 UnsetArm 需要一個名稱。
-- [UO.SetDress](ZH-TW-UO-Topic-character-Part-3#uo-setdress) · [UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-3#uo-setarm) · [UO.Arm](ZH-TW-UO-Topic-character#uo-arm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](ZH-TW-UO-Topic-character#uo-arm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed)
 - 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
 
 <a name="uo-unsetdress-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-unsetdress-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.UnsetDress");
+UO.UnsetDress("travel");
+```
 
 <a name="uo-unsetdress-1直接使用-直接腳本"></a>
 #### 1。直接使用-直接腳本
@@ -1626,6 +2966,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-useotherpaperdollscroll-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.UseOtherPaperdollScroll");
+UO.UseOtherPaperdollScroll(UO.GetSerial("lasttarget"));
+```
 
 <a name="uo-useotherpaperdollscroll-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
@@ -1747,6 +3099,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-useselfpaperdollscroll-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.UseSelfPaperdollScroll");
+UO.UseSelfPaperdollScroll();
+```
+
 <a name="uo-useselfpaperdollscroll-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -1858,6 +3222,17 @@ dynamic UO.WearItem(object? arg0, object? arg1);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-wearitem-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+```csharp
+int item = UO.LastTarget();
+if (item != 0)
+    UO.Print("Accepted flag: " + Convert.ToString(UO.WearItem(1, item)));
+```
 
 <a name="uo-wearitem-1-wearitem---一個選定的項目或圖層---直接腳本"></a>
 #### 1。 WearItem - 一個選定的項目或圖層 - 直接腳本
@@ -2029,6 +3404,18 @@ int — 當前石頭重量，0..65535 在客戶端模型中。 0 可以是真實
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-weight-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Weight();
+UO.Print("Weight: " + Convert.ToString(result));
+```
 
 <a name="uo-weight-1顯示已儲存的計數器---直接腳本"></a>
 #### 1。顯示已儲存的計數器 - 直接腳本

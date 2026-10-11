@@ -6,6 +6,34 @@
 
 avviso disabilita/ripristina modifica gli avvisi selezionati. checksum specifica il checksum per le informazioni di debug dell'origine generata.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#pragma warning disable CS0168
+int unused;
+#pragma warning restore CS0168
+System.Console.WriteLine("Ready");
+```
+
+Risultato:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

@@ -6,6 +6,33 @@
 
 Modifica il numero di riga e il nome del file nella diagnostica o nasconde la sezione dal debugger. Non modifica le azioni eseguite.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#line 100 "Original.cs"
+System.Console.WriteLine("Mapped");
+#line default
+```
+
+Risultato:
+
+```text
+Mapped
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

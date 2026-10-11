@@ -6,6 +6,30 @@
 
 Шаблон одночасно перевіряє значення та може витягувати дані. Доступні шаблони констант, типів, властивостей, позицій, відносин, списків та логічні комбінації `and`, `or`, `not`. `_` позначає відкинуте значення.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = 15;
+System.Console.WriteLine(value is > 10 and < 20);
+```
+
+Результат:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 object value = "backpack";
 if (value is string { Length: > 0 } name)
@@ -26,3 +50,4 @@ UO.Print(shape);
 ```
 
 Офіційна документація: [Зіставлення зі зразком — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/patterns).
+

@@ -6,6 +6,32 @@
 
 Maneja bits de números enteros. >> para firmado, el valor almacena el signo; >>> realiza un desplazamiento con relleno de ceros sin signo.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int flags = 1 | 2;
+System.Console.WriteLine(flags & 2);
+```
+
+Resultado:
+
+```text
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

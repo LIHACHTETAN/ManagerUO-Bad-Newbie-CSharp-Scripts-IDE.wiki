@@ -123,6 +123,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-canchangename-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.CanChangeName("self");
+UO.Print("CanChangeName: " + Convert.ToString(result));
+```
+
 <a name="uo-canchangename-1-comprueba-tu-propio-estado---guión-directo"></a>
 #### 1. Comprueba tu propio estado - guión directo
 
@@ -272,6 +284,18 @@ int - espacios de control de mascotas ocupados, 0...255 en el modelo del cliente
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-followers-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Followers();
+UO.Print("Followers: " + Convert.ToString(result));
+```
 
 <a name="uo-followers-1-calcule-los-espacios-disponibles-antes-de-salir-guión-directo"></a>
 #### 1. Calcule los espacios disponibles antes de salir: guión directo
@@ -434,6 +458,18 @@ int - espacios máximos de control de mascotas, 0...255 en el modelo cliente. 0 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-followersmax-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.FollowersMax();
+UO.Print("FollowersMax: " + Convert.ToString(result));
+```
+
 <a name="uo-followersmax-1-calcule-los-espacios-disponibles-antes-de-salir-guión-directo"></a>
 #### 1. Calcule los espacios disponibles antes de salir: guión directo
 
@@ -594,6 +630,18 @@ int - espacios de control de mascotas ocupados, 0...255 en el modelo del cliente
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getfollowers-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetFollowers();
+UO.Print("GetFollowers: " + Convert.ToString(result));
+```
 
 <a name="uo-getfollowers-1-calcule-los-espacios-disponibles-antes-de-salir-guión-directo"></a>
 #### 1. Calcule los espacios disponibles antes de salir: guión directo
@@ -756,6 +804,18 @@ int - espacios máximos de control de mascotas, 0...255 en el modelo cliente. 0 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getfollowersmax-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetFollowersMax();
+UO.Print("GetFollowersMax: " + Convert.ToString(result));
+```
+
 <a name="uo-getfollowersmax-1-calcule-los-espacios-disponibles-antes-de-salir-guión-directo"></a>
 #### 1. Calcule los espacios disponibles antes de salir: guión directo
 
@@ -912,6 +972,18 @@ Matriz de campos 9: [0] int serial, [1] string nombre, [2] int X, [3] int Y, [4]
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getmobile-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetMobile("self");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getmobile-1-lee-el-nombre-y-la-salud-de-tu-personaje---guión-directo"></a>
 #### 1. Lee el nombre y la salud de tu personaje - guión directo
 
@@ -1049,6 +1121,18 @@ Matriz<int> - serial móviles. Una matriz vacía significa que no hay coincidenc
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getmobiles-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetMobiles(5, 2, -1, 8, true, false, true, true);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getmobiles-1-seleccione-el-aliado-más-cercano-y-habilite-el-seguimiento-secuencia-de-comandos-directa"></a>
 #### 1. Seleccione el aliado más cercano y habilite el seguimiento: secuencia de comandos directa
@@ -1199,6 +1283,18 @@ int — 0=desconocido, 1=inocente, 2=aliado, 3=gris, 4=criminal, 5=enemigo, 6=as
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getnotoriety-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetNotoriety();
+UO.Print("GetNotoriety: " + Convert.ToString(result));
+```
+
 <a name="uo-getnotoriety-1-muestra-el-valor-actual-de-tu-personaje---script-directo"></a>
 #### 1. Muestra el valor actual de tu personaje - script directo
 
@@ -1324,6 +1420,18 @@ int - espacios de control de mascotas ocupados, 0...255 en el modelo del cliente
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getpetscurrent-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetPetsCurrent();
+UO.Print("GetPetsCurrent: " + Convert.ToString(result));
+```
 
 <a name="uo-getpetscurrent-1-calcule-los-espacios-disponibles-antes-de-salir-guión-directo"></a>
 #### 1. Calcule los espacios disponibles antes de salir: guión directo
@@ -1486,6 +1594,18 @@ int - espacios máximos de control de mascotas, 0...255 en el modelo cliente. 0 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getpetsmax-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetPetsMax();
+UO.Print("GetPetsMax: " + Convert.ToString(result));
+```
+
 <a name="uo-getpetsmax-1-calcule-los-espacios-disponibles-antes-de-salir-guión-directo"></a>
 #### 1. Calcule los espacios disponibles antes de salir: guión directo
 
@@ -1646,6 +1766,18 @@ En C# los caracteres del nombre distinguen entre mayúsculas y minúsculas: UO.I
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-isnpc-explicit-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.IsNPC(UO.Self());
+UO.Print("IsNPC: " + Convert.ToString(result));
+```
+
 <a name="uo-isnpc-explicit-1-comprueba-serial-de-tu-propio-personaje---guión-directo"></a>
 #### 1. Comprueba serial de tu propio personaje - guión directo
 
@@ -1752,6 +1884,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-isnpc-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.IsNpc();
+UO.Print("IsNpc: " + Convert.ToString(result));
+```
 
 <a name="uo-isnpc-1-pon-a-prueba-tu-propio-personaje---guión-directo"></a>
 #### 1. Pon a prueba tu propio personaje - guión directo
@@ -1861,6 +2005,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-mobilecanberenamed-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.MobileCanBeRenamed("self");
+UO.Print("MobileCanBeRenamed: " + Convert.ToString(result));
+```
 
 <a name="uo-mobilecanberenamed-1-comprueba-tu-propio-estado---guión-directo"></a>
 #### 1. Comprueba tu propio estado - guión directo
@@ -2005,6 +2161,18 @@ int — 0=desconocido, 1=inocente, 2=aliado, 3=gris, 4=criminal, 5=enemigo, 6=as
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-notoriety-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Notoriety();
+UO.Print("Notoriety: " + Convert.ToString(result));
+```
+
 <a name="uo-notoriety-1-muestra-el-valor-actual-de-tu-personaje---script-directo"></a>
 #### 1. Muestra el valor actual de tu personaje - script directo
 
@@ -2129,6 +2297,18 @@ int - espacios de control de mascotas ocupados, 0...255 en el modelo del cliente
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-petscurrent-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.PetsCurrent();
+UO.Print("PetsCurrent: " + Convert.ToString(result));
+```
 
 <a name="uo-petscurrent-1-calcule-los-espacios-disponibles-antes-de-salir-guión-directo"></a>
 #### 1. Calcule los espacios disponibles antes de salir: guión directo
@@ -2291,6 +2471,18 @@ int - espacios máximos de control de mascotas, 0...255 en el modelo cliente. 0 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-petsmax-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.PetsMax();
+UO.Print("PetsMax: " + Convert.ToString(result));
+```
+
 <a name="uo-petsmax-1-calcule-los-espacios-disponibles-antes-de-salir-guión-directo"></a>
 #### 1. Calcule los espacios disponibles antes de salir: guión directo
 
@@ -2448,6 +2640,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-rename-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.Rename");
+UO.Rename(UO.GetSerial("lasttarget"), "Companion");
+```
+
 <a name="uo-rename-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -2571,6 +2775,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-renamemobile-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.RenameMobile");
+UO.RenameMobile(UO.GetSerial("lasttarget"), "Companion");
+```
 
 <a name="uo-renamemobile-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo

@@ -6,6 +6,33 @@
 
 ?? selecciona un valor de repuesto solo en null; ??= lo escribe solo si la parte izquierda sigue siendo null.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = null;
+name ??= "Player";
+System.Console.WriteLine(name);
+```
+
+Resultado:
+
+```text
+Player
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

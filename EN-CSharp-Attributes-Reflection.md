@@ -4,7 +4,33 @@
 
 [Manual C#](EN-CSharp-Language-Manual) · [Examples UO](EN-Runtime-API-Alphabetical-Index)
 
-The attribute stores ad metadata; it does not necessarily perform the action itself. Reflection reads information about types and members at runtime. `nameof` returns the name of the element, `typeof` returns the object `Type`. `dynamic` defers binding operation until run.
+Attributes attach metadata to declarations; they do not necessarily execute an action themselves. Reflection inspects types and members at runtime. `nameof` produces a symbol name, `typeof` returns a Type object, and `dynamic` defers binding until runtime.
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Type type = typeof(string);
+System.Console.WriteLine(type.Name);
+System.Console.WriteLine(type.IsValueType);
+```
+
+Result:
+
+```text
+String
+False
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ```csharp
 sealed class Example
@@ -26,3 +52,4 @@ UO.Print($"{value.Name}: {value.Amount}");
 Reflection and dynamic do not provide access to game data that the client did not receive. When calling an unknown member via dynamic, an error occurs at runtime; regular typed code often detects it before execution.
 
 Official documentation: [Attributes, reflection and dynamic - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/).
+

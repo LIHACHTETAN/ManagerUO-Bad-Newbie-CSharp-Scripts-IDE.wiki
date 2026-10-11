@@ -12,6 +12,266 @@
 
 ---
 
+<a name="uo-useitemonmobile"></a>
+## UO.UseItemOnMobile
+
+[Українська](UO-Topic-items-Part-2#uo-useitemonmobile) · [Русский](RU-UO-Topic-items-Part-2#uo-useitemonmobile) · [English](EN-UO-Topic-items-Part-2#uo-useitemonmobile) · [Deutsch](DE-UO-Topic-items-Part-2#uo-useitemonmobile) · [Français](FR-UO-Topic-items-Part-2#uo-useitemonmobile) · [Italiano](IT-UO-Topic-items-Part-2#uo-useitemonmobile) · [Español](ES-UO-Topic-items-Part-2#uo-useitemonmobile) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-useitemonmobile) · [日本語](JA-UO-Topic-items-Part-2#uo-useitemonmobile) · [한국어](KO-UO-Topic-items-Part-2#uo-useitemonmobile)
+
+<a name="uo-useitemonmobile-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.UseItemOnMobile(object? arg0, object? arg1);
+```
+
+準備角色的目標並使用該物品。
+
+<a name="uo-useitemonmobile-參數"></a>
+### 參數
+
+- `ItemSerial` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
+- `TargetSerial` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
+
+<a name="uo-useitemonmobile-傳回值"></a>
+### 傳回值
+
+void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服器的操作。
+
+<a name="uo-useitemonmobile-行為"></a>
+### 行為
+
+- ExecuteClientApiCompatibility 先呼叫bridge.WaitTargetObject(TargetSerial)，然後呼叫bridge.UseObject(ItemSerial)。參數不交換。這些直接橋接呼叫不會更新 TicksTarget/TicksUse 運行時。
+- 不檢查目標/項目類型，也不等待遊標。在使用前準備目標可以防止錯過快速到達的目標，但伺服器仍會確定該操作是否有效。
+
+<a name="uo-useitemonmobile-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-useitemonmobile-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.UseItemOnMobile");
+UO.UseItemOnMobile("0x40001234", "self");
+```
+
+<a name="uo-useitemonmobile-1直接呼叫-直接腳本"></a>
+#### 1。直接呼叫-直接腳本
+
+**參數與執行流程：**
+
+- 準備角色的目標並使用該物品。
+
+```csharp
+UO.UseItemOnMobile("0x40001234", "self");
+```
+
+<a name="uo-useitemonmobile-2明確選項---腳本函數"></a>
+#### 2。明確選項 - 腳本函數
+
+**參數與執行流程：**
+
+- ExecuteClientApiCompatibility 先呼叫bridge.WaitTargetObject(TargetSerial)，然後呼叫bridge.UseObject(ItemSerial)。參數不交換。這些直接橋接呼叫不會更新 TicksTarget/TicksUse 運行時。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var item = UO.GetSerial("lastobject");
+    var mobile = UO.GetSerial("lasttarget");
+    if (Truth(UO.Exists(item)) && Truth(UO.Exists(mobile)))
+    {
+        UO.UseItemOnMobile(item, mobile);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-useitemonmobile-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- 不檢查目標/項目類型，也不等待遊標。在使用前準備目標可以防止錯過快速到達的目標，但伺服器仍會確定該操作是否有效。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var item = UO.GetSerial("lastobject");
+        if (Truth(UO.Exists(item)))
+        {
+            UO.UseItemOnMobile(item, "self");
+            UO.Print(UO.Waiting());
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-useobject"></a>
+## UO.UseObject
+
+[Українська](UO-Topic-items-Part-2#uo-useobject) · [Русский](RU-UO-Topic-items-Part-2#uo-useobject) · [English](EN-UO-Topic-items-Part-2#uo-useobject) · [Deutsch](DE-UO-Topic-items-Part-2#uo-useobject) · [Français](FR-UO-Topic-items-Part-2#uo-useobject) · [Italiano](IT-UO-Topic-items-Part-2#uo-useobject) · [Español](ES-UO-Topic-items-Part-2#uo-useobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-useobject) · [日本語](JA-UO-Topic-items-Part-2#uo-useobject) · [한국어](KO-UO-Topic-items-Part-2#uo-useobject)
+
+<a name="uo-useobject-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.UseObject(object? arg0);
+```
+
+請求serial使用物件。橋接呼叫GameActions.DoubleClick；未搜尋該項目type。
+
+<a name="uo-useobject-參數"></a>
+### 參數
+
+- `id` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
+- `ObjID` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
+- `serialOrName` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
+
+<a name="uo-useobject-傳回值"></a>
+### 傳回值
+
+void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服器的操作。
+
+<a name="uo-useobject-行為"></a>
+### 行為
+
+- GetObject允許別名；未知名稱給出-1。呼叫後，運行時將TicksUse更新為UO.Timer的值；這是請求的時刻，而不是伺服器確認的時刻。
+- Bridge 在遊戲串流上發送請求。伺服器規則適用；沒有內建的等待確認。
+
+<a name="uo-useobject-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-useobject-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.UseObject");
+UO.UseObject(UO.GetSerial("lasttarget"));
+```
+
+<a name="uo-useobject-1直接呼叫-直接腳本"></a>
+#### 1。直接呼叫-直接腳本
+
+**參數與執行流程：**
+
+- 請求serial使用物件。橋接呼叫GameActions.DoubleClick；未搜尋該項目type。
+
+```csharp
+var id = UO.GetSerial("lasttarget");
+if (Truth(UO.Exists(id)))
+{
+    UO.UseObject(id);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-useobject-2明確選項---腳本函數"></a>
+#### 2。明確選項 - 腳本函數
+
+**參數與執行流程：**
+
+- GetObject允許別名；未知名稱給出-1。呼叫後，運行時將TicksUse更新為UO.Timer的值；這是請求的時刻，而不是伺服器確認的時刻。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("self");
+    if (Truth(UO.Exists(id)))
+    {
+        UO.UseObject(id);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-useobject-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- Bridge 在遊戲串流上發送請求。伺服器規則適用；沒有內建的等待確認。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyToLoaded(UO.GetSerial("lasttarget"));
+        return null;
+    }
+
+    void ApplyToLoaded(dynamic id)
+    {
+        if (Truth(UO.Exists(id)))
+        {
+            UO.UseObject(id);
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
 <a name="uo-usetype"></a>
 ## UO.UseType
 
@@ -56,12 +316,24 @@ int - 呼叫UseObject的項目的serial； 0 如果沒有匹配項。還用Retur
 - 每次呼叫都會計算一次共享所有者和容器的高度，以避免對每個堆疊重複遍歷。圓形或過深的容器鏈（128 未找到根的連結）不用作高度匹配。
 - 維護了兩個object？的通用相容註冊：它將呼叫路由到網橋。 UseType使用背包上的FindType，更新Find*並選擇第一個結果。對於可預測的緊湊形式，請使用 int/string 而不是不適當值類型的隱式轉換。
 - UseObject 發送施法動作，但該指令不會等待目標、治療、飲酒、開啟視窗或伺服器故障。搜尋範圍不擴展伺服器允許的使用範圍。
-- 如果沒有匹配，緊湊形式將列印訊息並返回0。如果沒有角色/聯繫，則結果不應被視為允許採取行動。對於精確的ID，請使用[UO.UseObject](ZH-TW-UO-Topic-items#uo-useobject)。
+- 如果沒有匹配，緊湊形式將列印訊息並返回0。如果沒有角色/聯繫，則結果不應被視為允許採取行動。對於精確的ID，請使用[UO.UseObject](ZH-TW-UO-Topic-items-Part-2#uo-useobject)。
 
 <a name="uo-usetype-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-usetype-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.UseType(0x0F0C);
+UO.Print("UseType: " + Convert.ToString(result));
+```
 
 <a name="uo-usetype-1使用背包中的治療藥水---直接腳本"></a>
 #### 1。使用背包中的治療藥水 - 直接腳本
@@ -220,6 +492,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-useworldobject-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.UseWorldObject");
+UO.UseWorldObject(UO.GetSerial("lasttarget"));
+```
+
 <a name="uo-useworldobject-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -341,6 +625,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-userobject-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.UserObject");
+UO.UserObject(UO.GetSerial("lasttarget"));
+```
 
 <a name="uo-userobject-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本

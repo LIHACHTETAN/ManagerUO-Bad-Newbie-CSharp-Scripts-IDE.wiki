@@ -6,6 +6,33 @@
 
 聲明命名的整數值。 Flags描述獨立的位，但不會自動檢查值是否有效。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+State state = State.Ready;
+System.Console.WriteLine(state);
+enum State { Idle, Ready }
+```
+
+結果:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

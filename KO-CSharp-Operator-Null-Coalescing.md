@@ -6,6 +6,33 @@
 
 ?? null에서만 예비 값을 선택합니다. ??= 왼쪽 부분이 아직 null인 경우에만 씁니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = null;
+name ??= "Player";
+System.Console.WriteLine(name);
+```
+
+결과:
+
+```text
+Player
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

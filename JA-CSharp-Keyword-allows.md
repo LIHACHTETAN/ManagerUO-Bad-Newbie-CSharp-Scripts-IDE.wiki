@@ -6,6 +6,34 @@
 
 allowed ref struct アンチ制限により、ref struct を引数としてジェネリック型またはメソッドに渡すことができます。各引数が ref 構造体である必要はありません。このような T を含むコードはリンク セーフティの規則に従う必要があり、ボクシングを実行できません。反制限は他の制限の後に書かれます。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Ignore<T>(T value) where T : allows ref struct { }
+System.Span<int> values = stackalloc int[2];
+Ignore(values);
+System.Console.WriteLine(values.Length);
+```
+
+結果:
+
+```text
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

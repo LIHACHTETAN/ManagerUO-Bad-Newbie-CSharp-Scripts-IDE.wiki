@@ -112,6 +112,18 @@ double (Double): puntos de habilidad en incrementos de 0,1, por ejemplo 95,1, no
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getskillcap-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetSkillCap("Mining");
+UO.Print("GetSkillCap: " + Convert.ToString(result));
+```
+
 <a name="uo-getskillcap-1-lectura-y-salida-guión-directo"></a>
 #### 1. Lectura y salida: guión directo
 
@@ -237,6 +249,18 @@ double (Double): puntos de habilidad en incrementos de 0,1, por ejemplo 95,1, no
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getskillcurrentvalue-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetSkillCurrentValue("Mining");
+UO.Print("GetSkillCurrentValue: " + Convert.ToString(result));
+```
+
 <a name="uo-getskillcurrentvalue-1-lectura-y-salida-guión-directo"></a>
 #### 1. Lectura y salida: guión directo
 
@@ -361,6 +385,18 @@ int: 0 - aumentar, 1 - disminuir, 2 - bloquear. Este es un código de modo, no t
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getskilllockstate-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetSkillLockState("Mining");
+UO.Print("GetSkillLockState: " + Convert.ToString(result));
+```
 
 <a name="uo-getskilllockstate-1-lectura-y-salida-guión-directo"></a>
 #### 1. Lectura y salida: guión directo
@@ -495,6 +531,18 @@ double (Double): puntos de habilidad en incrementos de 0,1, por ejemplo 95,1, no
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getskillvalue-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetSkillValue("Mining");
+UO.Print("GetSkillValue: " + Convert.ToString(result));
+```
+
 <a name="uo-getskillvalue-1-lectura-y-salida-guión-directo"></a>
 #### 1. Lectura y salida: guión directo
 
@@ -620,6 +668,18 @@ void: sin valor de retorno. El resultado no puede utilizarse como éxito/fracaso
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-setskilllockstate-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.SetSkillLockState");
+UO.SetSkillLockState("Mining", 2);
+```
 
 <a name="uo-setskilllockstate-1-lectura-y-salida-guión-directo"></a>
 #### 1. Lectura y salida: guión directo
@@ -754,6 +814,18 @@ void: sin valor de retorno. El resultado no puede utilizarse como éxito/fracaso
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-skilllockstate-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.SkillLockState");
+UO.SkillLockState("Mining", 2);
+```
+
 <a name="uo-skilllockstate-1-lectura-y-salida-guión-directo"></a>
 #### 1. Lectura y salida: guión directo
 
@@ -883,6 +955,18 @@ int: opciones 0/1/2 - décimas de puntos de habilidad (951 = 95.1); opción 3 - 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-skillval-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.SkillVal("Mining");
+UO.Print("SkillVal: " + Convert.ToString(result));
+```
+
 <a name="uo-skillval-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -996,6 +1080,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-snoop-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.Snoop");
+UO.Snoop();
+```
+
 <a name="uo-snoop-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -1108,6 +1204,18 @@ int es la suma acumulada max(abs(deltaX),abs(deltaY)) entre llamadas en IsHidden
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-stealthcnt-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.StealthCnt();
+UO.Print("StealthCnt: " + Convert.ToString(result));
+```
+
 <a name="uo-stealthcnt-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -1216,6 +1324,18 @@ int: marca UO.Timer en décimas de segundo desde el inicio del tiempo de ejecuci
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-ticksskill-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.TicksSkill();
+UO.Print("TicksSkill: " + Convert.ToString(result));
+```
 
 <a name="uo-ticksskill-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
@@ -1330,6 +1450,18 @@ void - sin valor; el comando no devuelve movimiento exitoso o bool. Sólo se cam
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-track-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.Track");
+UO.Track();
+```
 
 <a name="uo-track-1-aplicación-directa---guión-directo"></a>
 #### 1. Aplicación directa - guión directo
@@ -1455,6 +1587,18 @@ int: 1/true—el cliente aceptó la solicitud; 0/false: nombre desconocido o err
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-useskill-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.UseSkill("Hiding");
+UO.Print("UseSkill: " + Convert.ToString(result));
+```
 
 <a name="uo-useskill-1-ocultar-mediante-ocultación---script-directo"></a>
 #### 1. Ocultar mediante Ocultación - script directo

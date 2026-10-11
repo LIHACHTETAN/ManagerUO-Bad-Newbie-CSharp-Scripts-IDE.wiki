@@ -24,7 +24,7 @@
 | Search Ground | [UO.FindType](JA-UO-Topic-search#uo-findtype) · [UO.CountGround](JA-UO-Topic-search#uo-countground) |
 |コンテナの検索 | [UO.FindTypeEx](JA-UO-Topic-search#uo-findtypeex) · [UO.OpenContainer](JA-UO-Topic-containers#uo-opencontainer) ​​|
 | FindList | [UO.AddFindList](JA-UO-Topic-search#uo-addfindlist) · [UO.FindList](JA-UO-Topic-search#uo-findlist) · [UO.GetFindedList](JA-UO-Topic-search#uo-getfindedlist) · [UO.GetFoundItems](JA-UO-Topic-search#uo-getfounditems) · [UO.FindItem](JA-UO-Topic-search#uo-finditem) · [UO.FindCount](JA-UO-Topic-search#uo-findcount) · [UO.FindQuantity](JA-UO-Topic-search#uo-findquantity) · [UO.FindFullQuantity](JA-UO-Topic-search#uo-findfullquantity) |
-| Ignore Lists | [UO.Ignore](JA-UO-Topic-search#uo-ignore) · [UO.IgnoreOff](JA-UO-Topic-search#uo-ignoreoff) · [UO.IgnoreReset](JA-UO-Topic-search-Part-2#uo-ignorereset) · [UO.AddIgnoreList](JA-UO-Topic-search#uo-addignorelist) · [UO.SelectIgnoreList](JA-UO-Topic-search-Part-2#uo-selectignorelist) |
+| Ignore Lists | [UO.Ignore](JA-UO-Topic-search-Part-2#uo-ignore) · [UO.IgnoreOff](JA-UO-Topic-search-Part-2#uo-ignoreoff) · [UO.IgnoreReset](JA-UO-Topic-search-Part-2#uo-ignorereset) · [UO.AddIgnoreList](JA-UO-Topic-search#uo-addignorelist) · [UO.SelectIgnoreList](JA-UO-Topic-search-Part-2#uo-selectignorelist) |
 | Bad Objects | [UO.SetBadObject](JA-UO-Topic-search-Part-2#uo-setbadobject) · [UO.ClearBadObjectList](JA-UO-Topic-search#uo-clearbadobjectlist) |
 | Bad Locations | [UO.SetBadLocation](JA-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.ClearBadLocationList](JA-UO-Topic-search#uo-clearbadlocationlist) |
 
@@ -49,7 +49,7 @@
 
 ### Ignore リスト
 
-[UO.Ignore](JA-UO-Topic-search#uo-ignore) · [UO.IgnoreOff](JA-UO-Topic-search#uo-ignoreoff) · [UO.IgnoreReset](JA-UO-Topic-search-Part-2#uo-ignorereset) · [UO.AddIgnoreList](JA-UO-Topic-search#uo-addignorelist) · [UO.ClearIgnoreList](JA-UO-Topic-search#uo-clearignorelist) · [UO.DeleteIgnoreList](JA-UO-Topic-search#uo-deleteignorelist) · [UO.SelectIgnoreList](JA-UO-Topic-search-Part-2#uo-selectignorelist) · [UO.GetIgnoreList](JA-UO-Topic-search#uo-getignorelist)
+[UO.Ignore](JA-UO-Topic-search-Part-2#uo-ignore) · [UO.IgnoreOff](JA-UO-Topic-search-Part-2#uo-ignoreoff) · [UO.IgnoreReset](JA-UO-Topic-search-Part-2#uo-ignorereset) · [UO.AddIgnoreList](JA-UO-Topic-search#uo-addignorelist) · [UO.ClearIgnoreList](JA-UO-Topic-search#uo-clearignorelist) · [UO.DeleteIgnoreList](JA-UO-Topic-search#uo-deleteignorelist) · [UO.SelectIgnoreList](JA-UO-Topic-search-Part-2#uo-selectignorelist) · [UO.GetIgnoreList](JA-UO-Topic-search#uo-getignorelist)
 
 ### 不正なオブジェクト
 
@@ -140,6 +140,18 @@ void: 戻り値はありません。呼び出しを変数に割り当てたり�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-addfindlist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.AddFindList");
+UO.AddFindList("simple_loot", 0x0EED);
+```
 
 <a name="uo-addfindlist-1独自の戦利品セットを準備して結果を取得---直接スクリプト"></a>
 #### 1。独自の戦利品セットを準備して結果を取得 - 直接スクリプト
@@ -286,6 +298,18 @@ void - 値なし。 var result = およびチェック =true を使用せずに�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-addignorelist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.AddIgnoreList");
+UO.AddIgnoreList("simple_skip", 0x0EED);
+```
+
 <a name="uo-addignorelist-1地面を探索するときにすべての金スタックをスキップ---直接スクリプト"></a>
 #### 1。地面を探索するときにすべての金スタックをスキップ - 直接スクリプト
 
@@ -405,6 +429,18 @@ void - 戻り値はありません。別の回線で電話してください。 
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-clearbadlocationlist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.ClearBadLocationList");
+UO.ClearBadLocationList();
+```
+
 <a name="uo-clearbadlocationlist-1リストのクリア---直接スクリプト"></a>
 #### 1。リストのクリア - 直接スクリプト
 
@@ -515,6 +551,18 @@ void - 戻り値はありません。別の回線で電話してください。 
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-clearbadobjectlist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.ClearBadObjectList");
+UO.ClearBadObjectList();
+```
+
 <a name="uo-clearbadobjectlist-1項目ルールのリセット---直接スクリプト"></a>
 #### 1。項目ルールのリセット - 直接スクリプト
 
@@ -624,6 +672,18 @@ void: 戻り値はありません。呼び出しを変数に割り当てたり�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-clearfindlist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.ClearFindList");
+UO.ClearFindList();
+```
 
 <a name="uo-clearfindlist-1-1-つのセットの再構成---直接スクリプト"></a>
 #### 1。 1 つのセットの再構成 - 直接スクリプト
@@ -753,6 +813,18 @@ void - 値なし。 var result = およびチェック =true を使用せずに�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-clearignorelist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.ClearIgnoreList");
+UO.ClearIgnoreList();
+```
+
 <a name="uo-clearignorelist-1一時セットをクリアし残りを保持---直接スクリプト"></a>
 #### 1。一時セットをクリアし、残りを保持 - 直接スクリプト
 
@@ -871,6 +943,18 @@ int — 見つかったアイテムの合計 max(1, Amount);すべてのモバ�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-count-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.Count(0x0EED, -1, "backpack");
+UO.Print("Count: " + Convert.ToString(result));
+```
 
 <a name="uo-count-1ゴールド単位の計算---直接スクリプト"></a>
 #### 1。ゴールド単位の計算 - 直接スクリプト
@@ -992,6 +1076,18 @@ int — 見つかったアイテムの合計 max(1, Amount);すべてのモバ�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-countex-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.CountEx(0x0EED, -1, "backpack");
+UO.Print("CountEx: " + Convert.ToString(result));
+```
+
 <a name="uo-countex-1ゴールド単位の計算---直接スクリプト"></a>
 #### 1。ゴールド単位の計算 - 直接スクリプト
 
@@ -1110,6 +1206,18 @@ int — 見つかったアイテムの合計 max(1, Amount);すべてのモバ�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-countground-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.CountGround(0x0EED, -1);
+UO.Print("CountGround: " + Convert.ToString(result));
+```
 
 <a name="uo-countground-1ゴールド単位の計算---直接スクリプト"></a>
 #### 1。ゴールド単位の計算 - 直接スクリプト
@@ -1231,6 +1339,19 @@ void: 戻り値はありません。呼び出しを変数に割り当てたり�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-deletefindlist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.AddFindList("simple_loot", 0x0EED);
+UO.Print("Calling UO.DeleteFindList");
+UO.DeleteFindList("simple_loot");
+```
 
 <a name="uo-deletefindlist-1同じタイプのすべての色を除外---直接スクリプト"></a>
 #### 1。同じタイプのすべての色を除外 - 直接スクリプト
@@ -1357,6 +1478,19 @@ void - 値なし。 var result = およびチェック =true を使用せずに�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-deleteignorelist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.AddIgnoreList("simple_skip", 0x0EED);
+UO.Print("Calling UO.DeleteIgnoreList");
+UO.DeleteIgnoreList("simple_skip");
+```
 
 <a name="uo-deleteignorelist-1セット全体を削除---直接スクリプト"></a>
 #### 1。セット全体を削除 - 直接スクリプト
@@ -1532,6 +1666,18 @@ int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, objec
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-findanytype-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.FindAnyType(10, 0x003B);
+UO.Print("FindAnyType: " + Convert.ToString(result));
+```
+
 <a name="uo-findanytype-1希望するタイプの最も近いクリーチャーを保存---直接スクリプト"></a>
 #### 1。希望するタイプの最も近いクリーチャーを保存 - 直接スクリプト
 
@@ -1673,6 +1819,18 @@ int - serial そのクライアントの結果リストで最初に一致した�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-findatcoord-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.FindAtCoord(1445, 1690);
+UO.Print("FindAtCoord: " + Convert.ToString(result));
+```
 
 <a name="uo-findatcoord-1-id---ダイレクト-スクリプトを-1-つ入手します"></a>
 #### 1。 ID - ダイレクト スクリプトを 1 つ入手します
@@ -1876,6 +2034,18 @@ int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, o
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-findbynotoriety-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.FindByNotoriety(12, "5|6");
+UO.Print("FindByNotoriety: " + Convert.ToString(result));
+```
+
 <a name="uo-findbynotoriety-1最も近いターゲットを選択しその名前を保存します---直接スクリプト"></a>
 #### 1。最も近いターゲットを選択し、その名前を保存します - 直接スクリプト
 
@@ -2013,6 +2183,19 @@ int: FindCount(id) — 指定されたスタック内のユニットの数 (Amou
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-findcount-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+UO.FindType(0x0EED, -1, "backpack");
+var result = UO.FindCount();
+UO.Print("FindCount: " + Convert.ToString(result));
+```
 
 <a name="uo-findcount-1-id-による特定のスタック内の数量---直接スクリプト"></a>
 #### 1。 ID による特定のスタック内の数量 - 直接スクリプト
@@ -2209,6 +2392,18 @@ void UO.FindDistance(object? arg0);
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-finddistance-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.FindDistance();
+UO.Print("FindDistance: " + Convert.ToString(result));
+```
+
 <a name="uo-finddistance-1読み取り設定および範囲制限---直接スクリプト"></a>
 #### 1。読み取り、設定、および範囲制限 - 直接スクリプト
 
@@ -2357,6 +2552,19 @@ int — 見つかったアイテムの合計 max(1, Amount);見つかった各�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-findfullquantity-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+UO.FindType(0x0EED, -1, "backpack");
+object? result = UO.FindFullQuantity();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-findfullquantity-1ゴールド検索結果の測定---直接スクリプト"></a>
 #### 1。ゴールド検索結果の測定 - 直接スクリプト
 
@@ -2468,6 +2676,19 @@ dynamic UO.FindItem();
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-finditem-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+UO.FindType(0x0EED, -1, "backpack");
+object? result = UO.FindItem();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-finditem-1ゴールド検索結果の測定---直接スクリプト"></a>
 #### 1。ゴールド検索結果の測定 - 直接スクリプト
@@ -2598,6 +2819,18 @@ string: 最初の結果の 16 進数 - serial (例: "0x40000011")、または一
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-findlist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.FindList(new[] { 0x0EED }, "backpack");
+UO.Print("FindList: " + Convert.ToString(result));
+```
 
 <a name="uo-findlist-1優先度によってリソースを選択し1-つのスタックを転送---直接スクリプト"></a>
 #### 1。優先度によってリソースを選択し、1 つのスタックを転送 - 直接スクリプト
@@ -2762,6 +2995,18 @@ int serial、または 0 結果なし。 ID を確認してください != 0;そ
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-findman-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.FindMan(2, 12);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-findman-1最も近い味方を見つけて保存---直接スクリプト"></a>
 #### 1。最も近い味方を見つけて保存 - 直接スクリプト
 
@@ -2904,6 +3149,18 @@ int: 1 つの mobile の serial、または一致しない場合は 0。それ�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-findmobile-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.FindMobile("all", "all", "above");
+UO.Print("FindMobile: " + Convert.ToString(result));
+```
 
 <a name="uo-findmobile-1検索と結果の確認---直接スクリプト"></a>
 #### 1。検索と結果の確認 - 直接スクリプト
@@ -3093,6 +3350,18 @@ dynamic UO.FindNotoriety(object? arg0, object? arg1, object? arg2, object? arg3,
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-findnotoriety-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.FindNotoriety(0x0190, 5);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-findnotoriety-1敵の評判を持つ男女を数える---直接スクリプト"></a>
 #### 1。敵の評判を持つ男女を数える - 直接スクリプト
 
@@ -3214,6 +3483,19 @@ int - アイテムの現在の金額。serial FindItem、既存のキャラク�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-findquantity-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+UO.FindType(0x0EED, -1, "backpack");
+object? result = UO.FindQuantity();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-findquantity-1ゴールド検索結果の測定---直接スクリプト"></a>
 #### 1。ゴールド検索結果の測定 - 直接スクリプト
@@ -3357,6 +3639,18 @@ string: たとえば、「0x40001234」。何も見つからない場合は - ""
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-findtype-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.FindType(0x0EED, -1, "backpack");
+UO.Print("FindType: " + Convert.ToString(result));
+```
 
 <a name="uo-findtype-1バックパックのトップレベルでゴールドを見つけ結果の不足を処理します---直接スクリプト"></a>
 #### 1。バックパックのトップレベルでゴールドを見つけ、結果の不足を処理します - 直接スクリプト
@@ -3589,6 +3883,18 @@ int: serial ローカル走査順序で最初に一致します。一致する�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-findtypeex-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.FindTypeEx(0x0EED, -1, "backpack", false);
+UO.Print("FindTypeEx: " + Convert.ToString(result));
+```
+
 <a name="uo-findtypeex-1直接のバックパックの内容---直接のスクリプト"></a>
 #### 1。直接のバックパックの内容 - 直接のスクリプト
 
@@ -3745,6 +4051,18 @@ int: serial ローカル走査順序で最初に一致します。一致する�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-findtypesarrayex-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.FindTypesArrayEx(new[] { 0x0EED }, new[] { -1 }, new[] { "backpack" }, false);
+UO.Print("FindTypesArrayEx: " + Convert.ToString(result));
+```
+
 <a name="uo-findtypesarrayex-1地上の-2-つのグラフ---直接スクリプト"></a>
 #### 1。地上の 2 つのグラフ - 直接スクリプト
 
@@ -3889,6 +4207,18 @@ void UO.FindVertical(object? arg0);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-findvertical-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.FindVertical();
+UO.Print("FindVertical: " + Convert.ToString(result));
+```
 
 <a name="uo-findvertical-1読み取り設定および範囲制限---直接スクリプト"></a>
 #### 1。読み取り、設定、および範囲制限 - 直接スクリプト
@@ -4040,6 +4370,19 @@ dynamic UO.GetFindedList(object? arg0);
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getfindedlist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+UO.FindType(0x0EED, -1, "backpack");
+object? result = UO.GetFindedList(0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getfindedlist-1リスト-サイズの取得---直接スクリプト"></a>
 #### 1。リスト サイズの取得 - 直接スクリプト
 
@@ -4175,6 +4518,19 @@ dynamic UO.GetFoundItems();
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getfounditems-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+UO.FindType(0x0EED, -1, "backpack");
+object? result = UO.GetFoundItems();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getfounditems-1リスト-サイズの取得---直接スクリプト"></a>
 #### 1。リスト サイズの取得 - 直接スクリプト
 
@@ -4308,6 +4664,18 @@ Ignore リストの配列<int> - serial を数値 ID の昇順で並べます。
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getignorelist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetIgnoreList();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getignorelist-1リスト-サイズの取得---直接スクリプト"></a>
 #### 1。リスト サイズの取得 - 直接スクリプト
@@ -4452,6 +4820,18 @@ dynamic UO.GetWorldItems(object? arg0, object? arg1, object? arg2, object? arg3,
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getworlditems-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.GetWorldItems();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getworlditems-1ロードされたすべての土地アイテムを数える---直接スクリプト"></a>
 #### 1。ロードされたすべての土地アイテムを数える - 直接スクリプト
 
@@ -4531,238 +4911,5 @@ class ScriptScenario
     }
 
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-}
-```
-
----
-
-<a name="uo-ignore"></a>
-## UO.Ignore
-
-[Українська](UO-Topic-search#uo-ignore) · [Русский](RU-UO-Topic-search#uo-ignore) · [English](EN-UO-Topic-search#uo-ignore) · [Deutsch](DE-UO-Topic-search#uo-ignore) · [Français](FR-UO-Topic-search#uo-ignore) · [Italiano](IT-UO-Topic-search#uo-ignore) · [Español](ES-UO-Topic-search#uo-ignore) · [繁體中文](ZH-TW-UO-Topic-search#uo-ignore) · [日本語](JA-UO-Topic-search#uo-ignore) · [한국어](KO-UO-Topic-search#uo-ignore)
-
-<a name="uo-ignore-c-のシグネチャ"></a>
-### C# のシグネチャ
-
-```csharp
-void UO.Ignore(object? arg0);
-void UO.Ignore(object? arg0, object? arg1);
-```
-
-通常の検索無視リストに serial を追加または削除します。
-
-<a name="uo-ignore-引数"></a>
-### 引数
-
-- `id` — シリアル/ID オブジェクト: int、数値/16 進文字列、または確立されたエイリアス (例: "lasttarget")。これはgraphic/typeではありません。アクションを実行する前に、ロードされたオブジェクトを確認してください。
-- `ObjID` — シリアル/ID オブジェクト: int、数値/16 進文字列、または確立されたエイリアス (例: "lasttarget")。これはgraphic/typeではありません。アクションを実行する前に、ロードされたオブジェクトを確認してください。
-- `stateValue` — オプションのモード。数字 0 がオフになり、ゼロ以外の場合はオンになります。 「off」、「false」（大文字と小文字を区別しない）、および正確に「0」の行はオフになります。他の行には以下が含まれます。モード引数なし - 追加します。
-
-<a name="uo-ignore-戻り値"></a>
-### 戻り値
-
-void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
-
-<a name="uo-ignore-動作"></a>
-### 動作
-
-- Ignore(id) は、bridge.Ignore(serial) を呼び出し、serial を State.IgnoredSerials に追加します。 Ignore(id,stateValue) ​​は、Ignore または無視を選択します。空でない文字列は true とみなされません。リストされたエスケープ ワードは個別に処理されます。
-- これは検索フィルターであり、オブジェクトを非表示にしたり削除したりするものではありません。タイプ AddIgnoreList の名前付きフィルターは個別に保存されます。
-- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
-
-<a name="uo-ignore-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-ignore-1直接呼び出し---直接スクリプト"></a>
-#### 1。直接呼び出し - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- 通常の検索無視リストに serial を追加または削除します。
-
-```csharp
-UO.Ignore("lasttarget");
-```
-
-<a name="uo-ignore-2明示的なオプション---スクリプト関数"></a>
-#### 2。明示的なオプション - スクリプト関数
-
-**引数と実行の流れ：**
-
-- Ignore(id) は、bridge.Ignore(serial) を呼び出し、serial を State.IgnoredSerials に追加します。 Ignore(id,stateValue) ​​は、Ignore または無視を選択します。空でない文字列は true とみなされません。リストされたエスケープ ワードは個別に処理されます。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    UO.Ignore("lasttarget", "off");
-    return null;
-}
-```
-
-<a name="uo-ignore-3完全なヘルパー関数---スクリプト-クラス"></a>
-#### 3。完全なヘルパー関数 - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- これは検索フィルターであり、オブジェクトを非表示にしたり削除したりするものではありません。タイプ AddIgnoreList の名前付きフィルターは個別に保存されます。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var id = UO.GetSerial("lasttarget");
-        if (Truth(UO.Exists(id)))
-        {
-            UO.Ignore(id, 1);
-            UO.Print(UO.GetIgnoreList());
-            UO.Ignore(id, 0);
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-ignoreoff"></a>
-## UO.IgnoreOff
-
-[Українська](UO-Topic-search#uo-ignoreoff) · [Русский](RU-UO-Topic-search#uo-ignoreoff) · [English](EN-UO-Topic-search#uo-ignoreoff) · [Deutsch](DE-UO-Topic-search#uo-ignoreoff) · [Français](FR-UO-Topic-search#uo-ignoreoff) · [Italiano](IT-UO-Topic-search#uo-ignoreoff) · [Español](ES-UO-Topic-search#uo-ignoreoff) · [繁體中文](ZH-TW-UO-Topic-search#uo-ignoreoff) · [日本語](JA-UO-Topic-search#uo-ignoreoff) · [한국어](KO-UO-Topic-search#uo-ignoreoff)
-
-<a name="uo-ignoreoff-c-のシグネチャ"></a>
-### C# のシグネチャ
-
-```csharp
-void UO.IgnoreOff(object? arg0);
-```
-
-通常の無視リストから 1 つの serial を削除します。
-
-<a name="uo-ignoreoff-引数"></a>
-### 引数
-
-- `id` — シリアル/ID オブジェクト: int、数値/16 進文字列、または確立されたエイリアス (例: "lasttarget")。これはgraphic/typeではありません。アクションを実行する前に、ロードされたオブジェクトを確認してください。
-- `ObjID` — シリアル/ID オブジェクト: int、数値/16 進文字列、または確立されたエイリアス (例: "lasttarget")。これはgraphic/typeではありません。アクションを実行する前に、ロードされたオブジェクトを確認してください。
-- `serialOrName` — シリアル/ID オブジェクト: int、数値/16 進文字列、または確立されたエイリアス (例: "lasttarget")。これはgraphic/typeではありません。アクションを実行する前に、ロードされたオブジェクトを確認してください。
-
-<a name="uo-ignoreoff-戻り値"></a>
-### 戻り値
-
-void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
-
-<a name="uo-ignoreoff-動作"></a>
-### 動作
-
-- Bridge.Unignore は、State.IgnoredSerials から ID を削除します。他の serial および名前付きの AddIgnoreList フィルターはクリアされません。アイテムは世界から削除されません。
-- 検索フィルターのローカル変更。パケットは送信されません。
-- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
-
-<a name="uo-ignoreoff-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-ignoreoff-1直接呼び出し---直接スクリプト"></a>
-#### 1。直接呼び出し - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- 通常の無視リストから 1 つの serial を削除します。
-
-```csharp
-var id = UO.GetSerial("lasttarget");
-if (Truth(UO.Exists(id)))
-{
-    UO.IgnoreOff(id);
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-ignoreoff-2明示的なオプション---スクリプト関数"></a>
-#### 2。明示的なオプション - スクリプト関数
-
-**引数と実行の流れ：**
-
-- Bridge.Unignore は、State.IgnoredSerials から ID を削除します。他の serial および名前付きの AddIgnoreList フィルターはクリアされません。アイテムは世界から削除されません。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var id = UO.GetSerial("self");
-    if (Truth(UO.Exists(id)))
-    {
-        UO.IgnoreOff(id);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-ignoreoff-3完全なヘルパー関数---スクリプト-クラス"></a>
-#### 3。完全なヘルパー関数 - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- 検索フィルターのローカル変更。パケットは送信されません。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        ApplyToLoaded(UO.GetSerial("lasttarget"));
-        return null;
-    }
-
-    void ApplyToLoaded(dynamic id)
-    {
-        if (Truth(UO.Exists(id)))
-        {
-            UO.IgnoreOff(id);
-        }
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```

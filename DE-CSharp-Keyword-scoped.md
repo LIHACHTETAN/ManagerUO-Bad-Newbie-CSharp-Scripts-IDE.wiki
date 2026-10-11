@@ -6,6 +6,34 @@
 
 „scoped“ begrenzt die gültige Lebensdauer einer Referenz oder eines ref-ähnlichen Parameterwerts. Der Compiler lässt nicht zu, dass eine solche Referenz in einer Weise zurückgegeben wird, die die festgelegte Lebensdauer überschreitet. Der Modifikator macht die Daten nicht unveränderlich: Die bereichsbezogene Referenz ermöglicht die Änderung des Werts des Aufrufers.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Add(scoped ref int value) { value += 2; }
+int count = 3;
+Add(ref count);
+System.Console.WriteLine(count);
+```
+
+Ergebnis:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

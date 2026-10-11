@@ -6,6 +6,30 @@
 
 `T?` für einen Werttyp erlaubt keinen Wert, zum Beispiel `int?`. Nullable-Anmerkungen zu Referenztypen helfen dem Compiler, potenzielle Referenzen auf `null` zu finden; Sie fügen keine automatische Laufzeitprüfung hinzu. `?.` führt bedingten Zugriff aus, `??` spezifiziert den Ersatz, `??=` weist unter `null` zu.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = null;
+System.Console.WriteLine(name ?? "Unknown");
+```
+
+Ergebnis:
+
+```text
+Unknown
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 string? name = null;
 string display = name ?? "unknown";
@@ -25,3 +49,4 @@ if (amount is int value)
 Der `!`-Operator unterdrückt die null-Analysewarnung, verhindert jedoch nicht die Ausnahme. Aktivieren Sie für einen nullbaren Werttyp `HasValue`, verwenden Sie einen Platzhalter oder `GetValueOrDefault`. Ein fehlendes Objekt und eine numerische Null sind unterschiedliche Zustände.
 
 Offizielle Dokumentation: [null, nullfähige Typen und Validierungen – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/nullable-references).
+

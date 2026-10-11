@@ -12,7 +12,7 @@ Propiedades, uso y transferencia de objetos. Serie selecciona un artículo espec
 | --- | --- |
 | Item Properties | [UO.GetSerial](ES-UO-Topic-items#uo-getserial) · [UO.GetType](ES-UO-Topic-items#uo-gettype) · [UO.GetGraphic](ES-UO-Topic-items#uo-getgraphic) · [UO.GetColor](ES-UO-Topic-items#uo-getcolor) · [UO.GetQuantity](ES-UO-Topic-items#uo-getquantity) · [UO.GetName](ES-UO-Topic-items#uo-getname) · [UO.GetTooltip](ES-UO-Topic-items#uo-gettooltip) · [UO.ContainerOf](ES-UO-Topic-containers#uo-containerof) · [UO.GetParent](ES-UO-Topic-containers#uo-getparent) · [UO.GetLayer](ES-UO-Topic-items#uo-getlayer) · [UO.IsMovable](ES-UO-Topic-items#uo-ismovable) · [UO.GetX](ES-UO-Topic-world-geometry#uo-getx) · [UO.GetY](ES-UO-Topic-world-geometry#uo-gety) · [UO.GetZ](ES-UO-Topic-world-geometry#uo-getz) |
 | Encontrar artículos | [UO.FindType](ES-UO-Topic-search#uo-findtype) · [UO.FindTypeEx](ES-UO-Topic-search#uo-findtypeex) · [UO.FindTypesArrayEx](ES-UO-Topic-search#uo-findtypesarrayex) · [UO.FindItem](ES-UO-Topic-search#uo-finditem) · [UO.FindAnyType](ES-UO-Topic-search#uo-findanytype) · [UO.FindAtCoord](ES-UO-Topic-search#uo-findatcoord) · [UO.FindList](ES-UO-Topic-search#uo-findlist) · [UO.FindDistance](ES-UO-Topic-search#uo-finddistance) · [UO.FindVertical](ES-UO-Topic-search#uo-findvertical) |
-| Usando artículos | [UO.UseObject](ES-UO-Topic-items#uo-useobject) · [UO.UseType](ES-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](ES-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](ES-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](ES-UO-Topic-items#uo-useitemonmobile) |
+| Usando artículos | [UO.UseObject](ES-UO-Topic-items-Part-2#uo-useobject) · [UO.UseType](ES-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](ES-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](ES-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](ES-UO-Topic-items-Part-2#uo-useitemonmobile) |
 | Moving Artículos | [UO.Grab](ES-UO-Topic-items#uo-grab) · [UO.Drag](ES-UO-Topic-items#uo-drag) · [UO.Drop](ES-UO-Topic-items#uo-drop) · [UO.MoveItem](ES-UO-Topic-items#uo-moveitem) · [UO.MoveItems](ES-UO-Topic-items#uo-moveitems) · [UO.MassMove](ES-UO-Topic-items#uo-massmove) · [UO.EmptyContainer](ES-UO-Topic-items#uo-emptycontainer) |
 | Ground Artículos | [UO.GetWorldItems](ES-UO-Topic-search#uo-getworlditems) · [UO.FindType](ES-UO-Topic-search#uo-findtype) · [UO.CountGround](ES-UO-Topic-search#uo-countground) · [UO.MoveItem](ES-UO-Topic-items#uo-moveitem) |
 | Artículos de contenedor | [UO.GetContent](ES-UO-Topic-containers#uo-getcontent) · [UO.FindTypeEx](ES-UO-Topic-search#uo-findtypeex) · [UO.OpenContainer](ES-UO-Topic-containers#uo-opencontainer) |
@@ -28,7 +28,7 @@ Propiedades, uso y transferencia de objetos. Serie selecciona un artículo espec
 
 ### Usando artículos
 
-[UO.UseObject](ES-UO-Topic-items#uo-useobject) · [UO.UseType](ES-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](ES-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](ES-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](ES-UO-Topic-items#uo-useitemonmobile) · [UO.ClickOnObject](ES-UO-Topic-items#uo-clickonobject) · [UO.TicksUse](ES-UO-Topic-items#uo-ticksuse)
+[UO.UseObject](ES-UO-Topic-items-Part-2#uo-useobject) · [UO.UseType](ES-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](ES-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](ES-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](ES-UO-Topic-items-Part-2#uo-useitemonmobile) · [UO.ClickOnObject](ES-UO-Topic-items#uo-clickonobject) · [UO.TicksUse](ES-UO-Topic-items#uo-ticksuse)
 
 ### Moving Artículos
 
@@ -111,6 +111,18 @@ Almacena un objeto serial con nombre para que los scripts lo utilicen más adela
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-addobject-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.AddObject");
+UO.AddObject("target");
+```
 
 <a name="uo-addobject-1-guarde-serial-de-un-elemento-conocido-con-un-nombre-conveniente---guión-directo"></a>
 #### 1. Guarde serial de un elemento conocido con un nombre conveniente. - guión directo
@@ -213,6 +225,18 @@ void: sin valor de retorno. Escribir en línea aparte, sin var resultado = y sin
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-addtype-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.AddType");
+UO.AddType("my_tool");
+```
 
 <a name="uo-addtype-1-levanta-una-pila-de-oro-encontrada---guión-directo"></a>
 #### 1. Levanta una pila de oro encontrada - guión directo
@@ -353,6 +377,18 @@ void: sin valor de retorno.
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-clickonobject-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.ClickOnObject");
+UO.ClickOnObject("self");
+```
+
 <a name="uo-clickonobject-1-haga-clic-en-el-personaje---guión-directo"></a>
 #### 1. Haga clic en el personaje - guión directo
 
@@ -463,6 +499,18 @@ void: sin valor de retorno.
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-deleteobject-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.DeleteObject");
+UO.DeleteObject("temporary");
+```
+
 <a name="uo-deleteobject-1-eliminar-nombre-creado---script-directo"></a>
 #### 1. Eliminar nombre creado - script directo
 
@@ -572,6 +620,18 @@ Con 1..3 argumentos int: 1 — la solicitud de elevación fue aceptada por el cl
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-drag-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Drag("lasttarget");
+UO.Print("Drag: " + Convert.ToString(result));
+```
 
 <a name="uo-drag-1-recoge-toda-la-pila-y-ponla-en-tu-mochila---guión-directo"></a>
 #### 1. Recoge toda la pila y ponla en tu mochila - guión directo
@@ -709,6 +769,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-dragitem-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.DragItem("lasttarget", 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-dragitem-1-levantar-toda-la-pila---script-directo"></a>
 #### 1. Levantar toda la pila - script directo
 
@@ -845,6 +917,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-drop-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Drop("lasttarget");
+UO.Print("Drop: " + Convert.ToString(result));
+```
+
 <a name="uo-drop-1-toda-la-pila-está-bajo-tus-pies-un-guión-directo"></a>
 #### 1. Toda la pila está bajo tus pies: un guión directo
 
@@ -944,6 +1028,18 @@ int 0/1 — estado actual después de una posible grabación; Ambas formas devue
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-dropcheckcoord-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.DropCheckCoord();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-dropcheckcoord-1-leer-bandera---guión-directo"></a>
 #### 1. Leer bandera - guión directo
@@ -1045,6 +1141,18 @@ Sin argumento int con GrabDelay actual. El formulario de entrada devuelve null, 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-dropdelay-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.DropDelay();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-dropdelay-1-retraso-de-lectura-guión-directo"></a>
 #### 1. Retraso de lectura: guión directo
@@ -1148,6 +1256,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-drophere-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.DropHere(UO.LastTarget());
+UO.Print("DropHere: " + Convert.ToString(result));
+```
 
 <a name="uo-drophere-1-lanzar-un-elemento-conocido-guión-directo"></a>
 #### 1. Lanzar un elemento conocido: guión directo
@@ -1267,6 +1387,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-dropitem-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.DropItem("backpack", -1, -1, 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-dropitem-1-espacio-automático-en-la-mochila---guión-directo"></a>
 #### 1. Espacio automático en la mochila - guión directo
@@ -1389,6 +1521,18 @@ void: sin valor de retorno.
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-dye-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.Dye");
+UO.Dye(UO.LastObject());
+```
+
 <a name="uo-dye-1-usar-artículo-de-tinte---guión-directo"></a>
 #### 1. Usar artículo de tinte - Guión directo
 
@@ -1507,6 +1651,18 @@ void: sin valor de retorno.
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-easyobject-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.EasyObject");
+UO.EasyObject("last-used");
+```
+
 <a name="uo-easyobject-1-guardar-el-último-objeto---script-directo"></a>
 #### 1. Guardar el último objeto - script directo
 
@@ -1613,6 +1769,18 @@ int: 1 si la fuente no estaba vacía y se podía enviar una solicitud de transfe
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-emptycontainer-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.EmptyContainer(350);
+UO.Print("EmptyContainer: " + Convert.ToString(result));
+```
 
 <a name="uo-emptycontainer-1-seleccione-un-cofre-o-cadáver-con-mira-y-transfiéralo-a-la-mochila---guión-directo"></a>
 #### 1. Seleccione un cofre o cadáver con mira y transfiéralo a la mochila - guión directo
@@ -1767,6 +1935,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-exists-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Exists("backpack");
+UO.Print("Exists: " + Convert.ToString(result));
+```
+
 <a name="uo-exists-1-comprobar-si-la-mochila-está-disponible---guión-directo"></a>
 #### 1. Comprobar si la mochila está disponible - guión directo
 
@@ -1892,6 +2072,18 @@ void: sin valor de retorno.
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-forget-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.Forget");
+UO.Forget("temporary");
+```
+
 <a name="uo-forget-1-eliminar-nombre-temporal---script-directo"></a>
 #### 1. Eliminar nombre temporal - script directo
 
@@ -1992,6 +2184,18 @@ string: texto del campo Título para dispositivos móviles. Cadena vacía si se 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getaltname-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetAltName("self");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getaltname-1-título-de-tu-personaje---guión-directo"></a>
 #### 1. Título de tu personaje - guión directo
@@ -2115,6 +2319,18 @@ string de la forma "0x0481" - código hue/color, cuatro dígitos hexadecimales d
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getcolor-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetColor("lastobject");
+UO.Print("GetColor: " + Convert.ToString(result));
+```
+
 <a name="uo-getcolor-1-descubra-el-color-del-último-elemento-guión-directo"></a>
 #### 1. Descubra el color del último elemento: guión directo
 
@@ -2232,6 +2448,18 @@ int - Entidad.Flags original. La entidad desconocida/faltante devuelve 0; es una
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getflags-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetFlags("self");
+UO.Print("GetFlags: " + Convert.ToString(result));
+```
+
 <a name="uo-getflags-1-marcate-a-ti-mismo---guión-directo"></a>
 #### 1. Marcate a ti mismo - guión directo
 
@@ -2339,6 +2567,18 @@ string de la forma "0x0EED" - objeto gráfico type/body. Este no es un ID/serial
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getgraphic-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetGraphic();
+UO.Print("GetGraphic: " + Convert.ToString(result));
+```
 
 <a name="uo-getgraphic-1-verifique-type-de-un-elemento-encontrado-secuencia-de-comandos-directa"></a>
 #### 1. Verifique type de un elemento encontrado: secuencia de comandos directa
@@ -2454,6 +2694,18 @@ string es el nombre de la capa, como "Rhand", "Lhand", "Hat", "Bpack" o "Mount".
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getlayer-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetLayer("backpack");
+UO.Print("GetLayer: " + Convert.ToString(result));
+```
 
 <a name="uo-getlayer-1-determinar-la-capa-de-un-objeto-en-la-mano-derecha---guión-directo"></a>
 #### 1. Determinar la capa de un objeto en la mano derecha - guión directo
@@ -2588,6 +2840,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getlocked-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetLocked("self");
+UO.Print("GetLocked: " + Convert.ToString(result));
+```
 
 <a name="uo-getlocked-1-comprueba-tu-propio-estado---guión-directo"></a>
 #### 1. Comprueba tu propio estado - guión directo
@@ -2727,6 +2991,18 @@ string — nombre del objeto. Un objeto desconocido o un nombre que aún no se h
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getname-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetName();
+UO.Print("GetName: " + Convert.ToString(result));
+```
+
 <a name="uo-getname-1-imprimir-nombre-del-personaje---guión-directo"></a>
 #### 1. Imprimir nombre del personaje - guión directo
 
@@ -2846,6 +3122,18 @@ int: campo de importe de un artículo específico. Una pila de unidades 1000 nor
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getquantity-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetQuantity("lastobject");
+UO.Print("GetQuantity: " + Convert.ToString(result));
+```
 
 <a name="uo-getquantity-1-ver-el-tamaño-de-la-pila-encontrada---script-directo"></a>
 #### 1. Ver el tamaño de la pila encontrada - script directo
@@ -2974,6 +3262,18 @@ string de la forma "0x40001234" es un objeto serial/ID único, ocho dígitos hex
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getserial-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetSerial();
+UO.Print("GetSerial: " + Convert.ToString(result));
+```
+
 <a name="uo-getserial-1-obtén-id-de-tu-personaje---guión-directo"></a>
 #### 1. Obtén ID de tu personaje - guión directo
 
@@ -3087,6 +3387,18 @@ string: nombre y texto de las propiedades, separados por avance de línea, o sol
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-gettooltip-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetTooltip("backpack");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-gettooltip-1-propiedades-de-un-artículo-en-una-mochila---guión-directo"></a>
 #### 1. Propiedades de un artículo en una mochila - guión directo
@@ -3210,6 +3522,18 @@ Array<Array> es una instantánea única de las filas de propiedades. Cada línea
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-gettooltiprec-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetTooltipRec("lasttarget");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-gettooltiprec-1-ver-todos-los-números-de-propiedad---guión-directo"></a>
 #### 1. Ver todos los números de propiedad - guión directo
@@ -3353,6 +3677,18 @@ int - graphic/type de un artículo o body de un personaje, por ejemplo 0x0EED (3
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-gettype-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetType("lastobject");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-gettype-1-comparar-numérico-type-con-una-constante---guión-directo"></a>
 #### 1. Comparar numérico type con una constante - guión directo
 
@@ -3481,6 +3817,18 @@ Bandera numérica int: 1 — selección interactiva aceptada o transferencia ace
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-grab-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Grab();
+UO.Print("Grab: " + Convert.ToString(result));
+```
+
 <a name="uo-grab-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -3595,6 +3943,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-ismovable-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.IsMovable(UO.GetSerial("lastobject"));
+UO.Print("IsMovable: " + Convert.ToString(result));
+```
 
 <a name="uo-ismovable-1-verifique-el-último-elemento-sin-moverse-guión-directo"></a>
 #### 1. Verifique el último elemento sin moverse: guión directo
@@ -3722,6 +4082,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-isobjectexists-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.IsObjectExists("backpack");
+UO.Print("IsObjectExists: " + Convert.ToString(result));
+```
+
 <a name="uo-isobjectexists-1-comprobar-si-la-mochila-está-disponible---guión-directo"></a>
 #### 1. Comprobar si la mochila está disponible - guión directo
 
@@ -3848,6 +4220,18 @@ int — guardado serial; 0 significa serial no está instalado. No es bool ni gr
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-lastobject-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.LastObject();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-lastobject-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -3968,6 +4352,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-makefakeitem-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.MakeFakeItem");
+UO.MakeFakeItem(0x0E21);
+```
+
 <a name="uo-makefakeitem-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -4081,6 +4477,18 @@ void: sin valor. Activar MassMove significa habilitar la espera de transferencia
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-massmove-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.MassMove");
+UO.MassMove(350, 0);
+```
 
 <a name="uo-massmove-1-habilite-la-transferencia-del-mouse-sin-limitar-el-número-secuencia-de-comandos-directa"></a>
 #### 1. Habilite la transferencia del mouse sin limitar el número: secuencia de comandos directa
@@ -4309,6 +4717,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-moveitem-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.MoveItem("lasttarget");
+UO.Print("MoveItem: " + Convert.ToString(result));
+```
+
 <a name="uo-moveitem-1-todo-el-artículo-de-la-mochila-es-un-guión-directo"></a>
 #### 1. Todo el artículo de la mochila es un guión directo.
 
@@ -4471,6 +4891,18 @@ Transfiere todos los artículos adecuados directamente de un contenedor a otro o
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-moveitems-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.MoveItems("lasttarget", 0x0EED, -1, "backpack", -1, -1, 0, 350);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-moveitems-1-recoge-oro-de-un-cofre-seleccionado-en-una-mochila---guión-directo"></a>
 #### 1. Recoge oro de un cofre seleccionado en una mochila - guión directo
 
@@ -4620,6 +5052,18 @@ string es un nombre conocido por el cliente. Una cadena vacía significa un valo
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-name-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Name();
+UO.Print("Name: " + Convert.ToString(result));
+```
+
 <a name="uo-name-1-mostrar-texto-después-de-iniciar-sesión-script-directo"></a>
 #### 1. Mostrar texto después de iniciar sesión: script directo
 
@@ -4742,6 +5186,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-picking-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Picking();
+UO.Print("Picking: " + Convert.ToString(result));
+```
 
 <a name="uo-picking-1-mostrar-estado---guión-directo"></a>
 #### 1. Mostrar estado - guión directo
@@ -4868,6 +5324,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-receiveobjectname-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.ReceiveObjectName");
+UO.ReceiveObjectName("lasttarget");
+```
+
 <a name="uo-receiveobjectname-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -4979,6 +5447,18 @@ int: marca UO.Timer en décimas de segundo desde el inicio del tiempo de ejecuci
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-ticksuse-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.TicksUse();
+UO.Print("TicksUse: " + Convert.ToString(result));
+```
+
 <a name="uo-ticksuse-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
 
@@ -5083,6 +5563,18 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-updateobject-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.UpdateObject");
+UO.UpdateObject(UO.GetSerial("lasttarget"));
+```
 
 <a name="uo-updateobject-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo
@@ -5207,6 +5699,18 @@ int - serial del primer objeto encontrado, pasado a UseObject o 0. Este no es el
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-usefromground-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.UseFromGround(0x0E75);
+UO.Print("UseFromGround: " + Convert.ToString(result));
+```
+
 <a name="uo-usefromground-1-abrir-una-mochila-tipo-estándar---guión-directo"></a>
 #### 1. Abrir una mochila tipo estándar - guión directo
 
@@ -5315,242 +5819,6 @@ class ScriptScenario
     }
 
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-useitemonmobile"></a>
-## UO.UseItemOnMobile
-
-[Українська](UO-Topic-items#uo-useitemonmobile) · [Русский](RU-UO-Topic-items#uo-useitemonmobile) · [English](EN-UO-Topic-items#uo-useitemonmobile) · [Deutsch](DE-UO-Topic-items#uo-useitemonmobile) · [Français](FR-UO-Topic-items#uo-useitemonmobile) · [Italiano](IT-UO-Topic-items#uo-useitemonmobile) · [Español](ES-UO-Topic-items#uo-useitemonmobile) · [繁體中文](ZH-TW-UO-Topic-items#uo-useitemonmobile) · [日本語](JA-UO-Topic-items#uo-useitemonmobile) · [한국어](KO-UO-Topic-items#uo-useitemonmobile)
-
-<a name="uo-useitemonmobile-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-void UO.UseItemOnMobile(object? arg0, object? arg1);
-```
-
-Prepara el objetivo del personaje y usa el objeto.
-
-<a name="uo-useitemonmobile-parámetros"></a>
-### Parámetros
-
-- `ItemSerial` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
-- `TargetSerial` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
-
-<a name="uo-useitemonmobile-valor-devuelto"></a>
-### Valor devuelto
-
-void - sin valor. Llame en una línea separada; la finalización no confirma la acción del servidor.
-
-<a name="uo-useitemonmobile-comportamiento"></a>
-### Comportamiento
-
-- ExecuteClientApiCompatibility primero llama al puente.WaitTargetObject(TargetSerial), luego al puente.UseObject(ItemSerial). Los argumentos no se intercambian. Estas llamadas de puente directas no actualizan el tiempo de ejecución de TicksTarget/TicksUse.
-- No comprueba el tipo de objetivo/elemento y no espera el cursor. La preparación del objetivo antes de su uso evita que se pierda un objetivo que llega rápidamente, pero el servidor aún determina si la acción es válida.
-
-<a name="uo-useitemonmobile-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-useitemonmobile-1-llamada-directa---guión-directo"></a>
-#### 1. Llamada directa - guión directo
-
-**Parámetros y flujo de ejecución:**
-
-- Prepara el objetivo del personaje y usa el objeto.
-
-```csharp
-UO.UseItemOnMobile("0x40001234", "self");
-```
-
-<a name="uo-useitemonmobile-2-opción-explícita-función-de-script"></a>
-#### 2. Opción explícita: función de script
-
-**Parámetros y flujo de ejecución:**
-
-- ExecuteClientApiCompatibility primero llama al puente.WaitTargetObject(TargetSerial), luego al puente.UseObject(ItemSerial). Los argumentos no se intercambian. Estas llamadas de puente directas no actualizan el tiempo de ejecución de TicksTarget/TicksUse.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var item = UO.GetSerial("lastobject");
-    var mobile = UO.GetSerial("lasttarget");
-    if (Truth(UO.Exists(item)) && Truth(UO.Exists(mobile)))
-    {
-        UO.UseItemOnMobile(item, mobile);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-useitemonmobile-3-función-auxiliar-completa-clase-de-script"></a>
-#### 3. Función auxiliar completa: clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- No comprueba el tipo de objetivo/elemento y no espera el cursor. La preparación del objetivo antes de su uso evita que se pierda un objetivo que llega rápidamente, pero el servidor aún determina si la acción es válida.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var item = UO.GetSerial("lastobject");
-        if (Truth(UO.Exists(item)))
-        {
-            UO.UseItemOnMobile(item, "self");
-            UO.Print(UO.Waiting());
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-useobject"></a>
-## UO.UseObject
-
-[Українська](UO-Topic-items#uo-useobject) · [Русский](RU-UO-Topic-items#uo-useobject) · [English](EN-UO-Topic-items#uo-useobject) · [Deutsch](DE-UO-Topic-items#uo-useobject) · [Français](FR-UO-Topic-items#uo-useobject) · [Italiano](IT-UO-Topic-items#uo-useobject) · [Español](ES-UO-Topic-items#uo-useobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-useobject) · [日本語](JA-UO-Topic-items#uo-useobject) · [한국어](KO-UO-Topic-items#uo-useobject)
-
-<a name="uo-useobject-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-void UO.UseObject(object? arg0);
-```
-
-Solicita el uso de un objeto por serial. Llamadas de puente GameActions.DoubleClick; El artículo no se busca type.
-
-<a name="uo-useobject-parámetros"></a>
-### Parámetros
-
-- `id` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
-- `ObjID` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
-- `serialOrName` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
-
-<a name="uo-useobject-valor-devuelto"></a>
-### Valor devuelto
-
-void - sin valor. Llame en una línea separada; la finalización no confirma la acción del servidor.
-
-<a name="uo-useobject-comportamiento"></a>
-### Comportamiento
-
-- GetObject permite alias; El nombre desconocido da -1. Después de la llamada, el tiempo de ejecución actualiza TicksUse con el valor de UO.Timer; Este es el momento de la solicitud, no la confirmación del servidor.
-- Bridge envía la solicitud en la transmisión del juego. Se aplican las reglas del servidor; No hay espera de confirmación incorporada.
-
-<a name="uo-useobject-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-useobject-1-llamada-directa---guión-directo"></a>
-#### 1. Llamada directa - guión directo
-
-**Parámetros y flujo de ejecución:**
-
-- Solicita el uso de un objeto por serial. Llamadas de puente GameActions.DoubleClick; El artículo no se busca type.
-
-```csharp
-var id = UO.GetSerial("lasttarget");
-if (Truth(UO.Exists(id)))
-{
-    UO.UseObject(id);
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-useobject-2-opción-explícita-función-de-script"></a>
-#### 2. Opción explícita: función de script
-
-**Parámetros y flujo de ejecución:**
-
-- GetObject permite alias; El nombre desconocido da -1. Después de la llamada, el tiempo de ejecución actualiza TicksUse con el valor de UO.Timer; Este es el momento de la solicitud, no la confirmación del servidor.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var id = UO.GetSerial("self");
-    if (Truth(UO.Exists(id)))
-    {
-        UO.UseObject(id);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-useobject-3-función-auxiliar-completa-clase-de-script"></a>
-#### 3. Función auxiliar completa: clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- Bridge envía la solicitud en la transmisión del juego. Se aplican las reglas del servidor; No hay espera de confirmación incorporada.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        ApplyToLoaded(UO.GetSerial("lasttarget"));
-        return null;
-    }
-
-    void ApplyToLoaded(dynamic id)
-    {
-        if (Truth(UO.Exists(id)))
-        {
-            UO.UseObject(id);
-        }
-    }
-
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```

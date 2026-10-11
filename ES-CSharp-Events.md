@@ -6,6 +6,32 @@
 
 `event` permite firmar controladores mediante `+=` y eliminarlos mediante `-=`. El evento es planteado por el tipo que lo declaró. Un controlador de propiedad externa retiene al suscriptor, por lo que la suscripción debe cancelarse cuando ya no sea necesaria.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var source = new Source();
+source.Changed += () => System.Console.WriteLine("Changed");
+source.Raise();
+class Source { public event System.Action? Changed; public void Raise() => Changed?.Invoke(); }
+```
+
+Resultado:
+
+```text
+Changed
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 sealed class Progress
 {
@@ -35,3 +61,4 @@ signal.Raise();
 Estos ejemplos describen eventos de sus propias clases C#. Los eventos del juego los proporciona por separado el anfitrión API; sus nombres, argumentos y ciclos de vida deben coincidir con la documentación del evento específico.
 
 Documentación oficial: [Eventos y controladores - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/).
+

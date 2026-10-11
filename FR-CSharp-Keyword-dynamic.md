@@ -6,6 +6,32 @@
 
 Retarde la sélection des opérations prises en charge jusqu’à l’exécution. Des erreurs de membre manquant se produisent au démarrage.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+dynamic text = "ore";
+System.Console.WriteLine(text.ToUpperInvariant());
+```
+
+Résultat:
+
+```text
+ORE
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

@@ -6,6 +6,33 @@
 
 嘗試轉換引用或可為 null 的值；如果轉換不合適，則傳回 null。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+object value = "ore";
+string? text = value as string;
+System.Console.WriteLine(text ?? "Missing");
+```
+
+結果:
+
+```text
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

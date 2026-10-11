@@ -6,6 +6,27 @@
 
 Modificador de vista previa de jerarquía cerrada: los descendientes inmediatos deben pertenecer al mismo conjunto. El compilador puede analizar la integridad de un cambio realizado por dichos descendientes.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+sealed class Finished { }
+```
+
+Este ejemplo breve usa C# 14. No implementa la construcción en versión preliminar `closed`, que no está disponible aquí.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

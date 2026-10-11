@@ -109,6 +109,8 @@ void - 無結果；未知名稱 CallSub 會導致錯誤，並且會跳過重新�
 <a name="uo-callsub-行為"></a>
 ### 行為
 
+`UO.FunRunning(name) == 0` 也可能在提出取消要求後立即出現，並不表示上一個 callback 的 `finally` 區塊已結束。在上一個工作實際結束前，同一個本地名稱的另一個 `CallSub` 或 `Exec` 會被略過。
+
 - 註冊和任務屬於同一個執行。另一個角色、個人資料或後續運行都有自己的註冊表。
 - RegisterRoutine 接受 `Action`、`Func<Task>` 或帶有Exec 字串參數陣列的委託。刪除註冊不會運行程式碼並阻止進一步搜尋該名稱。
 - 主腳本在需要輔助程序時必須保持活動狀態：完成後，任務將被取消，註冊和訂閱將被釋放。
@@ -124,6 +126,17 @@ void - 無結果；未知名稱 CallSub 會導致錯誤，並且會跳過重新�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-callsub-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+```csharp
+RegisterRoutine("Hello", () => UO.Print("Hello from a routine"));
+UO.CallSub("Hello");
+while (UO.FunRunning("Hello") != 0) await WaitAsync(25);
+```
 
 <a name="uo-callsub-1啟動觀察者並繼續main---直接腳本"></a>
 #### 1。啟動觀察者並繼續Main - 直接腳本
@@ -320,6 +333,18 @@ intYYMMDD：2026-09-30->260930。沒有儲存分隔符號或前導零。它不�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-date-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Date();
+UO.Print("Date: " + Convert.ToString(result));
+```
+
 <a name="uo-date-1命名每日資源收集系列-直接腳本"></a>
 #### 1。命名每日資源收集系列-直接腳本
 
@@ -436,6 +461,8 @@ void：沒有結果。返回控制權並不意味著伺服器啟動或確認遊�
 <a name="uo-exec-行為"></a>
 ### 行為
 
+`UO.FunRunning(name) == 0` 也可能在提出取消要求後立即出現，並不表示上一個 callback 的 `finally` 區塊已結束。在上一個工作實際結束前，同一個本地名稱的另一個 `CallSub` 或 `Exec` 會被略過。
+
 - 首先檢查本地註冊表RegisterRoutine。支援“Name args”、“exec Name args”和“_exec Name args”。委託接收string[]：參數42保留字串“42”，“00123”保留前導零。單引號或雙引號將參數與空格連接起來； '' 指定一個空字串。未閉合的引用會導致錯誤。在這條路線中，反斜線按字面意思保留；不要在預先編寫的命令文本中使用 C# 轉義語法。
 - 本地委託異步運行。要等待它完成，請使用FunRunning和WaitAsync。重新啟動活動名稱不會建立副本，也不會消除暫停。幫助程式錯誤在檢查點傳遞到主腳本。
 - 明確載入的檔案條目由目前管理器啟動，具有自己的 Args 和生命週期。僅接受啟動請求並不表示文件已完成工作。
@@ -451,6 +478,17 @@ void：沒有結果。返回控制權並不意味著伺服器啟動或確認遊�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-exec-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+```csharp
+RegisterRoutine("Hello", () => UO.Print("Hello from a routine"));
+UO.Exec("exec Hello");
+while (UO.FunRunning("Hello") != 0) await WaitAsync(25);
+```
 
 <a name="uo-exec-1使用選定的技能-直接腳本"></a>
 #### 1。使用選定的技能-直接腳本
@@ -588,6 +626,8 @@ int：1 - 滿足條件，0 - 不滿足。如果多項檢查需要，則儲存一
 <a name="uo-funrunning-行為"></a>
 ### 行為
 
+`UO.FunRunning(name) == 0` 也可能在提出取消要求後立即出現，並不表示上一個 callback 的 `finally` 區塊已結束。在上一個工作實際結束前，同一個本地名稱的另一個 `CallSub` 或 `Exec` 會被略過。
+
 - 註冊和任務屬於同一個執行。另一個角色、個人資料或後續運行都有自己的註冊表。
 - RegisterRoutine 接受 `Action`、`Func<Task>` 或帶有Exec 字串參數陣列的委託。刪除註冊不會運行程式碼並阻止進一步搜尋該名稱。
 - 主腳本在需要輔助程序時必須保持活動狀態：完成後，任務將被取消，註冊和訂閱將被釋放。
@@ -603,6 +643,18 @@ int：1 - 滿足條件，0 - 不滿足。如果多項檢查需要，則儲存一
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-funrunning-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+```csharp
+RegisterRoutine("Hello", async () => await WaitAsync(100));
+UO.CallSub("Hello");
+UO.Print("Running flag: " + UO.FunRunning("Hello"));
+while (UO.FunRunning("Hello") != 0) await WaitAsync(25);
+```
 
 <a name="uo-funrunning-1運行註冊的觀察者而不覆蓋---直接腳本"></a>
 #### 1。運行註冊的觀察者而不覆蓋 - 直接腳本
@@ -746,6 +798,18 @@ int 1 — PauseScriptsOnDisconnect 已啟用； 0 - 停用。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getpausescriptondisconnectstatus-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetPauseScriptOnDisconnectStatus();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getpausescriptondisconnectstatus-1讀取設定-直接腳本"></a>
 #### 1。讀取設定-直接腳本
 
@@ -851,6 +915,18 @@ string：顯示名稱，如果沒有索引則為「」。現有啟動也可以�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getscriptname-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetScriptName(0);
+UO.Print("GetScriptName: " + Convert.ToString(result));
+```
 
 <a name="uo-getscriptname-1第一次呼叫和結果---直接腳本"></a>
 #### 1。第一次呼叫和結果 - 直接腳本
@@ -979,6 +1055,18 @@ string：來源檔案的儲存路徑，如果沒有索引則為「」。運行�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getscriptpath-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetScriptPath(0);
+UO.Print("GetScriptPath: " + Convert.ToString(result));
+```
 
 <a name="uo-getscriptpath-1第一次呼叫和結果---直接腳本"></a>
 #### 1。第一次呼叫和結果 - 直接腳本
@@ -1112,6 +1200,18 @@ int - 狀態碼：0 = 否/未知，1 = 正在運行，2 = 暫停。這不是bool
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getscriptstate-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetScriptState(0);
+UO.Print("GetScriptState: " + Convert.ToString(result));
+```
 
 <a name="uo-getscriptstate-1第一次呼叫和結果---直接腳本"></a>
 #### 1。第一次呼叫和結果 - 直接腳本
@@ -1256,6 +1356,18 @@ int >= 0：活動運行的數量，包括暫停的運行。這是一個數量，
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getscriptscount-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetScriptsCount();
+UO.Print("GetScriptsCount: " + Convert.ToString(result));
+```
+
 <a name="uo-getscriptscount-1第一次呼叫和結果---直接腳本"></a>
 #### 1。第一次呼叫和結果 - 直接腳本
 
@@ -1382,6 +1494,18 @@ int 陣列：索引 0..N-1 或空數組。這些元素是數字，而不是名�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getscriptslist-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetScriptsList();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getscriptslist-1第一次呼叫和結果---直接腳本"></a>
 #### 1。第一次呼叫和結果 - 直接腳本
@@ -1528,6 +1652,18 @@ int: 1 (true) 若 Process.Start 回傳一個進程物件；否則0（false）。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-launch-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Launch("loot-report.txt");
+UO.Print("Launch: " + Convert.ToString(result));
+```
+
 <a name="uo-launch-1打開現成的挖礦報告-直接腳本"></a>
 #### 1。打開現成的挖礦報告-直接腳本
 
@@ -1638,6 +1774,17 @@ void - 無回傳值。不要將呼叫與 true/1 進行比較。透過單獨讀�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-pauseresumescript-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+```csharp
+for (int index = 0; index < UO.GetScriptsCount(); index++)
+    if (UO.GetScriptName(index) == "Worker")
+    { UO.PauseResumeScript(index); break; }
+```
 
 <a name="uo-pauseresumescript-1按名稱切換暫停---直接腳本"></a>
 #### 1。按名稱切換暫停 - 直接腳本
@@ -1826,6 +1973,17 @@ void - 無值。在单独的行上调用，没有 var 结果 = 并且不与 true
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-setevent-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+```csharp
+RegisterRoutine("HealthChanged", () => UO.Print("HP changed"));
+UO.SetEvent("ChangeHitPoints", true, false, "HealthChanged");
+await WaitAsync(5000);
+```
 
 <a name="uo-setevent-1死亡後取消一次不完整的目標---直接腳本"></a>
 #### 1。死亡後取消一次不完整的目標 - 直接腳本
@@ -2020,6 +2178,17 @@ void - 無值。在单独的行上调用，没有 var 结果 = 并且不与 true
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-seteventproc-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+```csharp
+RegisterRoutine("HealthChanged", () => UO.Print("HP changed"));
+UO.SetEventProc("ChangeHitPoints", "HealthChanged");
+await WaitAsync(5000);
+```
+
 <a name="uo-seteventproc-1监控10秒的健康变化---直接脚本"></a>
 #### 1。监控10秒的健康变化 - 直接脚本
 
@@ -2204,6 +2373,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-setpausescriptondisconnectstatus-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.SetPauseScriptOnDisconnectStatus");
+UO.SetPauseScriptOnDisconnectStatus(1);
+```
+
 <a name="uo-setpausescriptondisconnectstatus-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -2306,6 +2487,17 @@ void - 無回傳值。不要將呼叫與 true/1 進行比較。透過單獨讀�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-setscriptname-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+```csharp
+for (int index = 0; index < UO.GetScriptsCount(); index++)
+    if (UO.GetScriptName(index) == "Worker")
+    { UO.SetScriptName(index, "Worker renamed"); break; }
+```
 
 <a name="uo-setscriptname-1給任務一個清晰的名字直接腳本"></a>
 #### 1。給任務一個清晰的名字－直接腳本
@@ -2474,6 +2666,18 @@ int：自接受運行以來的活動運行數； 65535 (0xFFFF) ​​= 啟動�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-startscript-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.StartScript("Scripts/Worker.csx");
+UO.Print("StartScript: " + Convert.ToString(result));
+```
+
 <a name="uo-startscript-1第一次呼叫和結果---直接腳本"></a>
 #### 1。第一次呼叫和結果 - 直接腳本
 
@@ -2616,6 +2820,18 @@ void - 無回傳值。不要將呼叫與 true/1 進行比較。透過單獨讀�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-stopallscripts-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.StopAllScripts");
+UO.StopAllScripts();
+```
+
 <a name="uo-stopallscripts-1無條件一般停止-直接腳本"></a>
 #### 1。無條件一般停止-直接腳本
 
@@ -2727,6 +2943,17 @@ void - 無回傳值。不要將呼叫與 true/1 進行比較。透過單獨讀�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-stopscript-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+```csharp
+for (int index = 0; index < UO.GetScriptsCount(); index++)
+    if (UO.GetScriptName(index) == "Worker")
+    { UO.StopScript(index); break; }
+```
 
 <a name="uo-stopscript-1停止一個過程---直接腳本"></a>
 #### 1。停止一個過程 - 直接腳本
@@ -2902,6 +3129,16 @@ int：1 - 滿足條件，0 - 不滿足。如果多項檢查需要，則儲存一
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-subexists-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+```csharp
+RegisterRoutine("Hello", () => UO.Print("Hello"));
+UO.Print("Registered flag: " + UO.SubExists("Hello"));
+```
 
 <a name="uo-subexists-1運行可用的可選過程---直接腳本"></a>
 #### 1。運行可用的可選過程 - 直接腳本
@@ -3080,7 +3317,7 @@ void UO.Terminate(object? arg0);
 <a name="uo-terminate-參數"></a>
 ### 參數
 
-- `subrutineName` - 可選字串：正在運行的過程的名稱，例如 Harvest；或目錄中的確切金鑰，例如harvest.csx::Main。大小寫並不重要。 「all」表示停止所有，相當於UO.TerminateAll()。空字串與無參數一樣，選擇最後一個運行的過程。未知的非空名稱不會阻止任何事情。
+- `subrutineName` — 選用字串。省略參數或傳入空字串會選取最後啟動的檔案；"all" 會要求取消所有執行。C# 檔案請使用目錄中的確切鍵，例如 `harvest.csx::Main`。`Harvest` 這類本地 callback 名稱只有在使用 `RegisterRoutine` 明確註冊後才有效。一個檔案有一個 `Main` 入口；類別中的各個方法不會自動成為可獨立啟動的程序。
 
 <a name="uo-terminate-傳回值"></a>
 ### 傳回值
@@ -3089,6 +3326,8 @@ void：此指令不傳回數字，也不等待工作執行緒終止。她立即�
 
 <a name="uo-terminate-行為"></a>
 ### 行為
+
+`UO.FunRunning(name) == 0` 也可能在提出取消要求後立即出現，並不表示上一個 callback 的 `finally` 區塊已結束。在上一個工作實際結束前，同一個本地名稱的另一個 `CallSub` 或 `Exec` 會被略過。
 
 - UO.Terminate() 按運行順序而不是按名稱、編輯器行、上次操作時間或顯示順序選擇過程。暫停的過程也被視為正在運行。
 - 屬於本次運行的本地目標被清除，剩餘的自動路徑被取消。運動取消是在遊戲線程上進行的；如果該路線已被其他跑步或用戶替​​換，則前所有者不會停止該路線。發送到伺服器的步驟不會被撤回。
@@ -3100,29 +3339,33 @@ void：此指令不傳回數字，也不等待工作執行緒終止。她立即�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+C# 檔案請使用目錄中的確切鍵，例如 `harvest.csx::Main`。`Harvest` 這類本地 callback 名稱只有在使用 `RegisterRoutine` 明確註冊後才有效。一個檔案有一個 `Main` 入口；類別中的各個方法不會自動成為可獨立啟動的程序。
+
+<a name="uo-terminate-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+```csharp
+UO.Terminate("harvest.csx::Main");
+UO.Print("Cancellation requested for harvest.csx::Main");
+```
+
 <a name="uo-terminate-1停止按名字收割留下其他程式直接腳本"></a>
 #### 1。停止按名字收割，留下其他程式－直接腳本
 
-**參數與執行流程：**
-
-- 單一參數subrutineName接收值procedureName，即字串Harvest。
-- 所有同時執行的名為 Harvest 的程式都會收到取消，包括來自不同檔案的取消。具有不同名稱的過程（例如 Heal）將繼續運行。
-- Print表示取消請求已發送，而不是確認所有執行緒完成。此實用方法必須能夠運作；當禁止並行程式有效時，直接在命令巨集中使用相同的UO.Terminate("Harvest")。
+這會要求取消已在執行的 `harvest.csx::Main`。訊息不代表其 `finally` 已完成，也不會回復已執行的遊戲動作。
 
 ```csharp
-var procedureName = "Harvest";
+var procedureName = "harvest.csx::Main";
 UO.Terminate(procedureName);
-UO.Print("Cancellation requested for Harvest");
+UO.Print("Cancellation requested for harvest.csx::Main");
 ```
 
 <a name="uo-terminate-2僅從特定檔案中選擇-main---腳本函數"></a>
 #### 2。僅從特定檔案中選擇 Main - 腳本函數
 
-**參數與執行流程：**
-
-- subrutineName 參數接收完整金鑰harves.csx::Main：與 Autoload 相關的檔案名稱、兩個冒號和流程名稱。
-- 將範例密鑰替換為您的流程的確切密鑰。對於同名的第二個廣告，目錄可能包含後綴#2。
-- 此键与heal.csx::Main 不匹配：另一个文件仍在运行。如果未找到密鑰，則不選擇隨機過程。
+確切鍵 `harvest.csx::Main` 與 `heal.csx::Main` 不同。請換成已載入檔案的鍵。`#2` 等任意後綴不會建立另一個入口。
 
 ```csharp
 return await RunScenarioAsync();
@@ -3138,11 +3381,7 @@ async Task<object?> RunScenarioAsync()
 <a name="uo-terminate-3透過-exec---腳本類別相容控制台形式"></a>
 #### 3。透過 Exec - 腳本類別相容控制台形式
 
-**參數與執行流程：**
-
-- UO.Exec 接收一串指令參數。在該行內部，terminate 是一個命令，Harvest 是其唯一帶有過程名稱的參數。
-- 這與UO.Terminate("Harvest")相同的停止請求。在遊戲聊天中，標準前綴是，終止收穫。
-- 不要添加檔案名稱而不是沒有 ::; 的過程名稱。分隔符號。為了精確選擇，請使用上一個範例的形式。
+字串 `terminate harvest.csx::Main` 透過 `UO.Exec` 傳入相同的鍵。含空白的鍵必須在指令字串中加上引號。
 
 ```csharp
 return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
@@ -3164,7 +3403,7 @@ class ScriptScenario
 
     async public Task<object?> RunScenarioAsync()
     {
-        var command = "terminate Harvest";
+        var command = "terminate harvest.csx::Main";
         UO.Exec(command);
         UO.Print("Stop command sent");
         return null;
@@ -3223,6 +3462,18 @@ void：沒有結果。該命令請求取消所有當前運行，並將控制權�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-terminateall-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.TerminateAll");
+UO.TerminateAll();
+```
 
 <a name="uo-terminateall-1停止所有腳本檢查工作腳本內部---直接腳本"></a>
 #### 1。停止所有腳本檢查工作腳本內部 - 直接腳本
@@ -3364,6 +3615,18 @@ int HHMMSS、0..235959 具有有效的分鐘和秒。 07:29:35 -> 72935；午夜
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-time-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Time();
+UO.Print("Time: " + Convert.ToString(result));
+```
+
 <a name="uo-time-1顯示各個時間欄位---直接腳本"></a>
 #### 1。顯示各個時間欄位 - 直接腳本
 
@@ -3501,6 +3764,18 @@ int0..2147483647；單位是100毫秒。在 399 毫秒3 將返回。這是時鐘
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-timer-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Timer();
+UO.Print("Timer: " + Convert.ToString(result));
+```
 
 <a name="uo-timer-1測量操作的持續時間---直接腳本"></a>
 #### 1。測量操作的持續時間 - 直接腳本
@@ -3662,6 +3937,18 @@ await WaitAsync(100);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-wait-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.Wait");
+UO.Wait(250);
+```
+
 <a name="uo-wait-1-uowait---1---直接脚本"></a>
 #### 1。 UO.Wait - 1 - 直接脚本
 
@@ -3798,6 +4085,18 @@ int 1 - 存在未取消的物件、方塊的延遲目標或取消下一個瞄準
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-waiting-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Waiting();
+UO.Print("Waiting: " + Convert.ToString(result));
+```
 
 <a name="uo-waiting-1檢查準備-直接腳本"></a>
 #### 1。檢查準備-直接腳本

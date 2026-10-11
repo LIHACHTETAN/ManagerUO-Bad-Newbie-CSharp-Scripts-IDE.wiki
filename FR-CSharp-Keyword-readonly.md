@@ -6,6 +6,32 @@
 
 Interdit le remplacement de champ après l'initialisation ou le constructeur ; décrit également les structures immuables et l'accès aux références en lecture seule.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item(7).Count);
+class Item { public readonly int Count; public Item(int count) { Count = count; } }
+```
+
+Résultat:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

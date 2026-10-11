@@ -6,6 +6,27 @@
 
 更新されたメモリ安全性モデルのプレビュー修飾子: 作成者は、呼び出し元の安全でないコンテキストを必要としない宣言を明示的にマークします。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+class ManagedValue { public int Count { get; set; } }
+```
+
+この短い例は C# 14 を使用します。ここでは非対応のプレビュー構文 `safe` は実装していません。
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

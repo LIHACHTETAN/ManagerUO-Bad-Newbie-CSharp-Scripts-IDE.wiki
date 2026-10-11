@@ -6,6 +6,33 @@
 
 特に例外中に、終了試行時に最終アクションを実行します。クラッシュした場合の保証はありません。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+try { System.Console.WriteLine("Work"); }
+finally { System.Console.WriteLine("Cleanup"); }
+```
+
+結果:
+
+```text
+Work
+Cleanup
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

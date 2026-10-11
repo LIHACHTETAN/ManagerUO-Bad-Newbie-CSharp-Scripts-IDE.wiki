@@ -6,6 +6,34 @@
 
 Indicates areas that the editor can collapse. Does not create a new scope and does not affect runtime behavior.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#region Report
+int count = 3;
+System.Console.WriteLine(count);
+#endregion
+```
+
+Result:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

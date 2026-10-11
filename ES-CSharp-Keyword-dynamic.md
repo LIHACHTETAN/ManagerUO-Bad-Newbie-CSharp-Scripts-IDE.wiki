@@ -6,6 +6,32 @@
 
 Retrasa la selección de operaciones admitidas hasta su ejecución. Se producen errores de miembros faltantes al inicio.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+dynamic text = "ore";
+System.Console.WriteLine(text.ToUpperInvariant());
+```
+
+Resultado:
+
+```text
+ORE
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

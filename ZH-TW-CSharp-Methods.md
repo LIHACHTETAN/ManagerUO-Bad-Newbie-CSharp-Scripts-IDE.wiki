@@ -6,6 +6,30 @@
 
 此方法聲明結果類型、名稱和參數。 `void`表示沒有結果；其他方法透過`return`傳回值。重載的參數不同。命名參數和可選參數指的是具體的方法宣告。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Double(int value) => value * 2;
+System.Console.WriteLine(Double(4));
+```
+
+結果:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 string MakeMessage(string name, int count = 1)
 {
@@ -32,3 +56,4 @@ UO.Print($"Current={current}, parsed={parsed}, result={result}");
 ```
 
 官方文件：[方法、參數和本地函數 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/methods)。
+

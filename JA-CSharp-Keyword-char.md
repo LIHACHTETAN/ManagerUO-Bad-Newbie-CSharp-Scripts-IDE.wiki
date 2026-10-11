@@ -6,6 +6,32 @@
 
 1 つの 16 ビット コード要素 UTF ～ 16。シンボルは一重引用符で囲まれています。 1 つの Unicode 文字は複数の要素で構成されます。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+char letter = 'A';
+System.Console.WriteLine((int)letter);
+```
+
+結果:
+
+```text
+65
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

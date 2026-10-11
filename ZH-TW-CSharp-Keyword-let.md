@@ -6,6 +6,34 @@
 
 計算 LINQ 查詢的每個元素的中間值並為其指定名稱。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values let doubled = n * 2 select doubled;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+結果:
+
+```text
+2,4,6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

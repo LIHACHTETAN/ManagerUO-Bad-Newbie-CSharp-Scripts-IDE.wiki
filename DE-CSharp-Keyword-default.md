@@ -4,7 +4,34 @@
 
 [Handbuch C#](DE-CSharp-Complete-Reference) · [Praktischer Leitfaden](DE-CSharp-Language-Manual)
 
-Gibt den Anfangswert des Typs, des Fallback-Switch-Zweigs oder der Schnittstellenmethodenimplementierung an.
+`default` liefert den Standardwert eines Typs oder definiert den Auffangzweig von `switch`. Die Einschränkung `where T : default` gilt für eine Überschreibung einer generischen Methode oder eine explizite Schnittstellenimplementierung; sie deklariert keinen Schnittstellenmethodenrumpf.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = default;
+string? name = default;
+System.Console.WriteLine($"{count}:{name is null}");
+```
+
+Ergebnis:
+
+```text
+0:True
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

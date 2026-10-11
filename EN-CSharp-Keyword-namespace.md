@@ -6,6 +6,28 @@
 
 Organizes types and prevents name conflicts. You can use a block or file-scoped declaration.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+namespace MyTools;
+class Item { public string Name => "Ore"; }
+```
+
+Declaration only: this code compiles as a library; call it from Main to run it.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

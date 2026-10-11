@@ -6,6 +6,32 @@
 
 `for` задає початкову дію, умову та зміну; `foreach` перебирає послідовність; `while` перевіряє умову до ітерації; `do` - після неї. `break` завершує цикл, `continue` переходить до наступної ітерації, `return` виходить із методу або сценарію.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+for (int i = 0; i < 3; i++)
+    System.Console.WriteLine(i);
+```
+
+Результат:
+
+```text
+0
+1
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 for (int attempt = 1; attempt <= 3; attempt++)
 {
@@ -39,3 +65,4 @@ do
 Нескінченні фонові сценарії повинні мати зрозумілу умову зупинки та очікування, коли очікують на зовнішній стан. `goto` існує в мові, але звичайні цикли та методи зазвичай ясніше.
 
 Офіційна документація: [Цикли, break, continue та return - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements).
+

@@ -6,6 +6,33 @@
 
 Itera los elementos de la secuencia; await foreach lee una secuencia asincrónica.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string[] names = ["ore", "wood"];
+foreach (string name in names) System.Console.WriteLine(name);
+```
+
+Resultado:
+
+```text
+ore
+wood
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

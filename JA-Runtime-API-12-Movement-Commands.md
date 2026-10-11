@@ -224,7 +224,7 @@ Unequip を使用して Hat レイヤーからアイテムを削除します。�
 Unequip を介してリングレイヤーからアイテムを削除します。
 
 <a id="api-uo-removeuserstatic"></a>
-### [UO.RemoveUserStatic](JA-UO-Topic-world-geometry#uo-removeuserstatic)
+### [UO.RemoveUserStatic](JA-UO-Topic-world-geometry-Part-2#uo-removeuserstatic)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 

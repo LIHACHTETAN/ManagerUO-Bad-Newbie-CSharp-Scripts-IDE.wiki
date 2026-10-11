@@ -6,6 +6,33 @@
 
 Déclarez des valeurs entières nommées. Flags décrit les bits indépendants, mais ne vérifie pas automatiquement si les valeurs sont valides.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+State state = State.Ready;
+System.Console.WriteLine(state);
+enum State { Idle, Ready }
+```
+
+Résultat:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

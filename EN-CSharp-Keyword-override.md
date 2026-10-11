@@ -4,7 +4,35 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-Replaces the inherited virtual or abstract implementation. The challenge remains polymorphic.
+Replaces an inherited virtual or abstract implementation. Calls through the base type remain polymorphic.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Animal animal = new Dog();
+System.Console.WriteLine(animal.Sound());
+class Animal { public virtual string Sound() => "?"; }
+class Dog : Animal { public override string Sound() => "Woof"; }
+```
+
+Result:
+
+```text
+Woof
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

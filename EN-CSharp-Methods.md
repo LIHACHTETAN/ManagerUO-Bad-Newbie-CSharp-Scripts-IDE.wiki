@@ -6,6 +6,30 @@
 
 The method declares the result type, name and parameters. `void` means no result; other methods return a value via `return`. Overloads differ in parameters. Named and optional parameters refer to the specific method declaration.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Double(int value) => value * 2;
+System.Console.WriteLine(Double(4));
+```
+
+Result:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 string MakeMessage(string name, int count = 1)
 {
@@ -32,3 +56,4 @@ UO.Print($"Current={current}, parsed={parsed}, result={result}");
 ```
 
 Official documentation: [Methods, parameters, and local functions - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/methods).
+

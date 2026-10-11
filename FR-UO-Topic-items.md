@@ -12,7 +12,7 @@ Propriétés, utilisation et transfert des objets. Serial sélectionne un élém
 | --- | --- |
 | Item Properties | [UO.GetSerial](FR-UO-Topic-items#uo-getserial) · [UO.GetType](FR-UO-Topic-items#uo-gettype) · [UO.GetGraphic](FR-UO-Topic-items#uo-getgraphic) · [UO.GetColor](FR-UO-Topic-items#uo-getcolor) · [UO.GetQuantity](FR-UO-Topic-items#uo-getquantity) · [UO.GetName](FR-UO-Topic-items#uo-getname) · [UO.GetTooltip](FR-UO-Topic-items#uo-gettooltip) · [UO.ContainerOf](FR-UO-Topic-containers#uo-containerof) · [UO.GetParent](FR-UO-Topic-containers#uo-getparent) · [UO.GetLayer](FR-UO-Topic-items#uo-getlayer) · [UO.IsMovable](FR-UO-Topic-items#uo-ismovable) · [UO.GetX](FR-UO-Topic-world-geometry#uo-getx) · [UO.GetY](FR-UO-Topic-world-geometry#uo-gety) · [UO.GetZ](FR-UO-Topic-world-geometry#uo-getz) |
 | Trouver des objets | [UO.FindType](FR-UO-Topic-search#uo-findtype) · [UO.FindTypeEx](FR-UO-Topic-search#uo-findtypeex) · [UO.FindTypesArrayEx](FR-UO-Topic-search#uo-findtypesarrayex) · [UO.FindItem](FR-UO-Topic-search#uo-finditem) · [UO.FindAnyType](FR-UO-Topic-search#uo-findanytype) · [UO.FindAtCoord](FR-UO-Topic-search#uo-findatcoord) · [UO.FindList](FR-UO-Topic-search#uo-findlist) · [UO.FindDistance](FR-UO-Topic-search#uo-finddistance) · [UO.FindVertical](FR-UO-Topic-search#uo-findvertical) |
-| Utiliser des éléments | [UO.UseObject](FR-UO-Topic-items#uo-useobject) · [UO.UseType](FR-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](FR-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](FR-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](FR-UO-Topic-items#uo-useitemonmobile) |
+| Utiliser des éléments | [UO.UseObject](FR-UO-Topic-items-Part-2#uo-useobject) · [UO.UseType](FR-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](FR-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](FR-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](FR-UO-Topic-items-Part-2#uo-useitemonmobile) |
 | Moving Articles | [UO.Grab](FR-UO-Topic-items#uo-grab) · [UO.Drag](FR-UO-Topic-items#uo-drag) · [UO.Drop](FR-UO-Topic-items#uo-drop) · [UO.MoveItem](FR-UO-Topic-items#uo-moveitem) · [UO.MoveItems](FR-UO-Topic-items#uo-moveitems) · [UO.MassMove](FR-UO-Topic-items#uo-massmove) · [UO.EmptyContainer](FR-UO-Topic-items#uo-emptycontainer) |
 | Ground Articles | [UO.GetWorldItems](FR-UO-Topic-search#uo-getworlditems) · [UO.FindType](FR-UO-Topic-search#uo-findtype) · [UO.CountGround](FR-UO-Topic-search#uo-countground) · [UO.MoveItem](FR-UO-Topic-items#uo-moveitem) |
 | Articles de conteneur | [UO.GetContent](FR-UO-Topic-containers#uo-getcontent) · [UO.FindTypeEx](FR-UO-Topic-search#uo-findtypeex) · [UO.OpenContainer](FR-UO-Topic-containers#uo-opencontainer) |
@@ -28,7 +28,7 @@ Propriétés, utilisation et transfert des objets. Serial sélectionne un élém
 
 ### Utiliser des objets
 
-[UO.UseObject](FR-UO-Topic-items#uo-useobject) · [UO.UseType](FR-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](FR-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](FR-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](FR-UO-Topic-items#uo-useitemonmobile) · [UO.ClickOnObject](FR-UO-Topic-items#uo-clickonobject) · [UO.TicksUse](FR-UO-Topic-items#uo-ticksuse)
+[UO.UseObject](FR-UO-Topic-items-Part-2#uo-useobject) · [UO.UseType](FR-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](FR-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](FR-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](FR-UO-Topic-items-Part-2#uo-useitemonmobile) · [UO.ClickOnObject](FR-UO-Topic-items#uo-clickonobject) · [UO.TicksUse](FR-UO-Topic-items#uo-ticksuse)
 
 ### Moving Articles
 
@@ -111,6 +111,18 @@ Stocke un objet nommé serial pour une utilisation ultérieure par les scripts. 
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-addobject-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.AddObject");
+UO.AddObject("target");
+```
 
 <a name="uo-addobject-1-enregistrez-serial-dun-élément-connu-sous-un-nom-pratique---scénario-direct"></a>
 #### 1. Enregistrez serial d'un élément connu sous un nom pratique. - scénario direct
@@ -213,6 +225,18 @@ void - aucune valeur de retour. Écrivez sur une ligne séparée, sans résultat
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-addtype-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.AddType");
+UO.AddType("my_tool");
+```
 
 <a name="uo-addtype-1-récupérez-une-pile-dor-trouvée---script-direct"></a>
 #### 1. Récupérez une pile d'or trouvée - script direct
@@ -353,6 +377,18 @@ void - aucune valeur de retour.
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-clickonobject-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.ClickOnObject");
+UO.ClickOnObject("self");
+```
+
 <a name="uo-clickonobject-1-cliquez-sur-le-personnage---script-direct"></a>
 #### 1. Cliquez sur le personnage - script direct
 
@@ -463,6 +499,18 @@ void - aucune valeur de retour.
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-deleteobject-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.DeleteObject");
+UO.DeleteObject("temporary");
+```
+
 <a name="uo-deleteobject-1-supprimer-le-nom-créé---script-direct"></a>
 #### 1. Supprimer le nom créé - script direct
 
@@ -572,6 +620,18 @@ Avec les arguments 1..3 int : 1 — la demande de levage a été acceptée par 
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-drag-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Drag("lasttarget");
+UO.Print("Drag: " + Convert.ToString(result));
+```
 
 <a name="uo-drag-1-ramassez-la-pile-entière-et-mettez-la-dans-votre-sac-à-dos---script-direct"></a>
 #### 1. Ramassez la pile entière et mettez-la dans votre sac à dos - script direct
@@ -709,6 +769,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-dragitem-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.DragItem("lasttarget", 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-dragitem-1-augmenter-la-pile-entière---script-direct"></a>
 #### 1. Augmenter la pile entière - script direct
 
@@ -845,6 +917,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-drop-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Drop("lasttarget");
+UO.Print("Drop: " + Convert.ToString(result));
+```
+
 <a name="uo-drop-1-toute-la-pile-est-sous-vos-pieds---un-script-direct"></a>
 #### 1. Toute la pile est sous vos pieds - un script direct
 
@@ -944,6 +1028,18 @@ int 0/1 — état actuel après un éventuel enregistrement ; les deux formes re
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-dropcheckcoord-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.DropCheckCoord();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-dropcheckcoord-1-indicateur-de-lecture---script-direct"></a>
 #### 1. Indicateur de lecture - script direct
@@ -1045,6 +1141,18 @@ Sans argument int avec le courant GrabDelay. Le formulaire de saisie renvoie nul
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-dropdelay-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.DropDelay();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-dropdelay-1-délai-de-lecture---script-direct"></a>
 #### 1. Délai de lecture - script direct
@@ -1148,6 +1256,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-drophere-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.DropHere(UO.LastTarget());
+UO.Print("DropHere: " + Convert.ToString(result));
+```
 
 <a name="uo-drophere-1-lancer-un-objet-connu---script-direct"></a>
 #### 1. Lancer un objet connu - script direct
@@ -1267,6 +1387,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-dropitem-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.DropItem("backpack", -1, -1, 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-dropitem-1-espace-sac-à-dos-automatique---script-direct"></a>
 #### 1. Espace sac à dos automatique - script direct
@@ -1389,6 +1521,18 @@ void - aucune valeur de retour.
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-dye-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.Dye");
+UO.Dye(UO.LastObject());
+```
+
 <a name="uo-dye-1-utiliser-un-objet-de-teinture--script-direct"></a>
 #### 1. Utiliser un objet de teinture – Script direct
 
@@ -1507,6 +1651,18 @@ void - aucune valeur de retour.
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-easyobject-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.EasyObject");
+UO.EasyObject("last-used");
+```
+
 <a name="uo-easyobject-1-enregistrer-le-dernier-objet---script-direct"></a>
 #### 1. Enregistrer le dernier objet - script direct
 
@@ -1613,6 +1769,18 @@ int : 1 si la source n'était pas vide et qu'une demande de transfert pouvait ê
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-emptycontainer-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.EmptyContainer(350);
+UO.Print("EmptyContainer: " + Convert.ToString(result));
+```
 
 <a name="uo-emptycontainer-1-sélectionnez-un-coffre-ou-un-cadavre-avec-un-viseur-et-transférez-le-dans-le-sac-à-dos---script-direct"></a>
 #### 1. Sélectionnez un coffre ou un cadavre avec un viseur et transférez-le dans le sac à dos - script direct
@@ -1767,6 +1935,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-exists-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Exists("backpack");
+UO.Print("Exists: " + Convert.ToString(result));
+```
+
 <a name="uo-exists-1-vérifiez-si-le-sac-à-dos-est-disponible---script-direct"></a>
 #### 1. Vérifiez si le sac à dos est disponible - script direct
 
@@ -1892,6 +2072,18 @@ void - aucune valeur de retour.
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-forget-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.Forget");
+UO.Forget("temporary");
+```
+
 <a name="uo-forget-1-supprimer-le-nom-temporaire---script-direct"></a>
 #### 1. Supprimer le nom temporaire - script direct
 
@@ -1992,6 +2184,18 @@ string — texte du champ Titre pour Mobile. Chaîne vide si le titre est inconn
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getaltname-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetAltName("self");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getaltname-1-titre-de-votre-personnage---script-direct"></a>
 #### 1. Titre de votre personnage - script direct
@@ -2115,6 +2319,18 @@ string de la forme "0x0481" - code hue/couleur, quatre chiffres hexadécimaux ap
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-getcolor-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetColor("lastobject");
+UO.Print("GetColor: " + Convert.ToString(result));
+```
+
 <a name="uo-getcolor-1-découvrez-la-couleur-du-dernier-élément---script-direct"></a>
 #### 1. Découvrez la couleur du dernier élément - script direct
 
@@ -2232,6 +2448,18 @@ int - Entity.Flags d'origine. L'entité inconnue/manquante renvoie 0 ; c'est un
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-getflags-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetFlags("self");
+UO.Print("GetFlags: " + Convert.ToString(result));
+```
+
 <a name="uo-getflags-1-marquez-vous---script-direct"></a>
 #### 1. Marquez-vous - script direct
 
@@ -2339,6 +2567,18 @@ string de la forme "0x0EED" - objet graphique type/body. Ce n'est pas un ID/seri
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getgraphic-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetGraphic();
+UO.Print("GetGraphic: " + Convert.ToString(result));
+```
 
 <a name="uo-getgraphic-1-vérifiez-le-type-délément-trouvé---script-direct"></a>
 #### 1. Vérifiez le type d'élément trouvé - script direct
@@ -2454,6 +2694,18 @@ string est le nom du calque, tel que "Rhand", "Lhand", "Hat", "Bpack" ou "Mount"
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getlayer-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetLayer("backpack");
+UO.Print("GetLayer: " + Convert.ToString(result));
+```
 
 <a name="uo-getlayer-1-déterminer-le-calque-dun-objet-dans-la-main-droite---script-direct"></a>
 #### 1. Déterminer le calque d'un objet dans la main droite - script direct
@@ -2588,6 +2840,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getlocked-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetLocked("self");
+UO.Print("GetLocked: " + Convert.ToString(result));
+```
 
 <a name="uo-getlocked-1-vérifiez-votre-propre-état---script-direct"></a>
 #### 1. Vérifiez votre propre état - script direct
@@ -2727,6 +2991,18 @@ string — nom de l'objet. Un objet inconnu ou un nom qui n'a pas encore été o
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-getname-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetName();
+UO.Print("GetName: " + Convert.ToString(result));
+```
+
 <a name="uo-getname-1-imprimer-le-nom-du-personnage---script-direct"></a>
 #### 1. Imprimer le nom du personnage - script direct
 
@@ -2846,6 +3122,18 @@ int — Champ de montant d'un article spécifique. Une pile d'unités 1000 renvo
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getquantity-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetQuantity("lastobject");
+UO.Print("GetQuantity: " + Convert.ToString(result));
+```
 
 <a name="uo-getquantity-1-afficher-la-taille-de-la-pile-trouvée---script-direct"></a>
 #### 1. Afficher la taille de la pile trouvée - script direct
@@ -2974,6 +3262,18 @@ string de la forme "0x40001234" est un objet serial/ID unique, huit chiffres hex
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-getserial-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetSerial();
+UO.Print("GetSerial: " + Convert.ToString(result));
+```
+
 <a name="uo-getserial-1-obtenez-id-de-votre-personnage---script-direct"></a>
 #### 1. Obtenez ID de votre personnage - script direct
 
@@ -3087,6 +3387,18 @@ string — le nom et le texte des propriétés, séparés par une nouvelle ligne
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-gettooltip-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetTooltip("backpack");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-gettooltip-1-propriétés-dun-objet-dans-un-sac-à-dos---script-direct"></a>
 #### 1. Propriétés d'un objet dans un sac à dos - script direct
@@ -3210,6 +3522,18 @@ Array<Array> est un instantané unique de lignes de propriétés. Chaque ligne e
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-gettooltiprec-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetTooltipRec("lasttarget");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-gettooltiprec-1-afficher-tous-les-numéros-de-propriété---script-direct"></a>
 #### 1. Afficher tous les numéros de propriété - script direct
@@ -3353,6 +3677,18 @@ int - graphic/type d'un objet ou body d'un personnage, par exemple 0x0EED (3821)
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-gettype-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetType("lastobject");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-gettype-1-comparez-le-type-numérique-avec-une-constante---script-direct"></a>
 #### 1. Comparez le type numérique avec une constante - script direct
 
@@ -3481,6 +3817,18 @@ Indicateur numérique int : 1 — sélection interactive acceptée, ou transfer
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-grab-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Grab();
+UO.Print("Grab: " + Convert.ToString(result));
+```
+
 <a name="uo-grab-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -3595,6 +3943,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-ismovable-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.IsMovable(UO.GetSerial("lastobject"));
+UO.Print("IsMovable: " + Convert.ToString(result));
+```
 
 <a name="uo-ismovable-1-vérifiez-le-dernier-élément-sans-bouger---script-direct"></a>
 #### 1. Vérifiez le dernier élément sans bouger - script direct
@@ -3722,6 +4082,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-isobjectexists-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.IsObjectExists("backpack");
+UO.Print("IsObjectExists: " + Convert.ToString(result));
+```
+
 <a name="uo-isobjectexists-1-vérifiez-si-le-sac-à-dos-est-disponible---script-direct"></a>
 #### 1. Vérifiez si le sac à dos est disponible - script direct
 
@@ -3848,6 +4220,18 @@ int — enregistré serial ; 0 signifie que serial n'est pas installé. Ce n'es
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-lastobject-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.LastObject();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-lastobject-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -3968,6 +4352,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-makefakeitem-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.MakeFakeItem");
+UO.MakeFakeItem(0x0E21);
+```
+
 <a name="uo-makefakeitem-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -4081,6 +4477,18 @@ void : aucune valeur. Activer MassMove signifie activer l'attente de transfert 
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-massmove-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.MassMove");
+UO.MassMove(350, 0);
+```
 
 <a name="uo-massmove-1-activer-le-transfert-de-la-souris-sans-limiter-le-nombre---script-direct"></a>
 #### 1. Activer le transfert de la souris sans limiter le nombre - script direct
@@ -4309,6 +4717,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-moveitem-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.MoveItem("lasttarget");
+UO.Print("MoveItem: " + Convert.ToString(result));
+```
+
 <a name="uo-moveitem-1-larticle-entier-dans-le-sac-à-dos-est-un-script-direct"></a>
 #### 1. L'article entier dans le sac à dos est un script direct
 
@@ -4471,6 +4891,18 @@ Inscription object ? renvoie en fait int 1/true si au moins une demande de trans
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-moveitems-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.MoveItems("lasttarget", 0x0EED, -1, "backpack", -1, -1, 0, 350);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-moveitems-1-récupérez-lor-dun-coffre-sélectionné-dans-un-sac-à-dos---script-direct"></a>
 #### 1. Récupérez l'or d'un coffre sélectionné dans un sac à dos - script direct
 
@@ -4620,6 +5052,18 @@ string est un nom connu du client. Une chaîne vide signifie une valeur vide/inc
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-name-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Name();
+UO.Print("Name: " + Convert.ToString(result));
+```
+
 <a name="uo-name-1-afficher-le-texte-après-la-connexion---script-direct"></a>
 #### 1. Afficher le texte après la connexion - script direct
 
@@ -4742,6 +5186,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-picking-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Picking();
+UO.Print("Picking: " + Convert.ToString(result));
+```
 
 <a name="uo-picking-1-afficher-létat---script-direct"></a>
 #### 1. Afficher l'état - script direct
@@ -4868,6 +5324,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-receiveobjectname-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.ReceiveObjectName");
+UO.ReceiveObjectName("lasttarget");
+```
+
 <a name="uo-receiveobjectname-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -4979,6 +5447,18 @@ int — marque UO.Timer en dixièmes de seconde à partir du début de l'exécut
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-ticksuse-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.TicksUse();
+UO.Print("TicksUse: " + Convert.ToString(result));
+```
+
 <a name="uo-ticksuse-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -5083,6 +5563,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-updateobject-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.UpdateObject");
+UO.UpdateObject(UO.GetSerial("lasttarget"));
+```
 
 <a name="uo-updateobject-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
@@ -5207,6 +5699,18 @@ int - serial du premier objet trouvé, passé à UseObject, ou 0. Ce n'est pas l
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-usefromground-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.UseFromGround(0x0E75);
+UO.Print("UseFromGround: " + Convert.ToString(result));
+```
+
 <a name="uo-usefromground-1-ouvrir-un-sac-à-dos-couché-dun-type-standard---script-direct"></a>
 #### 1. Ouvrir un sac à dos couché d'un type standard - script direct
 
@@ -5315,242 +5819,6 @@ class ScriptScenario
     }
 
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-useitemonmobile"></a>
-## UO.UseItemOnMobile
-
-[Українська](UO-Topic-items#uo-useitemonmobile) · [Русский](RU-UO-Topic-items#uo-useitemonmobile) · [English](EN-UO-Topic-items#uo-useitemonmobile) · [Deutsch](DE-UO-Topic-items#uo-useitemonmobile) · [Français](FR-UO-Topic-items#uo-useitemonmobile) · [Italiano](IT-UO-Topic-items#uo-useitemonmobile) · [Español](ES-UO-Topic-items#uo-useitemonmobile) · [繁體中文](ZH-TW-UO-Topic-items#uo-useitemonmobile) · [日本語](JA-UO-Topic-items#uo-useitemonmobile) · [한국어](KO-UO-Topic-items#uo-useitemonmobile)
-
-<a name="uo-useitemonmobile-signatures-c"></a>
-### Signatures C#
-
-```csharp
-void UO.UseItemOnMobile(object? arg0, object? arg1);
-```
-
-Prépare la cible du personnage et utilise l'objet.
-
-<a name="uo-useitemonmobile-paramètres"></a>
-### Paramètres
-
-- `ItemSerial` — Objet série/ID : int, chaîne numérique/hexadécimale ou alias établi, par exemple "lasttarget". Ce n'est pas graphic/type. Vérifiez l’objet chargé avant d’agir.
-- `TargetSerial` — Objet série/ID : int, chaîne numérique/hexadécimale ou alias établi, par exemple "lasttarget". Ce n'est pas graphic/type. Vérifiez l’objet chargé avant d’agir.
-
-<a name="uo-useitemonmobile-valeur-de-retour"></a>
-### Valeur de retour
-
-void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confirme pas l'action du serveur.
-
-<a name="uo-useitemonmobile-comportement"></a>
-### Comportement
-
-- ExecuteClientApiCompatibility appelle d'abord bridge.WaitTargetObject(TargetSerial), puis bridge.UseObject(ItemSerial). Les arguments ne sont pas échangés. Ces appels de pont directs ne mettent pas à jour le runtime TicksTarget/TicksUse.
-- Ne vérifie pas le type de cible/élément et n’attend pas le curseur. La préparation de la cible avant utilisation évite qu'une cible arrivant rapidement ne soit manquée, mais le serveur détermine toujours si l'action est valide.
-
-<a name="uo-useitemonmobile-scripts-c-autonomes"></a>
-### Scripts C# autonomes
-
-Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
-
-<a name="uo-useitemonmobile-1-appel-direct---script-direct"></a>
-#### 1. Appel direct - script direct
-
-**Paramètres et déroulement de l’exécution :**
-
-- Prépare la cible du personnage et utilise l'objet.
-
-```csharp
-UO.UseItemOnMobile("0x40001234", "self");
-```
-
-<a name="uo-useitemonmobile-2-option-explicite---fonction-de-script"></a>
-#### 2. Option explicite - fonction de script
-
-**Paramètres et déroulement de l’exécution :**
-
-- ExecuteClientApiCompatibility appelle d'abord bridge.WaitTargetObject(TargetSerial), puis bridge.UseObject(ItemSerial). Les arguments ne sont pas échangés. Ces appels de pont directs ne mettent pas à jour le runtime TicksTarget/TicksUse.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var item = UO.GetSerial("lastobject");
-    var mobile = UO.GetSerial("lasttarget");
-    if (Truth(UO.Exists(item)) && Truth(UO.Exists(mobile)))
-    {
-        UO.UseItemOnMobile(item, mobile);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-useitemonmobile-3-fonction-dassistance-complète---classe-de-script"></a>
-#### 3. Fonction d'assistance complète - Classe de script
-
-**Paramètres et déroulement de l’exécution :**
-
-- Ne vérifie pas le type de cible/élément et n’attend pas le curseur. La préparation de la cible avant utilisation évite qu'une cible arrivant rapidement ne soit manquée, mais le serveur détermine toujours si l'action est valide.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var item = UO.GetSerial("lastobject");
-        if (Truth(UO.Exists(item)))
-        {
-            UO.UseItemOnMobile(item, "self");
-            UO.Print(UO.Waiting());
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-useobject"></a>
-## UO.UseObject
-
-[Українська](UO-Topic-items#uo-useobject) · [Русский](RU-UO-Topic-items#uo-useobject) · [English](EN-UO-Topic-items#uo-useobject) · [Deutsch](DE-UO-Topic-items#uo-useobject) · [Français](FR-UO-Topic-items#uo-useobject) · [Italiano](IT-UO-Topic-items#uo-useobject) · [Español](ES-UO-Topic-items#uo-useobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-useobject) · [日本語](JA-UO-Topic-items#uo-useobject) · [한국어](KO-UO-Topic-items#uo-useobject)
-
-<a name="uo-useobject-signatures-c"></a>
-### Signatures C#
-
-```csharp
-void UO.UseObject(object? arg0);
-```
-
-Demande l'utilisation d'un objet par serial. Le pont appelle GameActions.DoubleClick ; L'article n'est pas recherché pour type.
-
-<a name="uo-useobject-paramètres"></a>
-### Paramètres
-
-- `id` — Objet série/ID : int, chaîne numérique/hexadécimale ou alias établi, par exemple "lasttarget". Ce n'est pas graphic/type. Vérifiez l’objet chargé avant d’agir.
-- `ObjID` — Objet série/ID : int, chaîne numérique/hexadécimale ou alias établi, par exemple "lasttarget". Ce n'est pas graphic/type. Vérifiez l’objet chargé avant d’agir.
-- `serialOrName` — Objet série/ID : int, chaîne numérique/hexadécimale ou alias établi, par exemple "lasttarget". Ce n'est pas graphic/type. Vérifiez l’objet chargé avant d’agir.
-
-<a name="uo-useobject-valeur-de-retour"></a>
-### Valeur de retour
-
-void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confirme pas l'action du serveur.
-
-<a name="uo-useobject-comportement"></a>
-### Comportement
-
-- GetObject autorise les alias ; un nom inconnu donne -1. Après l'appel, le runtime met à jour TicksUse avec la valeur de UO.Timer ; C'est le moment de la demande, pas de la confirmation du serveur.
-- Bridge envoie la requête sur le flux du jeu. Les règles du serveur s'appliquent ; Il n’y a pas d’attente de confirmation intégrée.
-
-<a name="uo-useobject-scripts-c-autonomes"></a>
-### Scripts C# autonomes
-
-Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
-
-<a name="uo-useobject-1-appel-direct---script-direct"></a>
-#### 1. Appel direct - script direct
-
-**Paramètres et déroulement de l’exécution :**
-
-- Demande l'utilisation d'un objet par serial. Le pont appelle GameActions.DoubleClick ; L'article n'est pas recherché pour type.
-
-```csharp
-var id = UO.GetSerial("lasttarget");
-if (Truth(UO.Exists(id)))
-{
-    UO.UseObject(id);
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-useobject-2-option-explicite---fonction-de-script"></a>
-#### 2. Option explicite - fonction de script
-
-**Paramètres et déroulement de l’exécution :**
-
-- GetObject autorise les alias ; un nom inconnu donne -1. Après l'appel, le runtime met à jour TicksUse avec la valeur de UO.Timer ; C'est le moment de la demande, pas de la confirmation du serveur.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var id = UO.GetSerial("self");
-    if (Truth(UO.Exists(id)))
-    {
-        UO.UseObject(id);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-useobject-3-fonction-dassistance-complète---classe-de-script"></a>
-#### 3. Fonction d'assistance complète - Classe de script
-
-**Paramètres et déroulement de l’exécution :**
-
-- Bridge envoie la requête sur le flux du jeu. Les règles du serveur s'appliquent ; Il n’y a pas d’attente de confirmation intégrée.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        ApplyToLoaded(UO.GetSerial("lasttarget"));
-        return null;
-    }
-
-    void ApplyToLoaded(dynamic id)
-    {
-        if (Truth(UO.Exists(id)))
-        {
-            UO.UseObject(id);
-        }
-    }
-
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```

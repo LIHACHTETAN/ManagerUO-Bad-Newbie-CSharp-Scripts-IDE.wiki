@@ -4,7 +4,34 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-Allows access to the class itself and its descendants. Access rules for instances depend on the link type.
+Allows access within the declaring class and its derived classes. Access through an instance also depends on the static type of the receiver.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Child().Read());
+class Parent { protected int Count = 3; }
+class Child : Parent { public int Read() => Count; }
+```
+
+Result:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

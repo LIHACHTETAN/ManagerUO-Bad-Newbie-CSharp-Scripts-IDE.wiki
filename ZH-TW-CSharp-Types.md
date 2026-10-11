@@ -19,6 +19,32 @@
 
 值類型包括數字、`bool`、`char`、結構體和枚舉。類別、陣列、字串、介面和委託都是引用類型。分配給一個結構會複製它的值；引用賦值可以將兩個變數留給一個物件。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+string name = "Ore";
+bool ready = true;
+System.Console.WriteLine($"{name}:{count}:{ready}");
+```
+
+結果:
+
+```text
+Ore:3:True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int hp = 50;
 double fraction = hp / 100.0;
@@ -37,3 +63,4 @@ UO.Print(restored.ToString());
 ```
 
 官方文件：[所有內建類型 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/built-in-types)。
+

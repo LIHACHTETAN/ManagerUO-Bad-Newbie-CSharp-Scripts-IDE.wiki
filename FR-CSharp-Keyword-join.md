@@ -6,6 +6,34 @@
 
 Combine deux séquences avec des touches égales ; join ... into crée une jointure de groupe.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values join other in new[] { 2 } on n equals other select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Résultat:
+
+```text
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

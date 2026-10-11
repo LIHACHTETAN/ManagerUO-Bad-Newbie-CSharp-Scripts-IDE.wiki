@@ -6,6 +6,34 @@
 
 Обчислює проміжне значення для кожного елемента LINQ-запиту та дає йому ім’я.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values let doubled = n * 2 select doubled;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Результат:
+
+```text
+2,4,6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

@@ -4,7 +4,34 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-A partial member has a separate declaration and implementation inside the partial type. Implementation is mandatory for the given public method and property; her signature must match the ad. Partial properties are supported starting from C# 13. The project compiles all parts together.
+Separates a member declaration from its implementation within a partial type. Public partial methods and partial properties require a matching implementation. Partial properties are supported from C# 13; the project compiles all parts together.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item().Read());
+partial class Item { public partial int Read(); }
+partial class Item { public partial int Read() => 7; }
+```
+
+Result:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

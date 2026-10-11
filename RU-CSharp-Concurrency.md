@@ -6,6 +6,31 @@
 
 Асинхронность позволяет ожидать, конкурентность — обслуживать несколько работ, параллелизм — выполнять их одновременно. `Task.Run` подходит для вычислительной работы; сам по себе он не делает игровые объекты потокобезопасными. UI и игровой мир должны обслуживаться предусмотренным API хоста.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 0;
+System.Threading.Tasks.Parallel.For(0, 3, _ => System.Threading.Interlocked.Increment(ref count));
+System.Console.WriteLine(count);
+```
+
+Результат:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int total = await Task.Run(() => Enumerable.Range(1, 100).Sum(), Cancellation);
 UO.Print(total.ToString());
@@ -22,3 +47,4 @@ UO.Print(values["items"].ToString());
 `lock` защищает синхронный участок, `SemaphoreSlim.WaitAsync` — асинхронное ожидание доступа, `Interlocked` — отдельные атомарные операции. Не держите блокировку во время длительной внешней работы и не запускайте забытые задачи, обращающиеся к сессии после завершения сценария.
 
 Официальная документация: [Потоки, задачи и синхронизация — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/async-scenarios).
+

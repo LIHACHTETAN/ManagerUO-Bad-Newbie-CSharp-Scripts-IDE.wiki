@@ -6,6 +6,32 @@
 
 Відкладає вибір підтримуваних операцій до виконання. Помилки відсутніх членів виникають під час запуску.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+dynamic text = "ore";
+System.Console.WriteLine(text.ToUpperInvariant());
+```
+
+Результат:
+
+```text
+ORE
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

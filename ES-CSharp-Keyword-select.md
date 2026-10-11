@@ -6,6 +6,34 @@
 
 Genera un resultado para cada elemento de una consulta LINQ: el valor en sí, un nuevo tipo o un objeto anónimo.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values select n * 2;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Resultado:
+
+```text
+2,4,6
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

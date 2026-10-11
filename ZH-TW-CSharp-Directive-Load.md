@@ -6,6 +6,37 @@
 
 腳本指令載入另一個 .csx 檔案。對於常規項目，請使用編譯或ProjectReference。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.csx)
+
+請將此範例另存為 `Example.csx`，並與本頁其他範例分開執行。
+
+`Example.csx`:
+
+```csharp
+#load "helper.csx"
+UO.Print(Double(4).ToString());
+```
+
+`helper.csx`:
+
+```csharp
+int Double(int value) => value * 2;
+```
+
+結果:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

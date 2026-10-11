@@ -6,6 +6,33 @@
 
 Перевіряє рівність або нерівність. Для класів звичайне порівняння часто перевіряє посилання; string і record мають поведінку за значенням.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string first = "ore";
+string second = new string(['o', 'r', 'e']);
+System.Console.WriteLine(first == second);
+```
+
+Результат:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

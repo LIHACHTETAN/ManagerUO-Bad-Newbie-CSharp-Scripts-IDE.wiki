@@ -6,6 +6,32 @@
 
 Un tipo o método genérico recibe parámetros de tipo, por ejemplo `T`. El compilador comprueba las llamadas a estos tipos. Las restricciones `where` describen las propiedades necesarias: tipo base, interfaz, `class`, `struct`, `notnull`, `unmanaged` o constructor accesible `new()`.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Echo<T>(T value) => value;
+System.Console.WriteLine(Echo(7));
+System.Console.WriteLine(Echo("ore"));
+```
+
+Resultado:
+
+```text
+7
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 T FirstOrFallback<T>(IReadOnlyList<T> values, T fallback)
 {
@@ -32,3 +58,4 @@ UO.Print(store.Count.ToString());
 `in` y `out` para interfaces genéricas y delegados expresan contravarianza y covarianza; este es un uso de palabras diferente al de los parámetros del método `in`/`out`. Especifican conversiones válidas de tipos de referencia compatibles.
 
 Documentación oficial: [Tipo genéricos y restricciones - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generics).
+

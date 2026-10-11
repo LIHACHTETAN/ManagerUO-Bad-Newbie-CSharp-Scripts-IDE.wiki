@@ -6,6 +6,32 @@
 
 An array has a fixed length when created and stores elements of the same type. The index starts from zero. `Length` returns the number of elements. A jagged array contains other arrays; multidimensional uses multiple indexes.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] counts = [2, 3, 4];
+System.Console.WriteLine(counts[0]);
+System.Console.WriteLine(counts[^1]);
+```
+
+Result:
+
+```text
+2
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int[] values = [10, 20, 30, 40];
 int last = values[^1];
@@ -23,3 +49,4 @@ UO.Print($"Grid={grid[1, 2]}, group={groups[0].Length}");
 `^1` denotes the last element, the range of `start..end` does not include `end`. For arrays with unknown content, check the length first, then access the element. Creating an array range creates a new array.
 
 Official Documentation: [Arrays, Indexes, and Ranges - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays).
+

@@ -6,6 +6,30 @@
 
 Le modèle vérifie simultanément la valeur et peut récupérer les données. Des modèles de constantes, types, propriétés, positions, relations, listes et combinaisons logiques `and`, `or`, `not` sont disponibles. `_` désigne une valeur rejetée.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = 15;
+System.Console.WriteLine(value is > 10 and < 20);
+```
+
+Résultat:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 object value = "backpack";
 if (value is string { Length: > 0 } name)
@@ -26,3 +50,4 @@ UO.Print(shape);
 ```
 
 Documentation officielle : [Correspondance de modèles - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/patterns).
+

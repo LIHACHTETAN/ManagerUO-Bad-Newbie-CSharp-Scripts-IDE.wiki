@@ -6,6 +6,34 @@
 
 Remplace l'implémentation virtuelle ou abstraite héritée. Le défi reste polymorphe.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Animal animal = new Dog();
+System.Console.WriteLine(animal.Sound());
+class Animal { public virtual string Sound() => "?"; }
+class Dog : Animal { public override string Sound() => "Woof"; }
+```
+
+Résultat:
+
+```text
+Woof
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

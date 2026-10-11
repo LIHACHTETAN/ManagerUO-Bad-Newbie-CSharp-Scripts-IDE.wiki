@@ -4,7 +4,34 @@
 
 [핸드북 C#](KO-CSharp-Complete-Reference) · [실용 가이드](KO-CSharp-Language-Manual)
 
-유형, 대체 스위치 분기 또는 인터페이스 메서드 구현의 초기 값을 지정합니다.
+`default`는 형식의 기본값을 만들거나 `switch`의 기본 분기를 지정합니다. `where T : default` 제약 조건은 제네릭 메서드 재정의 또는 명시적 인터페이스 구현에 사용하며 인터페이스 메서드 본문을 선언하지 않습니다.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = default;
+string? name = default;
+System.Console.WriteLine($"{count}:{name is null}");
+```
+
+결과:
+
+```text
+0:True
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## 통사론
 

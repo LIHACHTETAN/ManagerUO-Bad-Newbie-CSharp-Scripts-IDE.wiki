@@ -108,6 +108,18 @@ void - 無回傳值。使用單獨的線路撥打電話；請勿用作 true/fals
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-canceltarget-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.CancelTarget");
+UO.CancelTarget();
+```
+
 <a name="uo-canceltarget-1不准备---直接脚本"></a>
 #### 1。不准备 - 直接脚本
 
@@ -220,6 +232,18 @@ void - 無回傳值。使用單獨的線路撥打電話；請勿用作 true/fals
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-cancelwaittarget-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.CancelWaitTarget");
+UO.CancelWaitTarget();
+```
 
 <a name="uo-cancelwaittarget-1不准备---直接脚本"></a>
 #### 1。不准备 - 直接脚本
@@ -334,6 +358,18 @@ void - 無回傳值。使用單獨的線路撥打電話；請勿用作 true/fals
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-clientrequestobjecttarget-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.ClientRequestObjectTarget");
+UO.ClientRequestObjectTarget();
+```
 
 <a name="uo-clientrequestobjecttarget-1選擇一個項目或角色---直接腳本"></a>
 #### 1。選擇一個項目或角色 - 直接腳本
@@ -469,6 +505,18 @@ void - 無回傳值。使用單獨的線路撥打電話；請勿用作 true/fals
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-clientrequesttiletarget-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.ClientRequestTileTarget");
+UO.ClientRequestTileTarget();
+```
+
 <a name="uo-clientrequesttiletarget-1讀取所選圖塊的座標---直接腳本"></a>
 #### 1。讀取所選圖塊的座標 - 直接腳本
 
@@ -595,6 +643,18 @@ dynamic UO.ClientTargetResponse();
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-clienttargetresponse-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.ClientTargetResponse();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-clienttargetresponse-1選擇一個項目或角色---直接腳本"></a>
 #### 1。選擇一個項目或角色 - 直接腳本
@@ -736,6 +796,18 @@ int 1 — 回呼已回應，包括取消； 0 - 新選擇尚未完成。值 1 �
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-clienttargetresponsepresent-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.ClientTargetResponsePresent();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-clienttargetresponsepresent-1取消是一个响应但不是一个对象---直接脚本"></a>
 #### 1。取消是一个响应，但不是一个对象 - 直接脚本
 
@@ -866,6 +938,18 @@ int 1 - 存在未取消的物件、方塊的延遲目標或取消下一個瞄準
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-iswaittargetactive-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.IsWaitTargetActive();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-iswaittargetactive-1檢查準備-直接腳本"></a>
 #### 1。檢查準備-直接腳本
 
@@ -985,6 +1069,18 @@ int - serial/ID，不是type，也不是bool。 0 表示不存在目標物件；
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-lasttarget-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.LastTarget();
+UO.Print("LastTarget: " + Convert.ToString(result));
+```
 
 <a name="uo-lasttarget-1讀取儲存值---直接腳本"></a>
 #### 1。讀取儲存值 - 直接腳本
@@ -1113,6 +1209,18 @@ int是X保存的坐标，不是屏幕像素。清除之前/之后或对于未知
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-lasttargetx-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.LastTargetX();
+UO.Print("LastTargetX: " + Convert.ToString(result));
+```
+
 <a name="uo-lasttargetx-1讀取儲存值---直接腳本"></a>
 #### 1。讀取儲存值 - 直接腳本
 
@@ -1238,6 +1346,18 @@ int是Y保存的坐标，不是屏幕像素。清除之前/之后或对于未知
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-lasttargety-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.LastTargetY();
+UO.Print("LastTargetY: " + Convert.ToString(result));
+```
+
 <a name="uo-lasttargety-1讀取儲存值---直接腳本"></a>
 #### 1。讀取儲存值 - 直接腳本
 
@@ -1361,6 +1481,18 @@ int UO.LastTile(object? arg0);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-lasttile-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.LastTile();
+UO.Print("LastTile: " + Convert.ToString(result));
+```
+
 <a name="uo-lasttile-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -1476,6 +1608,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-target-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.Target");
+UO.Target();
+```
+
 <a name="uo-target-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -1588,6 +1732,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-targetbyresource-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.TargetByResource");
+UO.TargetByResource("self", "0x0E21");
+```
+
 <a name="uo-targetbyresource-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -1691,6 +1847,18 @@ dynamic UO.TargetID();
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-targetid-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.TargetID();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-targetid-1列印活動遊標的id---直接腳本"></a>
 #### 1。列印活動遊標的ID - 直接腳本
@@ -1813,6 +1981,18 @@ int 1 - TargetManager.IsTargeting 已安裝； 0 - 無活動遊標。本地回�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-targetpresent-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.TargetPresent();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-targetpresent-1顯示狀態---直接腳本"></a>
 #### 1。顯示狀態 - 直接腳本
 
@@ -1929,6 +2109,18 @@ void - 無回傳值。使用單獨的線路撥打電話；請勿用作 true/fals
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-targettoobject-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.TargetToObject");
+UO.TargetToObject("self");
+```
 
 <a name="uo-targettoobject-1回覆開眼界-直接腳本"></a>
 #### 1。回覆開眼界-直接腳本
@@ -2054,6 +2246,18 @@ void - 無回傳值。使用單獨的線路撥打電話；請勿用作 true/fals
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-targettotile-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.TargetToTile");
+UO.TargetToTile(0x0CCA, 1445, 1690, 0);
+```
+
 <a name="uo-targettotile-1回覆開眼界-直接腳本"></a>
 #### 1。回覆開眼界-直接腳本
 
@@ -2177,6 +2381,18 @@ void - 無回傳值。使用單獨的線路撥打電話；請勿用作 true/fals
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-targettoxyz-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.TargetToXYZ");
+UO.TargetToXYZ(1445, 1690, 0);
+```
+
 <a name="uo-targettoxyz-1回覆開眼界-直接腳本"></a>
 #### 1。回覆開眼界-直接腳本
 
@@ -2296,6 +2512,18 @@ int 1 - TargetManager.IsTargeting 已安裝； 0 - 無活動遊標。本地回�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-targeting-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Targeting();
+UO.Print("Targeting: " + Convert.ToString(result));
+```
+
 <a name="uo-targeting-1顯示狀態---直接腳本"></a>
 #### 1。顯示狀態 - 直接腳本
 
@@ -2412,6 +2640,18 @@ int — 準備時UO.Timer的值，以運行時開始後的十分之一秒為單�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-tickstarget-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.TicksTarget();
+UO.Print("TicksTarget: " + Convert.ToString(result));
+```
+
 <a name="uo-tickstarget-1記住準備的時刻直接腳本"></a>
 #### 1。記住準備的時刻—直接腳本
 
@@ -2525,6 +2765,18 @@ int 1 - 已收到回應，包括取消； 0 - 逾時已過。對於1，仍然檢
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-waitforclienttargetresponse-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.WaitForClientTargetResponse(5000);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-waitforclienttargetresponse-1選擇一個項目或角色---直接腳本"></a>
 #### 1。選擇一個項目或角色 - 直接腳本
@@ -2668,6 +2920,18 @@ int 1 — 驗證期間遊標處於活動狀態； 0 - 無遊標逾時。本地�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-waitfortarget-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.WaitForTarget(3000);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-waitfortarget-1等待技能視線-直接腳本"></a>
 #### 1。等待技能視線-直接腳本
 
@@ -2794,6 +3058,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-waittarget-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.WaitTarget");
+UO.WaitTarget("self");
+```
+
 <a name="uo-waittarget-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -2895,6 +3171,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-waittargetground-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.WaitTargetGround");
+UO.WaitTargetGround("0x0E21");
+```
+
 <a name="uo-waittargetground-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -2995,6 +3283,18 @@ void - 無回傳值。使用單獨的線路撥打電話；請勿用作 true/fals
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-waittargetlast-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.WaitTargetLast");
+UO.WaitTargetLast();
+```
 
 <a name="uo-waittargetlast-1準備目標---直接腳本"></a>
 #### 1。準備目標 - 直接腳本
@@ -3116,6 +3416,18 @@ void - 無回傳值。使用單獨的線路撥打電話；請勿用作 true/fals
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-waittargetobject-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.WaitTargetObject");
+UO.WaitTargetObject("self");
+```
 
 <a name="uo-waittargetobject-1預先選擇自己的技能---直接腳本"></a>
 #### 1。預先選擇自己的技能 - 直接腳本
@@ -3239,6 +3551,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-waittargetobjecttype-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.WaitTargetObjectType");
+UO.WaitTargetObjectType("self", "0x0E21");
+```
+
 <a name="uo-waittargetobjecttype-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -3339,6 +3663,18 @@ void - 無回傳值。使用單獨的線路撥打電話；請勿用作 true/fals
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-waittargetself-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.WaitTargetSelf");
+UO.WaitTargetSelf();
+```
 
 <a name="uo-waittargetself-1準備目標---直接腳本"></a>
 #### 1。準備目標 - 直接腳本
@@ -3466,6 +3802,18 @@ void - 無回傳值。使用單獨的線路撥打電話；請勿用作 true/fals
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-waittargettile-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.WaitTargetTile");
+UO.WaitTargetTile("lasttile");
+```
+
 <a name="uo-waittargettile-1沒有-graphic-的座標---直接腳本"></a>
 #### 1。沒有 graphic 的座標 - 直接腳本
 
@@ -3569,6 +3917,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-waittargettype-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.WaitTargetType");
+UO.WaitTargetType("0x0E21");
+```
 
 <a name="uo-waittargettype-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
@@ -3675,6 +4035,18 @@ void - 無回傳值。使用單獨的線路撥打電話；請勿用作 true/fals
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-waittargetxyz-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.WaitTargetXYZ");
+UO.WaitTargetXYZ(1445, 1690, 0);
+```
 
 <a name="uo-waittargetxyz-1指定世界上的一個點---直接腳本"></a>
 #### 1。指定世界上的一個點 - 直接腳本

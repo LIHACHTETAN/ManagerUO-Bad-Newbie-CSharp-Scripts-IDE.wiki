@@ -6,6 +6,34 @@
 
 按 IGrouping<TKey,TElement> 中的按鍵將元素分組。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values group n by n % 2 into groups select groups.Key;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+結果:
+
+```text
+1,0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

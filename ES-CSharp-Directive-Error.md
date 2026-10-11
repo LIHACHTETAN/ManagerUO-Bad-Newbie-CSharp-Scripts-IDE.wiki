@@ -6,6 +6,37 @@
 
 Detiene la compilación con un error de autor si la directiva pertenece a la rama activa. Los ejemplos muestran condiciones para el rechazo intencional.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#define CONFIGURED
+#if !CONFIGURED
+#error Missing configuration
+#endif
+System.Console.WriteLine("Configured");
+```
+
+Este ejemplo compila: CONFIGURED está definido, por lo que la rama #error está inactiva. Los ejemplos que fallan deliberadamente más abajo siguen indicados.
+
+Resultado:
+
+```text
+Configured
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

@@ -6,6 +6,34 @@
 
 그룹/선택 후 쿼리를 계속하거나 그룹 조인 결과를 호출합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values group n by n % 2 into groups select groups.Count();
+System.Console.WriteLine(string.Join(",", result));
+```
+
+결과:
+
+```text
+2,1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

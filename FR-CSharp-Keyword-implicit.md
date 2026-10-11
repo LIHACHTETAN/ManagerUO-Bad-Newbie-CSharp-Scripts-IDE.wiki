@@ -6,6 +6,36 @@
 
 Déclarez une conversion personnalisée que le compilateur peut appliquer sans conversion explicite.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Count count = 7;
+System.Console.WriteLine(count.Value);
+readonly record struct Count(int Value)
+{
+    public static implicit operator Count(int value) => new(value);
+}
+```
+
+Résultat:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

@@ -6,6 +6,38 @@
 
 Delegate* 유형에서 관리되는 것은 관리되는 통화 계약을 지정합니다. 이는 기본 옵션이기도 합니다. 주소는 정적 메서드의 & 연산자로 가져옵니다. 포인터 선언 및 호출은 안전하지 않은 컨텍스트에서 실행됩니다. 프로젝트는 안전하지 않은 블록을 허용해야 합니다. 함수 포인터는 대리자 개체가 아닙니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    delegate* managed<int, int> twice = &Twice;
+    System.Console.WriteLine(twice(4));
+}
+static int Twice(int value) => value * 2;
+```
+
+프로젝트에서 `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>`를 활성화하세요. 포인터는 표시된 범위 내에서만 유효합니다.
+
+결과:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

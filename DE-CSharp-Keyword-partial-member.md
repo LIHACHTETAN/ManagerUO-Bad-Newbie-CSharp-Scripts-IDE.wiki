@@ -6,6 +6,33 @@
 
 Ein partieller Member verfügt über eine separate Deklaration und Implementierung innerhalb des partiellen Typs. Die Implementierung ist für die angegebene öffentliche Methode und Eigenschaft obligatorisch. Ihre Unterschrift muss mit der Anzeige übereinstimmen. Teileigenschaften werden ab C# 13 unterstützt. Das Projekt fügt alle Teile zusammen.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item().Read());
+partial class Item { public partial int Read(); }
+partial class Item { public partial int Read() => 7; }
+```
+
+Ergebnis:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

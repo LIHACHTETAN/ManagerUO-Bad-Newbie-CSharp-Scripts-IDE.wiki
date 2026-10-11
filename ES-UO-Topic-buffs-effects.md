@@ -98,6 +98,18 @@ Matriz de líneas de formato type|graphic|remainingMilliseconds|text. remainingM
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getbuffbarinfo-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetBuffBarInfo();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getbuffbarinfo-1-mostrar-una-instantánea-de-la-barra-de-mejora-secuencia-de-comandos-directa"></a>
 #### 1. Mostrar una instantánea de la barra de mejora: secuencia de comandos directa
 

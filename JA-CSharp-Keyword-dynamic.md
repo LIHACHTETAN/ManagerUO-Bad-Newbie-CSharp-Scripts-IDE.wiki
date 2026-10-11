@@ -6,6 +6,32 @@
 
 サポートされている操作の選択を実行まで遅らせます。起動時にメンバー欠落エラーが発生します。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+dynamic text = "ore";
+System.Console.WriteLine(text.ToUpperInvariant());
+```
+
+結果:
+
+```text
+ORE
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

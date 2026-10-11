@@ -6,6 +6,34 @@
 
 같음 앞에 왼쪽 키 LINQ 조인을 지정합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values join other in new[] { 2 } on n equals other select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+결과:
+
+```text
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

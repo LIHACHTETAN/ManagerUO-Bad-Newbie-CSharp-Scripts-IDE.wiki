@@ -6,6 +6,36 @@
 
 Represents the current instance, this class's constructor, indexer, or extension method parameter.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item(7).Count);
+class Item
+{
+    public int Count;
+    public Item(int count) { this.Count = count; }
+}
+```
+
+Result:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

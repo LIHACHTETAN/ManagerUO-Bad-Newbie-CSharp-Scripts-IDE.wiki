@@ -6,6 +6,31 @@
 
 Verweist über einen globalen oder angegebenen Alias ​​auf einen Namespace. Ein externer Alias ​​kann Typen mit demselben Namen in verschiedenen Assemblys unterscheiden.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+global::System.Console.WriteLine("Ready");
+```
+
+Ergebnis:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

@@ -73,7 +73,7 @@ int UO.ApiNameExists(object? arg0);
 <a name="uo-apinameexists-戻り値"></a>
 ### 戻り値
 
-登録が存在する場合は int 1、登録が存在しない場合は 0。 true/false または 1/0 との比較は許容されます。結果は、ゲーム オブジェクトの存在、アクションの成功、サーバーの解決を確認するものではありません。
+`int`：`1` は名前が登録済み、`0` は未登録です。C# では `result != 0` または `result == 0` を使用します。`int` と `true` または `false` は比較できません。登録はサーバーの動作完了を確認するものではありません。
 
 <a name="uo-apinameexists-動作"></a>
 ### 動作
@@ -82,6 +82,18 @@ int UO.ApiNameExists(object? arg0);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-apinameexists-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.ApiNameExists("UO.GetType");
+UO.Print("ApiNameExists: " + Convert.ToString(result));
+```
 
 <a name="uo-apinameexists-1-uoapinameexists---1---直接スクリプト"></a>
 #### 1。 UO.ApiNameExists - 1 - 直接スクリプト
@@ -97,9 +109,7 @@ return UO.ApiNameExists("UO.GetType");
 <a name="uo-apinameexists-2-uoapinameexists--2--スクリプト関数"></a>
 #### 2。 UO.ApiNameExists — 2 — スクリプト関数
 
-**引数と実行の流れ：**
-
-- 2 番目の例では、C# または格納された引数セレクターをテストします。 Int(値) は存在しますが、Int() は存在しません。 backpackはセレクターです。スクリプトは、示されている呼び出しに従って、1 または "1:0" を返します。
+ネイティブ名の登録だけを確認します。`Convert.ToInt32` は .NET メソッドであり、UO API の登録ではないため、`ApiNameExists` は `0` を返します。このメソッドは通常の C# で利用できます。
 
 ```csharp
 return await RunScenarioAsync();
@@ -114,9 +124,7 @@ async Task<object?> RunScenarioAsync()
 <a name="uo-apinameexists-3-uoapinameexists---3---シナリオクラス"></a>
 #### 3。 UO.ApiNameExists - 3 - シナリオクラス
 
-**引数と実行の流れ：**
-
-- 3 番目の例には、完全なヘルパー関数が含まれています。削除された短い形式またはサポートされていないアリティを、利用可能な形式と比較します。パラメータ名、first、second、および count のパス名/カウントは変更されません。結果は、呼び出しチェックの場合は 0、値チェックの場合は 0:1 です。
+各数値結果を `0` と比較した後、`&&` で 2 つの `bool` 値を組み合わせます。この名前の場合、結果は `false` です。
 
 ```csharp
 return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
@@ -144,7 +152,7 @@ class ScriptScenario
 
     dynamic HasBoth(dynamic first, dynamic second)
     {
-        return UO.ApiNameExists(first) && UO.ApiNameExists(second);
+        return UO.ApiNameExists(first) != 0 && UO.ApiNameExists(second) != 0;
     }
 }
 ```
@@ -173,7 +181,7 @@ int UO.ApiParameterExists(object? arg0);
 <a name="uo-apiparameterexists-戻り値"></a>
 ### 戻り値
 
-登録が存在する場合は int 1、登録が存在しない場合は 0。 true/false または 1/0 との比較は許容されます。結果は、ゲーム オブジェクトの存在、アクションの成功、サーバーの解決を確認するものではありません。
+`int`：`1` は名前が登録済み、`0` は未登録です。C# では `result != 0` または `result == 0` を使用します。`int` と `true` または `false` は比較できません。登録はサーバーの動作完了を確認するものではありません。
 
 <a name="uo-apiparameterexists-動作"></a>
 ### 動作
@@ -182,6 +190,18 @@ int UO.ApiParameterExists(object? arg0);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-apiparameterexists-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.ApiParameterExists("backpack");
+UO.Print("ApiParameterExists: " + Convert.ToString(result));
+```
 
 <a name="uo-apiparameterexists-1-uoapiparameterexists---1---直接スクリプト"></a>
 #### 1。 UO.ApiParameterExists - 1 - 直接スクリプト
@@ -197,9 +217,7 @@ return UO.ApiParameterExists("UO.GetHP");
 <a name="uo-apiparameterexists-2-uoapiparameterexists--2--スクリプト関数"></a>
 #### 2。 UO.ApiParameterExists — 2 — スクリプト関数
 
-**引数と実行の流れ：**
-
-- 2 番目の例では、C# または格納された引数セレクターをテストします。 Int(値) は存在しますが、Int() は存在しません。 backpackはセレクターです。スクリプトは、示されている呼び出しに従って、1 または "1:0" を返します。
+登録済みの `backpack` セレクターを確認し、`1` を返します。C# メソッドの引数や、ゲーム内でのバックパックの存在を確認するものではありません。
 
 ```csharp
 return await RunScenarioAsync();
@@ -274,7 +292,7 @@ int UO.ApiSignatureExists(object? arg0, object? arg1);
 <a name="uo-apisignatureexists-戻り値"></a>
 ### 戻り値
 
-登録が存在する場合は int 1、登録が存在しない場合は 0。 true/false または 1/0 との比較は許容されます。結果は、ゲーム オブジェクトの存在、アクションの成功、サーバーの解決を確認するものではありません。
+`int`：`1` は名前が登録済み、`0` は未登録です。C# では `result != 0` または `result == 0` を使用します。`int` と `true` または `false` は比較できません。登録はサーバーの動作完了を確認するものではありません。
 
 <a name="uo-apisignatureexists-動作"></a>
 ### 動作
@@ -283,6 +301,18 @@ int UO.ApiSignatureExists(object? arg0, object? arg1);
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-apisignatureexists-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.ApiSignatureExists("UO.GetType", 1);
+UO.Print("ApiSignatureExists: " + Convert.ToString(result));
+```
 
 <a name="uo-apisignatureexists-1-uoapisignatureexists---1---直接スクリプト"></a>
 #### 1。 UO.ApiSignatureExists - 1 - 直接スクリプト
@@ -298,15 +328,13 @@ return UO.ApiSignatureExists("UO.GetType",1);
 <a name="uo-apisignatureexists-2-uoapisignatureexists--2--スクリプト関数"></a>
 #### 2。 UO.ApiSignatureExists — 2 — スクリプト関数
 
-**引数と実行の流れ：**
-
-- 2 番目の例では、C# または格納された引数セレクターをテストします。 Int(値) は存在しますが、Int() は存在しません。 backpackはセレクターです。スクリプトは、示されている呼び出しに従って、1 または "1:0" を返します。
+`UO.FindType` の引数が 1 個と 0 個の形式を確認します。結果は文字列 `"1:0"` です。引数なしの形式は登録されていません。
 
 ```csharp
 return await RunScenarioAsync();
 async Task<object?> RunScenarioAsync()
 {
-    return Convert.ToString(UO.ApiSignatureExists("Int", 1)) + ":" + Convert.ToString(UO.ApiSignatureExists("Int", 0));
+    return Convert.ToString(UO.ApiSignatureExists("UO.FindType", 1)) + ":" + Convert.ToString(UO.ApiSignatureExists("UO.FindType", 0));
     return null;
 }
 ```
@@ -386,6 +414,18 @@ dynamic UO.ClientInfo();
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-clientinfo-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.ClientInfo();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-clientinfo-1-3-つのフィールドすべてを読み取ります---直接スクリプト"></a>
 #### 1。 3 つのフィールドすべてを読み取ります - 直接スクリプト
@@ -511,6 +551,18 @@ void - 戻り値はありません。
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-dump-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.Dump");
+UO.Dump();
+```
+
 <a name="uo-dump-1最後のターゲットのスナップショット---直接スクリプト"></a>
 #### 1。最後のターゲットのスナップショット - 直接スクリプト
 
@@ -613,6 +665,18 @@ Array [ClientPath:string, CurrentProfilePath:string, GameServerAddress:string, G
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-extendedinfo-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.ExtendedInfo();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-extendedinfo-1出力フィールド---直接スクリプト"></a>
 #### 1。出力フィールド - 直接スクリプト
@@ -719,6 +783,18 @@ string — キャラクターごとの名前。他のすべての引数には文
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-getinfo-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.GetInfo("character");
+UO.Print("GetInfo: " + Convert.ToString(result));
+```
+
 <a name="uo-getinfo-1キャラクター名---直接スクリプト"></a>
 #### 1。キャラクター名 - 直接スクリプト
 
@@ -815,6 +891,18 @@ void - 値がありません。別の回線で電話してください。完了�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-help-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.Help");
+UO.Help();
+```
 
 <a name="uo-help-1直接呼び出し---直接スクリプト"></a>
 #### 1。直接呼び出し - 直接スクリプト
@@ -915,6 +1003,18 @@ void - 戻り値はありません。結果を serial、graphic/type、数量、
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-info-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.Info");
+UO.Info();
+```
 
 <a name="uo-info-1スクリプトからのあなた自身に関する情報---直接スクリプト"></a>
 #### 1。スクリプトからのあなた自身に関する情報 - 直接スクリプト
@@ -1035,6 +1135,18 @@ void - 値がありません。別の回線で電話してください。完了�
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-infocolor-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.InfoColor");
+UO.InfoColor();
+```
+
 <a name="uo-infocolor-1直接呼び出し---直接スクリプト"></a>
 #### 1。直接呼び出し - 直接スクリプト
 
@@ -1140,6 +1252,18 @@ void - 何も返しません。結果はサーバーまたはboolの確認とし
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-infogump-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.InfoGump");
+UO.InfoGump();
+```
 
 <a name="uo-infogump-1インスペクターを開く---直接スクリプト"></a>
 #### 1。インスペクターを開く - 直接スクリプト
@@ -1248,6 +1372,18 @@ void - 何も返しません。結果はサーバーまたはboolの確認とし
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-infogumps-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.InfoGumps");
+UO.InfoGumps();
+```
 
 <a name="uo-infogumps-1インスペクターを開く---直接スクリプト"></a>
 #### 1。インスペクターを開く - 直接スクリプト
@@ -1359,6 +1495,18 @@ void - 戻り値はありません。結果を serial、graphic/type、数量、
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
 
+<a name="uo-infotile-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.InfoTile");
+UO.InfoTile();
+```
+
 <a name="uo-infotile-1キャラクターの下の地面---直接スクリプト"></a>
 #### 1。キャラクターの下の地面 - 直接スクリプト
 
@@ -1459,6 +1607,18 @@ void - 値がありません。別の回線で電話してください。完了�
 ### 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-version-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.Version");
+UO.Version();
+```
 
 <a name="uo-version-1直接呼び出し---直接スクリプト"></a>
 #### 1。直接呼び出し - 直接スクリプト

@@ -6,6 +6,33 @@
 
 Частичный член имеет отдельное объявление и реализацию внутри partial-типа. Для приведенного public-метода и свойства реализация обязательна; Ее сигнатура должна совпадать с объявлением. Частичные свойства поддерживаются начиная с C# 13. Проект компилирует все части вместе.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item().Read());
+partial class Item { public partial int Read(); }
+partial class Item { public partial int Read() => 7; }
+```
+
+Результат:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

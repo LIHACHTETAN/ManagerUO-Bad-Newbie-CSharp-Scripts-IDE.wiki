@@ -22,6 +22,32 @@ The language C# is not equal to the entire library NET: individual namespaces co
 
 Official documentation: [Complete Microsoft Language Reference - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/).
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+if (count > 0) System.Console.WriteLine($"Count={count}");
+```
+
+Result:
+
+```text
+Count=3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Complete reference book of designs
 
 [Complete reference of C#](EN-CSharp-Complete-Reference) constructs - keywords, operators and directives with separate complete examples.

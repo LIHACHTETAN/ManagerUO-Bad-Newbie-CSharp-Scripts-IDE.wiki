@@ -123,6 +123,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-canchangename-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.CanChangeName("self");
+UO.Print("CanChangeName: " + Convert.ToString(result));
+```
+
 <a name="uo-canchangename-1-vérifiez-votre-propre-état---script-direct"></a>
 #### 1. Vérifiez votre propre état - script direct
 
@@ -272,6 +284,18 @@ int — emplacements de contrôle des animaux occupés, 0..255 dans le modèle c
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-followers-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Followers();
+UO.Print("Followers: " + Convert.ToString(result));
+```
 
 <a name="uo-followers-1-calculer-les-emplacements-disponibles-avant-de-quitter---script-direct"></a>
 #### 1. Calculer les emplacements disponibles avant de quitter - script direct
@@ -434,6 +458,18 @@ int — nombre maximum d'emplacements de contrôle d'animaux de compagnie, 0..25
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-followersmax-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.FollowersMax();
+UO.Print("FollowersMax: " + Convert.ToString(result));
+```
+
 <a name="uo-followersmax-1-calculer-les-emplacements-disponibles-avant-de-quitter---script-direct"></a>
 #### 1. Calculer les emplacements disponibles avant de quitter - script direct
 
@@ -594,6 +630,18 @@ int — emplacements de contrôle des animaux occupés, 0..255 dans le modèle c
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getfollowers-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetFollowers();
+UO.Print("GetFollowers: " + Convert.ToString(result));
+```
 
 <a name="uo-getfollowers-1-calculer-les-emplacements-disponibles-avant-de-quitter---script-direct"></a>
 #### 1. Calculer les emplacements disponibles avant de quitter - script direct
@@ -756,6 +804,18 @@ int — nombre maximum d'emplacements de contrôle d'animaux de compagnie, 0..25
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-getfollowersmax-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetFollowersMax();
+UO.Print("GetFollowersMax: " + Convert.ToString(result));
+```
+
 <a name="uo-getfollowersmax-1-calculer-les-emplacements-disponibles-avant-de-quitter---script-direct"></a>
 #### 1. Calculer les emplacements disponibles avant de quitter - script direct
 
@@ -912,6 +972,18 @@ Tableau de 9 champs : [0] int serial, [1] string nom, [2] int X, [3] int Y, [4]
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-getmobile-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetMobile("self");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getmobile-1-lisez-le-nom-et-la-santé-de-votre-personnage---script-direct"></a>
 #### 1. Lisez le nom et la santé de votre personnage - script direct
 
@@ -1049,6 +1121,18 @@ Tableau<int> - serial mobiles. Un tableau vide signifie qu’il n’y a aucune c
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getmobiles-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetMobiles(5, 2, -1, 8, true, false, true, true);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getmobiles-1-sélectionnez-lallié-le-plus-proche-et-activez-le-suivi---script-direct"></a>
 #### 1. Sélectionnez l'allié le plus proche et activez le suivi - script direct
@@ -1199,6 +1283,18 @@ int — 0=inconnu, 1=innocent, 2=allié, 3=gris, 4=criminel, 5=ennemi, 6=meurtri
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-getnotoriety-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetNotoriety();
+UO.Print("GetNotoriety: " + Convert.ToString(result));
+```
+
 <a name="uo-getnotoriety-1-afficher-la-valeur-actuelle-de-votre-personnage---script-direct"></a>
 #### 1. Afficher la valeur actuelle de votre personnage - script direct
 
@@ -1324,6 +1420,18 @@ int — emplacements de contrôle des animaux occupés, 0..255 dans le modèle c
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getpetscurrent-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetPetsCurrent();
+UO.Print("GetPetsCurrent: " + Convert.ToString(result));
+```
 
 <a name="uo-getpetscurrent-1-calculer-les-emplacements-disponibles-avant-de-quitter---script-direct"></a>
 #### 1. Calculer les emplacements disponibles avant de quitter - script direct
@@ -1486,6 +1594,18 @@ int — nombre maximum d'emplacements de contrôle d'animaux de compagnie, 0..25
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-getpetsmax-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetPetsMax();
+UO.Print("GetPetsMax: " + Convert.ToString(result));
+```
+
 <a name="uo-getpetsmax-1-calculer-les-emplacements-disponibles-avant-de-quitter---script-direct"></a>
 #### 1. Calculer les emplacements disponibles avant de quitter - script direct
 
@@ -1646,6 +1766,18 @@ Dans C# les caractères du nom sont sensibles à la casse : UO.IsNPC nécessite 
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-isnpc-explicit-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.IsNPC(UO.Self());
+UO.Print("IsNPC: " + Convert.ToString(result));
+```
+
 <a name="uo-isnpc-explicit-1-vérifiez-serial-de-votre-propre-personnage---script-direct"></a>
 #### 1. Vérifiez serial de votre propre personnage - script direct
 
@@ -1752,6 +1884,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-isnpc-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.IsNpc();
+UO.Print("IsNpc: " + Convert.ToString(result));
+```
 
 <a name="uo-isnpc-1-testez-votre-propre-personnage---script-direct"></a>
 #### 1. Testez votre propre personnage - script direct
@@ -1861,6 +2005,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-mobilecanberenamed-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.MobileCanBeRenamed("self");
+UO.Print("MobileCanBeRenamed: " + Convert.ToString(result));
+```
 
 <a name="uo-mobilecanberenamed-1-vérifiez-votre-propre-état---script-direct"></a>
 #### 1. Vérifiez votre propre état - script direct
@@ -2005,6 +2161,18 @@ int — 0=inconnu, 1=innocent, 2=allié, 3=gris, 4=criminel, 5=ennemi, 6=meurtri
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-notoriety-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Notoriety();
+UO.Print("Notoriety: " + Convert.ToString(result));
+```
+
 <a name="uo-notoriety-1-afficher-la-valeur-actuelle-de-votre-personnage---script-direct"></a>
 #### 1. Afficher la valeur actuelle de votre personnage - script direct
 
@@ -2129,6 +2297,18 @@ int — emplacements de contrôle des animaux occupés, 0..255 dans le modèle c
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-petscurrent-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.PetsCurrent();
+UO.Print("PetsCurrent: " + Convert.ToString(result));
+```
 
 <a name="uo-petscurrent-1-calculer-les-emplacements-disponibles-avant-de-quitter---script-direct"></a>
 #### 1. Calculer les emplacements disponibles avant de quitter - script direct
@@ -2291,6 +2471,18 @@ int — nombre maximum d'emplacements de contrôle d'animaux de compagnie, 0..25
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-petsmax-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.PetsMax();
+UO.Print("PetsMax: " + Convert.ToString(result));
+```
+
 <a name="uo-petsmax-1-calculer-les-emplacements-disponibles-avant-de-quitter---script-direct"></a>
 #### 1. Calculer les emplacements disponibles avant de quitter - script direct
 
@@ -2448,6 +2640,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-rename-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.Rename");
+UO.Rename(UO.GetSerial("lasttarget"), "Companion");
+```
+
 <a name="uo-rename-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -2571,6 +2775,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-renamemobile-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.RenameMobile");
+UO.RenameMobile(UO.GetSerial("lasttarget"), "Companion");
+```
 
 <a name="uo-renamemobile-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct

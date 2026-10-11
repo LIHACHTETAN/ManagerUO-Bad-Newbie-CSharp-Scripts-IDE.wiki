@@ -6,6 +6,34 @@
 
 `async` はメソッド内で `await` を許可します。 `await` は操作が完了するのを待ち、必ずしも新しいスレッドを作成せずに実行を継続します。 `Task` は操作の完了を表し、`Task<T>` は完了と結果を表します。非同期メソッドは、最初の保留中の待機が完了するまで同期部分を実行します。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+async System.Threading.Tasks.Task<int> ReadAsync()
+{
+    await System.Threading.Tasks.Task.Delay(1);
+    return 7;
+}
+System.Console.WriteLine(await ReadAsync());
+```
+
+結果:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 async Task<int> CalculateAsync(int value)
 {
@@ -26,3 +54,4 @@ UO.Print(results.Sum().ToString());
 `Task.WhenAll` はすべてのタスクを待機し、`WhenAny` は最初に完了したタスクを待機します。 `WhenAny` にある他のタスクは自動的にキャンセルされません。 `ValueTask`はスペシャルAPIで有用であり、再待機に制限があります。非同期チェーンでは `.Wait()` と `.Result` を避けてください。 `await` に期待してください。
 
 公式ドキュメント: [async、await、Task および ValueTask - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/)。
+

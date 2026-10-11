@@ -6,6 +6,30 @@
 
 `Span<T>` 和 `ReadOnlySpan<T>` 提供記憶體視圖，而無需複製。 `ref`-返回和`ref`-局部變數可讓您使用現有的儲存位置。編譯器控制引用的生命週期。 `ref struct`不能用作常規堆字段； `await` 和 `yield` 周圍的限制取決於允許的壽命。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Span<int> values = stackalloc int[] { 2, 3 };
+System.Console.WriteLine(values[0] + values[1]);
+```
+
+結果:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 static int SumSmall()
 {
@@ -35,3 +59,4 @@ public static class PointerExample
 ```
 
 官方文件：[內存：`ref`、`Span`、`ref struct`和`unsafe` - Microsoft學習](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/unsafe-code)。
+

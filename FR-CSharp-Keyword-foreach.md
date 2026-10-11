@@ -6,6 +6,33 @@
 
 Itère les éléments de la séquence ; wait foreach lit une séquence asynchrone.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string[] names = ["ore", "wood"];
+foreach (string name in names) System.Console.WriteLine(name);
+```
+
+Résultat:
+
+```text
+ore
+wood
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

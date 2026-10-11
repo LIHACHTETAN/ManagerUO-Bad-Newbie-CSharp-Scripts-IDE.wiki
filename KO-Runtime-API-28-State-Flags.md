@@ -35,7 +35,7 @@
 현재 캐릭터/클라이언트 상태 또는 런타임의 등록된 값을 읽습니다. 유형은 서명에 지정됩니다. 쓰려면 등록된 경우 적절한 Set 메서드를 사용하세요.
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](KO-UO-Topic-character#uo-gethidden)
+### [UO.GetHidden](KO-UO-Topic-character-Part-2#uo-gethidden)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -56,14 +56,14 @@
 모바일이 숨겨져 있으면 IsHidden를 사용하세요.
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](KO-UO-Topic-character-Part-2#uo-isalive)
+### [UO.IsAlive](KO-UO-Topic-character-Part-3#uo-isalive)
 
 [캐릭터](KO-UO-Topic-character)
 
 현재 캐릭터/클라이언트 상태 또는 런타임의 등록된 값을 읽습니다. 유형은 서명에 지정됩니다. 쓰려면 등록된 경우 적절한 Set 메서드를 사용하세요.
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](KO-UO-Topic-character-Part-2#uo-isdead)
+### [UO.IsDead](KO-UO-Topic-character-Part-3#uo-isdead)
 
 [캐릭터](KO-UO-Topic-character)
 

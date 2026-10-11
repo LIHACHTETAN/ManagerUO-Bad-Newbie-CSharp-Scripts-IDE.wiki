@@ -112,14 +112,14 @@ Legge un elemento/contenitore nel livello specificato per il carattere caricato 
 Restituisce il numero di serie (ID) dell'articolo equipaggiato nel livello specificato del cellulare specificato.
 
 <a id="api-uo-setdress"></a>
-### [UO.SetDress](IT-UO-Topic-character-Part-3#uo-setdress)
+### [UO.SetDress](IT-UO-Topic-character-Part-4#uo-setdress)
 
 [Carattere](IT-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-setdressspeed"></a>
-### [UO.SetDressSpeed](IT-UO-Topic-character-Part-3#uo-setdressspeed)
+### [UO.SetDressSpeed](IT-UO-Topic-character-Part-4#uo-setdressspeed)
 
 [Carattere](IT-UO-Topic-character)
 

@@ -6,6 +6,27 @@
 
 Vorschaumodifikator für geschlossene Hierarchie: Unmittelbare Nachkommen müssen derselben Baugruppe angehören. Der Compiler kann die Vollständigkeit eines Wechsels anhand solcher Nachkommen analysieren.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+sealed class Finished { }
+```
+
+Dieses kurze Beispiel verwendet C# 14. Es implementiert nicht das hier nicht verfügbare Preview-Konstrukt `closed`.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

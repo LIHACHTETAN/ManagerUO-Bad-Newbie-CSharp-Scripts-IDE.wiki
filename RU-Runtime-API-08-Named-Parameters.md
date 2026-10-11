@@ -168,14 +168,14 @@ Operates on the active C#/ClassicUO runtime, network or profile state through th
 Возвращает максимальное количество петов/фолловеров, которых может иметь персонаж.
 
 <a id="api-uo-self"></a>
-### [UO.Self](RU-UO-Topic-character-Part-3#uo-self)
+### [UO.Self](RU-UO-Topic-character-Part-4#uo-self)
 
 [Персонаж](RU-UO-Topic-character)
 
 Возвращает serial (ID) текущего персонажа (игрока).
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](RU-UO-Topic-world-geometry#uo-worldnum)
+### [UO.WorldNum](RU-UO-Topic-world-geometry-Part-2#uo-worldnum)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 

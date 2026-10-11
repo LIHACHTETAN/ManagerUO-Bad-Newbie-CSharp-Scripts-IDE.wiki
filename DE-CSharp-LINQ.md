@@ -6,6 +6,32 @@
 
 LINQ verarbeitet die Sequenzen: `Where` filtert, `Select` transformiert, `OrderBy` sortiert, `GroupBy` gruppiert, `Any`/`All` prüft die Bedingung, `Count`/`Sum` Aggregate. Viele Operationen werden verzögert ausgeführt, während das Ergebnis aufgelistet wird; `ToArray` und `ToList` nehmen das Bild auf.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var selected = values.Where(value => value > 1);
+System.Console.WriteLine(string.Join(",", selected));
+```
+
+Ergebnis:
+
+```text
+2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int[] amounts = [1, 5, 2, 10];
 var selected = amounts.Where(value => value >= 5).OrderBy(value => value).ToArray();
@@ -31,3 +57,4 @@ foreach (var total in totals)
 `First` löst eine Ausnahme aus, wenn kein Element vorhanden ist; `FirstOrDefault` gibt den Standardwert zurück. Durch die erneute Aufzählung einer zurückgestellten Anfrage werden die geänderten Daten möglicherweise erneut gelesen. Erstellen Sie daher sorgfältig einen Schnappschuss der Spieleliste.
 
 Offizielle Dokumentation: [LINQ, Datenabruf und -transformation – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/linq/).
+

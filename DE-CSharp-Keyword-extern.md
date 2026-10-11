@@ -6,6 +6,31 @@
 
 Deklariert ein Mitglied, das außerhalb des C#-Codes implementiert ist; typisch für natives Interop über DllImport. Externer Alias ​​gibt einen externen Assembly-Alias ​​an.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+class NativeMethods
+{
+    [System.Runtime.InteropServices.DllImport("kernel32.dll")]
+    public static extern uint GetCurrentProcessId();
+}
+```
+
+Nur eine Deklaration: Der Code wird als Bibliothek kompiliert; zum Ausführen ist ein Aufruf aus Main erforderlich.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

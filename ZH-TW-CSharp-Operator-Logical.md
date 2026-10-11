@@ -6,6 +6,33 @@
 
 && 和 ||可能會錯過正確的部分； & 和 |計算兩者。 ！求反，^ 檢查邏輯值的差異。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+bool ready = true;
+bool stopped = false;
+System.Console.WriteLine(ready && !stopped);
+```
+
+結果:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

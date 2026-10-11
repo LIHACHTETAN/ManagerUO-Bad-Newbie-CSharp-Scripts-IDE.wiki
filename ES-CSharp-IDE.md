@@ -33,3 +33,7 @@ Pausa y deja de interactuar con puntos de ejecución controlados. Una llamada de
 El archivo del editor y el conjunto de ejecución automática se administran por separado. Para ejecutar la próxima vez que inicie el perfil de administrador, guarde el script compatible en el conjunto de scripts de este perfil.
 
 [Estructura del programa](ES-CSharp-Structure) · [Manual C#](ES-CSharp-Language-Manual) · [Referencia completa C#](ES-CSharp-Complete-Reference) · [Comandos del juego](ES-UO-API-by-Topic)
+
+<!-- CSharp-ENTRY-START -->
+En el código `.cs` o `.csproj` normal, `Main` o las instrucciones de nivel superior tienen prioridad aunque el ensamblado también contenga `ICSharpScript`. Sin un punto de entrada ejecutable, proporcione una sola clase `ICSharpScript` pública y no abstracta con un constructor público sin parámetros. La API del juego se usa mediante un contexto recibido o `CSharpScriptContext.Current`, no mediante una variable global `UO` sin declarar.
+<!-- CSharp-ENTRY-END -->

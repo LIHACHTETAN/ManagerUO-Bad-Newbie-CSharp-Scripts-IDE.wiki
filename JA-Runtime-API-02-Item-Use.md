@@ -7,14 +7,14 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-useitemonmobile"></a>
-### [UO.UseItemOnMobile](JA-UO-Topic-items#uo-useitemonmobile)
+### [UO.UseItemOnMobile](JA-UO-Topic-items-Part-2#uo-useitemonmobile)
 
 [アイテム](JA-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-useobject"></a>
-### [UO.UseObject](JA-UO-Topic-items#uo-useobject)
+### [UO.UseObject](JA-UO-Topic-items-Part-2#uo-useobject)
 
 [アイテム](JA-UO-Topic-items)
 

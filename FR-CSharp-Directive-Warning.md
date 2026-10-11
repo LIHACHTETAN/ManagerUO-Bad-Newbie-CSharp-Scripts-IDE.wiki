@@ -6,6 +6,32 @@
 
 Ajoute un avertissement de droit d'auteur. L'avertissement lui-même n'arrête pas la compilation si les avertissements ne sont pas interprétés comme des erreurs.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#warning Review this example
+System.Console.WriteLine("Ready");
+```
+
+Résultat:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

@@ -6,6 +6,55 @@
 
 外部程式集別名添加單獨的根命名空間。它允許您區分來自不同程序集的相同完全限定類型名稱。指定別名以供項目中引用；在程式碼中，別名是透過 extern alias 聲明的，並與 :: 運算子一起使用。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將所有範例檔案儲存在同一目錄，並執行 `Example.csproj`。單獨的 `Example.cs` 不會設定 Tools 別名參考。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+extern alias Tools;
+System.Console.WriteLine(Tools::Demo.Number.Value);
+```
+
+`Dependency.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+namespace Demo; public static class Number { public static int Value => 7; }
+```
+
+`Dependency.csproj`:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>net10.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup><ItemGroup><Compile Include="Dependency.cs" /></ItemGroup></Project>
+```
+
+`Example.csproj`:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup><ItemGroup><Compile Include="Example.cs" /><ProjectReference Include="Dependency.csproj"><Aliases>Tools</Aliases></ProjectReference></ItemGroup></Project>
+```
+
+```powershell
+dotnet run --project Example.csproj
+```
+
+結果:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

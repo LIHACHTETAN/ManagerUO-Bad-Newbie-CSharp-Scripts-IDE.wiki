@@ -6,6 +6,35 @@
 
 where T : アンマネージ制約では、構成内にマネージド参照を含まない値型のみが許可されます。これにより、許可された安全でないコンテキストで sizeof(T) と T* を使用できるようになります。これは型の制約であり、関数呼び出し規則ではありません。別の構造体や new() とは結合されません。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Size<T>() where T : unmanaged
+{
+    unsafe { return sizeof(T); }
+}
+System.Console.WriteLine(Size<int>());
+```
+
+結果:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

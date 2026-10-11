@@ -6,6 +6,33 @@
 
 Computes only one of the two branches under the bool condition and returns its result. Also supports conditional ref.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int health = 30;
+string label = health < 50 ? "Low" : "Ready";
+System.Console.WriteLine(label);
+```
+
+Result:
+
+```text
+Low
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

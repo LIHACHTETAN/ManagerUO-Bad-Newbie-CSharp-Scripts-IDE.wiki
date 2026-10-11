@@ -6,6 +6,34 @@
 
 논리적 조건에 따라 LINQ 쿼리의 요소를 필터링합니다. 일반적인 제한사항은 아닙니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values where n > 1 select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+결과:
+
+```text
+2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

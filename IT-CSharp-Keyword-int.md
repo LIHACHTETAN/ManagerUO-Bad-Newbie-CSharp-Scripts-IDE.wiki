@@ -6,6 +6,32 @@
 
 Intero a 32 bit con segno; una scelta tipica per i contatori.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int amount = 12;
+System.Console.WriteLine(amount + 2);
+```
+
+Risultato:
+
+```text
+14
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

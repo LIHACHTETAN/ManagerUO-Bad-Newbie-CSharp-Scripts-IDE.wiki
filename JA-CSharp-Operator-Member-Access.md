@@ -6,6 +6,32 @@
 
 ドットはメンバーを選択し、() は呼び出し可能オブジェクトを呼び出し、[] は要素またはインデクサーを読み取ります。 ?。および ?[] は null でアクセスを終了します。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+string? name = null;
+System.Console.WriteLine(name?.Length ?? 0);
+```
+
+結果:
+
+```text
+0
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

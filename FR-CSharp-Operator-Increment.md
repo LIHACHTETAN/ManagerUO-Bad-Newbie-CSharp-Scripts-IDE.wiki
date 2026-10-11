@@ -6,6 +6,34 @@
 
 Le préfixe renvoie une nouvelle valeur ; le suffixe renvoie le précédent. Les deux formes modifient la variable.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 2;
+System.Console.WriteLine(count++);
+System.Console.WriteLine(++count);
+```
+
+Résultat:
+
+```text
+2
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

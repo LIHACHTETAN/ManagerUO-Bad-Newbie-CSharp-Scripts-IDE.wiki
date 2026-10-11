@@ -33,3 +33,7 @@ Mettez en pause et arrêtez d'interagir avec des points d'exécution contrôlés
 Le fichier éditeur et l'ensemble d'exécution automatique sont gérés séparément. Pour l'exécuter au prochain démarrage du profil de gestionnaire, enregistrez le script pris en charge dans l'ensemble Scripts de ce profil.
 
 [Structure du programme](FR-CSharp-Structure) · [Manuel C#](FR-CSharp-Language-Manual) · [Référence complète C#](FR-CSharp-Complete-Reference) · [Commandes de jeu](FR-UO-API-by-Topic)
+
+<!-- CSharp-ENTRY-START -->
+Dans le code `.cs` ou `.csproj` ordinaire, `Main` ou les instructions de niveau supérieur ont priorité, même si l’assembly contient `ICSharpScript`. Sans point d’entrée exécutable, fournissez une seule classe `ICSharpScript` publique et non abstraite avec un constructeur public sans paramètre. L’API du jeu est accessible via un contexte transmis ou `CSharpScriptContext.Current`, pas via une variable globale `UO` non déclarée.
+<!-- CSharp-ENTRY-END -->

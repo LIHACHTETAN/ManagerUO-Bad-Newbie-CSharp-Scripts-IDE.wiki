@@ -6,6 +6,32 @@
 
 Беззнаковое целое число размера машинного указателя.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+nuint amount = 12;
+System.Console.WriteLine(amount + 2);
+```
+
+Результат:
+
+```text
+14
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

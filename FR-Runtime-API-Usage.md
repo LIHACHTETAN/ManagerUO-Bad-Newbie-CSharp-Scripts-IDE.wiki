@@ -29,7 +29,7 @@
 - [UO.ShutdownWindows](FR-UO-Topic-conversion-compatibility#uo-shutdownwindows)
 - [UO.TargetToObject](FR-UO-Topic-targeting#uo-targettoobject)
 - [UO.Timer](FR-UO-Topic-scripts-runtime#uo-timer)
-- [UO.UseObject](FR-UO-Topic-items#uo-useobject)
+- [UO.UseObject](FR-UO-Topic-items-Part-2#uo-useobject)
 - [UO.UseSkill](FR-UO-Topic-skills#uo-useskill)
 - [UO.WaitForClientTargetResponse](FR-UO-Topic-targeting#uo-waitforclienttargetresponse)
 - [UO.WaitForTarget](FR-UO-Topic-targeting#uo-waitfortarget)

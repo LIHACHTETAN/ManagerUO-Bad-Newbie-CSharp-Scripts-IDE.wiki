@@ -10,14 +10,14 @@ El estado de tu personaje, características, resistencias y equipamiento. Para u
 
 | Tema | Comandos y explicaciones |
 | --- | --- |
-| Identity | [UO.Self](ES-UO-Topic-character-Part-3#uo-self) · [UO.GetSerial](ES-UO-Topic-items#uo-getserial) · [UO.GetName](ES-UO-Topic-items#uo-getname) · [UO.GetTitle](ES-UO-Topic-character-Part-2#uo-gettitle) · [UO.GetSex](ES-UO-Topic-character-Part-2#uo-getsex) · [UO.GetRace](ES-UO-Topic-character-Part-2#uo-getrace) |
-| Stats | [UO.HP](ES-UO-Topic-character-Part-2#uo-hp) · [UO.MaxHP](ES-UO-Topic-character-Part-3#uo-maxhp) · [UO.Mana](ES-UO-Topic-character-Part-3#uo-mana) · [UO.MaxMana](ES-UO-Topic-character-Part-3#uo-maxmana) · [UO.Stamina](ES-UO-Topic-character-Part-4#uo-stamina) · [UO.MaxStamina](ES-UO-Topic-character-Part-3#uo-maxstamina) · UO.Str · [UO.Dex](ES-UO-Topic-character#uo-dex) · [UO.Int](ES-UO-Topic-character-Part-2#uo-int) · [UO.Weight](ES-UO-Topic-character-Part-4#uo-weight) · [UO.MaxWeight](ES-UO-Topic-character-Part-3#uo-maxweight) · [UO.Luck](ES-UO-Topic-character-Part-3#uo-luck) · [UO.GetStatLockState](ES-UO-Topic-character-Part-2#uo-getstatlockstate) · [UO.SetStatLockState](ES-UO-Topic-character-Part-3#uo-setstatlockstate) |
+| Identity | [UO.Self](ES-UO-Topic-character-Part-4#uo-self) · [UO.GetSerial](ES-UO-Topic-items#uo-getserial) · [UO.GetName](ES-UO-Topic-items#uo-getname) · [UO.GetTitle](ES-UO-Topic-character-Part-2#uo-gettitle) · [UO.GetSex](ES-UO-Topic-character-Part-2#uo-getsex) · [UO.GetRace](ES-UO-Topic-character-Part-2#uo-getrace) |
+| Stats | [UO.HP](ES-UO-Topic-character-Part-2#uo-hp) · [UO.MaxHP](ES-UO-Topic-character-Part-3#uo-maxhp) · [UO.Mana](ES-UO-Topic-character-Part-3#uo-mana) · [UO.MaxMana](ES-UO-Topic-character-Part-3#uo-maxmana) · [UO.Stamina](ES-UO-Topic-character-Part-4#uo-stamina) · [UO.MaxStamina](ES-UO-Topic-character-Part-3#uo-maxstamina) · UO.Str · [UO.Dex](ES-UO-Topic-character#uo-dex) · [UO.Int](ES-UO-Topic-character-Part-2#uo-int) · [UO.Weight](ES-UO-Topic-character-Part-4#uo-weight) · [UO.MaxWeight](ES-UO-Topic-character-Part-3#uo-maxweight) · [UO.Luck](ES-UO-Topic-character-Part-3#uo-luck) · [UO.GetStatLockState](ES-UO-Topic-character-Part-2#uo-getstatlockstate) · [UO.SetStatLockState](ES-UO-Topic-character-Part-4#uo-setstatlockstate) |
 | Status | [UO.Alive](ES-UO-Topic-character#uo-alive) · [UO.Dead](ES-UO-Topic-character#uo-dead) · [UO.Hidden](ES-UO-Topic-character-Part-2#uo-hidden) · [UO.Poisoned](ES-UO-Topic-character-Part-3#uo-poisoned) · [UO.Frozen](ES-UO-Topic-character#uo-frozen) · [UO.Paralyzed](ES-UO-Topic-character-Part-3#uo-paralyzed) · [UO.Flying](ES-UO-Topic-character#uo-flying) · [UO.WarMode](ES-UO-Topic-combat#uo-warmode) · [UO.IsYellowHits](ES-UO-Topic-character-Part-3#uo-isyellowhits) |
-| Resists | [UO.PhysicalResist](ES-UO-Topic-character-Part-3#uo-physicalresist) · [UO.GetPhysicalResist](ES-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.ResistPhysical](ES-UO-Topic-character-Part-3#uo-resistphysical) · [UO.GetResistPhysical](ES-UO-Topic-character-Part-2#uo-getresistphysical) · [UO.FireResist](ES-UO-Topic-character#uo-fireresist) · [UO.GetFireResist](ES-UO-Topic-character#uo-getfireresist) · [UO.ResistFire](ES-UO-Topic-character-Part-3#uo-resistfire) · [UO.GetResistFire](ES-UO-Topic-character-Part-2#uo-getresistfire) · [UO.ColdResist](ES-UO-Topic-character#uo-coldresist) · [UO.GetColdResist](ES-UO-Topic-character#uo-getcoldresist) · [UO.ResistCold](ES-UO-Topic-character-Part-3#uo-resistcold) · [UO.GetResistCold](ES-UO-Topic-character-Part-2#uo-getresistcold) · [UO.PoisonResist](ES-UO-Topic-character-Part-3#uo-poisonresist) · [UO.GetPoisonResist](ES-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.ResistPoison](ES-UO-Topic-character-Part-3#uo-resistpoison) · [UO.GetResistPoison](ES-UO-Topic-character-Part-2#uo-getresistpoison) · [UO.EnergyResist](ES-UO-Topic-character#uo-energyresist) · [UO.GetEnergyResist](ES-UO-Topic-character#uo-getenergyresist) · [UO.ResistEnergy](ES-UO-Topic-character-Part-3#uo-resistenergy) · [UO.GetResistEnergy](ES-UO-Topic-character-Part-2#uo-getresistenergy) · [UO.GetResist](ES-UO-Topic-character-Part-2#uo-getresist) |
+| Resists | [UO.PhysicalResist](ES-UO-Topic-character-Part-3#uo-physicalresist) · [UO.GetPhysicalResist](ES-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.ResistPhysical](ES-UO-Topic-character-Part-3#uo-resistphysical) · [UO.GetResistPhysical](ES-UO-Topic-character-Part-2#uo-getresistphysical) · [UO.FireResist](ES-UO-Topic-character#uo-fireresist) · [UO.GetFireResist](ES-UO-Topic-character#uo-getfireresist) · [UO.ResistFire](ES-UO-Topic-character-Part-3#uo-resistfire) · [UO.GetResistFire](ES-UO-Topic-character-Part-2#uo-getresistfire) · [UO.ColdResist](ES-UO-Topic-character#uo-coldresist) · [UO.GetColdResist](ES-UO-Topic-character#uo-getcoldresist) · [UO.ResistCold](ES-UO-Topic-character-Part-3#uo-resistcold) · [UO.GetResistCold](ES-UO-Topic-character-Part-2#uo-getresistcold) · [UO.PoisonResist](ES-UO-Topic-character-Part-3#uo-poisonresist) · [UO.GetPoisonResist](ES-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.ResistPoison](ES-UO-Topic-character-Part-4#uo-resistpoison) · [UO.GetResistPoison](ES-UO-Topic-character-Part-2#uo-getresistpoison) · [UO.EnergyResist](ES-UO-Topic-character#uo-energyresist) · [UO.GetEnergyResist](ES-UO-Topic-character#uo-getenergyresist) · [UO.ResistEnergy](ES-UO-Topic-character-Part-3#uo-resistenergy) · [UO.GetResistEnergy](ES-UO-Topic-character-Part-2#uo-getresistenergy) · [UO.GetResist](ES-UO-Topic-character-Part-2#uo-getresist) |
 | Capas de personajes | [UO.ObjAtLayer](ES-UO-Topic-character-Part-3#uo-objatlayer) · [UO.ObjAtLayerEx](ES-UO-Topic-character-Part-3#uo-objatlayerex) · [UO.GetLayer](ES-UO-Topic-items#uo-getlayer) · [UO.GetEquipment](ES-UO-Topic-character#uo-getequipment) |
 | Equipment | [UO.GetEquipment](ES-UO-Topic-character#uo-getequipment) · [UO.EquipItems](ES-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](ES-UO-Topic-character-Part-4#uo-unequipitems) · [UO.WearItem](ES-UO-Topic-character-Part-4#uo-wearitem) |
-| Dress / Undress | [UO.SetDress](ES-UO-Topic-character-Part-3#uo-setdress) · [UO.Dress](ES-UO-Topic-character#uo-dress) · [UO.Undress](ES-UO-Topic-character-Part-4#uo-undress) · [UO.DressSavedSet](ES-UO-Topic-character#uo-dresssavedset) |
-| Arm / Disarm | [UO.SetArm](ES-UO-Topic-character-Part-3#uo-setarm) · [UO.Arm](ES-UO-Topic-character#uo-arm) · [UO.Disarm](ES-UO-Topic-character#uo-disarm) |
+| Dress / Undress | [UO.SetDress](ES-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ES-UO-Topic-character#uo-dress) · [UO.Undress](ES-UO-Topic-character-Part-4#uo-undress) · [UO.DressSavedSet](ES-UO-Topic-character#uo-dresssavedset) |
+| Arm / Disarm | [UO.SetArm](ES-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](ES-UO-Topic-character#uo-arm) · [UO.Disarm](ES-UO-Topic-character#uo-disarm) |
 | Mount / Dismount | [UO.Mount](ES-UO-Topic-character-Part-3#uo-mount) · [UO.Dismount](ES-UO-Topic-character#uo-dismount) |
 | Paperdoll | [UO.UseSelfPaperdollScroll](ES-UO-Topic-character-Part-4#uo-useselfpaperdollscroll) · [UO.UseOtherPaperdollScroll](ES-UO-Topic-character-Part-4#uo-useotherpaperdollscroll) |
 
@@ -26,19 +26,19 @@ El estado de tu personaje, características, resistencias y equipamiento. Para u
 
 ### Identidad
 
-[UO.Self](ES-UO-Topic-character-Part-3#uo-self) · [UO.CharacterTitle](ES-UO-Topic-character#uo-charactertitle) · [UO.CharName](ES-UO-Topic-character#uo-charname) · [UO.CharTitle](ES-UO-Topic-character#uo-chartitle) · [UO.GetRace](ES-UO-Topic-character-Part-2#uo-getrace) · [UO.GetSex](ES-UO-Topic-character-Part-2#uo-getsex) · [UO.Race](ES-UO-Topic-character-Part-3#uo-race) · [UO.Sex](ES-UO-Topic-character-Part-4#uo-sex) · [UO.IsFemale](ES-UO-Topic-character-Part-2#uo-isfemale) · [UO.GetTitle](ES-UO-Topic-character-Part-2#uo-gettitle)
+[UO.Self](ES-UO-Topic-character-Part-4#uo-self) · [UO.CharacterTitle](ES-UO-Topic-character#uo-charactertitle) · [UO.CharName](ES-UO-Topic-character#uo-charname) · [UO.CharTitle](ES-UO-Topic-character#uo-chartitle) · [UO.GetRace](ES-UO-Topic-character-Part-2#uo-getrace) · [UO.GetSex](ES-UO-Topic-character-Part-2#uo-getsex) · [UO.Race](ES-UO-Topic-character-Part-3#uo-race) · [UO.Sex](ES-UO-Topic-character-Part-4#uo-sex) · [UO.IsFemale](ES-UO-Topic-character-Part-3#uo-isfemale) · [UO.GetTitle](ES-UO-Topic-character-Part-2#uo-gettitle)
 
 ### Estadísticas
 
-[UO.Armor](ES-UO-Topic-character#uo-armor) · [UO.GetArmor](ES-UO-Topic-character#uo-getarmor) · [UO.HP](ES-UO-Topic-character-Part-2#uo-hp) · [UO.GetHP](ES-UO-Topic-character#uo-gethp) · [UO.Life](ES-UO-Topic-character-Part-3#uo-life) · [UO.GetLife](ES-UO-Topic-character-Part-2#uo-getlife) · [UO.MaxHP](ES-UO-Topic-character-Part-3#uo-maxhp) · [UO.GetMaxHP](ES-UO-Topic-character-Part-2#uo-getmaxhp) · [UO.MaxLife](ES-UO-Topic-character-Part-3#uo-maxlife) · [UO.GetMaxLife](ES-UO-Topic-character-Part-2#uo-getmaxlife) · [UO.Mana](ES-UO-Topic-character-Part-3#uo-mana) · [UO.GetMana](ES-UO-Topic-character-Part-2#uo-getmana) · [UO.MaxMana](ES-UO-Topic-character-Part-3#uo-maxmana) · [UO.GetMaxMana](ES-UO-Topic-character-Part-2#uo-getmaxmana) · [UO.Stam](ES-UO-Topic-character-Part-4#uo-stam) · [UO.GetStam](ES-UO-Topic-character-Part-2#uo-getstam) · [UO.Stamina](ES-UO-Topic-character-Part-4#uo-stamina) · [UO.GetStamina](ES-UO-Topic-character-Part-2#uo-getstamina) · [UO.MaxStam](ES-UO-Topic-character-Part-3#uo-maxstam) · [UO.GetMaxStam](ES-UO-Topic-character-Part-2#uo-getmaxstam) · [UO.MaxStamina](ES-UO-Topic-character-Part-3#uo-maxstamina) · [UO.GetMaxStamina](ES-UO-Topic-character-Part-2#uo-getmaxstamina) · UO.Str · [UO.GetStr](ES-UO-Topic-character-Part-2#uo-getstr) · [UO.Strength](ES-UO-Topic-character-Part-4#uo-strength) · [UO.GetStrength](ES-UO-Topic-character-Part-2#uo-getstrength) · [UO.Dex](ES-UO-Topic-character#uo-dex) · [UO.GetDex](ES-UO-Topic-character#uo-getdex) · [UO.Dexterity](ES-UO-Topic-character#uo-dexterity) · [UO.GetDexterity](ES-UO-Topic-character#uo-getdexterity) · [UO.Int](ES-UO-Topic-character-Part-2#uo-int) · [UO.GetInt](ES-UO-Topic-character#uo-getint) · [UO.Intelligence](ES-UO-Topic-character-Part-2#uo-intelligence) · [UO.GetIntelligence](ES-UO-Topic-character-Part-2#uo-getintelligence) · [UO.Weight](ES-UO-Topic-character-Part-4#uo-weight) · [UO.GetWeight](ES-UO-Topic-character-Part-2#uo-getweight) · [UO.MaxWeight](ES-UO-Topic-character-Part-3#uo-maxweight) · [UO.GetMaxWeight](ES-UO-Topic-character-Part-2#uo-getmaxweight) · [UO.Luck](ES-UO-Topic-character-Part-3#uo-luck) · [UO.GetLuck](ES-UO-Topic-character-Part-2#uo-getluck) · [UO.Gold](ES-UO-Topic-character-Part-2#uo-gold) · [UO.GetGold](ES-UO-Topic-character#uo-getgold) · [UO.GetStatLockState](ES-UO-Topic-character-Part-2#uo-getstatlockstate) · [UO.SetStatLockState](ES-UO-Topic-character-Part-3#uo-setstatlockstate) · [UO.SetStatState](ES-UO-Topic-character-Part-3#uo-setstatstate) · [UO.RequestStats](ES-UO-Topic-character-Part-3#uo-requeststats) · [UO.GetStatus](ES-UO-Topic-character-Part-2#uo-getstatus) · [UO.GetPlayerStatusText](ES-UO-Topic-character-Part-2#uo-getplayerstatustext) · [UO.LastStatus](ES-UO-Topic-character-Part-3#uo-laststatus) · [UO.LastStatusX](ES-UO-Topic-character-Part-3#uo-laststatusx) · [UO.LastStatusY](ES-UO-Topic-character-Part-3#uo-laststatusy) · [UO.GetARStatus](ES-UO-Topic-character#uo-getarstatus) · [UO.SetARStatus](ES-UO-Topic-character-Part-3#uo-setarstatus) · [UO.SetARExtParams](ES-UO-Topic-character-Part-3#uo-setarextparams)
+[UO.Armor](ES-UO-Topic-character#uo-armor) · [UO.GetArmor](ES-UO-Topic-character#uo-getarmor) · [UO.HP](ES-UO-Topic-character-Part-2#uo-hp) · [UO.GetHP](ES-UO-Topic-character#uo-gethp) · [UO.Life](ES-UO-Topic-character-Part-3#uo-life) · [UO.GetLife](ES-UO-Topic-character-Part-2#uo-getlife) · [UO.MaxHP](ES-UO-Topic-character-Part-3#uo-maxhp) · [UO.GetMaxHP](ES-UO-Topic-character-Part-2#uo-getmaxhp) · [UO.MaxLife](ES-UO-Topic-character-Part-3#uo-maxlife) · [UO.GetMaxLife](ES-UO-Topic-character-Part-2#uo-getmaxlife) · [UO.Mana](ES-UO-Topic-character-Part-3#uo-mana) · [UO.GetMana](ES-UO-Topic-character-Part-2#uo-getmana) · [UO.MaxMana](ES-UO-Topic-character-Part-3#uo-maxmana) · [UO.GetMaxMana](ES-UO-Topic-character-Part-2#uo-getmaxmana) · [UO.Stam](ES-UO-Topic-character-Part-4#uo-stam) · [UO.GetStam](ES-UO-Topic-character-Part-2#uo-getstam) · [UO.Stamina](ES-UO-Topic-character-Part-4#uo-stamina) · [UO.GetStamina](ES-UO-Topic-character-Part-2#uo-getstamina) · [UO.MaxStam](ES-UO-Topic-character-Part-3#uo-maxstam) · [UO.GetMaxStam](ES-UO-Topic-character-Part-2#uo-getmaxstam) · [UO.MaxStamina](ES-UO-Topic-character-Part-3#uo-maxstamina) · [UO.GetMaxStamina](ES-UO-Topic-character-Part-2#uo-getmaxstamina) · UO.Str · [UO.GetStr](ES-UO-Topic-character-Part-2#uo-getstr) · [UO.Strength](ES-UO-Topic-character-Part-4#uo-strength) · [UO.GetStrength](ES-UO-Topic-character-Part-2#uo-getstrength) · [UO.Dex](ES-UO-Topic-character#uo-dex) · [UO.GetDex](ES-UO-Topic-character#uo-getdex) · [UO.Dexterity](ES-UO-Topic-character#uo-dexterity) · [UO.GetDexterity](ES-UO-Topic-character#uo-getdexterity) · [UO.Int](ES-UO-Topic-character-Part-2#uo-int) · [UO.GetInt](ES-UO-Topic-character-Part-2#uo-getint) · [UO.Intelligence](ES-UO-Topic-character-Part-3#uo-intelligence) · [UO.GetIntelligence](ES-UO-Topic-character-Part-2#uo-getintelligence) · [UO.Weight](ES-UO-Topic-character-Part-4#uo-weight) · [UO.GetWeight](ES-UO-Topic-character-Part-2#uo-getweight) · [UO.MaxWeight](ES-UO-Topic-character-Part-3#uo-maxweight) · [UO.GetMaxWeight](ES-UO-Topic-character-Part-2#uo-getmaxweight) · [UO.Luck](ES-UO-Topic-character-Part-3#uo-luck) · [UO.GetLuck](ES-UO-Topic-character-Part-2#uo-getluck) · [UO.Gold](ES-UO-Topic-character-Part-2#uo-gold) · [UO.GetGold](ES-UO-Topic-character#uo-getgold) · [UO.GetStatLockState](ES-UO-Topic-character-Part-2#uo-getstatlockstate) · [UO.SetStatLockState](ES-UO-Topic-character-Part-4#uo-setstatlockstate) · [UO.SetStatState](ES-UO-Topic-character-Part-4#uo-setstatstate) · [UO.RequestStats](ES-UO-Topic-character-Part-3#uo-requeststats) · [UO.GetStatus](ES-UO-Topic-character-Part-2#uo-getstatus) · [UO.GetPlayerStatusText](ES-UO-Topic-character-Part-2#uo-getplayerstatustext) · [UO.LastStatus](ES-UO-Topic-character-Part-3#uo-laststatus) · [UO.LastStatusX](ES-UO-Topic-character-Part-3#uo-laststatusx) · [UO.LastStatusY](ES-UO-Topic-character-Part-3#uo-laststatusy) · [UO.GetARStatus](ES-UO-Topic-character#uo-getarstatus) · [UO.SetARStatus](ES-UO-Topic-character-Part-4#uo-setarstatus) · [UO.SetARExtParams](ES-UO-Topic-character-Part-4#uo-setarextparams)
 
 ### Estado
 
-[UO.Alive](ES-UO-Topic-character#uo-alive) · [UO.GetAlive](ES-UO-Topic-character#uo-getalive) · [UO.IsAlive](ES-UO-Topic-character-Part-2#uo-isalive) · [UO.Dead](ES-UO-Topic-character#uo-dead) · [UO.GetDead](ES-UO-Topic-character#uo-getdead) · [UO.IsDead](ES-UO-Topic-character-Part-2#uo-isdead) · [UO.Hidden](ES-UO-Topic-character-Part-2#uo-hidden) · [UO.GetHidden](ES-UO-Topic-character#uo-gethidden) · [UO.IsHidden](ES-UO-Topic-character-Part-3#uo-ishidden) · [UO.Poison](ES-UO-Topic-character-Part-3#uo-poison) · [UO.Poisoned](ES-UO-Topic-character-Part-3#uo-poisoned) · [UO.GetPoisoned](ES-UO-Topic-character-Part-2#uo-getpoisoned) · [UO.IsPoisoned](ES-UO-Topic-character-Part-3#uo-ispoisoned) · [UO.Frozen](ES-UO-Topic-character#uo-frozen) · [UO.GetFrozen](ES-UO-Topic-character#uo-getfrozen) · [UO.IsFrozen](ES-UO-Topic-character-Part-3#uo-isfrozen) · [UO.Paralyzed](ES-UO-Topic-character-Part-3#uo-paralyzed) · [UO.GetParalisa](ES-UO-Topic-character-Part-2#uo-getparalisa) · [UO.GetParalysed](ES-UO-Topic-character-Part-2#uo-getparalysed) · [UO.GetParalyzed](ES-UO-Topic-character-Part-2#uo-getparalyzed) · [UO.IsParalysed](ES-UO-Topic-character-Part-3#uo-isparalysed) · [UO.IsParalyzed](ES-UO-Topic-character-Part-3#uo-isparalyzed) · [UO.Flying](ES-UO-Topic-character#uo-flying) · [UO.GetFlying](ES-UO-Topic-character#uo-getflying) · [UO.IsFlying](ES-UO-Topic-character-Part-2#uo-isflying) · [UO.ToggleFly](ES-UO-Topic-character-Part-4#uo-togglefly) · [UO.GetYellowBar](ES-UO-Topic-character-Part-2#uo-getyellowbar) · [UO.IsYellowHits](ES-UO-Topic-character-Part-3#uo-isyellowhits) · [UO.TicksDead](ES-UO-Topic-character-Part-4#uo-ticksdead)
+[UO.Alive](ES-UO-Topic-character#uo-alive) · [UO.GetAlive](ES-UO-Topic-character#uo-getalive) · [UO.IsAlive](ES-UO-Topic-character-Part-3#uo-isalive) · [UO.Dead](ES-UO-Topic-character#uo-dead) · [UO.GetDead](ES-UO-Topic-character#uo-getdead) · [UO.IsDead](ES-UO-Topic-character-Part-3#uo-isdead) · [UO.Hidden](ES-UO-Topic-character-Part-2#uo-hidden) · [UO.GetHidden](ES-UO-Topic-character-Part-2#uo-gethidden) · [UO.IsHidden](ES-UO-Topic-character-Part-3#uo-ishidden) · [UO.Poison](ES-UO-Topic-character-Part-3#uo-poison) · [UO.Poisoned](ES-UO-Topic-character-Part-3#uo-poisoned) · [UO.GetPoisoned](ES-UO-Topic-character-Part-2#uo-getpoisoned) · [UO.IsPoisoned](ES-UO-Topic-character-Part-3#uo-ispoisoned) · [UO.Frozen](ES-UO-Topic-character#uo-frozen) · [UO.GetFrozen](ES-UO-Topic-character#uo-getfrozen) · [UO.IsFrozen](ES-UO-Topic-character-Part-3#uo-isfrozen) · [UO.Paralyzed](ES-UO-Topic-character-Part-3#uo-paralyzed) · [UO.GetParalisa](ES-UO-Topic-character-Part-2#uo-getparalisa) · [UO.GetParalysed](ES-UO-Topic-character-Part-2#uo-getparalysed) · [UO.GetParalyzed](ES-UO-Topic-character-Part-2#uo-getparalyzed) · [UO.IsParalysed](ES-UO-Topic-character-Part-3#uo-isparalysed) · [UO.IsParalyzed](ES-UO-Topic-character-Part-3#uo-isparalyzed) · [UO.Flying](ES-UO-Topic-character#uo-flying) · [UO.GetFlying](ES-UO-Topic-character#uo-getflying) · [UO.IsFlying](ES-UO-Topic-character-Part-3#uo-isflying) · [UO.ToggleFly](ES-UO-Topic-character-Part-4#uo-togglefly) · [UO.GetYellowBar](ES-UO-Topic-character-Part-2#uo-getyellowbar) · [UO.IsYellowHits](ES-UO-Topic-character-Part-3#uo-isyellowhits) · [UO.TicksDead](ES-UO-Topic-character-Part-4#uo-ticksdead)
 
 ### Resiste
 
-[UO.PhysicalResist](ES-UO-Topic-character-Part-3#uo-physicalresist) · [UO.GetPhysicalResist](ES-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.ResistPhysical](ES-UO-Topic-character-Part-3#uo-resistphysical) · [UO.GetResistPhysical](ES-UO-Topic-character-Part-2#uo-getresistphysical) · [UO.FireResist](ES-UO-Topic-character#uo-fireresist) · [UO.GetFireResist](ES-UO-Topic-character#uo-getfireresist) · [UO.ResistFire](ES-UO-Topic-character-Part-3#uo-resistfire) · [UO.GetResistFire](ES-UO-Topic-character-Part-2#uo-getresistfire) · [UO.ColdResist](ES-UO-Topic-character#uo-coldresist) · [UO.GetColdResist](ES-UO-Topic-character#uo-getcoldresist) · [UO.ResistCold](ES-UO-Topic-character-Part-3#uo-resistcold) · [UO.GetResistCold](ES-UO-Topic-character-Part-2#uo-getresistcold) · [UO.PoisonResist](ES-UO-Topic-character-Part-3#uo-poisonresist) · [UO.GetPoisonResist](ES-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.ResistPoison](ES-UO-Topic-character-Part-3#uo-resistpoison) · [UO.GetResistPoison](ES-UO-Topic-character-Part-2#uo-getresistpoison) · [UO.EnergyResist](ES-UO-Topic-character#uo-energyresist) · [UO.GetEnergyResist](ES-UO-Topic-character#uo-getenergyresist) · [UO.ResistEnergy](ES-UO-Topic-character-Part-3#uo-resistenergy) · [UO.GetResistEnergy](ES-UO-Topic-character-Part-2#uo-getresistenergy) · [UO.GetResist](ES-UO-Topic-character-Part-2#uo-getresist)
+[UO.PhysicalResist](ES-UO-Topic-character-Part-3#uo-physicalresist) · [UO.GetPhysicalResist](ES-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.ResistPhysical](ES-UO-Topic-character-Part-3#uo-resistphysical) · [UO.GetResistPhysical](ES-UO-Topic-character-Part-2#uo-getresistphysical) · [UO.FireResist](ES-UO-Topic-character#uo-fireresist) · [UO.GetFireResist](ES-UO-Topic-character#uo-getfireresist) · [UO.ResistFire](ES-UO-Topic-character-Part-3#uo-resistfire) · [UO.GetResistFire](ES-UO-Topic-character-Part-2#uo-getresistfire) · [UO.ColdResist](ES-UO-Topic-character#uo-coldresist) · [UO.GetColdResist](ES-UO-Topic-character#uo-getcoldresist) · [UO.ResistCold](ES-UO-Topic-character-Part-3#uo-resistcold) · [UO.GetResistCold](ES-UO-Topic-character-Part-2#uo-getresistcold) · [UO.PoisonResist](ES-UO-Topic-character-Part-3#uo-poisonresist) · [UO.GetPoisonResist](ES-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.ResistPoison](ES-UO-Topic-character-Part-4#uo-resistpoison) · [UO.GetResistPoison](ES-UO-Topic-character-Part-2#uo-getresistpoison) · [UO.EnergyResist](ES-UO-Topic-character#uo-energyresist) · [UO.GetEnergyResist](ES-UO-Topic-character#uo-getenergyresist) · [UO.ResistEnergy](ES-UO-Topic-character-Part-3#uo-resistenergy) · [UO.GetResistEnergy](ES-UO-Topic-character-Part-2#uo-getresistenergy) · [UO.GetResist](ES-UO-Topic-character-Part-2#uo-getresist)
 
 ### Equipo
 
@@ -46,11 +46,11 @@ El estado de tu personaje, características, resistencias y equipamiento. Para u
 
 ### Dress / Undress
 
-[UO.Dress](ES-UO-Topic-character#uo-dress) · [UO.Undress](ES-UO-Topic-character-Part-4#uo-undress) · [UO.SetDress](ES-UO-Topic-character-Part-3#uo-setdress) · [UO.UnsetDress](ES-UO-Topic-character-Part-4#uo-unsetdress) · [UO.DressSavedSet](ES-UO-Topic-character#uo-dresssavedset) · [UO.EquipDressSet](ES-UO-Topic-character#uo-equipdressset) · [UO.DressSpeed](ES-UO-Topic-character#uo-dressspeed) · [UO.SetDressSpeed](ES-UO-Topic-character-Part-3#uo-setdressspeed)
+[UO.Dress](ES-UO-Topic-character#uo-dress) · [UO.Undress](ES-UO-Topic-character-Part-4#uo-undress) · [UO.SetDress](ES-UO-Topic-character-Part-4#uo-setdress) · [UO.UnsetDress](ES-UO-Topic-character-Part-4#uo-unsetdress) · [UO.DressSavedSet](ES-UO-Topic-character#uo-dresssavedset) · [UO.EquipDressSet](ES-UO-Topic-character#uo-equipdressset) · [UO.DressSpeed](ES-UO-Topic-character#uo-dressspeed) · [UO.SetDressSpeed](ES-UO-Topic-character-Part-4#uo-setdressspeed)
 
 ### Arm / Disarm
 
-[UO.Arm](ES-UO-Topic-character#uo-arm) · [UO.Disarm](ES-UO-Topic-character#uo-disarm) · [UO.SetArm](ES-UO-Topic-character-Part-3#uo-setarm) · [UO.UnsetArm](ES-UO-Topic-character-Part-4#uo-unsetarm)
+[UO.Arm](ES-UO-Topic-character#uo-arm) · [UO.Disarm](ES-UO-Topic-character#uo-disarm) · [UO.SetArm](ES-UO-Topic-character-Part-4#uo-setarm) · [UO.UnsetArm](ES-UO-Topic-character-Part-4#uo-unsetarm)
 
 ### Mount / Dismount
 
@@ -140,6 +140,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-alive-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Alive();
+UO.Print("Alive: " + Convert.ToString(result));
+```
 
 <a name="uo-alive-1-comprueba-tu-propio-estado---guión-directo"></a>
 #### 1. Comprueba tu propio estado - guión directo
@@ -268,12 +280,24 @@ void - sin valor. Llame en una línea separada; no asigne el resultado ni lo com
 - Se omite una coincidencia exacta entre el ID actual y el guardado, sin volver a utilizarlo o generarlo. Un elemento faltante no se reemplaza por un type similar. El fracaso de una operación no anula las exitosas ni interfiere con los intentos de otras; No hay reversión automática. Necesita conexión y cosas cargadas. Cuando se retira, se utiliza una mochila real.
 - UO.Set("equipfordress", 0) selecciona la solicitud para utilizar el elemento (modo inicial); valor distinto de cero - recogida/equipamiento. La capa portátil deseada se comprueba en ambos modos. Un artículo ya usado no se puede cambiar mediante un uso repetido. DressSpeed es válido después de la solicitud aceptada, el retiro respeta adicionalmente DropDelay.
 - Dress y Arm devuelven void incluso en caso de falla. El mensaje de que las solicitudes han sido aceptadas no significa confirmación por parte del servidor. Para una continuación que depende de la colocación, verifique las capas reales con expectativas limitadas.
-- [UO.SetDress](ES-UO-Topic-character-Part-3#uo-setdress) · [UO.Dress](ES-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ES-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ES-UO-Topic-character-Part-3#uo-setarm) · [UO.Arm](ES-UO-Topic-character#uo-arm) · [UO.DressSpeed](ES-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](ES-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ES-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ES-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ES-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](ES-UO-Topic-character#uo-arm) · [UO.DressSpeed](ES-UO-Topic-character#uo-dressspeed)
 
 <a name="uo-arm-scripts-independientes-de-c"></a>
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-arm-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.Arm");
+UO.Arm("battle");
+```
 
 <a name="uo-arm-1-uso-directo---guión-directo"></a>
 #### 1. Uso directo - guión directo
@@ -410,6 +434,18 @@ int: valor de estado firmado, -32768..32767 en el modelo de cliente. El valor ne
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-armor-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Armor();
+UO.Print("Armor: " + Convert.ToString(result));
+```
+
 <a name="uo-armor-1-imprimir-valor-guardado---script-directo"></a>
 #### 1. Imprimir valor guardado - script directo
 
@@ -535,6 +571,18 @@ string es un nombre conocido por el cliente. Una cadena vacía significa un valo
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-charname-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.CharName();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-charname-1-mostrar-texto-después-de-iniciar-sesión-script-directo"></a>
 #### 1. Mostrar texto después de iniciar sesión: script directo
 
@@ -656,6 +704,18 @@ string es un título conocido por el cliente. Una cadena vacía significa un val
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-chartitle-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.CharTitle();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-chartitle-1-mostrar-texto-después-de-iniciar-sesión-script-directo"></a>
 #### 1. Mostrar texto después de iniciar sesión: script directo
 
@@ -776,6 +836,18 @@ string es un título conocido por el cliente. Una cadena vacía significa un val
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-charactertitle-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.CharacterTitle();
+UO.Print("CharacterTitle: " + Convert.ToString(result));
+```
 
 <a name="uo-charactertitle-1-mostrar-texto-después-de-iniciar-sesión-script-directo"></a>
 #### 1. Mostrar texto después de iniciar sesión: script directo
@@ -901,6 +973,18 @@ int: valor de estado firmado, -32768..32767 en el modelo de cliente. El valor ne
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-coldresist-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.ColdResist();
+UO.Print("ColdResist: " + Convert.ToString(result));
+```
 
 <a name="uo-coldresist-1-imprimir-valor-guardado---script-directo"></a>
 #### 1. Imprimir valor guardado - script directo
@@ -1029,6 +1113,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-dead-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Dead();
+UO.Print("Dead: " + Convert.ToString(result));
+```
 
 <a name="uo-dead-1-comprueba-tu-propio-estado---guión-directo"></a>
 #### 1. Comprueba tu propio estado - guión directo
@@ -1163,6 +1259,18 @@ int — puntos de estadísticas actuales, 0...65535 en el modelo del cliente; no
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-dex-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Dex();
+UO.Print("Dex: " + Convert.ToString(result));
+```
+
 <a name="uo-dex-1-leer-y-mostrar-puntos-guión-directo"></a>
 #### 1. Leer y mostrar puntos: guión directo
 
@@ -1291,6 +1399,18 @@ int — puntos de estadísticas actuales, 0...65535 en el modelo del cliente; no
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-dexterity-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Dexterity();
+UO.Print("Dexterity: " + Convert.ToString(result));
+```
 
 <a name="uo-dexterity-1-leer-y-mostrar-puntos-guión-directo"></a>
 #### 1. Leer y mostrar puntos: guión directo
@@ -1421,6 +1541,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-disarm-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Disarm();
+UO.Print("Disarm: " + Convert.ToString(result));
+```
 
 <a name="uo-disarm-1-disarm---un-elemento-o-capa-seleccionado---script-directo"></a>
 #### 1. Disarm - Un elemento o capa seleccionado - script directo
@@ -1569,6 +1701,18 @@ void: sin valor de retorno. Llame como una línea separada, no compare el result
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-dismount-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.Dismount");
+UO.Dismount();
+```
+
 <a name="uo-dismount-1-solicitar-desmontaje---script-directo"></a>
 #### 1. Solicitar desmontaje - script directo
 
@@ -1702,12 +1846,24 @@ void - sin valor. Llame en una línea separada; no asigne el resultado ni lo com
 - Se omite una coincidencia exacta entre el ID actual y el guardado, sin volver a utilizarlo o generarlo. Un elemento faltante no se reemplaza por un type similar. El fracaso de una operación no anula las exitosas ni interfiere con los intentos de otras; No hay reversión automática. Necesita conexión y cosas cargadas. Cuando se retira, se utiliza una mochila real.
 - UO.Set("equipfordress", 0) selecciona la solicitud para utilizar el elemento (modo inicial); valor distinto de cero - recogida/equipamiento. La capa portátil deseada se comprueba en ambos modos. Un artículo ya usado no se puede cambiar mediante un uso repetido. DressSpeed es válido después de la solicitud aceptada, el retiro respeta adicionalmente DropDelay.
 - Dress y Arm devuelven void incluso en caso de falla. El mensaje de que las solicitudes han sido aceptadas no significa confirmación por parte del servidor. Para una continuación que depende de la colocación, verifique las capas reales con expectativas limitadas.
-- [UO.SetDress](ES-UO-Topic-character-Part-3#uo-setdress) · [UO.Dress](ES-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ES-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ES-UO-Topic-character-Part-3#uo-setarm) · [UO.Arm](ES-UO-Topic-character#uo-arm) · [UO.DressSpeed](ES-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](ES-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ES-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ES-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ES-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](ES-UO-Topic-character#uo-arm) · [UO.DressSpeed](ES-UO-Topic-character#uo-dressspeed)
 
 <a name="uo-dress-scripts-independientes-de-c"></a>
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-dress-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.Dress");
+UO.Dress("travel");
+```
 
 <a name="uo-dress-1-uso-directo---guión-directo"></a>
 #### 1. Uso directo - guión directo
@@ -1840,12 +1996,24 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 - Se omite una coincidencia exacta entre el ID actual y el guardado, sin volver a utilizarlo o generarlo. Un elemento faltante no se reemplaza por un type similar. El fracaso de una operación no anula las exitosas ni interfiere con los intentos de otras; No hay reversión automática. Necesita conexión y cosas cargadas. Cuando se retira, se utiliza una mochila real.
 - UO.Set("equipfordress", 0) selecciona la solicitud para utilizar el elemento (modo inicial); valor distinto de cero - recogida/equipamiento. La capa portátil deseada se comprueba en ambos modos. Un artículo ya usado no se puede cambiar mediante un uso repetido. DressSpeed es válido después de la solicitud aceptada, el retiro respeta adicionalmente DropDelay.
 - Dress y Arm devuelven null incluso en caso de falla. El mensaje de que las solicitudes han sido aceptadas no significa confirmación por parte del servidor. Para una continuación que depende de la colocación, verifique las capas reales con expectativas limitadas.
-- [UO.SetDress](ES-UO-Topic-character-Part-3#uo-setdress) · [UO.Dress](ES-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ES-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ES-UO-Topic-character-Part-3#uo-setarm) · [UO.Arm](ES-UO-Topic-character#uo-arm) · [UO.DressSpeed](ES-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](ES-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ES-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ES-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ES-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](ES-UO-Topic-character#uo-arm) · [UO.DressSpeed](ES-UO-Topic-character#uo-dressspeed)
 
 <a name="uo-dresssavedset-scripts-independientes-de-c"></a>
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-dresssavedset-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.DressSavedSet();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-dresssavedset-1-uso-directo---guión-directo"></a>
 #### 1. Uso directo - guión directo
@@ -1983,6 +2151,18 @@ Sin argumento: int, milisegundos actuales. Con argumento: null, sin valor de ret
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-dressspeed-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.DressSpeed();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-dressspeed-1-dressspeed---1---guión-directo"></a>
 #### 1. DressSpeed - 1 - guión directo
 
@@ -2097,6 +2277,18 @@ int: valor de estado firmado, -32768..32767 en el modelo de cliente. El valor ne
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-energyresist-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.EnergyResist();
+UO.Print("EnergyResist: " + Convert.ToString(result));
+```
 
 <a name="uo-energyresist-1-imprimir-valor-guardado---script-directo"></a>
 #### 1. Imprimir valor guardado - script directo
@@ -2229,6 +2421,17 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-equip-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+```csharp
+int item = UO.LastTarget();
+if (item != 0)
+    UO.Print("Accepted flag: " + UO.Equip(1, item));
+```
 
 <a name="uo-equip-1-equip---un-elemento-o-capa-seleccionado---script-directo"></a>
 #### 1. Equip - Un elemento o capa seleccionado - script directo
@@ -2397,12 +2600,24 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 - Se omite una coincidencia exacta entre el ID actual y el guardado, sin volver a utilizarlo o generarlo. Un elemento faltante no se reemplaza por un type similar. El fracaso de una operación no anula las exitosas ni interfiere con los intentos de otras; No hay reversión automática. Necesita conexión y cosas cargadas. Cuando se retira, se utiliza una mochila real.
 - UO.Set("equipfordress", 0) selecciona la solicitud para utilizar el elemento (modo inicial); valor distinto de cero - recogida/equipamiento. La capa portátil deseada se comprueba en ambos modos. Un artículo ya usado no se puede cambiar mediante un uso repetido. DressSpeed es válido después de la solicitud aceptada, el retiro respeta adicionalmente DropDelay.
 - Dress y Arm devuelven null incluso en caso de falla. El mensaje de que las solicitudes han sido aceptadas no significa confirmación por parte del servidor. Para una continuación que depende de la colocación, verifique las capas reales con expectativas limitadas.
-- [UO.SetDress](ES-UO-Topic-character-Part-3#uo-setdress) · [UO.Dress](ES-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ES-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ES-UO-Topic-character-Part-3#uo-setarm) · [UO.Arm](ES-UO-Topic-character#uo-arm) · [UO.DressSpeed](ES-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](ES-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ES-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ES-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ES-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](ES-UO-Topic-character#uo-arm) · [UO.DressSpeed](ES-UO-Topic-character#uo-dressspeed)
 
 <a name="uo-equipdressset-scripts-independientes-de-c"></a>
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-equipdressset-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.EquipDressSet();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-equipdressset-1-uso-directo---guión-directo"></a>
 #### 1. Uso directo - guión directo
@@ -2543,6 +2758,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-equipitems-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.EquipItems(UO.LastTarget());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-equipitems-1-equipitems---un-elemento-o-capa-seleccionado---script-directo"></a>
 #### 1. EquipItems - Un elemento o capa seleccionado - script directo
@@ -2711,6 +2938,18 @@ void: sin valor de retorno.
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-equiplastweapon-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.EquipLastWeapon");
+UO.EquipLastWeapon();
+```
+
 <a name="uo-equiplastweapon-1-restaurar-arma---guión-directo"></a>
 #### 1. Restaurar arma - guión directo
 
@@ -2819,6 +3058,18 @@ void: este formulario C# no devuelve un valor. No asigne su llamada a una variab
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-equipt-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.EquipT");
+UO.EquipT("Rhand", 0x0F51);
+```
 
 <a name="uo-equipt-1-equipar-daga-por-nombre-de-capa-de-cuerda---script-directo"></a>
 #### 1. Equipar daga por nombre de capa de cuerda - script directo
@@ -2964,6 +3215,18 @@ Este formulario C# devuelve int: 1 si el cliente aceptó la solicitud de vestime
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-equipt-integer-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Equipt(1, 0x0F51);
+UO.Print("Equipt: " + Convert.ToString(result));
+```
+
 <a name="uo-equipt-integer-1-solicitar-equipo-de-daga-mediante-graphic---guión-directo"></a>
 #### 1. Solicitar equipo de daga mediante graphic - guión directo
 
@@ -3088,6 +3351,18 @@ int: valor de estado firmado, -32768..32767 en el modelo de cliente. El valor ne
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-fireresist-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.FireResist();
+UO.Print("FireResist: " + Convert.ToString(result));
+```
 
 <a name="uo-fireresist-1-imprimir-valor-guardado---script-directo"></a>
 #### 1. Imprimir valor guardado - script directo
@@ -3218,6 +3493,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-flying-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Flying();
+UO.Print("Flying: " + Convert.ToString(result));
+```
 
 <a name="uo-flying-1-modo-de-verificación-antes-del-siguiente-paso-del-guión-guión-directo"></a>
 #### 1. Modo de verificación antes del siguiente paso del guión: guión directo
@@ -3400,6 +3687,18 @@ Indicador numérico int: 1 (condición cumplida): cargado mobile tiene el indica
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-frozen-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Frozen();
+UO.Print("Frozen: " + Convert.ToString(result));
+```
+
 <a name="uo-frozen-1-ponte-a-prueba-a-través-de-true---script-directo"></a>
 #### 1. Ponte a prueba a través de true - script directo
 
@@ -3546,6 +3845,18 @@ int 1: la reconexión automática está habilitada; 0 — deshabilitado.
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getarstatus-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetARStatus();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getarstatus-1-configuración-de-lectura-guión-directo"></a>
 #### 1. Configuración de lectura: guión directo
 
@@ -3654,6 +3965,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getalive-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetAlive();
+UO.Print("GetAlive: " + Convert.ToString(result));
+```
 
 <a name="uo-getalive-1-comprueba-tu-propio-estado---guión-directo"></a>
 #### 1. Comprueba tu propio estado - guión directo
@@ -3788,6 +4111,18 @@ int: valor de estado firmado, -32768..32767 en el modelo de cliente. El valor ne
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getarmor-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetArmor();
+UO.Print("GetArmor: " + Convert.ToString(result));
+```
+
 <a name="uo-getarmor-1-imprimir-valor-guardado---script-directo"></a>
 #### 1. Imprimir valor guardado - script directo
 
@@ -3917,6 +4252,18 @@ int: valor de estado firmado, -32768..32767 en el modelo de cliente. El valor ne
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getcoldresist-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetColdResist();
+UO.Print("GetColdResist: " + Convert.ToString(result));
+```
+
 <a name="uo-getcoldresist-1-imprimir-valor-guardado---script-directo"></a>
 #### 1. Imprimir valor guardado - script directo
 
@@ -4044,6 +4391,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getdead-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetDead();
+UO.Print("GetDead: " + Convert.ToString(result));
+```
 
 <a name="uo-getdead-1-comprueba-tu-propio-estado---guión-directo"></a>
 #### 1. Comprueba tu propio estado - guión directo
@@ -4179,6 +4538,18 @@ int — puntos de estadísticas actuales, 0...65535 en el modelo del cliente; no
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getdex-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetDex();
+UO.Print("GetDex: " + Convert.ToString(result));
+```
 
 <a name="uo-getdex-1-leer-y-mostrar-puntos-guión-directo"></a>
 #### 1. Leer y mostrar puntos: guión directo
@@ -4329,6 +4700,18 @@ int — puntos de estadísticas actuales, 0...65535 en el modelo del cliente; no
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getdexterity-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetDexterity();
+UO.Print("GetDexterity: " + Convert.ToString(result));
+```
+
 <a name="uo-getdexterity-1-leer-y-mostrar-puntos-guión-directo"></a>
 #### 1. Leer y mostrar puntos: guión directo
 
@@ -4458,6 +4841,18 @@ int: valor de estado firmado, -32768..32767 en el modelo de cliente. El valor ne
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getenergyresist-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetEnergyResist();
+UO.Print("GetEnergyResist: " + Convert.ToString(result));
+```
+
 <a name="uo-getenergyresist-1-imprimir-valor-guardado---script-directo"></a>
 #### 1. Imprimir valor guardado - script directo
 
@@ -4584,6 +4979,18 @@ Matriz<int> - serial de cada elemento cuyo Contenedor es ID y Capa no es igual a
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getequipment-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetEquipment("self");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getequipment-1-obtener-tamaño-de-lista---script-directo"></a>
 #### 1. Obtener tamaño de lista - script directo
@@ -4719,6 +5126,18 @@ int: valor de estado firmado, -32768..32767 en el modelo de cliente. El valor ne
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getfireresist-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetFireResist();
+UO.Print("GetFireResist: " + Convert.ToString(result));
+```
+
 <a name="uo-getfireresist-1-imprimir-valor-guardado---script-directo"></a>
 #### 1. Imprimir valor guardado - script directo
 
@@ -4848,6 +5267,18 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getflying-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetFlying();
+UO.Print("GetFlying: " + Convert.ToString(result));
+```
 
 <a name="uo-getflying-1-modo-de-verificación-antes-del-siguiente-paso-del-guión-guión-directo"></a>
 #### 1. Modo de verificación antes del siguiente paso del guión: guión directo
@@ -5030,6 +5461,18 @@ Indicador numérico int: 1 (condición cumplida): cargado mobile tiene el indica
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getfrozen-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetFrozen();
+UO.Print("GetFrozen: " + Convert.ToString(result));
+```
+
 <a name="uo-getfrozen-1-ponte-a-prueba-a-través-de-true---script-directo"></a>
 #### 1. Ponte a prueba a través de true - script directo
 
@@ -5178,6 +5621,18 @@ int/double es la suma no negativa 0...4294967295. Hasta 2147483647 inclusive se 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getgold-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetGold();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getgold-1-retirar-el-importe-recibido---guión-directo"></a>
 #### 1. Retirar el importe recibido - guión directo
 
@@ -5316,6 +5771,18 @@ UO.Print($"HP = {hp}");
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-gethp-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetHP();
+UO.Print("GetHP: " + Convert.ToString(result));
+```
+
 <a name="uo-gethp-1-imprime-el-valor-de-tu-personaje---guión-directo"></a>
 #### 1. Imprime el valor de tu personaje - guión directo
 
@@ -5395,287 +5862,4 @@ class ScriptScenario
 
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
-```
-
----
-
-<a name="uo-gethidden"></a>
-## UO.GetHidden
-
-[Українська](UO-Topic-character#uo-gethidden) · [Русский](RU-UO-Topic-character#uo-gethidden) · [English](EN-UO-Topic-character#uo-gethidden) · [Deutsch](DE-UO-Topic-character#uo-gethidden) · [Français](FR-UO-Topic-character#uo-gethidden) · [Italiano](IT-UO-Topic-character#uo-gethidden) · [Español](ES-UO-Topic-character#uo-gethidden) · [繁體中文](ZH-TW-UO-Topic-character#uo-gethidden) · [日本語](JA-UO-Topic-character#uo-gethidden) · [한국어](KO-UO-Topic-character#uo-gethidden)
-
-<a name="uo-gethidden-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-int UO.GetHidden();
-int UO.GetHidden(object? arg0);
-```
-
-Pone a prueba el sigilo del personaje.
-
-<a name="uo-gethidden-parámetros"></a>
-### Parámetros
-
-- `value`: objeto opcional en los formularios que se muestran: serial por número/cadena hexadecimal, self, lasttarget o nombre registrado AddObject. Esto no es type. Sin argumentos, lea self. El texto desconocido en algunos formularios provoca un error de conversión; Verifique el nombre antes de llamar.
-
-<a name="uo-gethidden-valor-devuelto"></a>
-### Valor devuelto
-
-Bandera numérica int: 1 (condición cumplida), 0 (condición no cumplida). Esta es una bandera numérica: en C# verifique el resultado! = 0 o resultado == 0. Comparación directa de int con true/false y si (resultado) no está permitido. 1 - mobile tiene IsHidden, 0 no tiene bandera o mobile falta. Esta es una bandera del servidor, no visibilidad detrás de una pared.
-
-El resultado del comando es una bandera numérica: 1 significa una condición cumplida, 0 significa una condición no cumplida. Después de var resultado = comando(...) verifique si (resultado! = 0) o si (resultado == 0). Guarde el resultado de una llamada: una llamada repetida puede realizar la acción nuevamente o leer el estado que ya cambió.
-
-<a name="uo-gethidden-comportamiento"></a>
-### Comportamiento
-
-- Lee el modelo local: no abre el destino, no solicita el estado, no cambia la bandera y no envía el paquete. Un objeto destruido se considera perdido incluso antes de que la entrada se elimine del diccionario.
-- El resultado es una lectura separada. El mundo puede cambiar entre Exists y el próximo desafío; varias consultas no forman una instantánea atómica.
-
-<a name="uo-gethidden-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-gethidden-1-comprueba-tu-propio-estado---guión-directo"></a>
-#### 1. Comprueba tu propio estado - guión directo
-
-**Parámetros y flujo de ejecución:**
-
-- Los paréntesis vacíos dicen self. activo guarda el resultado una vez; true y false definen dos ramas. Print solo muestra un mensaje de ejemplo.
-
-```csharp
-var active = UO.GetHidden();
-if (Truth(Truth(active) == true))
-{
-    UO.Print("State is active");
-}
-else
-{
-    UO.Print("State is inactive or unavailable");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-gethidden-2-objeto-seleccionado-y-función-completa-readstate---función-de-script"></a>
-#### 2. Objeto seleccionado y función completa ReadState - función de script
-
-**Parámetros y flujo de ejecución:**
-
-- lasttarget – objeto previamente seleccionado. Exists comprueba su presencia. obj es el único parámetro ReadState; la función devuelve el resultado del comando sin modificación. Su definición está incluida en el código copiado.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.Exists("lasttarget")))
-    {
-        var observed = ReadState("lasttarget");
-        UO.Print("State 1/0: " + Convert.ToString(observed));
-    }
-
-    return null;
-}
-
-dynamic ReadState(dynamic obj)
-{
-    return UO.GetHidden(obj);
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-gethidden-3-observe-un-cambio-en-medio-segundo---clase-de-script"></a>
-#### 3. Observe un cambio en medio segundo - clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- Dos llamadas sin argumentos leen self, UO.Wait(500) establece 500 milisegundos. Se comparan dos imágenes; se pueden omitir las transiciones intermedias. No hay una espera interminable.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var before = UO.GetHidden();
-        await Delay(500);
-        var after = UO.GetHidden();
-        if (Truth(before != after))
-        {
-            UO.Print("State changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-        }
-
-        return null;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-getint"></a>
-## UO.GetInt
-
-[Українська](UO-Topic-character#uo-getint) · [Русский](RU-UO-Topic-character#uo-getint) · [English](EN-UO-Topic-character#uo-getint) · [Deutsch](DE-UO-Topic-character#uo-getint) · [Français](FR-UO-Topic-character#uo-getint) · [Italiano](IT-UO-Topic-character#uo-getint) · [Español](ES-UO-Topic-character#uo-getint) · [繁體中文](ZH-TW-UO-Topic-character#uo-getint) · [日本語](JA-UO-Topic-character#uo-getint) · [한국어](KO-UO-Topic-character#uo-getint)
-
-<a name="uo-getint-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-int UO.GetInt();
-int UO.GetInt(object? arg0);
-```
-
-Lee la inteligencia actual (Intelligence, INT) del personaje.
-
-<a name="uo-getint-parámetros"></a>
-### Parámetros
-
-- `ObjID`: ObjID en el formato que se muestra únicamente, con un argumento: serial número de carácter, cadena decimal/0x hexadecimal, "self", "lasttarget" o nombre AddObject. Selecciona un objeto distinto de graphic/type. Sin argumento, se lee el carácter actual.
-
-<a name="uo-getint-valor-devuelto"></a>
-### Valor devuelto
-
-int — puntos de estadísticas actuales, 0...65535 en el modelo del cliente; no porcentaje, ID, habilidad, modo de bloqueo o bool. 0 también significa carácter faltante/eliminado u objeto inaccesible. Compare con el requisito numérico, no == true. Este no es un límite de estadísticas ni un valor base garantizado sin modificadores.
-
-<a name="uo-getint-comportamiento"></a>
-### Comportamiento
-
-- Se admiten () para self y (ObjID) para un objeto explícito. No hay otros argumentos opcionales.
-- Lee Player.Intelligence si Player existe y no ha sido destruido; en caso contrario 0. Un personaje muerto presente no es un objeto eliminado. La estadística no se calcula a partir de HP, maná o resistencia.
-- GetStr/GetInt/GetDex acepta ObjID. Los datos de PlayerMobile solo están disponibles para self; para otro serial - 0, incluso para mobile cargado. Las características de otra persona no se sustituyen ni se adivinan.
-- Invoca lecturas en la transmisión del juego con la capacidad de cancelar la espera mediante script. No consulta el estado, no abre el destino, no envía un paquete, no cambia la característica y no agrega retraso.
-- Cada llamada lee los datos locales de nuevo. La variable almacena la instantánea; las lecturas individuales pueden recibir diferentes actualizaciones del servidor. Un resultado distinto de cero no prueba la conexión. Cero puede ser un valor o ningún dato.
-- Nombres de características equivalentes con UO. y sin él, no distingue entre mayúsculas y minúsculas: `Int Intelligence GetInt GetIntelligence`.
-- ExecuteClientApiCompatibility.Arg primero resuelve el nombre del objeto y luego convierte el número. Una cadena no numérica desconocida provoca un error de conversión, no un destino. double se reduce a int, Array/void se reduce a 0. Para seleccionar un personaje, use el serial correcto, no tales transformaciones.
-
-<a name="uo-getint-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-getint-1-leer-y-mostrar-puntos-guión-directo"></a>
-#### 1. Leer y mostrar puntos: guión directo
-
-**Parámetros y flujo de ejecución:**
-
-- el valor almacena el resultado numérico; Convertir.ToString simplemente lo formatea para la revista. No hay argumentos ni acciones de personajes.
-
-```csharp
-var value = UO.GetInt();
-UO.Print("Intelligence: " + Convert.ToString(value));
-```
-
-<a name="uo-getint-2-comparar-dos-imágenes---función-de-script"></a>
-#### 2. Comparar dos imágenes - función de script
-
-**Parámetros y flujo de ejecución:**
-
-- antes y después separados 1000 ms; UO.Wait agregado al ejemplo. cambio=después-antes puede ser positivo, cero o negativo. Por sí solo, no distingue entre todas las actualizaciones intermedias y la salida del mundo.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.GetInt();
-    await Delay(1000);
-    var after = UO.GetInt();
-    var change = after - before;
-    UO.Print("Change: " + Convert.ToString(change));
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-```
-
-<a name="uo-getint-3-función-de-validación-de-requisitos-completa-clase-de-secuencia-de-comandos"></a>
-#### 3. Función de validación de requisitos completa: clase de secuencia de comandos
-
-**Parámetros y flujo de ejecución:**
-
-- mínimo=80 es un ejemplo de requisito, no de límite de clientes. AttributeAtLeast(mínimo) rechaza el carácter faltante, lee la característica una vez y devuelve bool: true o false si >= mínimo. El significado lógico lo da la comparación, no la característica en sí.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(AttributeAtLeast(80)) == true))
-        {
-            UO.Print("Requirement met");
-        }
-        else
-        {
-            UO.Print("Requirement not met or no player");
-        }
-
-        return null;
-    }
-
-    dynamic AttributeAtLeast(dynamic minimum)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var value = UO.GetInt();
-        return value >= minimum;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<a name="uo-getint-4-seleccione-el-carácter-por-serial-y-el-nombre-del-objeto---script-directo"></a>
-#### 4. Seleccione el carácter por serial y el nombre del objeto - script directo
-
-**Parámetros y flujo de ejecución:**
-
-- id es el resultado de UO.Self(), no de type. AddObject almacena ID como statSubject sin alcance porque se especifica el segundo argumento. Ambas llamadas seleccionan el mismo carácter, pero las lecturas no son atómicas.
-
-```csharp
-var id = UO.Self();
-if (Truth(id != 0))
-{
-    UO.AddObject("statSubject", id);
-    var direct = UO.GetInt(id);
-    var byName = UO.GetInt("statSubject");
-    UO.Print("Direct: " + Convert.ToString(direct) + "; alias: " + Convert.ToString(byName));
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```

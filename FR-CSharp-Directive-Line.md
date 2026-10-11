@@ -6,6 +6,33 @@
 
 Modifie le numéro de ligne et le nom du fichier dans les diagnostics ou masque la section du débogueur. Ne modifie pas les actions effectuées.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#line 100 "Original.cs"
+System.Console.WriteLine("Mapped");
+#line default
+```
+
+Résultat:
+
+```text
+Mapped
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

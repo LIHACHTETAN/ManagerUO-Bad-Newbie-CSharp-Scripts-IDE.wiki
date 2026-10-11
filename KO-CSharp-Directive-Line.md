@@ -6,6 +6,33 @@
 
 진단에서 줄 번호와 파일 이름을 변경하거나 디버거에서 해당 섹션을 숨깁니다. 수행 중인 작업을 변경하지 않습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#line 100 "Original.cs"
+System.Console.WriteLine("Mapped");
+#line default
+```
+
+결과:
+
+```text
+Mapped
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

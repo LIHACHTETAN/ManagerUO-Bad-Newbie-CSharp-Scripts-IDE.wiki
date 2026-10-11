@@ -130,6 +130,18 @@ int >= 0. Una matriz vacía y un valor de otro tipo dan 0: el resultado por sí 
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-getarraylength-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetArrayLength(new[] { 10, 20, 30 });
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getarraylength-1-agregue-cantidades-de-una-lista-limitada-secuencia-de-comandos-directa"></a>
 #### 1. Agregue cantidades de una lista limitada: secuencia de comandos directa
 
@@ -260,6 +272,18 @@ string: parte seleccionada que no está vacía, o "" si no hay índice. Esto es 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getword-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetWord("red green blue", 1);
+UO.Print("GetWord: " + Convert.ToString(result));
+```
 
 <a name="uo-getword-1-uogetword---1---guión-directo"></a>
 #### 1. UO.GetWord - 1 - guión directo
@@ -407,6 +431,18 @@ int: número de partes no vacías. Una cadena vacía y una cadena solo delimitad
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getwordcount-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetWordCount("red green blue");
+UO.Print("GetWordCount: " + Convert.ToString(result));
+```
 
 <a name="uo-getwordcount-1-uogetwordcount---1---guión-directo"></a>
 #### 1. UO.GetWordCount - 1 - guión directo
@@ -563,6 +599,18 @@ int es un entero pseudoaleatorio. Con dos argumentos min ≤ resultado ≤ max; 
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-random-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Random(10);
+UO.Print("Random: " + Convert.ToString(result));
+```
 
 <a name="uo-random-1-número-aleatorio-de-1-a-6---guión-directo"></a>
 #### 1. Número aleatorio de 1 a 6 - guión directo

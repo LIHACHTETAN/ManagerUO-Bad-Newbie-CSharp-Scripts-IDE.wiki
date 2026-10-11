@@ -6,6 +6,32 @@
 
 Un tipo o metodo generico riceve parametri di tipo, ad esempio `T`. Il compilatore controlla le chiamate a questi tipi. I vincoli `where` descrivono le proprietà necessarie: tipo base, interfaccia, `class`, `struct`, `notnull`, `unmanaged` o costruttore accessibile `new()`.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Echo<T>(T value) => value;
+System.Console.WriteLine(Echo(7));
+System.Console.WriteLine(Echo("ore"));
+```
+
+Risultato:
+
+```text
+7
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 T FirstOrFallback<T>(IReadOnlyList<T> values, T fallback)
 {
@@ -32,3 +58,4 @@ UO.Print(store.Count.ToString());
 `in` e `out` per interfacce generiche e delegati esprimono controvarianza e covarianza; questo è un uso diverso delle parole rispetto ai parametri del metodo `in`/`out`. Specificano conversioni valide di tipi di riferimento compatibili.
 
 Documentazione ufficiale: [Generici e vincoli di tipo - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generics).
+

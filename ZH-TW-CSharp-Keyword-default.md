@@ -4,7 +4,34 @@
 
 [使用手冊C#](ZH-TW-CSharp-Complete-Reference) · [實用指南](ZH-TW-CSharp-Language-Manual)
 
-指定類型、後備開關分支或介面方法實現的初始值。
+`default` 產生型別的預設值，或定義 `switch` 的備用分支。`where T : default` 限制適用於泛型方法的覆寫或介面的明確實作，並不是用來宣告介面方法的主體。
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = default;
+string? name = default;
+System.Console.WriteLine($"{count}:{name is null}");
+```
+
+結果:
+
+```text
+0:True
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## 句法
 

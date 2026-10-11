@@ -6,6 +6,32 @@
 
 Espera asincrónicamente una operación en espera y recibe su resultado; Aparecen errores de operación cuando se espera.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+await System.Threading.Tasks.Task.Delay(1);
+System.Console.WriteLine("Done");
+```
+
+Resultado:
+
+```text
+Done
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

@@ -6,6 +6,32 @@
 
 Handles bits of integers. >> for signed, the value stores the sign; >>> performs an unsigned zero-padded shift.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int flags = 1 | 2;
+System.Console.WriteLine(flags & 2);
+```
+
+Result:
+
+```text
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

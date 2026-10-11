@@ -13,7 +13,7 @@
 | X / Y / Z | [UO.GetX](ZH-TW-UO-Topic-world-geometry#uo-getx) · [UO.GetY](ZH-TW-UO-Topic-world-geometry#uo-gety) · [UO.GetZ](ZH-TW-UO-Topic-world-geometry#uo-getz) |
 | Distance | [UO.GetDistance](ZH-TW-UO-Topic-world-geometry#uo-getdistance) · [UO.Dist](ZH-TW-UO-Topic-world-geometry#uo-dist) |
 | LOS | [UO.CheckLOS](ZH-TW-UO-Topic-world-geometry#uo-checklos) · [UO.LOSOptions](ZH-TW-UO-Topic-world-geometry#uo-losoptions) |
-| World Number | [UO.WorldNum](ZH-TW-UO-Topic-world-geometry#uo-worldnum) |
+| World Number | [UO.WorldNum](ZH-TW-UO-Topic-world-geometry-Part-2#uo-worldnum) |
 | World Cells | [UO.GetWorldCell](ZH-TW-UO-Topic-world-geometry#uo-getworldcell) · [UO.GetWorldTilesArray](ZH-TW-UO-Topic-world-geometry#uo-getworldtilesarray) |
 | Passability | [UO.IsWorldCellPassable](ZH-TW-UO-Topic-world-geometry#uo-isworldcellpassable) · [UO.GetNextStepZ](ZH-TW-UO-Topic-world-geometry#uo-getnextstepz) |
 | Surface Z | [UO.GetSurfaceZ](ZH-TW-UO-Topic-world-geometry#uo-getsurfacez) |
@@ -45,7 +45,7 @@
 
 ### 世界號碼
 
-[UO.WorldNum](ZH-TW-UO-Topic-world-geometry#uo-worldnum) · [UO.GetWorldNum](ZH-TW-UO-Topic-world-geometry#uo-getworldnum)
+[UO.WorldNum](ZH-TW-UO-Topic-world-geometry-Part-2#uo-worldnum) · [UO.GetWorldNum](ZH-TW-UO-Topic-world-geometry#uo-getworldnum)
 
 ### 世界細胞/透過性
 
@@ -65,7 +65,7 @@
 
 ### 客戶統計
 
-[UO.AddUserStatic](ZH-TW-UO-Topic-world-geometry#uo-adduserstatic) · [UO.ClearUserStatics](ZH-TW-UO-Topic-world-geometry#uo-clearuserstatics) · [UO.GetUserStatic](ZH-TW-UO-Topic-world-geometry#uo-getuserstatic) · [UO.GetUserStatics](ZH-TW-UO-Topic-world-geometry#uo-getuserstatics) · [UO.RemoveUserStatic](ZH-TW-UO-Topic-world-geometry#uo-removeuserstatic) · [UO.UserStaticExists](ZH-TW-UO-Topic-world-geometry#uo-userstaticexists)
+[UO.AddUserStatic](ZH-TW-UO-Topic-world-geometry#uo-adduserstatic) · [UO.ClearUserStatics](ZH-TW-UO-Topic-world-geometry#uo-clearuserstatics) · [UO.GetUserStatic](ZH-TW-UO-Topic-world-geometry#uo-getuserstatic) · [UO.GetUserStatics](ZH-TW-UO-Topic-world-geometry#uo-getuserstatics) · [UO.RemoveUserStatic](ZH-TW-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [UO.UserStaticExists](ZH-TW-UO-Topic-world-geometry-Part-2#uo-userstaticexists)
 
 ## 關於該主題的範例
 
@@ -163,6 +163,18 @@ int UO.AddUserStatic(object? arg0, object? arg1, object? arg2, object? arg3, obj
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-adduserstatic-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.AddUserStatic(0x0CCA, UO.GetWorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-adduserstatic-1將這對儲存為遺留資料文字staticitem不會對探路者造成障礙---直接腳本"></a>
 #### 1。將這對儲存為遺留資料；文字StaticItem不會對探路者造成障礙。 - 直接腳本
@@ -273,6 +285,18 @@ int 1 — 局部光線已到達 X/Y，最終高度與 Zto 的差異不超過 20�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-checklos-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.CheckLOS(UO.X(), UO.Y(), UO.Z(), UO.X() + 1, UO.Y(), UO.Z(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-checklos-1目前儲存格上的行---直接腳本"></a>
 #### 1。目前儲存格上的行 - 直接腳本
 
@@ -378,6 +402,18 @@ void - 無回傳值。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-clearuserstatics-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.ClearUserStatics");
+UO.ClearUserStatics();
+```
+
 <a name="uo-clearuserstatics-1清除狀態-直接腳本"></a>
 #### 1。清除狀態-直接腳本
 
@@ -477,6 +513,18 @@ dynamic UO.ConvertIntegerToFlags(object? arg0, object? arg1);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-convertintegertoflags-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.ConvertIntegerToFlags(1, 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-convertintegertoflags-1空遮罩---直接腳本"></a>
 #### 1。空遮罩 - 直接腳本
@@ -591,6 +639,18 @@ int — 單元格中的距離，有效座標為非負值。 0 表示相同的XY�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-dist-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Dist(100, 100, 103, 104);
+UO.Print("Dist: " + Convert.ToString(result));
+```
 
 <a name="uo-dist-1直接計算-直接腳本"></a>
 #### 1。直接計算-直接腳本
@@ -725,6 +785,18 @@ int - max(abs(x2-x1), abs(y2-y1))：到相鄰單元格的水平、垂直和對�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getdistance-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetDistance("lasttarget");
+UO.Print("GetDistance: " + Convert.ToString(result));
+```
+
 <a name="uo-getdistance-1檢查目標範圍---直接腳本"></a>
 #### 1。檢查目標範圍 - 直接腳本
 
@@ -855,6 +927,18 @@ dynamic UO.GetLandTileAt(object? arg0, object? arg1, object? arg2);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getlandtileat-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetLandTileAt(UO.GetX(), UO.GetY());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getlandtileat-1分別讀取typez和圖層---直接腳本"></a>
 #### 1。分別讀取type、Z和圖層 - 直接腳本
@@ -994,6 +1078,18 @@ dynamic UO.GetLandTileData(object? arg0);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getlandtiledata-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetLandTileData(0x0003);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getlandtiledata-1讀取條目名稱---直接腳本"></a>
 #### 1。讀取條目名稱 - 直接腳本
@@ -1135,6 +1231,18 @@ dynamic UO.GetLandTilesArray(object? arg0, object? arg1, object? arg2, object? a
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getlandtilesarray-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetLandTilesArray(UO.GetX(), UO.GetY(), UO.GetX() + 2, UO.GetY() + 2, UO.WorldNum(), 0x0003);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getlandtilesarray-1搜尋字元附近---直接腳本"></a>
 #### 1。搜尋字元附近 - 直接腳本
@@ -1279,6 +1387,18 @@ dynamic UO.GetLandTilesArrayEx(object? arg0, object? arg1, object? arg2, object?
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getlandtilesarrayex-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetLandTilesArrayEx(UO.X(), UO.Y(), UO.X() + 1, UO.Y() + 1, UO.WorldNum(), new[] { 0x0003 });
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getlandtilesarrayex-1搜尋字元附近---直接腳本"></a>
 #### 1。搜尋字元附近 - 直接腳本
@@ -1429,6 +1549,18 @@ dynamic UO.GetLandscapeTile(object? arg0, object? arg1, object? arg2);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getlandscapetile-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getlandscapetile-1顯示角色下方的地面---直接腳本"></a>
 #### 1。顯示角色下方的地面 - 直接腳本
 
@@ -1562,6 +1694,18 @@ int — GetStaticTiles 收到的三元組graphic/Z/hue 的數量。當前客戶�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getlayercount-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetLayerCount(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getlayercount-1計算一個字元下的記錄數---直接腳本"></a>
 #### 1。計算一個字元下的記錄數 - 直接腳本
 
@@ -1679,6 +1823,18 @@ dynamic UO.GetMapCell(object? arg0, object? arg1, object? arg2);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getmapcell-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetMapCell(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getmapcell-1讀字下地直接腳本"></a>
 #### 1。讀字下地——直接腳本
@@ -1823,6 +1979,18 @@ int — 下一步計算的 Z； 0 和負數是有效高度。當角色或其他�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getnextstepz-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetNextStepZ(UO.GetX(), UO.GetY(), UO.GetX() + 1, UO.GetY(), UO.WorldNum(), UO.GetZ());
+UO.Print("GetNextStepZ: " + Convert.ToString(result));
+```
+
 <a name="uo-getnextstepz-1找出東部台階的估計高度---直接腳本"></a>
 #### 1。找出東部台階的估計高度 - 直接腳本
 
@@ -1945,6 +2113,18 @@ dynamic UO.GetStaticArt(object? arg0, object? arg1);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getstaticart-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetStaticArt(0x0EED, 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getstaticart-1在自己處理之前檢查圖標大小---直接腳本"></a>
 #### 1。在自己處理之前檢查圖標大小 - 直接腳本
@@ -2152,6 +2332,18 @@ dynamic UO.GetStaticTileAt(object? arg0, object? arg1, object? arg2, object? arg
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getstatictileat-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetStaticTileAt(UO.GetX(), UO.GetY(), 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getstatictileat-1分別讀取typez和圖層---直接腳本"></a>
 #### 1。分別讀取type、Z和圖層 - 直接腳本
 
@@ -2301,6 +2493,18 @@ dynamic UO.GetStaticTileData(object? arg0);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getstatictiledata-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetStaticTileData(0x0CCA);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getstatictiledata-1讀取條目名稱---直接腳本"></a>
 #### 1。讀取條目名稱 - 直接腳本
 
@@ -2439,6 +2643,18 @@ dynamic UO.GetStaticTiles(object? arg0, object? arg1, object? arg2);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getstatictiles-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetStaticTiles(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getstatictiles-1計算單元格記錄---直接腳本"></a>
 #### 1。計算單元格記錄 - 直接腳本
 
@@ -2572,6 +2788,18 @@ dynamic UO.GetStaticTilesArray(object? arg0, object? arg1, object? arg2, object?
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getstatictilesarray-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetStaticTilesArray(UO.GetX(), UO.GetY(), UO.GetX() + 2, UO.GetY() + 2, UO.WorldNum(), 0x0CCA);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getstatictilesarray-1搜尋字元附近---直接腳本"></a>
 #### 1。搜尋字元附近 - 直接腳本
@@ -2717,6 +2945,18 @@ dynamic UO.GetStaticTilesArrayEx(object? arg0, object? arg1, object? arg2, objec
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getstatictilesarrayex-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetStaticTilesArrayEx(UO.X(), UO.Y(), UO.X() + 1, UO.Y() + 1, UO.WorldNum(), new[] { 0x0CCA });
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getstatictilesarrayex-1搜尋字元附近---直接腳本"></a>
 #### 1。搜尋字元附近 - 直接腳本
@@ -2867,6 +3107,18 @@ int — Land.AverageZ，包括負高度和 0。如果沒有地圖/地面或地�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getsurfacez-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetSurfaceZ(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getsurfacez-1角色平均高度---直接腳本"></a>
 #### 1。角色平均高度 - 直接腳本
 
@@ -2997,6 +3249,18 @@ int —tiledata 標誌的低 32 位。最高有效位元組產生負號。 0表�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-gettileflags-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetTileFlags(1, 0x0CCA);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-gettileflags-1讀取已知靜態graphic的屬性---直接腳本"></a>
 #### 1。讀取已知靜態graphic的屬性 - 直接腳本
 
@@ -3123,6 +3387,18 @@ int 是來自tiledata 的圖形高度，以Z 為單位。这是图形的高度�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-gettileheight-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetTileHeight(1, 0x0CCA);
+UO.Print("GetTileHeight: " + Convert.ToString(result));
+```
+
 <a name="uo-gettileheight-1讀取已知靜態graphic的屬性---直接腳本"></a>
 #### 1。讀取已知靜態graphic的屬性 - 直接腳本
 
@@ -3243,6 +3519,18 @@ int — 設備層編號graphic：例如1=Rhand、2=Lhand、21=Backpack。對於�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-gettilelayer-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetTileLayer(1, 0x0CCA);
+UO.Print("GetTileLayer: " + Convert.ToString(result));
+```
 
 <a name="uo-gettilelayer-1讀取已知靜態graphic的屬性---直接腳本"></a>
 #### 1。讀取已知靜態graphic的屬性 - 直接腳本
@@ -3369,6 +3657,18 @@ string — 遊戲檔案的名稱tiledata.空字串意味著空名稱或無效的
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-gettilename-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetTileName(1, 0x0CCA);
+UO.Print("GetTileName: " + Convert.ToString(result));
+```
 
 <a name="uo-gettilename-1讀取已知靜態graphic的屬性---直接腳本"></a>
 #### 1。讀取已知靜態graphic的屬性 - 直接腳本
@@ -3504,6 +3804,18 @@ dynamic UO.GetTileXYM(object? arg0, object? arg1, object? arg2, object? arg3, ob
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-gettilexym-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetTileXYM(UO.GetX(), UO.GetY(), UO.WorldNum(), 0, 65535, "");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-gettilexym-1目前單元格的所有圖形都是直接腳本"></a>
 #### 1。目前單元格的所有圖形都是直接腳本
 
@@ -3615,6 +3927,18 @@ string — 儲存的序列化記錄；未知 ID 給出一個空字串。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getuserstatic-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetUserStatic(1);
+UO.Print("GetUserStatic: " + Convert.ToString(result));
+```
+
 <a name="uo-getuserstatic-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -3725,6 +4049,18 @@ dynamic UO.GetUserStatics();
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getuserstatics-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetUserStatics();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getuserstatics-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
@@ -3855,6 +4191,18 @@ ArrayLength(結果) - 記錄數，不是儲存格數，也不是路線步驟數�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getworldcell-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetWorldCell(UO.GetX(), UO.GetY());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getworldcell-1計數和列出記錄---直接腳本"></a>
 #### 1。計數和列出記錄 - 直接腳本
@@ -3996,6 +4344,18 @@ int — 目前客戶端卡的索引，通常 0=Felucca, 1=Trammel, 2=Ilshenar, 3
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getworldnum-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetWorldNum();
+UO.Print("GetWorldNum: " + Convert.ToString(result));
+```
+
 <a name="uo-getworldnum-1顯示你的角色的目前值---直接腳本"></a>
 #### 1。顯示你的角色的目前值 - 直接腳本
 
@@ -4131,6 +4491,18 @@ ArrayLength(結果) - 記錄數，不是儲存格數，也不是路線步驟數�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getworldtilesarray-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetWorldTilesArray(UO.GetX() - 1, UO.GetY() - 1, UO.GetX() + 1, UO.GetY() + 1, UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getworldtilesarray-1計數和列出記錄---直接腳本"></a>
 #### 1。計數和列出記錄 - 直接腳本
@@ -4284,6 +4656,18 @@ UO.Print($"X = {x}");
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getx-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetX();
+UO.Print("GetX: " + Convert.ToString(result));
+```
+
 <a name="uo-getx-1讀取您的座標---直接腳本"></a>
 #### 1。讀取您的座標 - 直接腳本
 
@@ -4414,6 +4798,18 @@ UO.Print($"Y = {y}");
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-gety-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetY();
+UO.Print("GetY: " + Convert.ToString(result));
+```
 
 <a name="uo-gety-1讀取您的座標---直接腳本"></a>
 #### 1。讀取您的座標 - 直接腳本
@@ -4546,6 +4942,18 @@ UO.Print($"Z = {z}");
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getz-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetZ();
+UO.Print("GetZ: " + Convert.ToString(result));
+```
+
 <a name="uo-getz-1讀取您的座標---直接腳本"></a>
 #### 1。讀取您的座標 - 直接腳本
 
@@ -4666,6 +5074,18 @@ int UO.IsMineTile(object? arg0, object? arg1);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-isminetile-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.IsMineTile(UO.GetX(), UO.GetY());
+UO.Print("IsMineTile: " + Convert.ToString(result));
+```
+
 <a name="uo-isminetile-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -4776,6 +5196,18 @@ int UO.IsTreeTile(object? arg0, object? arg1);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-istreetile-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.IsTreeTile(UO.GetX(), UO.GetY());
+UO.Print("IsTreeTile: " + Convert.ToString(result));
+```
+
 <a name="uo-istreetile-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -4885,6 +5317,18 @@ int UO.IsWaterTile(object? arg0, object? arg1);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-iswatertile-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.IsWaterTile(UO.GetX(), UO.GetY());
+UO.Print("IsWaterTile: " + Convert.ToString(result));
+```
 
 <a name="uo-iswatertile-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
@@ -5001,6 +5445,18 @@ dynamic UO.IsWorldCellPassable(object? arg0, object? arg1, object? arg2, object?
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-isworldcellpassable-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.IsWorldCellPassable(UO.GetX(), UO.GetY(), UO.GetZ(), UO.GetX() + 1, UO.GetY(), UO.GetZ(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-isworldcellpassable-1檢查東邊的單元格---直接腳本"></a>
 #### 1。檢查東邊的單元格 - 直接腳本
@@ -5150,6 +5606,18 @@ int - 可能錄製後的狀態。 LosOptions。這是參數代碼/掩碼，不�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-losoptions-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.LOSOptions();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-losoptions-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -5254,6 +5722,18 @@ string UO.PrivateGetTile(object? arg0, object? arg1, object? arg2, object? arg3,
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-privategettile-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.PrivateGetTile(UO.GetX(), UO.GetY(), 0, 0, 65535);
+UO.Print("PrivateGetTile: " + Convert.ToString(result));
+```
 
 <a name="uo-privategettile-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
@@ -5361,6 +5841,18 @@ dynamic UO.ReadStaticsXY(object? arg0, object? arg1, object? arg2);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-readstaticsxy-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.ReadStaticsXY(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-readstaticsxy-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -5437,345 +5929,6 @@ class ScriptScenario
         return null;
     }
 
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-removeuserstatic"></a>
-## UO.RemoveUserStatic
-
-[Українська](UO-Topic-world-geometry#uo-removeuserstatic) · [Русский](RU-UO-Topic-world-geometry#uo-removeuserstatic) · [English](EN-UO-Topic-world-geometry#uo-removeuserstatic) · [Deutsch](DE-UO-Topic-world-geometry#uo-removeuserstatic) · [Français](FR-UO-Topic-world-geometry#uo-removeuserstatic) · [Italiano](IT-UO-Topic-world-geometry#uo-removeuserstatic) · [Español](ES-UO-Topic-world-geometry#uo-removeuserstatic) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-removeuserstatic) · [日本語](JA-UO-Topic-world-geometry#uo-removeuserstatic) · [한국어](KO-UO-Topic-world-geometry#uo-removeuserstatic)
-
-<a name="uo-removeuserstatic-c-簽章"></a>
-### C# 簽章
-
-```csharp
-dynamic UO.RemoveUserStatic(object? arg0);
-```
-
-刪除ID處的用戶靜態記錄。
-
-<a name="uo-removeuserstatic-參數"></a>
-### 參數
-
-- `ID` - int ID，回AddUserStatic；不是graphic/type。
-
-<a name="uo-removeuserstatic-傳回值"></a>
-### 傳回值
-
-數字標誌 int：1 - 記錄已刪除，0 - ID 遺失。
-
-<a name="uo-removeuserstatic-行為"></a>
-### 行為
-
-- 第一個狀態。 UserStatics。刪除；僅當刪除成功時，才會呼叫bridge.RemoveUserStatic(id)。刪除不適用於標準靜態地圖檔。
-- 本機自訂幾何體將從目前狀態中刪除。伺服器物品和其他ID物品不會改變。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
-
-<a name="uo-removeuserstatic-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
-<a name="uo-removeuserstatic-1直接呼叫-直接腳本"></a>
-#### 1。直接呼叫-直接腳本
-
-**參數與執行流程：**
-
-- 刪除ID處的用戶靜態記錄。
-
-```csharp
-UO.Print(UO.RemoveUserStatic(1));
-```
-
-<a name="uo-removeuserstatic-2明確選項---腳本函數"></a>
-#### 2。明確選項 - 腳本函數
-
-**參數與執行流程：**
-
-- 第一個狀態。 UserStatics。刪除；僅當刪除成功時，才會呼叫bridge.RemoveUserStatic(id)。刪除不適用於標準靜態地圖檔。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.UserStaticExists(1)))
-    {
-        UO.Print(UO.RemoveUserStatic(1));
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-removeuserstatic-3完整的輔助函數---腳本類"></a>
-#### 3。完整的輔助函數 - 腳本類
-
-**參數與執行流程：**
-
-- 本機自訂幾何體將從目前狀態中刪除。伺服器物品和其他ID物品不會改變。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var records = UO.GetUserStatics();
-        if (Truth(UO.GetArrayLength(records) > 0))
-        {
-            var id = records[0][0];
-            UO.Print(UO.RemoveUserStatic(id));
-            UO.Print(UO.UserStaticExists(id));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-userstaticexists"></a>
-## UO.UserStaticExists
-
-[Українська](UO-Topic-world-geometry#uo-userstaticexists) · [Русский](RU-UO-Topic-world-geometry#uo-userstaticexists) · [English](EN-UO-Topic-world-geometry#uo-userstaticexists) · [Deutsch](DE-UO-Topic-world-geometry#uo-userstaticexists) · [Français](FR-UO-Topic-world-geometry#uo-userstaticexists) · [Italiano](IT-UO-Topic-world-geometry#uo-userstaticexists) · [Español](ES-UO-Topic-world-geometry#uo-userstaticexists) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-userstaticexists) · [日本語](JA-UO-Topic-world-geometry#uo-userstaticexists) · [한국어](KO-UO-Topic-world-geometry#uo-userstaticexists)
-
-<a name="uo-userstaticexists-c-簽章"></a>
-### C# 簽章
-
-```csharp
-int UO.UserStaticExists(object? arg0);
-```
-
-檢查使用者靜態記錄中是否存在ID。
-
-<a name="uo-userstaticexists-參數"></a>
-### 參數
-
-- `id` — int ID AddUserStatic；不是graphic/type，也不是serial。
-
-<a name="uo-userstaticexists-傳回值"></a>
-### 傳回值
-
-數字標誌int：1 - 鑰匙處於狀態。 UserStatics、0 - 缺席。
-
-<a name="uo-userstaticexists-行為"></a>
-### 行為
-
-- 運行時字典中僅檢查ContainsKey。不檢查地圖上物件的可見性、橋物件的成功創建以及伺服器世界。
-- 讀取目前本地狀態。沒有軟體包、目標或自動更新；個別讀取可能會看到不同的狀態。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
-
-<a name="uo-userstaticexists-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
-<a name="uo-userstaticexists-1直接呼叫-直接腳本"></a>
-#### 1。直接呼叫-直接腳本
-
-**參數與執行流程：**
-
-- 檢查使用者靜態記錄中是否存在ID。
-
-```csharp
-UO.Print(UO.UserStaticExists(1));
-```
-
-<a name="uo-userstaticexists-2明確選項---腳本函數"></a>
-#### 2。明確選項 - 腳本函數
-
-**參數與執行流程：**
-
-- 運行時字典中僅檢查ContainsKey。不檢查地圖上物件的可見性、橋物件的成功創建以及伺服器世界。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.UserStaticExists(1)))
-    {
-        UO.Print(UO.GetUserStatic(1));
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-userstaticexists-3完整的輔助函數---腳本類"></a>
-#### 3。完整的輔助函數 - 腳本類
-
-**參數與執行流程：**
-
-- 讀取目前本地狀態。沒有軟體包、目標或自動更新；個別讀取可能會看到不同的狀態。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var records = UO.GetUserStatics();
-        if (Truth(UO.GetArrayLength(records) > 0))
-        {
-            UO.Print(UO.UserStaticExists(records[0][0]));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-worldnum"></a>
-## UO.WorldNum
-
-[Українська](UO-Topic-world-geometry#uo-worldnum) · [Русский](RU-UO-Topic-world-geometry#uo-worldnum) · [English](EN-UO-Topic-world-geometry#uo-worldnum) · [Deutsch](DE-UO-Topic-world-geometry#uo-worldnum) · [Français](FR-UO-Topic-world-geometry#uo-worldnum) · [Italiano](IT-UO-Topic-world-geometry#uo-worldnum) · [Español](ES-UO-Topic-world-geometry#uo-worldnum) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-worldnum) · [日本語](JA-UO-Topic-world-geometry#uo-worldnum) · [한국어](KO-UO-Topic-world-geometry#uo-worldnum)
-
-<a name="uo-worldnum-c-簽章"></a>
-### C# 簽章
-
-```csharp
-dynamic UO.WorldNum();
-```
-
-從客戶端型號讀取目前卡號。
-
-<a name="uo-worldnum-參數"></a>
-### 參數
-
-沒有參數。
-
-<a name="uo-worldnum-傳回值"></a>
-### 傳回值
-
-int — 目前客戶端卡的索引，通常 0=Felucca, 1=Trammel, 2=Ilshenar, 3=Malas, 4=Tokuno, 5=泰爾穆爾。用戶伺服器可以使用不同的卡片組。 0 ——一張完整的地圖，沒有錯誤的跡象。
-
-<a name="uo-worldnum-行為"></a>
-### 行為
-
-- 讀取已經接收到的本地資料。該請求不會開啟狀態，也不會強制伺服器發送更新。死亡、地圖轉換或物件刪除後，兩次呼叫之間的值可能會改變。
-- 這些是讀取函數：將結果指派給變數來保存快照。它不會改變角色的特徵。名稱不區分大小寫；準確使用所示的形式和所需數量的參數。
-
-<a name="uo-worldnum-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
-<a name="uo-worldnum-1顯示你的角色的目前值---直接腳本"></a>
-#### 1。顯示你的角色的目前值 - 直接腳本
-
-**參數與執行流程：**
-
-- 不帶參數的呼叫指的是 self。當前卡號被儲存在值中。
-- Convert.ToString 轉換要輸出的數字，不改變結果的意義。
-
-```csharp
-var value = UO.WorldNum();
-UO.Print("WorldNum: " + Convert.ToString(value));
-```
-
-<a name="uo-worldnum-2在應用程式驗證中使用值---腳本函數"></a>
-#### 2。在應用程式驗證中使用值 - 腳本函數
-
-**參數與執行流程：**
-
-- 該值在沒有任何參數的情況下被讀取一次。當前卡號用於顯示的計算或條件。
-- 數字閾值是腳本條件的範例，而不是新的客戶端限制。此欄位儲存上述伺服器單元和限制。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var value = UO.WorldNum();
-    var land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), value);
-    UO.Print("Land record length: " + Convert.ToString(ArrayLength(land)));
-    return null;
-}
-
-int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-```
-
-<a name="uo-worldnum-3一秒看變化腳本類"></a>
-#### 3。一秒看變化——腳本類
-
-**參數與執行流程：**
-
-- 兩個不帶參數的呼叫都會讀取它們的目前值。 UO.Wait(1000) 在兩次拍攝之間提供以毫秒為單位的暫停。
-- 比較的變化就是目前卡的號碼。榜樣不會改變世界上的任何事情，也不會無止盡地等待。這一秒鐘內的事件可能會被錯過。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var before = UO.WorldNum();
-        await Delay(1000);
-        var after = UO.WorldNum();
-        if (Truth(before != after))
-        {
-            UO.Print("Before: " + Convert.ToString(before) + "; after: " + Convert.ToString(after));
-        }
-
-        return null;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```

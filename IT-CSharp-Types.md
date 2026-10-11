@@ -19,6 +19,32 @@
 
 I tipi di valore includono numeri, `bool`, `char`, strutture ed enumerazioni. Classi, matrici, stringhe, interfacce e delegati sono tipi di riferimento. Assegnare ad una struttura ne copia il valore; l'assegnazione di riferimento può lasciare due variabili con un oggetto.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+string name = "Ore";
+bool ready = true;
+System.Console.WriteLine($"{name}:{count}:{ready}");
+```
+
+Risultato:
+
+```text
+Ore:3:True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int hp = 50;
 double fraction = hp / 100.0;
@@ -37,3 +63,4 @@ UO.Print(restored.ToString());
 ```
 
 Documentazione ufficiale: [Tutti i tipi integrati - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/built-in-types).
+

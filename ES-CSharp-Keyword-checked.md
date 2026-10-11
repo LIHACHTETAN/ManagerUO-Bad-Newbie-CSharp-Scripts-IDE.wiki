@@ -6,6 +6,33 @@
 
 Habilita la comprobación de desbordamiento de aritmética de enteros y las conversiones correspondientes en su contexto léxico.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = int.MaxValue;
+try { System.Console.WriteLine(checked(value + 1)); }
+catch (System.OverflowException) { System.Console.WriteLine("Overflow"); }
+```
+
+Resultado:
+
+```text
+Overflow
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

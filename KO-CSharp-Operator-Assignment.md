@@ -6,6 +6,33 @@
 
 변수 또는 쓰기 가능한 멤버에 값을 저장합니다. 복합형은 연산을 적용하고 좌변의 계산을 중복하지 않고 결과를 기록한다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 2;
+count += 3;
+System.Console.WriteLine(count);
+```
+
+결과:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

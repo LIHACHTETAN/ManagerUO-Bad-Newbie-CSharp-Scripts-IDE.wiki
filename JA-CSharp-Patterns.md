@@ -6,6 +6,30 @@
 
 テンプレートは同時に値をチェックし、データを取得できます。定数、型、プロパティ、位置、関係、リスト、および論理組み合わせ `and`、`or`、`not` のテンプレートが利用可能です。 `_`は破棄された値を示します。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int value = 15;
+System.Console.WriteLine(value is > 10 and < 20);
+```
+
+結果:
+
+```text
+True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 object value = "backpack";
 if (value is string { Length: > 0 } name)
@@ -26,3 +50,4 @@ UO.Print(shape);
 ```
 
 公式ドキュメント: [パターン マッチング - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/patterns)。
+

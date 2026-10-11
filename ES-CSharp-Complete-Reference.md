@@ -6,6 +6,33 @@ Los ejemplos independientes describen C# 14 comunes: programas `.cs` individuale
 
 [Guía Práctica](ES-CSharp-Language-Manual) · [Estructura del Programa](ES-CSharp-Structure) · [Grupos UO](ES-UO-API-by-Topic)
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 2;
+count += 3;
+System.Console.WriteLine(count);
+```
+
+Resultado:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Palabras clave y contextos
 
 | Construcción | Explicaciones y ejemplos completos | Estado |

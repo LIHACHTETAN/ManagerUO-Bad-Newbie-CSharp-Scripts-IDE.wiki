@@ -6,6 +6,27 @@
 
 Modificateur d'aperçu de hiérarchie fermée : les descendants immédiats doivent appartenir au même assemblage. Le compilateur peut analyser l'intégralité d'un changement par de tels descendants.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+sealed class Finished { }
+```
+
+Ce petit exemple utilise C# 14. Il ne réalise pas la fonctionnalité en préversion `closed`, indisponible ici.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

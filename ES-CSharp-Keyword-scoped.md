@@ -6,6 +6,34 @@
 
 el alcance limita la vida útil válida de una referencia o un valor de parámetro similar a una referencia. El compilador no permitirá que se devuelva dicha referencia de una manera que exceda la vida útil establecida. El modificador no hace que los datos sean inmutables: la referencia de alcance permite cambiar el valor de la persona que llama.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Add(scoped ref int value) { value += 2; }
+int count = 3;
+Add(ref count);
+System.Console.WriteLine(count);
+```
+
+Resultado:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

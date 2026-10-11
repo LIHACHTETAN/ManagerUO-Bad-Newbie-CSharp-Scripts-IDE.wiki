@@ -6,6 +6,32 @@
 
 Asks the compiler to infer the static type of a local variable from its initializer. This is not dynamic.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var count = 3;
+System.Console.WriteLine(count.GetType().Name);
+```
+
+Result:
+
+```text
+Int32
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

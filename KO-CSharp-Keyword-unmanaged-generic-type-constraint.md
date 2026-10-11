@@ -6,6 +6,35 @@
 
 where T : unmanaged 제약 조건은 구성에서 관리되는 참조가 없는 값 유형만 허용합니다. 허용된 안전하지 않은 컨텍스트에서 sizeof(T) 및 T*를 사용할 수 있습니다. 이는 함수 호출 규칙이 아닌 유형 제약 조건입니다. 별도의 구조체나 new()와 결합되지 않습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Size<T>() where T : unmanaged
+{
+    unsafe { return sizeof(T); }
+}
+System.Console.WriteLine(Size<int>());
+```
+
+결과:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

@@ -98,6 +98,18 @@ void UO.AddGate(object? arg0);
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-addgate-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.AddGate");
+UO.AddGate("0x40012345");
+```
+
 <a name="uo-addgate-1-guarde-la-identificación-como-datos-heredados-sin-abrir-la-puerta---guión-directo"></a>
 #### 1. Guarde la identificación como datos heredados sin abrir la puerta. - guión directo
 
@@ -198,6 +210,18 @@ void UO.AddRecall(object? arg0);
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-addrecall-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.AddRecall");
+UO.AddRecall("0x40012345");
+```
 
 <a name="uo-addrecall-1-guarde-el-valor-como-datos-de-compatibilidad-no-ejecute-recall---guión-directo"></a>
 #### 1. Guarde el valor como datos de compatibilidad, no ejecute Recall. - guión directo
@@ -301,6 +325,18 @@ int: 1/true—el cliente aceptó la solicitud; 0/false: el nombre no se reconoce
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-cast-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Cast("Cure");
+UO.Print("Cast: " + Convert.ToString(result));
+```
 
 <a name="uo-cast-1-cura-seleccione-el-objetivo-con-el-mouse---script-directo"></a>
 #### 1. Cura: seleccione el objetivo con el mouse - script directo
@@ -473,6 +509,18 @@ int 1 — el cliente llamó a la habilidad primaria/secundaria actual; 0: sin pe
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-castability-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.CastAbility(UO.GetAbilityID("Armor Ignore"));
+UO.Print("CastAbility: " + Convert.ToString(result));
+```
+
 <a name="uo-castability-1-resolver-nombre-de-habilidad-secuencia-de-comandos-directa"></a>
 #### 1. Resolver nombre de habilidad: secuencia de comandos directa
 
@@ -585,6 +633,18 @@ int/boolean result 1: el cliente aceptó la solicitud Cast; 0 — solicitud rech
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
 
+<a name="uo-casttoobject-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.CastToObject("Heal", "self");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-casttoobject-1-date-un-capricho---guión-directo"></a>
 #### 1. Date un capricho - guión directo
 
@@ -695,6 +755,18 @@ int: 1 - el servidor informó el estado activo de este ID; 0: ahora no existe ta
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-isactivespellability-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.IsActiveSpellAbility(402);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-isactivespellability-1-comprobando-el-estado-usando-id---script-directo"></a>
 #### 1. Comprobando el estado usando ID - script directo
@@ -840,6 +912,18 @@ int: marca UO.Timer en décimas de segundo desde el inicio del tiempo de ejecuci
 ### Scripts independientes de C#
 
 Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-ticksspell-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.TicksSpell();
+UO.Print("TicksSpell: " + Convert.ToString(result));
+```
 
 <a name="uo-ticksspell-1-llamada-directa---guión-directo"></a>
 #### 1. Llamada directa - guión directo

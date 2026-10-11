@@ -6,6 +6,36 @@
 
 Імпортує імена, задає псевдонім або керує IDisposable/IAsyncDisposable ресурсом. Імпорт сам не додає відсутню залежність.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System;
+using (var stream = new System.IO.MemoryStream())
+{
+    stream.WriteByte(65);
+    Console.WriteLine(stream.Length);
+}
+```
+
+Результат:
+
+```text
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

@@ -6,6 +6,28 @@
 
 Organise les types et évite les conflits de noms. Vous pouvez utiliser une déclaration de type bloc ou fichier.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+namespace MyTools;
+class Item { public string Name => "Ore"; }
+```
+
+Déclaration uniquement : ce code se compile comme bibliothèque ; appelez-le depuis Main pour l’exécuter.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

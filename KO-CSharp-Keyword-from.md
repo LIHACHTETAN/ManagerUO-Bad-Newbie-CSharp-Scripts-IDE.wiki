@@ -6,6 +6,34 @@
 
 LINQ 쿼리를 시작하거나 중첩된 시퀀스 탐색을 추가합니다. 범위 변수 이름은 다음 절에서 사용할 수 있습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+결과:
+
+```text
+1,2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

@@ -29,7 +29,7 @@ Mouvement des personnages, construction de chemins, portes, obstacles et retards
 | Obstacles | [UO.IsWorldCellPassable](FR-UO-Topic-world-geometry#uo-isworldcellpassable) · [UO.SetBadLocation](FR-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](FR-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](FR-UO-Topic-movement-Part-2#uo-movethroughcorner) |
 | Paramètres de mouvement | [UO.moveCheckStamina](FR-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](FR-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](FR-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveTurnCost](FR-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](FR-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
 | Predicted X / Y / Z | [UO.PredictedX](FR-UO-Topic-movement#uo-predictedx) · [UO.PredictedY](FR-UO-Topic-movement#uo-predictedy) · [UO.PredictedZ](FR-UO-Topic-movement#uo-predictedz) |
-| Minuteries de mouvement | [UO.GetRunMountTimer](FR-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](FR-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](FR-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](FR-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](FR-UO-Topic-movement#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](FR-UO-Topic-movement#uo-setrununmounttimer) · [UO.SetWalkMountTimer](FR-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](FR-UO-Topic-movement-Part-2#uo-setwalkunmounttimer) |
+| Minuteries de mouvement | [UO.GetRunMountTimer](FR-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](FR-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](FR-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](FR-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](FR-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](FR-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](FR-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](FR-UO-Topic-movement-Part-2#uo-setwalkunmounttimer) |
 
 <a id="все-команды-темы"></a>
 ## Toutes les commandes du thème
@@ -60,7 +60,7 @@ Mouvement des personnages, construction de chemins, portes, obstacles et retards
 
 ### Minuteries de mouvement
 
-[UO.GetRunMountTimer](FR-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](FR-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](FR-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](FR-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](FR-UO-Topic-movement#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](FR-UO-Topic-movement#uo-setrununmounttimer) · [UO.SetWalkMountTimer](FR-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](FR-UO-Topic-movement-Part-2#uo-setwalkunmounttimer)
+[UO.GetRunMountTimer](FR-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](FR-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](FR-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](FR-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](FR-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](FR-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](FR-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](FR-UO-Topic-movement-Part-2#uo-setwalkunmounttimer)
 
 ## Exemples sur le sujet
 
@@ -143,6 +143,18 @@ void UO.AddDir(object? arg0);
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-adddir-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.AddDir");
+UO.AddDir("E");
+```
 
 <a name="uo-adddir-1-enregistrez-la-direction-en-tant-quentrée-compatible-avec-lhéritage-sans-déplacer-le-personnage---scénario-direct"></a>
 #### 1. Enregistrez la direction en tant qu'entrée compatible avec l'héritage sans déplacer le personnage. - scénario direct
@@ -245,6 +257,18 @@ void UO.AddStep(object? arg0);
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-addstep-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.AddStep");
+UO.AddStep(2);
+```
+
 <a name="uo-addstep-1-écrivez-la-valeur-dans-la-liste-héritée--le-personnage-ne-bouge-pas---scénario-direct"></a>
 #### 1. Écrivez la valeur dans la liste héritée ; le personnage ne bouge pas. - scénario direct
 
@@ -343,6 +367,18 @@ Le formulaire sans argument renvoie `1` si le paramètre est activé, `0` sinon.
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-alwaysrun-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.AlwaysRun();
+UO.Print("AlwaysRun: " + Convert.ToString(result));
+```
 
 <a name="uo-alwaysrun-1-lisez-le-paramètre--1-signifie-que-le-fonctionnement-constant-est-activé---scénario-direct"></a>
 #### 1. Lisez le paramètre ; 1 signifie que le fonctionnement constant est activé. - scénario direct
@@ -451,6 +487,18 @@ int — code de direction : 0=nord, 1=nord-est, 2=est, 3=sud-est, 4=sud, 5=sud-o
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-calcdir-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.CalcDir(100, 100, 101, 100);
+UO.Print("CalcDir: " + Convert.ToString(result));
+```
 
 <a name="uo-calcdir-1-calcul-direct---script-direct"></a>
 #### 1. Calcul direct - script direct
@@ -613,6 +661,18 @@ void - aucune valeur de retour.
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-cancelmove-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.CancelMove");
+UO.CancelMove();
+```
+
 <a name="uo-cancelmove-1-refuser-le-mouvement---script-direct"></a>
 #### 1. Refuser le mouvement - script direct
 
@@ -716,6 +776,18 @@ int — direction mobile sans bit d'exécution : 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=S
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-dir-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Dir();
+UO.Print("Dir: " + Convert.ToString(result));
+```
 
 <a name="uo-dir-1-afficher-la-valeur-actuelle-de-votre-personnage---script-direct"></a>
 #### 1. Afficher la valeur actuelle de votre personnage - script direct
@@ -835,6 +907,18 @@ int — direction mobile sans bit d'exécution : 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=S
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-direction-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Direction();
+UO.Print("Direction: " + Convert.ToString(result));
+```
+
 <a name="uo-direction-1-afficher-la-valeur-actuelle-de-votre-personnage---script-direct"></a>
 #### 1. Afficher la valeur actuelle de votre personnage - script direct
 
@@ -951,6 +1035,18 @@ void - aucune valeur de retour.
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-fixwalk-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.FixWalk");
+UO.FixWalk();
+```
 
 <a name="uo-fixwalk-1-avis-de-compatibilité---script-direct"></a>
 #### 1. Avis de compatibilité - Script direct
@@ -1088,6 +1184,18 @@ int 1 (true) — le mode suivant a été accepté par le client, ou une demande 
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-follow-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Follow();
+UO.Print("Follow: " + Convert.ToString(result));
+```
 
 <a name="uo-follow-1-exécuter-après-la-dernière-cible---script-direct"></a>
 #### 1. Exécuter après la dernière cible - script direct
@@ -1530,6 +1638,18 @@ int — direction mobile sans bit d'exécution : 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=S
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-getdir-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetDir();
+UO.Print("GetDir: " + Convert.ToString(result));
+```
+
 <a name="uo-getdir-1-afficher-la-valeur-actuelle-de-votre-personnage---script-direct"></a>
 #### 1. Afficher la valeur actuelle de votre personnage - script direct
 
@@ -1649,6 +1769,18 @@ int — direction mobile sans bit d'exécution : 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=S
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getdirection-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetDirection();
+UO.Print("GetDirection: " + Convert.ToString(result));
+```
 
 <a name="uo-getdirection-1-afficher-la-valeur-actuelle-de-votre-personnage---script-direct"></a>
 #### 1. Afficher la valeur actuelle de votre personnage - script direct
@@ -1778,6 +1910,18 @@ Tableau d'enregistrements `[x,y,z]`, chaque champ est int. `[0]` du tableau exte
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getpatharray-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetPathArray(UO.GetX() + 5, UO.GetY(), true, 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getpatharray-1-découvrez-le-nombre-détapes---script-direct"></a>
 #### 1. Découvrez le nombre d'étapes - script direct
@@ -1938,6 +2082,18 @@ Tableau d'enregistrements `[x,y,z]`, chaque champ est int. `[0]` du tableau exte
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-getpatharray3d-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetPathArray3D(UO.GetX(), UO.GetY(), UO.GetZ(), UO.GetX() + 4, UO.GetY(), UO.GetZ(), UO.WorldNum(), 0, 0, false);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getpatharray3d-1-chemin-à-même-hauteur-avec-tolérance-précise---script-direct"></a>
 #### 1. Chemin à même hauteur avec tolérance précise - script direct
 
@@ -2067,6 +2223,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getrun-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.GetRun("self");
+UO.Print("GetRun: " + Convert.ToString(result));
+```
 
 <a name="uo-getrun-1-vérifiez-votre-propre-état---script-direct"></a>
 #### 1. Vérifiez votre propre état - script direct
@@ -2207,6 +2375,18 @@ int de 100 à 2000 inclus - intervalle configuré en millisecondes. La valeur pa
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-getrunmounttimer-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetRunMountTimer();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getrunmounttimer-1-vérifier-lintervalle-actuel---script-direct"></a>
 #### 1. Vérifier l'intervalle actuel - script direct
 
@@ -2317,6 +2497,18 @@ int de 200 à 2000 inclus - intervalle configuré en millisecondes. La valeur pa
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getrununmounttimer-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetRunUnMountTimer();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getrununmounttimer-1-vérifier-lintervalle-actuel---script-direct"></a>
 #### 1. Vérifier l'intervalle actuel - script direct
@@ -2430,6 +2622,18 @@ int de 200 à 2000 inclus - intervalle configuré en millisecondes. La valeur pa
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-getwalkmounttimer-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetWalkMountTimer();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getwalkmounttimer-1-vérifier-lintervalle-actuel---script-direct"></a>
 #### 1. Vérifier l'intervalle actuel - script direct
 
@@ -2542,6 +2746,18 @@ int de 400 à 2000 inclus - intervalle configuré en millisecondes. La valeur pa
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-getwalkunmounttimer-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.GetWalkUnmountTimer();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getwalkunmounttimer-1-vérifier-lintervalle-actuel---script-direct"></a>
 #### 1. Vérifier l'intervalle actuel - script direct
 
@@ -2651,6 +2867,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-ismoving-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.IsMoving();
+UO.Print("IsMoving: " + Convert.ToString(result));
+```
 
 <a name="uo-ismoving-1-vérifiez-votre-propre-état---script-direct"></a>
 #### 1. Vérifiez votre propre état - script direct
@@ -2783,6 +3011,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-isrunning-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.IsRunning("self");
+UO.Print("IsRunning: " + Convert.ToString(result));
+```
 
 <a name="uo-isrunning-1-vérifiez-votre-propre-état---script-direct"></a>
 #### 1. Vérifiez votre propre état - script direct
@@ -2922,6 +3162,18 @@ int — marque enregistrée. L'habituel StepQ le réinitialise à 0 et, lorsque 
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-laststepquseddoor-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.LastStepQUsedDoor();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-laststepquseddoor-1-marque-de-lecture---script-direct"></a>
 #### 1. Marque de lecture - script direct
 
@@ -3028,6 +3280,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-move-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Move();
+UO.Print("Move: " + Convert.ToString(result));
+```
 
 <a name="uo-move-1-afficher-létat---script-direct"></a>
 #### 1. Afficher l'état - script direct
@@ -3146,6 +3410,18 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ce n'est pas 
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-moveoff-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.MoveOff");
+UO.MoveOff();
+```
+
 <a name="uo-moveoff-1-modifier-la-résolution-des-étapes-clés---script-direct"></a>
 #### 1. Modifier la résolution des étapes clés - Script direct
 
@@ -3250,6 +3526,18 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ce n'est pas 
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-moveon-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.MoveOn");
+UO.MoveOn();
+```
 
 <a name="uo-moveon-1-modifier-la-résolution-des-étapes-clés---script-direct"></a>
 #### 1. Modifier la résolution des étapes clés - Script direct
@@ -3373,6 +3661,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-movexy-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+object? result = UO.MoveXY(UO.GetX() + 2, UO.GetY(), true, 0, false);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-movexy-1-point-exact-à-pied---script-direct"></a>
 #### 1. Point exact à pied - script direct
@@ -3523,6 +3823,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-movexyz-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.MoveXYZ(UO.GetX() + 1, UO.GetY(), UO.GetZ(), 0, 0, false);
+UO.Print("MoveXYZ: " + Convert.ToString(result));
+```
 
 <a name="uo-movexyz-1-cellule-voisine-à-la-même-hauteur---script-direct"></a>
 #### 1. Cellule voisine à la même hauteur - script direct
@@ -3702,6 +4014,18 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ce n'est pas 
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-moverstop-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.MoverStop");
+UO.MoverStop();
+```
+
 <a name="uo-moverstop-1-supprimer-litinéraire---script-direct"></a>
 #### 1. Supprimer l'itinéraire - script direct
 
@@ -3814,6 +4138,18 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-moving-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.Moving();
+UO.Print("Moving: " + Convert.ToString(result));
+```
 
 <a name="uo-moving-1-vérifiez-votre-propre-état---script-direct"></a>
 #### 1. Vérifiez votre propre état - script direct
@@ -3975,6 +4311,18 @@ Le rappel d'étape dans C# est explicitement enregistré via RegisterStepCallbac
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-newmovexy-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.NewMoveXY((UO.GetX() + 3), UO.GetY(), true, 0, false);
+UO.Print("NewMoveXY: " + Convert.ToString(result));
+```
 
 <a name="uo-newmovexy-1-atteignez-le-point-suivant-et-vérifiez-le-résultat---script-direct"></a>
 #### 1. Atteignez le point suivant et vérifiez le résultat - script direct
@@ -4138,6 +4486,18 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-opendoor-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.OpenDoor");
+UO.OpenDoor();
+```
+
 <a name="uo-opendoor-1-appel-direct---script-direct"></a>
 #### 1. Appel direct - script direct
 
@@ -4248,6 +4608,18 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ce n'est pas 
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-pmove-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
+
+```csharp
+UO.Print("Calling UO.PMove");
+UO.PMove((UO.GetX() + 1), UO.GetY());
+```
 
 <a name="uo-pmove-1-passez-la-cellule-suivante---script-direct"></a>
 #### 1. Passez la cellule suivante - script direct
@@ -4375,6 +4747,18 @@ int direction 0..7, sans bit d'exécution. 0 - nord ou absence de caractère.
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-predicteddirection-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.PredictedDirection();
+UO.Print("PredictedDirection: " + Convert.ToString(result));
+```
 
 <a name="uo-predicteddirection-1-lire-un-composant---script-direct"></a>
 #### 1. Lire un composant - script direct
@@ -4509,6 +4893,18 @@ int X dans les cellules de la carte. 0 - coordonnée valide ou absence de caract
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-predictedx-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.PredictedX();
+UO.Print("PredictedX: " + Convert.ToString(result));
+```
+
 <a name="uo-predictedx-1-lire-un-composant---script-direct"></a>
 #### 1. Lire un composant - script direct
 
@@ -4641,6 +5037,18 @@ int Y dans les cellules de la carte. 0 - coordonnée valide ou absence de caract
 ### Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-predictedy-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.PredictedY();
+UO.Print("PredictedY: " + Convert.ToString(result));
+```
 
 <a name="uo-predictedy-1-lire-un-composant---script-direct"></a>
 #### 1. Lire un composant - script direct
@@ -4775,6 +5183,18 @@ int Z, hauteur signée -128..127; une valeur négative est retenue. 0 - hauteur 
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
 
+<a name="uo-predictedz-exemple-simple"></a>
+#### Exemple simple
+
+Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+
+Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+
+```csharp
+var result = UO.PredictedZ();
+UO.Print("PredictedZ: " + Convert.ToString(result));
+```
+
 <a name="uo-predictedz-1-lire-un-composant---script-direct"></a>
 #### 1. Lire un composant - script direct
 
@@ -4864,263 +5284,5 @@ class ScriptScenario
     }
 
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-setrunmounttimer"></a>
-## UO.SetRunMountTimer
-
-[Українська](UO-Topic-movement#uo-setrunmounttimer) · [Русский](RU-UO-Topic-movement#uo-setrunmounttimer) · [English](EN-UO-Topic-movement#uo-setrunmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-setrunmounttimer) · [Français](FR-UO-Topic-movement#uo-setrunmounttimer) · [Italiano](IT-UO-Topic-movement#uo-setrunmounttimer) · [Español](ES-UO-Topic-movement#uo-setrunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-setrunmounttimer) · [日本語](JA-UO-Topic-movement#uo-setrunmounttimer) · [한국어](KO-UO-Topic-movement#uo-setrunmounttimer)
-
-<a name="uo-setrunmounttimer-signatures-c"></a>
-### Signatures C#
-
-```csharp
-void UO.SetRunMountTimer(object? arg0);
-```
-
-Définit l'intervalle de pas pour courir à cheval. Utilisez-le pour ralentir intentionnellement ou revenir à la vitesse standard. Vous ne pouvez pas accélérer le mouvement au-delà du tempo standard avec cette commande.
-
-<a name="uo-setrunmounttimer-paramètres"></a>
-### Paramètres
-
-- `Value` — Nombre entier requis de millisecondes. Plage 100..2000 ; les valeurs plus petites, y compris 0 et les valeurs négatives, montent jusqu'à 100, les valeurs plus grandes diminuent jusqu'à 2000.
-
-<a name="uo-setrunmounttimer-valeur-de-retour"></a>
-### Valeur de retour
-
-void - aucune valeur. Appelez sur une ligne séparée. Pour lire l'espacement appliqué, utilisez UO.GetRunMountTimer(). Ceci ne constitue pas une confirmation de l'étape par le serveur.
-
-<a name="uo-setrunmounttimer-comportement"></a>
-### Comportement
-
-- Le réglage s'applique au mode de conduite. La valeur standard et minimale autorisée est 100 ms ; la limite supérieure est 2000 ms. Les trois autres modes ont des paramètres distincts.
-- Il s'agit de l'intervalle de mouvement local du personnage, et non du ping, du FPS, du délai d'attente de recherche de chemin ou de la durée mesurée des étapes du serveur. Augmenter le nombre ralentit le mouvement ; diminuer en dessous de l'intervalle standard n'accélère pas l'envoi des paquets.
-- L'équipe elle-même ne commence pas à bouger, ne monte pas sur la monture et ne change pas le mode marche/course. Le mode est sélectionné pendant la conduite ; le mode de vitesse et le vol spécifiés par le serveur sont également pris en compte par le client.
-- Le paramétrage est général pour le déplacement de ce client : il peut être utilisé par le contrôle manuel, la carte d'itinéraire et d'autres scripts. En le modifiant temporairement, conserver la valeur précédente et la restaurer après l'opération ; ne changez pas un mode en même temps à partir de plusieurs procédures.
-- Les pas de virage et de déviation sont différents des mouvements normaux. La confirmation du serveur, les retards de communication et les obstacles peuvent augmenter le temps réel. Le client n'envoie pas une série d'étapes accélérées pour rattraper les images manquantes.
-- Dans un hôte client standard, ces données d'état sont extraites du gestionnaire GetPersistentState et sont communes aux scripts/chat/macros du même monde/profil, et n'appartiennent pas à un seul script. Un autre processus ou un InjectionRuntimeState apparemment séparé a un état différent. Charger/effacer un profil peut le remplacer ; Les serial enregistrés sont toujours comparés au monde chargé.
-
-<a name="uo-setrunmounttimer-scripts-c-autonomes"></a>
-### Scripts C# autonomes
-
-Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
-
-<a name="uo-setrunmounttimer-1-restaurer-le-tempo-standard---script-direct"></a>
-#### 1. Restaurer le tempo standard - script direct
-
-**Paramètres et déroulement de l’exécution :**
-
-- Value=100 — millisecondes. L'appel établit un mouvement ultérieur, mais ne démarre pas d'itinéraire.
-
-```csharp
-UO.SetRunMountTimer(100);
-```
-
-<a name="uo-setrunmounttimer-2-ralentir-temporairement-une-demande-de-mouvement---fonction-de-script"></a>
-#### 2. Ralentir temporairement une demande de mouvement - fonction de script
-
-**Paramètres et déroulement de l’exécution :**
-
-- Value=200 ajoute 100 ms à l'intervalle standard. Le changement s'applique uniquement aux courses à cheval. Par exemple, sélectionnez une direction libre.
-- UO.Step obtient Direction=2 et Running=true. Le code 7 ne peut signifier que tourner ; les autres codes ne sont pas true/false. `finally` restaure le paramètre précédent lors d'un arrêt normal ou d'une gestion des erreurs.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var previous = UO.GetRunMountTimer();
-    try
-    {
-        UO.SetRunMountTimer(200);
-        var stepResult = UO.Step(2, true);
-        if (Truth(stepResult != 7))
-        {
-            UO.Print("Step was not confirmed: " + Convert.ToString(stepResult));
-        }
-    }
-    finally
-    {
-        UO.SetRunMountTimer(previous);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-setrunmounttimer-3-vérifier-la-protection-contre-une-valeur-trop-faible---classe-de-script"></a>
-#### 3. Vérifier la protection contre une valeur trop faible - Classe de script
-
-**Paramètres et déroulement de l’exécution :**
-
-- Après que Value=1 appliqué soit égal à 100. L'exemple ne déplace pas le caractère et restaure l'espacement d'origine.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var previous = UO.GetRunMountTimer();
-        try
-        {
-            UO.SetRunMountTimer(1);
-            var applied = UO.GetRunMountTimer();
-            UO.Print("Applied delay, ms: " + Convert.ToString(applied));
-        }
-        finally
-        {
-            UO.SetRunMountTimer(previous);
-        }
-
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-setrununmounttimer"></a>
-## UO.SetRunUnmountTimer
-
-[Українська](UO-Topic-movement#uo-setrununmounttimer) · [Русский](RU-UO-Topic-movement#uo-setrununmounttimer) · [English](EN-UO-Topic-movement#uo-setrununmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-setrununmounttimer) · [Français](FR-UO-Topic-movement#uo-setrununmounttimer) · [Italiano](IT-UO-Topic-movement#uo-setrununmounttimer) · [Español](ES-UO-Topic-movement#uo-setrununmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-setrununmounttimer) · [日本語](JA-UO-Topic-movement#uo-setrununmounttimer) · [한국어](KO-UO-Topic-movement#uo-setrununmounttimer)
-
-<a name="uo-setrununmounttimer-signatures-c"></a>
-### Signatures C#
-
-```csharp
-void UO.SetRunUnmountTimer(object? arg0);
-```
-
-Définit l'intervalle de foulée de marche. Utilisez-le pour ralentir intentionnellement ou revenir à la vitesse standard. Vous ne pouvez pas accélérer le mouvement au-delà du tempo standard avec cette commande.
-
-<a name="uo-setrununmounttimer-paramètres"></a>
-### Paramètres
-
-- `Value` — Nombre entier requis de millisecondes. Plage 200..2000 ; les valeurs plus petites, y compris 0 et les valeurs négatives, montent jusqu'à 200, les valeurs plus grandes diminuent jusqu'à 2000.
-
-<a name="uo-setrununmounttimer-valeur-de-retour"></a>
-### Valeur de retour
-
-void - aucune valeur. Appelez sur une ligne séparée. Pour lire l'espacement appliqué, utilisez UO.GetRunUnmountTimer(). Ceci ne constitue pas une confirmation de l'étape par le serveur.
-
-<a name="uo-setrununmounttimer-comportement"></a>
-### Comportement
-
-- Le réglage s'applique au mode marche. La valeur standard et minimale autorisée est 200 ms ; la limite supérieure est 2000 ms. Les trois autres modes ont des paramètres distincts.
-- Il s'agit de l'intervalle de mouvement local du personnage, et non du ping, du FPS, du délai d'attente de recherche de chemin ou de la durée mesurée des étapes du serveur. Augmenter le nombre ralentit le mouvement ; diminuer en dessous de l'intervalle standard n'accélère pas l'envoi des paquets.
-- L'équipe elle-même ne commence pas à bouger, ne monte pas sur la monture et ne change pas le mode marche/course. Le mode est sélectionné pendant la conduite ; le mode de vitesse et le vol spécifiés par le serveur sont également pris en compte par le client.
-- Le paramétrage est général pour le déplacement de ce client : il peut être utilisé par le contrôle manuel, la carte d'itinéraire et d'autres scripts. En le modifiant temporairement, conserver la valeur précédente et la restaurer après l'opération ; ne changez pas un mode en même temps à partir de plusieurs procédures.
-- Les pas de virage et de déviation sont différents des mouvements normaux. La confirmation du serveur, les retards de communication et les obstacles peuvent augmenter le temps réel. Le client n'envoie pas une série d'étapes accélérées pour rattraper les images manquantes.
-- Dans un hôte client standard, ces données d'état sont extraites du gestionnaire GetPersistentState et sont communes aux scripts/chat/macros du même monde/profil, et n'appartiennent pas à un seul script. Un autre processus ou un InjectionRuntimeState apparemment séparé a un état différent. Charger/effacer un profil peut le remplacer ; Les serial enregistrés sont toujours comparés au monde chargé.
-
-<a name="uo-setrununmounttimer-scripts-c-autonomes"></a>
-### Scripts C# autonomes
-
-Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
-
-<a name="uo-setrununmounttimer-1-restaurer-le-tempo-standard---script-direct"></a>
-#### 1. Restaurer le tempo standard - script direct
-
-**Paramètres et déroulement de l’exécution :**
-
-- Value=200 — millisecondes. L'appel établit un mouvement ultérieur, mais ne démarre pas d'itinéraire.
-
-```csharp
-UO.SetRunUnmountTimer(200);
-```
-
-<a name="uo-setrununmounttimer-2-ralentir-temporairement-une-demande-de-mouvement---fonction-de-script"></a>
-#### 2. Ralentir temporairement une demande de mouvement - fonction de script
-
-**Paramètres et déroulement de l’exécution :**
-
-- Value=300 ajoute 100 ms à l'intervalle standard. Le changement s'applique uniquement à la course à pied. Par exemple, sélectionnez une direction libre.
-- UO.Step obtient Direction=2 et Running=true. Le code 7 ne peut signifier que tourner ; les autres codes ne sont pas true/false. `finally` restaure le paramètre précédent lors d'un arrêt normal ou d'une gestion des erreurs.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var previous = UO.GetRunUnMountTimer();
-    try
-    {
-        UO.SetRunUnmountTimer(300);
-        var stepResult = UO.Step(2, true);
-        if (Truth(stepResult != 7))
-        {
-            UO.Print("Step was not confirmed: " + Convert.ToString(stepResult));
-        }
-    }
-    finally
-    {
-        UO.SetRunUnmountTimer(previous);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-setrununmounttimer-3-vérifier-la-protection-contre-une-valeur-trop-faible---classe-de-script"></a>
-#### 3. Vérifier la protection contre une valeur trop faible - Classe de script
-
-**Paramètres et déroulement de l’exécution :**
-
-- Après que Value=1 appliqué soit égal à 200. L'exemple ne déplace pas le caractère et restaure l'espacement d'origine.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var previous = UO.GetRunUnMountTimer();
-        try
-        {
-            UO.SetRunUnmountTimer(1);
-            var applied = UO.GetRunUnMountTimer();
-            UO.Print("Applied delay, ms: " + Convert.ToString(applied));
-        }
-        finally
-        {
-            UO.SetRunUnmountTimer(previous);
-        }
-
-        return null;
-    }
 }
 ```

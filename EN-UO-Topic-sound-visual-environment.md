@@ -82,6 +82,18 @@ void - no value. Execute on a separate line. This is not a bool or confirmation 
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-alarm-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.Alarm");
+UO.Alarm();
+```
+
 <a name="uo-alarm-1-mark-the-journal---direct-script"></a>
 #### 1. Mark the journal - direct script
 
@@ -198,6 +210,18 @@ void - no return value.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-filterweather-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.FilterWeather");
+UO.FilterWeather();
+```
+
 <a name="uo-filterweather-1-enable-without-argument---direct-script"></a>
 #### 1. Enable without argument - direct script
 
@@ -297,6 +321,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-light-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.Light");
+UO.Light();
+```
+
 <a name="uo-light-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -395,6 +431,18 @@ Numeric flag int: 1 - sound.Play() accepted, 0 - no file, playback failed or err
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-playwav-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.PlayWav("alert.wav");
+UO.Print("PlayWav: " + Convert.ToString(result));
+```
 
 <a name="uo-playwav-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
@@ -500,6 +548,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-setseason-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.SetSeason");
+UO.SetSeason(0);
+```
+
 <a name="uo-setseason-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -597,6 +657,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-sound-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.Sound");
+UO.Sound(0x0040);
+```
 
 <a name="uo-sound-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
@@ -697,6 +769,18 @@ int — mark UO.Timer in tenths of a second from the start of runtime. 0 - the m
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-ticksanim-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.TicksAnim();
+UO.Print("TicksAnim: " + Convert.ToString(result));
+```
 
 <a name="uo-ticksanim-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script

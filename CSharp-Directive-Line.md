@@ -6,6 +6,33 @@
 
 Змінює номер рядка та ім’я файлу в діагностиці або приховує ділянку від налагоджувача. Не змінює виконувані дії.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#line 100 "Original.cs"
+System.Console.WriteLine("Mapped");
+#line default
+```
+
+Результат:
+
+```text
+Mapped
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

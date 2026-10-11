@@ -120,6 +120,18 @@ void - no value. Write UO.Attack(enemy) on a separate line, not var result=UO.At
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-attack-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.Attack");
+UO.Attack(UO.LastTarget());
+```
+
 <a name="uo-attack-1-attack-the-last-selected-live-target-after-checking---direct-script"></a>
 #### 1. Attack the last selected live target after checking - direct script
 
@@ -290,6 +302,18 @@ int - serial selected mobile, or 0 when there is no suitable target or classMask
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-attacknearest-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.AttackNearest(5, 5);
+UO.Print("AttackNearest: " + Convert.ToString(result));
+```
 
 <a name="uo-attacknearest-1-nearest-enemy-in-five-cells-short-form---direct-script"></a>
 #### 1. Nearest Enemy in five cells: short form - direct script
@@ -498,6 +522,18 @@ There are no parameters.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-bandageself-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.BandageSelf");
+UO.BandageSelf();
+```
+
 <a name="uo-bandageself-1-use-the-bandage-found-in-the-backpack-on-yourself-once---direct-script"></a>
 #### 1. Use the bandage found in the backpack on yourself once. - direct script
 
@@ -607,6 +643,18 @@ int — number of deleted rules. With the name 1 means deleted, 0 - there was no
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-clearclassmask-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.ClearClassMask();
+UO.Print("ClearClassMask: " + Convert.ToString(result));
+```
 
 <a name="uo-clearclassmask-1-remove-temporary-class-and-use-remaining-one---direct-script"></a>
 #### 1. Remove temporary class and use remaining one - direct script
@@ -733,6 +781,18 @@ int 1..AbilityData.Abilities.Length - known ability; 0 is an unknown name, an em
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getabilityid-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetAbilityID("Armor Ignore");
+UO.Print("GetAbilityID: " + Convert.ToString(result));
+```
+
 <a name="uo-getabilityid-1-resolve-name---direct-script"></a>
 #### 1. Resolve name - direct script
 
@@ -831,6 +891,18 @@ string directory name. For ID less than 1 or greater than the directory length, 
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getabilityname-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetAbilityName(1);
+UO.Print("GetAbilityName: " + Convert.ToString(result));
+```
 
 <a name="uo-getabilityname-1-first-name---direct-script"></a>
 #### 1. First name - direct script
@@ -939,6 +1011,18 @@ string is the English name of the activated ability, for example Armor Ignore. S
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getactiveability-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetActiveAbility();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getactiveability-1-show-active-ability---direct-script"></a>
 #### 1. Show active ability - direct script
@@ -1055,6 +1139,18 @@ Array of positive int ID abilities of the current weapon. The high flag 0x80 is 
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getweaponabilities-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetWeaponAbilities();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getweaponabilities-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -1168,6 +1264,18 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-iswarmode-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.IsWarMode("self");
+UO.Print("IsWarMode: " + Convert.ToString(result));
+```
 
 <a name="uo-iswarmode-1-check-your-own-state---direct-script"></a>
 #### 1. Check your own state - direct script
@@ -1312,6 +1420,18 @@ int — saved serial; 0 means serial is not installed. It's not a bool or a grap
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-lastattack-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.LastAttack();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-lastattack-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -1429,6 +1549,18 @@ int 1 — the rule has been checked and written. An invalid type/name/empty requ
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-setclassmask-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.SetClassMask("simple_sword", 0x0F5E);
+UO.Print("SetClassMask: " + Convert.ToString(result));
+```
 
 <a name="uo-setclassmask-1-dtmh-your-own-skin-without-chain---direct-script"></a>
 #### 1. DTMH: your own skin without chain - direct script
@@ -1610,6 +1742,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-setwarmode-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.SetWarMode");
+UO.SetWarMode(1);
+```
+
 <a name="uo-setwarmode-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -1714,6 +1858,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-specmove-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.Specmove");
+UO.Specmove(0);
+```
 
 <a name="uo-specmove-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
@@ -1825,6 +1981,18 @@ Numeric flag int: 1 - ID matches the current Player's primary/secondary ability 
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-useability-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.UseAbility("Armor Ignore");
+UO.Print("UseAbility: " + Convert.ToString(result));
+```
 
 <a name="uo-useability-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
@@ -1940,6 +2108,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-useprimaryability-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.UsePrimaryAbility");
+UO.UsePrimaryAbility();
+```
+
 <a name="uo-useprimaryability-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -2040,6 +2220,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-usesecondaryability-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.UseSecondaryAbility");
+UO.UseSecondaryAbility();
+```
+
 <a name="uo-usesecondaryability-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -2139,6 +2331,18 @@ No arguments Numeric flag int: 1 - current Player in combat mode, 0 - peaceful m
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-warmode-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.WarMode();
+UO.Print("WarMode: " + Convert.ToString(result));
+```
 
 <a name="uo-warmode-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
@@ -2241,6 +2445,18 @@ int — saved serial; 0 means serial is not installed. It's not a bool or a grap
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-wartargetid-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.WarTargetID();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-wartargetid-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script

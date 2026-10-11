@@ -6,6 +6,55 @@
 
 외부 어셈블리 별칭은 별도의 루트 네임스페이스를 추가합니다. 이를 통해 서로 다른 어셈블리의 동일한 정규화된 유형 이름을 구별할 수 있습니다. 프로젝트의 참조를 위해 별칭이 지정됩니다. 코드에서 별칭은 extern 별칭을 통해 선언되고 :: 연산자와 함께 사용됩니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+표시된 모든 파일을 같은 폴더에 저장하고 `Example.csproj`를 실행하세요. `Example.cs`만으로는 Tools 별칭 참조가 설정되지 않습니다.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+extern alias Tools;
+System.Console.WriteLine(Tools::Demo.Number.Value);
+```
+
+`Dependency.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+namespace Demo; public static class Number { public static int Value => 7; }
+```
+
+`Dependency.csproj`:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>net10.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup><ItemGroup><Compile Include="Dependency.cs" /></ItemGroup></Project>
+```
+
+`Example.csproj`:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup><ItemGroup><Compile Include="Example.cs" /><ProjectReference Include="Dependency.csproj"><Aliases>Tools</Aliases></ProjectReference></ItemGroup></Project>
+```
+
+```powershell
+dotnet run --project Example.csproj
+```
+
+결과:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

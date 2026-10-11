@@ -224,7 +224,7 @@ Remove the necklace
 Removes an item from the Ring layer via Unequip.
 
 <a id="api-uo-removeuserstatic"></a>
-### [UO.RemoveUserStatic](EN-UO-Topic-world-geometry#uo-removeuserstatic)
+### [UO.RemoveUserStatic](EN-UO-Topic-world-geometry-Part-2#uo-removeuserstatic)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 

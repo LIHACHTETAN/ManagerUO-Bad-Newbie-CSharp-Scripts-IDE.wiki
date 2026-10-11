@@ -6,6 +6,37 @@
 
 Зупиняє компіляцію з авторською помилкою, якщо директива належить активній гілці. Приклади показують умови навмисної відмови.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#define CONFIGURED
+#if !CONFIGURED
+#error Missing configuration
+#endif
+System.Console.WriteLine("Configured");
+```
+
+Цей приклад компілюється: CONFIGURED визначено, тому гілка з #error неактивна. Навмисно помилкові приклади нижче залишаються позначеними.
+
+Результат:
+
+```text
+Configured
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

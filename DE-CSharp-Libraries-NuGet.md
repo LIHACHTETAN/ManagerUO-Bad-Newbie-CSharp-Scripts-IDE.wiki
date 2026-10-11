@@ -6,6 +6,29 @@
 
 Bibliothek `.dll` enthält kompilierte Typen. Ein reguläres `.csproj` kann auf ein anderes Projekt, eine lokale Bibliothek oder ein NuGet-Paket verweisen. `using` verbindet die Namen, fügt aber nicht die fehlende Assembly hinzu; Die Abhängigkeit muss dem Compiler beim Start zur Verfügung stehen.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(System.Math.Abs(-3));
+```
+
+Ergebnis:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```xml
 <ItemGroup>
   <ProjectReference Include="../Shared/Shared.csproj" />
@@ -20,3 +43,4 @@ In einem Standardprojekt wird die NuGet-Abhängigkeit als `PackageReference` mit
 Für das `.csx`-Skript gibt es `#r`-Anweisungen für die Assembly-Referenz und `#load` für das Quellskript, sofern vom Host konfiguriert. Die Verbindungsmethode für das Spiel API und den Benutzerprojekt-Eingabepunkt werden in den IDE-Vorlagen separat beschrieben. Erstellen Sie kein zweites unabhängiges Spielsitzungsobjekt innerhalb der Bibliothek.
 
 Offizielle Dokumentation: [Bibliotheken, Projekte und NuGet – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/).
+

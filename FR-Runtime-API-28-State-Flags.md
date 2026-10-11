@@ -35,7 +35,7 @@ Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime.
 Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](FR-UO-Topic-character#uo-gethidden)
+### [UO.GetHidden](FR-UO-Topic-character-Part-2#uo-gethidden)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -56,14 +56,14 @@ Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime.
 le mobile est masqué, utilisez IsHidden .
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](FR-UO-Topic-character-Part-2#uo-isalive)
+### [UO.IsAlive](FR-UO-Topic-character-Part-3#uo-isalive)
 
 [Personnage](FR-UO-Topic-character)
 
 Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](FR-UO-Topic-character-Part-2#uo-isdead)
+### [UO.IsDead](FR-UO-Topic-character-Part-3#uo-isdead)
 
 [Personnage](FR-UO-Topic-character)
 

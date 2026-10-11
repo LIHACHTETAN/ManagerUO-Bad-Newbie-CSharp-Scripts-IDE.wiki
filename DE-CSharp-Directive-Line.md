@@ -6,6 +6,33 @@
 
 Ändert die Zeilennummer und den Dateinamen in der Diagnose oder verbirgt den Abschnitt vor dem Debugger. Ändert nicht die ausgeführten Aktionen.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#line 100 "Original.cs"
+System.Console.WriteLine("Mapped");
+#line default
+```
+
+Ergebnis:
+
+```text
+Mapped
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

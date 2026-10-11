@@ -112,14 +112,14 @@ Looks up the item occupying the requested equipment layer. The direct C# compati
 해당 모바일의 특정 레이어에 장착된 아이템의 일련번호(ID)를 반환합니다.
 
 <a id="api-uo-setdress"></a>
-### [UO.SetDress](KO-UO-Topic-character-Part-3#uo-setdress)
+### [UO.SetDress](KO-UO-Topic-character-Part-4#uo-setdress)
 
 [캐릭터](KO-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-setdressspeed"></a>
-### [UO.SetDressSpeed](KO-UO-Topic-character-Part-3#uo-setdressspeed)
+### [UO.SetDressSpeed](KO-UO-Topic-character-Part-4#uo-setdressspeed)
 
 [캐릭터](KO-UO-Topic-character)
 

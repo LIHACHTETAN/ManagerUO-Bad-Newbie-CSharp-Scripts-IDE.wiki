@@ -6,6 +6,30 @@
 
 Метод объявляет тип результата, имя и параметры. `void` означает отсутствие результата; другие методы возвращают значение через `return`. Перегрузки различаются параметрами. Именованные и необязательные параметры относятся к объявлению конкретного метода.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Double(int value) => value * 2;
+System.Console.WriteLine(Double(4));
+```
+
+Результат:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 string MakeMessage(string name, int count = 1)
 {
@@ -32,3 +56,4 @@ UO.Print($"Current={current}, parsed={parsed}, result={result}");
 ```
 
 Официальная документация: [Методы, параметры и локальные функции — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/methods).
+

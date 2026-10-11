@@ -112,14 +112,14 @@ Looks up the item occupying the requested equipment layer. The direct C# compati
 指定されたモバイルの指定されたレイヤーに装備されているアイテムのシリアル番号 (ID) を返します。
 
 <a id="api-uo-setdress"></a>
-### [UO.SetDress](JA-UO-Topic-character-Part-3#uo-setdress)
+### [UO.SetDress](JA-UO-Topic-character-Part-4#uo-setdress)
 
 [キャラクター](JA-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-setdressspeed"></a>
-### [UO.SetDressSpeed](JA-UO-Topic-character-Part-3#uo-setdressspeed)
+### [UO.SetDressSpeed](JA-UO-Topic-character-Part-4#uo-setdressspeed)
 
 [キャラクター](JA-UO-Topic-character)
 

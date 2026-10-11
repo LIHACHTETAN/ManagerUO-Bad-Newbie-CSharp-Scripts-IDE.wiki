@@ -84,14 +84,14 @@ Elimina las propiedades especificadas del conjunto ignorado especificado para la
 Devuelve la lista de ignorados actual (llenada con Ignore y borrada con IgnoreReset).
 
 <a id="api-uo-ignore"></a>
-### [UO.Ignore](ES-UO-Topic-search#uo-ignore)
+### [UO.Ignore](ES-UO-Topic-search-Part-2#uo-ignore)
 
 [Buscar](ES-UO-Topic-search)
 
 Agrega el objeto especificado a la lista de ignorados.
 
 <a id="api-uo-ignoreoff"></a>
-### [UO.IgnoreOff](ES-UO-Topic-search#uo-ignoreoff)
+### [UO.IgnoreOff](ES-UO-Topic-search-Part-2#uo-ignoreoff)
 
 [Buscar](ES-UO-Topic-search)
 

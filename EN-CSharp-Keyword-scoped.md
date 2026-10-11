@@ -6,6 +6,34 @@
 
 scoped limits the valid lifetime of a reference or ref-like parameter value. The compiler will not allow such a reference to be returned in a way that exceeds the set lifetime. The modifier does not make the data immutable: the scoped ref allows changing the value of the caller.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Add(scoped ref int value) { value += 2; }
+int count = 3;
+Add(ref count);
+System.Console.WriteLine(count);
+```
+
+Result:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

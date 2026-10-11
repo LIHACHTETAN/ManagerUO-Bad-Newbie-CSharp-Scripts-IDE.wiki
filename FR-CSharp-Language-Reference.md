@@ -22,6 +22,32 @@ Le langage C# n'est pas égal à l'ensemble de la bibliothèque NET : les espace
 
 Documentation officielle : [Référence complète du langage Microsoft - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/).
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+if (count > 0) System.Console.WriteLine($"Count={count}");
+```
+
+Résultat:
+
+```text
+Count=3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Ouvrage de référence complet des designs
 
 [Référence complète des constructions C#](FR-CSharp-Complete-Reference) - mots-clés, opérateurs et directives avec des exemples complets séparés.

@@ -6,6 +6,32 @@
 
 Ermöglicht der Methode, das Ergebnis in den Parameter zu schreiben; Die Methode muss es zuweisen, bevor sie normal zurückkehrt. Legt im generischen Typ die Kovarianz fest.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+if (int.TryParse("12", out int number))
+    System.Console.WriteLine(number);
+```
+
+Ergebnis:
+
+```text
+12
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

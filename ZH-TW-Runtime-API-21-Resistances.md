@@ -140,7 +140,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-resistpoison"></a>
-### [UO.ResistPoison](ZH-TW-UO-Topic-character-Part-3#uo-resistpoison)
+### [UO.ResistPoison](ZH-TW-UO-Topic-character-Part-4#uo-resistpoison)
 
 [人物](ZH-TW-UO-Topic-character)
 

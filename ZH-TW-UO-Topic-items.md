@@ -12,7 +12,7 @@
 | --- | --- |
 | Item Properties | [UO.GetSerial](ZH-TW-UO-Topic-items#uo-getserial) · [UO.GetType](ZH-TW-UO-Topic-items#uo-gettype) · [UO.GetGraphic](ZH-TW-UO-Topic-items#uo-getgraphic) · [UO.GetColor](ZH-TW-UO-Topic-items#uo-getcolor) · [UO.GetQuantity](ZH-TW-UO-Topic-items#uo-getquantity) · [UO.GetName](ZH-TW-UO-Topic-items#uo-getname) · [UO.GetTooltip](ZH-TW-UO-Topic-items#uo-gettooltip) · [UO.ContainerOf](ZH-TW-UO-Topic-containers#uo-containerof) · [UO.GetParent](ZH-TW-UO-Topic-containers#uo-getparent) · [UO.GetLayer](ZH-TW-UO-Topic-items#uo-getlayer) · [UO.IsMovable](ZH-TW-UO-Topic-items#uo-ismovable) · [UO.GetX](ZH-TW-UO-Topic-world-geometry#uo-getx) · [UO.GetY](ZH-TW-UO-Topic-world-geometry#uo-gety) · [UO.GetZ](ZH-TW-UO-Topic-world-geometry#uo-getz) |
 | 尋找物品 | [UO.FindType](ZH-TW-UO-Topic-search#uo-findtype) · [UO.FindTypeEx](ZH-TW-UO-Topic-search#uo-findtypeex) · [UO.FindTypesArrayEx](ZH-TW-UO-Topic-search#uo-findtypesarrayex) · [UO.FindItem](ZH-TW-UO-Topic-search#uo-finditem) · [UO.FindAnyType](ZH-TW-UO-Topic-search#uo-findanytype) · [UO.FindAtCoord](ZH-TW-UO-Topic-search#uo-findatcoord) · [UO.FindList](ZH-TW-UO-Topic-search#uo-findlist) · [UO.FindDistance](ZH-TW-UO-Topic-search#uo-finddistance) · [UO.FindVertical](ZH-TW-UO-Topic-search#uo-findvertical) |
-| 使用物品 | [UO.UseObject](ZH-TW-UO-Topic-items#uo-useobject) · [UO.UseType](ZH-TW-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](ZH-TW-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](ZH-TW-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](ZH-TW-UO-Topic-items#uo-useitemonmobile) |
+| 使用物品 | [UO.UseObject](ZH-TW-UO-Topic-items-Part-2#uo-useobject) · [UO.UseType](ZH-TW-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](ZH-TW-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](ZH-TW-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](ZH-TW-UO-Topic-items-Part-2#uo-useitemonmobile) |
 | Moving 項目 | [UO.Grab](ZH-TW-UO-Topic-items#uo-grab) · [UO.Drag](ZH-TW-UO-Topic-items#uo-drag) · [UO.Drop](ZH-TW-UO-Topic-items#uo-drop) · [UO.MoveItem](ZH-TW-UO-Topic-items#uo-moveitem) · [UO.MoveItems](ZH-TW-UO-Topic-items#uo-moveitems) · [UO.MassMove](ZH-TW-UO-Topic-items#uo-massmove) · [UO.EmptyContainer](ZH-TW-UO-Topic-items#uo-emptycontainer) |
 | Ground 物品 | [UO.GetWorldItems](ZH-TW-UO-Topic-search#uo-getworlditems) · [UO.FindType](ZH-TW-UO-Topic-search#uo-findtype) · [UO.CountGround](ZH-TW-UO-Topic-search#uo-countground) · [UO.MoveItem](ZH-TW-UO-Topic-items#uo-moveitem) |
 |貨櫃專案| [UO.GetContent](ZH-TW-UO-Topic-containers#uo-getcontent) · [UO.FindTypeEx](ZH-TW-UO-Topic-search#uo-findtypeex) ​​· [UO.OpenContainer](ZH-TW-UO-Topic-containers#uo-opencontainer) |
@@ -28,7 +28,7 @@
 
 ### 使用物品
 
-[UO.UseObject](ZH-TW-UO-Topic-items#uo-useobject) · [UO.UseType](ZH-TW-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](ZH-TW-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](ZH-TW-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](ZH-TW-UO-Topic-items#uo-useitemonmobile) · [UO.ClickOnObject](ZH-TW-UO-Topic-items#uo-clickonobject) · [UO.TicksUse](ZH-TW-UO-Topic-items#uo-ticksuse)
+[UO.UseObject](ZH-TW-UO-Topic-items-Part-2#uo-useobject) · [UO.UseType](ZH-TW-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](ZH-TW-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](ZH-TW-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](ZH-TW-UO-Topic-items-Part-2#uo-useitemonmobile) · [UO.ClickOnObject](ZH-TW-UO-Topic-items#uo-clickonobject) · [UO.TicksUse](ZH-TW-UO-Topic-items#uo-ticksuse)
 
 ### Moving 物品
 
@@ -111,6 +111,18 @@ void UO.AddObject(object? arg0, object? arg1);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-addobject-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.AddObject");
+UO.AddObject("target");
+```
 
 <a name="uo-addobject-1以方便的名稱保存已知項目的serial---直接腳本"></a>
 #### 1。以方便的名稱保存已知項目的serial。 - 直接腳本
@@ -213,6 +225,18 @@ void - 無回傳值。單獨寫一行，不帶var結果=，也不與true/1比較
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-addtype-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.AddType");
+UO.AddType("my_tool");
+```
 
 <a name="uo-addtype-1舉起一堆發現的金子---直接腳本"></a>
 #### 1。舉起一堆發現的金子 - 直接腳本
@@ -353,6 +377,18 @@ void - 無回傳值。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-clickonobject-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.ClickOnObject");
+UO.ClickOnObject("self");
+```
+
 <a name="uo-clickonobject-1點擊人物-直接腳本"></a>
 #### 1。點擊人物-直接腳本
 
@@ -463,6 +499,18 @@ void - 無回傳值。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-deleteobject-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.DeleteObject");
+UO.DeleteObject("temporary");
+```
+
 <a name="uo-deleteobject-1刪除已建立的名稱---直接腳本"></a>
 #### 1。刪除已建立的名稱 - 直接腳本
 
@@ -572,6 +620,18 @@ void UO.Drag(object? arg0, object? arg1, object? arg2, object? arg3);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-drag-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Drag("lasttarget");
+UO.Print("Drag: " + Convert.ToString(result));
+```
 
 <a name="uo-drag-1拿起整个堆栈并将其放入背包中---直接脚本"></a>
 #### 1。拿起整个堆栈并将其放入背包中 - 直接脚本
@@ -709,6 +769,18 @@ int 1 — 顧客接受加價； 0 - 未找到物品或PickUp 被拒絕。相容�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-dragitem-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.DragItem("lasttarget", 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-dragitem-1提升整個堆疊---直接腳本"></a>
 #### 1。提升整個堆疊 - 直接腳本
 
@@ -845,6 +917,18 @@ int 1——客戶端接受全部轉帳請求； 0 - 失敗。五參數相容形�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-drop-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Drop("lasttarget");
+UO.Print("Drop: " + Convert.ToString(result));
+```
+
 <a name="uo-drop-1整個堆疊就在你的腳下---直接腳本"></a>
 #### 1。整個堆疊就在你的腳下 - 直接腳本
 
@@ -944,6 +1028,18 @@ int 0/1 — 可能記錄後的目前狀態；兩種形式都會傳回一個數�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-dropcheckcoord-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.DropCheckCoord();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-dropcheckcoord-1讀取標誌---直接腳本"></a>
 #### 1。讀取標誌 - 直接腳本
@@ -1045,6 +1141,18 @@ dynamic UO.DropDelay(object? arg0);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-dropdelay-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.DropDelay();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-dropdelay-1讀取延遲---直接腳本"></a>
 #### 1。讀取延遲 - 直接腳本
@@ -1148,6 +1256,18 @@ int 1 — 转账请求被客户端接受； 0 - 未完成。這不是serial或�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-drophere-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.DropHere(UO.LastTarget());
+UO.Print("DropHere: " + Convert.ToString(result));
+```
 
 <a name="uo-drophere-1拋出已知物品---直接腳本"></a>
 #### 1。拋出已知物品 - 直接腳本
@@ -1267,6 +1387,18 @@ int 1 - 重置已發送，遊標標記為 Dropped；0 - DragItem 不成功，遊
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-dropitem-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.DropItem("backpack", -1, -1, 0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-dropitem-1自動背包空間-直接腳本"></a>
 #### 1。自動背包空間-直接腳本
@@ -1389,6 +1521,18 @@ void - 無回傳值。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-dye-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.Dye");
+UO.Dye(UO.LastObject());
+```
+
 <a name="uo-dye-1使用染料項目---直接腳本"></a>
 #### 1。使用染料項目 - 直接腳本
 
@@ -1507,6 +1651,18 @@ void - 無回傳值。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-easyobject-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.EasyObject");
+UO.EasyObject("last-used");
+```
+
 <a name="uo-easyobject-1儲存最後一個物件---直接腳本"></a>
 #### 1。儲存最後一個物件 - 直接腳本
 
@@ -1613,6 +1769,18 @@ int：1，如果來源非空且可為每個選取的直接項目傳送傳輸要�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-emptycontainer-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.EmptyContainer(350);
+UO.Print("EmptyContainer: " + Convert.ToString(result));
+```
 
 <a name="uo-emptycontainer-1用瞄準器選擇一個箱子或屍體並將其轉移到背包中---直接腳本"></a>
 #### 1。用瞄準器選擇一個箱子或屍體並將其轉移到背包中 - 直接腳本
@@ -1767,6 +1935,18 @@ int 1 - serial 現在解析為已載入的項目或 mobile。 int 0 - 客戶端�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-exists-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Exists("backpack");
+UO.Print("Exists: " + Convert.ToString(result));
+```
+
 <a name="uo-exists-1檢查背包是否可用---直接腳本"></a>
 #### 1。檢查背包是否可用 - 直接腳本
 
@@ -1892,6 +2072,18 @@ void - 無回傳值。
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-forget-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.Forget");
+UO.Forget("temporary");
+```
+
 <a name="uo-forget-1刪除臨時名稱-直接腳本"></a>
 #### 1。刪除臨時名稱-直接腳本
 
@@ -1992,6 +2184,18 @@ string — 移动设备标题字段的文本。如果標題未知、物件不是
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getaltname-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetAltName("self");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getaltname-1你的角色的標題---直接腳本"></a>
 #### 1。你的角色的標題 - 直接腳本
@@ -2115,6 +2319,18 @@ string 形式為「0x0481」 - 代碼hue/顏色，0x 後的四個十六進位數
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getcolor-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetColor("lastobject");
+UO.Print("GetColor: " + Convert.ToString(result));
+```
+
 <a name="uo-getcolor-1找出最後一項的顏色---直接腳本"></a>
 #### 1。找出最後一項的顏色 - 直接腳本
 
@@ -2232,6 +2448,18 @@ int - 原始Entity.Flags。未知/缺失實體返回0；它是一個面具，而
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getflags-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetFlags("self");
+UO.Print("GetFlags: " + Convert.ToString(result));
+```
+
 <a name="uo-getflags-1標記自己---直接腳本"></a>
 #### 1。標記自己 - 直接腳本
 
@@ -2339,6 +2567,18 @@ string UO.GetGraphic(object? arg0);
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getgraphic-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetGraphic();
+UO.Print("GetGraphic: " + Convert.ToString(result));
+```
 
 <a name="uo-getgraphic-1檢查找到的項目的type---直接腳本"></a>
 #### 1。檢查找到的項目的type - 直接腳本
@@ -2454,6 +2694,18 @@ string 是圖層的名稱，例如「Rhand」、「Lhand」、「Hat」、「Bpa
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getlayer-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetLayer("backpack");
+UO.Print("GetLayer: " + Convert.ToString(result));
+```
 
 <a name="uo-getlayer-1确定右手中对象的图层---直接脚本"></a>
 #### 1。确定右手中对象的图层 - 直接脚本
@@ -2588,6 +2840,18 @@ int 1 - 加载的mobile具有属性IsParalyzed。 int 0 - 属性丢失，对象�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getlocked-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetLocked("self");
+UO.Print("GetLocked: " + Convert.ToString(result));
+```
 
 <a name="uo-getlocked-1檢查自己的狀態-直接腳本"></a>
 #### 1。檢查自己的狀態-直接腳本
@@ -2727,6 +2991,18 @@ string — 物件名稱。未知物件或尚未獲得的名稱會導致空字串
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getname-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetName();
+UO.Print("GetName: " + Convert.ToString(result));
+```
+
 <a name="uo-getname-1列印角色名稱---直接腳本"></a>
 #### 1。列印角色名稱 - 直接腳本
 
@@ -2846,6 +3122,18 @@ int — 特定項目的金額欄位。 1000 單元的堆疊通常回傳 1000；�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getquantity-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetQuantity("lastobject");
+UO.Print("GetQuantity: " + Convert.ToString(result));
+```
 
 <a name="uo-getquantity-1查看找到的堆疊大小-直接腳本"></a>
 #### 1。查看找到的堆疊大小-直接腳本
@@ -2974,6 +3262,18 @@ string UO.GetSerial(object? arg0);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-getserial-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.GetSerial();
+UO.Print("GetSerial: " + Convert.ToString(result));
+```
+
 <a name="uo-getserial-1取得你的角色的id---直接腳本"></a>
 #### 1。取得你的角色的ID - 直接腳本
 
@@ -3087,6 +3387,18 @@ string — 屬性的名稱和文本，以換行符號分隔，或僅非空部分
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-gettooltip-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetTooltip("backpack");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-gettooltip-1背包中物品的屬性---直接腳本"></a>
 #### 1。背包中物品的屬性 - 直接腳本
@@ -3210,6 +3522,18 @@ Array<Array> 是屬性行的單一快照。每行等於 [clilocID:int,parameters
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-gettooltiprec-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetTooltipRec("lasttarget");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-gettooltiprec-1查看所有房產號碼---直接腳本"></a>
 #### 1。查看所有房產號碼 - 直接腳本
@@ -3353,6 +3677,18 @@ dynamic UO.GetType(object? arg0);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-gettype-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.GetType("lastobject");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-gettype-1比較數字-type-與常數---直接腳本"></a>
 #### 1。比較數字 type 與常數 - 直接腳本
 
@@ -3481,6 +3817,18 @@ int UO.Grab(object? arg0, object? arg1, object? arg2, object? arg3);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-grab-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Grab();
+UO.Print("Grab: " + Convert.ToString(result));
+```
+
 <a name="uo-grab-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -3595,6 +3943,18 @@ int 1 - 物品沒有被移除，不是多件，也沒有被當地重量/地面�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-ismovable-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.IsMovable(UO.GetSerial("lastobject"));
+UO.Print("IsMovable: " + Convert.ToString(result));
+```
 
 <a name="uo-ismovable-1檢查最後一項無需移動---直接腳本"></a>
 #### 1。檢查最後一項，無需移動 - 直接腳本
@@ -3722,6 +4082,18 @@ int 1 - serial 現在解析為已載入的項目或 mobile。 int 0 - 客戶端�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-isobjectexists-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.IsObjectExists("backpack");
+UO.Print("IsObjectExists: " + Convert.ToString(result));
+```
+
 <a name="uo-isobjectexists-1檢查背包是否可用---直接腳本"></a>
 #### 1。檢查背包是否可用 - 直接腳本
 
@@ -3848,6 +4220,18 @@ int — 已儲存serial； 0 表示未安裝serial。它不是bool，也不是gr
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-lastobject-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.LastObject();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-lastobject-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -3968,6 +4352,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-makefakeitem-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.MakeFakeItem");
+UO.MakeFakeItem(0x0E21);
+```
+
 <a name="uo-makefakeitem-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -4081,6 +4477,18 @@ void：沒有價值。啟動MassMove表示開啟手動轉接等待。總行報�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-massmove-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.MassMove");
+UO.MassMove(350, 0);
+```
 
 <a name="uo-massmove-1啟用滑鼠傳輸不限制數量-直接腳本"></a>
 #### 1。啟用滑鼠傳輸不限制數量-直接腳本
@@ -4309,6 +4717,18 @@ int 1—客戶端接受捕獲並重設請求； 0—請求無法完成。當 wai
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-moveitem-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.MoveItem("lasttarget");
+UO.Print("MoveItem: " + Convert.ToString(result));
+```
+
 <a name="uo-moveitem-1背包裡的整個物品都是直接腳本"></a>
 #### 1。背包裡的整個物品都是直接腳本
 
@@ -4471,6 +4891,18 @@ dynamic UO.MoveItems(object? arg0, object? arg1, object? arg2, object? arg3, obj
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-moveitems-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+object? result = UO.MoveItems("lasttarget", 0x0EED, -1, "backpack", -1, -1, 0, 350);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-moveitems-1從選定的箱子中收集黃金到背包中---直接腳本"></a>
 #### 1。從選定的箱子中收集黃金到背包中 - 直接腳本
 
@@ -4620,6 +5052,18 @@ string 是客戶已知的名稱。空字串意味著空/未知值或沒有物件
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-name-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Name();
+UO.Print("Name: " + Convert.ToString(result));
+```
+
 <a name="uo-name-1登入後顯示文字---直接腳本"></a>
 #### 1。登入後顯示文字 - 直接腳本
 
@@ -4742,6 +5186,18 @@ int 1 - ItemHold.啟用集； 0 - 未安裝。這是客戶端狀態，而不是I
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-picking-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.Picking();
+UO.Print("Picking: " + Convert.ToString(result));
+```
 
 <a name="uo-picking-1顯示狀態---直接腳本"></a>
 #### 1。顯示狀態 - 直接腳本
@@ -4868,6 +5324,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-receiveobjectname-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.ReceiveObjectName");
+UO.ReceiveObjectName("lasttarget");
+```
+
 <a name="uo-receiveobjectname-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -4979,6 +5447,18 @@ int — 標記 UO.Timer 從運行時開始算起十分之一秒。 0 — 標記�
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-ticksuse-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.TicksUse();
+UO.Print("TicksUse: " + Convert.ToString(result));
+```
+
 <a name="uo-ticksuse-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
 
@@ -5083,6 +5563,18 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 ### 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-updateobject-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+
+```csharp
+UO.Print("Calling UO.UpdateObject");
+UO.UpdateObject(UO.GetSerial("lasttarget"));
+```
 
 <a name="uo-updateobject-1直接呼叫-直接腳本"></a>
 #### 1。直接呼叫-直接腳本
@@ -5207,6 +5699,18 @@ int UO.UseFromGround(object? arg0, object? arg1);
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
 
+<a name="uo-usefromground-簡單範例"></a>
+#### 簡單範例
+
+將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+
+將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+
+```csharp
+var result = UO.UseFromGround(0x0E75);
+UO.Print("UseFromGround: " + Convert.ToString(result));
+```
+
 <a name="uo-usefromground-1打開標準類型的躺背包---直接腳本"></a>
 #### 1。打開標準類型的躺背包 - 直接腳本
 
@@ -5315,242 +5819,6 @@ class ScriptScenario
     }
 
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-useitemonmobile"></a>
-## UO.UseItemOnMobile
-
-[Українська](UO-Topic-items#uo-useitemonmobile) · [Русский](RU-UO-Topic-items#uo-useitemonmobile) · [English](EN-UO-Topic-items#uo-useitemonmobile) · [Deutsch](DE-UO-Topic-items#uo-useitemonmobile) · [Français](FR-UO-Topic-items#uo-useitemonmobile) · [Italiano](IT-UO-Topic-items#uo-useitemonmobile) · [Español](ES-UO-Topic-items#uo-useitemonmobile) · [繁體中文](ZH-TW-UO-Topic-items#uo-useitemonmobile) · [日本語](JA-UO-Topic-items#uo-useitemonmobile) · [한국어](KO-UO-Topic-items#uo-useitemonmobile)
-
-<a name="uo-useitemonmobile-c-簽章"></a>
-### C# 簽章
-
-```csharp
-void UO.UseItemOnMobile(object? arg0, object? arg1);
-```
-
-準備角色的目標並使用該物品。
-
-<a name="uo-useitemonmobile-參數"></a>
-### 參數
-
-- `ItemSerial` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
-- `TargetSerial` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
-
-<a name="uo-useitemonmobile-傳回值"></a>
-### 傳回值
-
-void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服器的操作。
-
-<a name="uo-useitemonmobile-行為"></a>
-### 行為
-
-- ExecuteClientApiCompatibility 先呼叫bridge.WaitTargetObject(TargetSerial)，然後呼叫bridge.UseObject(ItemSerial)。參數不交換。這些直接橋接呼叫不會更新 TicksTarget/TicksUse 運行時。
-- 不檢查目標/項目類型，也不等待遊標。在使用前準備目標可以防止錯過快速到達的目標，但伺服器仍會確定該操作是否有效。
-
-<a name="uo-useitemonmobile-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
-<a name="uo-useitemonmobile-1直接呼叫-直接腳本"></a>
-#### 1。直接呼叫-直接腳本
-
-**參數與執行流程：**
-
-- 準備角色的目標並使用該物品。
-
-```csharp
-UO.UseItemOnMobile("0x40001234", "self");
-```
-
-<a name="uo-useitemonmobile-2明確選項---腳本函數"></a>
-#### 2。明確選項 - 腳本函數
-
-**參數與執行流程：**
-
-- ExecuteClientApiCompatibility 先呼叫bridge.WaitTargetObject(TargetSerial)，然後呼叫bridge.UseObject(ItemSerial)。參數不交換。這些直接橋接呼叫不會更新 TicksTarget/TicksUse 運行時。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var item = UO.GetSerial("lastobject");
-    var mobile = UO.GetSerial("lasttarget");
-    if (Truth(UO.Exists(item)) && Truth(UO.Exists(mobile)))
-    {
-        UO.UseItemOnMobile(item, mobile);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-useitemonmobile-3完整的輔助函數---腳本類"></a>
-#### 3。完整的輔助函數 - 腳本類
-
-**參數與執行流程：**
-
-- 不檢查目標/項目類型，也不等待遊標。在使用前準備目標可以防止錯過快速到達的目標，但伺服器仍會確定該操作是否有效。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var item = UO.GetSerial("lastobject");
-        if (Truth(UO.Exists(item)))
-        {
-            UO.UseItemOnMobile(item, "self");
-            UO.Print(UO.Waiting());
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-useobject"></a>
-## UO.UseObject
-
-[Українська](UO-Topic-items#uo-useobject) · [Русский](RU-UO-Topic-items#uo-useobject) · [English](EN-UO-Topic-items#uo-useobject) · [Deutsch](DE-UO-Topic-items#uo-useobject) · [Français](FR-UO-Topic-items#uo-useobject) · [Italiano](IT-UO-Topic-items#uo-useobject) · [Español](ES-UO-Topic-items#uo-useobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-useobject) · [日本語](JA-UO-Topic-items#uo-useobject) · [한국어](KO-UO-Topic-items#uo-useobject)
-
-<a name="uo-useobject-c-簽章"></a>
-### C# 簽章
-
-```csharp
-void UO.UseObject(object? arg0);
-```
-
-請求serial使用物件。橋接呼叫GameActions.DoubleClick；未搜尋該項目type。
-
-<a name="uo-useobject-參數"></a>
-### 參數
-
-- `id` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
-- `ObjID` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
-- `serialOrName` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
-
-<a name="uo-useobject-傳回值"></a>
-### 傳回值
-
-void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服器的操作。
-
-<a name="uo-useobject-行為"></a>
-### 行為
-
-- GetObject允許別名；未知名稱給出-1。呼叫後，運行時將TicksUse更新為UO.Timer的值；這是請求的時刻，而不是伺服器確認的時刻。
-- Bridge 在遊戲串流上發送請求。伺服器規則適用；沒有內建的等待確認。
-
-<a name="uo-useobject-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
-<a name="uo-useobject-1直接呼叫-直接腳本"></a>
-#### 1。直接呼叫-直接腳本
-
-**參數與執行流程：**
-
-- 請求serial使用物件。橋接呼叫GameActions.DoubleClick；未搜尋該項目type。
-
-```csharp
-var id = UO.GetSerial("lasttarget");
-if (Truth(UO.Exists(id)))
-{
-    UO.UseObject(id);
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-useobject-2明確選項---腳本函數"></a>
-#### 2。明確選項 - 腳本函數
-
-**參數與執行流程：**
-
-- GetObject允許別名；未知名稱給出-1。呼叫後，運行時將TicksUse更新為UO.Timer的值；這是請求的時刻，而不是伺服器確認的時刻。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var id = UO.GetSerial("self");
-    if (Truth(UO.Exists(id)))
-    {
-        UO.UseObject(id);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-useobject-3完整的輔助函數---腳本類"></a>
-#### 3。完整的輔助函數 - 腳本類
-
-**參數與執行流程：**
-
-- Bridge 在遊戲串流上發送請求。伺服器規則適用；沒有內建的等待確認。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        ApplyToLoaded(UO.GetSerial("lasttarget"));
-        return null;
-    }
-
-    void ApplyToLoaded(dynamic id)
-    {
-        if (Truth(UO.Exists(id)))
-        {
-            UO.UseObject(id);
-        }
-    }
-
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```

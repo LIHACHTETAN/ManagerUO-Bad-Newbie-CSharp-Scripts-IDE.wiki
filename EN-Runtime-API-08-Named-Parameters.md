@@ -168,14 +168,14 @@ Returns the character's current number of pets/followers.
 Returns the maximum number of pets/followers a character can have.
 
 <a id="api-uo-self"></a>
-### [UO.Self](EN-UO-Topic-character-Part-3#uo-self)
+### [UO.Self](EN-UO-Topic-character-Part-4#uo-self)
 
 [Character](EN-UO-Topic-character)
 
 Returns serial (ID) of the current character (player).
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](EN-UO-Topic-world-geometry#uo-worldnum)
+### [UO.WorldNum](EN-UO-Topic-world-geometry-Part-2#uo-worldnum)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 

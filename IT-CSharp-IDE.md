@@ -33,3 +33,7 @@ Pausa e arresto interagiscono con punti di esecuzione controllati. Una chiamata 
 Il file dell'editor e il set di esecuzione automatica vengono gestiti separatamente. Per eseguire al successivo avvio del profilo manager, salvare lo script supportato nel set di script di questo profilo.
 
 [Struttura del programma](IT-CSharp-Structure) · [Manuale C#](IT-CSharp-Language-Manual) · [Riferimento completo C#](IT-CSharp-Complete-Reference) · [Comandi di gioco](IT-UO-API-by-Topic)
+
+<!-- CSharp-ENTRY-START -->
+Nel normale codice `.cs` o `.csproj`, `Main` o le istruzioni di primo livello hanno priorità anche se l’assembly contiene `ICSharpScript`. Senza un punto di ingresso eseguibile, serve una sola classe `ICSharpScript` pubblica e non astratta con un costruttore pubblico senza parametri. L’API di gioco è accessibile tramite il contesto passato o `CSharpScriptContext.Current`, non tramite una variabile globale `UO` non dichiarata.
+<!-- CSharp-ENTRY-END -->

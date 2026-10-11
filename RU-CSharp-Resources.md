@@ -6,6 +6,34 @@
 
 `IDisposable.Dispose` освобождает ресурс, когда он больше не нужен. `using` связывает освобождение с областью кода; `await using` ожидает `IAsyncDisposable.DisposeAsync`. Сборщик мусора освобождает управляемую память и не заменяет своевременное закрытие файлов и других внешних ресурсов.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System;
+using (var stream = new System.IO.MemoryStream())
+{
+    stream.WriteByte(65);
+    Console.WriteLine(stream.Length);
+}
+```
+
+Результат:
+
+```text
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 {
     using var stream = new System.IO.MemoryStream();
@@ -35,3 +63,4 @@ UO.Print(lease.Released.ToString());
 ```
 
 Официальная документация: [Освобождение ресурсов: `IDisposable`, `using` и `await using` — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/using).
+

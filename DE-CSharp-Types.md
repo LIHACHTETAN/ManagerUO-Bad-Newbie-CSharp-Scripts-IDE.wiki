@@ -19,6 +19,32 @@
 
 Zu den Werttypen gehören Zahlen, `bool`, `char`, Strukturen und Aufzählungen. Klassen, Arrays, Strings, Schnittstellen und Delegaten sind Referenztypen. Durch die Zuweisung zu einer Struktur wird deren Wert kopiert. Eine Referenzzuweisung kann zwei Variablen mit einem Objekt belassen.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+string name = "Ore";
+bool ready = true;
+System.Console.WriteLine($"{name}:{count}:{ready}");
+```
+
+Ergebnis:
+
+```text
+Ore:3:True
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int hp = 50;
 double fraction = hp / 100.0;
@@ -37,3 +63,4 @@ UO.Print(restored.ToString());
 ```
 
 Offizielle Dokumentation: [Alle integrierten Typen – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/built-in-types).
+

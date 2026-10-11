@@ -6,6 +6,34 @@
 
 scoped limite la durée de vie valide d’une valeur de paramètre de référence ou de type réf. Le compilateur ne permettra pas qu'une telle référence soit renvoyée d'une manière qui dépasse la durée de vie définie. Le modificateur ne rend pas les données immuables : la référence scoped permet de modifier la valeur de l'appelant.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Add(scoped ref int value) { value += 2; }
+int count = 3;
+Add(ref count);
+System.Console.WriteLine(count);
+```
+
+Résultat:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntaxe
 
 ```csharp

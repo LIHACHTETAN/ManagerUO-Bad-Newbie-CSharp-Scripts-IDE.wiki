@@ -6,6 +6,55 @@
 
 Un alias de ensamblado externo agrega un espacio de nombres raíz independiente. Le permite distinguir entre nombres de tipos completos idénticos de diferentes ensamblajes. Se especifican alias para las referencias en el proyecto; en el código, el alias se declara mediante un alias externo y se usa con el operador ::.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde juntos todos los archivos indicados y ejecute `Example.csproj`. El archivo `Example.cs` por sí solo no configura la referencia con el alias Tools.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+extern alias Tools;
+System.Console.WriteLine(Tools::Demo.Number.Value);
+```
+
+`Dependency.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+namespace Demo; public static class Number { public static int Value => 7; }
+```
+
+`Dependency.csproj`:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>net10.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup><ItemGroup><Compile Include="Dependency.cs" /></ItemGroup></Project>
+```
+
+`Example.csproj`:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup><ItemGroup><Compile Include="Example.cs" /><ProjectReference Include="Dependency.csproj"><Aliases>Tools</Aliases></ProjectReference></ItemGroup></Project>
+```
+
+```powershell
+dotnet run --project Example.csproj
+```
+
+Resultado:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

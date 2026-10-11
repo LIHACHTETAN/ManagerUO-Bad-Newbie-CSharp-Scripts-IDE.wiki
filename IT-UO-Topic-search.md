@@ -24,7 +24,7 @@ Selezione di un'area di ricerca e filtri, elaborazione del risultato, elenco deg
 | Cerca Ground | [UO.FindType](IT-UO-Topic-search#uo-findtype) · [UO.CountGround](IT-UO-Topic-search#uo-countground) |
 | Cerca contenitori | [UO.FindTypeEx](IT-UO-Topic-search#uo-findtypeex) · [UO.OpenContainer](IT-UO-Topic-containers#uo-opencontainer) |
 | FindList | [UO.AddFindList](IT-UO-Topic-search#uo-addfindlist) · [UO.FindList](IT-UO-Topic-search#uo-findlist) · [UO.GetFindedList](IT-UO-Topic-search#uo-getfindedlist) · [UO.GetFoundItems](IT-UO-Topic-search#uo-getfounditems) · [UO.FindItem](IT-UO-Topic-search#uo-finditem) · [UO.FindCount](IT-UO-Topic-search#uo-findcount) · [UO.FindQuantity](IT-UO-Topic-search#uo-findquantity) · [UO.FindFullQuantity](IT-UO-Topic-search#uo-findfullquantity) |
-| Ignore Lists | [UO.Ignore](IT-UO-Topic-search#uo-ignore) · [UO.IgnoreOff](IT-UO-Topic-search#uo-ignoreoff) · [UO.IgnoreReset](IT-UO-Topic-search-Part-2#uo-ignorereset) · [UO.AddIgnoreList](IT-UO-Topic-search#uo-addignorelist) · [UO.SelectIgnoreList](IT-UO-Topic-search-Part-2#uo-selectignorelist) |
+| Ignore Lists | [UO.Ignore](IT-UO-Topic-search-Part-2#uo-ignore) · [UO.IgnoreOff](IT-UO-Topic-search-Part-2#uo-ignoreoff) · [UO.IgnoreReset](IT-UO-Topic-search-Part-2#uo-ignorereset) · [UO.AddIgnoreList](IT-UO-Topic-search#uo-addignorelist) · [UO.SelectIgnoreList](IT-UO-Topic-search-Part-2#uo-selectignorelist) |
 | Bad Objects | [UO.SetBadObject](IT-UO-Topic-search-Part-2#uo-setbadobject) · [UO.ClearBadObjectList](IT-UO-Topic-search#uo-clearbadobjectlist) |
 | Bad Locations | [UO.SetBadLocation](IT-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.ClearBadLocationList](IT-UO-Topic-search#uo-clearbadlocationlist) |
 
@@ -49,7 +49,7 @@ Selezione di un'area di ricerca e filtri, elaborazione del risultato, elenco deg
 
 ### Ignore Elenchi
 
-[UO.Ignore](IT-UO-Topic-search#uo-ignore) · [UO.IgnoreOff](IT-UO-Topic-search#uo-ignoreoff) · [UO.IgnoreReset](IT-UO-Topic-search-Part-2#uo-ignorereset) · [UO.AddIgnoreList](IT-UO-Topic-search#uo-addignorelist) · [UO.ClearIgnoreList](IT-UO-Topic-search#uo-clearignorelist) · [UO.DeleteIgnoreList](IT-UO-Topic-search#uo-deleteignorelist) · [UO.SelectIgnoreList](IT-UO-Topic-search-Part-2#uo-selectignorelist) · [UO.GetIgnoreList](IT-UO-Topic-search#uo-getignorelist)
+[UO.Ignore](IT-UO-Topic-search-Part-2#uo-ignore) · [UO.IgnoreOff](IT-UO-Topic-search-Part-2#uo-ignoreoff) · [UO.IgnoreReset](IT-UO-Topic-search-Part-2#uo-ignorereset) · [UO.AddIgnoreList](IT-UO-Topic-search#uo-addignorelist) · [UO.ClearIgnoreList](IT-UO-Topic-search#uo-clearignorelist) · [UO.DeleteIgnoreList](IT-UO-Topic-search#uo-deleteignorelist) · [UO.SelectIgnoreList](IT-UO-Topic-search-Part-2#uo-selectignorelist) · [UO.GetIgnoreList](IT-UO-Topic-search#uo-getignorelist)
 
 ### Oggetti cattivi
 
@@ -140,6 +140,18 @@ void: nessun valore restituito. Non assegnare la chiamata a una variabile e non 
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-addfindlist-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.AddFindList");
+UO.AddFindList("simple_loot", 0x0EED);
+```
 
 <a name="uo-addfindlist-1-prepara-il-tuo-set-di-bottino-e-ottieni-risultati-script-diretto"></a>
 #### 1. Prepara il tuo set di bottino e ottieni risultati: script diretto
@@ -286,6 +298,18 @@ void - nessun valore. Utilizzare su una riga separata senza risultato var = e se
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-addignorelist-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.AddIgnoreList");
+UO.AddIgnoreList("simple_skip", 0x0EED);
+```
+
 <a name="uo-addignorelist-1-salta-tutte-le-pile-doro-durante-la-ricerca-a-terra---sceneggiatura-diretta"></a>
 #### 1. Salta tutte le pile d'oro durante la ricerca a terra - sceneggiatura diretta
 
@@ -405,6 +429,18 @@ void - nessun valore restituito. Chiama su una linea separata; non è true/false
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-clearbadlocationlist-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.ClearBadLocationList");
+UO.ClearBadLocationList();
+```
+
 <a name="uo-clearbadlocationlist-1-cancella-elenco-script-diretto"></a>
 #### 1. Cancella elenco: script diretto
 
@@ -515,6 +551,18 @@ void - nessun valore restituito. Chiama su una linea separata; non è true/false
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-clearbadobjectlist-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.ClearBadObjectList");
+UO.ClearBadObjectList();
+```
+
 <a name="uo-clearbadobjectlist-1-reimposta-regole-elemento---script-diretto"></a>
 #### 1. Reimposta regole elemento - Script diretto
 
@@ -624,6 +672,18 @@ void: nessun valore restituito. Non assegnare la chiamata a una variabile e non 
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-clearfindlist-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.ClearFindList");
+UO.ClearFindList();
+```
 
 <a name="uo-clearfindlist-1-riconfigurazione-di-un-set-script-diretto"></a>
 #### 1. Riconfigurazione di un set: script diretto
@@ -753,6 +813,18 @@ void - nessun valore. Utilizzare su una riga separata senza risultato var = e se
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-clearignorelist-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.Print("Calling UO.ClearIgnoreList");
+UO.ClearIgnoreList();
+```
+
 <a name="uo-clearignorelist-1-cancella-il-set-temporaneo-mantenendo-il-resto-script-diretto"></a>
 #### 1. Cancella il set temporaneo, mantenendo il resto: script diretto
 
@@ -871,6 +943,18 @@ int — somma massima(1, Importo) degli elementi trovati; Ogni cellulare aggiung
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-count-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.Count(0x0EED, -1, "backpack");
+UO.Print("Count: " + Convert.ToString(result));
+```
 
 <a name="uo-count-1-calcola-unità-doro---script-diretto"></a>
 #### 1. Calcola unità d'oro - script diretto
@@ -992,6 +1076,18 @@ int — somma massima(1, Importo) degli elementi trovati; Ogni cellulare aggiung
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-countex-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.CountEx(0x0EED, -1, "backpack");
+UO.Print("CountEx: " + Convert.ToString(result));
+```
+
 <a name="uo-countex-1-calcola-unità-doro---script-diretto"></a>
 #### 1. Calcola unità d'oro - script diretto
 
@@ -1110,6 +1206,18 @@ int — somma massima(1, Importo) degli elementi trovati; Ogni cellulare aggiung
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-countground-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.CountGround(0x0EED, -1);
+UO.Print("CountGround: " + Convert.ToString(result));
+```
 
 <a name="uo-countground-1-calcola-unità-doro---script-diretto"></a>
 #### 1. Calcola unità d'oro - script diretto
@@ -1231,6 +1339,19 @@ void: nessun valore restituito. Non assegnare la chiamata a una variabile e non 
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-deletefindlist-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.AddFindList("simple_loot", 0x0EED);
+UO.Print("Calling UO.DeleteFindList");
+UO.DeleteFindList("simple_loot");
+```
 
 <a name="uo-deletefindlist-1-escludi-tutti-i-colori-dello-stesso-tipo---script-diretto"></a>
 #### 1. Escludi tutti i colori dello stesso tipo - script diretto
@@ -1357,6 +1478,19 @@ void - nessun valore. Utilizzare su una riga separata senza risultato var = e se
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-deleteignorelist-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+
+```csharp
+UO.AddIgnoreList("simple_skip", 0x0EED);
+UO.Print("Calling UO.DeleteIgnoreList");
+UO.DeleteIgnoreList("simple_skip");
+```
 
 <a name="uo-deleteignorelist-1-elimina-lintero-set---script-diretto"></a>
 #### 1. Elimina l'intero set - script diretto
@@ -1532,6 +1666,18 @@ int - serial del mobile selezionato o 0 se non ce n'è uno adatto. Questo è ID,
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-findanytype-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.FindAnyType(10, 0x003B);
+UO.Print("FindAnyType: " + Convert.ToString(result));
+```
+
 <a name="uo-findanytype-1-salva-la-creatura-più-vicina-del-tipo-desiderato---script-diretto"></a>
 #### 1. Salva la creatura più vicina del tipo desiderato - script diretto
 
@@ -1673,6 +1819,18 @@ int - serial il primo elemento corrispondente nell'elenco dei risultati di quel 
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-findatcoord-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.FindAtCoord(1445, 1690);
+UO.Print("FindAtCoord: " + Convert.ToString(result));
+```
 
 <a name="uo-findatcoord-1-ottieni-uno-id---script-diretto"></a>
 #### 1. Ottieni uno ID - script diretto
@@ -1876,6 +2034,18 @@ int - serial del mobile selezionato o 0 se non ce n'è uno adatto. Questo è ID,
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-findbynotoriety-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.FindByNotoriety(12, "5|6");
+UO.Print("FindByNotoriety: " + Convert.ToString(result));
+```
+
 <a name="uo-findbynotoriety-1-seleziona-il-bersaglio-più-vicino-e-salva-il-suo-nome---script-diretto"></a>
 #### 1. Seleziona il bersaglio più vicino e salva il suo nome - script diretto
 
@@ -2013,6 +2183,19 @@ int: FindCount(id) — numero di unità nello stack specificato (Amount); un sin
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-findcount-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+UO.FindType(0x0EED, -1, "backpack");
+var result = UO.FindCount();
+UO.Print("FindCount: " + Convert.ToString(result));
+```
 
 <a name="uo-findcount-1-quantità-in-uno-stack-specifico-per-id---script-diretto"></a>
 #### 1. Quantità in uno stack specifico per ID - script diretto
@@ -2209,6 +2392,18 @@ Senza argomenti: int è il limite corrente (distanza nelle celle), non trovato I
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-finddistance-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.FindDistance();
+UO.Print("FindDistance: " + Convert.ToString(result));
+```
+
 <a name="uo-finddistance-1-lettura-impostazione-e-limite-di-intervallo---script-diretto"></a>
 #### 1. Lettura, impostazione e limite di intervallo - Script diretto
 
@@ -2357,6 +2552,19 @@ int — somma massima(1, Importo) degli elementi trovati; Ogni personaggio trova
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-findfullquantity-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+UO.FindType(0x0EED, -1, "backpack");
+object? result = UO.FindFullQuantity();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-findfullquantity-1-misura-i-risultati-della-ricerca-sulloro-script-diretto"></a>
 #### 1. Misura i risultati della ricerca sull'oro: script diretto
 
@@ -2468,6 +2676,19 @@ int - serial/ID del primo oggetto trovato, 0 se non c'è risultato. Questo è nu
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-finditem-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+UO.FindType(0x0EED, -1, "backpack");
+object? result = UO.FindItem();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-finditem-1-misura-i-risultati-della-ricerca-sulloro-script-diretto"></a>
 #### 1. Misura i risultati della ricerca sull'oro: script diretto
@@ -2598,6 +2819,18 @@ string: hex-serial del primo risultato (ad esempio "0x40000011") o la stringa vu
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-findlist-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.FindList(new[] { 0x0EED }, "backpack");
+UO.Print("FindList: " + Convert.ToString(result));
+```
 
 <a name="uo-findlist-1-seleziona-una-risorsa-per-priorità-e-trasferisci-uno-stack---script-diretto"></a>
 #### 1. Seleziona una risorsa per priorità e trasferisci uno stack - script diretto
@@ -2762,6 +2995,18 @@ int serial, o 0 senza risultato. Controlla l'ID!= 0; non è bool e non è una qu
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-findman-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.FindMan(2, 12);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-findman-1-trova-e-salva-lalleato-più-vicino-script-diretto"></a>
 #### 1. Trova e salva l'alleato più vicino: script diretto
 
@@ -2904,6 +3149,18 @@ int: serial di uno mobile, o 0 se non ci sono corrispondenze. Non è una quantit
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-findmobile-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.FindMobile("all", "all", "above");
+UO.Print("FindMobile: " + Convert.ToString(result));
+```
 
 <a name="uo-findmobile-1-cerca-e-controlla-il-risultato-script-diretto"></a>
 #### 1. Cerca e controlla il risultato: script diretto
@@ -3093,6 +3350,18 @@ int - serial del mobile selezionato o 0 se non ce n'è uno adatto. Questo è ID,
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-findnotoriety-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.FindNotoriety(0x0190, 5);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-findnotoriety-1-conta-uomini-e-donne-con-reputazione-nemica---sceneggiatura-diretta"></a>
 #### 1. Conta uomini e donne con reputazione nemica - sceneggiatura diretta
 
@@ -3214,6 +3483,19 @@ int - Importo attuale dell'articolo con serial FindItem, 1 per un personaggio es
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-findquantity-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+UO.FindType(0x0EED, -1, "backpack");
+object? result = UO.FindQuantity();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-findquantity-1-misura-i-risultati-della-ricerca-sulloro-script-diretto"></a>
 #### 1. Misura i risultati della ricerca sull'oro: script diretto
@@ -3357,6 +3639,18 @@ string: ad esempio "0x40001234". Se non viene trovato nulla - "". Controlla il r
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-findtype-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.FindType(0x0EED, -1, "backpack");
+UO.Print("FindType: " + Convert.ToString(result));
+```
 
 <a name="uo-findtype-1-trova-loro-nel-livello-più-alto-dello-zaino-ed-elabora-la-mancanza-di-risultato---sceneggiatura-diretta"></a>
 #### 1. Trova l'oro nel livello più alto dello zaino ed elabora la mancanza di risultato - sceneggiatura diretta
@@ -3589,6 +3883,18 @@ int: serial prima corrispondenza nell'ordine di attraversamento locale; 0 se non
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-findtypeex-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.FindTypeEx(0x0EED, -1, "backpack", false);
+UO.Print("FindTypeEx: " + Convert.ToString(result));
+```
+
 <a name="uo-findtypeex-1-contenuto-diretto-dello-zaino---sceneggiatura-diretta"></a>
 #### 1. Contenuto diretto dello zaino - sceneggiatura diretta
 
@@ -3745,6 +4051,18 @@ int: serial prima corrispondenza nell'ordine di attraversamento locale; 0 se non
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-findtypesarrayex-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.FindTypesArrayEx(new[] { 0x0EED }, new[] { -1 }, new[] { "backpack" }, false);
+UO.Print("FindTypesArrayEx: " + Convert.ToString(result));
+```
+
 <a name="uo-findtypesarrayex-1-due-grafici-a-terra-sceneggiatura-diretta"></a>
 #### 1. Due grafici a terra: sceneggiatura diretta
 
@@ -3889,6 +4207,18 @@ Senza argomenti: int - limite corrente (differenza nelle unità mondiali Z), non
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-findvertical-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+var result = UO.FindVertical();
+UO.Print("FindVertical: " + Convert.ToString(result));
+```
 
 <a name="uo-findvertical-1-lettura-impostazione-e-limite-di-intervallo---script-diretto"></a>
 #### 1. Lettura, impostazione e limite di intervallo - Script diretto
@@ -4040,6 +4370,19 @@ Array<int> è un array separato serial/ID nell'ultimo ordine di ricerca. Un Arra
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-getfindedlist-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+UO.FindType(0x0EED, -1, "backpack");
+object? result = UO.GetFindedList(0);
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getfindedlist-1-ottieni-la-dimensione-dellelenco-script-diretto"></a>
 #### 1. Ottieni la dimensione dell'elenco: script diretto
 
@@ -4175,6 +4518,19 @@ Array<int> è un array separato serial/ID nell'ultimo ordine di ricerca. Un Arra
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-getfounditems-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+UO.FindType(0x0EED, -1, "backpack");
+object? result = UO.GetFoundItems();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getfounditems-1-ottieni-la-dimensione-dellelenco-script-diretto"></a>
 #### 1. Ottieni la dimensione dell'elenco: script diretto
 
@@ -4308,6 +4664,18 @@ Array<int> - serial dall'elenco Ignore in ordine crescente di ID numerico. Array
 ### Script C# autonomi
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-getignorelist-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.GetIgnoreList();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getignorelist-1-ottieni-la-dimensione-dellelenco-script-diretto"></a>
 #### 1. Ottieni la dimensione dell'elenco: script diretto
@@ -4452,6 +4820,18 @@ Array<int> - serial/ID elementi, non type, coordinate o importo. Un array vuoto 
 
 Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
 
+<a name="uo-getworlditems-esempio-semplice"></a>
+#### Esempio semplice
+
+Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+
+Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+
+```csharp
+object? result = UO.GetWorldItems();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getworlditems-1-conta-tutti-gli-oggetti-terrestri-caricati---script-diretto"></a>
 #### 1. Conta tutti gli oggetti terrestri caricati - script diretto
 
@@ -4531,238 +4911,5 @@ class ScriptScenario
     }
 
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-}
-```
-
----
-
-<a name="uo-ignore"></a>
-## UO.Ignore
-
-[Українська](UO-Topic-search#uo-ignore) · [Русский](RU-UO-Topic-search#uo-ignore) · [English](EN-UO-Topic-search#uo-ignore) · [Deutsch](DE-UO-Topic-search#uo-ignore) · [Français](FR-UO-Topic-search#uo-ignore) · [Italiano](IT-UO-Topic-search#uo-ignore) · [Español](ES-UO-Topic-search#uo-ignore) · [繁體中文](ZH-TW-UO-Topic-search#uo-ignore) · [日本語](JA-UO-Topic-search#uo-ignore) · [한국어](KO-UO-Topic-search#uo-ignore)
-
-<a name="uo-ignore-firme-c"></a>
-### Firme C#
-
-```csharp
-void UO.Ignore(object? arg0);
-void UO.Ignore(object? arg0, object? arg1);
-```
-
-Aggiunge o rimuove serial dalla normale lista di ricerca ignorata.
-
-<a name="uo-ignore-parametri"></a>
-### Parametri
-
-- `id` — Oggetto seriale/ID: int, stringa numerica/esadecimale o alias stabilito, ad esempio "lasttarget". Questo non è graphic/type. Controllare l'oggetto caricato prima di agire.
-- `ObjID` — Oggetto seriale/ID: int, stringa numerica/esadecimale o alias stabilito, ad esempio "lasttarget". Questo non è graphic/type. Controllare l'oggetto caricato prima di agire.
-- `stateValue` — Modalità opzionale. Il numero 0 si spegne, un numero diverso da zero si accende. Le righe "off", "false" (senza distinzione tra maiuscole e minuscole) ed esattamente "0" sono disattivate; qualsiasi altra riga include. Senza un argomento mode: aggiungi.
-
-<a name="uo-ignore-valore-restituito"></a>
-### Valore restituito
-
-void - nessun valore. Chiama su una linea separata; il completamento non conferma l'azione del server.
-
-<a name="uo-ignore-comportamento"></a>
-### Comportamento
-
-- Ignore(id) chiama bridge.Ignore(serial), che aggiunge serial a State.IgnoredSerials. Ignore(id,stateValue) seleziona Ignore o Unignore. Qualsiasi stringa non vuota non può essere considerata vera: le parole di escape elencate vengono elaborate separatamente.
-- Questo è un filtro di ricerca, non nasconde o elimina un oggetto. I filtri con nome di tipo AddIgnoreList sono memorizzati separatamente.
-- In un normale host client, questi dati di stato vengono presi dal gestore GetPersistentState e sono comuni a script/chat/macro dello stesso mondo/profilo e non appartengono a uno script. Un altro processo o un InjectionRuntimeState apparentemente separato ha uno stato diverso. Caricare/cancellare un profilo può sostituirlo; salvati serial vengono ancora confrontati con il mondo caricato.
-
-<a name="uo-ignore-script-c-autonomi"></a>
-### Script C# autonomi
-
-Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
-
-<a name="uo-ignore-1-chiamata-diretta---sceneggiatura-diretta"></a>
-#### 1. Chiamata diretta - sceneggiatura diretta
-
-**Parametri e flusso di esecuzione:**
-
-- Aggiunge o rimuove serial dalla normale lista di ricerca ignorata.
-
-```csharp
-UO.Ignore("lasttarget");
-```
-
-<a name="uo-ignore-2-opzione-esplicita-funzione-dello-script"></a>
-#### 2. Opzione esplicita: funzione dello script
-
-**Parametri e flusso di esecuzione:**
-
-- Ignore(id) chiama bridge.Ignore(serial), che aggiunge serial a State.IgnoredSerials. Ignore(id,stateValue) seleziona Ignore o Unignore. Qualsiasi stringa non vuota non può essere considerata vera: le parole di escape elencate vengono elaborate separatamente.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    UO.Ignore("lasttarget", "off");
-    return null;
-}
-```
-
-<a name="uo-ignore-3-funzione-di-supporto-completa-classe-di-script"></a>
-#### 3. Funzione di supporto completa: classe di script
-
-**Parametri e flusso di esecuzione:**
-
-- Questo è un filtro di ricerca, non nasconde o elimina un oggetto. I filtri con nome di tipo AddIgnoreList sono memorizzati separatamente.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var id = UO.GetSerial("lasttarget");
-        if (Truth(UO.Exists(id)))
-        {
-            UO.Ignore(id, 1);
-            UO.Print(UO.GetIgnoreList());
-            UO.Ignore(id, 0);
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-ignoreoff"></a>
-## UO.IgnoreOff
-
-[Українська](UO-Topic-search#uo-ignoreoff) · [Русский](RU-UO-Topic-search#uo-ignoreoff) · [English](EN-UO-Topic-search#uo-ignoreoff) · [Deutsch](DE-UO-Topic-search#uo-ignoreoff) · [Français](FR-UO-Topic-search#uo-ignoreoff) · [Italiano](IT-UO-Topic-search#uo-ignoreoff) · [Español](ES-UO-Topic-search#uo-ignoreoff) · [繁體中文](ZH-TW-UO-Topic-search#uo-ignoreoff) · [日本語](JA-UO-Topic-search#uo-ignoreoff) · [한국어](KO-UO-Topic-search#uo-ignoreoff)
-
-<a name="uo-ignoreoff-firme-c"></a>
-### Firme C#
-
-```csharp
-void UO.IgnoreOff(object? arg0);
-```
-
-Rimuove un serial dalla normale lista da ignorare.
-
-<a name="uo-ignoreoff-parametri"></a>
-### Parametri
-
-- `id` — Oggetto seriale/ID: int, stringa numerica/esadecimale o alias stabilito, ad esempio "lasttarget". Questo non è graphic/type. Controllare l'oggetto caricato prima di agire.
-- `ObjID` — Oggetto seriale/ID: int, stringa numerica/esadecimale o alias stabilito, ad esempio "lasttarget". Questo non è graphic/type. Controllare l'oggetto caricato prima di agire.
-- `serialOrName` — Oggetto seriale/ID: int, stringa numerica/esadecimale o alias stabilito, ad esempio "lasttarget". Questo non è graphic/type. Controllare l'oggetto caricato prima di agire.
-
-<a name="uo-ignoreoff-valore-restituito"></a>
-### Valore restituito
-
-void - nessun valore. Chiama su una linea separata; il completamento non conferma l'azione del server.
-
-<a name="uo-ignoreoff-comportamento"></a>
-### Comportamento
-
-- Bridge.Unignore rimuove ID da State.IgnoredSerials. Gli altri filtri serial e quelli denominati AddIgnoreList non vengono cancellati; gli oggetti non vengono rimossi dal mondo.
-- Modifica locale del filtro di ricerca; i pacchetti non vengono inviati.
-- In un normale host client, questi dati di stato vengono presi dal gestore GetPersistentState e sono comuni a script/chat/macro dello stesso mondo/profilo e non appartengono a uno script. Un altro processo o un InjectionRuntimeState apparentemente separato ha uno stato diverso. Caricare/cancellare un profilo può sostituirlo; salvati serial vengono ancora confrontati con il mondo caricato.
-
-<a name="uo-ignoreoff-script-c-autonomi"></a>
-### Script C# autonomi
-
-Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
-
-<a name="uo-ignoreoff-1-chiamata-diretta---sceneggiatura-diretta"></a>
-#### 1. Chiamata diretta - sceneggiatura diretta
-
-**Parametri e flusso di esecuzione:**
-
-- Rimuove un serial dalla normale lista da ignorare.
-
-```csharp
-var id = UO.GetSerial("lasttarget");
-if (Truth(UO.Exists(id)))
-{
-    UO.IgnoreOff(id);
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-ignoreoff-2-opzione-esplicita-funzione-dello-script"></a>
-#### 2. Opzione esplicita: funzione dello script
-
-**Parametri e flusso di esecuzione:**
-
-- Bridge.Unignore rimuove ID da State.IgnoredSerials. Gli altri filtri serial e quelli denominati AddIgnoreList non vengono cancellati; gli oggetti non vengono rimossi dal mondo.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var id = UO.GetSerial("self");
-    if (Truth(UO.Exists(id)))
-    {
-        UO.IgnoreOff(id);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-ignoreoff-3-funzione-di-supporto-completa-classe-di-script"></a>
-#### 3. Funzione di supporto completa: classe di script
-
-**Parametri e flusso di esecuzione:**
-
-- Modifica locale del filtro di ricerca; i pacchetti non vengono inviati.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        ApplyToLoaded(UO.GetSerial("lasttarget"));
-        return null;
-    }
-
-    void ApplyToLoaded(dynamic id)
-    {
-        if (Truth(UO.Exists(id)))
-        {
-            UO.IgnoreOff(id);
-        }
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```

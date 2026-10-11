@@ -6,6 +6,32 @@
 
 Una variabile deve essere dichiarata prima di essere utilizzata e assegnarle un valore prima di essere letta. Il nome locale è visibile all'interno del suo blocco; parametro - all'interno del metodo. `const` specifica un valore in fase di compilazione, `readonly` limita l'assegnazione del campo a un costruttore o una dichiarazione.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 2;
+count += 3;
+const int Limit = 10;
+System.Console.WriteLine($"{count}/{Limit}");
+```
+
+Risultato:
+
+```text
+5/10
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 const int MaximumAttempts = 3;
 int completed = 0;
@@ -16,7 +42,7 @@ for (int attempt = 0; attempt < MaximumAttempts; attempt++)
 UO.Print($"Completed: {completed}");
 ```
 
-In uno script si preferiscono variabili regolari e istanze di classi individuali. I campi statici sono di proprietà del tipo, quindi lo script compilato memorizzato nella cache può conservarli tra le esecuzioni. Non utilizzare `static` per dati di caratteri specifici.
+Un campo statico appartiene al tipo ed è condiviso dalle sue istanze durante una singola esecuzione. Ogni avvio di `.csx`, `.cs` o `.csproj` isola i tipi definiti dall’utente e i loro campi statici; la cache del codice compilato non conserva questi campi tra gli avvii. I dati statici delle librerie .NET e dell’host condivise rimangono comuni: non usarli per dati di un singolo personaggio.
 
 ```csharp
 sealed class Options
@@ -30,3 +56,4 @@ await WaitAsync(options.Delay);
 ```
 
 Documentazione ufficiale: [Variabili, costanti e ambito - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/declarations).
+

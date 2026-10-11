@@ -4,7 +4,34 @@
 
 [Manual C#](ES-CSharp-Complete-Reference) · [Guía Práctica](ES-CSharp-Language-Manual)
 
-Especifica el valor inicial del tipo, la rama del conmutador alternativo o la implementación del método de interfaz.
+`default` produce el valor predeterminado de un tipo o define la rama alternativa de `switch`. La restricción `where T : default` se aplica a la sobrescritura de un método genérico o a una implementación explícita de interfaz; no declara el cuerpo de un método de interfaz.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = default;
+string? name = default;
+System.Console.WriteLine($"{count}:{name is null}");
+```
+
+Resultado:
+
+```text
+0:True
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Sintaxis
 

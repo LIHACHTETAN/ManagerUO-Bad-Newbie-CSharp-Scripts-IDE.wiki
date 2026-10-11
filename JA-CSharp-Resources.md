@@ -6,6 +6,34 @@
 
 `IDisposable.Dispose` は、リソースが不要になったときにリソースを解放します。 `using` はリリースをコード領域に関連付けます。 `await using` は `IAsyncDisposable.DisposeAsync` を待っています。ガベージ コレクターは管理メモリを解放しますが、ファイルやその他の外部リソースを適切なタイミングで閉じることに代わるものではありません。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System;
+using (var stream = new System.IO.MemoryStream())
+{
+    stream.WriteByte(65);
+    Console.WriteLine(stream.Length);
+}
+```
+
+結果:
+
+```text
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 {
     using var stream = new System.IO.MemoryStream();
@@ -35,3 +63,4 @@ UO.Print(lease.Released.ToString());
 ```
 
 公式ドキュメント: [リリースリソース: `IDisposable`、`using`、`await using` - Microsoft 学習](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/using)。
+

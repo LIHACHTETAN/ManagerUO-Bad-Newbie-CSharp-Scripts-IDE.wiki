@@ -33,3 +33,7 @@ Pause und Stopp interagieren mit kontrollierten Ausführungspunkten. Ein willkü
 Die Editordatei und das Autorun-Set werden separat verwaltet. Um das nächste Mal auszuführen, wenn Sie das Managerprofil starten, speichern Sie das unterstützte Skript im Skriptsatz dieses Profils.
 
 [Programmstruktur](DE-CSharp-Structure) · [Handbuch C#](DE-CSharp-Language-Manual) · [Vollständige Referenz C#](DE-CSharp-Complete-Reference) · [Spielbefehle](DE-UO-API-by-Topic)
+
+<!-- CSharp-ENTRY-START -->
+In gewöhnlichem `.cs`- oder `.csproj`-Code hat `Main` beziehungsweise der Code auf oberster Ebene Vorrang, auch wenn die Assembly `ICSharpScript` enthält. Ohne ausführbaren Einstiegspunkt ist genau eine öffentliche, nicht abstrakte `ICSharpScript`-Klasse mit öffentlichem parameterlosem Konstruktor erforderlich. Auf die Spiel-API greifen Sie über einen übergebenen Kontext oder `CSharpScriptContext.Current` zu; eine nicht deklarierte globale Variable `UO` ist nicht verfügbar.
+<!-- CSharp-ENTRY-END -->

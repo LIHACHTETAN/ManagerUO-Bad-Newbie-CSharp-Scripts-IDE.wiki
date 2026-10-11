@@ -35,7 +35,7 @@
 Читає зареєстроване значення поточного стану персонажа/клієнта чи runtime. Тип вказаний у сигнатурі; для запису використовуйте відповідний Set-метод, якщо він зареєстрований.
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](UO-Topic-character#uo-gethidden)
+### [UO.GetHidden](UO-Topic-character-Part-2#uo-gethidden)
 
 [Персонаж](UO-Topic-character)
 
@@ -56,14 +56,14 @@
 мобільний прихований, використовуйте IsHidden.
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](UO-Topic-character-Part-2#uo-isalive)
+### [UO.IsAlive](UO-Topic-character-Part-3#uo-isalive)
 
 [Персонаж](UO-Topic-character)
 
 Читає зареєстроване значення поточного стану персонажа/клієнта чи runtime. Тип вказаний у сигнатурі; для запису використовуйте відповідний Set-метод, якщо він зареєстрований.
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](UO-Topic-character-Part-2#uo-isdead)
+### [UO.IsDead](UO-Topic-character-Part-3#uo-isdead)
 
 [Персонаж](UO-Topic-character)
 

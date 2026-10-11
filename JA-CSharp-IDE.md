@@ -33,3 +33,7 @@ Monaco エディタは Eclipse Theia シェルで実行されます。 Roslyn �
 エディタファイルと自動実行セットは別々に管理されます。次回マネージャー プロファイルを開始するときに実行するには、サポートされているスクリプトをこのプロファイルのスクリプト セットに保存します。
 
 [プログラム構造](JA-CSharp-Structure) · [マニュアル C#](JA-CSharp-Language-Manual) ​​· [完全なリファレンス C#](JA-CSharp-Complete-Reference) · [ゲームコマンド](JA-UO-API-by-Topic)
+
+<!-- CSharp-ENTRY-START -->
+通常の `.cs` または `.csproj` では、アセンブリに `ICSharpScript` が含まれていても `Main` またはトップレベルステートメントが優先されます。実行可能なエントリポイントがない場合は、パブリックで非抽象、パブリックな引数なしコンストラクターを持つ `ICSharpScript` クラスを 1 つ提供してください。通常のコードでは渡されたコンテキストまたは `CSharpScriptContext.Current` 経由でゲーム API を使用し、未宣言のグローバル変数 `UO` は提供されません。
+<!-- CSharp-ENTRY-END -->

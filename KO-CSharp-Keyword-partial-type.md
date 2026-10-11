@@ -6,6 +6,33 @@
 
 부분은 컴파일 타임에 동일한 유형의 여러 선언을 결합합니다. 부품은 동일한 어셈블리 및 네임스페이스에 속해야 하며 일관된 유형 이름을 가져야 합니다. 이렇게 하면 소스 파일 간의 데이터와 동작을 분리할 수 있습니다. 그것은 몇 가지 별개의 유형이 아닙니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item().Name);
+partial class Item { public string Name => GetName(); }
+partial class Item { private string GetName() => "Ore"; }
+```
+
+결과:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

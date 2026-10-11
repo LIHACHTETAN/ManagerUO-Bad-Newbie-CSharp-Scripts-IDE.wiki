@@ -6,6 +6,67 @@
 
 C#-программа состоит из объявлений типов, методов, выражений и операторов. `using` подключает пространство имён; `namespace` организует типы; класс хранит данные и поведение. Код метода располагается внутри `{ }`, обычные операторы заканчиваются `;`.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.csx)
+
+Сохраните этот пример отдельно как `Example.csx`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.csx`:
+
+```csharp
+UO.Print("Ready");
+await WaitAsync(10);
+UO.Print("Done");
+```
+
+Результат:
+
+```text
+Ready
+Done
+```
+
+### Простой пример (Program.cs + Minimal.csproj)
+
+Сохраните этот пример отдельно как `Program.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Program.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine("Ready");
+```
+
+`Minimal.csproj`:
+
+```xml
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup><Compile Include="Program.cs" /></ItemGroup>
+</Project>
+```
+
+```powershell
+dotnet run --project Minimal.csproj
+```
+
+Результат (Minimal.csproj):
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Простой сценарий .csx
 
 Встроенный сценарий получает `UO`, `Args`, `Cancellation` и `WaitAsync`. Операторы выполняются сверху вниз. Класс `Program` не нужен.
@@ -72,3 +133,7 @@ internal static class Program
 Типичная структура: `MyScript.csproj`, `Program.cs`, `Models/`, `Services/`. В небольшом сценарии достаточно одного `.csx`. В классе игровой API передаётся явно через параметр или поле; произвольный обычный проект не получает глобальный `UO` сам по себе.
 
 Официальная документация: [Структура программы и скрипта — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/).
+
+<!-- CSharp-ENTRY-START -->
+В обычном `.cs` или `.csproj` точка входа `Main` или код верхнего уровня имеет приоритет, даже если сборка также содержит `ICSharpScript`. Если исполняемой точки входа нет, нужен один открытый, не абстрактный класс `ICSharpScript` с открытым конструктором без параметров. Игровой API в обычном коде доступен через переданный контекст или `CSharpScriptContext.Current`, а не через необъявленную глобальную переменную `UO`.
+<!-- CSharp-ENTRY-END -->

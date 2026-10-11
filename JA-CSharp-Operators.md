@@ -17,6 +17,31 @@
 
 整数の除算では小数部分が切り捨てられます。 `&&` および `||` は、必要な場合にのみ 2 番目のオペランドを評価します。括弧は表現の順序を明示します。 `&` と `|` は、両方のオペランドを評価して `bool` に適用することもできます。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(2 + 3 * 4);
+System.Console.WriteLine((2 + 3) * 4);
+```
+
+結果:
+
+```text
+14
+20
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int hp = 50;
 int maximum = 100;
@@ -33,3 +58,4 @@ UO.Print($"Mask={flags}, enabled={hasFlag}");
 ```
 
 公式ドキュメント: [オペレーターと評価 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)。
+

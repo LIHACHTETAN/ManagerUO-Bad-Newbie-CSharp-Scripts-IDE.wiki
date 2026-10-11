@@ -6,6 +6,37 @@
 
 Скриптова директива завантажує інший .csx файл. Для звичайного проєкту використовуйте Compile або ProjectReference.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.csx)
+
+Збережіть цей приклад окремо як `Example.csx`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.csx`:
+
+```csharp
+#load "helper.csx"
+UO.Print(Double(4).ToString());
+```
+
+`helper.csx`:
+
+```csharp
+int Double(int value) => value * 2;
+```
+
+Результат:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

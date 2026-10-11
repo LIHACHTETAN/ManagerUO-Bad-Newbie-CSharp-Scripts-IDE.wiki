@@ -6,6 +6,38 @@
 
 „unmanaged“ für den Typ „delegate*“ gibt eine nicht verwaltete Aufrufkonvention an. Ohne Auflistung kommt die Plattformvereinbarung zur Anwendung; Cdecl kann explizit in eckigen Klammern angegeben werden. Eine statische C#-Methode mit UnmanagedCallersOnly wird über einen kompatiblen nicht verwalteten Zeiger anstelle eines normalen verwalteten Aufrufs aufgerufen. Das Projekt erlaubt unsichere Blöcke.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    delegate* unmanaged[Cdecl]<int, int> twice = &Tools.Twice;
+    System.Console.WriteLine(twice(4));
+}
+static class Tools { [System.Runtime.InteropServices.UnmanagedCallersOnly(CallConvs = new[] { typeof(System.Runtime.CompilerServices.CallConvCdecl) })] public static int Twice(int value) => value * 2; }
+```
+
+Aktivieren Sie `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` im Projekt. Der Zeiger ist nur im gezeigten Bereich gültig.
+
+Ergebnis:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

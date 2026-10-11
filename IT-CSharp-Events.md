@@ -6,6 +6,32 @@
 
 `event` consente ai gestori di essere firmati tramite `+=` e rimossi tramite `-=`. L'evento viene generato dal tipo che lo ha dichiarato. Un gestore esterno detiene l'abbonato, quindi l'abbonamento deve essere terminato quando non è più necessario.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var source = new Source();
+source.Changed += () => System.Console.WriteLine("Changed");
+source.Raise();
+class Source { public event System.Action? Changed; public void Raise() => Changed?.Invoke(); }
+```
+
+Risultato:
+
+```text
+Changed
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 sealed class Progress
 {
@@ -35,3 +61,4 @@ signal.Raise();
 Questi esempi descrivono eventi delle rispettive classi C#. Gli eventi di gioco sono forniti separatamente dall'host API; i loro nomi, argomenti e cicli di vita devono corrispondere alla documentazione dell'evento specifico.
 
 Documentazione ufficiale: [Eventi e gestori - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/).
+

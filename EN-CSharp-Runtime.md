@@ -4,10 +4,11 @@
 
 The source code compiles Roslyn. The compiled script executes the usual .NET 10/CoreCLR.
 
+<!-- CSharp-CACHE-START -->
+A static field belongs to its type and is shared by its instances within one execution. Each run of `.csx`, `.cs` or `.csproj` isolates user-defined types and their static fields; caching compiled code does not preserve those fields across runs. Static data in shared .NET and host libraries remains shared: keep character-specific data out of it.
+<!-- CSharp-CACHE-END -->
 
-The prepared code can be used across multiple sessions, but game objects and arguments are passed separately for each run. The compilation cache does not merge characters.
-
-Undo points are added to controlled statements and loops. `finally` saves resource release. A blocking third-party call that does not support cancellation does not automatically become cancelable. For long waits, use `WaitAsync`, and for native asynchronous operations, pass `Cancellation`.
+Cancellation checkpoints are added to controlled statements and loops. They do not roll back actions that already occurred. `finally` blocks retain resource cleanup. Third-party blocking calls need their own cancellation support. Use `WaitAsync` for script waits and pass `Cancellation` to asynchronous operations that accept a token.
 
 Dynamically compiled scripts have the capabilities of regular .NET code. File and game API permissions are determined by the local process and the selected session.
 

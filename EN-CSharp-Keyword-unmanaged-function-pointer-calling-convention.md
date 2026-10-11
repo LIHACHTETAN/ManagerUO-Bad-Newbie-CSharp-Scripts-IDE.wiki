@@ -6,6 +6,38 @@
 
 unmanaged on the delegate* type specifies an unmanaged call convention. Without a list, the platform agreement is used; Cdecl can be explicitly specified in square brackets. A static C# method with UnmanagedCallersOnly is called via a compatible unmanaged pointer instead of a normal managed call. The project allows unsafe blocks.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    delegate* unmanaged[Cdecl]<int, int> twice = &Tools.Twice;
+    System.Console.WriteLine(twice(4));
+}
+static class Tools { [System.Runtime.InteropServices.UnmanagedCallersOnly(CallConvs = new[] { typeof(System.Runtime.CompilerServices.CallConvCdecl) })] public static int Twice(int value) => value * 2; }
+```
+
+Enable `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` in the project. The pointer is valid only within the shown scope.
+
+Result:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

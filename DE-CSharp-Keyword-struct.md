@@ -6,6 +6,35 @@
 
 Deklariert Wert type: Die Zuweisung kopiert den Wert. Kleine unveränderliche Strukturen eignen sich für Koordinaten und Ergebnisse.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+Point original = new() { X = 2 };
+Point copy = original;
+copy.X = 9;
+System.Console.WriteLine($"{original.X}:{copy.X}");
+struct Point { public int X; }
+```
+
+Ergebnis:
+
+```text
+2:9
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

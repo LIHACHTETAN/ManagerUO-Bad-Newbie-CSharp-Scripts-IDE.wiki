@@ -6,6 +6,32 @@
 
 Una classe ha una classe base e può implementare più interfacce. `virtual` consente l'override, `override` lo implementa, `abstract` richiede l'implementazione da parte dell'erede, `sealed` limita l'ereditarietà. `base` si riferisce all'implementazione sottostante; `new` nasconde il membro e non sostituisce `override`.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+ILabel item = new Item();
+System.Console.WriteLine(item.Label);
+interface ILabel { string Label { get; } }
+class Item : ILabel { public string Label => "Ore"; }
+```
+
+Risultato:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 interface IDescription
 {
@@ -46,3 +72,4 @@ UO.Print(new TimedJob("Search").Report());
 Le interfacce descrivono un contratto, non un'operazione di gioco finita. L'implementazione esplicita dell'interfaccia consente di separare i membri con lo stesso nome. Il moderno C# supporta implementazioni predefinite e membri astratti statici delle interfacce in contratti generici adeguati.
 
 Documentazione ufficiale: [Ereditarietà, interfacce e polimorfismo - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/inheritance).
+

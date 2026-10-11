@@ -6,6 +6,38 @@
 
 На час блоку утримує managed-дані нерухомими для роботи через покажчик; fixed buffer — окреме оголошення поля структури.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] values = [3];
+unsafe
+{
+    fixed (int* pointer = values) *pointer = 7;
+}
+System.Console.WriteLine(values[0]);
+```
+
+У проєкті ввімкніть `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>`. Покажчик чинний лише в показаній області.
+
+Результат:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

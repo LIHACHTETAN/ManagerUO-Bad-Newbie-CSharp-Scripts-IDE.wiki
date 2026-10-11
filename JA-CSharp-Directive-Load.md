@@ -6,6 +6,37 @@
 
 スクリプト ディレクティブは別の .csx ファイルをロードします。通常のプロジェクトの場合は、コンパイルまたは ProjectReference を使用します。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.csx)
+
+この例を `Example.csx` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.csx`:
+
+```csharp
+#load "helper.csx"
+UO.Print(Double(4).ToString());
+```
+
+`helper.csx`:
+
+```csharp
+int Double(int value) => value * 2;
+```
+
+結果:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

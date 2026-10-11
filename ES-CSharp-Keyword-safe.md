@@ -6,6 +6,27 @@
 
 Modificador de vista previa del modelo de seguridad de memoria actualizado: el autor marca explícitamente que la declaración no requiere un contexto inseguro de la persona que llama.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+class ManagedValue { public int Count { get; set; } }
+```
+
+Este ejemplo breve usa C# 14. No implementa la construcción en versión preliminar `safe`, que no está disponible aquí.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

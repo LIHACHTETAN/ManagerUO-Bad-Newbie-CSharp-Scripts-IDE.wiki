@@ -35,7 +35,7 @@ Reads the registered value of the current character/client state or runtime. The
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](EN-UO-Topic-character#uo-gethidden)
+### [UO.GetHidden](EN-UO-Topic-character-Part-2#uo-gethidden)
 
 [Character](EN-UO-Topic-character)
 
@@ -56,14 +56,14 @@ Reads the registered value of the current character/client state or runtime. The
 mobile is hidden, use IsHidden .
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](EN-UO-Topic-character-Part-2#uo-isalive)
+### [UO.IsAlive](EN-UO-Topic-character-Part-3#uo-isalive)
 
 [Character](EN-UO-Topic-character)
 
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](EN-UO-Topic-character-Part-2#uo-isdead)
+### [UO.IsDead](EN-UO-Topic-character-Part-3#uo-isdead)
 
 [Character](EN-UO-Topic-character)
 

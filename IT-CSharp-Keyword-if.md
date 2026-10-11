@@ -6,6 +6,32 @@
 
 Esegue il blocco quando l'espressione logica è uguale a true.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int health = 30;
+if (health < 50) System.Console.WriteLine("Low");
+```
+
+Risultato:
+
+```text
+Low
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

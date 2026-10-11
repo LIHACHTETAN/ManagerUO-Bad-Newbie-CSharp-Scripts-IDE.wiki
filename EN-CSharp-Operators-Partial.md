@@ -4,7 +4,35 @@
 
 [Manual C#](EN-CSharp-Language-Manual) · [Examples UO](EN-Runtime-API-Alphabetical-Index)
 
-A native type can overload permitted operators, declare conversions, and specify comparisons. Such an operation must have a clear meaning. `partial` combines type declarations in one compilation; one part is not automatically executed as a stand-alone project.
+A user-defined type can overload permitted operators, declare conversions and define comparisons. Give each operation a clear meaning. `partial` combines type declarations in one compilation; each part is not a separate runnable project.
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var sum = new Count(2) + new Count(3);
+System.Console.WriteLine(sum.Value);
+readonly record struct Count(int Value)
+{
+    public static Count operator +(Count a, Count b) => new(a.Value + b.Value);
+}
+```
+
+Result:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ```csharp
 readonly record struct Amount(int Value)
@@ -30,3 +58,4 @@ UO.Print(counter.Value.ToString());
 ```
 
 Official documentation: [Operator Overloading and Partial Types - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/operator-overloading).
+

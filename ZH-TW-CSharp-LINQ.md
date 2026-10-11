@@ -6,6 +6,32 @@
 
 LINQ 處理序列： `Where` 過濾器， `Select` 轉變， `OrderBy` 排序， `GroupBy` 團體， `Any`/`All` 檢查狀況 `Count`/`Sum` 總計的。許多操作在枚舉結果時延遲執行； `ToArray` 和 `ToList` 捕捉照片。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var selected = values.Where(value => value > 1);
+System.Console.WriteLine(string.Join(",", selected));
+```
+
+結果:
+
+```text
+2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int[] amounts = [1, 5, 2, 10];
 var selected = amounts.Where(value => value >= 5).OrderBy(value => value).ToArray();
@@ -31,3 +57,4 @@ foreach (var total in totals)
 `First` 若沒有元素則拋出異常； `FirstOrDefault` 傳回預設值。重新枚舉延遲的請求可能會再次讀取更改的數據，因此請仔細拍攝遊戲清單的快照。
 
 官方文件：[LINQ，資料檢索與轉換 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/linq/)。
+

@@ -6,6 +6,32 @@
 
 Mit `event` können Handler über `+=` signiert und über `-=` entfernt werden. Das Ereignis wird von dem Typ ausgelöst, der es deklariert hat. Ein externer Handler hält den Abonnenten, sodass das Abonnement beendet werden muss, wenn es nicht mehr benötigt wird.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var source = new Source();
+source.Changed += () => System.Console.WriteLine("Changed");
+source.Raise();
+class Source { public event System.Action? Changed; public void Raise() => Changed?.Invoke(); }
+```
+
+Ergebnis:
+
+```text
+Changed
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 sealed class Progress
 {
@@ -35,3 +61,4 @@ signal.Raise();
 Diese Beispiele beschreiben Ereignisse ihrer eigenen C#-Klassen. Spielereignisse werden separat vom API-Host bereitgestellt; Ihre Namen, Argumente und Lebenszyklen müssen mit der spezifischen Ereignisdokumentation übereinstimmen.
 
 Offizielle Dokumentation: [Ereignisse und Handler – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/).
+

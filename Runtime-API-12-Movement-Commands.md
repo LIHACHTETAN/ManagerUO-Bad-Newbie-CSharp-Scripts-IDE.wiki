@@ -224,7 +224,7 @@ Removes the corresponding client-side overlay from `WorldMapGump` and from C# ru
 Знімає річ з шару Ring через Unequip.
 
 <a id="api-uo-removeuserstatic"></a>
-### [UO.RemoveUserStatic](UO-Topic-world-geometry#uo-removeuserstatic)
+### [UO.RemoveUserStatic](UO-Topic-world-geometry-Part-2#uo-removeuserstatic)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 

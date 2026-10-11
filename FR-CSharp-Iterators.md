@@ -6,6 +6,35 @@
 
 La méthode avec `yield return` donne les éléments tels qu'ils sont énumérés, `yield break` complète la séquence. Son corps commence généralement à fonctionner non pas lors de la création d'une séquence, mais lors de l'énumération. `IAsyncEnumerable<T>` prend en charge la réception asynchrone d'éléments via `await foreach`.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Collections.Generic.IEnumerable<int> Numbers()
+{
+    yield return 1;
+    yield return 2;
+}
+foreach (int value in Numbers()) System.Console.WriteLine(value);
+```
+
+Résultat:
+
+```text
+1
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 IEnumerable<int> Range(int count)
 {
@@ -35,3 +64,4 @@ await foreach (int tick in Ticks())
 Ne renvoyez pas une séquence en dehors du script actif qui accédera ultérieurement à son API jouable. Lors de l'énumération, les données sources peuvent avoir déjà changé ; `ToArray` capture la photo.
 
 Documentation officielle : [Itérateurs, rendement et séquences asynchrones - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/iterators).
+

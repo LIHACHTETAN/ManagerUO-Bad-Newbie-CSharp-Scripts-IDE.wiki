@@ -224,7 +224,7 @@ Unequip를 통해 모자 레이어에서 항목을 제거합니다. 결과는 �
 Unequip를 통해 링 레이어에서 항목을 제거합니다.
 
 <a id="api-uo-removeuserstatic"></a>
-### [UO.RemoveUserStatic](KO-UO-Topic-world-geometry#uo-removeuserstatic)
+### [UO.RemoveUserStatic](KO-UO-Topic-world-geometry-Part-2#uo-removeuserstatic)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 

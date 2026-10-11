@@ -224,7 +224,7 @@ Quitar el collar
 Elimina un elemento de la capa Anillo mediante Unequip.
 
 <a id="api-uo-removeuserstatic"></a>
-### [UO.RemoveUserStatic](ES-UO-Topic-world-geometry#uo-removeuserstatic)
+### [UO.RemoveUserStatic](ES-UO-Topic-world-geometry-Part-2#uo-removeuserstatic)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 

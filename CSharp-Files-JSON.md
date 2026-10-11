@@ -6,6 +6,31 @@
 
 `System.IO` надає файли, каталоги та потоки. "`Path.Combine`" з'єднує шляхи, "`File`" працює з цілим вмістом, "`Stream`" - з послідовністю байтів. Кодування визначає перетворення тексту. Асинхронним операціям передавайте токен скасування.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var counts = new int[] { 2, 3 };
+string json = System.Text.Json.JsonSerializer.Serialize(counts);
+System.Console.WriteLine(json);
+```
+
+Результат:
+
+```text
+[2,3]
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 using System.IO;
 using System.Text;
@@ -33,3 +58,4 @@ UO.Print(restored?.Mode ?? "missing");
 Відносний шлях залежить від робочого каталогу процесу. JSON зберігає дані та не виконує C#-код. Вибирайте серіалізацію, що відповідає вашим властивостям, конструкторам та налаштуванням імен.
 
 Офіційна документація: [Файли, потоки та JSON — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/file-system/).
+

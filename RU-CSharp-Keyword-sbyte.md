@@ -6,6 +6,32 @@
 
 Знаковое 8-битовое целое число, от −128 до 127.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+sbyte amount = 12;
+System.Console.WriteLine(amount + 2);
+```
+
+Результат:
+
+```text
+14
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

@@ -6,6 +6,32 @@
 
 ジェネリック型またはメソッドは、`T` などの型パラメーターを受け取ります。コンパイラは、これらの型への呼び出しをチェックします。制約 `where` は、基本タイプ、インターフェース、`class`、`struct`、`notnull`、`unmanaged`、またはアクセス可能なコンストラクター `new()` など、必要なプロパティを記述します。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Echo<T>(T value) => value;
+System.Console.WriteLine(Echo(7));
+System.Console.WriteLine(Echo("ore"));
+```
+
+結果:
+
+```text
+7
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 T FirstOrFallback<T>(IReadOnlyList<T> values, T fallback)
 {
@@ -32,3 +58,4 @@ UO.Print(store.Count.ToString());
 汎用インターフェイスとデリゲートの `in` と `out` は、反分散と共分散を表現します。これは、`in`/`out` メソッドのパラメーターとは異なる単語の使用法です。これらは、互換性のある参照型の有効な変換を指定します。
 
 公式ドキュメント: [型のジェネリックスと制約 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generics)。
+

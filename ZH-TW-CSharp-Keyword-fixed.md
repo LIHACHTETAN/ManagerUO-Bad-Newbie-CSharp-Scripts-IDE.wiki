@@ -6,6 +6,38 @@
 
 在區塊的持續時間內，它使託管資料保持不動，以便透過指標進行工作；固定緩衝區——結構體欄位的單獨聲明。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] values = [3];
+unsafe
+{
+    fixed (int* pointer = values) *pointer = 7;
+}
+System.Console.WriteLine(values[0]);
+```
+
+請在專案中啟用 `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>`。指標僅在所示範圍內有效。
+
+結果:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

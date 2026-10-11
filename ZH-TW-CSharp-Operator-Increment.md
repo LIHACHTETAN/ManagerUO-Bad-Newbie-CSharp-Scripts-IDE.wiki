@@ -6,6 +6,34 @@
 
 前缀返回一个新值；后缀返回前一个。兩種形式都會修改變數。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 2;
+System.Console.WriteLine(count++);
+System.Console.WriteLine(++count);
+```
+
+結果:
+
+```text
+2
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

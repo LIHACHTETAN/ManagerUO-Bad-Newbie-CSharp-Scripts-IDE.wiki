@@ -6,6 +6,38 @@
 
 Für die Dauer des Blocks bleiben die verwalteten Daten für die Bearbeitung durch den Zeiger unbeweglich; fester Puffer – eine separate Deklaration eines Strukturfelds.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int[] values = [3];
+unsafe
+{
+    fixed (int* pointer = values) *pointer = 7;
+}
+System.Console.WriteLine(values[0]);
+```
+
+Aktivieren Sie `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` im Projekt. Der Zeiger ist nur im gezeigten Bereich gültig.
+
+Ergebnis:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

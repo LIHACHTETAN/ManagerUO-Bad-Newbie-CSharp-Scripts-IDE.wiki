@@ -6,6 +6,34 @@
 
 以一個或多個鍵對 LINQ 序列進行排序。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values orderby n descending select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+結果:
+
+```text
+3,2,1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

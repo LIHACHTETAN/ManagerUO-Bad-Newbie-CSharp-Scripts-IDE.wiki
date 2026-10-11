@@ -6,6 +6,32 @@
 
 Richiede una conversione esplicita, in particolare un operatore numerico, cast di riferimento o esplicito personalizzato. Un cast di riferimento impossibile genera un'eccezione.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+double value = 3.9;
+System.Console.WriteLine((int)value);
+```
+
+Risultato:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

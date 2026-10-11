@@ -168,14 +168,14 @@ Devuelve el número actual de mascotas/seguidores del personaje.
 Devuelve el número máximo de mascotas/seguidores que puede tener un personaje.
 
 <a id="api-uo-self"></a>
-### [UO.Self](ES-UO-Topic-character-Part-3#uo-self)
+### [UO.Self](ES-UO-Topic-character-Part-4#uo-self)
 
 [Personaje](ES-UO-Topic-character)
 
 Devuelve el serial (ID) del personaje actual (jugador).
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](ES-UO-Topic-world-geometry#uo-worldnum)
+### [UO.WorldNum](ES-UO-Topic-world-geometry-Part-2#uo-worldnum)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 

@@ -6,6 +6,33 @@
 
 partial 在編譯時組合多個相同類型的聲明。這些部分必須屬於相同的程序集和命名空間，並且具有一致的類型名稱。透過這種方式，您可以分離來源檔案之間的資料和行為；它不是幾種單獨的類型。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item().Name);
+partial class Item { public string Name => GetName(); }
+partial class Item { private string GetName() => "Ore"; }
+```
+
+結果:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

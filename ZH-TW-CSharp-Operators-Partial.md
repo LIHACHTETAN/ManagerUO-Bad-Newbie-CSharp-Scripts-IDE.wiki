@@ -6,6 +6,34 @@
 
 本機類型可以重載允許的運算子、聲明轉換並指定比較。這樣的操作必須有明確的涵義。 `partial` 將類型宣告合併到一次編譯中；其中一部分不會作為獨立專案自動執行。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var sum = new Count(2) + new Count(3);
+System.Console.WriteLine(sum.Value);
+readonly record struct Count(int Value)
+{
+    public static Count operator +(Count a, Count b) => new(a.Value + b.Value);
+}
+```
+
+結果:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 readonly record struct Amount(int Value)
 {
@@ -30,3 +58,4 @@ UO.Print(counter.Value.ToString());
 ```
 
 官方文件：[運算子重載和部分類型 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/operator-overloading)。
+

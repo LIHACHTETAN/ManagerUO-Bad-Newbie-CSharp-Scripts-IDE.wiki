@@ -6,6 +6,33 @@
 
 部分的は、コンパイル時に同じ型の複数の宣言を結合します。パーツは同じアセンブリと名前空間に属し、一貫した型名を持つ必要があります。このようにして、ソース ファイル間でデータと動作を分離できます。それはいくつかの異なるタイプではありません。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(new Item().Name);
+partial class Item { public string Name => GetName(); }
+partial class Item { private string GetName() => "Ore"; }
+```
+
+結果:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

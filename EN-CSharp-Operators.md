@@ -17,6 +17,31 @@
 
 Integer division discards the fractional part. `&&` and `||` evaluate the second operand only when necessary. Parentheses make the order of expression explicit. `&` and `|` can also be applied to `bool`, evaluating both operands.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Console.WriteLine(2 + 3 * 4);
+System.Console.WriteLine((2 + 3) * 4);
+```
+
+Result:
+
+```text
+14
+20
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int hp = 50;
 int maximum = 100;
@@ -33,3 +58,4 @@ UO.Print($"Mask={flags}, enabled={hasFlag}");
 ```
 
 Official documentation: [Operators and Evaluation - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/).
+

@@ -224,7 +224,7 @@ Entfernen Sie die Halskette
 Entfernt einen Gegenstand über Unequip aus der Ringebene.
 
 <a id="api-uo-removeuserstatic"></a>
-### [UO.RemoveUserStatic](DE-UO-Topic-world-geometry#uo-removeuserstatic)
+### [UO.RemoveUserStatic](DE-UO-Topic-world-geometry-Part-2#uo-removeuserstatic)
 
 [Welt & Geometrie](DE-UO-Topic-world-geometry)
 

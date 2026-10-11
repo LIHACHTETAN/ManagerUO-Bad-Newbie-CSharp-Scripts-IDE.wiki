@@ -6,6 +6,31 @@
 
 聲明在C#程式碼之外實現的成員；典型的透過DllImport進行本機互通。 extern alias 指定外部組件別名。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+class NativeMethods
+{
+    [System.Runtime.InteropServices.DllImport("kernel32.dll")]
+    public static extern uint GetCurrentProcessId();
+}
+```
+
+僅宣告：此程式碼編譯為程式庫；要執行，請從 Main 呼叫。
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

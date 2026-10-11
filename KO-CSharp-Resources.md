@@ -6,6 +6,34 @@
 
 `IDisposable.Dispose`는 더 이상 필요하지 않은 리소스를 해제합니다. `using`는 릴리스를 코드 영역과 연결합니다. `await using`가 `IAsyncDisposable.DisposeAsync`를 기다리고 있습니다. 가비지 수집기는 관리되는 메모리를 해제하며 적시에 파일 및 기타 외부 리소스를 닫는 대신 사용할 수 없습니다.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System;
+using (var stream = new System.IO.MemoryStream())
+{
+    stream.WriteByte(65);
+    Console.WriteLine(stream.Length);
+}
+```
+
+결과:
+
+```text
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 {
     using var stream = new System.IO.MemoryStream();
@@ -35,3 +63,4 @@ UO.Print(lease.Released.ToString());
 ```
 
 공식 문서: [릴리스 리소스: `IDisposable`, `using` 및 `await using` - Microsoft 학습](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/using).
+

@@ -6,6 +6,31 @@
 
 클래스는 객체의 상태와 동작을 설명합니다. `new`는 인스턴스를 생성하고, 생성자는 초기 상태를 설정하고, 필드는 데이터를 저장하고, 속성은 액세스를 제어하고, 메서드는 작업을 수행합니다. `this`은 현재 인스턴스를 나타냅니다.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var player = new Player();
+System.Console.WriteLine(player.Name);
+class Player { public string Name = "Archer"; }
+```
+
+결과:
+
+```text
+Archer
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 sealed class Report
 {
@@ -37,3 +62,4 @@ writer.Send("A class uses the current session API");
 ```
 
 공식 문서: [클래스, 개체 및 생성자 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/classes).
+

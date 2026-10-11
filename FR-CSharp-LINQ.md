@@ -6,6 +6,32 @@
 
 LINQ traite les séquences : `Where` filtre, `Select` transforme, `OrderBy` trie, `GroupBy` groupe, `Any`/`All` vérifie la condition, `Count`/`Sum` agrège. De nombreuses opérations sont exécutées en différé pendant que le résultat est énuméré ; `ToArray` et `ToList` capturent l'image.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Exemple simple (Example.cs)
+
+Enregistrez cet exemple séparément dans `Example.cs`. Exécutez-le indépendamment des autres exemples de cette page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var selected = values.Where(value => value > 1);
+System.Console.WriteLine(string.Join(",", selected));
+```
+
+Résultat:
+
+```text
+2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int[] amounts = [1, 5, 2, 10];
 var selected = amounts.Where(value => value >= 5).OrderBy(value => value).ToArray();
@@ -31,3 +57,4 @@ foreach (var total in totals)
 `First` lève une exception s'il n'y a aucun élément ; `FirstOrDefault` renvoie la valeur par défaut. La réénumération d'une requête différée peut à nouveau lire les données modifiées, alors prenez soigneusement un instantané de la liste des jeux.
 
 Documentation officielle : [LINQ, Récupération et transformation de données - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/linq/).
+

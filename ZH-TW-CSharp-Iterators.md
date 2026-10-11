@@ -6,6 +6,35 @@
 
 使用 `yield return` 的方法給出枚舉的元素，`yield break` 完成序列。它的主體通常不是在創建序列時開始工作，而是在枚舉時開始工作。 `IAsyncEnumerable<T>`支援透過`await foreach`異步接收元素。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Collections.Generic.IEnumerable<int> Numbers()
+{
+    yield return 1;
+    yield return 2;
+}
+foreach (int value in Numbers()) System.Console.WriteLine(value);
+```
+
+結果:
+
+```text
+1
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 IEnumerable<int> Range(int count)
 {
@@ -35,3 +64,4 @@ await foreach (int tick in Ticks())
 不要返回活動腳本之外的序列，該腳本稍後將訪問其可播放的API。枚舉時，來源資料可能已變更； `ToArray` 拍攝照片。
 
 官方文件：[迭代器、yield 和非同步序列 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/iterators)。
+

@@ -6,6 +6,33 @@
 
 사용 가능한 영역의 라벨, 케이스 또는 기본값으로 이동합니다. 주의해서 사용하세요. 임의의 전환으로 인해 읽기가 어려워집니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+goto finished;
+finished:
+System.Console.WriteLine("Done");
+```
+
+결과:
+
+```text
+Done
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

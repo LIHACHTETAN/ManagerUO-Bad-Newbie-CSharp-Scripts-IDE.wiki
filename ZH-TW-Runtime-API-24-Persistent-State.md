@@ -490,7 +490,7 @@ Operates on the active C#/ClassicUO runtime, network or profile state through th
 在目前的實作中，它採用確切的字串“字元”並傳回其字元的名稱。對於任何其他值，返回字串“UNKNOWN”。這不是Info視窗指令，也不是通用的任意屬性查詢。
 
 <a id="api-uo-getint"></a>
-### [UO.GetInt](ZH-TW-UO-Topic-character#uo-getint)
+### [UO.GetInt](ZH-TW-UO-Topic-character-Part-2#uo-getint)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -756,14 +756,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-isfemale"></a>
-### [UO.IsFemale](ZH-TW-UO-Topic-character-Part-2#uo-isfemale)
+### [UO.IsFemale](ZH-TW-UO-Topic-character-Part-3#uo-isfemale)
 
 [人物](ZH-TW-UO-Topic-character)
 
 true 如果所選角色或生物設定了女性性別標誌；否則false。
 
 <a id="api-uo-isflying"></a>
-### [UO.IsFlying](ZH-TW-UO-Topic-character-Part-2#uo-isflying)
+### [UO.IsFlying](ZH-TW-UO-Topic-character-Part-3#uo-isflying)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -1057,14 +1057,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 在此實作中，僅更改了三個命名設定：finddistance（搜尋距離）、grabdelay（以毫秒為單位的進位延遲）、equipfordress（Dress處的裝備模式）。名稱以不區分大小寫的方式進行比較。數字和字串重載使用相同的路徑；字串支援0x/0X，無效數字變成0。未知名稱不會更改設置，也不會導致錯誤。這不是所有 310 運行時值的通用設定器。
 
 <a id="api-uo-setarextparams"></a>
-### [UO.SetARExtParams](ZH-TW-UO-Topic-character-Part-3#uo-setarextparams)
+### [UO.SetARExtParams](ZH-TW-UO-Topic-character-Part-4#uo-setarextparams)
 
 [人物](ZH-TW-UO-Topic-character)
 
 The values are no longer stored as inert runtime-only strings. C# passes them into the actual ClassicUO reconnect selection pipeline:
 
 <a id="api-uo-setarm"></a>
-### [UO.SetArm](ZH-TW-UO-Topic-character-Part-3#uo-setarm)
+### [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uo-setarm)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -1155,14 +1155,14 @@ Registers a repeating handler through the same live-state event engine as `UO.Se
 Controls automatic diagnostic output to the Info Window. When silent mode is disabled (`false`), Gump description/query helpers may both return their data and mirror the lines into the Info Window. When silent mode is enabled (`true`), those helpers return data without automatic Info Window output.
 
 <a id="api-uo-setstatlockstate"></a>
-### [UO.SetStatLockState](ZH-TW-UO-Topic-character-Part-3#uo-setstatlockstate)
+### [UO.SetStatLockState](ZH-TW-UO-Topic-character-Part-4#uo-setstatlockstate)
 
 [人物](ZH-TW-UO-Topic-character)
 
 向伺服器發送請求以變更角色特徵的鎖定狀態。
 
 <a id="api-uo-setstatstate"></a>
-### [UO.SetStatState](ZH-TW-UO-Topic-character-Part-3#uo-setstatstate)
+### [UO.SetStatState](ZH-TW-UO-Topic-character-Part-4#uo-setstatstate)
 
 [人物](ZH-TW-UO-Topic-character)
 

@@ -84,14 +84,14 @@
 Возвращает текущий список игнорирования (заполняется через Ignore , очищается через IgnoreReset ).
 
 <a id="api-uo-ignore"></a>
-### [UO.Ignore](RU-UO-Topic-search#uo-ignore)
+### [UO.Ignore](RU-UO-Topic-search-Part-2#uo-ignore)
 
 [Поиск](RU-UO-Topic-search)
 
 Добавляет указанный объект в список игнорирования.
 
 <a id="api-uo-ignoreoff"></a>
-### [UO.IgnoreOff](RU-UO-Topic-search#uo-ignoreoff)
+### [UO.IgnoreOff](RU-UO-Topic-search-Part-2#uo-ignoreoff)
 
 [Поиск](RU-UO-Topic-search)
 

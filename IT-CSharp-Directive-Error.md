@@ -6,6 +6,37 @@
 
 Interrompe la compilazione con errore dell'autore se la direttiva appartiene al ramo attivo. Gli esempi mostrano le condizioni per un rifiuto intenzionale.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+#define CONFIGURED
+#if !CONFIGURED
+#error Missing configuration
+#endif
+System.Console.WriteLine("Configured");
+```
+
+Questo esempio si compila: CONFIGURED è definito, quindi il ramo #error è inattivo. Gli esempi che falliscono intenzionalmente più sotto restano segnalati.
+
+Risultato:
+
+```text
+Configured
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

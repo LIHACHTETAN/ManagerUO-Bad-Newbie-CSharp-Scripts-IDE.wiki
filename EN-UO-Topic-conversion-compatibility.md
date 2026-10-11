@@ -85,6 +85,18 @@ void - no return value.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-boxhack-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.BoxHack");
+UO.BoxHack();
+```
+
 <a name="uo-boxhack-1-compatibility-notice---direct-script"></a>
 #### 1. Compatibility Notice - Direct Script
 
@@ -187,6 +199,18 @@ int — the resulting 32-bit numeric value; this is not a hex string.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-euo2id-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.EUO2ID("B");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-euo2id-1-single-letter-value---direct-script"></a>
 #### 1. Single letter value - direct script
 
@@ -286,6 +310,18 @@ string is the hex-string of the Injection of the resulting serial.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-euo2inj-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.EUO2Inj("B");
+UO.Print("EUO2Inj: " + Convert.ToString(result));
+```
+
 <a name="uo-euo2inj-1-single-letter-value---direct-script"></a>
 #### 1. Single letter value - direct script
 
@@ -384,6 +420,18 @@ int — the resulting 32-bit numeric value; this is not a hex string.
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-euo2type-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.EUO2Type("B");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-euo2type-1-single-letter-value---direct-script"></a>
 #### 1. Single letter value - direct script
@@ -485,6 +533,18 @@ int with 32 bits; hex 0xFFFFFFFF gives -1. double is truncated to zero with a ra
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-hex2int-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.Hex2Int("0x40001234");
+UO.Print("Hex2Int: " + Convert.ToString(result));
+```
+
 <a name="uo-hex2int-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -583,6 +643,18 @@ string — regular base digits 26 with A=0..Z=25. Zero gives "A". This is not a 
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-inj2euo-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.Inj2EUO(0);
+UO.Print("Inj2EUO: " + Convert.ToString(result));
+```
 
 <a name="uo-inj2euo-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
@@ -685,6 +757,18 @@ string "0xXXXXXXXX": eight hex digits, all 32 int bits. A negative value is repr
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-int2hex-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.Int2Hex(1073746484);
+UO.Print("Int2Hex: " + Convert.ToString(result));
+```
+
 <a name="uo-int2hex-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -785,6 +869,18 @@ int is the first 32-bit number recognized. There is no match or the number does 
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-scanint-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.ScanInt("gold=123", 0);
+UO.Print("ScanInt: " + Convert.ToString(result));
+```
+
 <a name="uo-scanint-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -883,6 +979,16 @@ There is no normal result: NativeSubrutineException with the message "shutdownwi
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-shutdownwindows-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+```csharp
+try { UO.ShutdownWindows(0); }
+catch (Exception error) { UO.Print(error.Message); }
+```
 
 <a name="uo-shutdownwindows-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script

@@ -6,6 +6,34 @@
 
 Сортирует LINQ-последовательность по одному или нескольким ключам.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values orderby n descending select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Результат:
+
+```text
+3,2,1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Синтаксис
 
 ```csharp

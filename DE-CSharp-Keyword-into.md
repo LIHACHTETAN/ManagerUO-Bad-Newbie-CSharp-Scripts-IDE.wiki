@@ -6,6 +6,34 @@
 
 Setzt die Abfrage nach „group/select“ fort oder ruft das Gruppenbeitrittsergebnis auf.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values group n by n % 2 into groups select groups.Count();
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Ergebnis:
+
+```text
+2,1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

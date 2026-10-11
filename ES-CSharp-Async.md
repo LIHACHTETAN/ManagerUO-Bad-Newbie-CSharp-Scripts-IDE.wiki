@@ -6,6 +6,34 @@
 
 `async` permite `await` dentro de un método. `await` espera a que se complete la operación y continúa la ejecución sin crear necesariamente un nuevo hilo. `Task` representa la finalización de la operación, `Task<T>` representa la finalización y el resultado. Un método asincrónico ejecuta la parte síncrona hasta la primera espera pendiente.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+async System.Threading.Tasks.Task<int> ReadAsync()
+{
+    await System.Threading.Tasks.Task.Delay(1);
+    return 7;
+}
+System.Console.WriteLine(await ReadAsync());
+```
+
+Resultado:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 async Task<int> CalculateAsync(int value)
 {
@@ -26,3 +54,4 @@ UO.Print(results.Sum().ToString());
 `Task.WhenAll` espera todas las tareas, `WhenAny` espera la primera completada. Otras tareas bajo `WhenAny` no se cancelan automáticamente. `ValueTask` es útil en API especial y tiene restricciones para volver a esperar. Evite `.Wait()` y `.Result` en una cadena asincrónica; esperar en `await`.
 
 Documentación oficial: [async, await, Task y ValueTask - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/).
+

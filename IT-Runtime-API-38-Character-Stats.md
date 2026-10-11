@@ -196,7 +196,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-intelligence"></a>
-### [UO.Intelligence](IT-UO-Topic-character-Part-2#uo-intelligence)
+### [UO.Intelligence](IT-UO-Topic-character-Part-3#uo-intelligence)
 
 [Carattere](IT-UO-Topic-character)
 
@@ -287,7 +287,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-setarstatus"></a>
-### [UO.SetARStatus](IT-UO-Topic-character-Part-3#uo-setarstatus)
+### [UO.SetARStatus](IT-UO-Topic-character-Part-4#uo-setarstatus)
 
 [Carattere](IT-UO-Topic-character)
 

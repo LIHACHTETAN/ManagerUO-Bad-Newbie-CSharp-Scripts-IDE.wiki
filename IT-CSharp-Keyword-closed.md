@@ -6,6 +6,27 @@
 
 Modificatore anteprima gerarchia chiusa: i discendenti immediati devono appartenere allo stesso assembly. Il compilatore può analizzare la completezza di un passaggio da parte di tali discendenti.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+sealed class Finished { }
+```
+
+Questo breve esempio usa C# 14. Non implementa il costrutto in anteprima `closed`, non disponibile qui.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintassi
 
 ```csharp

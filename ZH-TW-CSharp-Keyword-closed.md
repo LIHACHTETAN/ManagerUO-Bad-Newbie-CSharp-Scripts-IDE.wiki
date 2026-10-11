@@ -6,6 +6,27 @@
 
 封閉層次結構預覽修改器：直接後代必須屬於同一組件。編譯器可以透過此類後代分析開關的完整性。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+sealed class Finished { }
+```
+
+此簡短範例使用 C# 14，並未實作此處不支援的預覽語法 `closed`。
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 句法
 
 ```csharp

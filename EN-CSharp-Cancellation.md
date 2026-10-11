@@ -6,6 +6,32 @@
 
 `CancellationTokenSource` creates a cancellation request, `CancellationToken` is passed to the operation. Cancellation is cooperative: the operation verifies the token or passes it on. The embedded script gets `Cancellation`; `WaitAsync` is used for waiting.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.csx)
+
+Save this example separately as `Example.csx`. Run it independently of the other examples on this page.
+
+`Example.csx`:
+
+```csharp
+Cancellation.ThrowIfCancellationRequested();
+await WaitAsync(10);
+UO.Print("Done");
+```
+
+Cancellation is cooperative: the token check and WaitAsync respond to Stop; third-party code without cancellation support may continue running.
+
+Result:
+
+```text
+Done
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 for (int i = 0; i < 3; i++)
 {
@@ -36,3 +62,4 @@ Do not replace stopping the script with an infinite interception `OperationCance
 Official Documentation: [Cancel, Pause, and Background Scripts - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/cancel-an-async-task-or-a-list-of-tasks).
 
 The cancellation request is cooperative. `Task.Delay` without `Cancellation` transfer, waiting for third-party task and library call without cancel support can continue after pressing `Stop`. Once a cancellation request is made, further gaming activities of that execution are prohibited; this does not force any .NET code to terminate immediately.
+

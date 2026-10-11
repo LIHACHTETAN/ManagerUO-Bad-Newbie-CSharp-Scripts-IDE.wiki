@@ -6,6 +6,32 @@
 
 `event` 允許透過 `+=` 對處理程序進行簽名，並透過 `-=` 刪除處理程序。該事件由聲明它的類型引發。外部擁有的處理程序持有訂閱者，因此不再需要訂閱時必須終止訂閱。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var source = new Source();
+source.Changed += () => System.Console.WriteLine("Changed");
+source.Raise();
+class Source { public event System.Action? Changed; public void Raise() => Changed?.Invoke(); }
+```
+
+結果:
+
+```text
+Changed
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 sealed class Progress
 {
@@ -35,3 +61,4 @@ signal.Raise();
 這些範例描述了它們自己的 C# 類別的事件。遊戲賽事由API主辦單位單獨提供；它們的名稱、參數和生命週期必須與特定事件文件相符。
 
 官方文件：[事件和處理程序 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/)。
+

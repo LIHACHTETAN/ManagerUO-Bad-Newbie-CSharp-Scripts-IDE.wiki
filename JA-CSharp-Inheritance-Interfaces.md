@@ -6,6 +6,32 @@
 
 クラスには 1 つの基本クラスがあり、複数のインターフェイスを実装できます。 `virtual` はオーバーライドを許可し、`override` はそれを実装し、`abstract` は継承者による実装を必要とし、`sealed` は継承を制限します。 `base` は基礎となる実装を指します。 `new` はメンバーを非表示にし、`override` を置き換えません。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+ILabel item = new Item();
+System.Console.WriteLine(item.Label);
+interface ILabel { string Label { get; } }
+class Item : ILabel { public string Label => "Ore"; }
+```
+
+結果:
+
+```text
+Ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 interface IDescription
 {
@@ -46,3 +72,4 @@ UO.Print(new TimedJob("Search").Report());
 インターフェイスは、完成したゲーム操作ではなく、契約を記述します。インターフェースを明示的に実装すると、同じ名前のメンバーを分離できます。最新の C# は、適切なジェネリック コントラクト内のインターフェイスのデフォルト実装と静的抽象メンバーをサポートしています。
 
 公式ドキュメント: [継承、インターフェイス、ポリモーフィズム - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/inheritance)。
+

@@ -6,6 +6,34 @@
 
 `IDisposable.Dispose` 當不再需要資源時釋放該資源。 `using`將發布與代碼區關聯起來；`await using`正在等待`IAsyncDisposable.DisposeAsync`。垃圾收集器釋放託管內存，並不能取代及時關閉文件和其他外部資源。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡單範例 (Example.cs)
+
+請將此範例另存為 `Example.cs`，並與本頁其他範例分開執行。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System;
+using (var stream = new System.IO.MemoryStream())
+{
+    stream.WriteByte(65);
+    Console.WriteLine(stream.Length);
+}
+```
+
+結果:
+
+```text
+1
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 {
     using var stream = new System.IO.MemoryStream();
@@ -35,3 +63,4 @@ UO.Print(lease.Released.ToString());
 ```
 
 官方文件： [釋放資源： `IDisposable`, `using` 和 `await using` — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/using).
+

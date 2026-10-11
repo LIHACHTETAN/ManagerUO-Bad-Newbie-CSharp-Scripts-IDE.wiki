@@ -6,6 +6,38 @@
 
 Delegate* 유형의 unmanaged는 관리되지 않는 호출 규칙을 지정합니다. 목록이 없으면 플랫폼 계약이 사용됩니다. Cdecl은 대괄호 안에 명시적으로 지정할 수 있습니다. UnmanagedCallersOnly이 포함된 정적 C# 메서드는 일반 관리 호출 대신 호환되는 관리되지 않는 포인터를 통해 호출됩니다. 이 프로젝트는 안전하지 않은 블록을 허용합니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    delegate* unmanaged[Cdecl]<int, int> twice = &Tools.Twice;
+    System.Console.WriteLine(twice(4));
+}
+static class Tools { [System.Runtime.InteropServices.UnmanagedCallersOnly(CallConvs = new[] { typeof(System.Runtime.CompilerServices.CallConvCdecl) })] public static int Twice(int value) => value * 2; }
+```
+
+프로젝트에서 `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>`를 활성화하세요. 포인터는 표시된 범위 내에서만 유효합니다.
+
+결과:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

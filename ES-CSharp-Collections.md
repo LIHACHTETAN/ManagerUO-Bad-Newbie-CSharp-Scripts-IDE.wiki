@@ -6,6 +6,31 @@
 
 Las colecciones se seleccionan mediante operaciones: `List<T>` almacena una lista mutable ordenada, `Dictionary<TKey,TValue>` - valores por clave, `HashSet<T>` - valores únicos, `Queue<T>` - orden FIFO, `Stack<T>` - LIFO. El parámetro genérico especifica el tipo de elemento.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var counts = new System.Collections.Generic.List<int> { 2, 3 };
+counts.Add(4);
+System.Console.WriteLine(counts.Count);
+```
+
+Resultado:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 var visited = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 visited.Add("backpack");
@@ -32,3 +57,4 @@ UO.Print(queue.Dequeue());
 No modifique una colección normal durante su `foreach` sin un algoritmo adecuado. Para la operación simultánea de subprocesos, existen colecciones concurrentes separadas; por sí solos no hacen que las operaciones del juego sean seguras para los subprocesos.
 
 Documentación oficial: [Lista, diccionario, HashSet, colas y pilas - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/collections).
+

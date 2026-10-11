@@ -168,14 +168,14 @@ Renvoie le nombre actuel d'animaux de compagnie/adeptes du personnage.
 Renvoie le nombre maximum d'animaux/adeptes qu'un personnage peut avoir.
 
 <a id="api-uo-self"></a>
-### [UO.Self](FR-UO-Topic-character-Part-3#uo-self)
+### [UO.Self](FR-UO-Topic-character-Part-4#uo-self)
 
 [Personnage](FR-UO-Topic-character)
 
 Renvoie serial (ID) du personnage actuel (joueur).
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](FR-UO-Topic-world-geometry#uo-worldnum)
+### [UO.WorldNum](FR-UO-Topic-world-geometry-Part-2#uo-worldnum)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 

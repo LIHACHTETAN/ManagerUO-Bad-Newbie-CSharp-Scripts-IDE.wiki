@@ -6,6 +6,31 @@
 
 名前では大文字と小文字が区別されます。`value` と `Value` は異なる識別子です。キーワードは、`@` を使用して名前として使用できます (例: `@event`)。通常、トークンはスペースで区切られ、`{ }` はブロックを定義します。コメント `//` は行末まで続き、`/* */` は複数行にまたがります。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+// A statement ends with a semicolon.
+int count = 3;
+System.Console.WriteLine(count);
+```
+
+結果:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 // A short local report.
 int @event = 1;
@@ -25,3 +50,4 @@ UO.Print($"{graphic}, {mask}, {large}, {letter}, {ready}");
 ```
 
 公式ドキュメント: [構文、コメント、名前 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/)。
+

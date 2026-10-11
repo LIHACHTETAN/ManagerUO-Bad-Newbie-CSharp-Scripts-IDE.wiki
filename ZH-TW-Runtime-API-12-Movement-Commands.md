@@ -224,7 +224,7 @@ Removes the corresponding client-side overlay from `WorldMapGump` and from C# ru
 透過 Unequip 從 Ring 層移除物品。
 
 <a id="api-uo-removeuserstatic"></a>
-### [UO.RemoveUserStatic](ZH-TW-UO-Topic-world-geometry#uo-removeuserstatic)
+### [UO.RemoveUserStatic](ZH-TW-UO-Topic-world-geometry-Part-2#uo-removeuserstatic)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 

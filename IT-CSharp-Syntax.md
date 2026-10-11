@@ -6,6 +6,31 @@
 
 I nomi fanno distinzione tra maiuscole e minuscole: `value` e `Value` sono identificatori diversi. La parola chiave può essere utilizzata come nome con `@`, ad esempio `@event`. Gli spazi in genere separano i token e `{ }` definisce un blocco. Commenti `//` continua fino alla fine della riga, `/* */` si estende su più righe.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+// A statement ends with a semicolon.
+int count = 3;
+System.Console.WriteLine(count);
+```
+
+Risultato:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 // A short local report.
 int @event = 1;
@@ -25,3 +50,4 @@ UO.Print($"{graphic}, {mask}, {large}, {letter}, {ready}");
 ```
 
 Documentazione ufficiale: [Sintassi, commenti e nomi - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/).
+

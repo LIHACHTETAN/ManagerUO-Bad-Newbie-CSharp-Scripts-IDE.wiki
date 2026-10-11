@@ -6,6 +6,28 @@
 
 유형을 구성하고 이름 충돌을 방지합니다. 블록 또는 파일 범위 선언을 사용할 수 있습니다.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+namespace MyTools;
+class Item { public string Name => "Ore"; }
+```
+
+선언만 포함합니다. 이 코드는 라이브러리로 컴파일되며 실행하려면 Main에서 호출해야 합니다.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 통사론
 
 ```csharp

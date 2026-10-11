@@ -6,6 +6,33 @@ Esempi autonomi descrivono comuni C# 14: programmi individuali `.cs` con codice 
 
 [Guida pratica](IT-CSharp-Language-Manual) · [Struttura del programma](IT-CSharp-Structure) · [Gruppi UO](IT-UO-API-by-Topic)
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Esempio semplice (Example.cs)
+
+Salvare questo esempio separatamente come `Example.cs`. Eseguirlo indipendentemente dagli altri esempi di questa pagina.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 2;
+count += 3;
+System.Console.WriteLine(count);
+```
+
+Risultato:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Parole chiave e contesti
 
 | Costruzione | Spiegazioni ed esempi completi | Stato |

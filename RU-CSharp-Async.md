@@ -6,6 +6,34 @@
 
 `async` разрешает `await` внутри метода. `await` ожидает завершение операции и продолжает выполнение без обязательного создания нового потока. `Task` представляет завершение операции, `Task<T>` — завершение и результат. Асинхронный метод выполняет синхронную часть до первого незавершённого ожидания.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+async System.Threading.Tasks.Task<int> ReadAsync()
+{
+    await System.Threading.Tasks.Task.Delay(1);
+    return 7;
+}
+System.Console.WriteLine(await ReadAsync());
+```
+
+Результат:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 async Task<int> CalculateAsync(int value)
 {
@@ -26,3 +54,4 @@ UO.Print(results.Sum().ToString());
 `Task.WhenAll` ожидает все задачи, `WhenAny` — первую завершившуюся. Остальные задачи при `WhenAny` не отменяются автоматически. `ValueTask` полезен в специальных API и имеет ограничения на повторное ожидание. Избегайте `.Wait()` и `.Result` в асинхронной цепочке; ожидайте через `await`.
 
 Официальная документация: [async, await, Task и ValueTask — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/).
+

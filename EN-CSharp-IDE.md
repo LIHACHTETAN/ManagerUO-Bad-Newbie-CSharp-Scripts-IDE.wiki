@@ -33,3 +33,7 @@ Pause and stop interact with controlled execution points. An arbitrary blocking 
 The editor file and autorun set are managed separately. To run the next time you start the manager profile, save the supported script in the Scripts set of this profile.
 
 [Program Structure](EN-CSharp-Structure) · [Manual C#](EN-CSharp-Language-Manual) · [Complete Reference C#](EN-CSharp-Complete-Reference) · [Game Commands](EN-UO-API-by-Topic)
+
+<!-- CSharp-ENTRY-START -->
+In ordinary `.cs` or `.csproj` code, `Main` or top-level statements take precedence even when the assembly also contains `ICSharpScript`. Without an executable entry point, provide one public, non-abstract `ICSharpScript` class with a public parameterless constructor. Ordinary code accesses the game API through a supplied context or `CSharpScriptContext.Current`; it does not receive an undeclared global `UO` variable.
+<!-- CSharp-ENTRY-END -->

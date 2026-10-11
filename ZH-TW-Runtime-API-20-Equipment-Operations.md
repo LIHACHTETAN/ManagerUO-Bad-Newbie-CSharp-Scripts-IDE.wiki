@@ -112,14 +112,14 @@ Looks up the item occupying the requested equipment layer. The direct C# compati
 傳回給定行動裝置指定層中裝備的物品的序號（ID）。
 
 <a id="api-uo-setdress"></a>
-### [UO.SetDress](ZH-TW-UO-Topic-character-Part-3#uo-setdress)
+### [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress)
 
 [人物](ZH-TW-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-setdressspeed"></a>
-### [UO.SetDressSpeed](ZH-TW-UO-Topic-character-Part-3#uo-setdressspeed)
+### [UO.SetDressSpeed](ZH-TW-UO-Topic-character-Part-4#uo-setdressspeed)
 
 [人物](ZH-TW-UO-Topic-character)
 

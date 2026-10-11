@@ -6,6 +6,32 @@
 
 Restricción genérica para un tipo que no debe aceptar valores NULL. Las infracciones se evalúan mediante un análisis que acepta valores NULL, no mediante una exclusión automática del tiempo de ejecución.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+T Echo<T>(T value) where T : notnull => value;
+System.Console.WriteLine(Echo("ore"));
+```
+
+Resultado:
+
+```text
+ore
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

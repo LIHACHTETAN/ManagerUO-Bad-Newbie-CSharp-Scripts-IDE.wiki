@@ -6,6 +6,32 @@
 
 `event` позволяет подписывать обработчики через `+=` и удалять через `-=`. Вызов события выполняет объявивший его тип. Обработчик с внешним владельцем удерживает подписчика, поэтому подписку нужно завершать, когда она больше не нужна.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var source = new Source();
+source.Changed += () => System.Console.WriteLine("Changed");
+source.Raise();
+class Source { public event System.Action? Changed; public void Raise() => Changed?.Invoke(); }
+```
+
+Результат:
+
+```text
+Changed
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 sealed class Progress
 {
@@ -35,3 +61,4 @@ signal.Raise();
 Эти примеры описывают события собственных C#-классов. Игровые события предоставляются отдельно API хоста; их имена, аргументы и жизненный цикл должны соответствовать документации конкретного события.
 
 Официальная документация: [События и обработчики — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/).
+

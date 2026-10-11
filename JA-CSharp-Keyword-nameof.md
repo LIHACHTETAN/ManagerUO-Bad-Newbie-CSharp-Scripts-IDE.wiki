@@ -6,6 +6,32 @@
 
 コンパイル時にシンボルの名前を含む文字列を作成します。議論の報告や確認に役立ちます。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 3;
+System.Console.WriteLine(nameof(count));
+```
+
+結果:
+
+```text
+count
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

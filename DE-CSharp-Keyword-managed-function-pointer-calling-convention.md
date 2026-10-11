@@ -6,6 +6,38 @@
 
 „Managed im Delegate*-Typ“ gibt eine verwaltete Anrufvereinbarung an. Dies ist auch die Standardoption. Die Adresse wird durch den &-Operator aus der statischen Methode ermittelt. Zeigerdeklarationen und -aufrufe werden in einem unsicheren Kontext ausgeführt; Das Projekt muss unsichere Blöcke zulassen. Ein Funktionszeiger ist kein Delegate-Objekt.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    delegate* managed<int, int> twice = &Twice;
+    System.Console.WriteLine(twice(4));
+}
+static int Twice(int value) => value * 2;
+```
+
+Aktivieren Sie `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` im Projekt. Der Zeiger ist nur im gezeigten Bereich gültig.
+
+Ergebnis:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

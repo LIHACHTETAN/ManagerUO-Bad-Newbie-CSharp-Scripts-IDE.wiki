@@ -6,6 +6,27 @@
 
 Closed Hierarchy Preview Modifier: Immediate descendants must belong to the same assembly. The compiler can analyze the completeness of a switch by such descendants.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+sealed class Finished { }
+```
+
+This short example uses C# 14. It does not implement the preview construct `closed`, which is unavailable here.
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

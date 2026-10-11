@@ -126,14 +126,14 @@ Opens the C# editor. Without an argument, opens a regular editor window; with pa
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-setrunmounttimer"></a>
-### [UO.SetRunMountTimer](EN-UO-Topic-movement#uo-setrunmounttimer)
+### [UO.SetRunMountTimer](EN-UO-Topic-movement-Part-2#uo-setrunmounttimer)
 
 [Movement](EN-UO-Topic-movement)
 
 Sets the ClassicUO player movement completion delay used when **running while mounted**. The value is propagated from C# runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
 
 <a id="api-uo-setrununmounttimer"></a>
-### [UO.SetRunUnmountTimer](EN-UO-Topic-movement#uo-setrununmounttimer)
+### [UO.SetRunUnmountTimer](EN-UO-Topic-movement-Part-2#uo-setrununmounttimer)
 
 [Movement](EN-UO-Topic-movement)
 

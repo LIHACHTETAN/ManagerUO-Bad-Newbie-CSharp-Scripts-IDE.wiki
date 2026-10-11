@@ -6,6 +6,33 @@
 
 [실용 가이드](KO-CSharp-Language-Manual) · [프로그램 구조](KO-CSharp-Structure) · [그룹 UO](KO-UO-API-by-Topic)
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 간단한 예제 (Example.cs)
+
+이 예제를 `Example.cs`로 따로 저장하고 이 페이지의 다른 예제와 독립적으로 실행하세요.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int count = 2;
+count += 3;
+System.Console.WriteLine(count);
+```
+
+결과:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 키워드 및 컨텍스트
 
 | 건설 | 설명 및 전체 예 | 상태 |

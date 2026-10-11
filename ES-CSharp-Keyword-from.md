@@ -6,6 +6,34 @@
 
 Inicia una consulta LINQ o agrega un recorrido de secuencia anidada. El nombre de la variable de rango está disponible con las siguientes cláusulas.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+using System.Linq;
+int[] values = [1, 2, 3];
+var result = from n in values select n;
+System.Console.WriteLine(string.Join(",", result));
+```
+
+Resultado:
+
+```text
+1,2,3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

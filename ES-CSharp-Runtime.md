@@ -4,8 +4,9 @@
 
 El código fuente compila Roslyn. El script compilado ejecuta el habitual .NET 10/CoreCLR.
 
-
-El código preparado se puede utilizar en varias sesiones, pero los objetos y argumentos del juego se pasan por separado para cada ejecución. La caché de compilación no combina caracteres.
+<!-- CSharp-CACHE-START -->
+Un campo estático pertenece a su tipo y se comparte entre sus instancias durante una ejecución. Cada inicio de `.csx`, `.cs` o `.csproj` aísla los tipos definidos por el usuario y sus campos estáticos; la caché del código compilado no conserva esos campos entre inicios. Los datos estáticos de las bibliotecas .NET y del host compartidas siguen siendo comunes: no guarde ahí datos de un personaje concreto.
+<!-- CSharp-CACHE-END -->
 
 Los puntos de deshacer se agregan a bucles y sentencias controladas. `finally` saves resource release. Una llamada de bloqueo de terceros que no admite cancelación no se puede cancelar automáticamente. Para esperas largas, use `WaitAsync` y para operaciones asincrónicas nativas, pase `Cancellation`.
 

@@ -6,6 +6,31 @@
 
 `enum` задає іменовані цілочисельні значення. Його зручно використовуватиме стан сценарію. Бітові прапори зазвичай мають значення ступенів двійки та атрибут `[Flags]`. Перетворення числа в enum саме собою не гарантує, що значення оголошено.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простий приклад (Example.cs)
+
+Збережіть цей приклад окремо як `Example.cs`. Запускайте його незалежно від інших прикладів на сторінці.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+State state = State.Ready;
+System.Console.WriteLine(state);
+enum State { Idle, Ready }
+```
+
+Результат:
+
+```text
+Ready
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 enum ScriptMode { Idle, Searching, Completed }
 ScriptMode mode = ScriptMode.Searching;
@@ -23,3 +48,4 @@ UO.Print($"Enabled={enabled}, health={checkHealth}");
 Для інтерфейсу використовуйте зрозумілі стани. Значення `Completed` описує ваш стан алгоритму і автоматично не підтверджує відповідь ігрового сервера.
 
 Офіційна документація: [Перерахування та бітові прапори – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum).
+

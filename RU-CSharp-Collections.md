@@ -6,6 +6,31 @@
 
 Коллекции выбирают по операциям: `List<T>` хранит упорядоченный изменяемый список, `Dictionary<TKey,TValue>` — значения по ключу, `HashSet<T>` — уникальные значения, `Queue<T>` — порядок FIFO, `Stack<T>` — LIFO. Generic-параметр задаёт тип элемента.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Простой пример (Example.cs)
+
+Сохраните этот пример отдельно как `Example.cs`. Запускайте его независимо от остальных примеров страницы.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var counts = new System.Collections.Generic.List<int> { 2, 3 };
+counts.Add(4);
+System.Console.WriteLine(counts.Count);
+```
+
+Результат:
+
+```text
+3
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 var visited = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 visited.Add("backpack");
@@ -32,3 +57,4 @@ UO.Print(queue.Dequeue());
 Не изменяйте обычную коллекцию во время её `foreach` без подходящего алгоритма. Для одновременной работы потоков существуют отдельные concurrent-коллекции; они не превращают игровые операции в потокобезопасные сами по себе.
 
 Официальная документация: [List, Dictionary, HashSet, очереди и стеки — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/collections).
+

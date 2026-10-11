@@ -6,6 +6,35 @@
 
 Die Einschränkung where T : unmanaged lässt nur Werttypen ohne verwaltete Referenzen in ihrer Zusammensetzung zu. Es ermöglicht Ihnen die Verwendung von sizeof(T) und T* in einem zulässigen unsicheren Kontext. Dies ist eine Typbeschränkung und keine Funktionsaufrufkonvention. Es wird nicht mit einer separaten Struktur oder new() kombiniert.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+int Size<T>() where T : unmanaged
+{
+    unsafe { return sizeof(T); }
+}
+System.Console.WriteLine(Size<int>());
+```
+
+Ergebnis:
+
+```text
+4
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp

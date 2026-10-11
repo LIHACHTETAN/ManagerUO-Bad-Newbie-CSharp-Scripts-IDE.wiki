@@ -109,6 +109,8 @@ void - no result; an unknown name CallSub causes an error, and re-running an alr
 <a name="uo-callsub-behavior"></a>
 ### Behavior
 
+`UO.FunRunning(name) == 0` can also occur immediately after cancellation is requested. It does not mean the previous callback has finished its `finally` block. Another `CallSub` or `Exec` for the same local name is skipped until the previous worker actually exits.
+
 - Registration and tasks belong to the same execution. Another character, profile or subsequent run has its own registry.
 - RegisterRoutine accepts `Action`, `Func<Task>`, or a delegate with an array of string arguments to Exec. Removing the registration does not run the code and prevents further searches for the name.
 - The main script must remain active while its helpers are needed: after its completion, tasks are canceled and registrations and subscriptions are released.
@@ -124,6 +126,17 @@ In addition to local delegates, the current manager supports explicitly loaded C
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-callsub-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+```csharp
+RegisterRoutine("Hello", () => UO.Print("Hello from a routine"));
+UO.CallSub("Hello");
+while (UO.FunRunning("Hello") != 0) await WaitAsync(25);
+```
 
 <a name="uo-callsub-1-start-observer-and-continue-main---direct-script"></a>
 #### 1. Start observer and continue Main - direct script
@@ -320,6 +333,18 @@ int YYMMDD: 2026-09-30 -> 260930. There are no delimiters or leading zeros store
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-date-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.Date();
+UO.Print("Date: " + Convert.ToString(result));
+```
+
 <a name="uo-date-1-name-the-daily-resource-collection-series---direct-script"></a>
 #### 1. Name the daily resource collection series - direct script
 
@@ -436,6 +461,8 @@ void: no result. Returning control does not mean the end of the launch or confir
 <a name="uo-exec-behavior"></a>
 ### Behavior
 
+`UO.FunRunning(name) == 0` can also occur immediately after cancellation is requested. It does not mean the previous callback has finished its `finally` block. Another `CallSub` or `Exec` for the same local name is skipped until the previous worker actually exits.
+
 - The local registry RegisterRoutine is checked first. "Name args", "exec Name args" and "_exec Name args" are supported. The delegate receives string[]: the argument 42 remains the string "42", and '00123' retains leading zeros. Single or double quotes concatenate an argument with spaces; '' specifies an empty string. An unclosed quote causes an error. In this route, the backslash is kept literally; Do not use the C# escape syntax within pre-written command text.
 - The local delegate runs asynchronously. To wait for it to finish, use FunRunning and WaitAsync. Restarting the active name does not create a copy and does not remove the pause. The helper error is passed to the main script at the checkpoint.
 - Explicitly loaded file entries are started by the current manager with its own Args and lifetime. Just accepting the launch request does not mean that the file has finished working.
@@ -451,6 +478,17 @@ In addition to local delegates, the current manager supports explicitly loaded C
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-exec-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+```csharp
+RegisterRoutine("Hello", () => UO.Print("Hello from a routine"));
+UO.Exec("exec Hello");
+while (UO.FunRunning("Hello") != 0) await WaitAsync(25);
+```
 
 <a name="uo-exec-1-use-selected-skill---direct-script"></a>
 #### 1. Use selected skill - direct script
@@ -588,6 +626,8 @@ int: 1 - condition is met, 0 - not met. Save the result of one call if multiple 
 <a name="uo-funrunning-behavior"></a>
 ### Behavior
 
+`UO.FunRunning(name) == 0` can also occur immediately after cancellation is requested. It does not mean the previous callback has finished its `finally` block. Another `CallSub` or `Exec` for the same local name is skipped until the previous worker actually exits.
+
 - Registration and tasks belong to the same execution. Another character, profile or subsequent run has its own registry.
 - RegisterRoutine accepts `Action`, `Func<Task>`, or a delegate with an array of string arguments to Exec. Removing the registration does not run the code and prevents further searches for the name.
 - The main script must remain active while its helpers are needed: after its completion, tasks are canceled and registrations and subscriptions are released.
@@ -603,6 +643,18 @@ In addition to local delegates, the current manager supports explicitly loaded C
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-funrunning-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+```csharp
+RegisterRoutine("Hello", async () => await WaitAsync(100));
+UO.CallSub("Hello");
+UO.Print("Running flag: " + UO.FunRunning("Hello"));
+while (UO.FunRunning("Hello") != 0) await WaitAsync(25);
+```
 
 <a name="uo-funrunning-1-run-registered-observer-without-overlay---direct-script"></a>
 #### 1. Run registered observer without overlay - direct script
@@ -746,6 +798,18 @@ int 1 — PauseScriptsOnDisconnect enabled; 0 - disabled.
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getpausescriptondisconnectstatus-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetPauseScriptOnDisconnectStatus();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
 <a name="uo-getpausescriptondisconnectstatus-1-read-setting---direct-script"></a>
 #### 1. Read setting - direct script
 
@@ -851,6 +915,18 @@ string: display name or "" if there is no index. An existing launch can also hav
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getscriptname-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetScriptName(0);
+UO.Print("GetScriptName: " + Convert.ToString(result));
+```
 
 <a name="uo-getscriptname-1-first-call-and-result---direct-script"></a>
 #### 1. First call and result - direct script
@@ -979,6 +1055,18 @@ string: saved path of the source file or "" if there is no index. When running t
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getscriptpath-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetScriptPath(0);
+UO.Print("GetScriptPath: " + Convert.ToString(result));
+```
 
 <a name="uo-getscriptpath-1-first-call-and-result---direct-script"></a>
 #### 1. First call and result - direct script
@@ -1112,6 +1200,18 @@ int — status code: 0 = no/unknown, 1 = running, 2 = pause. This is not a bool:
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getscriptstate-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetScriptState(0);
+UO.Print("GetScriptState: " + Convert.ToString(result));
+```
 
 <a name="uo-getscriptstate-1-first-call-and-result---direct-script"></a>
 #### 1. First call and result - direct script
@@ -1256,6 +1356,18 @@ int >= 0: number of active runs, including paused ones. This is a quantity, not 
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-getscriptscount-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.GetScriptsCount();
+UO.Print("GetScriptsCount: " + Convert.ToString(result));
+```
+
 <a name="uo-getscriptscount-1-first-call-and-result---direct-script"></a>
 #### 1. First call and result - direct script
 
@@ -1382,6 +1494,18 @@ Array of int: indices 0..N-1 or an empty array. The elements are numbers, not na
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getscriptslist-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+object? result = UO.GetScriptsList();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
 
 <a name="uo-getscriptslist-1-first-call-and-result---direct-script"></a>
 #### 1. First call and result - direct script
@@ -1528,6 +1652,18 @@ int: 1 (true) if Process.Start returned a process object; otherwise 0 (false). I
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-launch-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.Launch("loot-report.txt");
+UO.Print("Launch: " + Convert.ToString(result));
+```
+
 <a name="uo-launch-1-open-a-ready-made-mining-report---direct-script"></a>
 #### 1. Open a ready-made mining report - direct script
 
@@ -1638,6 +1774,17 @@ void - no return value. Don't compare the call to true/1. Check the condition by
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-pauseresumescript-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+```csharp
+for (int index = 0; index < UO.GetScriptsCount(); index++)
+    if (UO.GetScriptName(index) == "Worker")
+    { UO.PauseResumeScript(index); break; }
+```
 
 <a name="uo-pauseresumescript-1-toggle-pause-by-name---direct-script"></a>
 #### 1. Toggle pause by name - direct script
@@ -1826,6 +1973,17 @@ In addition to local delegates, the current manager supports explicitly loaded C
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-setevent-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+```csharp
+RegisterRoutine("HealthChanged", () => UO.Print("HP changed"));
+UO.SetEvent("ChangeHitPoints", true, false, "HealthChanged");
+await WaitAsync(5000);
+```
 
 <a name="uo-setevent-1-cancel-an-incomplete-target-once-after-death---direct-script"></a>
 #### 1. Cancel an incomplete target once after death - direct script
@@ -2020,6 +2178,17 @@ In addition to local delegates, the current manager supports explicitly loaded C
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-seteventproc-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+```csharp
+RegisterRoutine("HealthChanged", () => UO.Print("HP changed"));
+UO.SetEventProc("ChangeHitPoints", "HealthChanged");
+await WaitAsync(5000);
+```
+
 <a name="uo-seteventproc-1-monitor-health-changes-for-10-seconds---direct-script"></a>
 #### 1. Monitor health changes for 10 seconds - direct script
 
@@ -2204,6 +2373,18 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-setpausescriptondisconnectstatus-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.SetPauseScriptOnDisconnectStatus");
+UO.SetPauseScriptOnDisconnectStatus(1);
+```
+
 <a name="uo-setpausescriptondisconnectstatus-1-direct-call---direct-script"></a>
 #### 1. Direct call - direct script
 
@@ -2306,6 +2487,17 @@ void - no return value. Don't compare the call to true/1. Check the condition by
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-setscriptname-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+```csharp
+for (int index = 0; index < UO.GetScriptsCount(); index++)
+    if (UO.GetScriptName(index) == "Worker")
+    { UO.SetScriptName(index, "Worker renamed"); break; }
+```
 
 <a name="uo-setscriptname-1-give-the-task-a-clear-name---direct-script"></a>
 #### 1. Give the task a clear name - direct script
@@ -2474,6 +2666,18 @@ int: number of active runs since the accepted run; 65535 (0xFFFF) = startup erro
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-startscript-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.StartScript("Scripts/Worker.csx");
+UO.Print("StartScript: " + Convert.ToString(result));
+```
+
 <a name="uo-startscript-1-first-call-and-result---direct-script"></a>
 #### 1. First call and result - direct script
 
@@ -2616,6 +2820,18 @@ void - no return value. Don't compare the call to true/1. Check the condition by
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-stopallscripts-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.StopAllScripts");
+UO.StopAllScripts();
+```
+
 <a name="uo-stopallscripts-1-unconditional-general-stop---direct-script"></a>
 #### 1. Unconditional general stop - direct script
 
@@ -2727,6 +2943,17 @@ void - no return value. Don't compare the call to true/1. Check the condition by
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-stopscript-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+```csharp
+for (int index = 0; index < UO.GetScriptsCount(); index++)
+    if (UO.GetScriptName(index) == "Worker")
+    { UO.StopScript(index); break; }
+```
 
 <a name="uo-stopscript-1-stop-one-procedure---direct-script"></a>
 #### 1. Stop one procedure - direct script
@@ -2902,6 +3129,16 @@ In addition to local delegates, the current manager supports explicitly loaded C
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-subexists-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+```csharp
+RegisterRoutine("Hello", () => UO.Print("Hello"));
+UO.Print("Registered flag: " + UO.SubExists("Hello"));
+```
 
 <a name="uo-subexists-1-run-available-optional-procedure---direct-script"></a>
 #### 1. Run available optional procedure - direct script
@@ -3080,7 +3317,7 @@ void UO.Terminate(object? arg0);
 <a name="uo-terminate-parameters"></a>
 ### Parameters
 
-- `subrutineName` - Optional string: name of the running procedure, for example Harvest; or the exact key from the directory, for example harvest.csx::Main. Case is not important. "all" means stop all and is equivalent to UO.TerminateAll(). An empty string, like no argument, selects the last running procedure. An unknown non-empty name doesn't stop anything.
+- `subrutineName` — Optional string. No argument or an empty string selects the most recently started file; "all" requests cancellation of all runs. For C# files, use an exact catalogue key such as `harvest.csx::Main`. A local callback name such as `Harvest` works only after explicit registration with `RegisterRoutine`. A file has one `Main` entry; individual class methods do not automatically become separately launchable procedures.
 
 <a name="uo-terminate-return-value"></a>
 ### Return value
@@ -3089,6 +3326,8 @@ void: The command does not return a number and does not wait for the worker thre
 
 <a name="uo-terminate-behavior"></a>
 ### Behavior
+
+`UO.FunRunning(name) == 0` can also occur immediately after cancellation is requested. It does not mean the previous callback has finished its `finally` block. Another `CallSub` or `Exec` for the same local name is skipped until the previous worker actually exits.
 
 - UO.Terminate() selects procedures by run order rather than by name, editor line, last action time, or display order. A paused procedure is also considered running.
 - The local target belonging to this run is cleared and the remaining automatic route is canceled. Motion cancellation is performed on the game thread; if the route has already been replaced by another run or user, the previous owner does not stop it. Steps sent to the server are not recalled.
@@ -3100,29 +3339,33 @@ void: The command does not return a number and does not wait for the worker thre
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+For C# files, use an exact catalogue key such as `harvest.csx::Main`. A local callback name such as `Harvest` works only after explicit registration with `RegisterRoutine`. A file has one `Main` entry; individual class methods do not automatically become separately launchable procedures.
+
+<a name="uo-terminate-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+```csharp
+UO.Terminate("harvest.csx::Main");
+UO.Print("Cancellation requested for harvest.csx::Main");
+```
+
 <a name="uo-terminate-1-stop-harvesting-by-name-leaving-other-procedures---direct-script"></a>
 #### 1. Stop harvesting by name, leaving other procedures - direct script
 
-**Parameters and execution flow:**
-
-- The single parameter subrutineName receives the value procedureName, which is the string Harvest.
-- All simultaneously running procedures with the name Harvest receive cancellation, including from different files. A procedure with a different name, such as Heal, continues to run.
-- Print indicates that a cancellation request has been sent, rather than confirming the completion of all threads. This utility method must be able to run; when the prohibition of parallel procedures is enabled, use the same UO.Terminate("Harvest") directly in the command macro.
+This requests cancellation of the already running `harvest.csx::Main`. The message does not confirm its `finally` has finished or that game actions have been rolled back.
 
 ```csharp
-var procedureName = "Harvest";
+var procedureName = "harvest.csx::Main";
 UO.Terminate(procedureName);
-UO.Print("Cancellation requested for Harvest");
+UO.Print("Cancellation requested for harvest.csx::Main");
 ```
 
 <a name="uo-terminate-2-select-main-only-from-a-specific-file---script-function"></a>
 #### 2. Select Main only from a specific file - script function
 
-**Parameters and execution flow:**
-
-- The subrutineName parameter receives the full key harvest.csx::Main: the filename relative to Autoload, two colons and the name of the procedure.
-- Replace the example key with the exact key of your procedure. For the second advertisement of the same name, the directory may contain the suffix #2.
-- This key does not match heal.csx::Main: the other file remains running. If the key is not found, no random procedure is selected.
+The exact key `harvest.csx::Main` differs from `heal.csx::Main`. Replace it with the key of your loaded file. Arbitrary suffixes such as `#2` do not create another entry.
 
 ```csharp
 return await RunScenarioAsync();
@@ -3138,11 +3381,7 @@ async Task<object?> RunScenarioAsync()
 <a name="uo-terminate-3-compatible-console-form-via-exec---script-class"></a>
 #### 3. Compatible console form via Exec - script class
 
-**Parameters and execution flow:**
-
-- UO.Exec receives one string command parameter. Inside the line, terminate is a command, and Harvest is its only argument with the name of the procedure.
-- This is the same stop request as UO.Terminate("Harvest"). In game chat, the standard prefix is ​​,terminate Harvest.
-- Do not add the file name instead of the procedure name without the ::; separator. For precise selection, use the form of the previous example.
+The string `terminate harvest.csx::Main` passes the same key through `UO.Exec`. A key containing spaces must be quoted inside the command string.
 
 ```csharp
 return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
@@ -3164,7 +3403,7 @@ class ScriptScenario
 
     async public Task<object?> RunScenarioAsync()
     {
-        var command = "terminate Harvest";
+        var command = "terminate harvest.csx::Main";
         UO.Exec(command);
         UO.Print("Stop command sent");
         return null;
@@ -3223,6 +3462,18 @@ void: no result. The command requests the cancellation of all current runs and r
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-terminateall-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.TerminateAll");
+UO.TerminateAll();
+```
 
 <a name="uo-terminateall-1-stop-all-scripts-from-checking-inside-a-working-script---direct-script"></a>
 #### 1. Stop all scripts from checking inside a working script - direct script
@@ -3364,6 +3615,18 @@ int HHMMSS, 0..235959 with valid minutes and seconds. 07:29:35 -> 72935; midnigh
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-time-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.Time();
+UO.Print("Time: " + Convert.ToString(result));
+```
+
 <a name="uo-time-1-show-individual-time-fields---direct-script"></a>
 #### 1. Show individual time fields - direct script
 
@@ -3501,6 +3764,18 @@ int 0..2147483647; unit is 100 ms. At 399 ms 3 will be returned. This is the clo
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-timer-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.Timer();
+UO.Print("Timer: " + Convert.ToString(result));
+```
 
 <a name="uo-timer-1-measure-the-duration-of-an-operation---direct-script"></a>
 #### 1. Measure the duration of an operation - direct script
@@ -3662,6 +3937,18 @@ await WaitAsync(100);
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
 
+<a name="uo-wait-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
+
+```csharp
+UO.Print("Calling UO.Wait");
+UO.Wait(250);
+```
+
 <a name="uo-wait-1-uowait---1---direct-script"></a>
 #### 1. UO.Wait - 1 - direct script
 
@@ -3798,6 +4085,18 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 ### Standalone C# scripts
 
 Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-waiting-simple-example"></a>
+#### Simple example
+
+Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
+
+The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
+
+```csharp
+var result = UO.Waiting();
+UO.Print("Waiting: " + Convert.ToString(result));
+```
 
 <a name="uo-waiting-1-check-preparation---direct-script"></a>
 #### 1. Check preparation - direct script

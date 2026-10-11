@@ -6,6 +6,30 @@
 
 La conversión implícita se realiza sin conversión si los tipos lo permiten. El explícito se escribe `(Type)value`. Convertir un número no reemplaza el análisis de una cadena. `TryParse` le permite verificar el texto sin excepción y `checked` detecta un desbordamiento de enteros.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+if (int.TryParse("12", out int count))
+    System.Console.WriteLine(count + 1);
+```
+
+Resultado:
+
+```text
+13
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 int number = 42;
 double wide = number;
@@ -30,3 +54,4 @@ UO.Print(limit.ToString());
 ```
 
 Documentación oficial: [Conversiones y análisis de valores: Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/types/casting-and-type-conversions).
+

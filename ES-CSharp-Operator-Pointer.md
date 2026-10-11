@@ -6,6 +6,39 @@
 
 & obtiene la dirección, * cambia el nombre del puntero, -> accede al miembro del objetivo del puntero. Requiere cumplimiento de vida útil de memoria y no seguro.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    int value = 3;
+    int* pointer = &value;
+    *pointer = 7;
+    System.Console.WriteLine(value);
+}
+```
+
+Habilite `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` en el proyecto. El puntero solo es válido dentro del ámbito mostrado.
+
+Resultado:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

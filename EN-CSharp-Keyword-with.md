@@ -4,7 +4,35 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-Creates a modified copy of a record, struct, or anonymous object. Embedded links are copied superficially.
+Creates a modified copy of a record, struct, or anonymous object. Reference-valued members are copied shallowly.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var original = new Item("ore", 1);
+var copy = original with { Count = 3 };
+System.Console.WriteLine($"{original.Count}:{copy.Count}");
+record Item(string Name, int Count);
+```
+
+Result:
+
+```text
+1:3
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

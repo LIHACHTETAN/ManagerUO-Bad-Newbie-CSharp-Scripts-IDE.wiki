@@ -112,14 +112,14 @@ Lee un elemento/contenedor en la capa especificada para el carácter cargado esp
 Devuelve el número de serie (ID) del artículo equipado en la capa especificada del móvil dado.
 
 <a id="api-uo-setdress"></a>
-### [UO.SetDress](ES-UO-Topic-character-Part-3#uo-setdress)
+### [UO.SetDress](ES-UO-Topic-character-Part-4#uo-setdress)
 
 [Personaje](ES-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-setdressspeed"></a>
-### [UO.SetDressSpeed](ES-UO-Topic-character-Part-3#uo-setdressspeed)
+### [UO.SetDressSpeed](ES-UO-Topic-character-Part-4#uo-setdressspeed)
 
 [Personaje](ES-UO-Topic-character)
 

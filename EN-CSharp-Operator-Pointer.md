@@ -4,7 +4,40 @@
 
 [Handbook C#](EN-CSharp-Complete-Reference) · [Practical Guide](EN-CSharp-Language-Manual)
 
-& gets the address, * denames the pointer, -> accesses the member of the pointer target. Requires unsafe and memory lifetime compliance.
+`&` takes an address, `*` dereferences a pointer, and `->` accesses a member of the pointed-to value. These operations require an unsafe context and a valid memory lifetime.
+
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    int value = 3;
+    int* pointer = &value;
+    *pointer = 7;
+    System.Console.WriteLine(value);
+}
+```
+
+Enable `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` in the project. The pointer is valid only within the shown scope.
+
+Result:
+
+```text
+7
+```
+
+<!-- SIMPLE-CSharp-END -->
 
 ## Syntax
 

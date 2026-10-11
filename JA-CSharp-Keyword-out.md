@@ -6,6 +6,32 @@
 
 メソッドが結果をパラメータに書き込むことを許可します。メソッドは通常に戻る前にそれを割り当てる必要があります。ジェネリック型では、共分散を設定します。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+if (int.TryParse("12", out int number))
+    System.Console.WriteLine(number);
+```
+
+結果:
+
+```text
+12
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

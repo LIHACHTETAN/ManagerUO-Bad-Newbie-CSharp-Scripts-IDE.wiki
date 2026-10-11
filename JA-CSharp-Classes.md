@@ -6,6 +6,31 @@
 
 クラスはオブジェクトの状態と動作を記述します。 `new` はインスタンスを作成し、コンストラクターは初期状態を設定し、フィールドはデータを保存し、プロパティはアクセスを制御し、メソッドはアクションを実行します。 `this` は現在のインスタンスを示します。
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+var player = new Player();
+System.Console.WriteLine(player.Name);
+class Player { public string Name = "Archer"; }
+```
+
+結果:
+
+```text
+Archer
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 sealed class Report
 {
@@ -37,3 +62,4 @@ writer.Send("A class uses the current session API");
 ```
 
 公式ドキュメント: [クラス、オブジェクト、およびコンストラクター - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/classes)。
+

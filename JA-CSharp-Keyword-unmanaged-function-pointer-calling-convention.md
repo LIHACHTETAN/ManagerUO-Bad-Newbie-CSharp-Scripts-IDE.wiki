@@ -6,6 +6,38 @@
 
 delegate* タイプの unmanaged は、アンマネージド呼び出し規則を指定します。リストがない場合は、プラットフォーム契約が使用されます。 Cdecl は角括弧内で明示的に指定できます。 UnmanagedCallersOnly を含む静的 C# メソッドは、通常のマネージド呼び出しではなく、互換性のあるアンマネージド ポインターを介して呼び出されます。プロジェクトでは安全でないブロックが許可されています。
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### 簡単な例 (Example.cs)
+
+この例を `Example.cs` として別に保存し、このページの他の例とは独立して実行してください。
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    delegate* unmanaged[Cdecl]<int, int> twice = &Tools.Twice;
+    System.Console.WriteLine(twice(4));
+}
+static class Tools { [System.Runtime.InteropServices.UnmanagedCallersOnly(CallConvs = new[] { typeof(System.Runtime.CompilerServices.CallConvCdecl) })] public static int Twice(int value) => value * 2; }
+```
+
+プロジェクトで `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` を有効にしてください。ポインターは示されたスコープ内でのみ有効です。
+
+結果:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## 構文
 
 ```csharp

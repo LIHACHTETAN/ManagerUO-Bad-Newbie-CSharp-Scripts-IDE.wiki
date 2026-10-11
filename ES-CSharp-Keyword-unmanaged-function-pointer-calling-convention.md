@@ -6,6 +6,38 @@
 
 no administrado en el tipo delegado* especifica una convención de llamada no administrada. Sin lista, se utiliza el acuerdo de plataforma; Cdecl se puede especificar explícitamente entre corchetes. Se llama a un método C# estático con UnmanagedCallersOnly mediante un puntero no administrado compatible en lugar de una llamada administrada normal. El proyecto permite bloques inseguros.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Ejemplo sencillo (Example.cs)
+
+Guarde este ejemplo por separado como `Example.cs`. Ejecútelo independientemente de los demás ejemplos de esta página.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+unsafe
+{
+    delegate* unmanaged[Cdecl]<int, int> twice = &Tools.Twice;
+    System.Console.WriteLine(twice(4));
+}
+static class Tools { [System.Runtime.InteropServices.UnmanagedCallersOnly(CallConvs = new[] { typeof(System.Runtime.CompilerServices.CallConvCdecl) })] public static int Twice(int value) => value * 2; }
+```
+
+Habilite `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` en el proyecto. El puntero solo es válido dentro del ámbito mostrado.
+
+Resultado:
+
+```text
+8
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Sintaxis
 
 ```csharp

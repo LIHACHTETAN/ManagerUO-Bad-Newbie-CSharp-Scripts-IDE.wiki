@@ -84,14 +84,14 @@ AddJournalIgnore 를 통해 채워진 무시된 로그 메시지 목록을 지�
 현재 무시 목록을 반환합니다( Ignore 로 채워지고 IgnoreReset 로 지워짐).
 
 <a id="api-uo-ignore"></a>
-### [UO.Ignore](KO-UO-Topic-search#uo-ignore)
+### [UO.Ignore](KO-UO-Topic-search-Part-2#uo-ignore)
 
 [검색](KO-UO-Topic-search)
 
 무시 목록에 지정된 개체를 추가합니다.
 
 <a id="api-uo-ignoreoff"></a>
-### [UO.IgnoreOff](KO-UO-Topic-search#uo-ignoreoff)
+### [UO.IgnoreOff](KO-UO-Topic-search-Part-2#uo-ignoreoff)
 
 [검색](KO-UO-Topic-search)
 

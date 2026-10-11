@@ -6,6 +6,30 @@
 
 `Span<T>` and `ReadOnlySpan<T>` give a view over the memory without necessarily copying. `ref`-return and `ref`-local variable allow you to work with an existing storage location. The compiler controls the lifetime of references. `ref struct` cannot be used as a regular heap field; the limits around `await` and `yield` depend on the allowed lifetime.
 
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Simple example (Example.cs)
+
+Save this example separately as `Example.cs`. Run it independently of the other examples on this page.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+System.Span<int> values = stackalloc int[] { 2, 3 };
+System.Console.WriteLine(values[0] + values[1]);
+```
+
+Result:
+
+```text
+5
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ```csharp
 static int SumSmall()
 {
@@ -17,7 +41,7 @@ static int SumSmall()
 UO.Print(SumSmall().ToString());
 ```
 
-`unsafe` enables pointers and memory functions if the compilation includes `AllowUnsafeBlocks`. `fixed` holds the address of the moved object to the desired location. These are standard C# features and not a way to bypass the game world ownership rules.
+`unsafe` permits pointer operations when the compilation allows unsafe blocks. `fixed` pins movable managed data for the duration of its block, preventing the garbage collector from relocating it while a pointer is used. These language features do not change the game world’s ownership rules.
 
 ```csharp
 // PROJECT-EXAMPLE
@@ -35,3 +59,4 @@ public static class PointerExample
 ```
 
 Official documentation: [Memory: `ref`, `Span`, `ref struct` and `unsafe` - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/unsafe-code).
+

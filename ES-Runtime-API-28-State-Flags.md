@@ -35,7 +35,7 @@ Lee el valor registrado del carácter/estado del cliente actual o del tiempo de 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](ES-UO-Topic-character#uo-gethidden)
+### [UO.GetHidden](ES-UO-Topic-character-Part-2#uo-gethidden)
 
 [Personaje](ES-UO-Topic-character)
 
@@ -56,14 +56,14 @@ Lee el valor registrado del carácter/estado del cliente actual o del tiempo de 
 El móvil está oculto, utiliza IsHidden.
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](ES-UO-Topic-character-Part-2#uo-isalive)
+### [UO.IsAlive](ES-UO-Topic-character-Part-3#uo-isalive)
 
 [Personaje](ES-UO-Topic-character)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](ES-UO-Topic-character-Part-2#uo-isdead)
+### [UO.IsDead](ES-UO-Topic-character-Part-3#uo-isdead)
 
 [Personaje](ES-UO-Topic-character)
 

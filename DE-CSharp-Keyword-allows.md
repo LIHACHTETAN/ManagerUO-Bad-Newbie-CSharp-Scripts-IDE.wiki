@@ -6,6 +6,34 @@
 
 Mit der Antieinschränkung „allows ref struct“ können Sie eine ref struct als Argument an einen generischen Typ oder eine generische Methode übergeben. Es ist nicht erforderlich, dass jedes Argument eine Ref-Struktur ist. Code mit einem solchen T muss den Regeln der Linksicherheit folgen und kann kein Boxen durchführen. Anti-Einschränkungen werden nach anderen Einschränkungen geschrieben.
 
+
+
+
+
+
+<!-- SIMPLE-CSharp-START -->
+### Einfaches Beispiel (Example.cs)
+
+Speichern Sie dieses Beispiel separat als `Example.cs`. Führen Sie es unabhängig von den anderen Beispielen dieser Seite aus.
+
+`Example.cs`:
+
+```csharp
+// PROJECT-EXAMPLE
+void Ignore<T>(T value) where T : allows ref struct { }
+System.Span<int> values = stackalloc int[2];
+Ignore(values);
+System.Console.WriteLine(values.Length);
+```
+
+Ergebnis:
+
+```text
+2
+```
+
+<!-- SIMPLE-CSharp-END -->
+
 ## Syntax
 
 ```csharp
