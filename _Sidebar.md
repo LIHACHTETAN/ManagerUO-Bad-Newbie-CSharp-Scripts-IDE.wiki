@@ -11,5 +11,4 @@
 - [Примеры](Examples-and-Recipes)
 - [Bad Newbie](Bad-Newbie-Features)
 - [Age of Power](Age-of-Power)
-- [Сборка](Build-from-Source)
 - [Языки](Languages)
