@@ -4,7 +4,6 @@
 
 [일반 금속 방어구](#일반-금속-방어구) · [Ring Mail 방어구](#ring-mail-방어구) · [Chain Mail 방어구](#chain-mail-방어구) · [Plate Mail 방어구](#plate-mail-방어구) · [일반 leather](#일반-leather) · [유색 leather](#유색-leather) · [특수 세트](#특수-세트)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > 각 행의 재료는 모든 부위에 그 행에서 지정한 수량의 해당 재료 ingots가 필요하다는 뜻입니다.
 
@@ -144,3 +143,5 @@ Golden–Black Rock의 `118/133 ingots`는 배합 총량과 일치하지 않습�
 | Wyrm leather | `Wyrm leather kilt`, `Wyrm leather female studded`, `Wyrm leather boots`를 제작할 수 있습니다. 일반 leather에 Tailor tools를 사용하고, 유색 leather는 backpack 안에 두어야 합니다. 기술 요구치, 수량, 속성은 제공되지 않습니다. |
 
 함께 보기: [제작](KO-Age-of-Power-Crafting), [Tinkering과 뼈 방어구](KO-Age-of-Power-Crafting-Tinkering), [자원](KO-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

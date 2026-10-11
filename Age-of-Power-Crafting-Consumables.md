@@ -4,7 +4,6 @@
 
 [Tailoring — изделия из ткани](#tailoring--изделия-из-ткани) · [Alchemy — зелья и камни](#alchemy--зелья-и-камни) · [Пропитка магических доспехов](#пропитка-магических-доспехов) · [Cooking](#cooking)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [галерея результатов крафта →](Age-of-Power-Crafting-Consumables-Gallery)
 
@@ -127,3 +126,5 @@ Heat превращает Dough, Cookie mix, Cake mix, Sweet dough и переч
 - Без указанных quantities/skill Wiki не подставляет значения.
 
 См. также: [крафт](Age-of-Power-Crafting), [кожа и доспехи](Age-of-Power-Crafting-Armor), [Tinkering](Age-of-Power-Crafting-Tinkering), [ресурсы](Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

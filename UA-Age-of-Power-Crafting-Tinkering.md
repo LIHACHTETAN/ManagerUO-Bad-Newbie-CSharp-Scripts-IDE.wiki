@@ -4,7 +4,6 @@
 
 [Деталі та механізми](#деталі-та-механізми) · [Ключі](#ключі) · [Звичайна та золота біжутерія](#звичайна-та-золота-біжутерія) · [Кільця регенерації](#кільця-регенерації) · [Біжутерія характеристик](#біжутерія-характеристик) · [Інструменти Carpentry](#інструменти-carpentry) · [Інструменти](#інструменти) · [Дроти](#дроти) · [Контейнери та посудини](#контейнери-та-посудини) · [Посуд та дрібні предмети](#посуд-та-дрібні-предмети) · [Освітлення](#освітлення) · [Daemon Bone Armor](#daemon-bone-armor) · [Wyrm Bone Armor](#wyrm-bone-armor) · [Будинкові аддони](#будинкові-аддони)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Порожнє значення skill позначено знаком **«—»**.
 
@@ -190,3 +189,5 @@
 | Oven | 80% | 200 iron ingots |
 
 Див. також: [крафт](UA-Age-of-Power-Crafting), [обладунки](UA-Age-of-Power-Crafting-Armor), [Carpentry](UA-Age-of-Power-Crafting-Carpentry), [ресурси](UA-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

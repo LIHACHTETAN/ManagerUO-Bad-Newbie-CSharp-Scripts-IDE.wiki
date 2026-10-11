@@ -1,22 +1,19 @@
 # UO.FindNotoriety
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+dynamic UO.FindNotoriety(object? arg0, object? arg1);
+dynamic UO.FindNotoriety(object? arg0, object? arg1, object? arg2);
+dynamic UO.FindNotoriety(object? arg0, object? arg1, object? arg2, object? arg3);
+dynamic UO.FindNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+dynamic UO.FindNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+dynamic UO.FindNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+```
 
 Ищет другого mobile по одному body/type и разрешённой notoriety. Подходит, когда нужен определённый вид персонажа с нужным отношением; расширенные формы позволяют ограничить радиус, высоту и hue. Это только выбор объекта, не атака.
-
-## Точный синтаксис
-
-```text
-UO.FindNotoriety(type:Any, notoriety:Any) -> Any
-UO.FindNotoriety(type:Any, notoriety:Any, distance:Any) -> Any
-UO.FindNotoriety(type:Any, notoriety:Any, distance:Any, nearest:Any) -> Any
-UO.FindNotoriety(type:Any, notoriety:Any, distance:Any, nearest:Any, maxZ:Any) -> Any
-UO.FindNotoriety(type:Any, notoriety:Any, distance:Any, nearest:Any, maxZ:Any, color:Any) -> Any
-UO.FindNotoriety(type:Any, notoriety:Any, distance:Any, nearest:Any, maxZ:Any, color:Any, container:Any) -> Any
-```
 
 ## Параметры
 
@@ -41,114 +38,4 @@ Integer — serial выбранного mobile или 0, если подходя
 - Важное различие форм: два аргумента с ЧИСЛОВОЙ notoriety вызывают bridge.FindNotoriety, сбрасывают старые FindItem/FindCount/GetFoundItems и записывают все совпадения. Два аргумента со СТРОКОЙ/МАССИВОМ, а также любые формы с 3..7 аргументами возвращают только ID, сохраняя прежние поля Find*. Не читайте FindCount как итог расширенного запроса.
 - Все формы исключают self и Ignore, используют предел Z; фильтры жив/видим и линия обзора отсутствуют. Отсутствие совпадений возвращает 0. Нечитаемый type/distance/maxZ/color вызывает ошибку преобразования.
 
-### Внутренние функции: последовательность выполнения
-
-Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
-
-#### 1. RegisterCompactSearchApi
-
-Регистрирует точное число аргументов и имена параметров.
-
-Параметры не превращаются в параметры другой команды с похожим названием.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `RegisterCompactSearchApi`.
-
-#### 2. CompactFindNotoriety
-
-Подготавливает маску и ограничения запроса.
-
-Возвращает первый подходящий serial или Integer 0.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `CompactFindNotoriety`.
-
-#### 3. ParseIntMask
-
-Преобразует скаляры и элементы плоской маски в множество целых чисел.
-
-Полностью ошибочная маска получает маркер отсутствия совпадений; вложенный массив не превращается в 0.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ParseIntMask`.
-
-#### 4. FindNotoriety
-
-Для двух аргументов с числовой notoriety сбрасывает Find* и регистрирует все подходящие mobiles.
-
-Возвращает первый найденный ID; учитывает FindDistance и FindVertical.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `FindNotoriety`.
-
-#### 5. FindFilteredMobileSerial
-
-Строка/массив notoriety или расширенная форма используют FilterMobiles и необязательную сортировку.
-
-Возвращает ID/0, не меняя общие Find* результаты.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindFilteredMobileSerial`.
-
-Примеры показывают готовые процедуры и полные пользовательские функции; внутренние C#-методы отдельно из BASIC не вызываются.
-
-
-## Примеры
-
-### Посчитать мужчин и женщин с репутацией Enemy
-
-```vb
-SUB Main()
-    # Числовая notoriety=5: каждый вызов заново заполняет Find*.
-    VAR man = UO.FindNotoriety(0x0190, 5)
-    VAR menCount = UO.FindCount()
-    # Сохраняем первое количество ДО второго поиска.
-    VAR woman = UO.FindNotoriety(0x0191, 5)
-    VAR womenCount = UO.FindCount()
-    UO.Print("Male humans: " + CStr(menCount))
-    UO.Print("Female humans: " + CStr(womenCount))
-    UO.Print("Total humans: " + CStr(menCount + womenCount))
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- 0x0190 (400) — мужское человеческое тело, 0x0191 (401) — женское. 5 — Enemy. Каждый вызов принимает ОДИН body; строка 0x0190|0x0191 в этой позиции не поддерживается. Используются текущие FindDistance/FindVertical.
-- После второго вызова FindItem/FindCount/GetFoundItems относятся только к женским телам; первое количество сохранено в menCount. Возвращённые man/woman — первый serial или 0, не количество. NPC с такими телами тоже могут попасть в результат; призраки и другие расы в эти два body не входят.
-
-### Ближайший из двух статусов с ограничением высоты
-
-```vb
-SUB Main()
-    # Любой body; Enemy/Murderer; радиус 12; ближайший; |dZ|<=4.
-    VAR found = UO.FindNotoriety(-1, "5|6", 12, TRUE, 4, -1, ground)
-    IF found <> 0 THEN
-        UO.AddObject("near_enemy", found)
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- -1 в первом параметре — любое тело; -1 в шестом — любой hue. ground — мир. FindCount после этой формы не обновлён; используйте found.
-
-### Массив статусов во втором параметре
-
-```vb
-SUB Main()
-    DIM allowed[1]
-    allowed[0] = 5
-    allowed[1] = 6
-    VAR found = UO.FindNotoriety(0x0191, allowed)
-    # Этот вариант возвращает ID, но не заменяет общий набор Find*.
-    IF found <> 0 THEN
-        UO.AddObject("allowed_mobile", found)
-        UO.Print("Selected ID: " + CStr(found))
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Массив содержит два кода. Отсутствующие хвостовые аргументы означают текущий радиус/Z, nearest=FALSE и любой hue. Это не запись UO.FindNotoriety(type,5,6): там 6 было бы радиусом.
-
----
-
-[ru](API-UO-FindNotoriety)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

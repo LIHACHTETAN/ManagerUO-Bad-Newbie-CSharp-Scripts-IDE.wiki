@@ -4,7 +4,6 @@
 
 [Tools and staves](#tools-and-staves) · [Blacksmith shields listed in Carpentry page](#blacksmith-shields-listed-in-carpentry-page) · [Furniture](#furniture) · [Chairs and benches](#chairs-and-benches) · [Carpentry shields and other](#carpentry-shields-and-other) · [Addons](#addons)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Gallery of Age of Power crafting results. Ingredients are not presented as finished items.
 
@@ -69,3 +68,5 @@
 | Image | Crafted result |
 |---|---|
 | ![Bulletin Board — Boards 100 — Age of Power](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

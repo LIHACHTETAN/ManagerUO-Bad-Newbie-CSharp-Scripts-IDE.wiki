@@ -4,7 +4,6 @@
 
 [Grundlagen der Hunter Guild](#grundlagen-der-hunter-guild) · [Standorte der Quest-NPCs](#standorte-der-quest-npcs) · [Permanente Aufträge](#permanente-aufträge) · [Britain — Tranktausch bei Benedict](#britain--tranktausch-bei-benedict) · [Permanentes Cult-System — Mortram, Van und Mika](#permanentes-cult-system--mortram-van-und-mika) · [Shards of the Cult — Mortram (hinzugefügt am 19.08.2025)](#shards-of-the-cult--mortram-hinzugefügt-am-19082025)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Grundlagen der Hunter Guild
 
@@ -288,3 +287,5 @@ Alle drei NPCs stehen in Vesper westlich des zentralen Platzes bei `2857, 808`.
 - **Belohnung:** Gold; Bogenschütze — ein ausbalancierter Bogen; Krieger — ein Schild; Magier — ein Wizard's Hat.
 
 Vergangene datierte Ereignisse stehen im [Quest-Archiv](DE-Age-of-Power-Quest-Archive). Siehe auch: [Age of Power](DE-Age-of-Power), [Konsolenbefehle](DE-Age-of-Power-Console-Commands), [Herstellung](DE-Age-of-Power-Crafting).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

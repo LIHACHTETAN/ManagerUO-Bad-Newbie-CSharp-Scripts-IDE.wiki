@@ -4,7 +4,6 @@
 
 [Rüstung aus gewöhnlichem Metall](#rüstung-aus-gewöhnlichem-metall) · [Ring Mail](#ring-mail) · [Chain Mail](#chain-mail) · [Plate Mail](#plate-mail) · [Gewöhnliches Leder](#gewöhnliches-leder) · [Farbiges Leder](#farbiges-leder) · [Besondere Sets](#besondere-sets)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Das in einer Zeile genannte Material bedeutet, dass jedes Teil die angegebene Anzahl an Ingots dieses Materials benötigt.
 
@@ -144,3 +143,5 @@ Gemeinsames Mengenschema: `Cap 2`, `Gloves 3`, `Gorget 4`, `Sleeves 6`, `Legging
 | Wyrm leather | Der Patch ergänzt `Wyrm leather kilt`, `Wyrm leather female studded` und `Wyrm leather boots`; Tailor tools werden auf gewöhnliches Leder angewendet, farbiges Leder muss sich im Backpack befinden. Fertigkeitsanforderungen, Mengen und Eigenschaften sind unbekannt. |
 
 Siehe auch: [Herstellung](DE-Age-of-Power-Crafting), [Tinkering und Knochenrüstung](DE-Age-of-Power-Crafting-Tinkering), [Ressourcen](DE-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

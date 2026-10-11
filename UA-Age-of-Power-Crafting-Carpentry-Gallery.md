@@ -4,7 +4,6 @@
 
 [Інструменти та посохи](#інструменти-та-посохи) · [Ковальські щити з розділу Carpentry](#ковальські-щити-з-розділу-carpentry) · [Меблі](#меблі) · [Стільці та лави](#стільці-та-лави) · [Щити Carpentry та інше](#щити-carpentry-та-інше) · [Аддони](#аддони)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Показано готові результати крафту Age of Power; інгредієнти до галереї не входять.
 
@@ -69,3 +68,5 @@
 | Вигляд | Результат |
 |---|---|
 | ![Bulletin Board — Boards 100 — Age of Power](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

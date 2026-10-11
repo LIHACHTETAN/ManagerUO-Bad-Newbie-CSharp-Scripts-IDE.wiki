@@ -64,3 +64,5 @@
 - **Боевые приёмы — подготовка удара, не время каста:** `Pierce`, `Stagger`, `Onslaught`, `Fists of Fury`.
 
 Эти записи остаются в каталоге, но фиктивную полоску и поле времени для них клиент не показывает. Например, Confidence имеет короткую фазу активации, тогда как Lightning Strike готовит удар: одна школа не означает одинаковую механику.
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

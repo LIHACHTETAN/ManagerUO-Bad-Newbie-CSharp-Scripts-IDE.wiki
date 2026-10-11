@@ -4,7 +4,6 @@
 
 [Tailoring — objetos de tela](#tailoring--objetos-de-tela) · [Alchemy — pociones y piedras](#alchemy--pociones-y-piedras) · [Infusión mágica de armaduras](#infusión-mágica-de-armaduras) · [Cooking](#cooking)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [galería de resultados de fabricación →](ES-Age-of-Power-Crafting-Consumables-Gallery)
 
@@ -126,3 +125,5 @@ También se pueden elaborar French/loaf bread a partir de dough; quiche; tartas 
 - Ale/Pitcher ale aparecen ocultos como `…`, y Absent se presenta como un secreto.
 
 Véase también: [fabricación](ES-Age-of-Power-Crafting), [cuero y armaduras](ES-Age-of-Power-Crafting-Armor), [Tinkering](ES-Age-of-Power-Crafting-Tinkering), [recursos](ES-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

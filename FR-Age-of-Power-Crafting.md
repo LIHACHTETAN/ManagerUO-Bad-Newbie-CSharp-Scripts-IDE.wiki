@@ -4,7 +4,6 @@
 
 [Catalogue complet](#catalogue-complet) · [Lecture des recettes](#lecture-des-recettes) · [Commandes serveur de fabrication en série](#commandes-serveur-de-fabrication-en-série) · [Paramètres particuliers](#paramètres-particuliers) · [Changements importants](#changements-importants)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Catalogue complet
 
@@ -56,3 +55,5 @@ Après avoir lancé manuellement une recette valide, utilisez :
 - Improved Heavy Yew et Improved Bracelet, 03.05.2023
 
 Voir aussi : [Age of Power](FR-Age-of-Power), [quêtes](FR-Age-of-Power-Quests), [ressources](FR-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

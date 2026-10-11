@@ -1,22 +1,19 @@
 # UO.MakeFakeItem
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+void UO.MakeFakeItem(object? arg0);
+void UO.MakeFakeItem(object? arg0, object? arg1);
+void UO.MakeFakeItem(object? arg0, object? arg1, object? arg2);
+void UO.MakeFakeItem(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.MakeFakeItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+void UO.MakeFakeItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+```
 
 Создаёт или изменяет только локальный предмет клиента.
-
-## Точный синтаксис
-
-```text
-UO.MakeFakeItem(type:Any) -> Unit
-UO.MakeFakeItem(type:Any, serial:Any) -> Unit
-UO.MakeFakeItem(type:Any, serial:Any, count:Any) -> Unit
-UO.MakeFakeItem(type:Any, serial:Any, count:Any, color:Any) -> Unit
-UO.MakeFakeItem(type:Any, serial:Any, count:Any, color:Any, x:Any) -> Unit
-UO.MakeFakeItem(type:Any, serial:Any, count:Any, color:Any, x:Any, y:Any) -> Unit
-```
 
 ## Параметры
 
@@ -29,108 +26,11 @@ UO.MakeFakeItem(type:Any, serial:Any, count:Any, color:Any, x:Any, y:Any) -> Uni
 
 ## Возвращает
 
-Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+void — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
 ## Поведение
 
 - CreateFakeItem требует Player и допустимый graphic/item serial. GetOrCreateItem возвращает локальную модель; если она в контейнере, удаляет связь. Назначает ground container 0xFFFFFFFF, graphic/amount/hue/X/Y/Z, Layer.Invalid, AllowedToDraw=true, IsDamageable=false и IsMulti=false.
 - Legacy-команда отбрасывает возвращённый serial. При 0 выводит сообщение об ошибке. Сервер предмет не создаёт: действие не даёт реального предмета, добычи или права переноса. Для примера оставляйте serial=0.
 
-### Внутренние функции: от вызова до результата
-
-Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
-
-#### 1. ExecuteLegacyManualAlias
-
-Создаёт или изменяет только локальный предмет клиента.
-
-CreateFakeItem требует Player и допустимый graphic/item serial. GetOrCreateItem возвращает локальную модель; если она в контейнере, удаляет связь. Назначает ground container 0xFFFFFFFF, graphic/amount/hue/X/Y/Z, Layer.Invalid, AllowedToDraw=true, IsDamageable=false и IsMulti=false.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
-
-#### 2. CreateFakeItem
-
-CreateFakeItem требует Player и допустимый graphic/item serial. GetOrCreateItem возвращает локальную модель; если она в контейнере, удаляет связь. Назначает ground container 0xFFFFFFFF, graphic/amount/hue/X/Y/Z, Layer.Invalid, AllowedToDraw=true, IsDamageable=false и IsMulti=false.
-
-Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `CreateFakeItem`.
-
-Legacy-команда отбрасывает возвращённый serial. При 0 выводит сообщение об ошибке. Сервер предмет не создаёт: действие не даёт реального предмета, добычи или права переноса. Для примера оставляйте serial=0.
-
-
-## Примеры
-
-### Прямой вызов
-
-```vb
-# Прямой вызов
-#
-# Создаёт или изменяет только локальный предмет клиента.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # Создаёт или изменяет только локальный предмет клиента.
-
-    # Создаёт или изменяет только локальный предмет клиента.
-    UO.MakeFakeItem(0x0E21)
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Создаёт или изменяет только локальный предмет клиента.
-
-### Явный вариант
-
-```vb
-# Явный вариант
-#
-# Создаёт или изменяет только локальный предмет клиента.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # CreateFakeItem требует Player и допустимый graphic/item serial. GetOrCreateItem возвращает
-    # локальную модель; если она в контейнере, удаляет связь. Назначает ground container 0xFFFFFFFF,
-    # graphic/amount/hue/X/Y/Z, Layer.Invalid, AllowedToDraw=true, IsDamageable=false и
-    # IsMulti=false.
-
-    # CreateFakeItem требует Player и допустимый graphic/item serial. GetOrCreateItem возвращает локальную модель; если она в контейнере, удаляет связь. Назначает ground container 0xFFFFFFFF, graphic/amount/hue/X/Y/Z, Layer.Invalid, AllowedToDraw=true, IsDamageable=false и IsMulti=false.
-    UO.MakeFakeItem(0x0E21, 0, 5, 0)
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- CreateFakeItem требует Player и допустимый graphic/item serial. GetOrCreateItem возвращает локальную модель; если она в контейнере, удаляет связь. Назначает ground container 0xFFFFFFFF, graphic/amount/hue/X/Y/Z, Layer.Invalid, AllowedToDraw=true, IsDamageable=false и IsMulti=false.
-
-### Полная вспомогательная функция
-
-```vb
-# Полная вспомогательная функция
-#
-# Создаёт или изменяет только локальный предмет клиента.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # Legacy-команда отбрасывает возвращённый serial. При 0 выводит сообщение об ошибке. Сервер
-    # предмет не создаёт: действие не даёт реального предмета, добычи или права переноса. Для
-    # примера оставляйте serial=0.
-
-    # Legacy-команда отбрасывает возвращённый serial. При 0 выводит сообщение об ошибке. Сервер предмет не создаёт: действие не даёт реального предмета, добычи или права переноса. Для примера оставляйте serial=0.
-    UO.MakeFakeItem(0x0E21, 0, 1, 0, UO.GetX(), UO.GetY())
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Legacy-команда отбрасывает возвращённый serial. При 0 выводит сообщение об ошибке. Сервер предмет не создаёт: действие не даёт реального предмета, добычи или права переноса. Для примера оставляйте serial=0.
-
----
-
-[ru](API-UO-MakeFakeItem)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

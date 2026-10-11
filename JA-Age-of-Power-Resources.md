@@ -4,7 +4,6 @@
 
 [金属と ingots](#金属と-ingots) · [木材と boards](#木材と-boards) · [革、布、遺骸](#革布遺骸) · [標準 Alchemy 試薬](#標準-alchemy-試薬) · [固有試薬](#固有試薬) · [宝石と Alchemy stones](#宝石と-alchemy-stones) · [機械部品](#機械部品) · [クエスト用および希少部品](#クエスト用および希少部品) · [追加情報](#追加情報)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 <a id="metals-and-ingots"></a>
 ## 金属と ingots
@@ -203,3 +202,5 @@
 - 次のグループには、このガイド内で別個の明確な画像がありません: 上にない固有金属、色付きおよび固有の logs/boards、cut leather、colored leather、Wyrm leather、Wyrm bone、Wyrm heart、原石、Bowstring、essences、Green Band、Piano Parts。
 
 関連項目: [クラフト](JA-Age-of-Power-Crafting)、[防具](JA-Age-of-Power-Crafting-Armor)、[武器](JA-Age-of-Power-Crafting-Weapons)、[Carpentry](JA-Age-of-Power-Crafting-Carpentry)、[Tinkering](JA-Age-of-Power-Crafting-Tinkering)、[Tailoring/Alchemy/Cooking](JA-Age-of-Power-Crafting-Consumables)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

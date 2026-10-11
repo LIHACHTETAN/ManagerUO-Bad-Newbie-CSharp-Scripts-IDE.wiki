@@ -4,7 +4,6 @@
 
 [Iron 방어구](#iron-방어구) · [Ring Mail 방어구](#ring-mail-방어구) · [Chain Mail 방어구](#chain-mail-방어구) · [Plate Mail 방어구](#plate-mail-방어구) · [일반 leather](#일반-leather) · [유색 leather](#유색-leather) · [특수 제작 세트](#특수-제작-세트)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Age of Power 제작 결과 갤러리입니다. 재료는 완성품으로 표시하지 않습니다.
 
@@ -360,3 +359,5 @@
 |---|---|
 | ![Dwarven Armor set — Age of Power](images/aop/crafting/armor/dwarven-armor-set.png) | **Dwarven Armor set** |
 | ![Elven Armor set — Age of Power](images/aop/crafting/armor/elven-armor-set.png) | **Elven Armor set** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

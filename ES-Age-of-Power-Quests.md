@@ -4,7 +4,6 @@
 
 [Fundamentos de la Hunter Guild](#fundamentos-de-la-hunter-guild) · [Ubicaciones de los NPC de misión](#ubicaciones-de-los-npc-de-misión) · [Encargos permanentes](#encargos-permanentes) · [Britain — intercambio de pociones con Benedict](#britain--intercambio-de-pociones-con-benedict) · [Sistema permanente del Cult — Mortram, Van y Mika](#sistema-permanente-del-cult--mortram-van-y-mika) · [Shards of the Cult — Mortram — 19.08.2025](#shards-of-the-cult--mortram--19082025)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Fundamentos de la Hunter Guild
 
@@ -284,3 +283,5 @@ Los tres NPC están en Vesper, al oeste de la plaza central, en `2857, 808`.
 - **Recompensa:** Oro; arquero — un arco equilibrado; guerrero — un escudo; mago — un sombrero de mago.
 
 Los eventos pasados con fecha se enumeran en el [archivo de misiones](ES-Age-of-Power-Quest-Archive). Véase también: [Age of Power](ES-Age-of-Power), [comandos de consola](ES-Age-of-Power-Console-Commands), [fabricación](ES-Age-of-Power-Crafting).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

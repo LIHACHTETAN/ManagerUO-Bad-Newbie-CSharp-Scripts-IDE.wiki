@@ -1,18 +1,15 @@
 # UO.SetGump
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+void UO.SetGump(object? arg0, object? arg1, object? arg2);
+void UO.SetGump(object? arg0, object? arg1, object? arg2, object? arg3);
+```
 
 Меняет поле существующего серверного gump.
-
-## Точный синтаксис
-
-```text
-UO.SetGump(gumpId:Any, identifier:Any, key:Any, stateValue:Any) -> Unit
-UO.SetGump(identifier:Any, key:Any, stateValue:Any) -> Unit
-```
 
 ## Параметры
 
@@ -23,120 +20,11 @@ UO.SetGump(identifier:Any, key:Any, stateValue:Any) -> Unit
 
 ## Возвращает
 
-Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+void — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
 ## Поведение
 
 - SetGumpValue вызывает TrySetGumpValue; при 0 выводит сообщение. Меняет локальное поле уже существующего gump и не регистрирует hook ожидания нового окна.
 - Изменение checkbox/textentry не отправляет ответ серверу само по себе. Для ответа выбирайте кнопку через SendGumpSelect/WaitGump; радиокнопки обрабатываются отдельным видом.
 
-### Внутренние функции: от вызова до результата
-
-Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
-
-#### 1. SetGump
-
-Меняет поле существующего серверного gump.
-
-SetGumpValue вызывает TrySetGumpValue; при 0 выводит сообщение. Меняет локальное поле уже существующего gump и не регистрирует hook ожидания нового окна.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `SetGump`.
-
-#### 2. SetGumpValue
-
-SetGumpValue вызывает TrySetGumpValue; при 0 выводит сообщение. Меняет локальное поле уже существующего gump и не регистрирует hook ожидания нового окна.
-
-Изменение checkbox/textentry не отправляет ответ серверу само по себе. Для ответа выбирайте кнопку через SendGumpSelect/WaitGump; радиокнопки обрабатываются отдельным видом.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `SetGumpValue`.
-
-#### 3. TrySetGumpValueUnsafe
-
-Изменение checkbox/textentry не отправляет ответ серверу само по себе. Для ответа выбирайте кнопку через SendGumpSelect/WaitGump; радиокнопки обрабатываются отдельным видом.
-
-Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `TrySetGumpValueUnsafe`.
-
-Изменение checkbox/textentry не отправляет ответ серверу само по себе. Для ответа выбирайте кнопку через SendGumpSelect/WaitGump; радиокнопки обрабатываются отдельным видом.
-
-
-## Примеры
-
-### Прямой вызов
-
-```vb
-# Прямой вызов
-#
-# Меняет поле существующего серверного gump.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # Меняет поле существующего серверного gump.
-
-    # Меняет поле существующего серверного gump.
-    If UO.GetGumpsCount() > 0 Then
-        UO.SetGump("checkbox", 0, 1)
-    End If
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Меняет поле существующего серверного gump.
-
-### Явный вариант
-
-```vb
-# Явный вариант
-#
-# Меняет поле существующего серверного gump.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # SetGumpValue вызывает TrySetGumpValue; при 0 выводит сообщение. Меняет локальное поле уже
-    # существующего gump и не регистрирует hook ожидания нового окна.
-
-    # SetGumpValue вызывает TrySetGumpValue; при 0 выводит сообщение. Меняет локальное поле уже существующего gump и не регистрирует hook ожидания нового окна.
-    If UO.GetGumpsCount() > 0 Then
-        UO.SetGump(0, "textentry", 0, "Example")
-    End If
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- SetGumpValue вызывает TrySetGumpValue; при 0 выводит сообщение. Меняет локальное поле уже существующего gump и не регистрирует hook ожидания нового окна.
-
-### Полная вспомогательная функция
-
-```vb
-# Полная вспомогательная функция
-#
-# Меняет поле существующего серверного gump.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # Изменение checkbox/textentry не отправляет ответ серверу само по себе. Для ответа выбирайте
-    # кнопку через SendGumpSelect/WaitGump; радиокнопки обрабатываются отдельным видом.
-
-    # Изменение checkbox/textentry не отправляет ответ серверу само по себе. Для ответа выбирайте кнопку через SendGumpSelect/WaitGump; радиокнопки обрабатываются отдельным видом.
-    If UO.GetGumpsCount() > 0 Then
-        UO.SetGump("radio", 0, "true")
-        UO.SetGump("checkbox", 0, 0)
-    End If
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Изменение checkbox/textentry не отправляет ответ серверу само по себе. Для ответа выбирайте кнопку через SendGumpSelect/WaitGump; радиокнопки обрабатываются отдельным видом.
-
----
-
-[ru](API-UO-SetGump)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

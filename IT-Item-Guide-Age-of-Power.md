@@ -4,7 +4,6 @@
 
 [Quick navigation](#quick-navigation) · [Oggetto](#oggetto) · [Detailed item cards](#detailed-item-cards) · [Как пользоваться](#как-пользоваться)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 Indice degli oggetti con collegamenti a ricetta, risorse, abilità e fonte.
 
@@ -3246,3 +3245,5 @@ Indice degli oggetti con collegamenti a ricetta, risorse, abilità e fonte.
 4. Unknown NPC, quest or tool data is marked explicitly and is not inferred.
 
 See also: [Ricette per professione](IT-Age-of-Power-Crafting).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

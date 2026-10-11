@@ -1,6 +1,5 @@
 # Индикаторы каста и движение
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Группы индикаторов
 
@@ -48,3 +47,5 @@
 6. пересчитывает путь, если препятствие или положение изменилось.
 
 Значение `5` — это не обязательный крюк на пять клеток, а верхний предел дополнительного поиска. Если достаточно одного шага, выбирается короткий вариант.
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

@@ -4,7 +4,6 @@
 
 [日付別クエストとイベント](#日付別クエストとイベント)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## 日付別クエストとイベント
 
@@ -71,3 +70,5 @@
 総件数: **57**。
 
 関連項目: [Age of Power](JA-Age-of-Power)、[常設クエスト](JA-Age-of-Power-Quests)、[コマンド](JA-Age-of-Power-Console-Commands)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

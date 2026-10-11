@@ -1,17 +1,14 @@
 # UO.MenuHookPresent
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+dynamic UO.MenuHookPresent();
+```
 
 Читает наличие зарегистрированных menu hooks.
-
-## Точный синтаксис
-
-```text
-UO.MenuHookPresent() -> Any
-```
 
 ## Параметры
 
@@ -26,103 +23,4 @@ Integer Boolean: 1 — _manager.HasMenuHooks, 0 — hooks нет. Само ме�
 - Читает наличие зарегистрированных menu hooks. Не ждёт меню, не проверяет наличие серверного gump и не расходует hook.
 - Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
 
-### Внутренние функции: от вызова до результата
-
-Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
-
-#### 1. ExecuteClientApiCompatibility
-
-Читает наличие зарегистрированных menu hooks.
-
-Читает наличие зарегистрированных menu hooks. Не ждёт меню, не проверяет наличие серверного gump и не расходует hook.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
-
-#### 2. MenuHookPresent
-
-Читает наличие зарегистрированных menu hooks. Не ждёт меню, не проверяет наличие серверного gump и не расходует hook.
-
-Integer Boolean: 1 — _manager.HasMenuHooks, 0 — hooks нет. Само меню может ещё отсутствовать.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `MenuHookPresent`.
-
-Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
-
-
-## Примеры
-
-### Прямой вызов
-
-```vb
-# Прямой вызов
-#
-# Читает наличие зарегистрированных menu hooks.
-#
-# Integer Boolean: 1 — _manager.HasMenuHooks, 0 — hooks нет. Само меню может ещё отсутствовать.
-
-Sub Main()
-    # Читает наличие зарегистрированных menu hooks.
-
-    # Читает наличие зарегистрированных menu hooks.
-    UO.Print(UO.MenuHookPresent())
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Читает наличие зарегистрированных menu hooks.
-
-### Явный вариант
-
-```vb
-# Явный вариант
-#
-# Читает наличие зарегистрированных menu hooks.
-#
-# Integer Boolean: 1 — _manager.HasMenuHooks, 0 — hooks нет. Само меню может ещё отсутствовать.
-
-Sub Main()
-    # Читает наличие зарегистрированных menu hooks. Не ждёт меню, не проверяет наличие серверного
-    # gump и не расходует hook.
-
-    # Читает наличие зарегистрированных menu hooks. Не ждёт меню, не проверяет наличие серверного gump и не расходует hook.
-    UO.WaitMenu("Craft", "Tools")
-    UO.Print(UO.MenuHookPresent())
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Читает наличие зарегистрированных menu hooks. Не ждёт меню, не проверяет наличие серверного gump и не расходует hook.
-
-### Полная вспомогательная функция
-
-```vb
-# Полная вспомогательная функция
-#
-# Читает наличие зарегистрированных menu hooks.
-#
-# Integer Boolean: 1 — _manager.HasMenuHooks, 0 — hooks нет. Само меню может ещё отсутствовать.
-
-Sub Main()
-    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные
-    # чтения могут видеть разные состояния.
-
-    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
-    Dim before = UO.MenuHookPresent()
-    UO.Wait(500)
-    Dim after = UO.MenuHookPresent()
-    UO.Print(before)
-    UO.Print(after)
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
-
----
-
-[ru](API-UO-MenuHookPresent)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

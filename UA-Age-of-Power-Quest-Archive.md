@@ -4,7 +4,6 @@
 
 [Квести та події за датами](#квести-та-події-за-датами)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Квести та події за датами
 
@@ -70,3 +69,5 @@
 
 
 Див. також: [Age of Power](UA-Age-of-Power), [постійні квести](UA-Age-of-Power-Quests), [команди](UA-Age-of-Power-Console-Commands).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

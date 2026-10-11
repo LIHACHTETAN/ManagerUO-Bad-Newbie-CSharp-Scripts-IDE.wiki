@@ -1,19 +1,16 @@
 # UO.DeleteIgnoreList
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+void UO.DeleteIgnoreList(object? arg0);
+void UO.DeleteIgnoreList(object? arg0, object? arg1);
+void UO.DeleteIgnoreList(object? arg0, object? arg1, object? arg2);
+```
 
 Удаляет весь именованный фильтр либо выбранные правила внутри него. Используйте, когда определённый type или hue снова нужно допускать к поиску, сохранив остальные исключения.
-
-## Точный синтаксис
-
-```text
-UO.DeleteIgnoreList(list:Any) -> Unit
-UO.DeleteIgnoreList(list:Any, type:Any) -> Unit
-UO.DeleteIgnoreList(list:Any, type:Any, color:Any) -> Unit
-```
 
 ## Параметры
 
@@ -23,7 +20,7 @@ UO.DeleteIgnoreList(list:Any, type:Any, color:Any) -> Unit
 
 ## Возвращает
 
-Unit — значения нет. Используйте отдельной строкой без VAR result = и без проверки =True. Команда изменяет локальный фильтр; не возвращает число предметов и ничего не отправляет серверу.
+void — значения нет. Используйте отдельной строкой без VAR result = и без проверки =True. Команда изменяет локальный фильтр; не возвращает число предметов и ничего не отправляет серверу.
 
 ## Поведение
 
@@ -35,107 +32,4 @@ Unit — значения нет. Используйте отдельной ст
 - GetIgnoreList возвращает только явно добавленные serial; строки именованного списка в этот массив не входят. IgnoreReset очищает весь serial-фильтр, IgnoreOff(serial) снимает одно serial-исключение; именованные правила сохраняются. ClearIgnoreList() без аргументов очищает оба вида.
 - Состояние принадлежит общему состоянию скриптов профиля клиента; изменение влияет на другие скрипты с этим состоянием. Настройки входят в сохраняемый снимок. После изменения правил другой скрипт может уже выполнять поиск со снятым ранее снимком — следующий поиск увидит обновление.
 
-### Внутренние функции: последовательность выполнения
-
-Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
-
-#### 1. ExecuteLegacyManualAlias
-
-Разбирает имя списка и числовые аргументы; вызывает Add/Remove/Clear либо меняет SelectedIgnoreList.
-
-Unit: значения нет. Не запрашивает сервер и не перемещает предметы.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
-
-#### 2. FilterFor
-
-Поиск один раз получает неизменяемый снимок выбранного списка.
-
-Набор serial не разрастается при загрузке новых предметов. Пустое имя отключает именованный фильтр.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/State/NamedIgnoreLists.cs`; функция `FilterFor`.
-
-#### 3. Matches
-
-Проверяет точный type/hue и маски любого type/hue.
-
-Числовые пары проверяются без разбора строк на каждом объекте.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/State/NamedIgnoreLists.cs`; функция `Matches`.
-
-#### 4. FindType
-
-Совмещает правила выбранного списка с serial-фильтром и остальными условиями поиска.
-
-Исключённый объект не попадает в новый результат/счётчик.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `FindType`.
-
-#### 5. FindList
-
-Применяет снимок того же именованного фильтра к строкам выбранного FindList.
-
-Режим includeIgnored обходит и именованные правила, и serial-исключения.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `FindList`.
-
-В примерах конфигурация списка отделена от его включения и от поиска. Названия списков произвольные; 0x0EED — graphic золота, а не ID отдельной стопки.
-
-
-## Примеры
-
-### Удалить весь набор
-
-```vb
-SUB Main()
-    UO.AddIgnoreList("temporary", 0x0EED)
-    UO.SelectIgnoreList("temporary")
-    UO.DeleteIgnoreList("temporary")
-    VAR gold = UO.FindType(0x0EED, -1, "ground")
-    # Теперь результат зависит от мира и обычных serial-исключений.
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Удаляется только temporary. Другие списки и Ignore(serial) сохраняются.
-
-### Разрешить все окраски одного type
-
-```vb
-SUB Main()
-    # Удалены оба правила робы, правило золота осталось. Общее правило -1,type-any другого вида, если было добавлено, само не удаляется.
-    UO.AddIgnoreList("sort", 0x1F03, 0)
-    UO.AddIgnoreList("sort", 0x1F03, 0x0044)
-    UO.AddIgnoreList("sort", 0x0EED)
-    UO.DeleteIgnoreList("sort", 0x1F03)
-    UO.SelectIgnoreList("sort")
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Удалены оба правила робы, правило золота осталось. Общее правило -1,type-any другого вида, если было добавлено, само не удаляется.
-
-### Удалить только правило точного цвета
-
-```vb
-SUB Main()
-    # 68 = 0x0044: числовые формы совпадают. Неокрашенные робы остаются исключены. Если существует ещё правило этого type с hue=-1, оно продолжит исключать и цвет 68.
-    UO.AddIgnoreList("robes", 0x1F03, 0)
-    UO.AddIgnoreList("robes", 0x1F03, 0x0044)
-    UO.DeleteIgnoreList("robes", "0x1F03", 68)
-    UO.SelectIgnoreList("robes")
-    VAR robe = UO.FindType(0x1F03, 0x0044, "backpack")
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- 68 = 0x0044: числовые формы совпадают. Неокрашенные робы остаются исключены. Если существует ещё правило этого type с hue=-1, оно продолжит исключать и цвет 68.
-
----
-
-[ru](API-UO-DeleteIgnoreList)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

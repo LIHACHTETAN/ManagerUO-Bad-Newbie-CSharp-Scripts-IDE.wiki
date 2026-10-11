@@ -4,7 +4,6 @@
 
 [Parts and mechanisms](#parts-and-mechanisms) · [Keys](#keys) · [Standard and golden jewelry](#standard-and-golden-jewelry) · [Regeneration rings](#regeneration-rings) · [Attribute jewelry](#attribute-jewelry) · [Carpentry tools](#carpentry-tools) · [Tools](#tools) · [Wires](#wires) · [Containers and vessels](#containers-and-vessels) · [Tableware and small items](#tableware-and-small-items) · [Lighting](#lighting) · [Daemon Bone Armor](#daemon-bone-armor) · [Wyrm Bone Armor](#wyrm-bone-armor) · [House addons](#house-addons)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > An empty skill field is shown as **unknown**.
 
@@ -190,3 +189,5 @@ The column is named `Tinkering & Alchemy`, and each piece lists `95%`; it is not
 | Oven | 80% | 200 iron ingots |
 
 See also: [crafting](EU-Age-of-Power-Crafting), [armor](EU-Age-of-Power-Crafting-Armor), [Carpentry](EU-Age-of-Power-Crafting-Carpentry), [resources](EU-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

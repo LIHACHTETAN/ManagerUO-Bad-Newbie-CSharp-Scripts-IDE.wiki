@@ -4,11 +4,9 @@
 
 [これらのコマンドについて](#これらのコマンドについて) · [主なコマンド](#主なコマンド) · [ベンダー](#ベンダー) · [一般コマンド](#一般コマンド) · [通信](#通信) · [クラフト](#クラフト) · [キャラクターとスキル](#キャラクターとスキル) · [収監時間とステータス](#収監時間とステータス) · [ペット操作](#ペット操作) · [家屋操作](#家屋操作) · [船の操作](#船の操作) · [銀行口座](#銀行口座) · [ギルド](#ギルド) · [その他のキャラクターコマンド](#その他のキャラクターコマンド)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## これらのコマンドについて
 
-Age of Power のコマンドは、ゲーム内でキャラクターが発言するフレーズです。ClassicUO は通常の発言パケットとしてサーバーへ送り、サーバーが文字列をコマンドとして扱うか通常の発言として扱うかを判断します。Basic IDE Runtime API の一部ではないため、[Basic API マニュアル](JA-API-Manual)には追加しないでください。
 
 安全にコピーできるよう、コマンドの接頭辞には通常の ASCII アポストロフィ `'` を使います。
 
@@ -20,17 +18,11 @@ Age of Power のコマンドは、ゲーム内でキャラクターが発言す�
 'pc status
 ```
 
-### Basic スクリプトからコマンドを呼び出す
 
 文字列を発言としてサーバーへ送るために `UO.Say` を使います。
 
-```basic
-SUB Main()
-    UO.Say("'pc status")
-END SUB
-```
 
-サーバーコマンドにローカル呼び出し `UO.Exec(...)` を使わないでください。これは Basic Runtime コマンド用です。
+
 
 ## 主なコマンド
 
@@ -227,3 +219,5 @@ END SUB
 | `'pc unlock <password>` | 銀行アクセスのロックを解除します。Wiki やスクリプトにパスワードを書き込んだり保存したりしないでください。 |
 
 関連項目: [Age of Power](JA-Age-of-Power)、[クエスト](JA-Age-of-Power-Quests)、[クラフトとリソース](JA-Age-of-Power-Crafting)、[日本語ガイド](Manual-JA)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

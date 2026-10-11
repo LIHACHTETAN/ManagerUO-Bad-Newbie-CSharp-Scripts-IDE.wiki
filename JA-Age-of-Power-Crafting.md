@@ -4,7 +4,6 @@
 
 [完全カタログ](#完全カタログ) · [レシピの読み方](#レシピの読み方) · [サーバーの一括クラフトコマンド](#サーバーの一括クラフトコマンド) · [不明な情報](#不明な情報) · [重要な変更](#重要な変更)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## 完全カタログ
 
@@ -56,3 +55,5 @@
 - Improved Heavy Yew と Improved Bracelet、03.05.2023
 
 関連項目: [Age of Power](JA-Age-of-Power)、[クエスト](JA-Age-of-Power-Quests)、[リソース](JA-Age-of-Power-Resources)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

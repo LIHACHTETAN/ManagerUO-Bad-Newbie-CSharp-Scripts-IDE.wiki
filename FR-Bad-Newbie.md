@@ -1,6 +1,5 @@
 # Réglages Bad Newbie
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 Ouvrez **Options → Bad Newbie**. Les modifications sont appliquées avec **Apply** et enregistrées dans la zone appropriée du profil du personnage ou des réglages globaux.
 
@@ -47,3 +46,5 @@ Weapon Damage utilise uniquement des sources confirmées, dans cet ordre: status
 ## Automatisation et options expérimentales
 
 Bad Newbie contient aussi les règles AutoLoot, AutoBuy et AutoSell, ainsi que des options comme Auto Open Doors, click automove et la gestion des raccourcis UO standard. Auto Open Doors agit sur le serial concret d’une porte avant le pas et limite la répétition pour la même porte à environ 500 ms. Les cases Experimental sont conservées avec **Apply**.
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

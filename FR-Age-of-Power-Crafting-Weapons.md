@@ -4,7 +4,6 @@
 
 [Armes ordinaires de Blacksmithing](#armes-ordinaires-de-blacksmithing) · [Ouvrages en Golden](#ouvrages-en-golden) · [Bowcraft — bows](#bowcraft--bows) · [Bowcraft — crossbows](#bowcraft--crossbows) · [Blood Crossbow](#blood-crossbow) · [Chaîne d’armes Arcane](#chaîne-darmes-arcane) · [Objets uniques non fabricables](#objets-uniques-non-fabricables)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [Galerie des objets fabriqués →](FR-Age-of-Power-Crafting-Weapons-Gallery)
 
@@ -124,3 +123,5 @@ Les armes doivent avoir le même type, le même niveau et la même lifetime. Typ
 `Cold Bow`, `Venomstrike`, `Orc’s Blade` et `Secret Wizard’s Hat` sont du loot et non des recettes ordinaires. `Elven Glefa` et `Dragon bone bow` exigent un instruction scroll, mais leurs recettes complètes sont inconnues.
 
 Voir aussi : [artisanat](FR-Age-of-Power-Crafting), [Carpentry](FR-Age-of-Power-Crafting-Carpentry), [Tinkering](FR-Age-of-Power-Crafting-Tinkering), [ressources](FR-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

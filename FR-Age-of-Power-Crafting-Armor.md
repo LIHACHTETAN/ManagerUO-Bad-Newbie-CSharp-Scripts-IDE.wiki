@@ -4,7 +4,6 @@
 
 [Armures en métal ordinaire](#armures-en-métal-ordinaire) · [Ring Mail](#ring-mail) · [Chain Mail](#chain-mail) · [Plate Mail](#plate-mail) · [Cuir ordinaire](#cuir-ordinaire) · [Cuir coloré](#cuir-coloré) · [Ensembles spéciaux](#ensembles-spéciaux)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Le matériau indiqué sur une ligne signifie que chaque pièce exige le nombre d’ingots précisé pour ce matériau.
 
@@ -144,3 +143,5 @@ Schéma commun des quantités : `Cap 2`, `Gloves 3`, `Gorget 4`, `Sleeves 6`, `L
 | Wyrm leather | Le patch ajoute `Wyrm leather kilt`, `Wyrm leather female studded` et `Wyrm leather boots` ; les outils de Tailor sont utilisés sur du normal leather, tandis que le colored leather doit se trouver dans le backpack. Les compétences, quantités et propriétés sont inconnues. |
 
 Voir aussi : [artisanat](FR-Age-of-Power-Crafting), [Tinkering et bone armor](FR-Age-of-Power-Crafting-Tinkering), [ressources](FR-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

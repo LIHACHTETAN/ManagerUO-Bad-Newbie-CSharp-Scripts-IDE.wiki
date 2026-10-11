@@ -1,6 +1,5 @@
 # Bad Newbie: обзор возможностей
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 
 
@@ -54,3 +53,5 @@
 - [Hover Cards и Info Bar](Hover-Cards-and-Info-Bar)
 - [Индикаторы каста и движение](Cast-Indicators-and-Movement)
 - [Настройки и профили](Settings-and-Profiles)
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

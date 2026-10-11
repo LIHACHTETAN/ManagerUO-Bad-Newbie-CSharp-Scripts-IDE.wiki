@@ -1,18 +1,15 @@
 # UO.InfoColor
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+void UO.InfoColor();
+void UO.InfoColor(object? arg0);
+```
 
 Печатает известный hue объекта.
-
-## Точный синтаксис
-
-```text
-UO.InfoColor() -> Unit
-UO.InfoColor(object:Any) -> Unit
-```
 
 ## Параметры
 
@@ -20,108 +17,11 @@ UO.InfoColor(object:Any) -> Unit
 
 ## Возвращает
 
-Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+void — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
 ## Поведение
 
 - ExecuteLegacyManualAlias читает bridge.GetColor, форматирует 0x с X4 и выводит через SystemMessage. Для значения Integer используйте GetColor; результат этой команды не возвращает hue.
 - Читается локальный цвет; неизвестный объект даёт значение GetColor по правилам bridge (обычно 0). Нулевой hue сам по себе не доказывает отсутствие объекта.
 
-### Внутренние функции: от вызова до результата
-
-Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
-
-#### 1. ExecuteLegacyManualAlias
-
-Печатает известный hue объекта.
-
-ExecuteLegacyManualAlias читает bridge.GetColor, форматирует 0x с X4 и выводит через SystemMessage. Для значения Integer используйте GetColor; результат этой команды не возвращает hue.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
-
-#### 2. GetColor
-
-ExecuteLegacyManualAlias читает bridge.GetColor, форматирует 0x с X4 и выводит через SystemMessage. Для значения Integer используйте GetColor; результат этой команды не возвращает hue.
-
-Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetColor`.
-
-Читается локальный цвет; неизвестный объект даёт значение GetColor по правилам bridge (обычно 0). Нулевой hue сам по себе не доказывает отсутствие объекта.
-
-
-## Примеры
-
-### Прямой вызов
-
-```vb
-# Прямой вызов
-#
-# Печатает известный hue объекта.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # Печатает известный hue объекта.
-
-    # Печатает известный hue объекта.
-    UO.InfoColor()
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Печатает известный hue объекта.
-
-### Явный вариант
-
-```vb
-# Явный вариант
-#
-# Печатает известный hue объекта.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # ExecuteLegacyManualAlias читает bridge.GetColor, форматирует 0x с X4 и выводит через
-    # SystemMessage. Для значения Integer используйте GetColor; результат этой команды не возвращает
-    # hue.
-
-    # ExecuteLegacyManualAlias читает bridge.GetColor, форматирует 0x с X4 и выводит через SystemMessage. Для значения Integer используйте GetColor; результат этой команды не возвращает hue.
-    UO.InfoColor("self")
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- ExecuteLegacyManualAlias читает bridge.GetColor, форматирует 0x с X4 и выводит через SystemMessage. Для значения Integer используйте GetColor; результат этой команды не возвращает hue.
-
-### Полная вспомогательная функция
-
-```vb
-# Полная вспомогательная функция
-#
-# Печатает известный hue объекта.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # Читается локальный цвет; неизвестный объект даёт значение GetColor по правилам bridge (обычно
-    # 0). Нулевой hue сам по себе не доказывает отсутствие объекта.
-
-    # Читается локальный цвет; неизвестный объект даёт значение GetColor по правилам bridge (обычно 0). Нулевой hue сам по себе не доказывает отсутствие объекта.
-    If UO.Exists("lasttarget") Then
-        UO.InfoColor("lasttarget")
-    End If
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Читается локальный цвет; неизвестный объект даёт значение GetColor по правилам bridge (обычно 0). Нулевой hue сам по себе не доказывает отсутствие объекта.
-
----
-
-[ru](API-UO-InfoColor)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

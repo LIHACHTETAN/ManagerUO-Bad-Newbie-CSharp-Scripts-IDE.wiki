@@ -4,7 +4,6 @@
 
 [Розділи](#розділи) · [Важливо про команди](#важливо-про-команди)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 Тут зібрана ігрова інформація сервера **Age of Power**: команди, квести, NPC, координати, крафт, ресурси та зображення предметів.
 
@@ -28,6 +27,7 @@
 
 ## Важливо про команди
 
-Команди Age of Power надсилаються серверу як мовлення. Вони не є командами локальної консолі ClassicUO і не входять до [API Manual](UA-API-Manual). У Basic-скрипті для них використовується `UO.Say(...)`.
 
 Див. також: [безпека та правила серверів](Manual-UA).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

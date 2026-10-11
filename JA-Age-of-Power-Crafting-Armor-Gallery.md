@@ -4,7 +4,6 @@
 
 [Iron 製防具](#iron-製防具) · [Ring Mail 防具](#ring-mail-防具) · [Chain Mail 防具](#chain-mail-防具) · [Plate Mail 防具](#plate-mail-防具) · [通常の革](#通常の革) · [色付きの革](#色付きの革) · [特別なクラフトセット](#特別なクラフトセット)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Age of Power のクラフト成果物ギャラリーです。素材は完成品として表示しません。
 
@@ -360,3 +359,5 @@
 |---|---|
 | ![Dwarven Armor set — Age of Power の作製品](images/aop/crafting/armor/dwarven-armor-set.png) | **Dwarven Armor set** |
 | ![Elven Armor set — Age of Power の作製品](images/aop/crafting/armor/elven-armor-set.png) | **Elven Armor set** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

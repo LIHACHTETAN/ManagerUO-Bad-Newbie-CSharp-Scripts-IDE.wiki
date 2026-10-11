@@ -4,7 +4,6 @@
 
 [工具與法杖](#工具與法杖) · [Carpentry 頁面列出的 Blacksmith 盾牌](#carpentry-頁面列出的-blacksmith-盾牌) · [家具](#家具) · [椅子與長椅](#椅子與長椅) · [Carpentry 盾牌與其他物品](#carpentry-盾牌與其他物品) · [附加物件](#附加物件)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Age of Power 製作成果圖庫。材料不會顯示為成品。
 
@@ -69,3 +68,5 @@
 | 圖片 | 製作成果 |
 |---|---|
 | ![Bulletin Board — Boards 100 — Age of Power](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

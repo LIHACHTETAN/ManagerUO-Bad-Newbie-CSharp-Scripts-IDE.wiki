@@ -4,9 +4,8 @@
 
 [章節](#章節) · [指令的重要說明](#指令的重要說明)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-本節單獨介紹 **Age of Power** 遊戲伺服器，不屬於 ClassicUO 與 Basic IDE 文件的內容。
+本節單獨介紹 **Age of Power** 遊戲伺服器，不屬於 ClassicUO 與 C# Scripts IDE 文件的內容。
 
 ## 章節
 
@@ -28,6 +27,7 @@
 
 ## 指令的重要說明
 
-Age of Power 指令會以角色發言的形式傳送至伺服器。它們不是 ClassicUO 的本機控制台指令，也不屬於 [Basic API Manual](ZH-API-Manual)。Basic 腳本會使用 `UO.Say(...)` 傳送這些指令。
 
 另請參閱：[繁體中文指南](Manual-ZH)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

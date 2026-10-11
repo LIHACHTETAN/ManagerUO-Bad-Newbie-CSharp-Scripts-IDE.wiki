@@ -4,7 +4,6 @@
 
 [Prendas de Tailoring](#prendas-de-tailoring) · [Alchemy](#alchemy) · [Elixires de resistencia mágica](#elixires-de-resistencia-mágica) · [Cooking](#cooking)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Galería de resultados de fabricación de Age of Power. Los ingredientes no aparecen como objetos terminados.
 
@@ -153,3 +152,5 @@
 | ![Fried Eggs — Age of Power](images/aop/crafting/consumables/fried-eggs.gif) | **Fried Eggs** |
 | ![Leg of Lamb — Age of Power](images/aop/crafting/consumables/leg-of-lamb.gif) | **Leg of Lamb** |
 | ![Cut of ribs — Age of Power](images/aop/crafting/consumables/cut-of-ribs.gif) | **Cut of ribs** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

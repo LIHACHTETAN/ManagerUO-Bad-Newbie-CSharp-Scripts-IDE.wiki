@@ -4,7 +4,6 @@
 
 [Catálogo completo](#catálogo-completo) · [Cómo leer las recetas](#cómo-leer-las-recetas) · [Comandos del servidor para fabricación en serie](#comandos-del-servidor-para-fabricación-en-serie) · [Información no disponible](#información-no-disponible) · [Cambios importantes](#cambios-importantes)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Catálogo completo
 
@@ -56,3 +55,5 @@ Después de iniciar manualmente una receta válida, la lista de comandos ofrece:
 - Improved Heavy Yew e Improved Bracelet, 03.05.2023
 
 Véase también: [Age of Power](ES-Age-of-Power), [misiones](ES-Age-of-Power-Quests), [recursos](ES-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

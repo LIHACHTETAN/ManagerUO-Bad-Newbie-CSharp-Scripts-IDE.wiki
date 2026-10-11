@@ -4,7 +4,6 @@
 
 [Teile und Mechanismen](#teile-und-mechanismen) · [Schlüssel](#schlüssel) · [Gewöhnlicher und goldener Schmuck](#gewöhnlicher-und-goldener-schmuck) · [Regenerationsringe](#regenerationsringe) · [Attributsschmuck](#attributsschmuck) · [Carpentry-Werkzeuge](#carpentry-werkzeuge) · [Werkzeuge](#werkzeuge) · [Drähte](#drähte) · [Behälter und Gefäße](#behälter-und-gefäße) · [Geschirr und Kleinteile](#geschirr-und-kleinteile) · [Beleuchtung](#beleuchtung) · [Daemon Bone Armor](#daemon-bone-armor) · [Wyrm Bone Armor](#wyrm-bone-armor) · [Haus-Addons](#haus-addons)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Ein leeres Fertigkeitsfeld wird als **unbekannt** angezeigt.
 
@@ -190,3 +189,5 @@ Die Spalte heißt `Tinkering & Alchemy`, und für jedes Teil steht `95%`; ob bei
 | Oven | 80% | 200 iron ingots |
 
 Siehe auch: [Herstellung](DE-Age-of-Power-Crafting), [Rüstungen](DE-Age-of-Power-Crafting-Armor), [Carpentry](DE-Age-of-Power-Crafting-Carpentry), [Ressourcen](DE-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

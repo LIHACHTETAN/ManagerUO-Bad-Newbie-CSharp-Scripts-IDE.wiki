@@ -4,7 +4,6 @@
 
 [Quick navigation](#quick-navigation) · [아이템](#아이템) · [Detailed item cards](#detailed-item-cards) · [Как пользоваться](#как-пользоваться)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 제조법, 재료, 스킬 및 획득처로 이동하는 통합 아이템 색인입니다.
 
@@ -3246,3 +3245,5 @@
 4. Unknown NPC, quest or tool data is marked explicitly and is not inferred.
 
 See also: [직업별 제조법](KO-Age-of-Power-Crafting).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

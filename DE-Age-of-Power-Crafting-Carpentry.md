@@ -4,7 +4,6 @@
 
 [Bretter](#bretter) · [Tische und Theken](#tische-und-theken) · [Behälter und Möbel](#behälter-und-möbel) · [Stühle und Bänke](#stühle-und-bänke) · [Möbel aus farbigen Brettern](#möbel-aus-farbigen-brettern) · [Piano-Teile](#piano-teile) · [Schilder](#schilder) · [Schilde und sonstige Gegenstände](#schilde-und-sonstige-gegenstände) · [Stäbe und Werkzeuge](#stäbe-und-werkzeuge) · [Addons](#addons)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Optische Varianten mit demselben Namen und Rezept stehen gemeinsam in einer Zeile mit Angabe der Variantenanzahl.
 
@@ -181,3 +180,5 @@ Nicht aufgeführte Eigenschaften und Attributsanforderungen sind unbekannt.
 Der Gegenstand heißt `Folded blanket poo`; ob es sich um einen Tippfehler handelt, ist unbekannt.
 
 Siehe auch: [Herstellung](DE-Age-of-Power-Crafting), [Waffen](DE-Age-of-Power-Crafting-Weapons), [Tinkering](DE-Age-of-Power-Crafting-Tinkering), [Ressourcen](DE-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

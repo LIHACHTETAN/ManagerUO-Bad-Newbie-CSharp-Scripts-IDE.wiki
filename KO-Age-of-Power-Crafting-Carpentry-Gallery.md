@@ -4,7 +4,6 @@
 
 [도구와 지팡이](#도구와-지팡이) · [Carpentry 페이지에 나온 Blacksmith 방패](#carpentry-페이지에-나온-blacksmith-방패) · [가구](#가구) · [의자와 벤치](#의자와-벤치) · [Carpentry 방패와 기타 물품](#carpentry-방패와-기타-물품) · [추가 설치물](#추가-설치물)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Age of Power 제작 결과 갤러리입니다. 재료는 완성품으로 표시하지 않습니다.
 
@@ -69,3 +68,5 @@
 | 이미지 | 제작 결과 |
 |---|---|
 | ![Bulletin Board — Boards 100 — Age of Power](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

@@ -1,6 +1,5 @@
 # Bad Newbie 功能與設定
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 **Options → Bad Newbie** 集中管理介面、世界顯示、移動與部分自動化選項。修改後按 **Apply**；屬於角色的設定會寫入對應角色設定檔，全域設定則由安裝目錄共用。
 
@@ -73,3 +72,5 @@ Weapon Damage 只顯示能確認的資料，優先順序為：伺服器擴充狀
 - FPS 是安裝層級設定，套用後應跨角色和重新啟動保留。
 
 若功能與上述行為不同，先確認沒有混用舊版檔案，再查看[疑難排解](ZH-Troubleshooting)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

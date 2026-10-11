@@ -1,1051 +1,753 @@
-# Команды и значения A–Z
-
-[Главная](Home) › [Справочник API](Runtime-API-Reference) › A–Z
-
-Выберите первую букву названия **без префикса UO.** Например, `UO.FindType` находится под **F**. Для поиска по тексту нажмите **Ctrl+F**.
-
-Вызываемых команд: **813**. В указатель также включены константы и специальные значения.
-
-<a id="alphabet"></a>
-## Перейти к букве
-
-[A](API-Index-A) · [B](API-Index-B) · [C](API-Index-C) · [D](API-Index-D) · [E](API-Index-E) · [F](API-Index-F) · [G](API-Index-G) · [H](API-Index-H) · [I](API-Index-I) · [J](API-Index-J) · [K](API-Index-K) · [L](API-Index-L) · [M](API-Index-M) · [N](API-Index-N) · [O](API-Index-O) · [P](API-Index-P) · [Q](API-Index-Q) · [R](API-Index-R) · [S](API-Index-S) · [T](API-Index-T) · [U](API-Index-U) · [V](API-Index-V) · [W](API-Index-W) · [X](API-Index-X) · [Y](API-Index-Y) · [Z](API-Index-Z)
-
-[По игровой задаче](UO-API-by-Topic) · [Только команды](Runtime-API-All-Commands) · [Константы](Constants-and-Special-Values)
-
-<a id="letter-a"></a>
-## A
-
-- [above](API-above)
-- [Abs](API-Abs)
-- [UO.ActivateHandle](API-UO-ActivateHandle)
-- [UO.AddChatUserIgnore](API-UO-AddChatUserIgnore)
-- [UO.AddDir](API-UO-AddDir)
-- [UO.AddFigure](API-UO-AddFigure)
-- [UO.AddFindList](API-UO-AddFindList)
-- [UO.AddGate](API-UO-AddGate)
-- [UO.AddGumpIgnoreByID](API-UO-AddGumpIgnoreByID)
-- [UO.AddGumpIgnoreBySerial](API-UO-AddGumpIgnoreBySerial)
-- [UO.AddIgnoreList](API-UO-AddIgnoreList)
-- [UO.AddJournalIgnore](API-UO-AddJournalIgnore)
-- [UO.AddObject](API-UO-AddObject)
-- [UO.AddRecall](API-UO-AddRecall)
-- [UO.AddStep](API-UO-AddStep)
-- [UO.AddToJournal](API-UO-AddToJournal)
-- [UO.AddToSystemJournal](API-UO-AddToSystemJournal)
-- [UO.AddToSystemJournalEx](API-UO-AddToSystemJournalEx)
-- [UO.AddType](API-UO-AddType)
-- [UO.AddUserStatic](API-UO-AddUserStatic)
-- [UO.Alarm](API-UO-Alarm)
-- [UO.Alive](API-UO-Alive)
-- [alive](API-Alive)
-- [all](API-all)
-- [UO.AllPrice](API-UO-AllPrice)
-- [UO.AlwaysRun](API-UO-AlwaysRun)
-- [UO.ApiNameExists](API-UO-ApiNameExists)
-- [UO.ApiParameterExists](API-UO-ApiParameterExists)
-- [UO.ApiSignatureExists](API-UO-ApiSignatureExists)
-- [UO.Arm](API-UO-Arm)
-- [UO.Armor](API-UO-Armor)
-- [Arms](API-Arms)
-- [ArrayContains](API-ArrayContains)
-- [ASC](API-ASC)
-- [Atn](API-Atn)
-- [UO.Attack](API-UO-Attack)
-- [UO.AttackNearest](API-UO-AttackNearest)
-- [UO.AutoBuy](API-UO-AutoBuy)
-- [UO.AutoBuyEx](API-UO-AutoBuyEx)
-- [UO.AutoMenu](API-UO-AutoMenu)
-- [UO.AutoSell](API-UO-AutoSell)
-
-[Открыть отдельно: A →](API-Index-A)
-
-<a id="letter-b"></a>
-## B
-
-- [UO.Backpack](API-UO-Backpack)
-- [backpack](API-backpack)
-- [BackpackLayer](API-BackpackLayer)
-- [UO.BandageSelf](API-UO-BandageSelf)
-- [Bank](API-Bank)
-- [BasicMod](API-BasicMod)
-- [BasicXor](API-BasicXor)
-- [Beard](API-Beard)
-- [below](API-below)
-- [UO.BookClearText](API-UO-BookClearText)
-- [UO.BookGetPageText](API-UO-BookGetPageText)
-- [UO.BookSetHeader](API-UO-BookSetHeader)
-- [UO.BookSetPageText](API-UO-BookSetPageText)
-- [UO.BookSetText](API-UO-BookSetText)
-- [UO.Bow](API-UO-Bow)
-- [UO.BoxHack](API-UO-BoxHack)
-- [Bpack](API-Bpack)
-- [Brace](API-Brace)
-- [Bracelet](API-Bracelet)
-- [UO.Buy](API-UO-Buy)
-
-[Открыть отдельно: B →](API-Index-B)
-
-<a id="letter-c"></a>
-## C
-
-- [UO.CalcDir](API-UO-CalcDir)
-- [UO.CallSub](API-UO-CallSub)
-- [UO.CancelAllMenuHooks](API-UO-CancelAllMenuHooks)
-- [UO.CancelGump](API-UO-CancelGump)
-- [UO.CancelMenu](API-UO-CancelMenu)
-- [UO.CancelMove](API-UO-CancelMove)
-- [UO.CancelTarget](API-UO-CancelTarget)
-- [UO.CancelTrade](API-UO-CancelTrade)
-- [UO.CancelWaitTarget](API-UO-CancelWaitTarget)
-- [UO.CanChangeName](API-UO-CanChangeName)
-- [UO.Cast](API-UO-Cast)
-- [UO.CastAbility](API-UO-CastAbility)
-- [UO.CastToObject](API-UO-CastToObject)
-- [CBool](API-CBool)
-- [CDbl](API-CDbl)
-- [UO.ChangeJournalLength](API-UO-ChangeJournalLength)
-- [UO.ChangeProfile](API-UO-ChangeProfile)
-- [UO.CharacterTitle](API-UO-CharacterTitle)
-- [UO.CharName](API-UO-CharName)
-- [UO.CharPrint](API-UO-CharPrint)
-- [UO.CharTitle](API-UO-CharTitle)
-- [UO.CheckLag](API-UO-CheckLag)
-- [UO.CheckLOS](API-UO-CheckLOS)
-- [Chr](API-Chr)
-- [CInt](API-CInt)
-- [UO.CircleTrans](API-UO-CircleTrans)
-- [UO.ClearBadLocationList](API-UO-ClearBadLocationList)
-- [UO.ClearBadObjectList](API-UO-ClearBadObjectList)
-- [UO.ClearChatUserIgnore](API-UO-ClearChatUserIgnore)
-- [UO.ClearClassMask](API-UO-ClearClassMask)
-- [UO.ClearContextMenu](API-UO-ClearContextMenu)
-- [UO.ClearFigures](API-UO-ClearFigures)
-- [UO.ClearFindList](API-UO-ClearFindList)
-- [UO.ClearGumpsIgnore](API-UO-ClearGumpsIgnore)
-- [UO.ClearIgnoreList](API-UO-ClearIgnoreList)
-- [UO.ClearInfoWindow](API-UO-ClearInfoWindow)
-- [UO.ClearJournal](API-UO-ClearJournal)
-- [UO.ClearJournalIgnore](API-UO-ClearJournalIgnore)
-- [UO.ClearShopList](API-UO-ClearShopList)
-- [UO.ClearSystemJournal](API-UO-ClearSystemJournal)
-- [UO.ClearUserStatics](API-UO-ClearUserStatics)
-- [UO.Click](API-UO-Click)
-- [UO.ClickOnObject](API-UO-ClickOnObject)
-- [UO.ClientHide](API-UO-ClientHide)
-- [UO.ClientInfo](API-UO-ClientInfo)
-- [UO.ClientMarkChar](API-UO-ClientMarkChar)
-- [UO.ClientPath](API-UO-ClientPath)
-- [UO.ClientPrint](API-UO-ClientPrint)
-- [UO.ClientPrintEx](API-UO-ClientPrintEx)
-- [UO.ClientProfilePath](API-UO-ClientProfilePath)
-- [UO.ClientRequestObjectTarget](API-UO-ClientRequestObjectTarget)
-- [UO.ClientRequestTileTarget](API-UO-ClientRequestTileTarget)
-- [UO.ClientTargetResponse](API-UO-ClientTargetResponse)
-- [UO.ClientTargetResponsePresent](API-UO-ClientTargetResponsePresent)
-- [CLng](API-CLng)
-- [Cloak](API-Cloak)
-- [UO.CloseClientGump](API-UO-CloseClientGump)
-- [UO.CloseClientUIWindow](API-UO-CloseClientUIWindow)
-- [UO.CloseHandle](API-UO-CloseHandle)
-- [UO.CloseMenu](API-UO-CloseMenu)
-- [UO.CloseSimpleGump](API-UO-CloseSimpleGump)
-- [UO.CloseUO](API-UO-CloseUO)
-- [UO.ColdResist](API-UO-ColdResist)
-- [UO.ColorPrint](API-UO-ColorPrint)
-- [UO.ConColor](API-UO-ConColor)
-- [UO.ConfirmTrade](API-UO-ConfirmTrade)
-- [UO.Connect](API-UO-Connect)
-- [UO.Connected](API-UO-Connected)
-- [UO.ConnectedTime](API-UO-ConnectedTime)
-- [UO.ConsoleEntryReply](API-UO-ConsoleEntryReply)
-- [UO.ConsoleEntryUnicodeReply](API-UO-ConsoleEntryUnicodeReply)
-- [UO.ConsolePrint](API-UO-ConsolePrint)
-- [UO.ContainerOf](API-UO-ContainerOf)
-- [UO.ContainerOff](API-UO-ContainerOff)
-- [contains](API-contains)
-- [UO.ConvertIntegerToFlags](API-UO-ConvertIntegerToFlags)
-- [Cos](API-Cos)
-- [UO.Count](API-UO-Count)
-- [UO.CountEx](API-UO-CountEx)
-- [UO.CountGround](API-UO-CountGround)
-- [CreateTimer](API-CreateTimer)
-- [CSng](API-CSng)
-- [CStr](API-CStr)
-
-[Открыть отдельно: C →](API-Index-C)
-
-<a id="letter-d"></a>
-## D
-
-- [UO.Date](API-UO-Date)
-- [UO.Dead](API-UO-Dead)
-- [dead](API-Dead)
-- [Delay](API-Delay)
-- [UO.DeleteFindList](API-UO-DeleteFindList)
-- [UO.DeleteIgnoreList](API-UO-DeleteIgnoreList)
-- [UO.DeleteJournal](API-UO-DeleteJournal)
-- [UO.DeleteObject](API-UO-DeleteObject)
-- [UO.Dex](API-UO-Dex)
-- [UO.Dexterity](API-UO-Dexterity)
-- [Dictionary](API-Dictionary)
-- [UO.Dir](API-UO-Dir)
-- [UO.Direction](API-UO-Direction)
-- [UO.Disarm](API-UO-Disarm)
-- [UO.Disconnect](API-UO-Disconnect)
-- [UO.DisconnectedTime](API-UO-DisconnectedTime)
-- [UO.Dismount](API-UO-Dismount)
-- [UO.Dist](API-UO-Dist)
-- [UO.Drag](API-UO-Drag)
-- [UO.DragItem](API-UO-DragItem)
-- [UO.Dress](API-UO-Dress)
-- [UO.DressSavedSet](API-UO-DressSavedSet)
-- [UO.DressSpeed](API-UO-DressSpeed)
-- [UO.Drop](API-UO-Drop)
-- [UO.DropCheckCoord](API-UO-DropCheckCoord)
-- [UO.DropDelay](API-UO-DropDelay)
-- [UO.DropHere](API-UO-DropHere)
-- [UO.DropItem](API-UO-DropItem)
-- [UO.Dump](API-UO-Dump)
-- [UO.Dye](API-UO-Dye)
-
-[Открыть отдельно: D →](API-Index-D)
-
-<a id="letter-e"></a>
-## E
-
-- [Ear](API-Ear)
-- [Earrings](API-Earrings)
-- [east](API-east)
-- [UO.EasyObject](API-UO-EasyObject)
-- [UO.EmoteAction](API-UO-EmoteAction)
-- [UO.EmptyContainer](API-UO-EmptyContainer)
-- [UO.EnergyResist](API-UO-EnergyResist)
-- [UO.Equip](API-UO-Equip)
-- [UO.EquipDressSet](API-UO-EquipDressSet)
-- [UO.EquipItems](API-UO-EquipItems)
-- [UO.EquipLastWeapon](API-UO-EquipLastWeapon)
-- [UO.Equipt](API-UO-EquipT)
-- [UO.EUO2ID](API-UO-EUO2ID)
-- [UO.EUO2Inj](API-UO-EUO2Inj)
-- [UO.EUO2Type](API-UO-EUO2Type)
-- [UO.Exec](API-UO-Exec)
-- [UO.Exists](API-UO-Exists)
-- [Exp](API-Exp)
-- [UO.ExtChangeProfile](API-UO-ExtChangeProfile)
-- [UO.ExtendedInfo](API-UO-ExtendedInfo)
-
-[Открыть отдельно: E →](API-Index-E)
-
-<a id="letter-f"></a>
-## F
-
-- [Face](API-Face)
-- [false](API-false)
-- [far](API-far)
-- [File](API-File)
-- [UO.FillInfoWindow](API-UO-FillInfoWindow)
-- [UO.FillNewWindow](API-UO-FillNewWindow)
-- [UO.FilterSpeech](API-UO-FilterSpeech)
-- [UO.FilterWeather](API-UO-FilterWeather)
-- [UO.FindAnyType](API-UO-FindAnyType)
-- [UO.FindAtCoord](API-UO-FindAtCoord)
-- [UO.FindByNotoriety](API-UO-FindByNotoriety)
-- [UO.FindCount](API-UO-FindCount)
-- [UO.FindDistance](API-UO-FindDistance)
-- [UO.FindFullQuantity](API-UO-FindFullQuantity)
-- [UO.FindItem](API-UO-FindItem)
-- [finditem](API-finditem)
-- [UO.FindList](API-UO-FindList)
-- [UO.FindMan](API-UO-FindMan)
-- [UO.FindMobile](API-UO-FindMobile)
-- [UO.FindNotoriety](API-UO-FindNotoriety)
-- [UO.FindQuantity](API-UO-FindQuantity)
-- [UO.FindType](API-UO-FindType)
-- [UO.FindTypeEx](API-UO-FindTypeEx)
-- [UO.FindTypesArrayEx](API-UO-FindTypesArrayEx)
-- [UO.FindVertical](API-UO-FindVertical)
-- [UO.FireResist](API-UO-FireResist)
-- [Fix](API-Fix)
-- [UO.FixTalk](API-UO-FixTalk)
-- [UO.FixWalk](API-UO-FixWalk)
-- [UO.Flying](API-UO-Flying)
-- [UO.Follow](API-UO-Follow)
-- [UO.Followers](API-UO-Followers)
-- [UO.FollowersMax](API-UO-FollowersMax)
-- [UO.FontColor](API-UO-FontColor)
-- [UO.Forget](API-UO-Forget)
-- [UO.FoundedParamId](API-UO-FoundedParamId)
-- [UO.Frozen](API-UO-Frozen)
-- [UO.FunRunning](API-UO-FunRunning)
-
-[Открыть отдельно: F →](API-Index-F)
-
-<a id="letter-g"></a>
-## G
-
-- [UO.GameServerIPString](API-UO-GameServerIPString)
-- [UO.GetAbilityID](API-UO-GetAbilityID)
-- [UO.GetAbilityName](API-UO-GetAbilityName)
-- [UO.GetActiveAbility](API-UO-GetActiveAbility)
-- [UO.GetAlive](API-UO-GetAlive)
-- [UO.GetAltName](API-UO-GetAltName)
-- [UO.GetArmor](API-UO-GetArmor)
-- [GetArrayLength](API-GetArrayLength)
-- [UO.GetArrayLength](API-UO-GetArrayLength)
-- [UO.GetARStatus](API-UO-GetARStatus)
-- [UO.GetAutoBuyDelay](API-UO-GetAutoBuyDelay)
-- [UO.GetAutoSellDelay](API-UO-GetAutoSellDelay)
-- [UO.GetBuffBarInfo](API-UO-GetBuffBarInfo)
-- [UO.GetCharsListForShard](API-UO-GetCharsListForShard)
-- [UO.GetCliloc](API-UO-GetCliloc)
-- [UO.GetClilocByID](API-UO-GetClilocByID)
-- [UO.GetColdResist](API-UO-GetColdResist)
-- [UO.GetColor](API-UO-GetColor)
-- [UO.GetContent](API-UO-GetContent)
-- [UO.GetContextMenu](API-UO-GetContextMenu)
-- [UO.GetDead](API-UO-GetDead)
-- [UO.GetDex](API-UO-GetDex)
-- [UO.GetDexterity](API-UO-GetDexterity)
-- [UO.GetDir](API-UO-GetDir)
-- [UO.GetDirection](API-UO-GetDirection)
-- [UO.GetDistance](API-UO-GetDistance)
-- [UO.GetEasyUO](API-UO-GetEasyUO)
-- [UO.GetEnergyResist](API-UO-GetEnergyResist)
-- [UO.GetEquipment](API-UO-GetEquipment)
-- [UO.GetFindedList](API-UO-GetFindedList)
-- [UO.GetFireResist](API-UO-GetFireResist)
-- [UO.GetFlags](API-UO-GetFlags)
-- [UO.GetFlying](API-UO-GetFlying)
-- [UO.GetFollowers](API-UO-GetFollowers)
-- [UO.GetFollowersMax](API-UO-GetFollowersMax)
-- [UO.GetFoundedText](API-UO-GetFoundedText)
-- [UO.GetFoundedTextColor](API-UO-GetFoundedTextColor)
-- [UO.GetFoundedTextID](API-UO-GetFoundedTextID)
-- [UO.GetFoundedTextIndex](API-UO-GetFoundedTextIndex)
-- [UO.GetFoundedTextSerial](API-UO-GetFoundedTextSerial)
-- [UO.GetFoundedTextTimer](API-UO-GetFoundedTextTimer)
-- [UO.GetFoundItems](API-UO-GetFoundItems)
-- [UO.GetFrozen](API-UO-GetFrozen)
-- [UO.GetGlobal](API-UO-GetGlobal)
-- [UO.GetGold](API-UO-GetGold)
-- [UO.GetGraphic](API-UO-GetGraphic)
-- [UO.GetGump](API-UO-GetGump)
-- [UO.GetGumpButtonsDescription](API-UO-GetGumpButtonsDescription)
-- [UO.GetGumpCount](API-UO-GetGumpCount)
-- [UO.GetGumpFullLines](API-UO-GetGumpFullLines)
-- [UO.GetGumpID](API-UO-GetGumpID)
-- [UO.GetGumpInfo](API-UO-GetGumpInfo)
-- [UO.GetGumpsCount](API-UO-GetGumpsCount)
-- [UO.GetGumpSerial](API-UO-GetGumpSerial)
-- [UO.GetGumpShortLines](API-UO-GetGumpShortLines)
-- [UO.GetGumpTextLines](API-UO-GetGumpTextLines)
-- [UO.GetHidden](API-UO-GetHidden)
-- [UO.GetHP](API-UO-GetHP)
-- [UO.GetIgnoreList](API-UO-GetIgnoreList)
-- [UO.GetInfo](API-UO-GetInfo)
-- [UO.GetInt](API-UO-GetInt)
-- [UO.GetIntelligence](API-UO-GetIntelligence)
-- [UO.GetJournal](API-UO-GetJournal)
-- [UO.GetJournalColor](API-UO-GetJournalColor)
-- [UO.GetJournalSerial](API-UO-GetJournalSerial)
-- [UO.GetLandscapeTile](API-UO-GetLandscapeTile)
-- [UO.GetLandTileAt](API-UO-GetLandTileAt)
-- [UO.GetLandTileData](API-UO-GetLandTileData)
-- [UO.GetLandTilesArray](API-UO-GetLandTilesArray)
-- [UO.GetLandTilesArrayEx](API-UO-GetLandTilesArrayEx)
-- [UO.GetLastMenuItems](API-UO-GetLastMenuItems)
-- [UO.GetLayer](API-UO-GetLayer)
-- [UO.GetLayerCount](API-UO-GetLayerCount)
-- [UO.GetLife](API-UO-GetLife)
-- [UO.GetLocked](API-UO-GetLocked)
-- [UO.GetLuck](API-UO-GetLuck)
-- [UO.GetMana](API-UO-GetMana)
-- [UO.GetMapCell](API-UO-GetMapCell)
-- [UO.GetMaxHP](API-UO-GetMaxHP)
-- [UO.GetMaxLife](API-UO-GetMaxLife)
-- [UO.GetMaxMana](API-UO-GetMaxMana)
-- [UO.GetMaxStam](API-UO-GetMaxStam)
-- [UO.GetMaxStamina](API-UO-GetMaxStamina)
-- [UO.GetMaxWeight](API-UO-GetMaxWeight)
-- [UO.GetMenuItems](API-UO-GetMenuItems)
-- [UO.GetMenuItemsEx](API-UO-GetMenuItemsEx)
-- [UO.GetMobile](API-UO-GetMobile)
-- [UO.GetMobiles](API-UO-GetMobiles)
-- [UO.GetMultiAllParts](API-UO-GetMultiAllParts)
-- [UO.GetMultiPartsAtPosition](API-UO-GetMultiPartsAtPosition)
-- [UO.GetMultis](API-UO-GetMultis)
-- [UO.GetName](API-UO-GetName)
-- [UO.GetNextStepZ](API-UO-GetNextStepZ)
-- [UO.GetNotoriety](API-UO-GetNotoriety)
-- [UO.GetParalisa](API-UO-GetParalisa)
-- [UO.GetParalysed](API-UO-GetParalysed)
-- [UO.GetParalyzed](API-UO-GetParalyzed)
-- [UO.GetParent](API-UO-GetParent)
-- [UO.GetPathArray](API-UO-GetPathArray)
-- [UO.GetPathArray3D](API-UO-GetPathArray3D)
-- [UO.GetPauseScriptOnDisconnectStatus](API-UO-GetPauseScriptOnDisconnectStatus)
-- [UO.GetPetsCurrent](API-UO-GetPetsCurrent)
-- [UO.GetPetsMax](API-UO-GetPetsMax)
-- [UO.GetPhysicalResist](API-UO-GetPhysicalResist)
-- [UO.GetPing](API-UO-GetPing)
-- [UO.GetPlayerStatusText](API-UO-GetPlayerStatusText)
-- [UO.GetPoisoned](API-UO-GetPoisoned)
-- [UO.GetPoisonResist](API-UO-GetPoisonResist)
-- [UO.GetPrice](API-UO-GetPrice)
-- [UO.GetProfile](API-UO-GetProfile)
-- [UO.GetQuantity](API-UO-GetQuantity)
-- [UO.GetQuestArrow](API-UO-GetQuestArrow)
-- [UO.GetRace](API-UO-GetRace)
-- [UO.GetResist](API-UO-GetResist)
-- [UO.GetResistCold](API-UO-GetResistCold)
-- [UO.GetResistEnergy](API-UO-GetResistEnergy)
-- [UO.GetResistFire](API-UO-GetResistFire)
-- [UO.GetResistPhysical](API-UO-GetResistPhysical)
-- [UO.GetResistPoison](API-UO-GetResistPoison)
-- [UO.GetRun](API-UO-GetRun)
-- [UO.GetRunMountTimer](API-UO-GetRunMountTimer)
-- [UO.GetRunUnMountTimer](API-UO-GetRunUnMountTimer)
-- [UO.GetScriptName](API-UO-GetScriptName)
-- [UO.GetScriptPath](API-UO-GetScriptPath)
-- [UO.GetScriptsCount](API-UO-GetScriptsCount)
-- [UO.GetScriptsList](API-UO-GetScriptsList)
-- [UO.GetScriptState](API-UO-GetScriptState)
-- [UO.GetSerial](API-UO-GetSerial)
-- [UO.GetSex](API-UO-GetSex)
-- [UO.GetShopList](API-UO-GetShopList)
-- [UO.GetSkillCap](API-UO-GetSkillCap)
-- [UO.GetSkillCurrentValue](API-UO-GetSkillCurrentValue)
-- [UO.GetSkillLockState](API-UO-GetSkillLockState)
-- [UO.GetSkillValue](API-UO-GetSkillValue)
-- [UO.GetStam](API-UO-GetStam)
-- [UO.GetStamina](API-UO-GetStamina)
-- [UO.GetStaticArt](API-UO-GetStaticArt)
-- [UO.GetStaticTileAt](API-UO-GetStaticTileAt)
-- [UO.GetStaticTileData](API-UO-GetStaticTileData)
-- [UO.GetStaticTiles](API-UO-GetStaticTiles)
-- [UO.GetStaticTilesArray](API-UO-GetStaticTilesArray)
-- [UO.GetStaticTilesArrayEx](API-UO-GetStaticTilesArrayEx)
-- [UO.GetStatLockState](API-UO-GetStatLockState)
-- [UO.GetStatus](API-UO-GetStatus)
-- [UO.GetStr](API-UO-GetStr)
-- [UO.GetStrength](API-UO-GetStrength)
-- [UO.GetSurfaceZ](API-UO-GetSurfaceZ)
-- [UO.GetTileFlags](API-UO-GetTileFlags)
-- [UO.GetTileHeight](API-UO-GetTileHeight)
-- [UO.GetTileLayer](API-UO-GetTileLayer)
-- [UO.GetTileName](API-UO-GetTileName)
-- [UO.GetTileXYM](API-UO-GetTileXYM)
-- [UO.GetTitle](API-UO-GetTitle)
-- [UO.GetTooltip](API-UO-GetTooltip)
-- [UO.GetTooltipRec](API-UO-GetTooltipRec)
-- [UO.GetTradeContainer](API-UO-GetTradeContainer)
-- [UO.GetTradeOpponent](API-UO-GetTradeOpponent)
-- [UO.GetTradeOpponentName](API-UO-GetTradeOpponentName)
-- [UO.GetType](API-UO-GetType)
-- [UO.GetUserCodepage](API-UO-GetUserCodepage)
-- [UO.GetUserStatic](API-UO-GetUserStatic)
-- [UO.GetUserStatics](API-UO-GetUserStatics)
-- [UO.GetWalkMountTimer](API-UO-GetWalkMountTimer)
-- [UO.GetWalkUnmountTimer](API-UO-GetWalkUnmountTimer)
-- [UO.GetWeaponAbilities](API-UO-GetWeaponAbilities)
-- [UO.GetWeight](API-UO-GetWeight)
-- [GetWord](API-GetWord)
-- [UO.GetWord](API-UO-GetWord)
-- [GetWordCount](API-GetWordCount)
-- [UO.GetWordCount](API-UO-GetWordCount)
-- [UO.GetWorldCell](API-UO-GetWorldCell)
-- [UO.GetWorldItems](API-UO-GetWorldItems)
-- [UO.GetWorldNum](API-UO-GetWorldNum)
-- [UO.GetWorldTilesArray](API-UO-GetWorldTilesArray)
-- [UO.GetX](API-UO-GetX)
-- [UO.GetY](API-UO-GetY)
-- [UO.GetYellowBar](API-UO-GetYellowBar)
-- [UO.GetZ](API-UO-GetZ)
-- [UO.GListClear](API-UO-GListClear)
-- [UO.GListGet](API-UO-GListGet)
-- [UO.GListPosName](API-UO-GListPosName)
-- [UO.GListPosValue](API-UO-GListPosValue)
-- [UO.GListSet](API-UO-GListSet)
-- [UO.GListSize](API-UO-GListSize)
-- [UO.GlobalChatActiveChannel](API-UO-GlobalChatActiveChannel)
-- [UO.GlobalChatChannelsList](API-UO-GlobalChatChannelsList)
-- [UO.GlobalChatJoinChannel](API-UO-GlobalChatJoinChannel)
-- [UO.GlobalChatLeaveChannel](API-UO-GlobalChatLeaveChannel)
-- [UO.GlobalChatSendMsg](API-UO-GlobalChatSendMsg)
-- [Gloves](API-Gloves)
-- [UO.Gold](API-UO-Gold)
-- [UO.Grab](API-UO-Grab)
-- [UO.Ground](API-UO-Ground)
-- [ground](API-ground)
-- [UO.GumpAutoCheckBox](API-UO-GumpAutoCheckBox)
-- [UO.GumpAutoRadiobutton](API-UO-GumpAutoRadiobutton)
-- [UO.GumpAutoTextEntry](API-UO-GumpAutoTextEntry)
-- [UO.GumpExists](API-UO-GumpExists)
-- [UO.GumpObject](API-UO-GumpObject)
-
-[Открыть отдельно: G →](API-Index-G)
-
-<a id="letter-h"></a>
-## H
-
-- [Hair](API-Hair)
-- [Hat](API-Hat)
-- [Helmet](API-Helmet)
-- [UO.Help](API-UO-Help)
-- [UO.HelpRequest](API-UO-HelpRequest)
-- [Hex](API-Hex)
-- [UO.Hex2Int](API-UO-Hex2Int)
-- [UO.Hidden](API-UO-Hidden)
-- [UO.Hide](API-UO-Hide)
-- [UO.HighJournal](API-UO-HighJournal)
-- [UO.HP](API-UO-HP)
-- [UO.HTTP_Body](API-UO-HTTP_Body)
-- [UO.HTTP_Get](API-UO-HTTP_Get)
-- [UO.HTTP_Header](API-UO-HTTP_Header)
-- [UO.HTTP_Post](API-UO-HTTP_Post)
-- [human](API-human)
-
-[Открыть отдельно: H →](API-Index-H)
-
-<a id="letter-i"></a>
-## I
-
-- [UO.Ignore](API-UO-Ignore)
-- [UO.IgnoreOff](API-UO-IgnoreOff)
-- [UO.IgnoreReset](API-UO-IgnoreReset)
-- [UO.Info](API-UO-Info)
-- [UO.InfoColor](API-UO-InfoColor)
-- [UO.InfoFindList](API-UO-InfoFindList)
-- [UO.InfoGump](API-UO-InfoGump)
-- [UO.InfoGumps](API-UO-InfoGumps)
-- [UO.InfoTile](API-UO-InfoTile)
-- [UO.Inj2EUO](API-UO-Inj2EUO)
-- [UO.InJournal](API-UO-InJournal)
-- [UO.InJournalBetweenTimes](API-UO-InJournalBetweenTimes)
-- [UO.InParty](API-UO-InParty)
-- [InStr](API-InStr)
-- [InStrRev](API-InStrRev)
-- [Int](API-Int)
-- [UO.Int](API-UO-Int)
-- [UO.Int2Hex](API-UO-Int2Hex)
-- [UO.Intelligence](API-UO-Intelligence)
-- [Invalid](API-Invalid)
-- [UO.InviteToParty](API-UO-InviteToParty)
-- [UO.IsActiveSpellAbility](API-UO-IsActiveSpellAbility)
-- [UO.IsAlive](API-UO-IsAlive)
-- [UO.IsContainer](API-UO-IsContainer)
-- [UO.IsDead](API-UO-IsDead)
-- [UO.IsFemale](API-UO-IsFemale)
-- [UO.IsFlying](API-UO-IsFlying)
-- [UO.IsFrozen](API-UO-IsFrozen)
-- [UO.IsGump](API-UO-IsGump)
-- [UO.IsGumpCanBeClosed](API-UO-IsGumpCanBeClosed)
-- [UO.IsHidden](API-UO-IsHidden)
-- [UO.IsHouse](API-UO-IsHouse)
-- [UO.IsMineTile](API-UO-IsMineTile)
-- [UO.IsMovable](API-UO-IsMovable)
-- [UO.IsMoving](API-UO-IsMoving)
-- [UO.IsNPC](API-UO-IsNpc)
-- [IsNumeric](API-IsNumeric)
-- [UO.IsObjectExists](API-UO-IsObjectExists)
-- [UO.IsOnline](API-UO-IsOnline)
-- [UO.IsParalysed](API-UO-IsParalysed)
-- [UO.IsParalyzed](API-UO-IsParalyzed)
-- [UO.IsPoisoned](API-UO-IsPoisoned)
-- [UO.IsRunning](API-UO-IsRunning)
-- [UO.IsTrade](API-UO-IsTrade)
-- [UO.IsTreeTile](API-UO-IsTreeTile)
-- [UO.IsWaitTargetActive](API-UO-IsWaitTargetActive)
-- [UO.IsWarMode](API-UO-IsWarMode)
-- [UO.IsWaterTile](API-UO-IsWaterTile)
-- [UO.IsWorldCellPassable](API-UO-IsWorldCellPassable)
-- [UO.IsYellowHits](API-UO-IsYellowHits)
-
-[Открыть отдельно: I →](API-Index-I)
-
-<a id="letter-j"></a>
-## J
-
-- [UO.Journal](API-UO-Journal)
-- [UO.JournalColor](API-UO-JournalColor)
-- [UO.JournalSerial](API-UO-JournalSerial)
-- [UO.JournalTimer](API-UO-JournalTimer)
-- [JsonBoolean](API-JsonBoolean)
-- [JsonKind](API-JsonKind)
-- [JsonLoad](API-JsonLoad)
-- [JsonNull](API-JsonNull)
-- [JsonParse](API-JsonParse)
-- [JsonSave](API-JsonSave)
-- [JsonStringify](API-JsonStringify)
-
-[Открыть отдельно: J →](API-Index-J)
-
-<a id="letter-k"></a>
-## K
-
-- [UO.KeyPress](API-UO-KeyPress)
-
-[Открыть отдельно: K →](API-Index-K)
-
-<a id="letter-l"></a>
-## L
-
-- [UO.LastAttack](API-UO-LastAttack)
-- [lastattack](API-lastattack)
-- [UO.LastContainer](API-UO-LastContainer)
-- [lastcorpse](API-lastcorpse)
-- [UO.LastGump](API-UO-LastGump)
-- [UO.LastJournalMessage](API-UO-LastJournalMessage)
-- [UO.LastMessage](API-UO-LastMessage)
-- [UO.LastObject](API-UO-LastObject)
-- [UO.LastStatus](API-UO-LastStatus)
-- [laststatus](API-laststatus)
-- [UO.LastStatusX](API-UO-LastStatusX)
-- [UO.LastStatusY](API-UO-LastStatusY)
-- [UO.LastStepQUsedDoor](API-UO-LastStepQUsedDoor)
-- [UO.LastTarget](API-UO-LastTarget)
-- [lasttarget](API-lasttarget)
-- [UO.LastTargetX](API-UO-LastTargetX)
-- [UO.LastTargetY](API-UO-LastTargetY)
-- [UO.LastTile](API-UO-LastTile)
-- [UO.Launch](API-UO-Launch)
-- [LCase](API-LCase)
-- [UO.LClick](API-UO-LClick)
-- [UO.LDblClick](API-UO-LDblClick)
-- [left](API-left)
-- [LeftHand](API-LeftHand)
-- [Legs](API-Legs)
-- [len](API-len)
-- [Lhand](API-Lhand)
-- [UO.Life](API-UO-Life)
-- [UO.Light](API-UO-Light)
-- [UO.LineCount](API-UO-LineCount)
-- [UO.LineID](API-UO-LineID)
-- [UO.LineIndex](API-UO-LineIndex)
-- [UO.LineMsgType](API-UO-LineMsgType)
-- [UO.LineName](API-UO-LineName)
-- [UO.LineTextColor](API-UO-LineTextColor)
-- [UO.LineTextFont](API-UO-LineTextFont)
-- [UO.LineTime](API-UO-LineTime)
-- [UO.LineType](API-UO-LineType)
-- [List](API-List)
-- [UO.LoadHotkeys](API-UO-LoadHotkeys)
-- [Log](API-Log)
-- [UO.LOSOptions](API-UO-LOSOptions)
-- [UO.LowJournal](API-UO-LowJournal)
-- [LTrim](API-LTrim)
-- [UO.Luck](API-UO-Luck)
-
-[Открыть отдельно: L →](API-Index-L)
-
-<a id="letter-m"></a>
-## M
-
-- [UO.MakeFakeItem](API-UO-MakeFakeItem)
-- [UO.Mana](API-UO-Mana)
-- [UO.MassMove](API-UO-MassMove)
-- [UO.MassPriceMove](API-UO-MassPriceMove)
-- [UO.MaxHP](API-UO-MaxHP)
-- [UO.MaxLife](API-UO-MaxLife)
-- [UO.MaxMana](API-UO-MaxMana)
-- [UO.MaxStam](API-UO-MaxStam)
-- [UO.MaxStamina](API-UO-MaxStamina)
-- [UO.MaxWeight](API-UO-MaxWeight)
-- [medium](API-medium)
-- [MemoryStream](API-MemoryStream)
-- [UO.MenuHookPresent](API-UO-MenuHookPresent)
-- [UO.MenuPresent](API-UO-MenuPresent)
-- [message](API-message)
-- [messagebox](API-messagebox)
-- [UO.Messenger](API-UO-Messenger)
-- [UO.MFGI](API-UO-MFGI)
-- [mid](API-mid)
-- [mob](API-mob)
-- [UO.MobileCanBeRenamed](API-UO-MobileCanBeRenamed)
-- [UO.Morph](API-UO-Morph)
-- [Mount](API-Mount)
-- [UO.Mount](API-UO-Mount)
-- [UO.Move](API-UO-Move)
-- [UO.moveBetweenTwoCorners](API-UO-moveBetweenTwoCorners)
-- [UO.MoveBoat](API-UO-MoveBoat)
-- [UO.moveCheckStamina](API-UO-moveCheckStamina)
-- [UO.moveExitOnDisconnect](API-UO-moveExitOnDisconnect)
-- [UO.moveHeuristicMult](API-UO-moveHeuristicMult)
-- [UO.MoveItem](API-UO-MoveItem)
-- [UO.MoveItems](API-UO-MoveItems)
-- [UO.MoveOff](API-UO-MoveOff)
-- [UO.MoveOn](API-UO-MoveOn)
-- [UO.moveOpenDoor](API-UO-moveOpenDoor)
-- [UO.MoverStop](API-UO-MoverStop)
-- [UO.moveThroughCorner](API-UO-moveThroughCorner)
-- [UO.moveThroughNPC](API-UO-moveThroughNPC)
-- [UO.moveTurnCost](API-UO-moveTurnCost)
-- [UO.MoveXY](API-UO-MoveXY)
-- [UO.MoveXYZ](API-UO-MoveXYZ)
-- [UO.Moving](API-UO-Moving)
-- [UO.Msg](API-UO-Msg)
-- [my](API-my)
-
-[Открыть отдельно: M →](API-Index-M)
-
-<a id="letter-n"></a>
-## N
-
-- [UO.Name](API-UO-Name)
-- [near](API-near)
-- [Neck](API-Neck)
-- [Necklace](API-Necklace)
-- [UO.NewMoveXY](API-UO-NewMoveXY)
-- [north](API-north)
-- [UO.Notoriety](API-UO-Notoriety)
-- [Now](API-Now)
-- [npc](API-npc)
-- [NRstk](API-NRstk)
-- [UO.NumGumpButton](API-UO-NumGumpButton)
-- [UO.NumGumpCheckBox](API-UO-NumGumpCheckBox)
-- [UO.NumGumpRadiobutton](API-UO-NumGumpRadiobutton)
-- [UO.NumGumpTextEntry](API-UO-NumGumpTextEntry)
-
-[Открыть отдельно: N →](API-Index-N)
-
-<a id="letter-o"></a>
-## O
-
-- [UO.ObjAtLayer](API-UO-ObjAtLayer)
-- [UO.ObjAtLayerEx](API-UO-ObjAtLayerEx)
-- [OneHanded](API-OneHanded)
-- [UO.Online](API-UO-Online)
-- [UO.OpenContainer](API-UO-OpenContainer)
-- [UO.OpenDoor](API-UO-OpenDoor)
-- [UO.OpenIDE](API-UO-OpenIDE)
-
-[Открыть отдельно: O →](API-Index-O)
-
-<a id="letter-p"></a>
-## P
-
-- [Pants](API-Pants)
-- [UO.Paralyzed](API-UO-Paralyzed)
-- [UO.PartyAcceptInvite](API-UO-PartyAcceptInvite)
-- [UO.PartyCanLootMe](API-UO-PartyCanLootMe)
-- [UO.PartyDeclineInvite](API-UO-PartyDeclineInvite)
-- [UO.PartyLeave](API-UO-PartyLeave)
-- [UO.PartyMembersList](API-UO-PartyMembersList)
-- [UO.PartyPrivateMessageTo](API-UO-PartyPrivateMessageTo)
-- [UO.PartySay](API-UO-PartySay)
-- [UO.PauseResumeScript](API-UO-PauseResumeScript)
-- [UO.PetsCurrent](API-UO-PetsCurrent)
-- [UO.PetsMax](API-UO-PetsMax)
-- [UO.PhysicalResist](API-UO-PhysicalResist)
-- [UO.Picking](API-UO-Picking)
-- [UO.PlayWav](API-UO-PlayWav)
-- [UO.PMove](API-UO-PMove)
-- [UO.Poison](API-UO-Poison)
-- [UO.Poisoned](API-UO-Poisoned)
-- [UO.PoisonResist](API-UO-PoisonResist)
-- [UO.PredictedDirection](API-UO-PredictedDirection)
-- [UO.PredictedX](API-UO-PredictedX)
-- [UO.PredictedY](API-UO-PredictedY)
-- [UO.PredictedZ](API-UO-PredictedZ)
-- [UO.Press](API-UO-Press)
-- [UO.Print](API-UO-Print)
-- [UO.PrivateGetTile](API-UO-PrivateGetTile)
-- [UO.ProfileName](API-UO-ProfileName)
-- [UO.ProfileShardName](API-UO-ProfileShardName)
-- [UO.ProxyIP](API-UO-ProxyIP)
-- [UO.ProxyPort](API-UO-ProxyPort)
-
-[Открыть отдельно: P →](API-Index-P)
-
-<a id="letter-q"></a>
-## Q
-
-- [UO.QuestRequest](API-UO-QuestRequest)
-
-[Открыть отдельно: Q →](API-Index-Q)
-
-<a id="letter-r"></a>
-## R
-
-- [UO.Race](API-UO-Race)
-- [UO.Random](API-UO-Random)
-- [UO.RClick](API-UO-RClick)
-- [UO.RDblClick](API-UO-RDblClick)
-- [UO.ReadStaticsXY](API-UO-ReadStaticsXY)
-- [UO.ReceiveObjectName](API-UO-ReceiveObjectName)
-- [remain](API-remain)
-- [UO.RemoveEarrings](API-UO-RemoveEarrings)
-- [UO.RemoveFigure](API-UO-RemoveFigure)
-- [UO.RemoveFromParty](API-UO-RemoveFromParty)
-- [UO.RemoveHat](API-UO-RemoveHat)
-- [UO.RemoveNeckless](API-UO-RemoveNeckless)
-- [UO.RemoveRing](API-UO-RemoveRing)
-- [UO.RemoveUserStatic](API-UO-RemoveUserStatic)
-- [UO.Rename](API-UO-Rename)
-- [UO.RenameMobile](API-UO-RenameMobile)
-- [Replace](API-Replace)
-- [UO.ReqProfile](API-UO-ReqProfile)
-- [UO.RequestContextMenu](API-UO-RequestContextMenu)
-- [UO.RequestStats](API-UO-RequestStats)
-- [UO.ReqVirtuesGump](API-UO-ReqVirtuesGump)
-- [UO.Resend](API-UO-Resend)
-- [UO.ResetProfile](API-UO-ResetProfile)
-- [UO.ResistCold](API-UO-ResistCold)
-- [UO.ResistEnergy](API-UO-ResistEnergy)
-- [UO.ResistFire](API-UO-ResistFire)
-- [UO.ResistPhysical](API-UO-ResistPhysical)
-- [UO.ResistPoison](API-UO-ResistPoison)
-- [RGB](API-RGB)
-- [Rhand](API-Rhand)
-- [right](API-right)
-- [RightHand](API-RightHand)
-- [Ring](API-Ring)
-- [Rnd](API-Rnd)
-- [Robe](API-Robe)
-- [Round](API-Round)
-- [Rstk](API-Rstk)
-- [RTrim](API-RTrim)
-
-[Открыть отдельно: R →](API-Index-R)
-
-<a id="letter-s"></a>
-## S
-
-- [UO.Salute](API-UO-Salute)
-- [UO.SaveConfig](API-UO-SaveConfig)
-- [UO.SaveHotkeys](API-UO-SaveHotkeys)
-- [UO.Say](API-UO-Say)
-- [UO.SayU](API-UO-SayU)
-- [UO.ScanInt](API-UO-ScanInt)
-- [UO.SelectGump](API-UO-SelectGump)
-- [UO.SelectIgnoreList](API-UO-SelectIgnoreList)
-- [UO.Self](API-UO-Self)
-- [self](API-self)
-- [Sell](API-Sell)
-- [UO.Sell](API-UO-Sell)
-- [UO.SendGumpSelect](API-UO-SendGumpSelect)
-- [UO.SendShopReply](API-UO-SendShopReply)
-- [UO.ServerPrint](API-UO-ServerPrint)
-- [UO.Set](API-UO-Set)
-- [UO.SetARExtParams](API-UO-SetARExtParams)
-- [UO.SetArm](API-UO-SetArm)
-- [UO.SetARStatus](API-UO-SetARStatus)
-- [UO.SetAutoBuyDelay](API-UO-SetAutoBuyDelay)
-- [UO.SetAutoSellDelay](API-UO-SetAutoSellDelay)
-- [UO.SetBadLocation](API-UO-SetBadLocation)
-- [UO.SetBadObject](API-UO-SetBadObject)
-- [UO.SetCatchBag](API-UO-SetCatchBag)
-- [UO.SetClassMask](API-UO-SetClassMask)
-- [UO.SetContextMenuHook](API-UO-SetContextMenuHook)
-- [UO.SetDefault](API-UO-SetDefault)
-- [UO.SetDress](API-UO-SetDress)
-- [UO.SetDressSpeed](API-UO-SetDressSpeed)
-- [UO.SetEasyUO](API-UO-SetEasyUO)
-- [UO.SetEvent](API-UO-SetEvent)
-- [UO.SetEventProc](API-UO-SetEventProc)
-- [UO.SetGlobal](API-UO-SetGlobal)
-- [UO.SetGump](API-UO-SetGump)
-- [UO.SetJournalLine](API-UO-SetJournalLine)
-- [UO.SetMulPath](API-UO-SetMulPath)
-- [UO.SetPauseScriptOnDisconnectStatus](API-UO-SetPauseScriptOnDisconnectStatus)
-- [UO.SetRec](API-UO-SetRec)
-- [UO.SetReceivingContainer](API-UO-SetReceivingContainer)
-- [UO.SetRunMountTimer](API-UO-SetRunMountTimer)
-- [UO.SetRunUnmountTimer](API-UO-SetRunUnmountTimer)
-- [UO.SetScriptName](API-UO-SetScriptName)
-- [UO.SetSeason](API-UO-SetSeason)
-- [UO.SetShowZ](API-UO-SetShowZ)
-- [UO.SetSilentMode](API-UO-SetSilentMode)
-- [UO.SetSkillLockState](API-UO-SetSkillLockState)
-- [UO.SetStatLockState](API-UO-SetStatLockState)
-- [UO.SetStatState](API-UO-SetStatState)
-- [UO.SetWalkMountTimer](API-UO-SetWalkMountTimer)
-- [UO.SetWalkUnmountTimer](API-UO-SetWalkUnmountTimer)
-- [UO.SetWarMode](API-UO-SetWarMode)
-- [UO.Sex](API-UO-Sex)
-- [Sgn](API-Sgn)
-- [UO.ShardName](API-UO-ShardName)
-- [UO.ShardPath](API-UO-ShardPath)
-- [Shirt](API-Shirt)
-- [Shoes](API-Shoes)
-- [UO.Shop](API-UO-Shop)
-- [ShopBuy](API-ShopBuy)
-- [ShopBuyRestock](API-ShopBuyRestock)
-- [ShopSell](API-ShopSell)
-- [UO.ShowJournal](API-UO-ShowJournal)
-- [UO.ShutdownWindows](API-UO-ShutdownWindows)
-- [Sin](API-Sin)
-- [UO.SkillLockState](API-UO-SkillLockState)
-- [UO.SkillVal](API-UO-SkillVal)
-- [Skirt](API-Skirt)
-- [sleep](API-sleep)
-- [UO.Snap](API-UO-Snap)
-- [UO.Snoop](API-UO-Snoop)
-- [UO.Sound](API-UO-Sound)
-- [south](API-south)
-- [Space](API-Space)
-- [UO.Specmove](API-UO-Specmove)
-- [Sqr](API-Sqr)
-- [UO.Stam](API-UO-Stam)
-- [UO.Stamina](API-UO-Stamina)
-- [UO.StartScript](API-UO-StartScript)
-- [UO.StealthCnt](API-UO-StealthCnt)
-- [UO.Step](API-UO-Step)
-- [UO.StepQ](API-UO-StepQ)
-- [UO.StopAllScripts](API-UO-StopAllScripts)
-- [UO.StopBoat](API-UO-StopBoat)
-- [UO.StopScript](API-UO-StopScript)
-- [UO.Str](API-UO-Str)
-- [str](API-Str)
-- [StrComp](API-StrComp)
-- [UO.Strength](API-UO-Strength)
-- [String](API-String)
-- [UO.SubExists](API-UO-SubExists)
-
-[Открыть отдельно: S →](API-Index-S)
-
-<a id="letter-t"></a>
-## T
-
-- [Talisman](API-Talisman)
-- [Tan](API-Tan)
-- [UO.Target](API-UO-Target)
-- [UO.TargetByResource](API-UO-TargetByResource)
-- [UO.TargetID](API-UO-TargetID)
-- [UO.Targeting](API-UO-Targeting)
-- [UO.TargetPresent](API-UO-TargetPresent)
-- [UO.TargetToObject](API-UO-TargetToObject)
-- [UO.TargetToTile](API-UO-TargetToTile)
-- [UO.TargetToXYZ](API-UO-TargetToXYZ)
-- [UO.Terminate](API-UO-Terminate)
-- [UO.TerminateAll](API-UO-TerminateAll)
-- [UO.TextClear](API-UO-TextClear)
-- [UO.TextClose](API-UO-TextClose)
-- [UO.TextOpen](API-UO-TextOpen)
-- [UO.TextPrint](API-UO-TextPrint)
-- [UO.TicksAnim](API-UO-TicksAnim)
-- [UO.TicksDead](API-UO-TicksDead)
-- [UO.TicksSkill](API-UO-TicksSkill)
-- [UO.TicksSpell](API-UO-TicksSpell)
-- [UO.TicksTarget](API-UO-TicksTarget)
-- [UO.TicksUse](API-UO-TicksUse)
-- [UO.Time](API-UO-Time)
-- [Timer](API-Timer)
-- [UO.Timer](API-UO-Timer)
-- [UO.ToggleFly](API-UO-ToggleFly)
-- [Torso](API-Torso)
-- [UO.Track](API-UO-Track)
-- [UO.TradeCheck](API-UO-TradeCheck)
-- [UO.TradeContainer](API-UO-TradeContainer)
-- [UO.TradeCount](API-UO-TradeCount)
-- [UO.TradeName](API-UO-TradeName)
-- [UO.TradeOpponent](API-UO-TradeOpponent)
-- [Trim](API-Trim)
-- [true](API-true)
-- [Tunic](API-Tunic)
-- [TwoHanded](API-TwoHanded)
-
-[Открыть отдельно: T →](API-Index-T)
-
-<a id="letter-u"></a>
-## U
-
-- [UCase](API-UCase)
-- [UO.Undress](API-UO-Undress)
-- [UO.Unequip](API-UO-Unequip)
-- [UO.UnequipItems](API-UO-UnequipItems)
-- [UO.UnsetArm](API-UO-UnsetArm)
-- [UO.UnsetCatchBag](API-UO-UnsetCatchBag)
-- [UO.UnsetDress](API-UO-UnsetDress)
-- [UO.UnsetReceivingContainer](API-UO-UnsetReceivingContainer)
-- [UO.UOAMessage](API-UO-UOAMessage)
-- [UO.UOSay](API-UO-UOSay)
-- [UO.UOSayColor](API-UO-UOSayColor)
-- [UO.UpdateFigure](API-UO-UpdateFigure)
-- [UO.UpdateObject](API-UO-UpdateObject)
-- [UO.UseAbility](API-UO-UseAbility)
-- [UO.UseFromGround](API-UO-UseFromGround)
-- [UO.UseItemOnMobile](API-UO-UseItemOnMobile)
-- [UO.UseObject](API-UO-UseObject)
-- [UO.UseOtherPaperdollScroll](API-UO-UseOtherPaperdollScroll)
-- [UO.UsePrimaryAbility](API-UO-UsePrimaryAbility)
-- [UO.UseProxy](API-UO-UseProxy)
-- [UO.UseRec](API-UO-UseRec)
-- [UO.UserObject](API-UO-UserObject)
-- [UO.UserStaticExists](API-UO-UserStaticExists)
-- [UO.UseSecondaryAbility](API-UO-UseSecondaryAbility)
-- [UO.UseSelfPaperdollScroll](API-UO-UseSelfPaperdollScroll)
-- [UO.UseSkill](API-UO-UseSkill)
-- [UO.UseType](API-UO-UseType)
-- [UO.UseVirtue](API-UO-UseVirtue)
-- [UO.UseWorldObject](API-UO-UseWorldObject)
-
-[Открыть отдельно: U →](API-Index-U)
-
-<a id="letter-v"></a>
-## V
-
-- [val](API-val)
-- [UO.VendorMenu](API-UO-VendorMenu)
-- [UO.Version](API-UO-Version)
-
-[Открыть отдельно: V →](API-Index-V)
-
-<a id="letter-w"></a>
-## W
-
-- [Waist](API-Waist)
-- [UO.Wait](API-UO-Wait)
-- [wait](API-wait)
-- [UO.WaitForClientTargetResponse](API-UO-WaitForClientTargetResponse)
-- [UO.WaitForTarget](API-UO-WaitForTarget)
-- [UO.WaitGump](API-UO-WaitGump)
-- [UO.WaitGumpCheck](API-UO-WaitGumpCheck)
-- [UO.WaitGumpEntry](API-UO-WaitGumpEntry)
-- [UO.Waiting](API-UO-Waiting)
-- [UO.WaitingForJournalText](API-UO-WaitingForJournalText)
-- [UO.WaitingForMenu](API-UO-WaitingForMenu)
-- [UO.WaitingMenu](API-UO-WaitingMenu)
-- [UO.WaitJournalLine](API-UO-WaitJournalLine)
-- [UO.WaitJournalLineSystem](API-UO-WaitJournalLineSystem)
-- [UO.WaitMenu](API-UO-WaitMenu)
-- [UO.WaitTarget](API-UO-WaitTarget)
-- [UO.WaitTargetGround](API-UO-WaitTargetGround)
-- [UO.WaitTargetLast](API-UO-WaitTargetLast)
-- [UO.WaitTargetObject](API-UO-WaitTargetObject)
-- [UO.WaitTargetObjectType](API-UO-WaitTargetObjectType)
-- [UO.WaitTargetSelf](API-UO-WaitTargetSelf)
-- [UO.WaitTargetTile](API-UO-WaitTargetTile)
-- [UO.WaitTargetType](API-UO-WaitTargetType)
-- [UO.WaitTargetXYZ](API-UO-WaitTargetXYZ)
-- [UO.WaitTextEntry](API-UO-WaitTextEntry)
-- [UO.WarMode](API-UO-WarMode)
-- [UO.WarTargetID](API-UO-WarTargetID)
-- [UO.WearItem](API-UO-WearItem)
-- [UO.Weight](API-UO-Weight)
-- [west](API-west)
-- [UO.WorldNum](API-UO-WorldNum)
-
-[Открыть отдельно: W →](API-Index-W)
-
-<a id="letter-x"></a>
-## X
-
-- [UO.X](API-UO-X)
-
-[Открыть отдельно: X →](API-Index-X)
-
-<a id="letter-y"></a>
-## Y
-
-- [UO.Y](API-UO-Y)
-
-[Открыть отдельно: Y →](API-Index-Y)
-
-<a id="letter-z"></a>
-## Z
-
-- [UO.Z](API-UO-Z)
-
-[Открыть отдельно: Z →](API-Index-Z)
+# Игровой API C# — алфавитный указатель
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+
+Каталог создан из C#-оболочки: **747 имён**, **1150 перегрузок**.
+
+- [UO.ActivateHandle](API-UO-ActivateHandle) — 1
+- [UO.AddChatUserIgnore](API-UO-AddChatUserIgnore) — 1
+- [UO.AddDir](API-UO-AddDir) — 1
+- [UO.AddFigure](API-UO-AddFigure) — 1
+- [UO.AddFindList](API-UO-AddFindList) — 2
+- [UO.AddGate](API-UO-AddGate) — 1
+- [UO.AddGumpIgnoreByID](API-UO-AddGumpIgnoreByID) — 1
+- [UO.AddGumpIgnoreBySerial](API-UO-AddGumpIgnoreBySerial) — 1
+- [UO.AddIgnoreList](API-UO-AddIgnoreList) — 2
+- [UO.AddJournalIgnore](API-UO-AddJournalIgnore) — 1
+- [UO.AddObject](API-UO-AddObject) — 2
+- [UO.AddRecall](API-UO-AddRecall) — 1
+- [UO.AddStep](API-UO-AddStep) — 1
+- [UO.AddToJournal](API-UO-AddToJournal) — 1
+- [UO.AddToSystemJournal](API-UO-AddToSystemJournal) — 1
+- [UO.AddToSystemJournalEx](API-UO-AddToSystemJournalEx) — 1
+- [UO.AddType](API-UO-AddType) — 2
+- [UO.AddUserStatic](API-UO-AddUserStatic) — 2
+- [UO.Alarm](API-UO-Alarm) — 1
+- [UO.Alive](API-UO-Alive) — 2
+- [UO.AllPrice](API-UO-AllPrice) — 3
+- [UO.AlwaysRun](API-UO-AlwaysRun) — 2
+- [UO.ApiNameExists](API-UO-ApiNameExists) — 1
+- [UO.ApiParameterExists](API-UO-ApiParameterExists) — 1
+- [UO.ApiSignatureExists](API-UO-ApiSignatureExists) — 1
+- [UO.Arm](API-UO-Arm) — 1
+- [UO.Armor](API-UO-Armor) — 1
+- [UO.Attack](API-UO-Attack) — 1
+- [UO.AttackNearest](API-UO-AttackNearest) — 9
+- [UO.AutoBuy](API-UO-AutoBuy) — 1
+- [UO.AutoBuyEx](API-UO-AutoBuyEx) — 1
+- [UO.AutoMenu](API-UO-AutoMenu) — 1
+- [UO.AutoSell](API-UO-AutoSell) — 1
+- [UO.Backpack](API-UO-Backpack) — 1
+- [UO.BandageSelf](API-UO-BandageSelf) — 1
+- [UO.BookClearText](API-UO-BookClearText) — 1
+- [UO.BookGetPageText](API-UO-BookGetPageText) — 1
+- [UO.BookSetHeader](API-UO-BookSetHeader) — 1
+- [UO.BookSetPageText](API-UO-BookSetPageText) — 1
+- [UO.BookSetText](API-UO-BookSetText) — 1
+- [UO.Bow](API-UO-Bow) — 1
+- [UO.BoxHack](API-UO-BoxHack) — 1
+- [UO.Buy](API-UO-Buy) — 5
+- [UO.CalcDir](API-UO-CalcDir) — 1
+- [UO.CallSub](API-UO-CallSub) — 1
+- [UO.CancelAllMenuHooks](API-UO-CancelAllMenuHooks) — 1
+- [UO.CancelGump](API-UO-CancelGump) — 2
+- [UO.CancelMenu](API-UO-CancelMenu) — 1
+- [UO.CancelMove](API-UO-CancelMove) — 1
+- [UO.CancelTarget](API-UO-CancelTarget) — 1
+- [UO.CancelTrade](API-UO-CancelTrade) — 1
+- [UO.CancelWaitTarget](API-UO-CancelWaitTarget) — 1
+- [UO.CanChangeName](API-UO-CanChangeName) — 1
+- [UO.Cast](API-UO-Cast) — 1
+- [UO.CastAbility](API-UO-CastAbility) — 1
+- [UO.CastToObject](API-UO-CastToObject) — 1
+- [UO.ChangeJournalLength](API-UO-ChangeJournalLength) — 1
+- [UO.ChangeProfile](API-UO-ChangeProfile) — 1
+- [UO.CharacterTitle](API-UO-CharacterTitle) — 1
+- [UO.CharName](API-UO-CharName) — 1
+- [UO.CharPrint](API-UO-CharPrint) — 2
+- [UO.CharTitle](API-UO-CharTitle) — 1
+- [UO.CheckLag](API-UO-CheckLag) — 3
+- [UO.CheckLOS](API-UO-CheckLOS) — 1
+- [UO.CircleTrans](API-UO-CircleTrans) — 2
+- [UO.ClearBadLocationList](API-UO-ClearBadLocationList) — 1
+- [UO.ClearBadObjectList](API-UO-ClearBadObjectList) — 1
+- [UO.ClearChatUserIgnore](API-UO-ClearChatUserIgnore) — 1
+- [UO.ClearClassMask](API-UO-ClearClassMask) — 2
+- [UO.ClearContextMenu](API-UO-ClearContextMenu) — 1
+- [UO.ClearFigures](API-UO-ClearFigures) — 1
+- [UO.ClearFindList](API-UO-ClearFindList) — 2
+- [UO.ClearGumpsIgnore](API-UO-ClearGumpsIgnore) — 1
+- [UO.ClearIgnoreList](API-UO-ClearIgnoreList) — 2
+- [UO.ClearInfoWindow](API-UO-ClearInfoWindow) — 1
+- [UO.ClearJournal](API-UO-ClearJournal) — 1
+- [UO.ClearJournalIgnore](API-UO-ClearJournalIgnore) — 1
+- [UO.ClearShopList](API-UO-ClearShopList) — 1
+- [UO.ClearSystemJournal](API-UO-ClearSystemJournal) — 1
+- [UO.ClearUserStatics](API-UO-ClearUserStatics) — 1
+- [UO.Click](API-UO-Click) — 1
+- [UO.ClickOnObject](API-UO-ClickOnObject) — 1
+- [UO.ClientHide](API-UO-ClientHide) — 1
+- [UO.ClientInfo](API-UO-ClientInfo) — 1
+- [UO.ClientMarkChar](API-UO-ClientMarkChar) — 1
+- [UO.ClientPath](API-UO-ClientPath) — 1
+- [UO.ClientPrint](API-UO-ClientPrint) — 1
+- [UO.ClientPrintEx](API-UO-ClientPrintEx) — 1
+- [UO.ClientProfilePath](API-UO-ClientProfilePath) — 1
+- [UO.ClientRequestObjectTarget](API-UO-ClientRequestObjectTarget) — 1
+- [UO.ClientRequestTileTarget](API-UO-ClientRequestTileTarget) — 1
+- [UO.ClientTargetResponse](API-UO-ClientTargetResponse) — 1
+- [UO.ClientTargetResponsePresent](API-UO-ClientTargetResponsePresent) — 1
+- [UO.CloseClientGump](API-UO-CloseClientGump) — 1
+- [UO.CloseClientUIWindow](API-UO-CloseClientUIWindow) — 1
+- [UO.CloseHandle](API-UO-CloseHandle) — 1
+- [UO.CloseMenu](API-UO-CloseMenu) — 1
+- [UO.CloseSimpleGump](API-UO-CloseSimpleGump) — 1
+- [UO.CloseUO](API-UO-CloseUO) — 1
+- [UO.ColdResist](API-UO-ColdResist) — 1
+- [UO.ColorPrint](API-UO-ColorPrint) — 1
+- [UO.ConColor](API-UO-ConColor) — 1
+- [UO.ConfirmTrade](API-UO-ConfirmTrade) — 1
+- [UO.Connect](API-UO-Connect) — 1
+- [UO.Connected](API-UO-Connected) — 1
+- [UO.ConnectedTime](API-UO-ConnectedTime) — 1
+- [UO.ConsoleEntryReply](API-UO-ConsoleEntryReply) — 1
+- [UO.ConsoleEntryUnicodeReply](API-UO-ConsoleEntryUnicodeReply) — 1
+- [UO.ConsolePrint](API-UO-ConsolePrint) — 1
+- [UO.ContainerOf](API-UO-ContainerOf) — 1
+- [UO.ContainerOff](API-UO-ContainerOff) — 1
+- [UO.ConvertIntegerToFlags](API-UO-ConvertIntegerToFlags) — 1
+- [UO.Count](API-UO-Count) — 3
+- [UO.CountEx](API-UO-CountEx) — 1
+- [UO.CountGround](API-UO-CountGround) — 2
+- [UO.Date](API-UO-Date) — 1
+- [UO.Dead](API-UO-Dead) — 2
+- [UO.DeleteFindList](API-UO-DeleteFindList) — 3
+- [UO.DeleteIgnoreList](API-UO-DeleteIgnoreList) — 3
+- [UO.DeleteJournal](API-UO-DeleteJournal) — 2
+- [UO.DeleteObject](API-UO-DeleteObject) — 1
+- [UO.Dex](API-UO-Dex) — 1
+- [UO.Dexterity](API-UO-Dexterity) — 1
+- [UO.Dir](API-UO-Dir) — 1
+- [UO.Direction](API-UO-Direction) — 1
+- [UO.Disarm](API-UO-Disarm) — 1
+- [UO.Disconnect](API-UO-Disconnect) — 1
+- [UO.DisconnectedTime](API-UO-DisconnectedTime) — 1
+- [UO.Dismount](API-UO-Dismount) — 1
+- [UO.Dist](API-UO-Dist) — 1
+- [UO.Drag](API-UO-Drag) — 4
+- [UO.DragItem](API-UO-DragItem) — 1
+- [UO.Dress](API-UO-Dress) — 1
+- [UO.DressSavedSet](API-UO-DressSavedSet) — 1
+- [UO.DressSpeed](API-UO-DressSpeed) — 2
+- [UO.Drop](API-UO-Drop) — 4
+- [UO.DropCheckCoord](API-UO-DropCheckCoord) — 2
+- [UO.DropDelay](API-UO-DropDelay) — 2
+- [UO.DropHere](API-UO-DropHere) — 1
+- [UO.DropItem](API-UO-DropItem) — 1
+- [UO.Dump](API-UO-Dump) — 2
+- [UO.Dye](API-UO-Dye) — 2
+- [UO.EasyObject](API-UO-EasyObject) — 2
+- [UO.EmoteAction](API-UO-EmoteAction) — 1
+- [UO.EmptyContainer](API-UO-EmptyContainer) — 3
+- [UO.EnergyResist](API-UO-EnergyResist) — 1
+- [UO.Equip](API-UO-Equip) — 1
+- [UO.EquipDressSet](API-UO-EquipDressSet) — 1
+- [UO.EquipItems](API-UO-EquipItems) — 1
+- [UO.EquipLastWeapon](API-UO-EquipLastWeapon) — 1
+- [UO.Equipt](API-UO-Equipt) — 1
+- [UO.EquipT](API-UO-EquipT) — 1
+- [UO.EUO2ID](API-UO-EUO2ID) — 1
+- [UO.EUO2Inj](API-UO-EUO2Inj) — 1
+- [UO.EUO2Type](API-UO-EUO2Type) — 1
+- [UO.Exec](API-UO-Exec) — 1
+- [UO.Exists](API-UO-Exists) — 1
+- [UO.ExtChangeProfile](API-UO-ExtChangeProfile) — 3
+- [UO.ExtendedInfo](API-UO-ExtendedInfo) — 1
+- [UO.FillInfoWindow](API-UO-FillInfoWindow) — 1
+- [UO.FillNewWindow](API-UO-FillNewWindow) — 1
+- [UO.FilterSpeech](API-UO-FilterSpeech) — 2
+- [UO.FilterWeather](API-UO-FilterWeather) — 2
+- [UO.FindAnyType](API-UO-FindAnyType) — 31
+- [UO.FindAtCoord](API-UO-FindAtCoord) — 1
+- [UO.FindByNotoriety](API-UO-FindByNotoriety) — 31
+- [UO.FindCount](API-UO-FindCount) — 2
+- [UO.FindDistance](API-UO-FindDistance) — 2
+- [UO.FindFullQuantity](API-UO-FindFullQuantity) — 1
+- [UO.FindItem](API-UO-FindItem) — 1
+- [UO.FindList](API-UO-FindList) — 7
+- [UO.FindMan](API-UO-FindMan) — 8
+- [UO.FindMobile](API-UO-FindMobile) — 6
+- [UO.FindNotoriety](API-UO-FindNotoriety) — 6
+- [UO.FindQuantity](API-UO-FindQuantity) — 1
+- [UO.FindType](API-UO-FindType) — 14
+- [UO.FindTypeEx](API-UO-FindTypeEx) — 1
+- [UO.FindTypesArrayEx](API-UO-FindTypesArrayEx) — 1
+- [UO.FindVertical](API-UO-FindVertical) — 2
+- [UO.FireResist](API-UO-FireResist) — 1
+- [UO.FixTalk](API-UO-FixTalk) — 1
+- [UO.FixWalk](API-UO-FixWalk) — 1
+- [UO.Flying](API-UO-Flying) — 2
+- [UO.Follow](API-UO-Follow) — 7
+- [UO.Followers](API-UO-Followers) — 1
+- [UO.FollowersMax](API-UO-FollowersMax) — 1
+- [UO.FontColor](API-UO-FontColor) — 1
+- [UO.Forget](API-UO-Forget) — 1
+- [UO.FoundedParamId](API-UO-FoundedParamId) — 1
+- [UO.Frozen](API-UO-Frozen) — 2
+- [UO.FunRunning](API-UO-FunRunning) — 1
+- [UO.GameServerIPString](API-UO-GameServerIPString) — 1
+- [UO.GetAbilityID](API-UO-GetAbilityID) — 1
+- [UO.GetAbilityName](API-UO-GetAbilityName) — 1
+- [UO.GetActiveAbility](API-UO-GetActiveAbility) — 1
+- [UO.GetAlive](API-UO-GetAlive) — 2
+- [UO.GetAltName](API-UO-GetAltName) — 1
+- [UO.GetArmor](API-UO-GetArmor) — 1
+- [UO.GetArrayLength](API-UO-GetArrayLength) — 1
+- [UO.GetARStatus](API-UO-GetARStatus) — 1
+- [UO.GetAutoBuyDelay](API-UO-GetAutoBuyDelay) — 1
+- [UO.GetAutoSellDelay](API-UO-GetAutoSellDelay) — 1
+- [UO.GetBuffBarInfo](API-UO-GetBuffBarInfo) — 1
+- [UO.GetCharsListForShard](API-UO-GetCharsListForShard) — 1
+- [UO.GetCliloc](API-UO-GetCliloc) — 1
+- [UO.GetClilocByID](API-UO-GetClilocByID) — 1
+- [UO.GetColdResist](API-UO-GetColdResist) — 1
+- [UO.GetColor](API-UO-GetColor) — 2
+- [UO.GetContent](API-UO-GetContent) — 1
+- [UO.GetContextMenu](API-UO-GetContextMenu) — 1
+- [UO.GetDead](API-UO-GetDead) — 2
+- [UO.GetDex](API-UO-GetDex) — 2
+- [UO.GetDexterity](API-UO-GetDexterity) — 1
+- [UO.GetDir](API-UO-GetDir) — 2
+- [UO.GetDirection](API-UO-GetDirection) — 2
+- [UO.GetDistance](API-UO-GetDistance) — 4
+- [UO.GetEasyUO](API-UO-GetEasyUO) — 1
+- [UO.GetEnergyResist](API-UO-GetEnergyResist) — 1
+- [UO.GetEquipment](API-UO-GetEquipment) — 1
+- [UO.GetFindedList](API-UO-GetFindedList) — 1
+- [UO.GetFireResist](API-UO-GetFireResist) — 1
+- [UO.GetFlags](API-UO-GetFlags) — 1
+- [UO.GetFlying](API-UO-GetFlying) — 2
+- [UO.GetFollowers](API-UO-GetFollowers) — 1
+- [UO.GetFollowersMax](API-UO-GetFollowersMax) — 1
+- [UO.GetFoundedText](API-UO-GetFoundedText) — 1
+- [UO.GetFoundedTextColor](API-UO-GetFoundedTextColor) — 1
+- [UO.GetFoundedTextID](API-UO-GetFoundedTextID) — 1
+- [UO.GetFoundedTextIndex](API-UO-GetFoundedTextIndex) — 1
+- [UO.GetFoundedTextSerial](API-UO-GetFoundedTextSerial) — 1
+- [UO.GetFoundedTextTimer](API-UO-GetFoundedTextTimer) — 1
+- [UO.GetFoundItems](API-UO-GetFoundItems) — 1
+- [UO.GetFrozen](API-UO-GetFrozen) — 2
+- [UO.GetGlobal](API-UO-GetGlobal) — 2
+- [UO.GetGold](API-UO-GetGold) — 1
+- [UO.GetGraphic](API-UO-GetGraphic) — 2
+- [UO.GetGump](API-UO-GetGump) — 3
+- [UO.GetGumpButtonsDescription](API-UO-GetGumpButtonsDescription) — 1
+- [UO.GetGumpCount](API-UO-GetGumpCount) — 1
+- [UO.GetGumpFullLines](API-UO-GetGumpFullLines) — 1
+- [UO.GetGumpID](API-UO-GetGumpID) — 1
+- [UO.GetGumpInfo](API-UO-GetGumpInfo) — 1
+- [UO.GetGumpsCount](API-UO-GetGumpsCount) — 1
+- [UO.GetGumpSerial](API-UO-GetGumpSerial) — 1
+- [UO.GetGumpShortLines](API-UO-GetGumpShortLines) — 1
+- [UO.GetGumpTextLines](API-UO-GetGumpTextLines) — 1
+- [UO.GetHidden](API-UO-GetHidden) — 2
+- [UO.GetHP](API-UO-GetHP) — 2
+- [UO.GetIgnoreList](API-UO-GetIgnoreList) — 1
+- [UO.GetInfo](API-UO-GetInfo) — 1
+- [UO.GetInt](API-UO-GetInt) — 2
+- [UO.GetIntelligence](API-UO-GetIntelligence) — 1
+- [UO.GetJournal](API-UO-GetJournal) — 1
+- [UO.GetJournalColor](API-UO-GetJournalColor) — 1
+- [UO.GetJournalSerial](API-UO-GetJournalSerial) — 1
+- [UO.GetLandscapeTile](API-UO-GetLandscapeTile) — 1
+- [UO.GetLandTileAt](API-UO-GetLandTileAt) — 2
+- [UO.GetLandTileData](API-UO-GetLandTileData) — 1
+- [UO.GetLandTilesArray](API-UO-GetLandTilesArray) — 1
+- [UO.GetLandTilesArrayEx](API-UO-GetLandTilesArrayEx) — 1
+- [UO.GetLastMenuItems](API-UO-GetLastMenuItems) — 1
+- [UO.GetLayer](API-UO-GetLayer) — 2
+- [UO.GetLayerCount](API-UO-GetLayerCount) — 1
+- [UO.GetLife](API-UO-GetLife) — 1
+- [UO.GetLocked](API-UO-GetLocked) — 1
+- [UO.GetLuck](API-UO-GetLuck) — 1
+- [UO.GetMana](API-UO-GetMana) — 2
+- [UO.GetMapCell](API-UO-GetMapCell) — 1
+- [UO.GetMaxHP](API-UO-GetMaxHP) — 2
+- [UO.GetMaxLife](API-UO-GetMaxLife) — 1
+- [UO.GetMaxMana](API-UO-GetMaxMana) — 2
+- [UO.GetMaxStam](API-UO-GetMaxStam) — 2
+- [UO.GetMaxStamina](API-UO-GetMaxStamina) — 1
+- [UO.GetMaxWeight](API-UO-GetMaxWeight) — 1
+- [UO.GetMenuItems](API-UO-GetMenuItems) — 1
+- [UO.GetMenuItemsEx](API-UO-GetMenuItemsEx) — 1
+- [UO.GetMobile](API-UO-GetMobile) — 1
+- [UO.GetMobiles](API-UO-GetMobiles) — 9
+- [UO.GetMultiAllParts](API-UO-GetMultiAllParts) — 1
+- [UO.GetMultiPartsAtPosition](API-UO-GetMultiPartsAtPosition) — 1
+- [UO.GetMultis](API-UO-GetMultis) — 1
+- [UO.GetName](API-UO-GetName) — 2
+- [UO.GetNextStepZ](API-UO-GetNextStepZ) — 1
+- [UO.GetNotoriety](API-UO-GetNotoriety) — 2
+- [UO.GetParalisa](API-UO-GetParalisa) — 2
+- [UO.GetParalysed](API-UO-GetParalysed) — 2
+- [UO.GetParalyzed](API-UO-GetParalyzed) — 2
+- [UO.GetParent](API-UO-GetParent) — 1
+- [UO.GetPathArray](API-UO-GetPathArray) — 1
+- [UO.GetPathArray3D](API-UO-GetPathArray3D) — 7
+- [UO.GetPauseScriptOnDisconnectStatus](API-UO-GetPauseScriptOnDisconnectStatus) — 1
+- [UO.GetPetsCurrent](API-UO-GetPetsCurrent) — 1
+- [UO.GetPetsMax](API-UO-GetPetsMax) — 1
+- [UO.GetPhysicalResist](API-UO-GetPhysicalResist) — 1
+- [UO.GetPing](API-UO-GetPing) — 2
+- [UO.GetPlayerStatusText](API-UO-GetPlayerStatusText) — 1
+- [UO.GetPoisoned](API-UO-GetPoisoned) — 2
+- [UO.GetPoisonResist](API-UO-GetPoisonResist) — 1
+- [UO.GetPrice](API-UO-GetPrice) — 1
+- [UO.GetProfile](API-UO-GetProfile) — 1
+- [UO.GetQuantity](API-UO-GetQuantity) — 1
+- [UO.GetQuestArrow](API-UO-GetQuestArrow) — 2
+- [UO.GetRace](API-UO-GetRace) — 1
+- [UO.GetResist](API-UO-GetResist) — 1
+- [UO.GetResistCold](API-UO-GetResistCold) — 1
+- [UO.GetResistEnergy](API-UO-GetResistEnergy) — 1
+- [UO.GetResistFire](API-UO-GetResistFire) — 1
+- [UO.GetResistPhysical](API-UO-GetResistPhysical) — 1
+- [UO.GetResistPoison](API-UO-GetResistPoison) — 1
+- [UO.GetRun](API-UO-GetRun) — 2
+- [UO.GetRunMountTimer](API-UO-GetRunMountTimer) — 1
+- [UO.GetRunUnMountTimer](API-UO-GetRunUnMountTimer) — 1
+- [UO.GetScriptName](API-UO-GetScriptName) — 1
+- [UO.GetScriptPath](API-UO-GetScriptPath) — 1
+- [UO.GetScriptsCount](API-UO-GetScriptsCount) — 1
+- [UO.GetScriptsList](API-UO-GetScriptsList) — 1
+- [UO.GetScriptState](API-UO-GetScriptState) — 1
+- [UO.GetSerial](API-UO-GetSerial) — 2
+- [UO.GetSex](API-UO-GetSex) — 1
+- [UO.GetShopList](API-UO-GetShopList) — 1
+- [UO.GetSkillCap](API-UO-GetSkillCap) — 1
+- [UO.GetSkillCurrentValue](API-UO-GetSkillCurrentValue) — 1
+- [UO.GetSkillLockState](API-UO-GetSkillLockState) — 1
+- [UO.GetSkillValue](API-UO-GetSkillValue) — 1
+- [UO.GetStam](API-UO-GetStam) — 2
+- [UO.GetStamina](API-UO-GetStamina) — 1
+- [UO.GetStaticArt](API-UO-GetStaticArt) — 1
+- [UO.GetStaticTileAt](API-UO-GetStaticTileAt) — 2
+- [UO.GetStaticTileData](API-UO-GetStaticTileData) — 1
+- [UO.GetStaticTiles](API-UO-GetStaticTiles) — 1
+- [UO.GetStaticTilesArray](API-UO-GetStaticTilesArray) — 1
+- [UO.GetStaticTilesArrayEx](API-UO-GetStaticTilesArrayEx) — 1
+- [UO.GetStatLockState](API-UO-GetStatLockState) — 1
+- [UO.GetStatus](API-UO-GetStatus) — 1
+- [UO.GetStr](API-UO-GetStr) — 2
+- [UO.GetStrength](API-UO-GetStrength) — 1
+- [UO.GetSurfaceZ](API-UO-GetSurfaceZ) — 1
+- [UO.GetTileFlags](API-UO-GetTileFlags) — 1
+- [UO.GetTileHeight](API-UO-GetTileHeight) — 1
+- [UO.GetTileLayer](API-UO-GetTileLayer) — 1
+- [UO.GetTileName](API-UO-GetTileName) — 1
+- [UO.GetTileXYM](API-UO-GetTileXYM) — 1
+- [UO.GetTitle](API-UO-GetTitle) — 1
+- [UO.GetTooltip](API-UO-GetTooltip) — 1
+- [UO.GetTooltipRec](API-UO-GetTooltipRec) — 1
+- [UO.GetTradeContainer](API-UO-GetTradeContainer) — 1
+- [UO.GetTradeOpponent](API-UO-GetTradeOpponent) — 1
+- [UO.GetTradeOpponentName](API-UO-GetTradeOpponentName) — 1
+- [UO.GetType](API-UO-GetType) — 1
+- [UO.GetUserCodepage](API-UO-GetUserCodepage) — 1
+- [UO.GetUserStatic](API-UO-GetUserStatic) — 1
+- [UO.GetUserStatics](API-UO-GetUserStatics) — 1
+- [UO.GetWalkMountTimer](API-UO-GetWalkMountTimer) — 1
+- [UO.GetWalkUnmountTimer](API-UO-GetWalkUnmountTimer) — 1
+- [UO.GetWeaponAbilities](API-UO-GetWeaponAbilities) — 1
+- [UO.GetWeight](API-UO-GetWeight) — 1
+- [UO.GetWord](API-UO-GetWord) — 2
+- [UO.GetWordCount](API-UO-GetWordCount) — 2
+- [UO.GetWorldCell](API-UO-GetWorldCell) — 2
+- [UO.GetWorldItems](API-UO-GetWorldItems) — 7
+- [UO.GetWorldNum](API-UO-GetWorldNum) — 1
+- [UO.GetWorldTilesArray](API-UO-GetWorldTilesArray) — 1
+- [UO.GetX](API-UO-GetX) — 2
+- [UO.GetY](API-UO-GetY) — 2
+- [UO.GetYellowBar](API-UO-GetYellowBar) — 1
+- [UO.GetZ](API-UO-GetZ) — 2
+- [UO.GListClear](API-UO-GListClear) — 1
+- [UO.GListGet](API-UO-GListGet) — 1
+- [UO.GListPosName](API-UO-GListPosName) — 1
+- [UO.GListPosValue](API-UO-GListPosValue) — 1
+- [UO.GListSet](API-UO-GListSet) — 1
+- [UO.GListSize](API-UO-GListSize) — 1
+- [UO.GlobalChatActiveChannel](API-UO-GlobalChatActiveChannel) — 1
+- [UO.GlobalChatChannelsList](API-UO-GlobalChatChannelsList) — 1
+- [UO.GlobalChatJoinChannel](API-UO-GlobalChatJoinChannel) — 1
+- [UO.GlobalChatLeaveChannel](API-UO-GlobalChatLeaveChannel) — 1
+- [UO.GlobalChatSendMsg](API-UO-GlobalChatSendMsg) — 1
+- [UO.Gold](API-UO-Gold) — 1
+- [UO.Grab](API-UO-Grab) — 5
+- [UO.Ground](API-UO-Ground) — 1
+- [UO.GumpAutoCheckBox](API-UO-GumpAutoCheckBox) — 1
+- [UO.GumpAutoRadiobutton](API-UO-GumpAutoRadiobutton) — 1
+- [UO.GumpAutoTextEntry](API-UO-GumpAutoTextEntry) — 1
+- [UO.GumpExists](API-UO-GumpExists) — 2
+- [UO.GumpObject](API-UO-GumpObject) — 1
+- [UO.Help](API-UO-Help) — 1
+- [UO.HelpRequest](API-UO-HelpRequest) — 1
+- [UO.Hex2Int](API-UO-Hex2Int) — 1
+- [UO.Hidden](API-UO-Hidden) — 2
+- [UO.Hide](API-UO-Hide) — 2
+- [UO.HighJournal](API-UO-HighJournal) — 1
+- [UO.HP](API-UO-HP) — 1
+- [UO.HTTP_Body](API-UO-HTTP_Body) — 1
+- [UO.HTTP_Get](API-UO-HTTP_Get) — 2
+- [UO.HTTP_Header](API-UO-HTTP_Header) — 1
+- [UO.HTTP_Post](API-UO-HTTP_Post) — 1
+- [UO.Ignore](API-UO-Ignore) — 2
+- [UO.IgnoreOff](API-UO-IgnoreOff) — 1
+- [UO.IgnoreReset](API-UO-IgnoreReset) — 1
+- [UO.Info](API-UO-Info) — 2
+- [UO.InfoColor](API-UO-InfoColor) — 2
+- [UO.InfoFindList](API-UO-InfoFindList) — 1
+- [UO.InfoGump](API-UO-InfoGump) — 2
+- [UO.InfoGumps](API-UO-InfoGumps) — 2
+- [UO.InfoTile](API-UO-InfoTile) — 3
+- [UO.Inj2EUO](API-UO-Inj2EUO) — 1
+- [UO.InJournal](API-UO-InJournal) — 7
+- [UO.InJournalBetweenTimes](API-UO-InJournalBetweenTimes) — 3
+- [UO.InParty](API-UO-InParty) — 1
+- [UO.Int](API-UO-Int) — 1
+- [UO.Int2Hex](API-UO-Int2Hex) — 1
+- [UO.Intelligence](API-UO-Intelligence) — 1
+- [UO.InviteToParty](API-UO-InviteToParty) — 1
+- [UO.IsActiveSpellAbility](API-UO-IsActiveSpellAbility) — 1
+- [UO.IsAlive](API-UO-IsAlive) — 2
+- [UO.IsContainer](API-UO-IsContainer) — 1
+- [UO.IsDead](API-UO-IsDead) — 2
+- [UO.IsFemale](API-UO-IsFemale) — 1
+- [UO.IsFlying](API-UO-IsFlying) — 2
+- [UO.IsFrozen](API-UO-IsFrozen) — 2
+- [UO.IsGump](API-UO-IsGump) — 1
+- [UO.IsGumpCanBeClosed](API-UO-IsGumpCanBeClosed) — 1
+- [UO.IsHidden](API-UO-IsHidden) — 2
+- [UO.IsHouse](API-UO-IsHouse) — 1
+- [UO.IsMineTile](API-UO-IsMineTile) — 1
+- [UO.IsMovable](API-UO-IsMovable) — 1
+- [UO.IsMoving](API-UO-IsMoving) — 1
+- [UO.IsNpc](API-UO-IsNpc) — 2
+- [UO.IsNPC](API-UO-IsNPC) — 1
+- [UO.IsObjectExists](API-UO-IsObjectExists) — 1
+- [UO.IsOnline](API-UO-IsOnline) — 1
+- [UO.IsParalysed](API-UO-IsParalysed) — 2
+- [UO.IsParalyzed](API-UO-IsParalyzed) — 2
+- [UO.IsPoisoned](API-UO-IsPoisoned) — 2
+- [UO.IsRunning](API-UO-IsRunning) — 1
+- [UO.IsTrade](API-UO-IsTrade) — 1
+- [UO.IsTreeTile](API-UO-IsTreeTile) — 1
+- [UO.IsWaitTargetActive](API-UO-IsWaitTargetActive) — 1
+- [UO.IsWarMode](API-UO-IsWarMode) — 1
+- [UO.IsWaterTile](API-UO-IsWaterTile) — 1
+- [UO.IsWorldCellPassable](API-UO-IsWorldCellPassable) — 1
+- [UO.IsYellowHits](API-UO-IsYellowHits) — 1
+- [UO.Journal](API-UO-Journal) — 1
+- [UO.JournalColor](API-UO-JournalColor) — 1
+- [UO.JournalSerial](API-UO-JournalSerial) — 1
+- [UO.JournalTimer](API-UO-JournalTimer) — 1
+- [UO.KeyPress](API-UO-KeyPress) — 3
+- [UO.LastAttack](API-UO-LastAttack) — 1
+- [UO.LastContainer](API-UO-LastContainer) — 1
+- [UO.LastGump](API-UO-LastGump) — 2
+- [UO.LastJournalMessage](API-UO-LastJournalMessage) — 1
+- [UO.LastMessage](API-UO-LastMessage) — 1
+- [UO.LastObject](API-UO-LastObject) — 1
+- [UO.LastStatus](API-UO-LastStatus) — 1
+- [UO.LastStatusX](API-UO-LastStatusX) — 1
+- [UO.LastStatusY](API-UO-LastStatusY) — 1
+- [UO.LastStepQUsedDoor](API-UO-LastStepQUsedDoor) — 2
+- [UO.LastTarget](API-UO-LastTarget) — 1
+- [UO.LastTargetX](API-UO-LastTargetX) — 1
+- [UO.LastTargetY](API-UO-LastTargetY) — 1
+- [UO.LastTile](API-UO-LastTile) — 2
+- [UO.Launch](API-UO-Launch) — 4
+- [UO.LClick](API-UO-LClick) — 1
+- [UO.LDblClick](API-UO-LDblClick) — 1
+- [UO.Life](API-UO-Life) — 1
+- [UO.Light](API-UO-Light) — 2
+- [UO.LineCount](API-UO-LineCount) — 1
+- [UO.LineID](API-UO-LineID) — 1
+- [UO.LineIndex](API-UO-LineIndex) — 1
+- [UO.LineMsgType](API-UO-LineMsgType) — 1
+- [UO.LineName](API-UO-LineName) — 1
+- [UO.LineTextColor](API-UO-LineTextColor) — 1
+- [UO.LineTextFont](API-UO-LineTextFont) — 1
+- [UO.LineTime](API-UO-LineTime) — 1
+- [UO.LineType](API-UO-LineType) — 1
+- [UO.LoadHotkeys](API-UO-LoadHotkeys) — 1
+- [UO.LOSOptions](API-UO-LOSOptions) — 2
+- [UO.LowJournal](API-UO-LowJournal) — 1
+- [UO.Luck](API-UO-Luck) — 1
+- [UO.MakeFakeItem](API-UO-MakeFakeItem) — 6
+- [UO.Mana](API-UO-Mana) — 1
+- [UO.MassMove](API-UO-MassMove) — 6
+- [UO.MassPriceMove](API-UO-MassPriceMove) — 4
+- [UO.MaxHP](API-UO-MaxHP) — 1
+- [UO.MaxLife](API-UO-MaxLife) — 1
+- [UO.MaxMana](API-UO-MaxMana) — 1
+- [UO.MaxStam](API-UO-MaxStam) — 1
+- [UO.MaxStamina](API-UO-MaxStamina) — 1
+- [UO.MaxWeight](API-UO-MaxWeight) — 1
+- [UO.MenuHookPresent](API-UO-MenuHookPresent) — 1
+- [UO.MenuPresent](API-UO-MenuPresent) — 1
+- [UO.Messenger](API-UO-Messenger) — 1
+- [UO.MFGI](API-UO-MFGI) — 1
+- [UO.MobileCanBeRenamed](API-UO-MobileCanBeRenamed) — 1
+- [UO.Morph](API-UO-Morph) — 1
+- [UO.Mount](API-UO-Mount) — 2
+- [UO.Move](API-UO-Move) — 1
+- [UO.moveBetweenTwoCorners](API-UO-moveBetweenTwoCorners) — 2
+- [UO.MoveBoat](API-UO-MoveBoat) — 1
+- [UO.moveCheckStamina](API-UO-moveCheckStamina) — 2
+- [UO.moveExitOnDisconnect](API-UO-moveExitOnDisconnect) — 2
+- [UO.moveHeuristicMult](API-UO-moveHeuristicMult) — 2
+- [UO.MoveItem](API-UO-MoveItem) — 8
+- [UO.MoveItems](API-UO-MoveItems) — 1
+- [UO.MoveOff](API-UO-MoveOff) — 1
+- [UO.MoveOn](API-UO-MoveOn) — 1
+- [UO.moveOpenDoor](API-UO-moveOpenDoor) — 2
+- [UO.MoverStop](API-UO-MoverStop) — 1
+- [UO.moveThroughCorner](API-UO-moveThroughCorner) — 2
+- [UO.moveThroughNPC](API-UO-moveThroughNPC) — 2
+- [UO.moveTurnCost](API-UO-moveTurnCost) — 2
+- [UO.MoveXY](API-UO-MoveXY) — 1
+- [UO.MoveXYZ](API-UO-MoveXYZ) — 5
+- [UO.Moving](API-UO-Moving) — 1
+- [UO.Msg](API-UO-Msg) — 1
+- [UO.Name](API-UO-Name) — 1
+- [UO.NewMoveXY](API-UO-NewMoveXY) — 9
+- [UO.Notoriety](API-UO-Notoriety) — 1
+- [UO.NumGumpButton](API-UO-NumGumpButton) — 1
+- [UO.NumGumpCheckBox](API-UO-NumGumpCheckBox) — 1
+- [UO.NumGumpRadiobutton](API-UO-NumGumpRadiobutton) — 1
+- [UO.NumGumpTextEntry](API-UO-NumGumpTextEntry) — 1
+- [UO.ObjAtLayer](API-UO-ObjAtLayer) — 1
+- [UO.ObjAtLayerEx](API-UO-ObjAtLayerEx) — 1
+- [UO.Online](API-UO-Online) — 1
+- [UO.OpenContainer](API-UO-OpenContainer) — 2
+- [UO.OpenDoor](API-UO-OpenDoor) — 1
+- [UO.OpenIDE](API-UO-OpenIDE) — 2
+- [UO.Paralyzed](API-UO-Paralyzed) — 2
+- [UO.PartyAcceptInvite](API-UO-PartyAcceptInvite) — 1
+- [UO.PartyCanLootMe](API-UO-PartyCanLootMe) — 1
+- [UO.PartyDeclineInvite](API-UO-PartyDeclineInvite) — 1
+- [UO.PartyLeave](API-UO-PartyLeave) — 1
+- [UO.PartyMembersList](API-UO-PartyMembersList) — 1
+- [UO.PartyPrivateMessageTo](API-UO-PartyPrivateMessageTo) — 1
+- [UO.PartySay](API-UO-PartySay) — 1
+- [UO.PauseResumeScript](API-UO-PauseResumeScript) — 1
+- [UO.PetsCurrent](API-UO-PetsCurrent) — 1
+- [UO.PetsMax](API-UO-PetsMax) — 1
+- [UO.PhysicalResist](API-UO-PhysicalResist) — 1
+- [UO.Picking](API-UO-Picking) — 1
+- [UO.PlayWav](API-UO-PlayWav) — 1
+- [UO.PMove](API-UO-PMove) — 2
+- [UO.Poison](API-UO-Poison) — 2
+- [UO.Poisoned](API-UO-Poisoned) — 2
+- [UO.PoisonResist](API-UO-PoisonResist) — 1
+- [UO.PredictedDirection](API-UO-PredictedDirection) — 1
+- [UO.PredictedX](API-UO-PredictedX) — 1
+- [UO.PredictedY](API-UO-PredictedY) — 1
+- [UO.PredictedZ](API-UO-PredictedZ) — 1
+- [UO.Press](API-UO-Press) — 3
+- [UO.Print](API-UO-Print) — 2
+- [UO.PrivateGetTile](API-UO-PrivateGetTile) — 1
+- [UO.ProfileName](API-UO-ProfileName) — 1
+- [UO.ProfileShardName](API-UO-ProfileShardName) — 1
+- [UO.ProxyIP](API-UO-ProxyIP) — 1
+- [UO.ProxyPort](API-UO-ProxyPort) — 1
+- [UO.QuestRequest](API-UO-QuestRequest) — 1
+- [UO.Race](API-UO-Race) — 1
+- [UO.Random](API-UO-Random) — 2
+- [UO.RClick](API-UO-RClick) — 1
+- [UO.RDblClick](API-UO-RDblClick) — 1
+- [UO.ReadStaticsXY](API-UO-ReadStaticsXY) — 1
+- [UO.ReceiveObjectName](API-UO-ReceiveObjectName) — 2
+- [UO.RemoveEarrings](API-UO-RemoveEarrings) — 1
+- [UO.RemoveFigure](API-UO-RemoveFigure) — 1
+- [UO.RemoveFromParty](API-UO-RemoveFromParty) — 1
+- [UO.RemoveHat](API-UO-RemoveHat) — 1
+- [UO.RemoveNeckless](API-UO-RemoveNeckless) — 1
+- [UO.RemoveRing](API-UO-RemoveRing) — 1
+- [UO.RemoveUserStatic](API-UO-RemoveUserStatic) — 1
+- [UO.Rename](API-UO-Rename) — 1
+- [UO.RenameMobile](API-UO-RenameMobile) — 1
+- [UO.ReqProfile](API-UO-ReqProfile) — 2
+- [UO.RequestContextMenu](API-UO-RequestContextMenu) — 1
+- [UO.RequestStats](API-UO-RequestStats) — 1
+- [UO.ReqVirtuesGump](API-UO-ReqVirtuesGump) — 1
+- [UO.Resend](API-UO-Resend) — 1
+- [UO.ResetProfile](API-UO-ResetProfile) — 1
+- [UO.ResistCold](API-UO-ResistCold) — 1
+- [UO.ResistEnergy](API-UO-ResistEnergy) — 1
+- [UO.ResistFire](API-UO-ResistFire) — 1
+- [UO.ResistPhysical](API-UO-ResistPhysical) — 1
+- [UO.ResistPoison](API-UO-ResistPoison) — 1
+- [UO.Salute](API-UO-Salute) — 1
+- [UO.SaveConfig](API-UO-SaveConfig) — 1
+- [UO.SaveHotkeys](API-UO-SaveHotkeys) — 1
+- [UO.Say](API-UO-Say) — 1
+- [UO.SayU](API-UO-SayU) — 1
+- [UO.ScanInt](API-UO-ScanInt) — 1
+- [UO.SelectGump](API-UO-SelectGump) — 1
+- [UO.SelectIgnoreList](API-UO-SelectIgnoreList) — 1
+- [UO.Self](API-UO-Self) — 1
+- [UO.Sell](API-UO-Sell) — 3
+- [UO.SendGumpSelect](API-UO-SendGumpSelect) — 4
+- [UO.SendShopReply](API-UO-SendShopReply) — 1
+- [UO.ServerPrint](API-UO-ServerPrint) — 1
+- [UO.Set](API-UO-Set) — 1
+- [UO.SetARExtParams](API-UO-SetARExtParams) — 4
+- [UO.SetArm](API-UO-SetArm) — 1
+- [UO.SetARStatus](API-UO-SetARStatus) — 1
+- [UO.SetAutoBuyDelay](API-UO-SetAutoBuyDelay) — 1
+- [UO.SetAutoSellDelay](API-UO-SetAutoSellDelay) — 1
+- [UO.SetBadLocation](API-UO-SetBadLocation) — 1
+- [UO.SetBadObject](API-UO-SetBadObject) — 1
+- [UO.SetCatchBag](API-UO-SetCatchBag) — 2
+- [UO.SetClassMask](API-UO-SetClassMask) — 2
+- [UO.SetContextMenuHook](API-UO-SetContextMenuHook) — 1
+- [UO.SetDefault](API-UO-SetDefault) — 1
+- [UO.SetDress](API-UO-SetDress) — 2
+- [UO.SetDressSpeed](API-UO-SetDressSpeed) — 1
+- [UO.SetEasyUO](API-UO-SetEasyUO) — 1
+- [UO.SetEvent](API-UO-SetEvent) — 3
+- [UO.SetEventProc](API-UO-SetEventProc) — 1
+- [UO.SetGlobal](API-UO-SetGlobal) — 2
+- [UO.SetGump](API-UO-SetGump) — 2
+- [UO.SetJournalLine](API-UO-SetJournalLine) — 2
+- [UO.SetMulPath](API-UO-SetMulPath) — 1
+- [UO.SetPauseScriptOnDisconnectStatus](API-UO-SetPauseScriptOnDisconnectStatus) — 1
+- [UO.SetRec](API-UO-SetRec) — 1
+- [UO.SetReceivingContainer](API-UO-SetReceivingContainer) — 2
+- [UO.SetRunMountTimer](API-UO-SetRunMountTimer) — 1
+- [UO.SetRunUnmountTimer](API-UO-SetRunUnmountTimer) — 1
+- [UO.SetScriptName](API-UO-SetScriptName) — 1
+- [UO.SetSeason](API-UO-SetSeason) — 1
+- [UO.SetShowZ](API-UO-SetShowZ) — 1
+- [UO.SetSilentMode](API-UO-SetSilentMode) — 1
+- [UO.SetSkillLockState](API-UO-SetSkillLockState) — 1
+- [UO.SetStatLockState](API-UO-SetStatLockState) — 1
+- [UO.SetStatState](API-UO-SetStatState) — 1
+- [UO.SetWalkMountTimer](API-UO-SetWalkMountTimer) — 1
+- [UO.SetWalkUnmountTimer](API-UO-SetWalkUnmountTimer) — 1
+- [UO.SetWarMode](API-UO-SetWarMode) — 1
+- [UO.Sex](API-UO-Sex) — 1
+- [UO.ShardName](API-UO-ShardName) — 1
+- [UO.ShardPath](API-UO-ShardPath) — 1
+- [UO.Shop](API-UO-Shop) — 1
+- [UO.ShowJournal](API-UO-ShowJournal) — 1
+- [UO.ShutdownWindows](API-UO-ShutdownWindows) — 1
+- [UO.SkillLockState](API-UO-SkillLockState) — 1
+- [UO.SkillVal](API-UO-SkillVal) — 2
+- [UO.Snap](API-UO-Snap) — 4
+- [UO.Snoop](API-UO-Snoop) — 2
+- [UO.Sound](API-UO-Sound) — 1
+- [UO.Specmove](API-UO-Specmove) — 2
+- [UO.Stam](API-UO-Stam) — 1
+- [UO.Stamina](API-UO-Stamina) — 1
+- [UO.StartScript](API-UO-StartScript) — 1
+- [UO.StealthCnt](API-UO-StealthCnt) — 1
+- [UO.Step](API-UO-Step) — 1
+- [UO.StepQ](API-UO-StepQ) — 4
+- [UO.StopAllScripts](API-UO-StopAllScripts) — 1
+- [UO.StopBoat](API-UO-StopBoat) — 1
+- [UO.StopScript](API-UO-StopScript) — 1
+- [UO.Str](API-UO-Str) — 1
+- [UO.Strength](API-UO-Strength) — 1
+- [UO.SubExists](API-UO-SubExists) — 1
+- [UO.Target](API-UO-Target) — 4
+- [UO.TargetByResource](API-UO-TargetByResource) — 1
+- [UO.TargetID](API-UO-TargetID) — 1
+- [UO.Targeting](API-UO-Targeting) — 1
+- [UO.TargetPresent](API-UO-TargetPresent) — 1
+- [UO.TargetToObject](API-UO-TargetToObject) — 1
+- [UO.TargetToTile](API-UO-TargetToTile) — 1
+- [UO.TargetToXYZ](API-UO-TargetToXYZ) — 1
+- [UO.Terminate](API-UO-Terminate) — 2
+- [UO.TerminateAll](API-UO-TerminateAll) — 1
+- [UO.TextClear](API-UO-TextClear) — 1
+- [UO.TextClose](API-UO-TextClose) — 1
+- [UO.TextOpen](API-UO-TextOpen) — 1
+- [UO.TextPrint](API-UO-TextPrint) — 1
+- [UO.TicksAnim](API-UO-TicksAnim) — 1
+- [UO.TicksDead](API-UO-TicksDead) — 1
+- [UO.TicksSkill](API-UO-TicksSkill) — 1
+- [UO.TicksSpell](API-UO-TicksSpell) — 1
+- [UO.TicksTarget](API-UO-TicksTarget) — 1
+- [UO.TicksUse](API-UO-TicksUse) — 1
+- [UO.Time](API-UO-Time) — 1
+- [UO.Timer](API-UO-Timer) — 1
+- [UO.ToggleFly](API-UO-ToggleFly) — 1
+- [UO.Track](API-UO-Track) — 3
+- [UO.TradeCheck](API-UO-TradeCheck) — 3
+- [UO.TradeContainer](API-UO-TradeContainer) — 1
+- [UO.TradeCount](API-UO-TradeCount) — 1
+- [UO.TradeName](API-UO-TradeName) — 1
+- [UO.TradeOpponent](API-UO-TradeOpponent) — 1
+- [UO.Undress](API-UO-Undress) — 1
+- [UO.Unequip](API-UO-Unequip) — 1
+- [UO.UnequipItems](API-UO-UnequipItems) — 1
+- [UO.UnsetArm](API-UO-UnsetArm) — 1
+- [UO.UnsetCatchBag](API-UO-UnsetCatchBag) — 1
+- [UO.UnsetDress](API-UO-UnsetDress) — 1
+- [UO.UnsetReceivingContainer](API-UO-UnsetReceivingContainer) — 1
+- [UO.UOAMessage](API-UO-UOAMessage) — 1
+- [UO.UOSay](API-UO-UOSay) — 1
+- [UO.UOSayColor](API-UO-UOSayColor) — 1
+- [UO.UpdateFigure](API-UO-UpdateFigure) — 1
+- [UO.UpdateObject](API-UO-UpdateObject) — 1
+- [UO.UseAbility](API-UO-UseAbility) — 1
+- [UO.UseFromGround](API-UO-UseFromGround) — 2
+- [UO.UseItemOnMobile](API-UO-UseItemOnMobile) — 1
+- [UO.UseObject](API-UO-UseObject) — 1
+- [UO.UseOtherPaperdollScroll](API-UO-UseOtherPaperdollScroll) — 1
+- [UO.UsePrimaryAbility](API-UO-UsePrimaryAbility) — 1
+- [UO.UseProxy](API-UO-UseProxy) — 1
+- [UO.UseRec](API-UO-UseRec) — 1
+- [UO.UserObject](API-UO-UserObject) — 1
+- [UO.UserStaticExists](API-UO-UserStaticExists) — 1
+- [UO.UseSecondaryAbility](API-UO-UseSecondaryAbility) — 1
+- [UO.UseSelfPaperdollScroll](API-UO-UseSelfPaperdollScroll) — 1
+- [UO.UseSkill](API-UO-UseSkill) — 1
+- [UO.UseType](API-UO-UseType) — 6
+- [UO.UseVirtue](API-UO-UseVirtue) — 1
+- [UO.UseWorldObject](API-UO-UseWorldObject) — 1
+- [UO.VendorMenu](API-UO-VendorMenu) — 2
+- [UO.Version](API-UO-Version) — 1
+- [UO.Wait](API-UO-Wait) — 1
+- [UO.WaitForClientTargetResponse](API-UO-WaitForClientTargetResponse) — 1
+- [UO.WaitForTarget](API-UO-WaitForTarget) — 1
+- [UO.WaitGump](API-UO-WaitGump) — 16
+- [UO.WaitGumpCheck](API-UO-WaitGumpCheck) — 3
+- [UO.WaitGumpEntry](API-UO-WaitGumpEntry) — 3
+- [UO.Waiting](API-UO-Waiting) — 1
+- [UO.WaitingForJournalText](API-UO-WaitingForJournalText) — 4
+- [UO.WaitingForMenu](API-UO-WaitingForMenu) — 5
+- [UO.WaitingMenu](API-UO-WaitingMenu) — 1
+- [UO.WaitJournalLine](API-UO-WaitJournalLine) — 1
+- [UO.WaitJournalLineSystem](API-UO-WaitJournalLineSystem) — 1
+- [UO.WaitMenu](API-UO-WaitMenu) — 3
+- [UO.WaitTarget](API-UO-WaitTarget) — 7
+- [UO.WaitTargetGround](API-UO-WaitTargetGround) — 2
+- [UO.WaitTargetLast](API-UO-WaitTargetLast) — 1
+- [UO.WaitTargetObject](API-UO-WaitTargetObject) — 2
+- [UO.WaitTargetObjectType](API-UO-WaitTargetObjectType) — 2
+- [UO.WaitTargetSelf](API-UO-WaitTargetSelf) — 1
+- [UO.WaitTargetTile](API-UO-WaitTargetTile) — 3
+- [UO.WaitTargetType](API-UO-WaitTargetType) — 2
+- [UO.WaitTargetXYZ](API-UO-WaitTargetXYZ) — 1
+- [UO.WaitTextEntry](API-UO-WaitTextEntry) — 1
+- [UO.WarMode](API-UO-WarMode) — 2
+- [UO.WarTargetID](API-UO-WarTargetID) — 1
+- [UO.WearItem](API-UO-WearItem) — 1
+- [UO.Weight](API-UO-Weight) — 1
+- [UO.WorldNum](API-UO-WorldNum) — 1
+- [UO.X](API-UO-X) — 1
+- [UO.Y](API-UO-Y) — 1
+- [UO.Z](API-UO-Z) — 1

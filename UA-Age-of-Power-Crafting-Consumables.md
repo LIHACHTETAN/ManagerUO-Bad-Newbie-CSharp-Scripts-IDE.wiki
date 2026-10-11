@@ -4,7 +4,6 @@
 
 [Tailoring — вироби з тканини](#tailoring--вироби-з-тканини) · [Alchemy — зілля та каміння](#alchemy--зілля-та-каміння) · [Просочення магічних обладунків](#просочення-магічних-обладунків) · [Cooking](#cooking)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [галерея результатів крафту →](UA-Age-of-Power-Crafting-Consumables-Gallery)
 
@@ -127,3 +126,5 @@ Heat перетворює Dough, Cookie mix, Cake mix, Sweet dough та сирі
 - Кількість і skill для цього рядка невідомі.
 
 Див. також: [крафт](UA-Age-of-Power-Crafting), [шкіра та обладунки](UA-Age-of-Power-Crafting-Armor), [Tinkering](UA-Age-of-Power-Crafting-Tinkering), [ресурси](UA-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

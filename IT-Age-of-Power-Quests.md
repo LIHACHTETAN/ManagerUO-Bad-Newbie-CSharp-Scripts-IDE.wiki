@@ -4,7 +4,6 @@
 
 [Nozioni di base della Hunter Guild](#nozioni-di-base-della-hunter-guild) · [Posizioni degli NPC delle quest](#posizioni-degli-npc-delle-quest) · [Incarichi permanenti](#incarichi-permanenti) · [Britain — scambio di pozioni con Benedict](#britain--scambio-di-pozioni-con-benedict) · [Sistema permanente del Cult — Mortram, Van e Mika](#sistema-permanente-del-cult--mortram-van-e-mika) · [Shards of the Cult — Mortram (aggiunta 19.08.2025)](#shards-of-the-cult--mortram-aggiunta-19082025)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Nozioni di base della Hunter Guild
 
@@ -284,3 +283,5 @@ Tutti e tre gli NPC si trovano a Vesper, a ovest della piazza centrale, alle coo
 - **Ricompensa:** Gold; arciere — un balanced bow; guerriero — uno shield; mago — un wizard's hat.
 
 Gli eventi passati con una data sono elencati nell'[archivio delle quest](IT-Age-of-Power-Quest-Archive). Vedi anche: [Age of Power](IT-Age-of-Power), [comandi console](IT-Age-of-Power-Console-Commands), [crafting](IT-Age-of-Power-Crafting).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

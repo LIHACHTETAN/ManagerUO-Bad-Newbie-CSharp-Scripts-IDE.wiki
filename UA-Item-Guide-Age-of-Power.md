@@ -4,7 +4,6 @@
 
 [Quick navigation](#quick-navigation) · [Предмет](#предмет) · [Detailed item cards](#detailed-item-cards) · [Как пользоваться](#как-пользоваться)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 Єдиний покажчик предметів із переходами до рецепта, ресурсів, навички та джерела отримання.
 
@@ -3246,3 +3245,5 @@
 4. Unknown NPC, quest or tool data is marked explicitly and is not inferred.
 
 See also: [Рецепти за професіями](UA-Age-of-Power-Crafting).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

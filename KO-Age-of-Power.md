@@ -4,9 +4,8 @@
 
 [섹션](#섹션) · [명령어에 관한 중요 사항](#명령어에-관한-중요-사항)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-이 섹션에서는 **Age of Power** 게임 서버를 ClassicUO 및 Basic IDE 문서와 별도로 다룹니다.
+이 섹션에서는 **Age of Power** 게임 서버를 ClassicUO 및 C# Scripts IDE 문서와 별도로 다룹니다.
 
 ## 섹션
 
@@ -28,6 +27,7 @@
 
 ## 명령어에 관한 중요 사항
 
-Age of Power 명령어는 발화로 서버에 전송됩니다. ClassicUO 로컬 콘솔 명령어가 아니며 [Basic API 매뉴얼](KO-API-Manual)의 일부도 아닙니다. Basic 스크립트에서는 `UO.Say(...)`로 전송합니다.
 
 함께 보기: [한국어 안내서](Manual-KO).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

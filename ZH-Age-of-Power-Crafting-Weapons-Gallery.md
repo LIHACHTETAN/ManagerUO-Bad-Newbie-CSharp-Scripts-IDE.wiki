@@ -4,7 +4,6 @@
 
 [Blacksmith 武器](#blacksmith-武器) · [Golden 製品](#golden-製品) · [Bowcraft](#bowcraft) · [Blood Crossbow](#blood-crossbow) · [使用 instruction scroll 的武器](#使用-instruction-scroll-的武器)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Age of Power 製作成品圖庫。材料不會以成品形式呈現。
 
@@ -95,3 +94,5 @@
 |---|---|
 | ![Elven Glefa — Age of Power](images/aop/crafting/weapons/elven-glefa.jpg) | **Elven Glefa** |
 | ![Dragon bone bow — Age of Power](images/aop/crafting/weapons/dragon-bone-bow.jpg) | **Dragon bone bow** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

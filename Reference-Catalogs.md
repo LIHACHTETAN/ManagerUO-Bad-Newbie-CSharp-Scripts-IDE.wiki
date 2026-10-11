@@ -22,3 +22,5 @@
 - **Хочу несколько notoriety одновременно:** [FindNotoriety](API-UO-FindNotoriety) объясняет маску 5|6; Cast такие фильтры не принимает.
 
 Полнота содержания всего справочника ещё проверяется. [Открытые замечания](Runtime-API-Documentation-Gaps) публикуются отдельно; наличие ссылки не означает завершённой проверки каждой карточки.
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

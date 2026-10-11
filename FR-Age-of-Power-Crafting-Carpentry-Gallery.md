@@ -4,7 +4,6 @@
 
 [Outils et bâtons](#outils-et-bâtons) · [Boucliers de Blacksmithing répertoriés dans Carpentry](#boucliers-de-blacksmithing-répertoriés-dans-carpentry) · [Mobilier](#mobilier) · [Chaises et bancs](#chaises-et-bancs) · [Boucliers de Carpentry et autres objets](#boucliers-de-carpentry-et-autres-objets) · [Addons](#addons)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Galerie des objets fabriqués dans Age of Power. Les ingrédients ne sont pas présentés comme des objets finis.
 
@@ -69,3 +68,5 @@
 | Image | Objet fabriqué |
 |---|---|
 | ![Bulletin Board — Boards 100 — Age of Power](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

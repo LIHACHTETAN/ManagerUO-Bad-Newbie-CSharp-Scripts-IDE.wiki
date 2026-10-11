@@ -4,7 +4,6 @@
 
 [通常金属の防具](#通常金属の防具) · [Ring Mail 防具](#ring-mail-防具) · [Chain Mail 防具](#chain-mail-防具) · [Plate Mail 防具](#plate-mail-防具) · [通常の革](#通常の革) · [色付きの革](#色付きの革) · [特殊セット](#特殊セット)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > 行に素材名がある場合、各部位にその素材の指定数の ingots が必要です。
 
@@ -144,3 +143,5 @@ Golden–Black Rock の要約行には `118/133 ingots` とありますが、レ
 | Wyrm leather | パッチに `Wyrm leather kilt`、`Wyrm leather female studded`、`Wyrm leather boots` が追加されます。Tailor tools は通常の革に使い、色付きの革はバックパック内に置きます。スキル要件、数量、特性は不明です。 |
 
 関連項目: [クラフト](JA-Age-of-Power-Crafting)、[Tinkering と骨防具](JA-Age-of-Power-Crafting-Tinkering)、[リソース](JA-Age-of-Power-Resources)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

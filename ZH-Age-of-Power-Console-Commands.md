@@ -4,11 +4,9 @@
 
 [這些指令的用途](#這些指令的用途) · [主要指令](#主要指令) · [商人](#商人) · [一般指令](#一般指令) · [通訊](#通訊) · [製作](#製作) · [角色與技能](#角色與技能) · [監獄與屬性](#監獄與屬性) · [寵物控制](#寵物控制) · [房屋控制](#房屋控制) · [船隻控制](#船隻控制) · [銀行帳戶](#銀行帳戶) · [公會](#公會) · [其他角色指令](#其他角色指令)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## 這些指令的用途
 
-Age of Power 指令是角色在遊戲中說出的語句。ClassicUO 會將其當作一般語音封包傳送至伺服器，由伺服器判斷字串是指令還是普通對話。這些指令不屬於 Basic IDE Runtime API，請勿加入 [Basic API 手冊](EU-API-Manual)。
 
 請使用一般 ASCII 撇號 `'` 作為指令前綴，以便安全複製指令。
 
@@ -20,17 +18,11 @@ Age of Power 指令是角色在遊戲中說出的語句。ClassicUO 會將其當
 'pc status
 ```
 
-### 從 Basic 指令碼呼叫指令
 
 使用 `UO.Say`，讓字串以語音形式傳送至伺服器：
 
-```basic
-SUB Main()
-    UO.Say("'pc status")
-END SUB
-```
 
-請勿使用本機 `UO.Exec(...)` 呼叫伺服器指令；此呼叫用於 Basic Runtime 指令。
+
 
 ## 主要指令
 
@@ -227,3 +219,5 @@ END SUB
 | `'pc unlock <password>` | 解除銀行存取鎖定。切勿將密碼寫入 Wiki 或指令碼。 |
 
 另請參閱：[Age of Power](ZH-Age-of-Power)、[任務](ZH-Age-of-Power-Quests)、[製作與資源](ZH-Age-of-Power-Crafting)、[英文手冊](Manual-EU)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

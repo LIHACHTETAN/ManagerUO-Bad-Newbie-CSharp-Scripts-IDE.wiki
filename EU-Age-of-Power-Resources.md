@@ -4,7 +4,6 @@
 
 [Metals and ingots](#metals-and-ingots) · [Wood and boards](#wood-and-boards) · [Leather, cloth, and remains](#leather-cloth-and-remains) · [Standard alchemy reagents](#standard-alchemy-reagents) · [Unique reagents](#unique-reagents) · [Gemstones and Alchemy stones](#gemstones-and-alchemy-stones) · [Mechanical components](#mechanical-components) · [Quest and rare components](#quest-and-rare-components) · [Additional notes](#additional-notes)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 <a id="metals-and-ingots"></a>
 ## Metals and ingots
@@ -203,3 +202,5 @@ Exact recipes are listed under [Tinkering](EU-Age-of-Power-Crafting-Tinkering).
 - The following groups have no separate unambiguous image in this guide: unique metals not pictured above; colored and unique logs/boards; cut leather, colored leather, Wyrm leather, Wyrm bone, and Wyrm heart; raw gemstones; Bowstring; essences; Green Band; and Piano Parts.
 
 See also: [crafting](EU-Age-of-Power-Crafting), [armor](EU-Age-of-Power-Crafting-Armor), [weapons](EU-Age-of-Power-Crafting-Weapons), [Carpentry](EU-Age-of-Power-Crafting-Carpentry), [Tinkering](EU-Age-of-Power-Crafting-Tinkering), [Tailoring/Alchemy/Cooking](EU-Age-of-Power-Crafting-Consumables).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

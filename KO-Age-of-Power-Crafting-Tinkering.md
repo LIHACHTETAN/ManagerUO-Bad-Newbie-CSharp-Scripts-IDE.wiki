@@ -4,7 +4,6 @@
 
 [부품과 기계 장치](#부품과-기계-장치) · [열쇠](#열쇠) · [일반 및 Golden 장신구](#일반-및-golden-장신구) · [재생 반지](#재생-반지) · [능력치 장신구](#능력치-장신구) · [Carpentry 도구](#carpentry-도구) · [도구](#도구) · [철사](#철사) · [용기](#용기) · [식기와 소품](#식기와-소품) · [조명](#조명) · [Daemon Bone Armor](#daemon-bone-armor) · [Wyrm Bone Armor](#wyrm-bone-armor) · [주택 addons](#주택-addons)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > 비어 있는 기술 칸은 **알 수 없음**으로 표시합니다.
 
@@ -190,3 +189,5 @@
 | Oven | 80% | 200 iron ingots |
 
 함께 보기: [제작](KO-Age-of-Power-Crafting), [방어구](KO-Age-of-Power-Crafting-Armor), [Carpentry](KO-Age-of-Power-Crafting-Carpentry), [자원](KO-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

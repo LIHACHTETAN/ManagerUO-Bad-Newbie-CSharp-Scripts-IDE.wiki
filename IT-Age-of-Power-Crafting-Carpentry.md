@@ -4,7 +4,6 @@
 
 [Creazione delle boards](#creazione-delle-boards) · [Tavoli e banconi](#tavoli-e-banconi) · [Contenitori e mobili](#contenitori-e-mobili) · [Sedie e panche](#sedie-e-panche) · [Mobili in boards colorate](#mobili-in-boards-colorate) · [Parti del Piano](#parti-del-piano) · [Insegne](#insegne) · [Scudi e oggetti vari](#scudi-e-oggetti-vari) · [Bastoni e attrezzi](#bastoni-e-attrezzi) · [Oggetti addon](#oggetti-addon)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Le varianti grafiche con lo stesso nome e la stessa ricetta sono riunite in una sola riga con il numero di varianti.
 
@@ -181,3 +180,5 @@ Le proprietà e i requisiti delle statistiche non elencati di seguito sono scono
 L'oggetto si chiama `Folded blanket poo`; non è noto se si tratti di un errore di battitura.
 
 Vedi anche: [crafting](IT-Age-of-Power-Crafting), [armi](IT-Age-of-Power-Crafting-Weapons), [Tinkering](IT-Age-of-Power-Crafting-Tinkering), [risorse](IT-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

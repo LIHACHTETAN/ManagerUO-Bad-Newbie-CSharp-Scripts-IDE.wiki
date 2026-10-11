@@ -4,7 +4,6 @@
 
 [Gewöhnliche Blacksmithing-Waffen](#gewöhnliche-blacksmithing-waffen) · [Golden works](#golden-works) · [Bowcraft — Bögen](#bowcraft--bögen) · [Bowcraft — Armbrüste](#bowcraft--armbrüste) · [Blood Crossbow](#blood-crossbow) · [Arcane weapon chain](#arcane-weapon-chain) · [Nicht herstellbare einzigartige Gegenstände](#nicht-herstellbare-einzigartige-gegenstände)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [Galerie der hergestellten Gegenstände →](DE-Age-of-Power-Crafting-Weapons-Gallery)
 
@@ -124,3 +123,5 @@ Die Waffen müssen denselben Typ, dieselbe Stufe und dieselbe Lebensdauer besitz
 `Cold Bow`, `Venomstrike`, `Orc’s Blade` und `Secret Wizard’s Hat` sind Beute und keine gewöhnlichen Rezepte. `Elven Glefa` und `Dragon bone bow` benötigen einen Anleitungs-Scroll; ihre vollständigen Rezepte sind unbekannt.
 
 Siehe auch: [Herstellung](DE-Age-of-Power-Crafting), [Carpentry](DE-Age-of-Power-Crafting-Carpentry), [Tinkering](DE-Age-of-Power-Crafting-Tinkering), [Ressourcen](DE-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

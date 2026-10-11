@@ -1,18 +1,15 @@
 # UO.AddFindList
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+void UO.AddFindList(object? arg0, object? arg1);
+void UO.AddFindList(object? arg0, object? arg1, object? arg2);
+```
 
 Добавляет правило type/hue в именованный набор для UO.FindList. Набор позволяет повторно искать несколько видов предметов или тел mobiles и задавать приоритет типов порядком добавления.
-
-## Точный синтаксис
-
-```text
-UO.AddFindList(list:Any, type:Any) -> Unit
-UO.AddFindList(list:Any, type:Any, color:Any) -> Unit
-```
 
 ## Параметры
 
@@ -32,101 +29,4 @@ Unit: возвращаемого значения нет. Не присваив�
 - Неизвестное имя в FindList не является пустым зарегистрированным набором: движок пытается разобрать его как список числовых типов. Нечисловое имя вызывает ошибку преобразования. После удаления последней записи создайте новый набор до поиска по этому имени.
 - Аргументы сохраняются сразу; проверка числового type/hue выполняется при FindList. AddFindList не ищет, не переносит предметы и не добавляет serial в Ignore.
 
-### Внутренние функции: последовательность выполнения
-
-Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
-
-#### 1. RegisterLegacyManualAliases
-
-Регистрирует имя и допустимое число аргументов.
-
-Все формы этой команды возвращают Unit.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `RegisterLegacyManualAliases`.
-
-#### 2. ExecuteLegacyManualAlias
-
-В ветви addfindlist соединяет переданные поля через | и добавляет запись в конец списка.
-
-Работает с группой AddFindList в state.LegacyLists текущего runtime; не отправляет игровые пакеты.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
-
-Примеры ниже показывают реальное использование определений. Внутренние имена C# не вызываются из BASIC.
-
-
-## Примеры
-
-### Подготовить собственный набор добычи и получить результаты
-
-```vb
-SUB BuildLoot()
-    # Очистка только нашего набора предотвращает дубликаты при повторном вызове.
-    UO.ClearFindList("loot")
-    UO.AddFindList("loot", 0x0EED, -1)
-    UO.AddFindList("loot", 0x0F7A, -1)
-END SUB
-
-SUB Main()
-    BuildLoot()
-    # ground: загруженные объекты мира; 2: радиус, -1: любая notoriety.
-    # FALSE: сначала золото, затем второй type; maxZ=5; Ignore действует.
-    VAR first = UO.FindList("loot", ground, 2, -1, FALSE, 5, FALSE)
-    IF first = "" THEN
-        UO.Print("No matching loot nearby")
-        RETURN
-    END IF
-    VAR items = UO.GetFoundItems()
-    FOR EACH item IN items
-        UO.Print(UO.GetName(item) + " | stack: " + CStr(UO.FindCount(item)))
-    NEXT
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- 0x0EED — золото, 0x0F7A — второй graphic набора. При других данных сервера замените graphics. Полная процедура BuildLoot приведена выше.
-- FindCount(item) читает количество единиц конкретного стека; GetFoundItems содержит distinct serial. Никакого переноса этот пример не выполняет.
-
-### Искать только предмет нужной окраски в рюкзаке
-
-```vb
-SUB Main()
-    UO.ClearFindList("colored")
-    # Замените type и hue на значения своей вещи.
-    UO.AddFindList("colored", 0x0EED, 0x0044)
-    VAR first = UO.FindList("colored", "backpack")
-    IF first <> "" THEN
-        UO.AddObject("colored_item", first)
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- 0x0044 фильтрует hue; это не serial. backpack ищет прямое содержимое рюкзака. AddObject сохраняет выбранный объект под именем в этом runtime.
-
-### Типы тел и несколько значений notoriety
-
-```vb
-SUB Main()
-    UO.ClearFindList("watch")
-    UO.AddFindList("watch", 0x0190)
-    UO.AddFindList("watch", 0x0191)
-    # TRUE: расстояние важнее очередности двух body.
-    VAR nearby = UO.FindList("watch", ground, 12, "5|6", TRUE, 10)
-    IF nearby <> "" THEN
-        UO.AddObject("watched_mobile", nearby)
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- В каждой записи отсутствующий color означает любой hue. Строка "5|6" разрешает два кода notoriety; этот фильтр исключает обычные Item. Поиск не атакует и не запускает Follow.
-
----
-
-[ru](API-UO-AddFindList)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

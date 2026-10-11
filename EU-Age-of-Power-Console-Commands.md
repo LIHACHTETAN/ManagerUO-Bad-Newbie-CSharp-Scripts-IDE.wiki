@@ -4,11 +4,9 @@
 
 [What these commands are](#what-these-commands-are) · [Main commands](#main-commands) · [Vendors](#vendors) · [General commands](#general-commands) · [Communication](#communication) · [Crafting](#crafting) · [Character and skills](#character-and-skills) · [Jail and stats](#jail-and-stats) · [Pet control](#pet-control) · [House control](#house-control) · [Ship control](#ship-control) · [Bank account](#bank-account) · [Guild](#guild) · [Other character commands](#other-character-commands)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## What these commands are
 
-Age of Power commands are phrases spoken by the character in game. ClassicUO sends them to the server as ordinary speech packets, and the server decides whether a string is a command or normal speech. They are not part of the Basic IDE Runtime API and must not be added to the [Basic API Manual](EU-API-Manual).
 
 Use the ordinary ASCII apostrophe `'` as the command prefix so commands can be copied safely.
 
@@ -20,17 +18,11 @@ Open the in-game input line, enter the complete command, and press `Enter`:
 'pc status
 ```
 
-### Calling a command from a Basic script
 
 Use `UO.Say` so the string is sent to the server as speech:
 
-```basic
-SUB Main()
-    UO.Say("'pc status")
-END SUB
-```
 
-Do not use the local `UO.Exec(...)` call for a server command; it is intended for Basic Runtime commands.
+
 
 ## Main commands
 
@@ -227,3 +219,5 @@ These commands work near the guild stone.
 | `'pc unlock <password>` | Unlocks bank access. Never publish or store the password in the Wiki or a script. |
 
 See also: [Age of Power](EU-Age-of-Power), [quests](EU-Age-of-Power-Quests), [crafting and resources](EU-Age-of-Power-Crafting), [English manual](Manual-EU).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

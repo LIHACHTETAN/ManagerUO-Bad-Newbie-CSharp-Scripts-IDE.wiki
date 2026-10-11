@@ -4,7 +4,6 @@
 
 [Tailoring — 布製品](#tailoring--布製品) · [Alchemy — ポーションと石](#alchemy--ポーションと石) · [防具への魔法注入](#防具への魔法注入) · [Cooking レシピ](#cooking-レシピ)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [クラフト成果物ギャラリー →](JA-Age-of-Power-Crafting-Consumables-Gallery)
 
@@ -126,3 +125,5 @@ Alchemy の本は Moonglow の座標 `4685, 1408` にあります。
 - Ale/Pitcher ale は `…` の中に隠され、Absent は秘密と説明されています。
 
 関連項目: [クラフト](JA-Age-of-Power-Crafting)、[革と防具](JA-Age-of-Power-Crafting-Armor)、[Tinkering](JA-Age-of-Power-Crafting-Tinkering)、[リソース](JA-Age-of-Power-Resources)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

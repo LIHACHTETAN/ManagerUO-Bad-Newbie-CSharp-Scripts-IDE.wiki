@@ -2,11 +2,8 @@
 
 [Age of Power](EU-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-[Hunter Guild basics](#hunter-guild-basics) · [Quest NPC locations](#quest-npc-locations) · [Permanent assignments](#permanent-assignments) · [Britain — Benedict potion exchange](#britain--benedict-potion-exchange) · [Permanent Cult system — Mortram, Van, and Mika](#permanent-cult-system--mortram-van-and-mika) · [Shards of the Cult — Mortram (added 19.08.2025)](#shards-of-the-cult--mortram-added-19082025)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-## Hunter Guild basics
 
 1. Find the required Hunter Guild NPC. Xenos, Barton, Nolan, and Tyrone sell assignments; Mark provides assignments, while Mortram handles separate Cult assignments.
 2. An available quest NPC displays `!` before the name. After you obtain an assignment, it changes to `?`; after completion, it changes to `v`.
@@ -288,3 +285,5 @@ All three NPCs stand in Vesper, west of the central square, at `2857, 808`.
 - **Reward:** Gold; archer — a balanced bow; warrior — a shield; mage — a wizard's hat.
 
 Past dated events are listed in the [quest archive](EU-Age-of-Power-Quest-Archive). See also: [Age of Power](EU-Age-of-Power), [console commands](EU-Age-of-Power-Console-Commands), [crafting](EU-Age-of-Power-Crafting).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

@@ -4,7 +4,6 @@
 
 [一般金屬護甲](#一般金屬護甲) · [Ring Mail 護甲](#ring-mail-護甲) · [Chain Mail 護甲](#chain-mail-護甲) · [Plate Mail 護甲](#plate-mail-護甲) · [一般 leather](#一般-leather) · [彩色 leather](#彩色-leather) · [特殊套裝](#特殊套裝)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > 每一列所列的材料，表示每件裝備都需要該列指定數量的該種 ingots。
 
@@ -144,3 +143,5 @@ Golden–Black Rock 的 `118/133 ingots` 與配方總量不一致：Platemail+Sh
 | Wyrm leather | 可製作 `Wyrm leather kilt`、`Wyrm leather female studded` 與 `Wyrm leather boots`；對一般 leather 使用 Tailor tools，並將彩色 leather 放在 backpack 內。未提供技能需求、數量與屬性。 |
 
 另請參閱：[製作](ZH-Age-of-Power-Crafting)、[Tinkering 與骨甲](ZH-Age-of-Power-Crafting-Tinkering)、[資源](ZH-Age-of-Power-Resources)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

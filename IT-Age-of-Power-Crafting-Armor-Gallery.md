@@ -4,7 +4,6 @@
 
 [Armature in Iron](#armature-in-iron) · [Armature Ring Mail](#armature-ring-mail) · [Armature Chain Mail](#armature-chain-mail) · [Armature Plate Mail](#armature-plate-mail) · [Pelle normale](#pelle-normale) · [Pelle colorata](#pelle-colorata) · [Set speciali creati](#set-speciali-creati)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Galleria degli oggetti creati in Age of Power. Gli ingredienti non vengono presentati come oggetti finiti.
 
@@ -360,3 +359,5 @@
 |---|---|
 | ![Dwarven Armor set — creazione di Age of Power](images/aop/crafting/armor/dwarven-armor-set.png) | **Dwarven Armor set** |
 | ![Elven Armor set — creazione di Age of Power](images/aop/crafting/armor/elven-armor-set.png) | **Elven Armor set** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

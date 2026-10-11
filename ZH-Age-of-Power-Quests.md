@@ -4,7 +4,6 @@
 
 [Hunter Guild 基礎](#hunter-guild-基礎) · [任務 NPC 位置](#任務-npc-位置) · [永久委託](#永久委託) · [Britain — Benedict 藥水交換](#britain--benedict-藥水交換) · [永久 Cult 系統 — Mortram、Van 與 Mika](#永久-cult-系統--mortramvan-與-mika) · [Shards of the Cult — Mortram — 19.08.2025](#shards-of-the-cult--mortram--19082025)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Hunter Guild 基礎
 
@@ -284,3 +283,5 @@
 - **獎勵:** Gold；archer — 一把平衡弓；warrior — 一面盾牌；mage — 一頂巫師帽。
 
 過去有日期的活動列於[任務存檔](ZH-Age-of-Power-Quest-Archive)。另請參閱：[Age of Power](ZH-Age-of-Power)、[控制台指令](ZH-Age-of-Power-Console-Commands)、[製作](ZH-Age-of-Power-Crafting)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

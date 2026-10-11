@@ -4,7 +4,6 @@
 
 [전체 목록](#전체-목록) · [조리법 읽는 법](#조리법-읽는-법) · [서버 대량 제작 명령어](#서버-대량-제작-명령어) · [알려진 누락 항목](#알려진-누락-항목) · [중요 변경 사항](#중요-변경-사항)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## 전체 목록
 
@@ -56,3 +55,5 @@
 - Improved Heavy Yew 및 Improved Bracelet, 03.05.2023
 
 함께 보기: [Age of Power](KO-Age-of-Power), [퀘스트](KO-Age-of-Power-Quests), [자원](KO-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

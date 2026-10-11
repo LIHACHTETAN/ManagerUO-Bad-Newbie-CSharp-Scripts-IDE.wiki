@@ -4,7 +4,6 @@
 
 [Металлы и ingots](#металлы-и-ingots) · [Дерево и boards](#дерево-и-boards) · [Кожа, ткань и останки](#кожа-ткань-и-останки) · [Обычные алхимические реагенты](#обычные-алхимические-реагенты) · [Уникальные реагенты](#уникальные-реагенты) · [Gemstones и Alchemy stones](#gemstones-и-alchemy-stones) · [Механические компоненты](#механические-компоненты) · [Квестовые и редкие компоненты](#квестовые-и-редкие-компоненты) · [Неуказанные значения](#неуказанные-значения)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Это индекс материалов из указанных рецептов. Способ добычи указан только там, где он известен. Шанс и количество выпадения не угадываются.
 
@@ -206,3 +205,5 @@
 - Для Wyrm leather не указаны количества, skill и свойства.
 - Для редких реагентов не указаны drop rate и среднее количество.
 - Финальные материалы Arcane weapon после Vanquishing показываются в игре, но не перечислены публично.
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

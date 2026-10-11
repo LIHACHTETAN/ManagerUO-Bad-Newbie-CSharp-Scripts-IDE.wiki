@@ -4,9 +4,8 @@
 
 [Sections](#sections) · [Important note about commands](#important-note-about-commands)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-This section covers the **Age of Power** game server separately from the ClassicUO and Basic IDE documentation.
+This section covers the **Age of Power** game server separately from the ClassicUO and C# Scripts IDE documentation.
 
 ## Sections
 
@@ -28,6 +27,7 @@ This section covers the **Age of Power** game server separately from the Classic
 
 ## Important note about commands
 
-Age of Power commands are sent to the server as speech. They are not ClassicUO local-console commands and are not part of the [Basic API Manual](EU-API-Manual). A Basic script sends them with `UO.Say(...)`.
 
 See also: [English manual](Manual-EU).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

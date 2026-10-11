@@ -1,63 +1,12 @@
 # Runtime API — Управление клиентом
 
-**Символов: 8**
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-[Новые тематические разделы](UO-API-by-Topic) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
-
-Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-uo-click"></a>
-### [UO.Click](API-UO-Click)
-
-[Mouse & Keyboard](UO-Topic-mouse-keyboard)
-
-Делает одинарный щелчок (не путать с применением прицела) на обьект, что обычно вызывает имя обьекта.
-
-<a id="api-uo-clickonobject"></a>
-### [UO.ClickOnObject](API-UO-ClickOnObject)
-
-[Items](UO-Topic-items)
-
-Отправляет одиночный клик по объекту с указанным ObjID .
-
-<a id="api-uo-clienthide"></a>
-### [UO.ClientHide](API-UO-ClientHide)
-
-[Client UI](UO-Topic-client-ui)
-
-Вызывает локальное скрытие указанного serial через клиентский bridge. Возвращает 1 после вызова, поэтому этот результат не доказывает, что объект существовал или был скрыт. Для интерактивного выбора используйте Hide().
-
-<a id="api-uo-hide"></a>
-### [UO.Hide](API-UO-Hide)
-
-[Client UI](UO-Topic-client-ui)
-
-Без аргумента включает прицел для локального скрытия предмета или персонажа. Hide(serial) скрывает указанный загруженный объект на стороне клиента. Себя скрыть нельзя. Серверный объект не удаляется, навык Hiding не применяется; серверные обновления могут вновь сделать объект видимым.
-
-<a id="api-uo-lclick"></a>
-### [UO.LClick](API-UO-LClick)
-
-[Mouse & Keyboard](UO-Topic-mouse-keyboard)
-
-Перемещает указатель к x,y и эмулирует левый/правый одиночный/двойной щелчок согласно имени команды. Координаты относятся к окну клиента, а не клеткам игрового мира.
-
-<a id="api-uo-ldblclick"></a>
-### [UO.LDblClick](API-UO-LDblClick)
-
-[Mouse & Keyboard](UO-Topic-mouse-keyboard)
-
-Перемещает указатель к x,y и эмулирует левый/правый одиночный/двойной щелчок согласно имени команды. Координаты относятся к окну клиента, а не клеткам игрового мира.
-
-<a id="api-uo-rclick"></a>
-### [UO.RClick](API-UO-RClick)
-
-[Mouse & Keyboard](UO-Topic-mouse-keyboard)
-
-Перемещает указатель к x,y и эмулирует левый/правый одиночный/двойной щелчок согласно имени команды. Координаты относятся к окну клиента, а не клеткам игрового мира.
-
-<a id="api-uo-rdblclick"></a>
-### [UO.RDblClick](API-UO-RDblClick)
-
-[Mouse & Keyboard](UO-Topic-mouse-keyboard)
-
-Перемещает указатель к x,y и эмулирует левый/правый одиночный/двойной щелчок согласно имени команды. Координаты относятся к окну клиента, а не клеткам игрового мира.
+- [UO.Click](API-UO-Click)
+- [UO.ClickOnObject](API-UO-ClickOnObject)
+- [UO.ClientHide](API-UO-ClientHide)
+- [UO.Hide](API-UO-Hide)
+- [UO.LClick](API-UO-LClick)
+- [UO.LDblClick](API-UO-LDblClick)
+- [UO.RClick](API-UO-RClick)
+- [UO.RDblClick](API-UO-RDblClick)

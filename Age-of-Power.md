@@ -1,6 +1,5 @@
 # Age of Power
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 Справочник конкретного сервера: команды игроков, NPC, задания, предметы, изготовление и ресурсы. Он доступен в GitHub Wiki и не входит в API Manual клиента.
 
@@ -30,6 +29,7 @@
 
 ## Команда сервера и команда клиента
 
-Серверные фразы вводятся в строку речи. В BASIC для передачи такой строки применяется `UO.Say(...)`. Например, `'pc status` — команда Age of Power, а `UO.Say` — функция клиентского API. Это два разных справочника.
 
 В архиве событий сохранены даты: запись об историческом квесте не подтверждает, что он доступен сейчас. Точные числа, координаты и рецепты проверяются по указанным источникам сервера.
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

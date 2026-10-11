@@ -1,17 +1,14 @@
 # UO.GetTradeOpponentName
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+dynamic UO.GetTradeOpponentName(object? arg0);
+```
 
 Возвращает имя партнёра, полученное вместе с окном обмена.
-
-## Точный синтаксис
-
-```text
-UO.GetTradeOpponentName(TradeNum:Any) -> Any
-```
 
 ## Параметры
 
@@ -27,123 +24,4 @@ String: имя из пакета открытия обмена; пустая с�
 - Чтение выполняется на игровом потоке по живым окнам текущего мира. Закрытые окна не считаются. Вызовы чтения не отправляют пакетов и не ждут ответа. Порядок UI может меняться при открытии, закрытии и переносе окна наверх; номер не является постоянным идентификатором.
 - ConfirmTrade и запись своего TradeCheck отправляют пакет только при изменении согласия. Чужое согласие задаёт сервер. CancelTrade отправляет отмену один раз. 1/TRUE — локальное состояние/обработка, а не гарантия завершения обмена. Имена и оба согласия не доказывают, что состав предметов не изменился.
 
-### Внутренние функции: от вызова до результата
-
-Ниже — путь вызова в C#. После него приведены исполняемые Basic-примеры; это не попытка заново реализовать сетевой протокол в скрипте.
-
-#### 1. ExecuteClientApiCompatibility
-
-Регистрация выбирает форму по числу аргументов; числа преобразуются через NumberConversions. Для TradeCheck с двумя аргументами стороны 1/2 проверяются и переводятся в 0/1 bridge. Legacy-serial форматируется через ToHex.
-
-String: имя из пакета открытия обмена; пустая строка при отсутствии окна или имени. Не запрашивает имя заново.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
-
-#### 2. GetTradeOpponentName
-
-Invoke передаёт чтение/изменение на игровой поток с отменой скрипта; метод читает ID1/ID2, LocalSerial, OpponentName или флажки выбранного TradingGump.
-
-Возвращает имя партнёра, полученное вместе с окном обмена.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetTradeOpponentName`.
-
-#### 3. FindNumberedTrade
-
-FindNumberedTrade проверяет number>0 до вычитания 1; FindTrade отклоняет отрицательный индекс и перечисляет только незакрытые TradingGump текущего World.
-
-GetTradeContainer/GetTradeOpponent/GetTradeOpponentName/ConfirmTrade/CancelTrade нумеруют окна с 1; TradeContainer/TradeOpponent/TradeName и все формы TradeCheck — с 0. Это явная совместимость данного клиента: внешние справочники разных движков используют разные начала отсчёта.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `FindNumberedTrade`.
-
-Помощник приведён полностью и действительно вызывается из Main. Проверки диапазона/ID снижают риск ошибки, но несколько вызовов не атомарны: окно может смениться между ними. Для действия expectedPartner — сохранённый serial персонажа; это не проверка цены или содержимого обмена.
-
-
-## Примеры
-
-### Прямое чтение или действие
-
-```vb
-# Прямое чтение или действие
-#
-# Возвращает имя партнёра, полученное вместе с окном обмена.
-#
-# String: имя из пакета открытия обмена; пустая строка при отсутствии окна или имени. Не
-# запрашивает имя заново.
-
-SUB Main()
-    # Вызов сделан один раз, результат сохранён в value/result. 0 — первый индекс, 1 — первый номер
-    # (см. синтаксис этой команды). HEX показывает числовой serial; CStr — число или строку.
-
-    VAR value = UO.GetTradeOpponentName(1)
-    UO.Print(CStr(value))
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Вызов сделан один раз, результат сохранён в value/result. 0 — первый индекс, 1 — первый номер (см. синтаксис этой команды). HEX показывает числовой serial; CStr — число или строку.
-
-### Другой сценарий и параметры
-
-```vb
-# Другой сценарий и параметры
-#
-# Возвращает имя партнёра, полученное вместе с окном обмена.
-#
-# String: имя из пакета открытия обмена; пустая строка при отсутствии окна или имени. Не
-# запрашивает имя заново.
-
-SUB Main()
-    # total — снимок числа окон; index — текущий индекс/номер. Пример перебора ничего не
-    # подтверждает. В GetTradeContainer два вызова читают свой контейнер (1) и чужой (2) первого
-    # окна (1).
-
-    VAR total = UO.TradeCount()
-    FOR VAR index = 1 TO total - 0
-        VAR value = UO.GetTradeOpponentName(index)
-        UO.Print(CStr(index) + ": " + CStr(value))
-    NEXT
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- total — снимок числа окон; index — текущий индекс/номер. Пример перебора ничего не подтверждает. В GetTradeContainer два вызова читают свой контейнер (1) и чужой (2) первого окна (1).
-
-### Полный помощник со всеми функциями
-
-```vb
-# Полный помощник со всеми функциями
-#
-# Возвращает имя партнёра, полученное вместе с окном обмена.
-#
-# String: имя из пакета открытия обмена; пустая строка при отсутствии окна или имени. Не
-# запрашивает имя заново.
-
-SUB Main()
-    # Помощник приведён полностью и действительно вызывается из Main. Проверки диапазона/ID снижают
-    # риск ошибки, но несколько вызовов не атомарны: окно может смениться между ними. Для действия
-    # expectedPartner — сохранённый serial персонажа; это не проверка цены или содержимого обмена.
-
-    VAR value = ReadTradeValue(1)
-    UO.Print(CStr(value))
-END SUB
-
-FUNCTION ReadTradeValue(index)
-    VAR total = UO.TradeCount()
-    IF index < 1 OR index >= total + 1 THEN
-        RETURN ""
-    END IF
-    RETURN UO.GetTradeOpponentName(index)
-END FUNCTION
-```
-
-**Разбор параметров и выполнения:**
-
-- Помощник приведён полностью и действительно вызывается из Main. Проверки диапазона/ID снижают риск ошибки, но несколько вызовов не атомарны: окно может смениться между ними. Для действия expectedPartner — сохранённый serial персонажа; это не проверка цены или содержимого обмена.
-
----
-
-[ru](API-UO-GetTradeOpponentName) · [en](API-UO-GetTradeOpponentName-en) · [uk](API-UO-GetTradeOpponentName-uk) · [de](API-UO-GetTradeOpponentName-de) · [fr](API-UO-GetTradeOpponentName-fr) · [it](API-UO-GetTradeOpponentName-it) · [es](API-UO-GetTradeOpponentName-es) · [zh-tw](API-UO-GetTradeOpponentName-zh-tw) · [ja](API-UO-GetTradeOpponentName-ja) · [ko](API-UO-GetTradeOpponentName-ko)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

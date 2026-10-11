@@ -4,7 +4,6 @@
 
 [Quests und Ereignisse nach Datum](#quests-und-ereignisse-nach-datum)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Quests und Ereignisse nach Datum
 
@@ -71,3 +70,5 @@
 Einträge insgesamt: **57**.
 
 Siehe auch: [Age of Power](DE-Age-of-Power), [permanente Quests](DE-Age-of-Power-Quests), [Befehle](DE-Age-of-Power-Console-Commands).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

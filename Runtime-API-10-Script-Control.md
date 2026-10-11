@@ -1,14 +1,5 @@
 # Runtime API — Управление скриптом
 
-**Символов: 1**
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-[Новые тематические разделы](UO-API-by-Topic) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
-
-Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-uo-updateobject"></a>
-### [UO.UpdateObject](API-UO-UpdateObject)
-
-[Items](UO-Topic-items)
-
-Для загруженного персонажа запрашивает обновлённый статус и запоминает LastStatus. Для загруженного предмета отправляет одиночный клик. Данные приходят асинхронно; неизвестный serial сам по себе не загружает произвольный объект мира.
+- [UO.UpdateObject](API-UO-UpdateObject)

@@ -4,7 +4,6 @@
 
 [Quick navigation](#quick-navigation) · [物品](#物品) · [Detailed item cards](#detailed-item-cards) · [Как пользоваться](#как-пользоваться)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 集中列出物品，連結至配方、材料、技能與取得方式。
 
@@ -3246,3 +3245,5 @@
 4. Unknown NPC, quest or tool data is marked explicitly and is not inferred.
 
 See also: [依職業的配方](ZH-Age-of-Power-Crafting).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

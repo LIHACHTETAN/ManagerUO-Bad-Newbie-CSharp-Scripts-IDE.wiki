@@ -4,7 +4,6 @@
 
 [Attrezzi e bastoni](#attrezzi-e-bastoni) · [Scudi di Blacksmithing elencati in Carpentry](#scudi-di-blacksmithing-elencati-in-carpentry) · [Mobili](#mobili) · [Sedie e panche](#sedie-e-panche) · [Scudi di Carpentry e altri oggetti](#scudi-di-carpentry-e-altri-oggetti) · [Oggetti addon](#oggetti-addon)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Galleria degli oggetti creati in Age of Power. Gli ingredienti non vengono presentati come oggetti finiti.
 
@@ -69,3 +68,5 @@
 | Immagine | Oggetto creato |
 |---|---|
 | ![Bulletin Board — Boards 100 — creazione di Age of Power](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

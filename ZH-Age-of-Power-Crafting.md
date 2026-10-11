@@ -4,7 +4,6 @@
 
 [完整目錄](#完整目錄) · [配方閱讀方式](#配方閱讀方式) · [伺服器批量製作指令](#伺服器批量製作指令) · [已知缺漏](#已知缺漏) · [重要變更](#重要變更)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## 完整目錄
 
@@ -56,3 +55,5 @@
 - Improved Heavy Yew 與 Improved Bracelet，03.05.2023
 
 另請參閱：[Age of Power](ZH-Age-of-Power)、[任務](ZH-Age-of-Power-Quests)、[資源](ZH-Age-of-Power-Resources)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

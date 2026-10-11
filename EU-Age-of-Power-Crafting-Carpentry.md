@@ -4,7 +4,6 @@
 
 [Boards](#boards) · [Tables and counters](#tables-and-counters) · [Containers and furniture](#containers-and-furniture) · [Chairs and benches](#chairs-and-benches) · [Colored-board furniture](#colored-board-furniture) · [Piano parts](#piano-parts) · [Signs](#signs) · [Shields and miscellaneous items](#shields-and-miscellaneous-items) · [Staves and tools](#staves-and-tools) · [Addons](#addons)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Visual variants with the same name and recipe are combined into one row with a variant count.
 
@@ -181,3 +180,5 @@ Properties and stat requirements not listed below are unknown.
 The item is named `Folded blanket poo`; whether this is a typo is unknown.
 
 See also: [crafting](EU-Age-of-Power-Crafting), [weapons](EU-Age-of-Power-Crafting-Weapons), [Tinkering](EU-Age-of-Power-Crafting-Tinkering), [resources](EU-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

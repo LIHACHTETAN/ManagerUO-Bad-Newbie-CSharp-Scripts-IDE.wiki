@@ -1,6 +1,5 @@
 # Настройки и профили
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Область сохранения
 
@@ -9,7 +8,6 @@
 ### Профиль персонажа
 
 - выбранный AutoLoad-файл;
-- макросы и Basic Example;
 - локальные подписи предметов;
 - большинство игровых настроек интерфейса;
 - компоновка и параметры конкретного персонажа.
@@ -39,3 +37,5 @@
 ## Резервная копия
 
 Перед обновлением скопируйте каталог настроек и собственные скрипты. Не публикуйте профиль без очистки: он может содержать имя персонажа, адрес сервера, пути и пользовательские макросы.
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

@@ -4,7 +4,6 @@
 
 [部品と機構](#部品と機構) · [鍵](#鍵) · [通常および Golden の宝飾品](#通常および-golden-の宝飾品) · [再生リング](#再生リング) · [ステータス宝飾品](#ステータス宝飾品) · [Carpentry 用道具](#carpentry-用道具) · [道具](#道具) · [ワイヤー](#ワイヤー) · [容器](#容器) · [食器と小物](#食器と小物) · [照明](#照明) · [Daemon Bone Armor 防具](#daemon-bone-armor-防具) · [Wyrm Bone Armor 防具](#wyrm-bone-armor-防具) · [家屋アドオン](#家屋アドオン)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > スキル欄が空の場合は **不明** と表示します。
 
@@ -190,3 +189,5 @@
 | Oven | 80% | 200 iron ingots |
 
 関連項目: [クラフト](JA-Age-of-Power-Crafting)、[防具](JA-Age-of-Power-Crafting-Armor)、[Carpentry](JA-Age-of-Power-Crafting-Carpentry)、[リソース](JA-Age-of-Power-Resources)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

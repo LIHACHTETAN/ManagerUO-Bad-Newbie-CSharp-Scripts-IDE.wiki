@@ -1,18 +1,15 @@
 # UO.EasyObject
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+void UO.EasyObject(object? arg0);
+void UO.EasyObject(object? arg0, object? arg1);
+```
 
 Сохраняет имя объекта без интерактивного запроса target.
-
-## Точный синтаксис
-
-```text
-UO.EasyObject(name:Any) -> Unit
-UO.EasyObject(name:Any, object:Any) -> Unit
-```
 
 ## Параметры
 
@@ -21,110 +18,10 @@ UO.EasyObject(name:Any, object:Any) -> Unit
 
 ## Возвращает
 
-Unit — возвращаемого значения нет.
+void — возвращаемого значения нет.
 
 ## Поведение
 
 - State.Objects.Set заменяет запись имени. Одноаргументная форма использует последний использованный объект, а не LastTarget. Наличие объекта в мире отдельно не проверяется этой веткой.
 
-### Внутренние функции: параметры, состояние и фактическая реализация
-
-Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
-
-#### 1. ExecuteLegacyManualAlias
-
-Сохраняет имя объекта без интерактивного запроса target. В этой стадии вызываются `GetLastObject`. Читается или изменяется состояние `Objects`. State.Objects.Set заменяет запись имени. Одноаргументная форма использует последний использованный объект, а не LastTarget. Наличие объекта в мире отдельно не проверяется этой веткой.
-
-```csharp
-case "easyobject":
-                    if (arguments.Length > 1) state.Objects.Set(Text(0), Arg(1));
-                    else if (arguments.Length > 0) state.Objects.Set(Text(0), bridge.GetLastObject());
-                    break;
-```
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
-
-#### 2. GetLastObject
-
-Метод `GetLastObject` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
-
-```csharp
-public int GetLastObject() => Invoke(() => (int)_world.LastObject);
-```
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetLastObject`.
-
-Итог внешней команды: Unit — возвращаемого значения нет.
-
-
-## Примеры
-
-### Сохранить последний объект
-
-```vb
-# Сохранить последний объект
-#
-# Сохраняет имя объекта без интерактивного запроса target.
-#
-# Unit — возвращаемого значения нет.
-
-SUB Main()
-    # Имя получает текущий LastObject.
-
-    # Имя получает текущий LastObject.
-    UO.EasyObject('last-used')
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Имя получает текущий LastObject.
-
-### Сохранить себя
-
-```vb
-# Сохранить себя
-#
-# Сохраняет имя объекта без интерактивного запроса target.
-#
-# Unit — возвращаемого значения нет.
-
-SUB Main()
-    # Двухаргументная форма сохраняет переданный serial.
-
-    # Двухаргументная форма сохраняет переданный serial.
-    UO.EasyObject('me',UO.Self())
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Двухаргументная форма сохраняет переданный serial.
-
-### Удалить временную запись
-
-```vb
-# Удалить временную запись
-#
-# Сохраняет имя объекта без интерактивного запроса target.
-#
-# Unit — возвращаемого значения нет.
-
-SUB Main()
-    # Forget удаляет только сохранённую связь имени.
-
-    # Forget удаляет только сохранённую связь имени.
-    UO.EasyObject('temporary',UO.Self())
-    UO.Forget('temporary')
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Forget удаляет только сохранённую связь имени.
-
----
-
-[ru](API-UO-EasyObject)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

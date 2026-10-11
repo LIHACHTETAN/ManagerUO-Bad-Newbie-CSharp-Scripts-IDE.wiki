@@ -4,7 +4,6 @@
 
 [Як працює гільдія мисливців](#як-працює-гільдія-мисливців) · [Де знаходяться квестові NPC](#де-знаходяться-квестові-npc) · [Постійні завдання](#постійні-завдання) · [Britain — Benedict: обмін квестових potions](#britain--benedict-обмін-квестових-potions) · [Постійна система «Культ» — Mortram, Van та Mika](#постійна-система-культ--mortram-van-та-mika) · [«Уламки Культу» — Mortram, 19.08.2025](#уламки-культу--mortram-19082025)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Як працює гільдія мисливців
 
@@ -305,3 +304,5 @@
 - **Нагорода:** Точна кількість gold невідома; лучник отримує збалансований лук, воїн — щит, маг — шапку чарівника; точні назви та характеристики невідомі
 
 Минулі датовані події зібрані в [архіві квестів](UA-Age-of-Power-Quest-Archive). Також: [Age of Power](UA-Age-of-Power), [консольні команди](UA-Age-of-Power-Console-Commands), [крафт](UA-Age-of-Power-Crafting).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

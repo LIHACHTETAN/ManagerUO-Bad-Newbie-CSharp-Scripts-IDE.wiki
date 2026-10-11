@@ -4,7 +4,6 @@
 
 [Обычное оружие Blacksmithing](#обычное-оружие-blacksmithing) · [Golden works](#golden-works) · [Bowcraft — луки](#bowcraft--луки) · [Bowcraft — арбалеты](#bowcraft--арбалеты) · [Blood Crossbow](#blood-crossbow) · [Arcane weapon chain](#arcane-weapon-chain) · [Не крафтовые уникальные предметы](#не-крафтовые-уникальные-предметы)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [галерея результатов крафта →](Age-of-Power-Crafting-Weapons-Gallery)
 
@@ -124,3 +123,5 @@ Skill не указан; две схемы расходятся, поэтому 
 Страница Unique equipment перечисляет `Cold Bow`, `Venomstrike`, `Orc’s Blade` и `Secret Wizard’s Hat` как добычу, а не обычный рецепт. `Elven Glefa` и `Dragon bone bow` требуют instruction scroll, но полный публичный рецепт отсутствует. Они не помечены здесь как свободно крафтовые.
 
 См. также: [крафт](Age-of-Power-Crafting), [Carpentry](Age-of-Power-Crafting-Carpentry), [Tinkering](Age-of-Power-Crafting-Tinkering), [ресурсы](Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

@@ -4,7 +4,6 @@
 
 [通常の Blacksmithing 武器](#通常の-blacksmithing-武器) · [Golden 製作品](#golden-製作品) · [Bowcraft — 弓](#bowcraft--弓) · [Bowcraft — クロスボウ](#bowcraft--クロスボウ) · [Blood Crossbow の作製](#blood-crossbow-の作製) · [Arcane 武器チェーン](#arcane-武器チェーン) · [クラフトできない固有アイテム](#クラフトできない固有アイテム)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [クラフト成果物ギャラリー →](JA-Age-of-Power-Crafting-Weapons-Gallery)
 
@@ -124,3 +123,5 @@
 `Cold Bow`、`Venomstrike`、`Orc’s Blade`、`Secret Wizard’s Hat` は通常レシピではなく loot です。`Elven Glefa` と `Dragon bone bow` には instruction scroll が必要ですが、完全なレシピは不明です。
 
 関連項目: [クラフト](JA-Age-of-Power-Crafting)、[Carpentry](JA-Age-of-Power-Crafting-Carpentry)、[Tinkering](JA-Age-of-Power-Crafting-Tinkering)、[リソース](JA-Age-of-Power-Resources)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

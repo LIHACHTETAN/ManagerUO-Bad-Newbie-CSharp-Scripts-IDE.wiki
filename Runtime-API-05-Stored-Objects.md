@@ -1,38 +1,7 @@
 # Runtime API — Сохранённые объекты
 
-**Символов: 5**
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-[Новые тематические разделы](UO-API-by-Topic) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
-
-Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-ground"></a>
-### [ground](API-ground)
-
-`ground` — строковый селектор земли/загруженных предметов мира для команд поиска, содержимого и переноса.
-
-<a id="api-my"></a>
-### [my](API-my)
-
-`my` — строковый селектор собственного инвентаря. Он не возвращает serial рюкзака и не является синонимом self во всех командах.
-
-<a id="api-uo-addobject"></a>
-### [UO.AddObject](API-UO-AddObject)
-
-[Items](UO-Topic-items)
-
-Список обьектов находится в закладке Objects.
-
-<a id="api-uo-easyobject"></a>
-### [UO.EasyObject](API-UO-EasyObject)
-
-[Items](UO-Topic-items)
-
-Выводит сериал обьекта в формате EasyUO.
-
-<a id="api-uo-userobject"></a>
-### [UO.UserObject](API-UO-UserObject)
-
-[Items](UO-Topic-items)
-
-Разрешает serial или сохранённое имя, затем применяет объект через UseObject (двойной клик). UseWorldObject является алиасом UserObject. Это не создание нового мирового объекта.
+- [UO.AddObject](API-UO-AddObject)
+- [UO.EasyObject](API-UO-EasyObject)
+- [UO.UserObject](API-UO-UserObject)

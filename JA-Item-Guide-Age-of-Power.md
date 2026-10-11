@@ -4,7 +4,6 @@
 
 [Quick navigation](#quick-navigation) · [アイテム](#アイテム) · [Detailed item cards](#detailed-item-cards) · [Как пользоваться](#как-пользоваться)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 レシピ、素材、スキル、入手先へ移動できるアイテム索引です。
 
@@ -3246,3 +3245,5 @@
 4. Unknown NPC, quest or tool data is marked explicitly and is not inferred.
 
 See also: [職業別レシピ](JA-Age-of-Power-Crafting).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

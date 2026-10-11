@@ -1,17 +1,14 @@
 # UO.UseWorldObject
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+void UO.UseWorldObject(object? arg0);
+```
 
 Разрешает serialOrName через GetObject и вызывает UseObject. Строковое имя — алиас объекта, не имя graphic/type.
-
-## Точный синтаксис
-
-```text
-UO.UseWorldObject(serialOrName:Any) -> Unit
-```
 
 ## Параметры
 
@@ -21,122 +18,11 @@ UO.UseWorldObject(serialOrName:Any) -> Unit
 
 ## Возвращает
 
-Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+void — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
 ## Поведение
 
 - В metadata зарегистрирована прямо на UserObject. Это обычное использование serial, а не поиск во всём серверном мире.
 - Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
 
-### Внутренние функции: от вызова до результата
-
-Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
-
-#### 1. UserObject
-
-Разрешает serialOrName через GetObject и вызывает UseObject. Строковое имя — алиас объекта, не имя graphic/type.
-
-В metadata зарегистрирована прямо на UserObject. Это обычное использование serial, а не поиск во всём серверном мире.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `UserObject`.
-
-#### 2. UseObject
-
-В metadata зарегистрирована прямо на UserObject. Это обычное использование serial, а не поиск во всём серверном мире.
-
-Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `UseObject`.
-
-Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
-
-
-## Примеры
-
-### Прямой вызов
-
-```vb
-# Прямой вызов
-#
-# Разрешает serialOrName через GetObject и вызывает UseObject. Строковое имя — алиас объекта, не
-# имя graphic/type.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # Разрешает serialOrName через GetObject и вызывает UseObject. Строковое имя — алиас объекта, не
-    # имя graphic/type.
-
-    # Разрешает serialOrName через GetObject и вызывает UseObject. Строковое имя — алиас объекта, не имя graphic/type.
-    Dim id = UO.GetSerial("lasttarget")
-    If UO.Exists(id) Then
-        UO.UseWorldObject(id)
-    End If
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Разрешает serialOrName через GetObject и вызывает UseObject. Строковое имя — алиас объекта, не имя graphic/type.
-
-### Явный вариант
-
-```vb
-# Явный вариант
-#
-# Разрешает serialOrName через GetObject и вызывает UseObject. Строковое имя — алиас объекта, не
-# имя graphic/type.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # В metadata зарегистрирована прямо на UserObject. Это обычное использование serial, а не поиск
-    # во всём серверном мире.
-
-    # В metadata зарегистрирована прямо на UserObject. Это обычное использование serial, а не поиск во всём серверном мире.
-    Dim id = UO.GetSerial("self")
-    If UO.Exists(id) Then
-        UO.UseWorldObject(id)
-    End If
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- В metadata зарегистрирована прямо на UserObject. Это обычное использование serial, а не поиск во всём серверном мире.
-
-### Полная вспомогательная функция
-
-```vb
-# Полная вспомогательная функция
-#
-# Разрешает serialOrName через GetObject и вызывает UseObject. Строковое имя — алиас объекта, не
-# имя graphic/type.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания
-    # подтверждения нет.
-
-    # Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
-    ApplyToLoaded(UO.GetSerial("lasttarget"))
-End Sub
-
-Sub ApplyToLoaded(id)
-    # Exists проверяет только локальную загрузку объекта
-    If UO.Exists(id) Then
-        UO.UseWorldObject(id)
-    End If
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
-
----
-
-[ru](API-UO-UseWorldObject)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

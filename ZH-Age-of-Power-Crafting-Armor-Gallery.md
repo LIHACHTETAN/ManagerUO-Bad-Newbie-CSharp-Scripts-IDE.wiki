@@ -4,7 +4,6 @@
 
 [Iron 護甲](#iron-護甲) · [Ring Mail 護甲](#ring-mail-護甲) · [Chain Mail 護甲](#chain-mail-護甲) · [Plate Mail 護甲](#plate-mail-護甲) · [一般 leather](#一般-leather) · [彩色 leather](#彩色-leather) · [特殊製作套裝](#特殊製作套裝)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Age of Power 製作成果圖庫。材料不會顯示為成品。
 
@@ -360,3 +359,5 @@
 |---|---|
 | ![Dwarven Armor set — Age of Power](images/aop/crafting/armor/dwarven-armor-set.png) | **Dwarven Armor set** |
 | ![Elven Armor set — Age of Power](images/aop/crafting/armor/elven-armor-set.png) | **Elven Armor set** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

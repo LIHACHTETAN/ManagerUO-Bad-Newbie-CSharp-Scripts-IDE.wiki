@@ -1,17 +1,14 @@
 # UO.CloseClientGump
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+void UO.CloseClientGump(object? arg0);
+```
 
 Удаляет локальные серверные gump, чей ServerSerial совпадает с переданным ID.
-
-## Точный синтаксис
-
-```text
-UO.CloseClientGump(ID:Any) -> Unit
-```
 
 ## Параметры
 
@@ -19,118 +16,10 @@ UO.CloseClientGump(ID:Any) -> Unit
 
 ## Возвращает
 
-Unit — возвращаемого значения нет.
+void — возвращаемого значения нет.
 
 ## Поведение
 
 - Перебирает ServerGumpsUnsafe, создаёт снимок всех совпадений и вызывает Dispose. Не отправляет кнопку 0 или результат формы серверу. Если совпадений нет, ничего не меняет.
 
-### Внутренние функции: параметры, состояние и фактическая реализация
-
-Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
-
-#### 1. ExecuteClientApiCompatibility
-
-Удаляет локальные серверные gump, чей ServerSerial совпадает с переданным ID. В этой стадии вызываются `CloseClientGump`. Перебирает ServerGumpsUnsafe, создаёт снимок всех совпадений и вызывает Dispose. Не отправляет кнопку 0 или результат формы серверу. Если совпадений нет, ничего не меняет.
-
-```csharp
-case "closeclientgump": bridge.CloseClientGump(Arg(0)); return InjectionValue.Unit;
-```
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
-
-#### 2. CloseClientGump
-
-Метод `CloseClientGump` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
-
-```csharp
-public void CloseClientGump(int id) => Invoke(() =>
-        {
-            foreach (Gump gump in ServerGumpsUnsafe().Where(gump => gump.ServerSerial == (uint)id).ToArray())
-                gump.Dispose();
-        });
-```
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `CloseClientGump`.
-
-Итог внешней команды: Unit — возвращаемого значения нет.
-
-
-## Примеры
-
-### Закрыть первый gump по ID
-
-```vb
-# Закрыть первый gump по ID
-#
-# Удаляет локальные серверные gump, чей ServerSerial совпадает с переданным ID.
-#
-# Unit — возвращаемого значения нет.
-
-SUB Main()
-    # GetGumpID предоставляет server ID; CloseClientGump удаляет совпавшие локальные окна.
-
-    # GetGumpID предоставляет server ID; CloseClientGump удаляет совпавшие локальные окна.
-    IF UO.GetGumpsCount() > 0 THEN
-        VAR id = UO.GetGumpID(0)
-        UO.CloseClientGump(id)
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- GetGumpID предоставляет server ID; CloseClientGump удаляет совпавшие локальные окна.
-
-### ID из переменной
-
-```vb
-# ID из переменной
-#
-# Удаляет локальные серверные gump, чей ServerSerial совпадает с переданным ID.
-#
-# Unit — возвращаемого значения нет.
-
-SUB Main()
-    # Укажите ID нужного серверного gump; отсутствие совпадений допустимо.
-
-    # Укажите ID нужного серверного gump; отсутствие совпадений допустимо.
-    VAR id = 0x12345678
-    UO.CloseClientGump(id)
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Укажите ID нужного серверного gump; отсутствие совпадений допустимо.
-
-### Повторное закрытие
-
-```vb
-# Повторное закрытие
-#
-# Удаляет локальные серверные gump, чей ServerSerial совпадает с переданным ID.
-#
-# Unit — возвращаемого значения нет.
-
-SUB Main()
-    # После первого Dispose второе закрытие обычно уже не находит окно.
-
-    # После первого Dispose второе закрытие обычно уже не находит окно.
-    VAR id = UO.GetGumpID(0)
-    IF id <> 0 THEN
-        UO.CloseClientGump(id)
-        UO.CloseClientGump(id)
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- После первого Dispose второе закрытие обычно уже не находит окно.
-
----
-
-[ru](API-UO-CloseClientGump)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

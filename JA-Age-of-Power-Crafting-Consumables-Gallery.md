@@ -4,7 +4,6 @@
 
 [Tailoring の布製品](#tailoring-の布製品) · [Alchemy の作製品](#alchemy-の作製品) · [魔法耐性エリクサー](#魔法耐性エリクサー) · [Cooking の作製品](#cooking-の作製品)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Age of Power のクラフト成果物ギャラリーです。素材は完成品として表示しません。
 
@@ -153,3 +152,5 @@
 | ![Fried Eggs — Age of Power の作製品](images/aop/crafting/consumables/fried-eggs.gif) | **Fried Eggs** |
 | ![Leg of Lamb — Age of Power の作製品](images/aop/crafting/consumables/leg-of-lamb.gif) | **Leg of Lamb** |
 | ![Cut of ribs — Age of Power の作製品](images/aop/crafting/consumables/cut-of-ribs.gif) | **Cut of ribs** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

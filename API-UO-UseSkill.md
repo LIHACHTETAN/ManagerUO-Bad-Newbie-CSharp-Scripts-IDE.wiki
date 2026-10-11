@@ -1,17 +1,14 @@
 # UO.UseSkill
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+int UO.UseSkill(object? arg0);
+```
 
 Просит сервер применить навык по названию. Ровно один параметр: skillName. UO.UseSkill("Hiding") пытается скрыть собственного персонажа. Если навыку нужна цель, выберите её игровым прицелом или заранее отдельной командой WaitTargetObject.
-
-## Точный синтаксис
-
-```text
-UO.UseSkill(skillName:String) -> Integer
-```
 
 ## Параметры
 
@@ -31,121 +28,4 @@ Integer: 1/TRUE — клиент принял запрос; 0/FALSE — неиз
 - Название в словаре не гарантирует применение без инструмента. Для добычи нужен инструмент; заклинания вызываются Cast. Правила и успешность определяет сервер.
 - Принятый запрос обновляет TicksSkill. Команда не ждёт скрытность, эффект, повышение навыка или расходование очереди.
 
-### Внутренние функции: последовательность выполнения
-
-Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
-
-#### 1. ConvertSkillName
-
-Ищет имя без учёта регистра во встроенном словаре.
-
-Не преобразует номер в название.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ConvertSkillName`.
-
-#### 2. UseSkillCore
-
-Разрешает имя, вызывает bridge и при принятии обновляет TicksSkill.
-
-Не ищет персонажа и не меняет target.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `UseSkillCore`.
-
-#### 3. UseSkill
-
-Проверяет соединение и передаёт запрос GameActions.UseSkill на игровой поток.
-
-Принятие не доказывает успех на сервере.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `UseSkill`.
-
-Ниже самостоятельные сценарии. UseSkill всегда получает только название.
-
-
-## Примеры
-
-### Скрыться через Hiding
-
-```vb
-SUB Main()
-    IF NOT UO.Connected() OrElse UO.Dead() OrElse UO.Hidden() THEN
-        RETURN
-    END IF
-    IF NOT UO.UseSkill("Hiding") THEN
-        UO.Print("Hiding request rejected")
-        RETURN
-    END IF
-    # Пауза примера, а не параметр навыка.
-    WAIT(1000)
-    IF UO.Hidden() THEN
-        UO.Print("Character is hidden")
-    ELSE
-        UO.Print("Not hidden yet; check the game journal")
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Hiding — единственный аргумент. WAIT(1000) даёт время для ответа; Hidden читает полученный флаг. Возврат 1 у UseSkill ещё не означает, что вы скрылись.
-
-### Anatomy с отдельно подготовленной целью
-
-```vb
-SUB Main()
-    # Сначала выберите нужного персонажа игровым прицелом.
-    VAR mobile = ASC(UO.GetSerial("lasttarget"), 0)
-    IF mobile <= 0 OrElse mobile >= 0x40000000 OrElse NOT UO.Exists(mobile) THEN
-        RETURN
-    END IF
-    UO.CancelWaitTarget()
-    TRY
-        UO.WaitTargetObject(mobile)
-        IF UO.UseSkill("Anatomy") THEN
-            WAIT(1500)
-        END IF
-    FINALLY
-        UO.CancelWaitTarget()
-    END TRY
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Anatomy — единственный параметр UseSkill; mobile относится к WaitTargetObject. ASC переводит hex-строку GetSerial в число для проверки диапазона. 1500 — миллисекунды ожидания в примере. Finally убирает оставшуюся очередь; результат Anatomy смотрите в игре.
-
-### Meditation и наблюдение за маной
-
-```vb
-SUB Main()
-    IF NOT UO.Connected() OrElse UO.Dead() THEN
-        RETURN
-    END IF
-    VAR before = UO.Mana()
-    IF NOT UO.UseSkill("Meditation") THEN
-        UO.Print("Meditation request rejected")
-        RETURN
-    END IF
-    # Не мешайте медитации движением и другими действиями.
-    WAIT(2000)
-    IF UO.Mana() > before THEN
-        UO.Print("Mana increased")
-    ELSE
-        UO.Print("No mana increase observed yet")
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Meditation вызывается без цели. before хранит прежнюю ману, 2000 — период наблюдения. Рост маны может иметь другие причины; это не доказательство медитации и не обещание фиксированной скорости восстановления.
-
-## Skills / Навыки
-
-[Skills / Навыки](Skill-Catalog)
-
----
-
-[ru](API-UO-UseSkill)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

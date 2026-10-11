@@ -1,6 +1,5 @@
 # Налаштування Bad Newbie
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 Відкрийте **Options → Bad Newbie**. Зміни застосовуються кнопкою **Apply** і зберігаються у відповідній частині профілю персонажа або глобальних налаштувань.
 
@@ -47,3 +46,5 @@ Weapon Damage бере лише підтверджені дані в таком�
 ## Автоматизація та Experimental
 
 Є правила AutoLoot, AutoBuy, AutoSell і додаткові параметри, серед яких Auto Open Doors, click automove та стандартні UO hotkeys. Auto Open Doors діє на конкретний serial дверей перед кроком і обмежує повторення для тих самих дверей приблизно 500 мс. Прапорці Experimental зберігаються через **Apply**.
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

@@ -4,7 +4,6 @@
 
 [Blacksmith 무기](#blacksmith-무기) · [Golden 제작물](#golden-제작물) · [Bowcraft](#bowcraft) · [Blood Crossbow](#blood-crossbow) · [instruction scroll 무기](#instruction-scroll-무기)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Age of Power 제작 결과 갤러리입니다. 재료는 완성품으로 표시하지 않습니다.
 
@@ -95,3 +94,5 @@
 |---|---|
 | ![Elven Glefa — Age of Power](images/aop/crafting/weapons/elven-glefa.jpg) | **Elven Glefa** |
 | ![Dragon bone bow — Age of Power](images/aop/crafting/weapons/dragon-bone-bow.jpg) | **Dragon bone bow** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

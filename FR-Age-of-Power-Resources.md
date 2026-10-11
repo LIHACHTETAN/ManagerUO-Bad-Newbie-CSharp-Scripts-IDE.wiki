@@ -4,7 +4,6 @@
 
 [Métaux et ingots](#métaux-et-ingots) · [Bois et boards](#bois-et-boards) · [Cuir, tissu et restes](#cuir-tissu-et-restes) · [Réactifs ordinaires d’Alchemy](#réactifs-ordinaires-dalchemy) · [Réactifs uniques](#réactifs-uniques) · [Gemstones et Alchemy stones](#gemstones-et-alchemy-stones) · [Composants mécaniques](#composants-mécaniques) · [Composants de quête et composants rares](#composants-de-quête-et-composants-rares) · [Remarques supplémentaires](#remarques-supplémentaires)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 <a id="metals-and-ingots"></a>
 ## Métaux et ingots
@@ -203,3 +202,5 @@ Les recettes exactes figurent dans [Tinkering](FR-Age-of-Power-Crafting-Tinkerin
 - Les groupes suivants n’ont pas d’image distincte non ambiguë dans ce guide : métaux uniques non illustrés ci-dessus ; logs/boards colorés et uniques ; cut leather, colored leather, Wyrm leather, Wyrm bone et Wyrm heart ; gemstones brutes ; Bowstring ; essences ; Green Band ; Piano Parts.
 
 Voir aussi : [artisanat](FR-Age-of-Power-Crafting), [armures](FR-Age-of-Power-Crafting-Armor), [armes](FR-Age-of-Power-Crafting-Weapons), [Carpentry](FR-Age-of-Power-Crafting-Carpentry), [Tinkering](FR-Age-of-Power-Crafting-Tinkering), [Tailoring/Alchemy/Cooking](FR-Age-of-Power-Crafting-Consumables).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

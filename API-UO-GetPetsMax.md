@@ -1,19 +1,15 @@
 # UO.GetPetsMax
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+int UO.GetPetsMax();
+```
 
 Помогает заранее решить, хватит ли персонажу места для следующего приручённого или призванного существа. Followers показывает занятые слоты управления, FollowersMax — их общий предел. Это не число животных рядом и не команда движения Follow.
-
 Читает счётчик статуса своего персонажа: максимум слотов управления питомцами.
-
-## Точный синтаксис
-
-```text
-UO.GetPetsMax() -> Integer
-```
 
 ## Параметры
 
@@ -34,125 +30,4 @@ Integer — максимум слотов управления питомцам�
 - RegisterCharacterGetterAliases добавляет отсутствующие функции без аргументов и встроенные имена для поля. Существующие ветки совместимости читают то же поле bridge. Регистр имени не важен; intrinsic без скобок читается заново, если его не перекрыла переменная.
 - Каждый вызов читает локальные данные заново. Переменная хранит снимок; отдельные чтения могут получить разные обновления сервера. Ненулевой результат не проверяет подключение. Ноль может быть значением либо отсутствием данных.
 
-### Внутренние функции: от вызова до результата
-
-Внутренние этапы чтения кэшированного счётчика. Полностью объявленная функция CanCarry, LuckAtLeast либо CanAddFollower в примере — пользовательский BASIC, а не скрытое нативное действие. Она не меняет инвентарь или питомцев.
-
-#### 1. RegisterCharacterGetterAliases
-
-RegisterCharacterGetterAliases добавляет отсутствующие функции без аргументов и встроенные имена для поля. Существующие ветки совместимости читают то же поле bridge. Регистр имени не важен; intrinsic без скобок читается заново, если его не перекрыла переменная.
-
-`PetsMax FollowersMax GetPetsMax GetFollowersMax`.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `RegisterCharacterGetterAliases`.
-
-#### 2. Invoke
-
-Чтение в игровом потоке берёт Player.FollowersMax, если текущий Player существует и не уничтожен; иначе 0. Экипировка не перебирается, бонусы не пересчитываются, статус не запрашивается, ожидания обновления нет. Присутствующий призрак не равен уничтоженному Player.
-
-Invoke читает на игровом потоке с возможностью отменить ожидание скриптом. Не запрашивает status, не открывает target, не посылает пакет, не меняет характеристику и не добавляет задержку.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Invoke`.
-
-#### 3. CharacterStatus
-
-CharacterStatus проверяет обязательное тело до обновления. Weight есть в собственном расширенном статусе, слоты — с type 3, Luck — с type 4, серверный WeightMax — с type 5. Компактный/старый пакет без необязательного счётчика оставляет его предыдущий кэш. Новый Player начинает с нулей; вызов не доказывает получение свежего статуса.
-
-PetsMax/FollowersMax сообщает общий разрешённый сервером предел слотов из статуса type >= 3, а не свободные слоты. Занятых слотов может быть больше предела. Свободную ёмкость считайте как maximum - current, заменяя отрицательный результат на 0. Команда ничего не отпускает, не приручает и не призывает.
-
-Исходник проекта: `src/ClassicUO.Client/Network/PacketHandlers.cs`; функция `CharacterStatus`.
-
-#### 4. Clear
-
-World.Clear удаляет Player. Далее возвращается 0, пока не появятся текущий персонаж и его данные. Сохранённое значение не доказывает выполнение требования после переподключения.
-
-Integer — максимум слотов управления питомцами, 0..255 в модели клиента. 0 может быть реальным значением, отсутствием данных либо отсутствующим/уничтоженным Player. Это количество, не Boolean, ID или type: 1 означает одну единицу, а не успех. Команда не перебирает объекты и не возвращает массив.
-
-Исходник проекта: `src/ClassicUO.Client/Game/World.cs`; функция `Clear`.
-
-Каждый вызов читает локальные данные заново. Переменная хранит снимок; отдельные чтения могут получить разные обновления сервера. Ненулевой результат не проверяет подключение. Ноль может быть значением либо отсутствием данных.
-
-
-## Примеры
-
-### Посчитать доступные слоты перед выходом
-
-```vb
-SUB Main()
-    # current — занято, maximum — предел, freeSlots — разница. При неизвестном/нулевом пределе или противоречивых данных пример прекращается, не утверждая, что место свободно. Команда только читает последний статус, не запрашивает новое обновление.
-    VAR current = UO.Followers()
-    VAR maximum = UO.GetPetsMax()
-    IF UO.Self() = 0 OR maximum <= 0 OR current > maximum THEN
-        UO.Print("Follower status is unavailable or inconsistent")
-        RETURN
-    END IF
-    VAR freeSlots = maximum - current
-    UO.Print("Control slots: " + CStr(current) + "/" + CStr(maximum))
-    UO.Print("Free slots: " + CStr(freeSlots))
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- current — занято, maximum — предел, freeSlots — разница. При неизвестном/нулевом пределе или противоречивых данных пример прекращается, не утверждая, что место свободно. Команда только читает последний статус, не запрашивает новое обновление.
-
-### Проверить вместимость перед Animal Taming
-
-```vb
-SUB Main()
-    # Сначала выберите нужное животное, чтобы его ID был в lasttarget. requiredSlots=2 — настройка примера, замените её реальной стоимостью этого существа на вашем сервере. При нехватке места не ставится target и не вызывается навык. Иначе очередь цели готовится ДО единственного аргумента UseSkill("Animal Taming"). Начало попытки не гарантирует успеха: важны навык, дальность, приручаемость и ответ сервера.
-    VAR requiredSlots = 2
-    VAR current = UO.Followers()
-    VAR maximum = UO.GetPetsMax()
-    IF UO.Self() = 0 OR maximum <= 0 OR maximum - current < requiredSlots THEN
-        UO.Print("Not enough known control slots")
-        RETURN
-    END IF
-    VAR animal = UO.LastTarget()
-    IF animal = 0 THEN
-        UO.Print("Select the animal first")
-        RETURN
-    END IF
-    UO.WaitTargetObject(animal)
-    UO.UseSkill("Animal Taming")
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Сначала выберите нужное животное, чтобы его ID был в lasttarget. requiredSlots=2 — настройка примера, замените её реальной стоимостью этого существа на вашем сервере. При нехватке места не ставится target и не вызывается навык. Иначе очередь цели готовится ДО единственного аргумента UseSkill("Animal Taming"). Начало попытки не гарантирует успеха: важны навык, дальность, приручаемость и ответ сервера.
-
-### Переиспользовать проверку для существ разной стоимости
-
-```vb
-SUB Main()
-    # CanAddFollower — полностью объявленный пользовательский помощник, не новая UO-команда. Он возвращает 1/True при достаточном кэшированном лимите, иначе 0/False. Параметр extraSlots — стоимость ДОБАВЛЯЕМОГО существа, не его type/ID. 2 — пример; функция не приручает и не призывает. Проверку следует повторить непосредственно перед действием.
-    IF CanAddFollower(2) THEN
-        UO.Print("Capacity check passed; verify the creature cost before acting")
-    ELSE
-        UO.Print("Insufficient capacity or unavailable status")
-    END IF
-END SUB
-
-SUB CanAddFollower(extraSlots)
-    IF extraSlots < 0 OR UO.Self() = 0 THEN
-        RETURN FALSE
-    END IF
-    VAR current = UO.PetsCurrent()
-    VAR maximum = UO.GetPetsMax()
-    IF maximum <= 0 THEN
-        RETURN FALSE
-    END IF
-    RETURN extraSlots <= maximum - current
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- CanAddFollower — полностью объявленный пользовательский помощник, не новая UO-команда. Он возвращает 1/True при достаточном кэшированном лимите, иначе 0/False. Параметр extraSlots — стоимость ДОБАВЛЯЕМОГО существа, не его type/ID. 2 — пример; функция не приручает и не призывает. Проверку следует повторить непосредственно перед действием.
-
----
-
-[ru](API-UO-GetPetsMax) · [en](API-UO-GetPetsMax-en) · [uk](API-UO-GetPetsMax-uk) · [de](API-UO-GetPetsMax-de) · [fr](API-UO-GetPetsMax-fr) · [it](API-UO-GetPetsMax-it) · [es](API-UO-GetPetsMax-es) · [zh-tw](API-UO-GetPetsMax-zh-tw) · [ja](API-UO-GetPetsMax-ja) · [ko](API-UO-GetPetsMax-ko)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

@@ -4,7 +4,6 @@
 
 [Quêtes et événements par date](#quêtes-et-événements-par-date)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Quêtes et événements par date
 
@@ -71,3 +70,5 @@
 Nombre total d’entrées : **57**.
 
 Voir aussi : [Age of Power](FR-Age-of-Power), [quêtes permanentes](FR-Age-of-Power-Quests), [commandes](FR-Age-of-Power-Console-Commands).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

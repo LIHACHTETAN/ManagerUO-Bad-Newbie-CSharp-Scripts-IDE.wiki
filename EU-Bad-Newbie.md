@@ -1,6 +1,5 @@
 # Bad Newbie settings
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 Open **Options → Bad Newbie**. Changes are applied with **Apply** and are stored in the appropriate character profile or global settings area.
 
@@ -47,3 +46,5 @@ Weapon Damage uses available data in priority order: extended server status, wea
 ## Automation and experimental options
 
 Bad Newbie also contains AutoLoot, AutoBuy and AutoSell rules and experimental options such as Auto Open Doors, click automove and standard UO hotkey handling. Auto Open Doors acts on a concrete door serial before a step and limits repeated action for the same door to roughly 500 ms. Experimental checkboxes are saved with **Apply**.
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

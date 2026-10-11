@@ -4,9 +4,8 @@
 
 [セクション](#セクション) · [コマンドに関する重要事項](#コマンドに関する重要事項)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-このセクションでは、**Age of Power** ゲームサーバーを ClassicUO および Basic IDE のドキュメントとは分けて説明します。
+このセクションでは、**Age of Power** ゲームサーバーを ClassicUO および C# Scripts IDE のドキュメントとは分けて説明します。
 
 ## セクション
 
@@ -28,6 +27,7 @@
 
 ## コマンドに関する重要事項
 
-Age of Power のコマンドは発言としてサーバーへ送信されます。ClassicUO のローカルコンソールコマンドではなく、[Basic API マニュアル](JA-API-Manual)の一部でもありません。Basic スクリプトでは `UO.Say(...)` を使って送信します。
 
 関連項目: [日本語ガイド](Manual-JA)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

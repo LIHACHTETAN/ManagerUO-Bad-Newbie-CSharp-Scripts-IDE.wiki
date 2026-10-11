@@ -1,21 +1,17 @@
 # UO.GetType
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+dynamic UO.GetType(object? arg0);
+```
 
 Читает числовой graphic предмета или body персонажа.
 
-## Точный синтаксис
-
-```text
-UO.GetType(ObjID:Any) -> Any
-```
-
 ## Параметры
 
-- `ObjID` — Обязательный serial/ID игрового объекта либо строковый алиас "self", "backpack", "lasttarget" или имя AddObject. Это не graphic/type и не имя типа Basic. Чтобы прочитать себя, явно передайте "self"; формы без аргументов нет.
 
 ## Возвращает
 
@@ -26,129 +22,4 @@ Integer — graphic/type предмета либо body персонажа, на
 - Команда читает локальные данные клиента. Она не посылает target и не меняет объект на сервере.
 - Число 0 может быть допустимым значением данных. Отсутствие объекта проверяйте Exists(serial), а не только значением его свойства.
 
-### Внутренние функции: от вызова до результата
-
-Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
-
-#### 1. ExecuteClientApiCompatibility
-
-Читает числовой graphic предмета или body персонажа.
-
-Зарегистрированные формы:
-```text
-UO.GetType(ObjID:Any) -> Any
-```
-
-Команда читает локальные данные клиента. Она не посылает target и не меняет объект на сервере.
-
-Проверенный фрагмент C#:
-```csharp
-case "gettype": return new InjectionValue(bridge.GetGraphics(Arg(0)));
-```
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
-
-#### 2. GetGraphics
-
-Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
-
-Число 0 может быть допустимым значением данных. Отсутствие объекта проверяйте Exists(serial), а не только значением его свойства.
-
-Проверенный фрагмент C#:
-```csharp
-public int GetGraphics(int id) => WithEntity(id, e => e.Graphic);
-```
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetGraphics`.
-
-Integer — graphic/type предмета либо body персонажа, например 0x0EED (3821) для золота. Значение 0 возвращается, если объект не найден. GetType не возвращает serial или текст "0x…"; строковую форму даёт GetGraphic.
-
-
-## Примеры
-
-### Сравнить числовой type с константой
-
-```vb
-# Сравнить числовой type с константой
-#
-# Читает числовой graphic предмета или body персонажа.
-#
-# Integer — graphic/type предмета либо body персонажа, например 0x0EED (3821) для золота.
-# Значение 0 возвращается, если объект не найден. GetType не возвращает serial или текст "0x…";
-# строковую форму даёт GetGraphic.
-
-SUB Main()
-    # ObjID="lastobject" — алиас конкретного объекта.
-    # 0x0EED является числом graphic; сравнение не ищет объект с таким serial.
-
-    VAR graphic = UO.GetType('lastobject')
-    IF graphic = 0x0EED THEN
-        UO.Print('Gold graphic')
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- ObjID="lastobject" — алиас конкретного объекта.
-- 0x0EED является числом graphic; сравнение не ищет объект с таким serial.
-
-### Получить type собственного рюкзака
-
-```vb
-# Получить type собственного рюкзака
-#
-# Читает числовой graphic предмета или body персонажа.
-#
-# Integer — graphic/type предмета либо body персонажа, например 0x0EED (3821) для золота.
-# Значение 0 возвращается, если объект не найден. GetType не возвращает serial или текст "0x…";
-# строковую форму даёт GetGraphic.
-
-SUB Main()
-    # ObjID="backpack" — текущий рюкзак.
-    # CStr форматирует возвращённое число для вывода.
-
-    VAR graphic = UO.GetType('backpack')
-    UO.Print('Backpack type: ' + CStr(graphic))
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- ObjID="backpack" — текущий рюкзак.
-- CStr форматирует возвращённое число для вывода.
-
-### Проверить существование объекта до чтения type
-
-```vb
-# Проверить существование объекта до чтения type
-#
-# Читает числовой graphic предмета или body персонажа.
-#
-# Integer — graphic/type предмета либо body персонажа, например 0x0EED (3821) для золота.
-# Значение 0 возвращается, если объект не найден. GetType не возвращает serial или текст "0x…";
-# строковую форму даёт GetGraphic.
-
-SUB Main()
-    # Пустая строка FindType проверяется до Exists.
-    # Exists возвращает логическое 1/0; GetType возвращает номер graphic.
-
-    VAR item = UO.FindType(0x0EED, -1, 'backpack')
-    IF item <> '' THEN
-        IF UO.Exists(item) THEN
-            UO.Print('Type: ' + CStr(UO.GetType(item)))
-        END IF
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Пустая строка FindType проверяется до Exists.
-- Exists возвращает логическое 1/0; GetType возвращает номер graphic.
-
----
-
-[ru](API-UO-GetType)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

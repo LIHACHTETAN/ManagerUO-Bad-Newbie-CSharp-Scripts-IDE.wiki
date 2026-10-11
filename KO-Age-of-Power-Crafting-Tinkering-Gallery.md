@@ -4,7 +4,6 @@
 
 [부품과 장치](#부품과-장치) · [열쇠](#열쇠) · [장신구](#장신구) · [재생 반지](#재생-반지) · [능력치 장신구](#능력치-장신구) · [Carpentry 도구](#carpentry-도구) · [도구](#도구) · [철사](#철사) · [용기](#용기) · [기구](#기구) · [조명](#조명) · [Daemon Bone Armor](#daemon-bone-armor) · [집 추가 설치물](#집-추가-설치물) · [Wyrm Bone Armor](#wyrm-bone-armor)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Age of Power 제작 결과 갤러리입니다. 재료는 완성품으로 표시하지 않습니다.
 
@@ -199,3 +198,5 @@
 | ![Wyrm bone Gloves — Age of Power](images/aop/crafting/tinkering/daemon-bone-gloves.png) | **Wyrm bone Gloves** |
 | ![Wyrm bone Arms — Age of Power](images/aop/crafting/tinkering/daemon-bone-arms.png) | **Wyrm bone Arms** |
 | ![Wyrm bone Leggings — Age of Power](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Wyrm bone Leggings** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

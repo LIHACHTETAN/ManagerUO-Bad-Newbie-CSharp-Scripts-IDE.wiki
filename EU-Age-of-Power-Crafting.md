@@ -4,7 +4,6 @@
 
 [Complete catalog](#complete-catalog) · [How to read the recipes](#how-to-read-the-recipes) · [Server mass-crafting commands](#server-mass-crafting-commands) · [Known gaps](#known-gaps) · [Important changes](#important-changes)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Complete catalog
 
@@ -15,7 +14,6 @@
 | Boards, tables, containers, chairs, signs, shields, staves, addons | [Carpentry](EU-Age-of-Power-Crafting-Carpentry) · [gallery](EU-Age-of-Power-Crafting-Carpentry-Gallery) |
 | Parts, keys, jewelry, tools, wires, containers, bone armor, house addons | [Tinkering](EU-Age-of-Power-Crafting-Tinkering) · [gallery](EU-Age-of-Power-Crafting-Tinkering-Gallery) |
 | Tailoring, Alchemy, armor elixirs, and Cooking | [Tailoring, Alchemy, and Cooking](EU-Age-of-Power-Crafting-Consumables) · [gallery](EU-Age-of-Power-Crafting-Consumables-Gallery) |
-| Basic/unique reagents and links to recipes | [Resources](EU-Age-of-Power-Resources) |
 | Item catalogue: resources, skills and tools | [Item catalogue: resources, skills and tools](EU-Item-Guide-Age-of-Power) |
 
 ## How to read the recipes
@@ -56,3 +54,5 @@ After manually starting one valid recipe, the command list provides:
 - Improved Heavy Yew and Improved Bracelet, 03.05.2023
 
 See also: [Age of Power](EU-Age-of-Power), [quests](EU-Age-of-Power-Quests), [resources](EU-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

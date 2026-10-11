@@ -4,7 +4,6 @@
 
 [Quick navigation](#quick-navigation) · [Item](#item) · [Detailed item cards](#detailed-item-cards) · [Как пользоваться](#как-пользоваться)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 A single item index with links to recipes, materials, skills and acquisition sources.
 
@@ -3246,3 +3245,5 @@ A single item index with links to recipes, materials, skills and acquisition sou
 4. Unknown NPC, quest or tool data is marked explicitly and is not inferred.
 
 See also: [Recipes by profession](EU-Age-of-Power-Crafting).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

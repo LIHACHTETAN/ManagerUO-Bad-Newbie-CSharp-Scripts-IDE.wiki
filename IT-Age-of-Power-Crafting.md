@@ -4,7 +4,6 @@
 
 [Catalogo completo](#catalogo-completo) · [Come leggere le ricette](#come-leggere-le-ricette) · [Comandi del server per la creazione in serie](#comandi-del-server-per-la-creazione-in-serie) · [Dati mancanti](#dati-mancanti) · [Modifiche importanti](#modifiche-importanti)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Catalogo completo
 
@@ -56,3 +55,5 @@ Dopo aver avviato manualmente una ricetta valida, sono disponibili questi comand
 - Improved Heavy Yew e Improved Bracelet, 03.05.2023
 
 Vedi anche: [Age of Power](IT-Age-of-Power), [quest](IT-Age-of-Power-Quests), [risorse](IT-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

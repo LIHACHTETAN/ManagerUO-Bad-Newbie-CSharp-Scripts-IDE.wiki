@@ -4,7 +4,6 @@
 
 [금속과 ingots](#금속과-ingots) · [목재와 boards](#목재와-boards) · [가죽, 천 및 잔해](#가죽-천-및-잔해) · [일반 Alchemy 시약](#일반-alchemy-시약) · [고유 시약](#고유-시약) · [Gemstones 및 Alchemy stones](#gemstones-및-alchemy-stones) · [기계 구성품](#기계-구성품) · [퀘스트 및 희귀 구성품](#퀘스트-및-희귀-구성품) · [추가 참고](#추가-참고)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 <a id="metals-and-ingots"></a>
 ## 금속과 ingots
@@ -203,3 +202,5 @@
 - 이 안내서에서 별도의 명확한 이미지가 없는 그룹: 위에 표시되지 않은 고유 금속; 유색 및 고유 logs/boards; cut leather, colored leather, Wyrm leather, Wyrm bone, Wyrm heart; 가공하지 않은 gemstones; Bowstring; essences; Green Band; Piano Parts.
 
 함께 보기: [제작](KO-Age-of-Power-Crafting), [방어구](KO-Age-of-Power-Crafting-Armor), [무기](KO-Age-of-Power-Crafting-Weapons), [Carpentry](KO-Age-of-Power-Crafting-Carpentry), [Tinkering](KO-Age-of-Power-Crafting-Tinkering), [Tailoring/Alchemy/Cooking](KO-Age-of-Power-Crafting-Consumables).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

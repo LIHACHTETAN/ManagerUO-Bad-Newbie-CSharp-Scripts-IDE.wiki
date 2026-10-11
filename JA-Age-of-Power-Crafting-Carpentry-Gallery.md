@@ -4,7 +4,6 @@
 
 [道具と杖](#道具と杖) · [Carpentry ページに掲載される Blacksmithing の盾](#carpentry-ページに掲載される-blacksmithing-の盾) · [家具](#家具) · [椅子とベンチ](#椅子とベンチ) · [Carpentry の盾とその他の品](#carpentry-の盾とその他の品) · [アドオン](#アドオン)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Age of Power のクラフト成果物ギャラリーです。素材は完成品として表示しません。
 
@@ -69,3 +68,5 @@
 | 画像 | 完成品 |
 |---|---|
 | ![Bulletin Board — Boards 100 — Age of Power の作製品](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

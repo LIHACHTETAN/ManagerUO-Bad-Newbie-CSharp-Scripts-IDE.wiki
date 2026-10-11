@@ -4,7 +4,6 @@
 
 [Standard Blacksmithing weapons](#standard-blacksmithing-weapons) · [Golden works](#golden-works) · [Bowcraft — bows](#bowcraft--bows) · [Bowcraft — crossbows](#bowcraft--crossbows) · [Blood Crossbow](#blood-crossbow) · [Arcane weapon chain](#arcane-weapon-chain) · [Non-craftable unique items](#non-craftable-unique-items)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [crafting results gallery →](EU-Age-of-Power-Crafting-Weapons-Gallery)
 
@@ -124,3 +123,5 @@ Weapons must have identical type, tier, and lifetime. Supported types: `Viking S
 `Cold Bow`, `Venomstrike`, `Orc’s Blade`, and `Secret Wizard’s Hat` are loot rather than regular recipes. `Elven Glefa` and `Dragon bone bow` require an instruction scroll, but their complete recipes are unknown.
 
 See also: [crafting](EU-Age-of-Power-Crafting), [Carpentry](EU-Age-of-Power-Crafting-Carpentry), [Tinkering](EU-Age-of-Power-Crafting-Tinkering), [resources](EU-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

@@ -4,7 +4,6 @@
 
 [Piezas y mecanismos](#piezas-y-mecanismos) · [Llaves](#llaves) · [Joyería estándar y Golden](#joyería-estándar-y-golden) · [Anillos de regeneración](#anillos-de-regeneración) · [Joyería de atributos](#joyería-de-atributos) · [Herramientas de Carpentry](#herramientas-de-carpentry) · [Herramientas](#herramientas) · [Alambres](#alambres) · [Contenedores y recipientes](#contenedores-y-recipientes) · [Vajilla y objetos pequeños](#vajilla-y-objetos-pequeños) · [Iluminación](#iluminación) · [Daemon Bone Armor](#daemon-bone-armor) · [Wyrm Bone Armor](#wyrm-bone-armor) · [Addons para casas](#addons-para-casas)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Un campo de habilidad vacío se muestra como **desconocido**.
 
@@ -190,3 +189,5 @@ La columna se llama `Tinkering & Alchemy` y cada pieza indica `95%`; no se espec
 | Oven | 80% | 200 iron ingots |
 
 Véase también: [fabricación](ES-Age-of-Power-Crafting), [armaduras](ES-Age-of-Power-Crafting-Armor), [Carpentry](ES-Age-of-Power-Crafting-Carpentry), [recursos](ES-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

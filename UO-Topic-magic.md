@@ -1,68 +1,13 @@
 # Magic
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-Заклинания, способности и перемещение магией. Для направленного действия заранее настройте цель и проверьте условия применения.
-
-## Заклинания: все названия и номера
-
-[Открыть полный каталог и примеры](Spell-Catalog)
-
-## Разделы
-
-
-| Тема | Команды и пояснения |
-| --- | --- |
-| Cast | [UO.Cast](API-UO-Cast) |
-| CastToObject | [UO.CastToObject](API-UO-CastToObject) |
-| CastAbility | [UO.CastAbility](API-UO-CastAbility) |
-| Active Spell Ability | [UO.IsActiveSpellAbility](API-UO-IsActiveSpellAbility) |
-| Spell Timers | [UO.TicksSpell](API-UO-TicksSpell) |
-
-
-<a id="все-команды-темы"></a>
-## Все команды темы
-
-
-### Casting
-
-
-[UO.Cast](API-UO-Cast) · [UO.CastToObject](API-UO-CastToObject) · [UO.CastAbility](API-UO-CastAbility) · [UO.IsActiveSpellAbility](API-UO-IsActiveSpellAbility) · [UO.TicksSpell](API-UO-TicksSpell)
-
-
-### Travel
-
-
-[UO.AddRecall](API-UO-AddRecall) · [UO.AddGate](API-UO-AddGate)
-
-
-<a id="examples"></a>
-## Примеры по теме
-
-Параметры, требования к состоянию клиента и результат каждого вызова описаны в связанной карточке. Перед игровыми действиями замените демонстрационные serial, координаты и имена на свои.
-
-### UO.Cast
-
-[Полная карточка: параметры, возврат и разбор](API-UO-Cast)
-
-```vb
-SUB Main()
-    UO.WaitTargetObject('self')
-    VAR accepted = UO.Cast('Heal')
-    UO.Print(CStr(accepted))
-END SUB
-```
-
-### UO.CastToObject
-
-[Полная карточка: параметры, возврат и разбор](API-UO-CastToObject)
-
-```vb
-SUB Main()
-    IF UO.CastToObject('Greater Heal', self) THEN
-        UO.Print('Cast request accepted')
-    ELSE
-        UO.Print('Cast request rejected')
-    END IF
-END SUB
-```
+- [UO.AddGate](API-UO-AddGate)
+- [UO.AddRecall](API-UO-AddRecall)
+- [UO.Cast](API-UO-Cast)
+- [UO.CastAbility](API-UO-CastAbility)
+- [UO.CastToObject](API-UO-CastToObject)
+- [UO.IsActiveSpellAbility](API-UO-IsActiveSpellAbility)
+- [UO.Print](API-UO-Print)
+- [UO.TicksSpell](API-UO-TicksSpell)
+- [UO.WaitTargetObject](API-UO-WaitTargetObject)

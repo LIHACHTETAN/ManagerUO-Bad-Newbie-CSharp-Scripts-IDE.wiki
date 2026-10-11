@@ -4,11 +4,9 @@
 
 [Funktionsweise dieser Befehle](#funktionsweise-dieser-befehle) · [Hauptbefehle](#hauptbefehle) · [Händler](#händler) · [Allgemeine Befehle](#allgemeine-befehle) · [Kommunikation](#kommunikation) · [Herstellung](#herstellung) · [Charakter und Fertigkeiten](#charakter-und-fertigkeiten) · [Gefängnis und Attribute](#gefängnis-und-attribute) · [Haustiersteuerung](#haustiersteuerung) · [Haussteuerung](#haussteuerung) · [Schiffssteuerung](#schiffssteuerung) · [Bankkonto](#bankkonto) · [Gilde](#gilde) · [Weitere Charakterbefehle](#weitere-charakterbefehle)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Funktionsweise dieser Befehle
 
-Age-of-Power-Befehle sind Sätze, die der Charakter im Spiel spricht. ClassicUO sendet sie als gewöhnliche Sprachpakete an den Server; der Server entscheidet, ob eine Zeichenfolge ein Befehl oder normale Sprache ist. Sie gehören nicht zur Basic IDE Runtime API und nicht in das [Basic-API-Handbuch](DE-API-Manual).
 
 Verwende den gewöhnlichen ASCII-Apostroph `'` als Befehlspräfix, damit Befehle zuverlässig kopiert werden können.
 
@@ -20,17 +18,11 @@ Verwende den gewöhnlichen ASCII-Apostroph `'` als Befehlspräfix, damit Befehle
 'pc status
 ```
 
-### Aufruf aus einem Basic-Skript
 
 Verwende `UO.Say`, damit die Zeichenfolge als Sprache an den Server gesendet wird:
 
-```basic
-SUB Main()
-    UO.Say("'pc status")
-END SUB
-```
 
-Verwende für einen Serverbefehl nicht den lokalen Aufruf `UO.Exec(...)`; dieser ist für Basic-Runtime-Befehle bestimmt.
+
 
 ## Hauptbefehle
 
@@ -227,3 +219,5 @@ Diese Befehle funktionieren in der Nähe des Gildensteins.
 | `'pc unlock <password>` | Entsperrt den Bankzugang. Gib das Passwort niemals in der Wiki oder in einem Skript an und speichere es dort nicht. |
 
 Siehe auch: [Age of Power](DE-Age-of-Power), [Quests](DE-Age-of-Power-Quests), [Herstellung und Ressourcen](DE-Age-of-Power-Crafting), [Deutsches Handbuch](Manual-DE).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

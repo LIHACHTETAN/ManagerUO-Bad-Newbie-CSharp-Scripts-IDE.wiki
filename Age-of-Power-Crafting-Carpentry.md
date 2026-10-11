@@ -4,7 +4,6 @@
 
 [Доски](#доски) · [Столы и стойки](#столы-и-стойки) · [Ящики и мебель](#ящики-и-мебель) · [Стулья и скамьи](#стулья-и-скамьи) · [Мебель из цветных досок](#мебель-из-цветных-досок) · [Части пианино](#части-пианино) · [Вывески](#вывески) · [Щиты и прочее](#щиты-и-прочее) · [Посохи и инструменты](#посохи-и-инструменты) · [Addons](#addons)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Визуальные варианты с одинаковым именем и рецептом сведены в одну строку с количеством вариантов.
 
@@ -181,3 +180,5 @@
 Название `Folded blanket poo` сохранено дословно: не разъяснено, опечатка ли это.
 
 См. также: [крафт](Age-of-Power-Crafting), [оружие](Age-of-Power-Crafting-Weapons), [Tinkering](Age-of-Power-Crafting-Tinkering), [ресурсы](Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

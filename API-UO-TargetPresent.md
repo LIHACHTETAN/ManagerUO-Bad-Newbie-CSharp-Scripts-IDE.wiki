@@ -1,17 +1,14 @@
 # UO.TargetPresent
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+dynamic UO.TargetPresent();
+```
 
 Проверяет наличие активного курсора выбора цели в клиенте.
-
-## Точный синтаксис
-
-```text
-UO.TargetPresent() -> Any
-```
 
 ## Параметры
 
@@ -28,138 +25,4 @@ Integer 1 — TargetManager.IsTargeting установлен; 0 — активн
 - Читает состояние один раз; не ждёт появления курсора.
 - Для ожидания серверного прицела после игрового действия используйте WaitForTarget. Для результата локального ClientRequest* — WaitForClientTargetResponse.
 
-### Внутренние функции: от вызова до результата
-
-Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
-
-#### 1. ExecuteClientApiCompatibility
-
-Проверяет наличие активного курсора выбора цели в клиенте.
-
-Зарегистрированные формы:
-```text
-UO.TargetPresent() -> Any
-```
-
-Читает состояние один раз; не ждёт появления курсора.
-
-Проверенный фрагмент C#:
-```csharp
-case "targetpresent": return new InjectionValue(IsTargeting());
-```
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
-
-#### 2. IsTargeting
-
-Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
-
-Для ожидания серверного прицела после игрового действия используйте WaitForTarget. Для результата локального ClientRequest* — WaitForClientTargetResponse.
-
-Проверенный фрагмент C#:
-```csharp
-public int IsTargeting() => bridge.IsTargeting();
-```
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `IsTargeting`.
-
-#### 3. IsTargeting
-
-Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
-
-Для ожидания серверного прицела после игрового действия используйте WaitForTarget. Для результата локального ClientRequest* — WaitForClientTargetResponse.
-
-Проверенный фрагмент C#:
-```csharp
-public int IsTargeting() => Invoke(() => _world.TargetManager.IsTargeting ? 1 : 0);
-```
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `IsTargeting`.
-
-Integer 1 — TargetManager.IsTargeting установлен; 0 — активного курсора нет. Учитывается и локальный callback-прицел. Это не serial и не состояние очереди WaitTarget.
-
-
-## Примеры
-
-### Показать состояние
-
-```vb
-# Показать состояние
-#
-# Проверяет наличие активного курсора выбора цели в клиенте.
-#
-# Integer 1 — TargetManager.IsTargeting установлен; 0 — активного курсора нет. Учитывается и
-# локальный callback-прицел. Это не serial и не состояние очереди WaitTarget.
-
-SUB Main()
-    # Аргументов нет.
-    # Выводится 1 или 0.
-
-    UO.Print(STR(UO.TargetPresent()))
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Аргументов нет.
-- Выводится 1 или 0.
-
-### Отменить открытый курсор
-
-```vb
-# Отменить открытый курсор
-#
-# Проверяет наличие активного курсора выбора цели в клиенте.
-#
-# Integer 1 — TargetManager.IsTargeting установлен; 0 — активного курсора нет. Учитывается и
-# локальный callback-прицел. Это не serial и не состояние очереди WaitTarget.
-
-SUB Main()
-    # Условие проверяет активный курсор.
-    # CancelTarget в этом клиенте также очищает подготовленные ответы.
-
-    IF UO.TargetPresent() THEN
-        UO.CancelTarget()
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Условие проверяет активный курсор.
-- CancelTarget в этом клиенте также очищает подготовленные ответы.
-
-### После запроса игрового действия
-
-```vb
-# После запроса игрового действия
-#
-# Проверяет наличие активного курсора выбора цели в клиенте.
-#
-# Integer 1 — TargetManager.IsTargeting установлен; 0 — активного курсора нет. Учитывается и
-# локальный callback-прицел. Это не serial и не состояние очереди WaitTarget.
-
-SUB Main()
-    # UseSkill запрашивает навык, WaitForTarget ждёт до 3000 мс.
-    # TargetToObject отвечает только на активный серверный target; при тайм-ауте ветка не
-    # выполняется.
-
-    UO.UseSkill('Anatomy')
-    IF UO.WaitForTarget(3000) THEN
-        IF UO.TargetPresent() THEN
-            UO.TargetToObject('self')
-        END IF
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- UseSkill запрашивает навык, WaitForTarget ждёт до 3000 мс.
-- TargetToObject отвечает только на активный серверный target; при тайм-ауте ветка не выполняется.
-
----
-
-[ru](API-UO-TargetPresent)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

@@ -4,11 +4,9 @@
 
 [Qué son estos comandos](#qué-son-estos-comandos) · [Comandos principales](#comandos-principales) · [Vendedores](#vendedores) · [Comandos generales](#comandos-generales) · [Comunicación](#comunicación) · [Fabricación](#fabricación) · [Personaje y habilidades](#personaje-y-habilidades) · [Cárcel y estadísticas](#cárcel-y-estadísticas) · [Control de mascotas](#control-de-mascotas) · [Control de casas](#control-de-casas) · [Control de barcos](#control-de-barcos) · [Cuenta bancaria](#cuenta-bancaria) · [Gremio](#gremio) · [Otros comandos del personaje](#otros-comandos-del-personaje)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Qué son estos comandos
 
-Los comandos de Age of Power son frases que pronuncia el personaje dentro del juego. ClassicUO las envía al servidor como paquetes de habla normales, y el servidor decide si una cadena es un comando o habla normal. No forman parte de la API de Basic IDE Runtime y no deben añadirse al [manual de la API de Basic](EU-API-Manual).
 
 Usa el apóstrofo ASCII normal `'` como prefijo para poder copiar los comandos sin problemas.
 
@@ -20,17 +18,11 @@ Abre la línea de entrada del juego, escribe el comando completo y pulsa `Enter`
 'pc status
 ```
 
-### Llamar a un comando desde un script de Basic
 
 Usa `UO.Say` para enviar la cadena al servidor como habla:
 
-```basic
-SUB Main()
-    UO.Say("'pc status")
-END SUB
-```
 
-No uses la llamada local `UO.Exec(...)` para un comando del servidor; está destinada a los comandos de Basic Runtime.
+
 
 ## Comandos principales
 
@@ -227,3 +219,5 @@ Estos comandos funcionan cerca de la guild stone.
 | `'pc unlock <password>` | Desbloquea el acceso bancario. No incluyas ni guardes nunca la contraseña en la Wiki ni en un script. |
 
 Véase también: [Age of Power](ES-Age-of-Power), [misiones](ES-Age-of-Power-Quests), [fabricación y recursos](ES-Age-of-Power-Crafting), [manual en inglés](Manual-EU).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

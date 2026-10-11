@@ -4,7 +4,6 @@
 
 [Abiti in stoffa di Tailoring](#abiti-in-stoffa-di-tailoring) · [Creazioni di Alchemy](#creazioni-di-alchemy) · [Elisir di resistenza magica](#elisir-di-resistenza-magica) · [Creazioni di Cooking](#creazioni-di-cooking)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Galleria degli oggetti creati in Age of Power. Gli ingredienti non vengono presentati come oggetti finiti.
 
@@ -153,3 +152,5 @@
 | ![Fried Eggs — creazione di Age of Power](images/aop/crafting/consumables/fried-eggs.gif) | **Fried Eggs** |
 | ![Leg of Lamb — creazione di Age of Power](images/aop/crafting/consumables/leg-of-lamb.gif) | **Leg of Lamb** |
 | ![Cut of ribs — creazione di Age of Power](images/aop/crafting/consumables/cut-of-ribs.gif) | **Cut of ribs** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

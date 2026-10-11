@@ -1,27 +1,19 @@
 # UO.UseType
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+int UO.UseType(object? arg0);
+int UO.UseType(object? arg0, object? arg1);
+int UO.UseType(object? arg0, object? arg1, object? arg2);
+int UO.UseType(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.UseType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+int UO.UseType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+```
 
 Находит один предмет нужного graphic/type и применяет его. Например, выпить зелье из рюкзака, открыть лежащий рядом рюкзак или использовать вещь из выбранного контейнера. Персонажа эта команда не ищет и не перемещает. Если предмет требует прицел, цель нужно подготовить отдельно.
-
-## Точный синтаксис
-
-```text
-UO.UseType(ObjType:Any, Color:Any) -> Any
-UO.UseType(type:Any, color:Any, container:Any) -> Integer
-UO.UseType(type:Any, color:Any, container:Any, distance:Any) -> Integer
-UO.UseType(type:Any, color:Any, container:Any, distance:Any, nearest:Any) -> Integer
-UO.UseType(type:Any, color:Any, container:Any, distance:Any, nearest:Any, maxZ:Any) -> Integer
-UO.UseType(type:Integer) -> Integer
-UO.UseType(type:Integer, color:Integer) -> Integer
-UO.UseType(type:Integer, color:String) -> Integer
-UO.UseType(type:String) -> Integer
-UO.UseType(type:String, color:Integer) -> Integer
-UO.UseType(type:String, color:String) -> Integer
-```
 
 ## Параметры
 
@@ -47,120 +39,4 @@ Integer — serial предмета, для которого вызван UseObj
 - UseObject отправляет действие применения, но команда не ждёт target, исцеления, выпивания, открытия окна или серверного отказа. Дальность поиска не расширяет допустимую сервером дальность использования.
 - При отсутствии совпадения компактная форма печатает сообщение и возвращает 0. При отсутствии персонажа/связи результат не следует считать разрешением на действие. Для точного ID используйте [UO.UseObject](API-UO-UseObject).
 
-### Внутренние функции: последовательность выполнения
-
-Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
-
-#### 1. CompactUseType
-
-Преобразует параметры, получает предметы и применяет фильтры type/hue/Ignore/distance/Z.
-
-Выбирает один serial, вызывает UseObject; Find* не заполняет.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `CompactUseType`.
-
-#### 2. EnumerateUseTypeItems
-
-Берёт GetWorldItems для ground либо обходит GetContent корня и вложенных предметов с защитой от повторного посещения.
-
-Только данные клиента; отсутствующие contents не запрашивает.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `EnumerateUseTypeItems`.
-
-#### 3. ResolveUseTypeWorldHeight
-
-Поднимается по ContainerOf до внешнего контейнера или mobile и читает его мировую Z.
-
-Общий корень кэшируется на один вызов; циклы и слишком глубокая цепь не допускаются.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ResolveUseTypeWorldHeight`.
-
-#### 4. UseType
-
-Общая совместимая форма Any/Any применяет первый результат FindType из backpack.
-
-Возвращает serial/0 и обновляет Find*.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `UseType`.
-
-Примеры используют точные числовые аргументы компактной формы. Выбор вещи и подтверждение игрового эффекта — разные этапы.
-
-
-## Примеры
-
-### Применить лечебное зелье из рюкзака
-
-```vb
-SUB Main()
-    IF NOT UO.Connected() OrElse UO.Dead() THEN
-        RETURN
-    END IF
-    # Единственный параметр — type; цвет любой, корень — рюкзак.
-    VAR used = UO.UseType(0x0F0C)
-    IF used = 0 THEN
-        UO.Print("No matching healing potion in the loaded backpack")
-    ELSE
-        # used — ID применённой вещи, не величина восстановленного здоровья.
-        UO.Print("Potion use requested; check health and the game message")
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- 0x0F0C — пример стандартного типа лечебного зелья. Сервер может отклонить действие из-за состояния персонажа, задержки или собственных правил. Цвет и дальность отдельно не заданы: действуют defaults.
-
-### Открыть ближайший рюкзак на земле в пределах двух клеток
-
-```vb
-SUB Main()
-    # type, hue, ground, radius, nearest, maxZ.
-    VAR bag = UO.UseType(0x0E75, -1, ground, 2, TRUE, 4)
-    IF bag <> 0 THEN
-        UO.AddObject("nearby_bag", bag)
-    ELSE
-        UO.Print("No suitable ground backpack within the selected bounds")
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- 0x0E75 — type рюкзака, -1 — любой hue, ground — предметы мира. 2 — клетки X/Y, TRUE — ближайший, 4 — разница Z. Возврат bag — ID. Доступ к содержимому определяет сервер; команда не подбирает рюкзак.
-
-### Использовать предмет из заранее выбранного контейнера
-
-```vb
-FUNCTION UseFromNamedSupply(itemType)
-    VAR source = ASC(UO.GetSerial("supply"), 0)
-    IF source = 0 OrElse NOT UO.Exists(source) THEN
-        RETURN 0
-    END IF
-    # Контейнер должен быть открыт заранее, чтобы содержимое было загружено.
-    # 0 — точный hue, 2 — радиус, FALSE — без сортировки, 16 — допуск Z.
-    RETURN UO.UseType(itemType, 0, source, 2, FALSE, 16)
-END FUNCTION
-
-SUB Main()
-    # Перед запуском выберите нужный контейнер и откройте его в игре.
-    VAR source = ASC(UO.GetSerial("lasttarget"), 0)
-    IF source = 0 OrElse NOT UO.Exists(source) THEN
-        RETURN
-    END IF
-    UO.AddObject("supply", source)
-    VAR used = UseFromNamedSupply(0x0F0C)
-    IF used = 0 THEN
-        UO.Print("Supply item was not found with these filters")
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- itemType — graphic вещи, source — отдельный serial контейнера. Помощник возвращает serial/0 так же, как UseType. Даже найденную вещь сервер может запрещать использовать из чужого или удалённого контейнера.
-
----
-
-[ru](API-UO-UseType)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

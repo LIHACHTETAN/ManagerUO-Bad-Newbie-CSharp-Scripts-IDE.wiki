@@ -4,7 +4,6 @@
 
 [Armaduras de hierro](#armaduras-de-hierro) · [Malla de anillas](#malla-de-anillas) · [Cota de malla](#cota-de-malla) · [Armadura de placas](#armadura-de-placas) · [Cuero común](#cuero-común) · [Cuero de color](#cuero-de-color) · [Conjuntos especiales fabricados](#conjuntos-especiales-fabricados)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Galería de resultados de fabricación de Age of Power. Los ingredientes no aparecen como objetos terminados.
 
@@ -360,3 +359,5 @@
 |---|---|
 | ![Dwarven Armor set — Age of Power](images/aop/crafting/armor/dwarven-armor-set.png) | **Dwarven Armor set** |
 | ![Elven Armor set — Age of Power](images/aop/crafting/armor/elven-armor-set.png) | **Elven Armor set** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

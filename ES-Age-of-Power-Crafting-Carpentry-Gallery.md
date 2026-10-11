@@ -4,7 +4,6 @@
 
 [Herramientas y bastones](#herramientas-y-bastones) · [Escudos de herrería incluidos en la página de Carpentry](#escudos-de-herrería-incluidos-en-la-página-de-carpentry) · [Muebles](#muebles) · [Sillas y bancos](#sillas-y-bancos) · [Escudos de Carpentry y otros objetos](#escudos-de-carpentry-y-otros-objetos) · [Complementos](#complementos)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Galería de resultados de fabricación de Age of Power. Los ingredientes no aparecen como objetos terminados.
 
@@ -69,3 +68,5 @@
 | Imagen | Resultado fabricado |
 |---|---|
 | ![Bulletin Board — Boards 100 — Age of Power](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

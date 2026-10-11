@@ -4,7 +4,6 @@
 
 [Pièces et mécanismes](#pièces-et-mécanismes) · [Clés](#clés) · [Bijoux](#bijoux) · [Anneaux de régénération](#anneaux-de-régénération) · [Bijoux de caractéristiques](#bijoux-de-caractéristiques) · [Outils de Carpentry](#outils-de-carpentry) · [Outils](#outils) · [Fils métalliques](#fils-métalliques) · [Conteneurs](#conteneurs) · [Ustensiles](#ustensiles) · [Éclairage](#éclairage) · [Daemon Bone Armor](#daemon-bone-armor) · [Addons de maison](#addons-de-maison) · [Wyrm Bone Armor](#wyrm-bone-armor)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Galerie des objets fabriqués dans Age of Power. Les ingrédients ne sont pas présentés comme des objets finis.
 
@@ -199,3 +198,5 @@
 | ![Wyrm bone Gloves — Age of Power](images/aop/crafting/tinkering/daemon-bone-gloves.png) | **Wyrm bone Gloves** |
 | ![Wyrm bone Arms — Age of Power](images/aop/crafting/tinkering/daemon-bone-arms.png) | **Wyrm bone Arms** |
 | ![Wyrm bone Leggings — Age of Power](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Wyrm bone Leggings** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

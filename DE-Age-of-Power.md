@@ -4,9 +4,8 @@
 
 [Bereiche](#bereiche) · [Wichtiger Hinweis zu Befehlen](#wichtiger-hinweis-zu-befehlen)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-Dieser Abschnitt behandelt den Spielserver **Age of Power** getrennt von der Dokumentation zu ClassicUO und Basic IDE.
+Dieser Abschnitt behandelt den Spielserver **Age of Power** getrennt von der Dokumentation zu ClassicUO und C# Scripts IDE.
 
 ## Bereiche
 
@@ -28,6 +27,7 @@ Dieser Abschnitt behandelt den Spielserver **Age of Power** getrennt von der Dok
 
 ## Wichtiger Hinweis zu Befehlen
 
-Age-of-Power-Befehle werden als Sprache an den Server gesendet. Sie sind keine lokalen ClassicUO-Konsolenbefehle und gehören nicht zum [Basic-API-Handbuch](DE-API-Manual). Ein Basic-Skript sendet sie mit `UO.Say(...)`.
 
 Siehe auch: [Deutsches Handbuch](Manual-DE).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

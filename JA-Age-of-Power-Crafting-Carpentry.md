@@ -4,7 +4,6 @@
 
 [Boards の作製](#boards-の作製) · [テーブルとカウンター](#テーブルとカウンター) · [容器と家具](#容器と家具) · [椅子とベンチ](#椅子とベンチ) · [色付き boards の家具](#色付き-boards-の家具) · [Piano の部品](#piano-の部品) · [看板](#看板) · [盾とその他のアイテム](#盾とその他のアイテム) · [杖と道具](#杖と道具) · [アドオン](#アドオン)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > 名前とレシピが同じ外観違いは、バリエーション数を付けて一行にまとめています。
 
@@ -181,3 +180,5 @@ Fumed には `92`、Holy には `97` の値がありません。
 アイテム名は `Folded blanket poo` です。誤記かどうかは不明です。
 
 関連項目: [クラフト](JA-Age-of-Power-Crafting)、[武器](JA-Age-of-Power-Crafting-Weapons)、[Tinkering](JA-Age-of-Power-Crafting-Tinkering)、[リソース](JA-Age-of-Power-Resources)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

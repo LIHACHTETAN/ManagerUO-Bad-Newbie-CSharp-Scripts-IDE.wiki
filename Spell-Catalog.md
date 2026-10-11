@@ -271,59 +271,20 @@
 
 ### Лечение себя с ограниченным ожиданием
 
-```vb
-SUB Main()
-    # Check the character before sending a healing spell.
-    IF NOT UO.Connected() OrElse UO.Dead() THEN
-        RETURN
-    END IF
-    IF UO.Life() >= UO.MaxLife() THEN
-        RETURN
-    END IF
-    TRY
-        UO.WaitTargetObject("self")
-        VAR accepted = UO.Cast("Greater Heal")
-        IF NOT accepted THEN
-            UO.Print("Cast request rejected")
-            RETURN
-        END IF
-        # A delay is not proof that the spell succeeded.
-        WAIT(4000)
-    FINALLY
-        UO.CancelWaitTarget()
-    END TRY
-END SUB
-```
+
 
 `Greater Heal` — ID 29, `self` — персонаж; 4000 — пример времени ожидания в миллисекундах. Другие target-скрипты на это время должны быть завершены. Проверяйте журнал и здоровье; лечение может быть прервано.
 
 ### Ручной выбор цели по названию заклинания
 
-```vb
-SUB Main()
-    # Cure is the spell name; its ID is not an argument.
-    UO.CancelWaitTarget()
-    IF UO.Cast("Cure") THEN
-        UO.Print("Choose a character with the spell cursor")
-    ELSE
-        UO.Print("Cast was not accepted")
-    END IF
-END SUB
-```
+
 
 Здесь автоматический target не ставится. Когда сервер откроет прицел Cure, щёлкните по нужному персонажу; при отказе смотрите журнал. Число 11 выбрано из Magery.
 
 ### Другая школа без автоматического прицела
 
-```vb
-SUB Main()
-    # Confidence is Bushido, global ID 402.
-    IF UO.Connected() AndAlso NOT UO.Dead() THEN
-        IF NOT UO.Cast("Confidence") THEN
-            UO.Print("Confidence request rejected")
-        END IF
-    END IF
-END SUB
-```
+
 
 Здесь используется имя Bushido из таблицы. Способность требует поддержки сервера и подходящих условий; 1 не подтверждает полученный эффект. Заклинания перемещения также вызываются по имени через [UO.Cast](API-UO-Cast); цель задаётся отдельно через [UO.WaitTargetObject](API-UO-WaitTargetObject).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

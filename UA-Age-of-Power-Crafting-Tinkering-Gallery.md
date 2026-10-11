@@ -4,7 +4,6 @@
 
 [Деталі та механізми](#деталі-та-механізми) · [Ключі](#ключі) · [Біжутерія](#біжутерія) · [Кільця регенерації](#кільця-регенерації) · [Біжутерія характеристик](#біжутерія-характеристик) · [Інструменти Carpentry](#інструменти-carpentry) · [Інструменти](#інструменти) · [Дроти](#дроти) · [Контейнери](#контейнери) · [Посуд](#посуд) · [Освітлення](#освітлення) · [Daemon Bone Armor](#daemon-bone-armor) · [Будинкові аддони](#будинкові-аддони) · [Wyrm Bone Armor](#wyrm-bone-armor)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Показано готові результати крафту Age of Power; інгредієнти до галереї не входять.
 
@@ -199,3 +198,5 @@
 | ![Wyrm bone Gloves — Age of Power](images/aop/crafting/tinkering/daemon-bone-gloves.png) | **Wyrm bone Gloves** |
 | ![Wyrm bone Arms — Age of Power](images/aop/crafting/tinkering/daemon-bone-arms.png) | **Wyrm bone Arms** |
 | ![Wyrm bone Leggings — Age of Power](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Wyrm bone Leggings** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

@@ -4,7 +4,6 @@
 
 [金屬與 ingots](#金屬與-ingots) · [木材與 boards](#木材與-boards) · [皮革、布料與遺骸](#皮革布料與遺骸) · [標準 Alchemy 試劑](#標準-alchemy-試劑) · [獨特試劑](#獨特試劑) · [Gemstones 與 Alchemy stones](#gemstones-與-alchemy-stones) · [機械組件](#機械組件) · [任務與稀有組件](#任務與稀有組件) · [補充說明](#補充說明)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 <a id="metals-and-ingots"></a>
 ## 金屬與 ingots
@@ -203,3 +202,5 @@
 - 下列群組在本指南中沒有獨立且明確的圖片：上方未顯示的獨特金屬；有色與獨特 logs/boards；cut leather、colored leather、Wyrm leather、Wyrm bone 與 Wyrm heart；未加工 gemstones；Bowstring；essences；Green Band；以及 Piano Parts。
 
 另請參閱：[製作](ZH-Age-of-Power-Crafting)、[護甲](ZH-Age-of-Power-Crafting-Armor)、[武器](ZH-Age-of-Power-Crafting-Weapons)、[Carpentry](ZH-Age-of-Power-Crafting-Carpentry)、[Tinkering](ZH-Age-of-Power-Crafting-Tinkering)、[Tailoring/Alchemy/Cooking](ZH-Age-of-Power-Crafting-Consumables)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

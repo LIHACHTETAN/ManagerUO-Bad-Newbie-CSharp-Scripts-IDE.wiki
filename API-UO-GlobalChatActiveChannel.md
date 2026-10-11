@@ -1,17 +1,14 @@
 # UO.GlobalChatActiveChannel
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+dynamic UO.GlobalChatActiveChannel();
+```
 
 Читает ChatManager.CurrentChannelName.
-
-## Точный синтаксис
-
-```text
-UO.GlobalChatActiveChannel() -> Any
-```
 
 ## Параметры
 
@@ -26,105 +23,4 @@ String — CurrentChannelName либо пустая строка, если ка�
 - Читает ChatManager.CurrentChannelName. Пустая строка — отсутствие имени, не код ошибки; вход в канал сам не выполняется.
 - Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
 
-### Внутренние функции: от вызова до результата
-
-Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
-
-#### 1. ExecuteClientApiCompatibility
-
-Читает ChatManager.CurrentChannelName.
-
-Читает ChatManager.CurrentChannelName. Пустая строка — отсутствие имени, не код ошибки; вход в канал сам не выполняется.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
-
-#### 2. GlobalChatActiveChannel
-
-Читает ChatManager.CurrentChannelName. Пустая строка — отсутствие имени, не код ошибки; вход в канал сам не выполняется.
-
-String — CurrentChannelName либо пустая строка, если канал не выбран.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GlobalChatActiveChannel`.
-
-Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
-
-
-## Примеры
-
-### Прямой вызов
-
-```vb
-# Прямой вызов
-#
-# Читает ChatManager.CurrentChannelName.
-#
-# String — CurrentChannelName либо пустая строка, если канал не выбран.
-
-Sub Main()
-    # Читает ChatManager.CurrentChannelName.
-
-    # Читает ChatManager.CurrentChannelName.
-    UO.Print(UO.GlobalChatActiveChannel())
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Читает ChatManager.CurrentChannelName.
-
-### Явный вариант
-
-```vb
-# Явный вариант
-#
-# Читает ChatManager.CurrentChannelName.
-#
-# String — CurrentChannelName либо пустая строка, если канал не выбран.
-
-Sub Main()
-    # Читает ChatManager.CurrentChannelName. Пустая строка — отсутствие имени, не код ошибки; вход в
-    # канал сам не выполняется.
-
-    # Читает ChatManager.CurrentChannelName. Пустая строка — отсутствие имени, не код ошибки; вход в канал сам не выполняется.
-    Dim channel = UO.GlobalChatActiveChannel()
-    If Len(channel) > 0 Then
-        UO.Print(channel)
-    End If
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Читает ChatManager.CurrentChannelName. Пустая строка — отсутствие имени, не код ошибки; вход в канал сам не выполняется.
-
-### Полная вспомогательная функция
-
-```vb
-# Полная вспомогательная функция
-#
-# Читает ChatManager.CurrentChannelName.
-#
-# String — CurrentChannelName либо пустая строка, если канал не выбран.
-
-Sub Main()
-    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные
-    # чтения могут видеть разные состояния.
-
-    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
-    Dim before = UO.GlobalChatActiveChannel()
-    UO.Wait(500)
-    Dim after = UO.GlobalChatActiveChannel()
-    UO.Print(before)
-    UO.Print(after)
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
-
----
-
-[ru](API-UO-GlobalChatActiveChannel)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

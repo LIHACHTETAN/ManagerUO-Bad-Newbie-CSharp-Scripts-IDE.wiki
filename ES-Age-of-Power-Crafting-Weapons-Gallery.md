@@ -4,7 +4,6 @@
 
 [Armas de Blacksmithing](#armas-de-blacksmithing) · [Trabajos de Golden](#trabajos-de-golden) · [Bowcraft](#bowcraft) · [Blood Crossbow](#blood-crossbow) · [Armas con instruction scroll](#armas-con-instruction-scroll)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Galería de resultados de fabricación de Age of Power. Los ingredientes no se muestran como objetos terminados.
 
@@ -95,3 +94,5 @@
 |---|---|
 | ![Elven Glefa — Age of Power](images/aop/crafting/weapons/elven-glefa.jpg) | **Elven Glefa** |
 | ![Dragon bone bow — Age of Power](images/aop/crafting/weapons/dragon-bone-bow.jpg) | **Dragon bone bow** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

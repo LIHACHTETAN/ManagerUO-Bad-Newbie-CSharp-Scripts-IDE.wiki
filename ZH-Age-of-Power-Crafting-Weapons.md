@@ -4,7 +4,6 @@
 
 [標準 Blacksmithing 武器](#標準-blacksmithing-武器) · [Golden 製品](#golden-製品) · [Bowcraft — 弓](#bowcraft--弓) · [Bowcraft — 弩](#bowcraft--弩) · [Blood Crossbow](#blood-crossbow) · [Arcane 武器鏈](#arcane-武器鏈) · [無法製作的獨特物品](#無法製作的獨特物品)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [製作成品圖庫 →](ZH-Age-of-Power-Crafting-Weapons-Gallery)
 
@@ -124,3 +123,5 @@ Unique equipment 與 Bowcraft 使用互相矛盾的製作鏈：
 `Cold Bow`、`Venomstrike`、`Orc’s Blade` 與 `Secret Wizard’s Hat` 是戰利品，不是一般配方。`Elven Glefa` 與 `Dragon bone bow` 需要 instruction scroll，但完整配方未知。
 
 另請參閱：[製作](ZH-Age-of-Power-Crafting)、[Carpentry](ZH-Age-of-Power-Crafting-Carpentry)、[Tinkering](ZH-Age-of-Power-Crafting-Tinkering)、[資源](ZH-Age-of-Power-Resources)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

@@ -4,7 +4,6 @@
 
 [Квесты и события по датам](#квесты-и-события-по-датам)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Квесты и события по датам
 
@@ -71,3 +70,5 @@
 Всего на момент формирования страницы: **57** публикаций.
 
 См. также: [Age of Power](Age-of-Power), [постоянные квесты](Age-of-Power-Quests), [команды](Age-of-Power-Console-Commands).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

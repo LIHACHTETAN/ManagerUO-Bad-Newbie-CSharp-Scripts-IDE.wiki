@@ -1,17 +1,14 @@
 # UO.CloseClientUIWindow
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+void UO.CloseClientUIWindow(object? arg0, object? arg1);
+```
 
 Закрывает локальное окно клиента заданного вида для конкретного объекта. Например, можно убрать бумажную куклу персонажа, его статус или окно рюкзака. Команда не закрывает игровой клиент и не отвечает на кнопки серверного gump.
-
-## Точный синтаксис
-
-```text
-UO.CloseClientUIWindow(UIWindowType:Any, ID:Any) -> Unit
-```
 
 ## Параметры
 
@@ -20,7 +17,7 @@ UO.CloseClientUIWindow(UIWindowType:Any, ID:Any) -> Unit
 
 ## Возвращает
 
-Unit — значения нет. Вызов пишется отдельной строкой, без VAR result = и без IF UO.CloseClientUIWindow(...). Если подходящего открытого окна нет, ничего не происходит; команда не возвращает TRUE/FALSE.
+void — значения нет. Вызов пишется отдельной строкой, без VAR result = и без IF UO.CloseClientUIWindow(...). Если подходящего открытого окна нет, ничего не происходит; команда не возвращает TRUE/FALSE.
 
 ## Поведение
 
@@ -29,84 +26,4 @@ Unit — значения нет. Вызов пишется отдельной �
 - Закрывается интерфейс, предметы из контейнера не удаляются, персонаж не исчезает из мира. Повторять безопасно: если окно уже закрыто, совпадения нет.
 - Для серверных диалогов изучите [UO.CloseSimpleGump](API-UO-CloseSimpleGump) и [UO.NumGumpButton](API-UO-NumGumpButton); коды 0..3 этой команды там не применяются.
 
-### Внутренние функции: последовательность выполнения
-
-Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
-
-#### 1. ExecuteClientApiCompatibility
-
-Преобразует код окна и serial, вызывает bridge.CloseClientWindow.
-
-Возвращает Unit вне зависимости от наличия окна.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
-
-#### 2. CloseClientWindow
-
-В игровом потоке выбирает PaperDollGump, StatusGumpBase, ProfileGump или ContainerGump с тем же LocalSerial.
-
-Для каждого совпадения вызывает Dispose; неподдерживаемый код не совпадает ни с одним окном.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `CloseClientWindow`.
-
-Ни один внутренний возврат или число закрытых окон не становится результатом BASIC-вызова.
-
-
-## Примеры
-
-### Убрать свою бумажную куклу
-
-```vb
-SUB Main()
-    # 0 — paperdoll, self — serial своего персонажа.
-    UO.CloseClientUIWindow(0, self)
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Закрывается только окно экипировки своего персонажа; его статус, профиль и рюкзак остаются отдельными окнами.
-
-### Закрыть окно рюкзака после работы с вещами
-
-```vb
-SUB Main()
-    IF UO.Connected() AndAlso UO.Exists(backpack) THEN
-        # 3 — контейнер. Передаём ID рюкзака, не ID персонажа.
-        UO.CloseClientUIWindow(3, backpack)
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Если рюкзак не был открыт, действие ничего не изменит. Эта команда не перемещает предметы и не возвращает результат.
-
-### Убрать статус и профиль выбранного персонажа
-
-```vb
-SUB CloseMobilePanels(id)
-    IF id = 0 OrElse NOT UO.Exists(id) THEN
-        RETURN
-    END IF
-    # Одинаковый serial, но разные виды окон.
-    UO.CloseClientUIWindow(1, id)
-    UO.CloseClientUIWindow(2, id)
-END SUB
-
-SUB Main()
-    # Сначала выберите персонажа обычным target в игре.
-    VAR selected = ASC(UO.GetSerial("lasttarget"), 0)
-    CloseMobilePanels(selected)
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- 1 — статус, 2 — профиль. id — serial выбранного mobile. ASC(text,0) здесь разбирает строковый serial в число с запасным 0. Пользовательская процедура ничего не обещает про наличие окна; оба вызова имеют Unit.
-
----
-
-[ru](API-UO-CloseClientUIWindow)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

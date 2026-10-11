@@ -4,7 +4,6 @@
 
 [部品と機構](#部品と機構) · [鍵](#鍵) · [宝飾品](#宝飾品) · [再生リング](#再生リング) · [宝飾品 delle caratteristiche](#宝飾品-delle-caratteristiche) · [Carpentry 用道具](#carpentry-用道具) · [道具](#道具) · [ワイヤー](#ワイヤー) · [容器](#容器) · [食器類](#食器類) · [照明](#照明) · [Daemon Bone Armor 防具](#daemon-bone-armor-防具) · [家屋アドオン](#家屋アドオン) · [Wyrm Bone Armor 防具](#wyrm-bone-armor-防具)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Age of Power のクラフト成果物ギャラリーです。素材は完成品として表示しません。
 
@@ -199,3 +198,5 @@
 | ![Wyrm bone Gloves — Age of Power の作製品](images/aop/crafting/tinkering/daemon-bone-gloves.png) | **Wyrm bone Gloves** |
 | ![Wyrm bone Arms — Age of Power の作製品](images/aop/crafting/tinkering/daemon-bone-arms.png) | **Wyrm bone Arms** |
 | ![Wyrm bone Leggings — Age of Power の作製品](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Wyrm bone Leggings** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

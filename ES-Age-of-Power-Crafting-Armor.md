@@ -4,7 +4,6 @@
 
 [Armaduras de metal común](#armaduras-de-metal-común) · [Malla de anillas](#malla-de-anillas) · [Cota de malla](#cota-de-malla) · [Armadura de placas](#armadura-de-placas) · [Cuero común](#cuero-común) · [Cuero de color](#cuero-de-color) · [Conjuntos especiales](#conjuntos-especiales)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > El material indicado en una fila significa que cada pieza requiere la cantidad señalada de lingotes de ese material.
 
@@ -144,3 +143,5 @@ Patrón común de cantidades: `Cap 2`, `Gloves 3`, `Gorget 4`, `Sleeves 6`, `Leg
 | Wyrm leather | `Wyrm leather kilt`, `Wyrm leather female studded` y `Wyrm leather boots` se fabrican usando las herramientas de Tailor sobre cuero normal, con el cuero de color dentro de la mochila. Los requisitos de habilidad, las cantidades y las propiedades no están especificados. |
 
 Véase también: [fabricación](ES-Age-of-Power-Crafting), [Tinkering y armaduras de hueso](ES-Age-of-Power-Crafting-Tinkering), [recursos](ES-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

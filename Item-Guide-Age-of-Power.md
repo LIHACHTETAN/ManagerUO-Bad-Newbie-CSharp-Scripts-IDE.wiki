@@ -4,7 +4,6 @@
 
 [Быстрый переход](#быстрый-переход) · [Предмет](#предмет) · [Подробные карточки](#подробные-карточки) · [Как пользоваться](#как-пользоваться)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 Единый указатель предметов с переходами к рецепту, ресурсам, навыку и источнику получения.
 
@@ -3246,3 +3245,5 @@
 4. Некрафтовые предметы помечены как добыча/награда; если NPC или квест не указан, это отмечено явно.
 
 See also: [Рецепты по профессиям](Age-of-Power-Crafting).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

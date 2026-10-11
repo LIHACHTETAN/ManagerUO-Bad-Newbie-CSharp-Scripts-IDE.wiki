@@ -4,7 +4,6 @@
 
 [Principes de la Hunter Guild](#principes-de-la-hunter-guild) · [Emplacement des NPC de quête](#emplacement-des-npc-de-quête) · [Missions permanentes](#missions-permanentes) · [Britain — échange de potions auprès de Benedict](#britain--échange-de-potions-auprès-de-benedict) · [Système permanent du Culte — Mortram, Van et Mika](#système-permanent-du-culte--mortram-van-et-mika) · [Éclats du Culte — Mortram (ajouté le 19.08.2025)](#éclats-du-culte--mortram-ajouté-le-19082025)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Principes de la Hunter Guild
 
@@ -288,3 +287,5 @@ Les trois NPC se trouvent à Vesper, à l’ouest de la place centrale, aux coor
 - **Récompense :** Gold ; archer — un arc équilibré ; guerrier — un bouclier ; mage — un chapeau de sorcier.
 
 Les événements datés passés sont répertoriés dans les [archives des quêtes](FR-Age-of-Power-Quest-Archive). Voir aussi : [Age of Power](FR-Age-of-Power), [commandes console](FR-Age-of-Power-Console-Commands), [artisanat](FR-Age-of-Power-Crafting).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

@@ -1,17 +1,14 @@
 # UO.InfoFindList
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+void UO.InfoFindList();
+```
 
 Выводит сохранённые определения AddFindList в локальный журнал клиента. Полезна для проверки имени, порядка, type и hue после добавления или удаления правил. Не показывает объекты, найденные в мире.
-
-## Точный синтаксис
-
-```text
-UO.InfoFindList() -> Unit
-```
 
 ## Параметры
 
@@ -32,95 +29,4 @@ Unit: возвращаемого значения нет. Не присваив�
 - Неизвестное имя в FindList не является пустым зарегистрированным набором: движок пытается разобрать его как список числовых типов. Нечисловое имя вызывает ошибку преобразования. После удаления последней записи создайте новый набор до поиска по этому имени.
 - В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
 
-### Внутренние функции: последовательность выполнения
-
-Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
-
-#### 1. ExecuteLegacyManualAlias
-
-Соединяет сохранённые строки группы AddFindList через " | ".
-
-Полученный текст передаёт в SystemMessage.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
-
-#### 2. SystemMessage
-
-Отправляет текст через bridge.Print с systemMessageColor.
-
-FontColor используется другой командой, UO.UOAMessage.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `SystemMessage`.
-
-Для машинной обработки результатов поиска используйте GetFoundItems, а не разбор текста InfoFindList.
-
-
-## Примеры
-
-### Проверить созданные правила
-
-```vb
-SUB BuildLoot()
-    # Очистка только нашего набора предотвращает дубликаты при повторном вызове.
-    UO.ClearFindList("loot")
-    UO.AddFindList("loot", 0x0EED, -1)
-    UO.AddFindList("loot", 0x0F7A, -1)
-END SUB
-
-SUB Main()
-    BuildLoot()
-    UO.InfoFindList()
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Для этого набора видна строка loot|3821|-1 | loot|3962|-1: 3821 = 0x0EED, 3962 = 0x0F7A. Это type, а не serial найденной вещи.
-
-### Сравнить определения до и после удаления
-
-```vb
-SUB Main()
-    UO.ClearFindList("check")
-    UO.AddFindList("check", 0x0EED, 0)
-    UO.AddFindList("check", 0x0EED, 0x0044)
-    UO.Print("Before:")
-    # Здесь выводятся определения, даже если таких вещей в мире нет.
-    UO.InfoFindList()
-    UO.DeleteFindList("check", 0x0EED, 0x0044)
-    UO.Print("After:")
-    UO.InfoFindList()
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Вывод Before/After позволяет увидеть удаление только одной окраски; другие именованные наборы также будут показаны, если существуют.
-
-### Различить правила и фактическое наличие вещей
-
-```vb
-SUB Main()
-    UO.ClearFindList("stock")
-    UO.AddFindList("stock", 0x0EED)
-    # Сначала описание правил, затем отдельный поиск в рюкзаке.
-    UO.InfoFindList()
-    VAR first = UO.FindList("stock", "backpack")
-    IF first = "" THEN
-        UO.Print("Rule exists, but no matching item is loaded")
-    ELSE
-        UO.Print("Objects: " + CStr(UO.FindCount()))
-        UO.Print("Units: " + CStr(UO.FindFullQuantity()))
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Наличие строки stock|3821 подтверждает правило, но не наличие золота. Количество serial и сумма единиц читаются после успешного поиска.
-
----
-
-[ru](API-UO-InfoFindList)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

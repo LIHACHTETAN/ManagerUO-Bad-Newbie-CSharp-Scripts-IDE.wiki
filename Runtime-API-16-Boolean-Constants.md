@@ -1,17 +1,3 @@
 # Runtime API — Логические константы
 
-**Символов: 2**
-
-[Новые тематические разделы](UO-API-by-Topic) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
-
-Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-false"></a>
-### [false](API-false)
-
-`FALSE` — логическое значение, представленное Integer 0 в этом BASIC.
-
-<a id="api-true"></a>
-### [true](API-true)
-
-`TRUE` — логическое значение, представленное Integer 1 в этом BASIC.
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

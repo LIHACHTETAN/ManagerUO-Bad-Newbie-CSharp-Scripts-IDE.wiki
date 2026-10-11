@@ -4,7 +4,6 @@
 
 [Armi normali di Blacksmithing](#armi-normali-di-blacksmithing) · [Lavori in Golden](#lavori-in-golden) · [Bowcraft — archi](#bowcraft--archi) · [Bowcraft — balestre](#bowcraft--balestre) · [Creazione della Blood Crossbow](#creazione-della-blood-crossbow) · [Catena di armi Arcane](#catena-di-armi-arcane) · [Oggetti unici non creabili](#oggetti-unici-non-creabili)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [galleria dei risultati di crafting →](IT-Age-of-Power-Crafting-Weapons-Gallery)
 
@@ -124,3 +123,5 @@ Le armi devono avere tipo, livello e durata identici. Tipi supportati: `Viking S
 `Cold Bow`, `Venomstrike`, `Orc’s Blade` e `Secret Wizard’s Hat` sono bottino, non ricette normali. `Elven Glefa` e `Dragon bone bow` richiedono una instruction scroll, ma le ricette complete sono sconosciute.
 
 Vedi anche: [crafting](IT-Age-of-Power-Crafting), [Carpentry](IT-Age-of-Power-Crafting-Carpentry), [Tinkering](IT-Age-of-Power-Crafting-Tinkering), [risorse](IT-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

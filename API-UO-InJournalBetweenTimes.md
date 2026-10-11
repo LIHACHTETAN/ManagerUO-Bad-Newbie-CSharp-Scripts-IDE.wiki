@@ -1,22 +1,16 @@
 # UO.InJournalBetweenTimes
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+int UO.InJournalBetweenTimes(object? arg0, object? arg1);
+int UO.InJournalBetweenTimes(object? arg0, object? arg1, object? arg2);
+int UO.InJournalBetweenTimes(object? arg0, object? arg1, object? arg2, object? arg3);
+```
 
 Ищет строку между двумя метками времени выполнения и сохраняет самую новую подходящую запись.
-
-## Точный синтаксис
-
-```text
-UO.InJournalBetweenTimes(pattern:String, startTime:Integer) -> Integer
-UO.InJournalBetweenTimes(pattern:String, startTime:Integer, endTime:Integer) -> Integer
-UO.InJournalBetweenTimes(pattern:String, startTime:Integer, endTime:Integer, limit:Integer) -> Integer
-UO.InJournalBetweenTimes(text:Any, startTime:Any) -> Any
-UO.InJournalBetweenTimes(text:Any, startTime:Any, endTime:Any) -> Any
-UO.InJournalBetweenTimes(text:Any, startTime:Any, endTime:Any, maxLinesOrIgnoreCase:Any) -> Any
-```
 
 ## Параметры
 
@@ -29,7 +23,6 @@ UO.InJournalBetweenTimes(text:Any, startTime:Any, endTime:Any, maxLinesOrIgnoreC
 
 ## Возвращает
 
-Integer — 0, если совпадения нет; иначе текущий индекс самой новой подходящей строки плюс 1 (1 — самая новая запись, 2 — предыдущая). Это не количество совпадений и не serial. Проверяйте result > 0. Для текста используйте GetFoundedText(), для количества — LineCount(). В этом BASIC API используется индекс плюс 1; ноль означает отсутствие совпадения.
 
 ## Поведение
 
@@ -37,179 +30,4 @@ Integer — 0, если совпадения нет; иначе текущий �
 - В формах из двух или трёх аргументов регистр учитывается. Границы включаются. Вычисление интервала не приостанавливает скрипт.
 - Здесь передавайте целые метки Now(). LineTime возвращает другую единицу. Первичный справочник:  .
 
-### Внутренние функции: от вызова до результата
-
-Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
-
-#### 1. InJournalBetweenTimes
-
-Ищет строку между двумя метками времени выполнения и сохраняет самую новую подходящую запись.
-
-Зарегистрированные формы:
-```text
-UO.InJournalBetweenTimes(pattern:String, startTime:Integer) -> Integer
-UO.InJournalBetweenTimes(text:Any, startTime:Any) -> Any
-UO.InJournalBetweenTimes(pattern:String, startTime:Integer, endTime:Integer) -> Integer
-UO.InJournalBetweenTimes(text:Any, startTime:Any, endTime:Any) -> Any
-UO.InJournalBetweenTimes(pattern:String, startTime:Integer, endTime:Integer, limit:Integer) -> Integer
-UO.InJournalBetweenTimes(text:Any, startTime:Any, endTime:Any, maxLinesOrIgnoreCase:Any) -> Any
-```
-
-Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
-
-Проверенный фрагмент C#:
-```csharp
-public int InJournalBetweenTimes(string pattern, int startTime)
-            => InJournalBetweenTimesCore(pattern, startTime, CurrentJournalTime(), -1, ignoreCase: false);
-```
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `InJournalBetweenTimes`.
-
-#### 2. InJournalBetweenTimes
-
-Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
-
-В формах из двух или трёх аргументов регистр учитывается. Границы включаются. Вычисление интервала не приостанавливает скрипт.
-
-Проверенный фрагмент C#:
-```csharp
-public int InJournalBetweenTimes(string pattern, int startTime, int endTime)
-            => InJournalBetweenTimesCore(pattern, startTime, endTime, -1, ignoreCase: false);
-```
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `InJournalBetweenTimes`.
-
-#### 3. InJournalBetweenTimes
-
-Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
-
-Здесь передавайте целые метки Now(). LineTime возвращает другую единицу. Первичный справочник:  .
-
-Проверенный фрагмент C#:
-```csharp
-public int InJournalBetweenTimes(string pattern, int startTime, int endTime, int limit)
-            => InJournalBetweenTimesCore(pattern, startTime, endTime,
-                limit == -1 ? -1 : Math.Max(0, limit), ignoreCase: limit == -1);
-```
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `InJournalBetweenTimes`.
-
-#### 4. ExecuteClientApiCompatibility
-
-Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
-
-Здесь передавайте целые метки Now(). LineTime возвращает другую единицу. Первичный справочник:  .
-
-Проверенный фрагмент C#:
-```csharp
-case "injournalbetweentimes":
-                    if (arguments.Length > 3)
-                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3)));
-                    if (arguments.Length > 2)
-                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2)));
-                    return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1)));
-```
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
-
-Integer — 0, если совпадения нет; иначе текущий индекс самой новой подходящей строки плюс 1 (1 — самая новая запись, 2 — предыдущая). Это не количество совпадений и не serial. Проверяйте result > 0. Для текста используйте GetFoundedText(), для количества — LineCount(). В этом BASIC API используется индекс плюс 1; ноль означает отсутствие совпадения.
-
-
-## Примеры
-
-### Проверить сообщения после действия
-
-```vb
-# Проверить сообщения после действия
-#
-# Ищет строку между двумя метками времени выполнения и сохраняет самую новую подходящую запись.
-#
-# Integer — 0, если совпадения нет; иначе текущий индекс самой новой подходящей строки плюс 1 (1
-# — самая новая запись, 2 — предыдущая). Это не количество совпадений и не serial. Проверяйте
-# result > 0. Для текста используйте GetFoundedText(), для количества — LineCount(). В этом
-# BASIC API используется индекс плюс 1; ноль означает отсутствие совпадения.
-
-SUB Main()
-    # started сохраняется до UseSkill. endTime опущено — до текущего времени; hidden — пример
-    # серверного текста.
-    # Регистр учитывается. Сообщение не доказывает текущий статус; UO.Hidden() читает состояние
-    # персонажа.
-
-    VAR started = Now()
-    UO.UseSkill('Hiding')
-    UO.Wait(500)
-    IF UO.InJournalBetweenTimes('hidden', started) > 0 THEN
-        UO.Print(UO.GetFoundedText())
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- started сохраняется до UseSkill. endTime опущено — до текущего времени; hidden — пример серверного текста.
-- Регистр учитывается. Сообщение не доказывает текущий статус; UO.Hidden() читает состояние персонажа.
-
-### Зафиксированный интервал от начала
-
-```vb
-# Зафиксированный интервал от начала
-#
-# Ищет строку между двумя метками времени выполнения и сохраняет самую новую подходящую запись.
-#
-# Integer — 0, если совпадения нет; иначе текущий индекс самой новой подходящей строки плюс 1 (1
-# — самая новая запись, 2 — предыдущая). Это не количество совпадений и не serial. Проверяйте
-# result > 0. Для текста используйте GetFoundedText(), для количества — LineCount(). В этом
-# BASIC API используется индекс плюс 1; ноль означает отсутствие совпадения.
-
-SUB Main()
-    # startTime=0 — начало выполнения; ended — сохранённая конечная метка в миллисекундах.
-    # Новые сообщения после ended не включаются. Старые записи до запуска runtime также вне
-    # интервала.
-
-    VAR ended = Now()
-    VAR found = UO.InJournalBetweenTimes('notice', 0, ended)
-    UO.Print('Search result: ' + STR(found))
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- startTime=0 — начало выполнения; ended — сохранённая конечная метка в миллисекундах.
-- Новые сообщения после ended не включаются. Старые записи до запуска runtime также вне интервала.
-
-### Интервал и альтернативы без учёта регистра
-
-```vb
-# Интервал и альтернативы без учёта регистра
-#
-# Ищет строку между двумя метками времени выполнения и сохраняет самую новую подходящую запись.
-#
-# Integer — 0, если совпадения нет; иначе текущий индекс самой новой подходящей строки плюс 1 (1
-# — самая новая запись, 2 — предыдущая). Это не количество совпадений и не serial. Проверяйте
-# result > 0. Для текста используйте GetFoundedText(), для количества — LineCount(). В этом
-# BASIC API используется индекс плюс 1; ноль означает отсутствие совпадения.
-
-SUB Main()
-    # Последний -1 снимает ограничение строк и отключает регистр. Третий аргумент — конечная метка,
-    # не задержка.
-    # Результат ID: 0 для success, 1 для failed. Проверка found > 0 обязательна.
-
-    VAR started = Now()
-    UO.Wait(350)
-    VAR found = UO.InJournalBetweenTimes('success|failed', started, Now(), -1)
-    IF found > 0 THEN
-        UO.Print(STR(UO.GetFoundedTextID()))
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Последний -1 снимает ограничение строк и отключает регистр. Третий аргумент — конечная метка, не задержка.
-- Результат ID: 0 для success, 1 для failed. Проверка found > 0 обязательна.
-
----
-
-[ru](API-UO-InJournalBetweenTimes)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

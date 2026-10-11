@@ -4,7 +4,6 @@
 
 [Ковальська зброя](#ковальська-зброя) · [Золоті вироби](#золоті-вироби) · [Вироби Bowcraft](#вироби-bowcraft) · [Blood Crossbow](#blood-crossbow) · [Зброя з instructional scroll](#зброя-з-instructional-scroll)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Показано готові результати крафту Age of Power; інгредієнти до галереї не входять.
 
@@ -96,3 +95,5 @@
 |---|---|
 | ![Elven Glefa — Age of Power](images/aop/crafting/weapons/elven-glefa.jpg) | **Elven Glefa** |
 | ![Dragon bone bow — Age of Power](images/aop/crafting/weapons/dragon-bone-bow.jpg) | **Dragon bone bow** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

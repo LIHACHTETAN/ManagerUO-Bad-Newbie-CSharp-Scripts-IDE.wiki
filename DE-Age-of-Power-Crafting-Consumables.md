@@ -4,7 +4,6 @@
 
 [Tailoring — Stoffwaren](#tailoring--stoffwaren) · [Alchemy — Tränke und Steine](#alchemy--tränke-und-steine) · [Magische Rüstungsimprägnierung](#magische-rüstungsimprägnierung) · [Cooking](#cooking)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [Galerie der hergestellten Gegenstände →](DE-Age-of-Power-Crafting-Consumables-Gallery)
 
@@ -126,3 +125,5 @@ Die Liste enthält außerdem French/loaf bread aus dough; quiche; pies mit apple
 - Ale/Pitcher ale sind als `…` verborgen, und Absent wird als Geheimnis bezeichnet.
 
 Siehe auch: [Herstellung](DE-Age-of-Power-Crafting), [Leder und Rüstungen](DE-Age-of-Power-Crafting-Armor), [Tinkering](DE-Age-of-Power-Crafting-Tinkering), [Ressourcen](DE-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

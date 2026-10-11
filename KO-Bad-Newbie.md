@@ -1,6 +1,5 @@
 # Bad Newbie 기능 및 설정
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 **Options → Bad Newbie**는 인터페이스, 월드 표시, 이동 및 일부 자동화 옵션을 한곳에서 관리합니다. 변경 후 **Apply**를 누르십시오. 캐릭터 전용 값은 해당 캐릭터 프로필에, 전역 값은 클라이언트 설치 설정에 저장됩니다.
 
@@ -73,3 +72,5 @@ Weapon Damage는 확인 가능한 범위만 표시합니다. 우선순위는 서
 - FPS는 설치 전체 설정이며 적용 후 캐릭터 변경과 재시작 뒤에도 유지.
 
 예상과 다르게 동작하면 이전 파일이 섞이지 않았는지 확인한 뒤 [문제 해결](KO-Troubleshooting)을 보십시오.
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

@@ -1,12 +1,16 @@
-# 🌐
+# Языки документации
 
-- [English · `EU`](Manual-EU)
-- [Русский · `RU`](Manual-RU)
-- [Українська · `UA`](Manual-UA)
-- [Français · `FR`](Manual-FR)
-- [Deutsch · `DE`](Manual-DE)
-- [Italiano · `IT`](Manual-IT)
-- [Español · `ES`](Manual-ES)
-- [繁體中文 · `ZH`](Manual-ZH)
-- [日本語 · `JA`](Manual-JA)
-- [한국어 · `KO`](Manual-KO)
+Новое руководство C# доступно на русском. Краткое введение на английском: [C# overview](CSharp-Overview-en).
+
+Игровые руководства сохранены на существующих языках:
+
+- [Русский](Manual-RU)
+- [English](Manual-EU)
+- [Українська](Manual-UA)
+- [Deutsch](Manual-DE)
+- [Français](Manual-FR)
+- [Italiano](Manual-IT)
+- [Español](Manual-ES)
+- [繁體中文](Manual-ZH)
+- [日本語](Manual-JA)
+- [한국어](Manual-KO)

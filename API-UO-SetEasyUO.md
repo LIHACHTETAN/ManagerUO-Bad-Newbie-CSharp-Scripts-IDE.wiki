@@ -1,17 +1,14 @@
 # UO.SetEasyUO
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+void UO.SetEasyUO(object? arg0, object? arg1);
+```
 
 Записывает строковое значение в Windows registry EasyUO.
-
-## Точный синтаксис
-
-```text
-UO.SetEasyUO(number:Any, value:Any) -> Unit
-```
 
 ## Параметры
 
@@ -20,107 +17,11 @@ UO.SetEasyUO(number:Any, value:Any) -> Unit
 
 ## Возвращает
 
-Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+void — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
 ## Поведение
 
 - На Windows открывает/создаёт HKCU\Software\EasyUO с правом записи, SetValue(decimalNumber,value,RegistryValueKind.String). На других ОС выводит сообщение и не записывает.
 - Это внешняя постоянная запись в registry текущего пользователя, не scoped global runtime и не игровой serial. Ошибки доступа к registry не скрываются этой функцией.
 
-### Внутренние функции: от вызова до результата
-
-Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
-
-#### 1. SetEasyUO
-
-Записывает строковое значение в Windows registry EasyUO.
-
-На Windows открывает/создаёт HKCU\Software\EasyUO с правом записи, SetValue(decimalNumber,value,RegistryValueKind.String). На других ОС выводит сообщение и не записывает.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `SetEasyUO`.
-
-#### 2. SetEasyUO
-
-На Windows открывает/создаёт HKCU\Software\EasyUO с правом записи, SetValue(decimalNumber,value,RegistryValueKind.String). На других ОС выводит сообщение и не записывает.
-
-Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `SetEasyUO`.
-
-Это внешняя постоянная запись в registry текущего пользователя, не scoped global runtime и не игровой serial. Ошибки доступа к registry не скрываются этой функцией.
-
-
-## Примеры
-
-### Прямой вызов
-
-```vb
-# Прямой вызов
-#
-# Записывает строковое значение в Windows registry EasyUO.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # Записывает строковое значение в Windows registry EasyUO.
-
-    # Записывает строковое значение в Windows registry EasyUO.
-    UO.SetEasyUO(9001, "manual-example")
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Записывает строковое значение в Windows registry EasyUO.
-
-### Явный вариант
-
-```vb
-# Явный вариант
-#
-# Записывает строковое значение в Windows registry EasyUO.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # На Windows открывает/создаёт HKCU\Software\EasyUO с правом записи,
-    # SetValue(decimalNumber,value,RegistryValueKind.String). На других ОС выводит сообщение и не
-    # записывает.
-
-    # На Windows открывает/создаёт HKCU\Software\EasyUO с правом записи, SetValue(decimalNumber,value,RegistryValueKind.String). На других ОС выводит сообщение и не записывает.
-    UO.SetEasyUO(9001, "")
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- На Windows открывает/создаёт HKCU\Software\EasyUO с правом записи, SetValue(decimalNumber,value,RegistryValueKind.String). На других ОС выводит сообщение и не записывает.
-
-### Полная вспомогательная функция
-
-```vb
-# Полная вспомогательная функция
-#
-# Записывает строковое значение в Windows registry EasyUO.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # Это внешняя постоянная запись в registry текущего пользователя, не scoped global runtime и не
-    # игровой serial. Ошибки доступа к registry не скрываются этой функцией.
-
-    # Это внешняя постоянная запись в registry текущего пользователя, не scoped global runtime и не игровой serial. Ошибки доступа к registry не скрываются этой функцией.
-    UO.SetEasyUO(9001, "manual-example")
-    UO.Print(UO.GetEasyUO(9001))
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Это внешняя постоянная запись в registry текущего пользователя, не scoped global runtime и не игровой serial. Ошибки доступа к registry не скрываются этой функцией.
-
----
-
-[ru](API-UO-SetEasyUO)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

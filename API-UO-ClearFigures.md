@@ -1,17 +1,14 @@
 # UO.ClearFigures
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+void UO.ClearFigures();
+```
 
 Удаляет все пользовательские фигуры карты и их записи runtime.
-
-## Точный синтаксис
-
-```text
-UO.ClearFigures() -> Unit
-```
 
 ## Параметры
 
@@ -19,7 +16,7 @@ UO.ClearFigures() -> Unit
 
 ## Возвращает
 
-Unit — возвращаемого значения нет.
+void — возвращаемого значения нет.
 
 ## Поведение
 
@@ -27,116 +24,4 @@ Unit — возвращаемого значения нет.
 - ClearYokoMapFigures очищает статическую коллекцию WorldMapGump в процессе, затем команда очищает MapFigures своего runtime state. Эта область очистки определяется общей клиентской коллекцией, а не только именем вызывающего скрипта.
 - Обычные пользовательские метки карты (userMarkers.usr) сохраняются.
 
-### Внутренние функции: параметры, состояние и фактическая реализация
-
-Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
-
-#### 1. ExecuteClientApiCompatibility
-
-Удаляет все пользовательские фигуры карты и их записи runtime. В этой стадии вызываются `ClearMapFigures`. Читается или изменяется состояние `MapFigures`. Очищает WorldMapGump.ClearYokoMapFigures и state.MapFigures. Базовая карта и UserStatics не изменяются. Обычные пользовательские метки карты (userMarkers.usr) сохраняются.
-
-```csharp
-case "clearfigures":
-                    bridge.ClearMapFigures();
-                    state.MapFigures.Clear();
-                    return InjectionValue.Unit;
-```
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
-
-#### 2. ClearMapFigures
-
-Метод `ClearMapFigures` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
-
-```csharp
-public void ClearMapFigures() => Invoke(WorldMapGump.ClearYokoMapFigures);
-```
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ClearMapFigures`.
-
-Итог внешней команды: Unit — возвращаемого значения нет.
-
-
-## Примеры
-
-### Очистить состояние
-
-```vb
-# Очистить состояние
-#
-# Удаляет все пользовательские фигуры карты и их записи runtime.
-#
-# Unit — возвращаемого значения нет.
-
-SUB Main()
-    # Удаляет все пользовательские фигуры карты и их записи runtime.
-
-    # Удаляет все пользовательские фигуры карты и их записи runtime.
-    UO.ClearFigures()
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Удаляет все пользовательские фигуры карты и их записи runtime.
-
-### Очистить после настройки
-
-```vb
-# Очистить после настройки
-#
-# Удаляет все пользовательские фигуры карты и их записи runtime.
-#
-# Unit — возвращаемого значения нет.
-
-SUB Main()
-    # Создать локальную фигуру текущей карты, затем удалить все пользовательские фигуры.
-
-    # Создать локальную фигуру текущей карты, затем удалить все пользовательские фигуры.
-    DIM figure(9)
-    figure[0] = 0
-    figure[1] = 0
-    figure[2] = UO.GetX()
-    figure[3] = UO.GetY()
-    figure[4] = figure[2] + 1
-    figure[5] = figure[3] + 1
-    figure[6] = 0
-    figure[7] = 0
-    figure[8] = 0
-    figure[9] = UO.WorldNum()
-    VAR figureId = UO.AddFigure(figure)
-    UO.ClearFigures()
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Создать локальную фигуру текущей карты, затем удалить все пользовательские фигуры.
-
-### Повторная очистка
-
-```vb
-# Повторная очистка
-#
-# Удаляет все пользовательские фигуры карты и их записи runtime.
-#
-# Unit — возвращаемого значения нет.
-
-SUB Main()
-    # Очистка пустого набора допустима и не создаёт новую настройку.
-
-    # Очистка пустого набора допустима и не создаёт новую настройку.
-    UO.ClearFigures()
-    UO.ClearFigures()
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Очистка пустого набора допустима и не создаёт новую настройку.
-
----
-
-[ru](API-UO-ClearFigures)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

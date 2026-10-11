@@ -4,7 +4,6 @@
 
 [Tailoring — 직물 물품](#tailoring--직물-물품) · [Alchemy — potions와 stones](#alchemy--potions와-stones) · [방어구 마법 주입](#방어구-마법-주입) · [Cooking](#cooking)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [제작 결과 갤러리 →](KO-Age-of-Power-Crafting-Consumables-Gallery)
 
@@ -126,3 +125,5 @@ dough로 만드는 French/loaf bread, quiche, apple·peach·Fruit Basket·ribs·
 - Ale/Pitcher ale은 `…`로 숨겨져 있고 Absent는 비밀로 표시됩니다.
 
 함께 보기: [제작](KO-Age-of-Power-Crafting), [leather와 방어구](KO-Age-of-Power-Crafting-Armor), [Tinkering](KO-Age-of-Power-Crafting-Tinkering), [자원](KO-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

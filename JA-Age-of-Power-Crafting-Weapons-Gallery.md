@@ -4,7 +4,6 @@
 
 [Blacksmithing 武器](#blacksmithing-武器) · [Golden 製作品](#golden-製作品) · [Bowcraft の作製品](#bowcraft-の作製品) · [Blood Crossbow の派生品](#blood-crossbow-の派生品) · [instruction scroll 武器](#instruction-scroll-武器)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Age of Power のクラフト成果物ギャラリーです。素材は完成品として表示しません。
 
@@ -96,3 +95,5 @@
 |---|---|
 | ![Elven Glefa — Age of Power の作製品](images/aop/crafting/weapons/elven-glefa.jpg) | **Elven Glefa** |
 | ![Dragon bone bow — Age of Power の作製品](images/aop/crafting/weapons/dragon-bone-bow.jpg) | **Dragon bone bow** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

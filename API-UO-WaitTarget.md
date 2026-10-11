@@ -1,23 +1,20 @@
 # UO.WaitTarget
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+void UO.WaitTarget(object? arg0);
+void UO.WaitTarget(object? arg0, object? arg1);
+void UO.WaitTarget(object? arg0, object? arg1, object? arg2);
+void UO.WaitTarget(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.WaitTarget(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+void UO.WaitTarget(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+void UO.WaitTarget(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+```
 
 Ставит serial в очередь следующего target-запроса, либо выбирает цель по фильтрам.
-
-## Точный синтаксис
-
-```text
-UO.WaitTarget(target:Any) -> Unit
-UO.WaitTarget(target:Any, type:Any) -> Unit
-UO.WaitTarget(target:Any, type:Any, color:Any) -> Unit
-UO.WaitTarget(target:Any, type:Any, color:Any, distance:Any) -> Unit
-UO.WaitTarget(target:Any, type:Any, color:Any, distance:Any, notoriety:Any) -> Unit
-UO.WaitTarget(target:Any, type:Any, color:Any, distance:Any, notoriety:Any, nearest:Any) -> Unit
-UO.WaitTarget(target:Any, type:Any, color:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any) -> Unit
-```
 
 ## Параметры
 
@@ -31,116 +28,11 @@ UO.WaitTarget(target:Any, type:Any, color:Any, distance:Any, notoriety:Any, near
 
 ## Возвращает
 
-Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+void — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
 ## Поведение
 
 - При поиске исключает self, serial=0, обычный ignore list и выбранные именованные type-фильтры; дубликаты удаляются. Прямой положительный serial эти фильтры не проходит.
 - Поиск читает только загруженные объекты. Нет совпадений/неверный sentinel — сообщение и CancelNextTarget. Успешный выбор вызывает WaitTargetObject и обновляет TicksTarget. Сам WaitTarget не использует предмет, не открывает target и не ждёт обработки сервера.
 
-### Внутренние функции: от вызова до результата
-
-Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
-
-#### 1. CompactWaitTarget
-
-Ставит serial в очередь следующего target-запроса, либо выбирает цель по фильтрам.
-
-При поиске исключает self, serial=0, обычный ignore list и выбранные именованные type-фильтры; дубликаты удаляются. Прямой положительный serial эти фильтры не проходит.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `CompactWaitTarget`.
-
-#### 2. FindFilteredTargetSerial
-
-При поиске исключает self, serial=0, обычный ignore list и выбранные именованные type-фильтры; дубликаты удаляются. Прямой положительный serial эти фильтры не проходит.
-
-Поиск читает только загруженные объекты. Нет совпадений/неверный sentinel — сообщение и CancelNextTarget. Успешный выбор вызывает WaitTargetObject и обновляет TicksTarget. Сам WaitTarget не использует предмет, не открывает target и не ждёт обработки сервера.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindFilteredTargetSerial`.
-
-#### 3. WaitTargetObject
-
-Поиск читает только загруженные объекты. Нет совпадений/неверный sentinel — сообщение и CancelNextTarget. Успешный выбор вызывает WaitTargetObject и обновляет TicksTarget. Сам WaitTarget не использует предмет, не открывает target и не ждёт обработки сервера.
-
-Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `WaitTargetObject`.
-
-Поиск читает только загруженные объекты. Нет совпадений/неверный sentinel — сообщение и CancelNextTarget. Успешный выбор вызывает WaitTargetObject и обновляет TicksTarget. Сам WaitTarget не использует предмет, не открывает target и не ждёт обработки сервера.
-
-
-## Примеры
-
-### Прямой вызов
-
-```vb
-# Прямой вызов
-#
-# Ставит serial в очередь следующего target-запроса, либо выбирает цель по фильтрам.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # Ставит serial в очередь следующего target-запроса, либо выбирает цель по фильтрам.
-
-    # Ставит serial в очередь следующего target-запроса, либо выбирает цель по фильтрам.
-    UO.WaitTarget("self")
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Ставит serial в очередь следующего target-запроса, либо выбирает цель по фильтрам.
-
-### Явный вариант
-
-```vb
-# Явный вариант
-#
-# Ставит serial в очередь следующего target-запроса, либо выбирает цель по фильтрам.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # При поиске исключает self, serial=0, обычный ignore list и выбранные именованные type-фильтры;
-    # дубликаты удаляются. Прямой положительный serial эти фильтры не проходит.
-
-    # При поиске исключает self, serial=0, обычный ignore list и выбранные именованные type-фильтры; дубликаты удаляются. Прямой положительный serial эти фильтры не проходит.
-    UO.WaitTarget(0, -1, -1, 10, 3, True, 20)
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- При поиске исключает self, serial=0, обычный ignore list и выбранные именованные type-фильтры; дубликаты удаляются. Прямой положительный serial эти фильтры не проходит.
-
-### Полная вспомогательная функция
-
-```vb
-# Полная вспомогательная функция
-#
-# Ставит serial в очередь следующего target-запроса, либо выбирает цель по фильтрам.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # Поиск читает только загруженные объекты. Нет совпадений/неверный sentinel — сообщение и
-    # CancelNextTarget. Успешный выбор вызывает WaitTargetObject и обновляет TicksTarget. Сам
-    # WaitTarget не использует предмет, не открывает target и не ждёт обработки сервера.
-
-    # Поиск читает только загруженные объекты. Нет совпадений/неверный sentinel — сообщение и CancelNextTarget. Успешный выбор вызывает WaitTargetObject и обновляет TicksTarget. Сам WaitTarget не использует предмет, не открывает target и не ждёт обработки сервера.
-    UO.WaitTarget("lasttarget")
-    UO.Print(UO.Waiting())
-    UO.CancelWaitTarget()
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Поиск читает только загруженные объекты. Нет совпадений/неверный sentinel — сообщение и CancelNextTarget. Успешный выбор вызывает WaitTargetObject и обновляет TicksTarget. Сам WaitTarget не использует предмет, не открывает target и не ждёт обработки сервера.
-
----
-
-[ru](API-UO-WaitTarget)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

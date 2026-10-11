@@ -1,6 +1,5 @@
 # Bad Newbie — Italiano
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 La pagina **Options → Bad Newbie** raccoglie impostazioni aggiuntive per interfaccia, mondo, movimento, hover e automazione. Premendo **Apply**, i valori vengono applicati e salvati nell’ambito globale o nel profilo del personaggio previsto.
 
@@ -68,3 +67,5 @@ Per Weapon Damage la priorità è: status esteso del server, OPL dell’arma equ
 Sono disponibili AutoLoot, AutoBuy e AutoSell con regole per graphic, hue, quantità, prezzo e nome, più la selezione tramite target di gioco.
 
 Le checkbox Experimental devono restare selezionate dopo **Apply**. FPS globale, Auto Open Doors, click automove e gestione delle hotkey UO standard hanno regole di salvataggio dedicate. Auto Open Doors usa il serial concreto della porta prima del passo e limita le richieste ripetute per la stessa porta.
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

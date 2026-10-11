@@ -7,7 +7,6 @@
 1. Откройте [Console Commands](Age-of-Power-Console-Commands) и выберите категорию: торговец, навык, дом, корабль или общение.
 2. Скопируйте точное написание команды. Замените обозначенный параметр собственным значением; угловые скобки примера не вводятся.
 3. Отправьте фразу через строку речи и проверьте ответ сервера в журнале.
-4. Для вызова из BASIC передайте всю фразу строкой в [UO.Say](API-UO-Say). Имена серверных команд не превращаются в методы `UO.`.
 
 ## Выбрать задание
 
@@ -31,3 +30,5 @@
 | Мебель, контейнеры и столярные изделия | [Carpentry](Age-of-Power-Crafting-Carpentry) |
 | Инструменты и механика | [Tinkering](Age-of-Power-Crafting-Tinkering) |
 | Ткань, кожа, еда и зелья | [Tailoring, Cooking, Alchemy](Age-of-Power-Crafting-Consumables) |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

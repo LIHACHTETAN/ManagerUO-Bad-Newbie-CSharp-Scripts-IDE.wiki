@@ -4,7 +4,6 @@
 
 [Quest ed eventi per data](#quest-ed-eventi-per-data)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Quest ed eventi per data
 
@@ -71,3 +70,5 @@
 Totale voci: **57**.
 
 Vedi anche: [Age of Power](IT-Age-of-Power), [quest permanenti](IT-Age-of-Power-Quests), [comandi](IT-Age-of-Power-Console-Commands).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

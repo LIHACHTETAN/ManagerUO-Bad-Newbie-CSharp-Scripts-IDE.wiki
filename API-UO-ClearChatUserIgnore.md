@@ -1,17 +1,14 @@
 # UO.ClearChatUserIgnore
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+void UO.ClearChatUserIgnore();
+```
 
 Удаляет все регистронезависимые фильтры имён отправителей JournalManager.
-
-## Точный синтаксис
-
-```text
-UO.ClearChatUserIgnore() -> Unit
-```
 
 ## Параметры
 
@@ -19,118 +16,10 @@ UO.ClearChatUserIgnore() -> Unit
 
 ## Возвращает
 
-Unit — возвращаемого значения нет.
+void — возвращаемого значения нет.
 
 ## Поведение
 
 - Удаление фильтров не удаляет записи истории и не отменяет текстовые фильтры AddJournalIgnore.
 
-### Внутренние функции: параметры, состояние и фактическая реализация
-
-Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
-
-#### 1. ExecuteClientApiCompatibility
-
-Удаляет все регистронезависимые фильтры имён отправителей JournalManager. В этой стадии вызываются `ClearChatUserIgnore`. Удаление фильтров не удаляет записи истории и не отменяет текстовые фильтры AddJournalIgnore.
-
-```csharp
-case "clearchatuserignore": bridge.ClearChatUserIgnore(); return InjectionValue.Unit;
-```
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
-
-#### 2. ClearChatUserIgnore
-
-Метод `ClearChatUserIgnore` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
-
-```csharp
-public void ClearChatUserIgnore() => Invoke(JournalManager.ClearYokoIgnoredUsers);
-```
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ClearChatUserIgnore`.
-
-#### 3. ClearYokoIgnoredUsers
-
-Метод `ClearYokoIgnoredUsers` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
-
-```csharp
-internal static void ClearYokoIgnoredUsers() => _yokoIgnoredUsers.Clear();
-```
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/JournalManager.cs`; функция `ClearYokoIgnoredUsers`.
-
-Итог внешней команды: Unit — возвращаемого значения нет.
-
-
-## Примеры
-
-### Очистить состояние
-
-```vb
-# Очистить состояние
-#
-# Удаляет все регистронезависимые фильтры имён отправителей JournalManager.
-#
-# Unit — возвращаемого значения нет.
-
-SUB Main()
-    # Удаляет все регистронезависимые фильтры имён отправителей JournalManager.
-
-    # Удаляет все регистронезависимые фильтры имён отправителей JournalManager.
-    UO.ClearChatUserIgnore()
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Удаляет все регистронезависимые фильтры имён отправителей JournalManager.
-
-### Очистить после настройки
-
-```vb
-# Очистить после настройки
-#
-# Удаляет все регистронезависимые фильтры имён отправителей JournalManager.
-#
-# Unit — возвращаемого значения нет.
-
-SUB Main()
-    # Снова разрешить отображение сообщений от имени Vendor.
-
-    # Снова разрешить отображение сообщений от имени Vendor.
-    UO.AddChatUserIgnore('Vendor')
-    UO.ClearChatUserIgnore()
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Снова разрешить отображение сообщений от имени Vendor.
-
-### Повторная очистка
-
-```vb
-# Повторная очистка
-#
-# Удаляет все регистронезависимые фильтры имён отправителей JournalManager.
-#
-# Unit — возвращаемого значения нет.
-
-SUB Main()
-    # Очистка пустого набора допустима и не создаёт новую настройку.
-
-    # Очистка пустого набора допустима и не создаёт новую настройку.
-    UO.ClearChatUserIgnore()
-    UO.ClearChatUserIgnore()
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Очистка пустого набора допустима и не создаёт новую настройку.
-
----
-
-[ru](API-UO-ClearChatUserIgnore)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

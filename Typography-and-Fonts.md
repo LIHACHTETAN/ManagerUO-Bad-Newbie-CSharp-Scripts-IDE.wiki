@@ -1,6 +1,5 @@
 # Шрифты и цвета
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Что можно настраивать
 
@@ -59,3 +58,5 @@
 - перезапустите клиент и проверьте сохранение профиля;
 - убедитесь, что используете целостный комплект актуальной сборки;
 - не переносите поверх клиента старые библиотеки рендеринга текста.
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

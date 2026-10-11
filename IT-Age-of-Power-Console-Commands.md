@@ -4,11 +4,9 @@
 
 [Che cosa sono questi comandi](#che-cosa-sono-questi-comandi) · [Comandi principali](#comandi-principali) · [Venditori](#venditori) · [Comandi generali](#comandi-generali) · [Comunicazione](#comunicazione) · [Comandi di crafting](#comandi-di-crafting) · [Personaggio e abilità](#personaggio-e-abilità) · [Prigione e statistiche](#prigione-e-statistiche) · [Controllo degli animali](#controllo-degli-animali) · [Controllo della casa](#controllo-della-casa) · [Controllo della nave](#controllo-della-nave) · [Conto bancario](#conto-bancario) · [Gilda](#gilda) · [Altri comandi del personaggio](#altri-comandi-del-personaggio)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Che cosa sono questi comandi
 
-I comandi di Age of Power sono frasi pronunciate dal personaggio nel gioco. ClassicUO le invia al server come normali pacchetti vocali e il server decide se una stringa è un comando o un normale messaggio. Non fanno parte dell'API di Basic IDE Runtime e non devono essere aggiunti al [Manuale API Basic](IT-API-Manual).
 
 Usa il normale apostrofo ASCII `'` come prefisso, così i comandi possono essere copiati senza problemi.
 
@@ -20,17 +18,11 @@ Apri la riga di inserimento nel gioco, digita il comando completo e premi `Enter
 'pc status
 ```
 
-### Chiamare un comando da uno script Basic
 
 Usa `UO.Say` affinché la stringa venga inviata al server come parlato:
 
-```basic
-SUB Main()
-    UO.Say("'pc status")
-END SUB
-```
 
-Non usare la chiamata locale `UO.Exec(...)` per un comando del server: è destinata ai comandi di Basic Runtime.
+
 
 ## Comandi principali
 
@@ -227,3 +219,5 @@ Questi comandi funzionano vicino alla guild stone.
 | `'pc unlock <password>` | Sblocca l'accesso bancario. Non inserire né memorizzare la password nella Wiki o in uno script. |
 
 Vedi anche: [Age of Power](IT-Age-of-Power), [quest](IT-Age-of-Power-Quests), [crafting e risorse](IT-Age-of-Power-Crafting), [guida in italiano](Manual-IT).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

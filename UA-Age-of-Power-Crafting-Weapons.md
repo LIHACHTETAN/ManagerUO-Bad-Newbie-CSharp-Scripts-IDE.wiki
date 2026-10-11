@@ -4,7 +4,6 @@
 
 [Звичайна зброя Blacksmithing](#звичайна-зброя-blacksmithing) · [Золоті вироби](#золоті-вироби) · [Bowcraft — луки](#bowcraft--луки) · [Bowcraft — арбалети](#bowcraft--арбалети) · [Blood Crossbow](#blood-crossbow) · [Ланцюжок arcane weapon](#ланцюжок-arcane-weapon) · [Некрафтові унікальні предмети](#некрафтові-унікальні-предмети)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [галерея результатів крафту →](UA-Age-of-Power-Crafting-Weapons-Gallery)
 
@@ -124,3 +123,5 @@ Skill невідомий; дві схеми містять різні кільк
 `Cold Bow`, `Venomstrike`, `Orc’s Blade` та `Secret Wizard’s Hat` є здобиччю, а не звичайними рецептами. `Elven Glefa` та `Dragon bone bow` потребують instruction scroll; повний рецепт невідомий.
 
 Див. також: [крафт](UA-Age-of-Power-Crafting), [Carpentry](UA-Age-of-Power-Crafting-Carpentry), [Tinkering](UA-Age-of-Power-Crafting-Tinkering), [ресурси](UA-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

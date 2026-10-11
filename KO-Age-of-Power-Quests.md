@@ -4,7 +4,6 @@
 
 [Hunter Guild 기본 사항](#hunter-guild-기본-사항) · [퀘스트 NPC 위치](#퀘스트-npc-위치) · [상시 의뢰](#상시-의뢰) · [Britain — Benedict 물약 교환](#britain--benedict-물약-교환) · [상시 Cult 시스템 — Mortram, Van 및 Mika](#상시-cult-시스템--mortram-van-및-mika) · [Shards of the Cult — Mortram — 19.08.2025](#shards-of-the-cult--mortram--19082025)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Hunter Guild 기본 사항
 
@@ -284,3 +283,5 @@ NPC 세 명 모두 Vesper 중앙 광장 서쪽 `2857, 808`에 있습니다.
 - **보상:** Gold; archer — 균형 잡힌 활; warrior — 방패; mage — 마법사 모자.
 
 과거의 날짜 지정 이벤트는 [퀘스트 보관함](KO-Age-of-Power-Quest-Archive)에 있습니다. 함께 보기: [Age of Power](KO-Age-of-Power), [콘솔 명령어](KO-Age-of-Power-Console-Commands), [제작](KO-Age-of-Power-Crafting).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

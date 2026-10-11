@@ -4,7 +4,6 @@
 
 [목재 판자](#목재-판자) · [탁자와 카운터](#탁자와-카운터) · [용기와 가구](#용기와-가구) · [의자와 벤치](#의자와-벤치) · [유색 판자 가구](#유색-판자-가구) · [Piano 부품](#piano-부품) · [간판](#간판) · [방패와 기타 물품](#방패와-기타-물품) · [지팡이와 도구](#지팡이와-도구) · [추가 설치물](#추가-설치물)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > 이름과 배합이 같은 외형은 한 행으로 합치고 형태 수를 표시합니다.
 
@@ -181,3 +180,5 @@ Fumed에는 `92` 값이 없고 Holy에는 `97` 값이 없습니다.
 물품 이름은 `Folded blanket poo`입니다.
 
 함께 보기: [제작](KO-Age-of-Power-Crafting), [무기](KO-Age-of-Power-Crafting-Weapons), [Tinkering](KO-Age-of-Power-Crafting-Tinkering), [자원](KO-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

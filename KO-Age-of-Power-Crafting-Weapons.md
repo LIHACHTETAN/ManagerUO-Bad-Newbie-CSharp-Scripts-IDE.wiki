@@ -4,7 +4,6 @@
 
 [일반 Blacksmithing 무기](#일반-blacksmithing-무기) · [Golden 제작물](#golden-제작물) · [Bowcraft — 활](#bowcraft--활) · [Bowcraft — 석궁](#bowcraft--석궁) · [Blood Crossbow](#blood-crossbow) · [Arcane 무기 계통](#arcane-무기-계통) · [제작할 수 없는 고유 아이템](#제작할-수-없는-고유-아이템)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [제작 결과 갤러리 →](KO-Age-of-Power-Crafting-Weapons-Gallery)
 
@@ -124,3 +123,5 @@ Unique equipment와 Bowcraft에는 서로 다른 제작 계통이 나옵니다.
 `Cold Bow`, `Venomstrike`, `Orc’s Blade`, `Secret Wizard’s Hat`은 일반 조리법이 아니라 전리품입니다. `Elven Glefa`와 `Dragon bone bow`에는 instruction scroll이 필요하지만 전체 조리법은 알 수 없습니다.
 
 함께 보기: [제작](KO-Age-of-Power-Crafting), [Carpentry](KO-Age-of-Power-Crafting-Carpentry), [Tinkering](KO-Age-of-Power-Crafting-Tinkering), [자원](KO-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

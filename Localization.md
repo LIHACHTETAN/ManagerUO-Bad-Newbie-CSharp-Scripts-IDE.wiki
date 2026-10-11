@@ -1,6 +1,5 @@
 # Локализация
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 Сборка содержит десять вариантов интерфейса.
 
@@ -21,12 +20,11 @@
 
 - встроенные ресурсы интерфейса ClassicUO;
 - подписи страниц Bad Newbie;
-- общие подписи Basic IDE;
+- общие подписи C# Scripts IDE;
 - пояснения API Manual и Inspector, если для строки есть перевод.
 
 ## Что не переводится
 
-- имена команд и синтаксис Basic;
 - имена игроков и персонажей;
 - server speech;
 - тексты gump, присланные сервером;
@@ -35,3 +33,5 @@
 Выбор применяется сразу и сохраняется в настройках. Внутри кода используется culture-safe сопоставление, поэтому запуск не должен завершаться `CultureNotFoundException` даже в режиме invariant globalization.
 
 Если отдельное пояснение осталось на английском, это означает отсутствующий перевод конкретной строки, а не изменение имени API-команды.
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

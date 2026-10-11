@@ -1,17 +1,14 @@
 # UO.SetBadLocation
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+void UO.SetBadLocation(object? arg0, object? arg1);
+```
 
 Добавляет X/Y в список запрещённых клеток для следующих маршрутов MoveXY, NewMoveXY, MoveXYZ, PMove и запросов GetPathArray/GetPathArray3D.
-
-## Точный синтаксис
-
-```text
-UO.SetBadLocation(X:Any, Y:Any) -> Unit
-```
 
 ## Параметры
 
@@ -20,7 +17,7 @@ UO.SetBadLocation(X:Any, Y:Any) -> Unit
 
 ## Возвращает
 
-Unit — возвращаемого значения нет. Вызывайте отдельной строкой; это не true/false и не число шагов.
+void — возвращаемого значения нет. Вызывайте отдельной строкой; это не true/false и не число шагов.
 
 ## Поведение
 
@@ -29,119 +26,4 @@ Unit — возвращаемого значения нет. Вызывайте 
 - Это не изменение карты: обычное ручное движение и маршруты другого runtime не получают этот запрет. Исходную клетку можно покинуть, даже если она отмечена запрещённой.
 - В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
 
-### Внутренние функции: от вызова до результата
-
-Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
-
-#### 1. ExecuteClientApiCompatibility
-
-Добавляет X/Y в список запрещённых клеток для следующих маршрутов MoveXY, NewMoveXY, MoveXYZ, PMove и запросов GetPathArray/GetPathArray3D.
-
-Зарегистрированные формы:
-```text
-UO.SetBadLocation(X:Any, Y:Any) -> Unit
-```
-
-Ключ состоит из X/Y, без карты и Z. Координаты должны быть целыми в пределах 0..65535; выход за диапазон вызывает ошибку скрипта.
-
-Проверенный фрагмент C#:
-```csharp
-case "setbadlocation":
-                {
-                    int x = Arg(0), y = Arg(1);
-                    if (x < 0 || x > ushort.MaxValue || y < 0 || y > ushort.MaxValue)
-                        throw new NativeSubrutineException("UO.SetBadLocation requires world X/Y in 0..65535.");
-                    state.BadLocations.Add(x + "," + y);
-                    return InjectionValue.Unit;
-                }
-```
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
-
-Unit — возвращаемого значения нет. Вызывайте отдельной строкой; это не true/false и не число шагов.
-
-
-## Примеры
-
-### Исключить соседнюю клетку из расчёта
-
-```vb
-# Исключить соседнюю клетку из расчёта
-#
-# Добавляет X/Y в список запрещённых клеток для следующих маршрутов MoveXY, NewMoveXY, MoveXYZ,
-# PMove и запросов GetPathArray/GetPathArray3D.
-#
-# Unit — возвращаемого значения нет. Вызывайте отдельной строкой; это не true/false и не число
-# шагов.
-
-SUB Main()
-    # X/Y — клетка восточнее персонажа.
-    # Если возможен обход, возвращается другой полный путь; персонаж не двигается.
-
-    UO.SetBadLocation(UO.GetX() + 1, UO.GetY())
-    VAR path = UO.GetPathArray(UO.GetX() + 3, UO.GetY(), TRUE, 0)
-    UO.Print(STR(GetArrayLength(path)))
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- X/Y — клетка восточнее персонажа.
-- Если возможен обход, возвращается другой полный путь; персонаж не двигается.
-
-### Добавить две клетки
-
-```vb
-# Добавить две клетки
-#
-# Добавляет X/Y в список запрещённых клеток для следующих маршрутов MoveXY, NewMoveXY, MoveXYZ,
-# PMove и запросов GetPathArray/GetPathArray3D.
-#
-# Unit — возвращаемого значения нет. Вызывайте отдельной строкой; это не true/false и не число
-# шагов.
-
-SUB Main()
-    # Каждый вызов добавляет одну пару X/Y.
-    # Повтор пары не создаёт второй отдельный запрет; Z не является параметром.
-
-    UO.SetBadLocation(1445, 1690)
-    UO.SetBadLocation(1445, 1691)
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- Каждый вызов добавляет одну пару X/Y.
-- Повтор пары не создаёт второй отдельный запрет; Z не является параметром.
-
-### Очистить прикладные запреты перед новым маршрутом
-
-```vb
-# Очистить прикладные запреты перед новым маршрутом
-#
-# Добавляет X/Y в список запрещённых клеток для следующих маршрутов MoveXY, NewMoveXY, MoveXYZ,
-# PMove и запросов GetPathArray/GetPathArray3D.
-#
-# Unit — возвращаемого значения нет. Вызывайте отдельной строкой; это не true/false и не число
-# шагов.
-
-SUB Main()
-    # ClearBadLocationList удаляет все сохранённые пары.
-    # Естественные препятствия карты всё равно учитываются.
-
-    UO.ClearBadLocationList()
-    VAR path = UO.GetPathArray(UO.GetX() + 2, UO.GetY(), TRUE, 0)
-    UO.Print(STR(GetArrayLength(path)))
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- ClearBadLocationList удаляет все сохранённые пары.
-- Естественные препятствия карты всё равно учитываются.
-
----
-
-[ru](API-UO-SetBadLocation)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

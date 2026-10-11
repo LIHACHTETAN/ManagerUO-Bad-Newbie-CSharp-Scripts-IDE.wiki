@@ -1,10 +1,8 @@
 # Безопасность и правила сервера
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Правила шарда
 
-Basic Runtime позволяет автоматизировать действия персонажа. На некоторых серверах любые скрипты запрещены, на других ограничены отдельные функции. Перед использованием:
 
 - прочитайте правила сервера;
 - уточните допустимые виды макросов;
@@ -35,3 +33,5 @@ Basic Runtime позволяет автоматизировать действи
 - храните отчёт тестов;
 - собирайте релиз из чистого исходного дерева;
 - проверяйте распакованный ZIP, а не только staging-папку.
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

@@ -1,20 +1,17 @@
 # UO.StepQ
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+int UO.StepQ(object? arg0, object? arg1);
+int UO.StepQ(object? arg0, object? arg1, object? arg2);
+int UO.StepQ(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.StepQ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+```
 
 Запрашивает один шаг через очередь; дополнительная форма может ждать освобождения очереди и подтверждения.
-
-## Точный синтаксис
-
-```text
-UO.StepQ(direction:Any, run:Any) -> Integer
-UO.StepQ(direction:Any, run:Any, timeout:Any) -> Integer
-UO.StepQ(direction:Any, run:Any, timeout:Any, queue:Any) -> Integer
-UO.StepQ(direction:Any, run:Any, timeout:Any, queue:Any, waitForAck:Any) -> Integer
-```
 
 ## Параметры
 
@@ -36,168 +33,4 @@ Integer без waitForAck: 0..255 — sequence отправленного зап
 - Без ожидания команда не подтверждает изменение позиции. LastStepQUsedDoor показывает попытку открытия двери, не результат шага.
 - QueueStep на игровом потоке проверяет игрока, соединение, направление, очередь, темп и локальную проходимость. Перед Player.Walk каждый вызов отдельно фиксирует поколения Confirm/Deny своего sequence и Walker; затем возвращает Result вместе с этим снимком. Step и ожидающий StepControlled проверяют только эту сохранённую пару, а не общие поля следующего запроса; замена игрока/Walker прекращает ожидание общим отказом. Подтверждение другой очередной команды не подтверждает этот шаг. Поворот без перемещения остаётся отдельным случаем.
 
-### Внутренние функции: от вызова до результата
-
-Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
-
-#### 1. Register
-
-Запрашивает один шаг через очередь; дополнительная форма может ждать освобождения очереди и подтверждения.
-
-Зарегистрированные формы:
-```text
-UO.StepQ(direction:Any, run:Any) -> Integer
-UO.StepQ(direction:Any, run:Any, timeout:Any) -> Integer
-UO.StepQ(direction:Any, run:Any, timeout:Any, queue:Any) -> Integer
-UO.StepQ(direction:Any, run:Any, timeout:Any, queue:Any, waitForAck:Any) -> Integer
-```
-
-Одна команда может сначала повернуть персонажа; это не обязательно перемещение на следующую клетку.
-
-Проверенный фрагмент C#:
-```csharp
-                string[] names = { "direction", "run", "timeout", "queue", "waitForAck" };
-                metadata.Add(new NativeSubrutineDefinition("UO.StepQ", capturedArity,
-                    values => new InjectionValue(CompactStepQ(values)),
-                    names.Take(capturedArity).ToArray(),
-                    CompactRoute("CompactStepQ", names, capturedArity,
-```
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Register`.
-
-#### 2. QueueStep
-
-QueueStep на игровом потоке проверяет игрока, соединение, направление, очередь, темп и локальную проходимость. Перед Player.Walk каждый вызов отдельно фиксирует поколения Confirm/Deny своего sequence и Walker; затем возвращает Result вместе с этим снимком. Step и ожидающий StepControlled проверяют только эту сохранённую пару, а не общие поля следующего запроса; замена игрока/Walker прекращает ожидание общим отказом. Подтверждение другой очередной команды не подтверждает этот шаг. Поворот без перемещения остаётся отдельным случаем.
-
-```text
-(Result, ConfirmGeneration, DenyGeneration, Walker)
-```
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `QueueStep`.
-
-#### 3. StepControlled
-
-QueueStep на игровом потоке проверяет игрока, соединение, направление, очередь, темп и локальную проходимость. Перед Player.Walk каждый вызов отдельно фиксирует поколения Confirm/Deny своего sequence и Walker; затем возвращает Result вместе с этим снимком. Step и ожидающий StepControlled проверяют только эту сохранённую пару, а не общие поля следующего запроса; замена игрока/Walker прекращает ожидание общим отказом. Подтверждение другой очередной команды не подтверждает этот шаг. Поворот без перемещения остаётся отдельным случаем.
-
-```text
-sequence: 0..255; turn: 256; error: -1/-2; waitForAck: 7/5/4
-```
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `StepControlled`.
-
-Integer без waitForAck: 0..255 — sequence отправленного запроса, включая допустимый 0; 256 — только поворот; -2 — препятствие на клиенте; -1 — общий отказ/полная очередь/отключение/выносливость. С waitForAck=TRUE: 7 — подтверждение, 5 — отказ сервера, 4 — тайм-аут; -1/-2/256 сохраняют предыдущий смысл. Число 7 в форме без ожидания — sequence, а не подтверждение. Проверка IF result недостаточна.
-
-
-## Примеры
-
-### Получить sequence без ожидания
-
-```vb
-# Получить sequence без ожидания
-#
-# Запрашивает один шаг через очередь; дополнительная форма может ждать освобождения очереди и
-# подтверждения.
-#
-# Integer без waitForAck: 0..255 — sequence отправленного запроса, включая допустимый 0; 256 —
-# только поворот; -2 — препятствие на клиенте; -1 — общий отказ/полная
-# очередь/отключение/выносливость. С waitForAck=TRUE: 7 — подтверждение, 5 — отказ сервера, 4 —
-# тайм-аут; -1/-2/256 сохраняют предыдущий смысл. Число 7 в форме без ожидания — sequence, а не
-# подтверждение. Проверка IF result недостаточна.
-
-SUB Main()
-    # direction=2 — E, run=FALSE. Два аргумента означают обычную постановку без ожидания
-    # подтверждения.
-    # sequence=0 является допустимым успехом постановки; sequence=256 означает поворот.
-
-    VAR sequence = UO.StepQ(2, FALSE)
-    IF sequence >= 0 AND sequence <= 255 THEN
-        UO.Print('Queued sequence: ' + STR(sequence))
-    ELSE
-        UO.Print('Queue status: ' + STR(sequence))
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- direction=2 — E, run=FALSE. Два аргумента означают обычную постановку без ожидания подтверждения.
-- sequence=0 является допустимым успехом постановки; sequence=256 означает поворот.
-
-### Дождаться подтверждения
-
-```vb
-# Дождаться подтверждения
-#
-# Запрашивает один шаг через очередь; дополнительная форма может ждать освобождения очереди и
-# подтверждения.
-#
-# Integer без waitForAck: 0..255 — sequence отправленного запроса, включая допустимый 0; 256 —
-# только поворот; -2 — препятствие на клиенте; -1 — общий отказ/полная
-# очередь/отключение/выносливость. С waitForAck=TRUE: 7 — подтверждение, 5 — отказ сервера, 4 —
-# тайм-аут; -1/-2/256 сохраняют предыдущий смысл. Число 7 в форме без ожидания — sequence, а не
-# подтверждение. Проверка IF result недостаточна.
-
-SUB Main()
-    # direction=4 — S, run=TRUE, timeout=1500 мс. queue=TRUE, waitForAck=TRUE.
-    # Ожидание места и затем подтверждения может занять до двух интервалов по 1500 мс. 256 требует
-    # отдельного учёта поворота.
-
-    VAR status = UO.StepQ(4, TRUE, 1500, TRUE, TRUE)
-    IF status == 7 THEN
-        UO.Print('Server confirmed')
-    ELSE
-        UO.Print('Step status: ' + STR(status))
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- direction=4 — S, run=TRUE, timeout=1500 мс. queue=TRUE, waitForAck=TRUE.
-- Ожидание места и затем подтверждения может занять до двух интервалов по 1500 мс. 256 требует отдельного учёта поворота.
-
-### Отдельно обработать локальную стену
-
-```vb
-# Отдельно обработать локальную стену
-#
-# Запрашивает один шаг через очередь; дополнительная форма может ждать освобождения очереди и
-# подтверждения.
-#
-# Integer без waitForAck: 0..255 — sequence отправленного запроса, включая допустимый 0; 256 —
-# только поворот; -2 — препятствие на клиенте; -1 — общий отказ/полная
-# очередь/отключение/выносливость. С waitForAck=TRUE: 7 — подтверждение, 5 — отказ сервера, 4 —
-# тайм-аут; -1/-2/256 сохраняют предыдущий смысл. Число 7 в форме без ожидания — sequence, а не
-# подтверждение. Проверка IF result недостаточна.
-
-SUB Main()
-    # direction=6 — W, run=FALSE; timeout=0 не ждёт очередь; queue=FALSE запрашивает forcePacket,
-    # waitForAck=FALSE.
-    # ForcePacket не даёт права пройти через стену. При -2 рассчитывайте другой маршрут вместо
-    # повторной отправки в ту же клетку.
-
-    VAR status = UO.StepQ(6, FALSE, 0, FALSE, FALSE)
-    IF status == -2 THEN
-        UO.Print('Local obstacle; calculate another route')
-    END IF
-END SUB
-```
-
-**Разбор параметров и выполнения:**
-
-- direction=6 — W, run=FALSE; timeout=0 не ждёт очередь; queue=FALSE запрашивает forcePacket, waitForAck=FALSE.
-- ForcePacket не даёт права пройти через стену. При -2 рассчитывайте другой маршрут вместо повторной отправки в ту же клетку.
-
-## Стандартная скорость движения
-
-Минимальный интервал шага: пешком — ходьба 400 мс, бег 200 мс; верхом — ходьба 200 мс, бег 100 мс.
-
-Это стандартные пределы клиента, а не автоматически определённые настройки вашего шарда. Серверные режимы скорости и полёт учитываются отдельно. Таймеры скрипта могут замедлить движение, но не уменьшить эти пределы.
-
-Шаги, маршруты, Follow, управление мышью/клавишами и карта используют общую очередь персонажа. Замена маршрута, поворот или коррекция позиции сервером не отменяют оставшуюся паузу после запроса шага. После задержки нет ускоренной серии для компенсации пропущенных кадров. Ожидание подтверждения, препятствия и плохая связь могут замедлить движение.
-
----
-
-[ru](API-UO-StepQ)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

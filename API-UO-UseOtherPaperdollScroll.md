@@ -1,17 +1,14 @@
 # UO.UseOtherPaperdollScroll
 
-ClassicUO • Runtime API
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
 
-<!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
+## C#-сигнатуры
+
+```csharp
+void UO.UseOtherPaperdollScroll(object? arg0);
+```
 
 Использует указанный serial через bridge.UseObject, обычно открывая paperdoll персонажа.
-
-## Точный синтаксис
-
-```text
-UO.UseOtherPaperdollScroll(ObjID:Any) -> Unit
-```
 
 ## Параметры
 
@@ -21,118 +18,11 @@ UO.UseOtherPaperdollScroll(ObjID:Any) -> Unit
 
 ## Возвращает
 
-Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+void — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
 ## Поведение
 
 - ObjID относится к персонажу, не к ID кнопки прокрутки. Вызов не читает структуру paperdoll и не ждёт её открытия.
 - Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
 
-### Внутренние функции: от вызова до результата
-
-Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
-
-#### 1. ExecuteClientApiCompatibility
-
-Использует указанный serial через bridge.UseObject, обычно открывая paperdoll персонажа.
-
-ObjID относится к персонажу, не к ID кнопки прокрутки. Вызов не читает структуру paperdoll и не ждёт её открытия.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
-
-#### 2. UseObject
-
-ObjID относится к персонажу, не к ID кнопки прокрутки. Вызов не читает структуру paperdoll и не ждёт её открытия.
-
-Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `UseObject`.
-
-Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
-
-
-## Примеры
-
-### Прямой вызов
-
-```vb
-# Прямой вызов
-#
-# Использует указанный serial через bridge.UseObject, обычно открывая paperdoll персонажа.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # Использует указанный serial через bridge.UseObject, обычно открывая paperdoll персонажа.
-
-    # Использует указанный serial через bridge.UseObject, обычно открывая paperdoll персонажа.
-    Dim id = UO.GetSerial("lasttarget")
-    If UO.Exists(id) Then
-        UO.UseOtherPaperdollScroll(id)
-    End If
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Использует указанный serial через bridge.UseObject, обычно открывая paperdoll персонажа.
-
-### Явный вариант
-
-```vb
-# Явный вариант
-#
-# Использует указанный serial через bridge.UseObject, обычно открывая paperdoll персонажа.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # ObjID относится к персонажу, не к ID кнопки прокрутки. Вызов не читает структуру paperdoll и
-    # не ждёт её открытия.
-
-    # ObjID относится к персонажу, не к ID кнопки прокрутки. Вызов не читает структуру paperdoll и не ждёт её открытия.
-    Dim id = UO.GetSerial("self")
-    If UO.Exists(id) Then
-        UO.UseOtherPaperdollScroll(id)
-    End If
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- ObjID относится к персонажу, не к ID кнопки прокрутки. Вызов не читает структуру paperdoll и не ждёт её открытия.
-
-### Полная вспомогательная функция
-
-```vb
-# Полная вспомогательная функция
-#
-# Использует указанный serial через bridge.UseObject, обычно открывая paperdoll персонажа.
-#
-# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
-
-Sub Main()
-    # Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания
-    # подтверждения нет.
-
-    # Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
-    ApplyToLoaded(UO.GetSerial("lasttarget"))
-End Sub
-
-Sub ApplyToLoaded(id)
-    # Exists проверяет только локальную загрузку объекта
-    If UO.Exists(id) Then
-        UO.UseOtherPaperdollScroll(id)
-    End If
-End Sub
-```
-
-**Разбор параметров и выполнения:**
-
-- Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
-
----
-
-[ru](API-UO-UseOtherPaperdollScroll)
-
-[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
+[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.

@@ -4,7 +4,6 @@
 
 [零件與機械裝置](#零件與機械裝置) · [鑰匙](#鑰匙) · [珠寶](#珠寶) · [再生戒指](#再生戒指) · [屬性珠寶](#屬性珠寶) · [Carpentry 工具](#carpentry-工具) · [工具](#工具) · [金屬線](#金屬線) · [容器](#容器) · [器具](#器具) · [照明](#照明) · [Daemon Bone Armor](#daemon-bone-armor) · [房屋附加物件](#房屋附加物件) · [Wyrm Bone Armor](#wyrm-bone-armor)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Age of Power 製作成果圖庫。材料不會顯示為成品。
 
@@ -199,3 +198,5 @@
 | ![Wyrm bone Gloves — Age of Power](images/aop/crafting/tinkering/daemon-bone-gloves.png) | **Wyrm bone Gloves** |
 | ![Wyrm bone Arms — Age of Power](images/aop/crafting/tinkering/daemon-bone-arms.png) | **Wyrm bone Arms** |
 | ![Wyrm bone Leggings — Age of Power](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Wyrm bone Leggings** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

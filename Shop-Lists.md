@@ -32,50 +32,22 @@
 
 ### Подготовить покупку реагента с потолком цены
 
-```vb
-SUB Main()
-    # Black Pearl graphic; any hue; 20 units; at most 5 gold per unit.
-    UO.Buy(0x0F7A, -1, 20, 5)
-    # Now open the vendor's Buy window in the game.
-END SUB
-```
+
 
 0x0F7A — пример стандартной графики Black Pearl; проверьте type на своём сервере. 20 — единицы, 5 — цена за единицу. Пустой name не накладывает фильтр по тексту. Скрипт сохраняет правило и завершает работу; автоматизация клиента обрабатывает следующее предложение магазина.
 
 ### Продать товар и затем удалить именно своё правило
 
-```vb
-SUB Main()
-    # Example graphic: dagger. Change it to the item you intend to sell.
-    UO.Sell(0x0F51, -1, 3)
-    # Open Sell during this example's 15-second window.
-    TRY
-        WAIT(15000)
-    FINALLY
-        # Zero removes this matching rule, it does not sell everything.
-        UO.Sell(0x0F51, -1, 0)
-    END TRY
-END SUB
-```
+
 
 Правило относится к 0x0F51 любого цвета; продаётся до 3 единиц по доступному предложению. 15000 — время примера, не подтверждение сделки. Удаление правила не отменяет уже отправленную серверу продажу. Пример перезаписывает существующее совпадающее правило; не используйте его поверх нужного сохранённого правила.
 
 ### Прочитать фактический ассортимент открытого магазина
 
-```vb
-SUB Main()
-    # Open the Buy or Sell window before running this example.
-    VAR rows = UO.GetShopList()
-    IF GetArrayLength(rows) = 0 THEN
-        UO.Print("No loaded shop rows; open a vendor window")
-        RETURN
-    END IF
-    FOR VAR i = 0 TO GetArrayLength(rows) - 1
-        UO.Print(rows[i])
-    NEXT
-END SUB
-```
+
 
 Каждая строка имеет поля serial|graphic|hue|amount|price|name. serial — ID позиции текущего окна, graphic/hue — признаки товара, amount — доступное количество, price — цена единицы, name — текстовое имя. В имени может встретиться разделитель: не считайте произвольное число частей новым форматом. Данные действительны для этого окна; GetShopList ничего не покупает и не продаёт.
 
 ClearShopList очищает оба массива правил покупки и продажи и выключает обе автоматизации. Это массовый сброс, не безобидное начало каждого скрипта. Чтобы убрать одно правило, передайте quantity=0 соответствующей Buy/Sell.
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

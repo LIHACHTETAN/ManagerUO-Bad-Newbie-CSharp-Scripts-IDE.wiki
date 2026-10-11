@@ -4,7 +4,6 @@
 
 [Parts and mechanisms](#parts-and-mechanisms) · [Keys](#keys) · [Jewelry](#jewelry) · [Regeneration rings](#regeneration-rings) · [Stat jewelry](#stat-jewelry) · [Carpentry tools](#carpentry-tools) · [Tools](#tools) · [Wires](#wires) · [Containers](#containers) · [Utensils](#utensils) · [Lighting](#lighting) · [Daemon Bone Armor](#daemon-bone-armor) · [House addons](#house-addons) · [Wyrm Bone Armor](#wyrm-bone-armor)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 Галерея готовых предметов Tinkering Age of Power.
 
@@ -200,3 +199,5 @@
 | ![Wyrm bone Gloves — Age of Power](images/aop/crafting/tinkering/daemon-bone-gloves.png) | **Wyrm bone Gloves** |
 | ![Wyrm bone Arms — Age of Power](images/aop/crafting/tinkering/daemon-bone-arms.png) | **Wyrm bone Arms** |
 | ![Wyrm bone Leggings — Age of Power](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Wyrm bone Leggings** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

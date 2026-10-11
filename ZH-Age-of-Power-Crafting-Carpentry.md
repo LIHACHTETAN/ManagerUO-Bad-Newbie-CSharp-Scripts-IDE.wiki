@@ -4,7 +4,6 @@
 
 [木板](#木板) · [桌子與櫃台](#桌子與櫃台) · [容器與家具](#容器與家具) · [椅子與長椅](#椅子與長椅) · [彩色木板家具](#彩色木板家具) · [Piano 部件](#piano-部件) · [招牌](#招牌) · [盾牌與其他物品](#盾牌與其他物品) · [法杖與工具](#法杖與工具) · [附加物件](#附加物件)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > 名稱與配方相同的外觀款式會合併為一列，並標示款式數量。
 
@@ -181,3 +180,5 @@ Fumed 沒有 `92`，Holy 沒有 `97`。
 物品名稱為 `Folded blanket poo`。
 
 另請參閱：[製作](ZH-Age-of-Power-Crafting)、[武器](ZH-Age-of-Power-Crafting-Weapons)、[Tinkering](ZH-Age-of-Power-Crafting-Tinkering)、[資源](ZH-Age-of-Power-Resources)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

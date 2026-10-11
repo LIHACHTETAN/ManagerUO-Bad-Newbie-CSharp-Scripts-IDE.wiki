@@ -39,3 +39,5 @@
 | Фурнитура | [Фурнитура](https://aop-online.net/addons/) |
 
 [Архив заданий](Age-of-Power-Quest-Archive) хранится отдельно от [постоянных заданий](Age-of-Power-Quests).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

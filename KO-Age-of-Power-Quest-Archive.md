@@ -4,7 +4,6 @@
 
 [날짜별 퀘스트 및 이벤트](#날짜별-퀘스트-및-이벤트)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## 날짜별 퀘스트 및 이벤트
 
@@ -71,3 +70,5 @@
 총 항목 수: **57**.
 
 함께 보기: [Age of Power](KO-Age-of-Power), [상시 퀘스트](KO-Age-of-Power-Quests), [명령어](KO-Age-of-Power-Console-Commands).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

@@ -73,50 +73,20 @@
 
 ### Запустить Hiding, а не прочитать его значение
 
-```vb
-SUB Main()
-    # Hiding is an action skill; Hidden reads the current state.
-    IF UO.Connected() AndAlso NOT UO.Hidden() THEN
-        IF UO.UseSkill("Hiding") THEN
-            WAIT(1000)
-            IF UO.Hidden() THEN
-                UO.Print("Character is hidden")
-            ELSE
-                UO.Print("Check the journal: hiding is not confirmed")
-            END IF
-        END IF
-    END IF
-END SUB
-```
+
 
 Hiding — имя навыка, 1000 — задержка примера. UseSkill=1 означает принятый запрос, Hidden=1 — уже полученный клиентом флаг скрытности. Это разные проверки.
 
 ### Заблокировать рост известного навыка после порога
 
-```vb
-SUB Main()
-    # The value is in skill points, not tenths stored as an integer.
-    VAR skill = "Mining"
-    IF UO.GetSkillValue(skill) >= 100.0 THEN
-        UO.SetSkillLockState(skill, 2)
-    END IF
-END SUB
-```
+
 
 Mining выбирает загруженный навык; 100.0 — порог без модификаторов, 2 — режим блокировки. Эта команда изменяет настройку роста, а не использует кирку.
 
 ### Сравнить усиленное и базовое значение по индексу
 
-```vb
-SUB Main()
-    # Standard index 25 is Magery; use only the server's actual skill order.
-    VAR index = 25
-    VAR baseValue = UO.GetSkillValue(index)
-    VAR effective = UO.GetSkillCurrentValue(index)
-    IF effective > baseValue THEN
-        UO.Print("Magery has a positive modifier: " + CStr(effective - baseValue))
-    END IF
-END SUB
-```
+
 
 GetSkillValue и GetSkillCurrentValue возвращают обычные баллы, например 95.1. SkillVal использует десятые целым числом: 951. Не сравнивайте их с одним порогом без преобразования.
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

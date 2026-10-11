@@ -4,7 +4,6 @@
 
 [Werkzeuge und Stäbe](#werkzeuge-und-stäbe) · [Schmiedeschilde im Carpentry-Bereich](#schmiedeschilde-im-carpentry-bereich) · [Möbel](#möbel) · [Stühle und Bänke](#stühle-und-bänke) · [Carpentry-Schilde und Sonstiges](#carpentry-schilde-und-sonstiges) · [Addons](#addons)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Galerie der in Age of Power herstellbaren Gegenstände.
 
@@ -69,3 +68,5 @@
 | Bild | Hergestellter Gegenstand |
 |---|---|
 | ![Bulletin Board — Boards 100 — Age of Power](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

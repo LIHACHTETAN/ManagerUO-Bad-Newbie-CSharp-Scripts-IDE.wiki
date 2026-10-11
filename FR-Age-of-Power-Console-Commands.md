@@ -4,11 +4,9 @@
 
 [Fonctionnement de ces commandes](#fonctionnement-de-ces-commandes) · [Commandes principales](#commandes-principales) · [Vendeurs](#vendeurs) · [Commandes générales](#commandes-générales) · [Communication](#communication) · [Artisanat](#artisanat) · [Personnage et compétences](#personnage-et-compétences) · [Prison et caractéristiques](#prison-et-caractéristiques) · [Contrôle des animaux](#contrôle-des-animaux) · [Contrôle de la maison](#contrôle-de-la-maison) · [Contrôle du navire](#contrôle-du-navire) · [Compte bancaire](#compte-bancaire) · [Guilde](#guilde) · [Autres commandes du personnage](#autres-commandes-du-personnage)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Fonctionnement de ces commandes
 
-Les commandes Age of Power sont des phrases prononcées par le personnage dans le jeu. ClassicUO les envoie au serveur comme des paquets de parole ordinaires, puis le serveur détermine si la chaîne est une commande ou un message normal. Elles ne font pas partie de l’API Runtime de Basic IDE et ne doivent pas être ajoutées au [Manuel API Basic](FR-API-Manual).
 
 Utilisez l’apostrophe ASCII ordinaire `'` comme préfixe afin de pouvoir copier les commandes sans erreur.
 
@@ -20,17 +18,11 @@ Ouvrez la ligne de saisie du jeu, entrez la commande complète et appuyez sur `E
 'pc status
 ```
 
-### Appel depuis un script Basic
 
 Utilisez `UO.Say` afin que la chaîne soit envoyée au serveur sous forme de parole :
 
-```basic
-SUB Main()
-    UO.Say("'pc status")
-END SUB
-```
 
-N’utilisez pas l’appel local `UO.Exec(...)` pour une commande serveur ; il est destiné aux commandes du Runtime Basic.
+
 
 ## Commandes principales
 
@@ -227,3 +219,5 @@ Ces commandes fonctionnent près de la guild stone.
 | `'pc unlock <password>` | Déverrouille l’accès à la banque. Ne placez jamais le mot de passe dans le Wiki ou dans un script. |
 
 Voir aussi : [Age of Power](FR-Age-of-Power), [quêtes](FR-Age-of-Power-Quests), [artisanat et ressources](FR-Age-of-Power-Crafting), [guide en français](Manual-FR).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

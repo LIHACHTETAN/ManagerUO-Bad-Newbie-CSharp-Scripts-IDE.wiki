@@ -4,7 +4,6 @@
 
 [Повний каталог](#повний-каталог) · [Як читати рецепти](#як-читати-рецепти) · [Серверні команди масового крафту](#серверні-команди-масового-крафту) · [Невідомі значення](#невідомі-значення) · [Важливі зміни](#важливі-зміни)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Для прихованих рецептів, невідомих кількостей і вимог значення не наведені.
 
@@ -17,7 +16,6 @@
 | Boards, tables, containers, chairs, signs, shields, staves, addons | [Carpentry](UA-Age-of-Power-Crafting-Carpentry) · [галерея](UA-Age-of-Power-Crafting-Carpentry-Gallery) |
 | Parts, keys, jewelry, tools, wires, containers, bone armor, house addons | [Tinkering](UA-Age-of-Power-Crafting-Tinkering) · [галерея](UA-Age-of-Power-Crafting-Tinkering-Gallery) |
 | Tailoring, Alchemy, armor elixirs та Cooking | [Tailoring, Alchemy та Cooking](UA-Age-of-Power-Crafting-Consumables) · [галерея](UA-Age-of-Power-Crafting-Consumables-Gallery) |
-| Basic/unique reagents та переходи до рецептів | [Ресурси](UA-Age-of-Power-Resources) |
 | Каталог предметів: ресурси, навички та інструменти | [Каталог предметів: ресурси, навички та інструменти](UA-Item-Guide-Age-of-Power) |
 
 ## Як читати рецепти
@@ -59,3 +57,5 @@
 - Improved Heavy Yew та Improved Bracelet, 03.05.2023
 
 Див. також: [Age of Power](UA-Age-of-Power), [квести](UA-Age-of-Power-Quests), [ресурси](UA-Age-of-Power-Resources).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

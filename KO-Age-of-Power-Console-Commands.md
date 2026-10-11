@@ -4,11 +4,9 @@
 
 [명령어의 개요](#명령어의-개요) · [주요 명령어](#주요-명령어) · [상인](#상인) · [일반 명령어](#일반-명령어) · [통신](#통신) · [제작](#제작) · [캐릭터와 기술](#캐릭터와-기술) · [감옥과 능력치](#감옥과-능력치) · [애완동물 제어](#애완동물-제어) · [집 제어](#집-제어) · [선박 제어](#선박-제어) · [은행 계좌](#은행-계좌) · [길드](#길드) · [기타 캐릭터 명령어](#기타-캐릭터-명령어)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## 명령어의 개요
 
-Age of Power 명령어는 캐릭터가 게임 안에서 말하는 문구입니다. ClassicUO는 이를 일반 발화 패킷으로 서버에 보내며, 서버가 문자열을 명령어 또는 일반 대화로 판단합니다. 이 명령어는 Basic IDE Runtime API에 속하지 않으므로 [Basic API 설명서](EU-API-Manual)에 추가하지 마십시오.
 
 명령어를 안전하게 복사할 수 있도록 일반 ASCII 아포스트로피 `'`를 명령어 접두사로 사용하십시오.
 
@@ -20,17 +18,11 @@ Age of Power 명령어는 캐릭터가 게임 안에서 말하는 문구입니�
 'pc status
 ```
 
-### Basic 스크립트에서 명령어 호출
 
 문자열이 발화로 서버에 전송되도록 `UO.Say`를 사용하십시오:
 
-```basic
-SUB Main()
-    UO.Say("'pc status")
-END SUB
-```
 
-서버 명령어에는 로컬 `UO.Exec(...)` 호출을 사용하지 마십시오. 이 호출은 Basic Runtime 명령어용입니다.
+
 
 ## 주요 명령어
 
@@ -227,3 +219,5 @@ END SUB
 | `'pc unlock <password>` | 은행 접근 잠금을 해제합니다. 비밀번호를 Wiki나 스크립트에 절대로 기록하거나 저장하지 마십시오. |
 
 함께 보기: [Age of Power](KO-Age-of-Power), [퀘스트](KO-Age-of-Power-Quests), [제작과 자원](KO-Age-of-Power-Crafting), [영문 설명서](Manual-EU).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

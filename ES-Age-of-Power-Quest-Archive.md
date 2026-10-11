@@ -4,7 +4,6 @@
 
 [Misiones y eventos por fecha](#misiones-y-eventos-por-fecha)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Misiones y eventos por fecha
 
@@ -71,3 +70,5 @@
 Total de entradas: **57**.
 
 Véase también: [Age of Power](ES-Age-of-Power), [misiones permanentes](ES-Age-of-Power-Quests), [comandos](ES-Age-of-Power-Console-Commands).
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

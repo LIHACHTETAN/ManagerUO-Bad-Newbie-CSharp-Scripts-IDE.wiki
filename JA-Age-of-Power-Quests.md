@@ -4,7 +4,6 @@
 
 [Hunter Guild の基本](#hunter-guild-の基本) · [クエスト NPC の場所](#クエスト-npc-の場所) · [常設依頼](#常設依頼) · [Britain — Benedict のポーション交換](#britain--benedict-のポーション交換) · [常設 Cult システム — Mortram、Van、Mika](#常設-cult-システム--mortramvanmika) · [Shards of the Cult — Mortram（19.08.2025 追加）](#shards-of-the-cult--mortram19082025-追加)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Hunter Guild の基本
 
@@ -284,3 +283,5 @@
 - **報酬:** Gold。archer — balanced bow、warrior — shield、mage — wizard's hat。
 
 過去の日付付きイベントは[クエストアーカイブ](JA-Age-of-Power-Quest-Archive)にあります。関連項目: [Age of Power](JA-Age-of-Power)、[コンソールコマンド](JA-Age-of-Power-Console-Commands)、[クラフト](JA-Age-of-Power-Crafting)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)

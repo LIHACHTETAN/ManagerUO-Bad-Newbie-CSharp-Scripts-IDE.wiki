@@ -4,7 +4,6 @@
 
 [Tailoring — 布製品](#tailoring--布製品) · [Alchemy — potions 與 stones](#alchemy--potions-與-stones) · [護甲魔法灌注](#護甲魔法灌注) · [Cooking](#cooking)
 
-[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [製作成果圖庫 →](ZH-Age-of-Power-Crafting-Consumables-Gallery)
 
@@ -126,3 +125,5 @@ Alchemy book 位於 Moonglow，座標為 `4685, 1408`。
 - Ale/Pitcher ale 以 `…` 隱藏，Absent 則標示為秘密。
 
 另請參閱：[製作](ZH-Age-of-Power-Crafting)、[leather 與護甲](ZH-Age-of-Power-Crafting-Armor)、[Tinkering](ZH-Age-of-Power-Crafting-Tinkering)、[資源](ZH-Age-of-Power-Resources)。
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
