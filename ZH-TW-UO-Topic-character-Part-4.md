@@ -1608,7 +1608,7 @@ class ScriptScenario
 int UO.Str();
 ```
 
-讀取角色目前功率（Strength、Convert.ToString）。
+讀取角色目前的力量值（Strength）。
 
 <a name="uo-str-參數"></a>
 ### 參數
@@ -1628,7 +1628,7 @@ int — 當前統計點，客戶端模型中的0..65535；不是百分比、ID�
 - GetStr/GetInt/GetDex 接受 ObjID。 PlayerMobile数据仅适用于self；对于另一个serial - 0，甚至对于加载的mobile。別人的特徵不能被取代或猜測。
 - 呼叫遊戲流上的讀取，並能夠透過腳本取消等待。不查詢狀態、不開啟目標、不發送資料包、不改變特性、不新增延遲。
 - 每次呼叫都會重新讀取本地資料。變數儲存快照；各個讀取可能會收到不同的伺服器更新。非零結果不會測試連線。零可以是一個值，也可以沒有資料。
-- 與UO等效的特徵名稱。如果沒有它，不區分大小寫：`Convert.ToString Strength GetStr GetStrength`。
+- 請使用正確的 C# 名稱：`UO.Str()`、`UO.Strength()`、`UO.GetStr()` 或 `UO.GetStrength()`。C# 區分大小寫。
 
 <a name="uo-str-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本

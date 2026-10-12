@@ -1608,7 +1608,7 @@ class ScriptScenario
 int UO.Str();
 ```
 
-Lit la puissance actuelle (Strength, Convert.ToString) du personnage.
+Lit la force actuelle (Strength) du personnage.
 
 <a name="uo-str-paramètres"></a>
 ### Paramètres
@@ -1628,7 +1628,7 @@ int — points de statistiques actuels, 0..65535 dans le modèle client ; pas d
 - GetStr/GetInt/GetDex acceptent ObjID. Les données PlayerMobile ne sont disponibles que pour self ; pour un autre serial - 0, même pour un mobile chargé. Les caractéristiques de quelqu'un d'autre ne sont ni substituées ni devinées.
 - Invoke lit sur le flux du jeu avec la possibilité d'annuler l'attente par script. N'interroge pas l'état, n'ouvre pas la cible, n'envoie pas de paquet, ne modifie pas les caractéristiques et n'ajoute pas de délai.
 - Chaque appel lit à nouveau les données locales. La variable stocke l'instantané ; les lectures individuelles peuvent recevoir différentes mises à jour du serveur. Un résultat non nul ne teste pas la connexion. Zéro peut être une valeur ou aucune donnée.
-- Noms de caractéristiques équivalents avec UO. et sans cela, non sensible à la casse : `Convert.ToString Strength GetStr GetStrength`.
+- Utilisez les noms C# exacts : `UO.Str()`, `UO.Strength()`, `UO.GetStr()` ou `UO.GetStrength()`. C# distingue les majuscules des minuscules.
 
 <a name="uo-str-scripts-c-autonomes"></a>
 ### Scripts C# autonomes

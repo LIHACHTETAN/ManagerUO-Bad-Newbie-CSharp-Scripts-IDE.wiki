@@ -1608,7 +1608,7 @@ class ScriptScenario
 int UO.Str();
 ```
 
-Liest die aktuelle Leistung (Strength, Konvert.ToString) des Zeichens.
+Liest den aktuellen Stärkewert (Strength) der Spielfigur.
 
 <a name="uo-str-parameter"></a>
 ### Parameter
@@ -1628,7 +1628,7 @@ int – aktuelle Statistikpunkte, 0..65535 im Client-Modell; nicht Prozentsatz, 
 - GetStr/GetInt/GetDex akzeptieren ObjID. PlayerMobile-Daten sind nur für self verfügbar; für ein weiteres serial - 0, auch für geladenes mobile. Die Eigenschaften einer anderen Person werden nicht ersetzt oder erraten.
 - Aufrufen von Lesevorgängen im Spielstream mit der Möglichkeit, das Warten per Skript abzubrechen. Fragt den Status nicht ab, öffnet kein Ziel, sendet kein Paket, ändert die Eigenschaften nicht und fügt keine Verzögerung hinzu.
 - Bei jedem Aufruf werden die lokalen Daten neu gelesen. Die Variable speichert den Snapshot; Einzelne Lesevorgänge können unterschiedliche Serveraktualisierungen erhalten. Bei einem Ergebnis ungleich Null wird die Verbindung nicht getestet. Null kann ein Wert oder keine Daten sein.
-- Äquivalente Merkmalsnamen mit UO. und ohne Groß- und Kleinschreibung: `Convert.ToString Strength GetStr GetStrength`.
+- Verwenden Sie die genauen C# Namen: `UO.Str()`, `UO.Strength()`, `UO.GetStr()` oder `UO.GetStrength()`. C# unterscheidet Groß- und Kleinschreibung.
 
 <a name="uo-str-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte

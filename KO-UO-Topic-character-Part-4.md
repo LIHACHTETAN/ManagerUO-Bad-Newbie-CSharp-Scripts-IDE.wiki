@@ -1608,7 +1608,7 @@ class ScriptScenario
 int UO.Str();
 ```
 
-캐릭터의 현재 파워(Strength, Convert.ToString)를 읽어옵니다.
+캐릭터의 현재 힘(Strength)을 읽습니다.
 
 <a name="uo-str-매개변수"></a>
 ### 매개변수
@@ -1628,7 +1628,7 @@ int — 클라이언트 모델의 현재 통계 포인트, 0..65535; 백분율, 
 - GetStr/GetInt/GetDex ObjID를 수락합니다. PlayerMobile 데이터는 self에서만 사용할 수 있습니다. 다른 serial - 0의 경우, 로드된 mobile의 경우에도 마찬가지입니다. 다른 사람의 특성은 대체되거나 추측되지 않습니다.
 - Invoke는 스크립트로 대기를 취소하는 기능을 통해 게임 스트림에서 읽기를 수행합니다. 상태를 쿼리하지 않으며, 대상을 열지 않으며, 패킷을 보내지 않으며, 특성을 변경하지 않으며 지연을 추가하지 않습니다.
 - 호출할 때마다 로컬 데이터를 새로 읽습니다. 변수는 스냅샷을 저장합니다. 개별 읽기는 다른 서버 업데이트를 받을 수 있습니다. 0이 아닌 결과는 연결을 테스트하지 않습니다. 0은 값일 수도 있고 데이터가 없을 수도 있습니다.
-- UO와 동등한 특성 이름입니다. 이것이 없으면 대소문자를 구분하지 않습니다: `Convert.ToString Strength GetStr GetStrength`.
+- 정확한 C# 이름을 사용하세요: `UO.Str()`, `UO.Strength()`, `UO.GetStr()` 또는 `UO.GetStrength()`. C#은 대소문자를 구분합니다.
 
 <a name="uo-str-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트

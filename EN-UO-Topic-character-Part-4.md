@@ -1608,7 +1608,7 @@ class ScriptScenario
 int UO.Str();
 ```
 
-Reads the current power (Strength, Convert.ToString) of the character.
+Reads the character's current Strength.
 
 <a name="uo-str-parameters"></a>
 ### Parameters
@@ -1628,7 +1628,7 @@ int — current stat points, 0..65535 in the client model; not percentage, ID, s
 - GetStr/GetInt/GetDex accept ObjID. Data PlayerMobile is only available for self; for another serial - 0, even for loaded mobile. Someone else's characteristics are not substituted or guessed.
 - Invoke reads on the game stream with the ability to cancel the wait by script. Does not query status, does not open target, does not send a packet, does not change the characteristic and does not add delay.
 - Each call reads the local data anew. The variable stores the snapshot; individual reads may receive different server updates. A non-zero result does not test the connection. Zero can be a value or no data.
-- Equivalent characteristic names with UO. and without it, not case sensitive: `Convert.ToString Strength GetStr GetStrength`.
+- Use the exact C# names: `UO.Str()`, `UO.Strength()`, `UO.GetStr()` or `UO.GetStrength()`. C# names are case sensitive.
 
 <a name="uo-str-standalone-c-scripts"></a>
 ### Standalone C# scripts
