@@ -11,11 +11,11 @@ Effects and status check panel. A negative status check does not mean that all p
 | Topic | Commands and explanations |
 | --- | --- |
 | Buff Bar | [UO.GetBuffBarInfo](EN-UO-Topic-buffs-effects#uo-getbuffbarinfo) |
-| Poison | [UO.Poisoned](EN-UO-Topic-character-Part-3#uo-poisoned) |
-| Paralyze | [UO.Paralyzed](EN-UO-Topic-character-Part-3#uo-paralyzed) |
+| Poison | [UO.Poisoned](EN-UO-Topic-character-Part-4#uo-poisoned) |
+| Paralyze | [UO.Paralyzed](EN-UO-Topic-character-Part-4#uo-paralyzed) |
 | Frozen | [UO.Frozen](EN-UO-Topic-character#uo-frozen) |
 | Flying | [UO.Flying](EN-UO-Topic-character#uo-flying) |
-| Resistance | [UO.GetResist](EN-UO-Topic-character-Part-2#uo-getresist) · [UO.GetPhysicalResist](EN-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.GetFireResist](EN-UO-Topic-character#uo-getfireresist) · [UO.GetColdResist](EN-UO-Topic-character#uo-getcoldresist) · [UO.GetPoisonResist](EN-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.GetEnergyResist](EN-UO-Topic-character#uo-getenergyresist) |
+| Resistance | [UO.GetResist](EN-UO-Topic-character-Part-2#uo-getresist) · [UO.GetPhysicalResist](EN-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.GetFireResist](EN-UO-Topic-character-Part-2#uo-getfireresist) · [UO.GetColdResist](EN-UO-Topic-character#uo-getcoldresist) · [UO.GetPoisonResist](EN-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.GetEnergyResist](EN-UO-Topic-character#uo-getenergyresist) |
 
 <a id="все-команды-темы"></a>
 ## All theme commands
@@ -44,7 +44,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 
 ### UO.Paralyzed
 
-[Parameters, result and all scenarios](EN-UO-Topic-character-Part-3#uo-paralyzed)
+[Parameters, result and all scenarios](EN-UO-Topic-character-Part-4#uo-paralyzed)
 
 ```csharp
 var state = UO.Paralyzed();
@@ -135,8 +135,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - The size reflects the current client icons.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var buffs = UO.GetBuffBarInfo();
     UO.Print(Convert.ToString(ArrayLength(buffs)));
@@ -184,3 +184,29 @@ class ScriptScenario
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getbuffbarinfo-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-getbuffbarinfo-uogetbuffbarinfo--uogetbuffbarinfo"></a>
+#### `UO.GetBuffBarInfo()` — `UO.GetBuffBarInfo()`
+
+**Parameters:** No parameters.
+
+**Result:** `dynamic` / `Any`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-0#helper-02a5ab52bd6b37e4).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](EN-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetBuffBarInfo())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetBuffBarInfo`](EN-Runtime-Helpers-3#helper-37c73cf1b3760623): `bridge.GetBuffBarInfo()`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "getbuffbarinfo": return StringArray(bridge.GetBuffBarInfo());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

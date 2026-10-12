@@ -116,8 +116,8 @@ UO.BoxHack();
 - 互換性手順によってゲームの世界が変わるわけではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     CompatibilityNotice();
     return null;
@@ -137,7 +137,7 @@ void CompatibilityNotice()
 - 診断メッセージの後、実行は続行されます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -154,7 +154,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.BoxHack();
         UO.Print("continued");
@@ -162,6 +162,39 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-boxhack-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-boxhack-uoboxhack--uoboxhack"></a>
+#### `UO.BoxHack()` — `UO.BoxHack()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-4#helper-42d052e9ec1072e3).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "boxhack":
+
+                case "fixtalk":
+
+                case "fixwalk":
+
+                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -174,7 +207,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-dynamic UO.EUO2ID(object? arg0);
+dynamic UO.EUO2ID(object? euo);
 ```
 
 EasyUO リテラル表記を基数 26 で A=0 でデコードします。
@@ -182,7 +215,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 <a name="uo-euo2id-引数"></a>
 ### 引数
 
-- `EUO` — EasyUO 文字列/値。文字は大文字に変換されます。文字以外の文字はスキップされます。
+- `euo` — EasyUO 文字列/値。文字は大文字に変換されます。文字以外の文字はスキップされます。
 
 <a name="uo-euo2id-戻り値"></a>
 ### 戻り値
@@ -231,8 +264,8 @@ UO.Print(Convert.ToString(value));
 - 大文字と小文字は重要ではありません。ハイフンと感嘆符は省略されます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.EUO2ID("b-!");
     UO.Print(Convert.ToString(value));
@@ -248,7 +281,7 @@ async Task<object?> RunScenarioAsync()
 - A コードはゼロです。結果は、オブジェクトが見つかったことを示しません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -265,7 +298,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.EUO2ID("A");
         UO.Print(Convert.ToString(value));
@@ -273,6 +306,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-euo2id-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-euo2id-uoeuo2ideuo--uoeuo2idany"></a>
+#### `UO.EUO2ID(euo)` — `UO.EUO2ID(Any)`
+
+**引数:** `euo` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-B#helper-b32bf6513d81c2d9).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](JA-Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "euo2id":
+
+                case "euo2type": return new InjectionValue(DecodeEasyUoId(Text(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -285,7 +346,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-string UO.EUO2Inj(object? arg0);
+string UO.EUO2Inj(object? easyValue);
 ```
 
 EasyUO リテラル表記を基数 26 で A=0 でデコードします。
@@ -342,8 +403,8 @@ UO.Print(Convert.ToString(value));
 - 大文字と小文字は重要ではありません。ハイフンと感嘆符は省略されます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.EUO2Inj("b-!");
     UO.Print(Convert.ToString(value));
@@ -359,7 +420,7 @@ async Task<object?> RunScenarioAsync()
 - A コードはゼロです。結果は、オブジェクトが見つかったことを示しません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -376,7 +437,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.EUO2Inj("A");
         UO.Print(Convert.ToString(value));
@@ -384,6 +445,52 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-euo2inj-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-euo2inj-uoeuo2injeasyvalue--uoeuo2injany"></a>
+#### `UO.EUO2Inj(easyValue)` — `UO.EUO2Inj(Any)`
+
+**引数:** `easyValue` (Any)
+
+**結果:** `string` / `String`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.EUO2Inj`](JA-Runtime-Helpers-7#helper-799f5b754d15a611).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `easyValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](JA-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(unchecked((int)value))`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public string EUO2Inj(InjectionValue easyValue)
+
+        {
+
+            uint value = 0;
+
+            foreach (char c in easyValue.ToString().ToUpperInvariant())
+
+            {
+
+                if (c < 'A' || c > 'Z')
+
+                    continue;
+
+                value = unchecked(value * 26 + (uint)(c - 'A'));
+
+            }
+
+            return NumberConversions.ToHex(unchecked((int)value));
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -396,7 +503,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-dynamic UO.EUO2Type(object? arg0);
+dynamic UO.EUO2Type(object? euo);
 ```
 
 EasyUO リテラル表記を基数 26 で A=0 でデコードします。
@@ -404,7 +511,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 <a name="uo-euo2type-引数"></a>
 ### 引数
 
-- `EUO` — EasyUO 文字列/値。文字は大文字に変換されます。文字以外の文字はスキップされます。
+- `euo` — EasyUO 文字列/値。文字は大文字に変換されます。文字以外の文字はスキップされます。
 
 <a name="uo-euo2type-戻り値"></a>
 ### 戻り値
@@ -453,8 +560,8 @@ UO.Print(Convert.ToString(value));
 - 大文字と小文字は重要ではありません。ハイフンと感嘆符は省略されます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.EUO2Type("b-!");
     UO.Print(Convert.ToString(value));
@@ -470,7 +577,7 @@ async Task<object?> RunScenarioAsync()
 - A コードはゼロです。結果は、オブジェクトが見つかったことを示しません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -487,7 +594,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.EUO2Type("A");
         UO.Print(Convert.ToString(value));
@@ -495,6 +602,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-euo2type-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-euo2type-uoeuo2typeeuo--uoeuo2typeany"></a>
+#### `UO.EUO2Type(euo)` — `UO.EUO2Type(Any)`
+
+**引数:** `euo` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-C#helper-ce33b78a55472106).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](JA-Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "euo2id":
+
+                case "euo2type": return new InjectionValue(DecodeEasyUoId(Text(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -507,7 +642,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-int UO.Hex2Int(object? arg0);
+int UO.Hex2Int(object? value);
 ```
 
 数値または数値テキストを int に変換します。
@@ -564,8 +699,8 @@ UO.Print(UO.Hex2Int("0x40001234"));
 - 名前に反して、10 進数のテキストが受け入れられます。無効なテキストは FormatException を与え、サポートされていないタイプは InvalidCastException を与えます。オーバーフロー double - 変換エラー。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.Hex2Int("255"));
     UO.Print(UO.Hex2Int("0xFFFFFFFF"));
@@ -581,7 +716,7 @@ async Task<object?> RunScenarioAsync()
 - 逆フォーマットは UO.Int2Hex です。変換はオブジェクトの存在を証明するものではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -598,7 +733,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var number = UO.Hex2Int("0x000000FF");
         UO.Print(UO.Int2Hex(number));
@@ -606,6 +741,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-hex2int-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-hex2int-uohex2intvalue--uohex2intany"></a>
+#### `UO.Hex2Int(value)` — `UO.Hex2Int(Any)`
+
+**引数:** `value` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Hex2Int`](JA-Runtime-Helpers-A#helper-a02791b3a003926a).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int Hex2Int(InjectionValue value) => NumberConversions.ToInt(value);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -618,7 +778,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-string UO.Inj2EUO(object? arg0);
+string UO.Inj2EUO(object? serialValue);
 ```
 
 EasyUO の 32 ビット数値 serial を文字 A..Z でエンコードします。
@@ -675,8 +835,8 @@ UO.Print(UO.Inj2EUO(0));
 - アルゴリズムは、文字 A + 値 % 26 を左側に挿入し、uint を 26 でゼロに除算します。これはプロジェクト独自の変換であり、Excel A1 の列番号ではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.Inj2EUO(26));
     UO.Print(UO.Inj2EUO(25));
@@ -692,7 +852,7 @@ async Task<object?> RunScenarioAsync()
 - EUO2Inj は 16 進文字列への逆変換を行います。エンコードではオブジェクトが作成されず、クライアントからオブジェクトが要求されません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -709,7 +869,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.Hex2Int("0x40001234");
         var encoded = UO.Inj2EUO(value);
@@ -719,6 +879,55 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-inj2euo-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-inj2euo-uoinj2euoserialvalue--uoinj2euoany"></a>
+#### `UO.Inj2EUO(serialValue)` — `UO.Inj2EUO(Any)`
+
+**引数:** `serialValue` (Any)
+
+**結果:** `string` / `String`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Inj2EUO`](JA-Runtime-Helpers-7#helper-747d9022e3296b9e).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(serialValue)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public string Inj2EUO(InjectionValue serialValue)
+
+        {
+
+            uint value = unchecked((uint)NumberConversions.ToInt(serialValue));
+
+            if (value == 0)
+
+                return "A";
+
+            var result = new StringBuilder();
+
+            while (value > 0)
+
+            {
+
+                result.Insert(0, (char)('A' + value % 26));
+
+                value /= 26;
+
+            }
+
+            return result.ToString();
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -731,7 +940,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-string UO.Int2Hex(object? arg0);
+string UO.Int2Hex(object? value);
 ```
 
 int を 16 進数の serial 文字列としてフォーマットします。
@@ -788,8 +997,8 @@ UO.Print(UO.Int2Hex(1073746484));
 - NumberConversions.ToInt が変換を実行し、その後、ToHex が X8 フォーマットを使用します。たとえば、-1 は「0xFFFFFFFF」となります。無効な数値テキストを使用するとエラーが発生します。これはserial の存在をテストするものではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.Int2Hex(-1));
     return null;
@@ -804,7 +1013,7 @@ async Task<object?> RunScenarioAsync()
 - 数値を表すには変換だけで十分です。オブジェクトの存在はUO.Existsによって個別にチェックされます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -821,7 +1030,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var encoded = UO.Int2Hex(255);
         UO.Print(encoded);
@@ -830,6 +1039,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-int2hex-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-int2hex-uoint2hexvalue--uoint2hexany"></a>
+#### `UO.Int2Hex(value)` — `UO.Int2Hex(Any)`
+
+**引数:** `value` (Any)
+
+**結果:** `string` / `String`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Int2Hex`](JA-Runtime-Helpers-1#helper-19f8a4eace7437b6).
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](JA-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(NumberConversions.ToInt(value))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public string Int2Hex(InjectionValue value) => NumberConversions.ToHex(NumberConversions.ToInt(value));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -842,7 +1077,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-int UO.ScanInt(object? arg0, object? arg1);
+int UO.ScanInt(object? textValue, object? startValue);
 ```
 
 位置から始まる文字列内の最初の符号付き double/16 進数を検索します。
@@ -900,8 +1135,8 @@ UO.Print(UO.ScanInt("gold=123", 0));
 - Regex.Match は Substring(start) に適用されます。最初の一致が TryStr2Int の変換に失敗した場合、次の番号は検索されません。 .5 などの小数部は数値トークンには含まれません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.ScanInt("-7 0xFF", 3));
     return null;
@@ -916,7 +1151,7 @@ async Task<object?> RunScenarioAsync()
 - 負の開始は 0 になり、行末を超える開始は text.Length になり、結果は 0 になります。元の行は変わりません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -933,7 +1168,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = "count=0x20";
         var amount = UO.ScanInt(text, 6);
@@ -942,6 +1177,45 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-scanint-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-scanint-uoscaninttextvalue-startvalue--uoscanintanyany"></a>
+#### `UO.ScanInt(textValue, startValue)` — `UO.ScanInt(Any,Any)`
+
+**引数:** `textValue` (Any), `startValue` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ScanInt`](JA-Runtime-Helpers-9#helper-93aa1a3abe2b81ca).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `textValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(startValue)`.
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](JA-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(match.Value, out int value)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int ScanInt(InjectionValue textValue, InjectionValue startValue)
+
+        {
+
+            string text = textValue.ToString() ?? string.Empty;
+
+            int start = Math.Max(0, Math.Min(text.Length, NumberConversions.ToInt(startValue)));
+
+            Match match = Regex.Match(text.Substring(start), @"[-+]?(?:0[xX][0-9A-Fa-f]+|\d+)", RegexOptions.CultureInvariant);
+
+            return match.Success && NumberConversions.TryStr2Int(match.Value, out int value) ? value : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -954,7 +1228,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.ShutdownWindows(object? arg0);
+void UO.ShutdownWindows(object? state);
 ```
 
 スクリプトから Windows をシャットダウンしようとする試みを常に拒否します。
@@ -1009,8 +1283,8 @@ UO.ShutdownWindows(0);
 - ExecuteLegacyManualAlias はすぐに例外をスローします。シャットダウン、再起動、または外部プロセスの起動は実行されません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ShutdownWindows(1);
     return null;
@@ -1025,7 +1299,7 @@ async Task<object?> RunScenarioAsync()
 - 3 つの例はすべて、禁止された呼び出しを意図的に表示し、実行すると失敗します。これらは、正常にシャットダウンするための条件として使用することはできません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1042,7 +1316,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print("The next command is expected to fail");
         UO.ShutdownWindows(0);
@@ -1050,3 +1324,29 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-shutdownwindows-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-shutdownwindows-uoshutdownwindowsstate--uoshutdownwindowsany"></a>
+#### `UO.ShutdownWindows(state)` — `UO.ShutdownWindows(Any)`
+
+**引数:** `state` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-1#helper-1a75130fcbd459ed).
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "shutdownwindows":
+
+                    throw new NativeSubrutineException("shutdownwindows is intentionally blocked: scripts may not shut down Windows.");
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

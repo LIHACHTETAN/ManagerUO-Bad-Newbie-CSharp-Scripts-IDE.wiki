@@ -62,7 +62,7 @@ UO.Print(UO.UseVirtue("Honor"));
 
 ```csharp
 dynamic UO.GetQuestArrow();
-dynamic UO.GetQuestArrow(object? arg0);
+dynamic UO.GetQuestArrow(object? point);
 ```
 
 Lee la posición de la flecha de la tarea servidor. Permite que el script sepa hacia dónde apunta la flecha recibida del servidor; no lee el comando Track.
@@ -126,8 +126,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Copia las coordenadas de la flecha del servidor al marcador local Track. Esto no es un movimiento. Si luego el servidor mueve la flecha, el local se quedará en el mismo punto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var arrow = UO.GetQuestArrow();
     if (Truth(arrow[0] == 1))
@@ -149,7 +149,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ArrowDistance devuelve la distancia UO.GetDistance(x,y) al punto del servidor o −1 si no hay flecha. A una distancia de hasta dos celdas, solo se elimina el Track local, permanece la flecha del servidor.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -166,7 +166,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var distance = ArrowDistance();
         if (Truth(distance >= 0) && Truth(distance <= 2))
@@ -191,6 +191,52 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getquestarrow-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getquestarrow-uogetquestarrow--uogetquestarrow"></a>
+#### `UO.GetQuestArrow()` — `UO.GetQuestArrow()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `dynamic` / `Array`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-5#helper-55dc4f0a1c9aac86).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetQuestArrow`](ES-Runtime-Helpers-2#helper-27b53088f3dd3320): `bridge.GetQuestArrow()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "getquestarrow":
+
+                    return new InjectionValue(bridge.GetQuestArrow().Select(value => new InjectionValue(value)).ToArray());
+```
+
+<a name="uo-getquestarrow-uogetquestarrowpoint--uogetquestarrowany"></a>
+#### `UO.GetQuestArrow(point)` — `UO.GetQuestArrow(Any)`
+
+**Parámetros:** `point` (Any)
+
+**Resultado:** `dynamic` / `Array`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-5#helper-55dc4f0a1c9aac86).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetQuestArrow`](ES-Runtime-Helpers-2#helper-27b53088f3dd3320): `bridge.GetQuestArrow()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "getquestarrow":
+
+                    return new InjectionValue(bridge.GetQuestArrow().Select(value => new InjectionValue(value)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -260,8 +306,8 @@ UO.QuestRequest();
 - QuestRequest pasa GameActions.RequestQuestMenu(_world) a la transmisión del juego. El equipo no lee ni crea tareas.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsOnline()))
     {
@@ -282,7 +328,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - En los ejemplos, UO.Wait especifica solo una pausa del script; el final de la pausa no prueba que el servidor haya completado la solicitud.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -299,7 +345,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.QuestRequest();
         UO.Wait(500);
@@ -308,6 +354,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-questrequest-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-questrequest-uoquestrequest--uoquestrequest"></a>
+#### `UO.QuestRequest()` — `UO.QuestRequest()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-F#helper-ff20f15b59b31eb1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.QuestRequest`](ES-Runtime-Helpers-D#helper-da6b3ab7c1fdb4cf): `bridge.QuestRequest()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "questrequest": bridge.QuestRequest(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -377,8 +448,8 @@ UO.ReqVirtuesGump();
 - RequestVirtuesGump, si hay Jugador, llama a ReplyGump con carácter gumpID=0x1CD, botón=1 y carácter serial. Sin Player no hay petición.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Self() != 0))
     {
@@ -399,7 +470,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - En los ejemplos, UO.Wait especifica solo una pausa del script; el final de la pausa no prueba que el servidor haya completado la solicitud.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -416,7 +487,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ReqVirtuesGump();
         UO.Wait(500);
@@ -425,6 +496,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-reqvirtuesgump-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-reqvirtuesgump-uoreqvirtuesgump--uoreqvirtuesgump"></a>
+#### `UO.ReqVirtuesGump()` — `UO.ReqVirtuesGump()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-A#helper-a6d8fc3e1551d9d6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestVirtuesGump`](ES-Runtime-Helpers-6#helper-6289b0b09ce205e6): `bridge.RequestVirtuesGump()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "reqvirtuesgump": bridge.RequestVirtuesGump(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -437,7 +533,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-dynamic UO.UseVirtue(object? arg0);
+dynamic UO.UseVirtue(object? virtueName);
 ```
 
 Pide la aplicación de la virtud.
@@ -445,7 +541,7 @@ Pide la aplicación de la virtud.
 <a name="uo-usevirtue-parámetros"></a>
 ### Parámetros
 
-- `VirtueName` — El nombre honor/sacrificio/valor/compasión/honestidad/humildad/justicia/espiritualidad no distingue entre mayúsculas y minúsculas, se eliminan los espacios exteriores o el texto double ID 1..8.
+- `virtueName` — El nombre honor/sacrificio/valor/compasión/honestidad/humildad/justicia/espiritualidad no distingue entre mayúsculas y minúsculas, se eliminan los espacios exteriores o el texto double ID 1..8.
 
 <a name="uo-usevirtue-valor-devuelto"></a>
 ### Valor devuelto
@@ -494,8 +590,8 @@ UO.Print(UO.UseVirtue("Honor"));
 - Los nombres corresponden a ID: Honor=1, Sacrificio=2, Valor=3, Compasión=4, Honestidad=5, Humildad=6, Justicia=7, Espiritualidad=8. El análisis numérico de esta función utiliza int.TryParse, no conversión 0x.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.UseVirtue("1"));
     return null;
@@ -510,7 +606,7 @@ async Task<object?> RunScenarioAsync()
 - El equipo en sí no establece una meta de seguimiento ni verifica los puntos de virtud/disponibilidad; esto lo determina el servidor.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -527,7 +623,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var accepted = UO.UseVirtue("Honor");
         if (Truth(accepted))
@@ -541,3 +637,29 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-usevirtue-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-usevirtue-uousevirtuevirtuename--uousevirtueany"></a>
+#### `UO.UseVirtue(virtueName)` — `UO.UseVirtue(Any)`
+
+**Parámetros:** `virtueName` (Any)
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-4#helper-4b1bdd32ce5382e1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseVirtue`](ES-Runtime-Helpers-F#helper-fc4696da57854248): `bridge.UseVirtue(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "usevirtue": return new InjectionValue(bridge.UseVirtue(Text(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

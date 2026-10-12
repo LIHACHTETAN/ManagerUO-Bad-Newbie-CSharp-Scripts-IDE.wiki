@@ -61,7 +61,7 @@ UO.Print(text);
 ### C# 시그니처
 
 ```csharp
-dynamic UO.GetCliloc(object? arg0);
+dynamic UO.GetCliloc(object? objID);
 ```
 
 OPL에서 완성된 개체 속성 텍스트를 읽습니다. GetTooltip 및 GetCliloc는 동의어입니다.
@@ -69,7 +69,7 @@ OPL에서 완성된 개체 속성 텍스트를 읽습니다. GetTooltip 및 GetC
 <a name="uo-getcliloc-매개변수"></a>
 ### 매개변수
 
-- `ObjID` — 필수 serial/ID 객체. type도 아니고 cliloc도 아닙니다. int, 10진수/16진수 문자열, self, backpack, lasttarget, finditem 또는 이름 AddObject를 허용합니다. 0는 개체가 없음을 의미합니다.
+- `objID` — 필수 serial/ID 객체. type도 아니고 cliloc도 아닙니다. int, 10진수/16진수 문자열, self, backpack, lasttarget, finditem 또는 이름 AddObject를 허용합니다. 0는 개체가 없음을 의미합니다.
 
 <a name="uo-getcliloc-반환값"></a>
 ### 반환값
@@ -127,8 +127,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 빈 문자열은 별도로 처리됩니다. 무한 루프에서 요청을 자동으로 반복할 필요가 없습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.GetCliloc("lasttarget");
     if (Truth(text == ""))
@@ -155,7 +155,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 나중에 서버의 속성이 변경되더라도 저장된 내용은 자동으로 변경되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -172,7 +172,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.GetSerial("lasttarget");
         var saved = UO.GetCliloc(id);
@@ -185,6 +185,36 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getcliloc-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getcliloc-uogetclilocobjid--uogetclilocany"></a>
+#### `UO.GetCliloc(objID)` — `UO.GetCliloc(Any)`
+
+**매개변수:** `objID` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-C#helper-c73e33b424a5fa35).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTooltip`](KO-Runtime-Helpers-A#helper-a6274cedb9841759): `bridge.GetTooltip(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getcliloc":
+
+                case "gettooltip":
+
+                    return new InjectionValue(bridge.GetTooltip(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getclilocbyid"></a>
@@ -196,7 +226,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-dynamic UO.GetClilocByID(object? arg0, object? arg1);
+dynamic UO.GetClilocByID(object? clilocID, object? @params);
 ```
 
 게임 파일의 cliloc 템플릿을 변환하고 전달된 매개변수를 대체합니다.
@@ -204,8 +234,8 @@ dynamic UO.GetClilocByID(object? arg0, object? arg1);
 <a name="uo-getclilocbyid-매개변수"></a>
 ### 매개변수
 
-- `ClilocID` - 필수 int - 현지화된 메시지의 ID. 객체의 serial나 graphic가 아닙니다. 예를 들어 결과 GetTooltipRec의 행[0]에 있는 숫자입니다.
-- `Params` — ~1_...~, ~2_...~ 순서로 대체 배열<string>이 ​​필수입니다. 하나의 스칼라 값이 허용됩니다. 이는 하나의 문자열로 구성된 배열이 됩니다. 매개변수가 없는 템플릿의 경우 빈 문자열을 전달할 수 있습니다. #number 요소는 다른 cliloc을 참조합니다. 요소는 문자열로 변환됩니다. 문자열을 명시적으로 전달하는 것이 좋습니다.
+- `clilocID` - 필수 int - 현지화된 메시지의 ID. 객체의 serial나 graphic가 아닙니다. 예를 들어 결과 GetTooltipRec의 행[0]에 있는 숫자입니다.
+- `params` — ~1_...~, ~2_...~ 순서로 대체 배열<string>이 ​​필수입니다. 하나의 스칼라 값이 허용됩니다. 이는 하나의 문자열로 구성된 배열이 됩니다. 매개변수가 없는 템플릿의 경우 빈 문자열을 전달할 수 있습니다. #number 요소는 다른 cliloc을 참조합니다. 요소는 문자열로 변환됩니다. 문자열을 명시적으로 전달하는 것이 좋습니다.
 
 <a name="uo-getclilocbyid-반환값"></a>
 ### 반환값
@@ -256,8 +286,8 @@ UO.Print(text);
 - 인덱스 변수 선언[1]은 0부터 1까지 두 가지 요소를 생성합니다. 적절한 매개변수가 필요한 ID 템플릿을 사용하세요.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] args = new dynamic[checked((int)(1) + 1)];
     args[0] = "iron";
@@ -276,7 +306,7 @@ async Task<object?> RunScenarioAsync()
 - 하나 이상의 레코드가 있는지 확인됩니다. 모든 매개변수는 서버로부터 수신되며 ID와 함께 전송됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -293,7 +323,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var rows = UO.GetTooltipRec("lasttarget");
         if (Truth(ArrayLength(rows) > 0))
@@ -309,6 +339,35 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getclilocbyid-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getclilocbyid-uogetclilocbyidclilocid-params--uogetclilocbyidanyany"></a>
+#### `UO.GetClilocByID(clilocID, params)` — `UO.GetClilocByID(Any,Any)`
+
+**매개변수:** `clilocID` (Any), `params` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-9#helper-95f80075846420fe).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetClilocById`](KO-Runtime-Helpers-D#helper-d453afc01b0c4f48): `bridge.GetClilocById(Arg(0), StringArrayArg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::StringArrayArg`](KO-Runtime-Helpers-F#helper-f89f9eff6553a20c): `StringArrayArg(1)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getclilocbyid":
+
+                    return new InjectionValue(bridge.GetClilocById(Arg(0), StringArrayArg(1)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -378,8 +437,8 @@ UO.Print(UO.GetUserCodepage());
 - 프로필 설정을 읽지 않고 Encoding.Default.CodePage를 반환합니다. 값은 환경에 따라 다릅니다.NET; Windows ANSI는 보장된 것으로 간주할 수 없습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var codepage = UO.GetUserCodepage();
     if (Truth(codepage == 65001))
@@ -401,7 +460,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 현재 로컬 상태를 읽습니다. 패키지, 대상 또는 자동 업데이트가 없습니다. 개별 읽기에서는 다른 상태가 나타날 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -418,7 +477,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.GetUserCodepage();
         UO.Wait(500);
@@ -429,3 +488,27 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getusercodepage-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getusercodepage-uogetusercodepage--uogetusercodepage"></a>
+#### `UO.GetUserCodepage()` — `UO.GetUserCodepage()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetUserCodepage`](KO-Runtime-Helpers-5#helper-5ad8f0934b2d1581).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetUserCodepage() => Encoding.Default.CodePage;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

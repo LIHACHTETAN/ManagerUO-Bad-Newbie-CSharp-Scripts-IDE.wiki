@@ -112,14 +112,14 @@ The getter returns the current bool state; the setter normalizes to 0/1. When tr
 The getter returns the configured non-negative weight; the setter clamps negative input to 0. MoveTo applies max(1,value). Optimized=true uses that weight in the A* remaining-distance cost; Optimized=false forces an effective value of 1 for that request.
 
 <a id="api-uo-moveitem"></a>
-### [UO.MoveItem](DE-UO-Topic-items#uo-moveitem)
+### [UO.MoveItem](DE-UO-Topic-items-Part-2#uo-moveitem)
 
 [Gegenstände](DE-UO-Topic-items)
 
 Verschiebt einen Gegenstand in den angegebenen Container oder auf den Boden.
 
 <a id="api-uo-moveitems"></a>
-### [UO.MoveItems](DE-UO-Topic-items#uo-moveitems)
+### [UO.MoveItems](DE-UO-Topic-items-Part-2#uo-moveitems)
 
 [Gegenstände](DE-UO-Topic-items)
 
@@ -168,21 +168,21 @@ Verschiebt das Zeichen mit der aktuellen Höhe und Genauigkeitstoleranz auf Xdst
 Bewegt sich zu einem 3D-Punkt x,y,z. accuracyXY – horizontale Toleranz (0–20), accuracyZ – vertikale Toleranz (0–255), Betrieb – Betriebsmodus. Gibt 1 nur zurück, wenn beide Toleranzen erreicht sind. In erweiterten Formen wird das Timeout in ms angegeben, maxSteps begrenzt die Anzahl der Schritte; 0 bedeutet keine zusätzliche Einschränkung. Die weggelassenen avoidMobiles/openDoors werden von der Laufzeit geerbt.
 
 <a id="api-uo-pmove"></a>
-### [UO.PMove](DE-UO-Topic-movement#uo-pmove)
+### [UO.PMove](DE-UO-Topic-movement-Part-2#uo-pmove)
 
 [Bewegung](DE-UO-Topic-movement)
 
 Ältere sequentielle Bewegung zu x,y: wählt die Richtung, macht einen Schritt und wartet 75 ms, wiederholt, bis der Punkt erreicht ist, oder 30 Sekunden. Verwendet nicht das volle A*. Die Form mit drei Argumenten akzeptiert z, die aktuelle Implementierung verwendet es jedoch nicht. Um Höhen und Hindernisse zu berücksichtigen, verwenden Sie MoveXYZ.
 
 <a id="api-uo-predicteddirection"></a>
-### [UO.PredictedDirection](DE-UO-Topic-movement#uo-predicteddirection)
+### [UO.PredictedDirection](DE-UO-Topic-movement-Part-2#uo-predicteddirection)
 
 [Bewegung](DE-UO-Topic-movement)
 
 Gibt die vorhergesagte Richtung des Charakters basierend auf dem aktuellen Bewegungspfad zurück.
 
 <a id="api-uo-removeearrings"></a>
-### [UO.RemoveEarrings](DE-UO-Topic-character-Part-3#uo-removeearrings)
+### [UO.RemoveEarrings](DE-UO-Topic-character-Part-4#uo-removeearrings)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -203,21 +203,21 @@ Removes the corresponding client-side overlay from `WorldMapGump` and from C# ru
 Sendet eine Anfrage zum Ausschluss des angegebenen Mobiltelefons aus der Gruppe (Partei).
 
 <a id="api-uo-removehat"></a>
-### [UO.RemoveHat](DE-UO-Topic-character-Part-3#uo-removehat)
+### [UO.RemoveHat](DE-UO-Topic-character-Part-4#uo-removehat)
 
 [Charakter](DE-UO-Topic-character)
 
 Entfernt ein Element aus der Hutebene über Unequip. Das Ergebnis hängt von der Verfügbarkeit des Elements und der Serverberechtigung des Vorgangs ab.
 
 <a id="api-uo-removeneckless"></a>
-### [UO.RemoveNeckless](DE-UO-Topic-character-Part-3#uo-removeneckless)
+### [UO.RemoveNeckless](DE-UO-Topic-character-Part-4#uo-removeneckless)
 
 [Charakter](DE-UO-Topic-character)
 
 Entfernen Sie die Halskette
 
 <a id="api-uo-removering"></a>
-### [UO.RemoveRing](DE-UO-Topic-character-Part-3#uo-removering)
+### [UO.RemoveRing](DE-UO-Topic-character-Part-4#uo-removering)
 
 [Charakter](DE-UO-Topic-character)
 

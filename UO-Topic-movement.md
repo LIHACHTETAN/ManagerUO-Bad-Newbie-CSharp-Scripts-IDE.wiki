@@ -14,21 +14,21 @@
 | Рух до точки | [UO.Move](UO-Topic-movement#uo-move) |
 | Рух за координатами X і Y | [UO.MoveXY](UO-Topic-movement#uo-movexy) |
 | Рух за координатами X, Y і Z | [UO.MoveXYZ](UO-Topic-movement#uo-movexyz) |
-| Рух за X і Y з параметрами | [UO.NewMoveXY](UO-Topic-movement#uo-newmovexy) |
+| Рух за X і Y з параметрами | [UO.NewMoveXY](UO-Topic-movement-Part-2#uo-newmovexy) |
 | Крок | [UO.Step](UO-Topic-movement-Part-2#uo-step) |
 | Крок без очікування | [UO.StepQ](UO-Topic-movement-Part-2#uo-stepq) |
-| Рух із параметрами | [UO.PMove](UO-Topic-movement#uo-pmove) |
+| Рух із параметрами | [UO.PMove](UO-Topic-movement-Part-2#uo-pmove) |
 | Напрямок | [UO.Direction](UO-Topic-movement#uo-direction) |
 | Обчислення напрямку | [UO.CalcDir](UO-Topic-movement#uo-calcdir) |
 | Постійний біг | [UO.AlwaysRun](UO-Topic-movement#uo-alwaysrun) |
-| Пошук шляху | [UO.GetPathArray](UO-Topic-movement#uo-getpatharray) · [UO.GetPathArray3D](UO-Topic-movement#uo-getpatharray3d) · [UO.NewMoveXY](UO-Topic-movement#uo-newmovexy) |
+| Пошук шляху | [UO.GetPathArray](UO-Topic-movement#uo-getpatharray) · [UO.GetPathArray3D](UO-Topic-movement#uo-getpatharray3d) · [UO.NewMoveXY](UO-Topic-movement-Part-2#uo-newmovexy) |
 | Маршрут на площині | [UO.GetPathArray](UO-Topic-movement#uo-getpatharray) |
 | Маршрут з урахуванням висоти | [UO.GetPathArray3D](UO-Topic-movement#uo-getpatharray3d) |
 | Маршрут клієнта | [UO.ClientPath](UO-Topic-profiles-configuration#uo-clientpath) - шлях до папки клієнта, не ігровий маршрут; див. Profiles & Configuration. |
-| Двері | [UO.OpenDoor](UO-Topic-movement#uo-opendoor) · [UO.LastStepQUsedDoor](UO-Topic-movement#uo-laststepquseddoor) · [UO.moveOpenDoor](UO-Topic-movement-Part-2#uo-moveopendoor) |
-| Перешкоди | [UO.IsWorldCellPassable](UO-Topic-world-geometry#uo-isworldcellpassable) · [UO.SetBadLocation](UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](UO-Topic-movement-Part-2#uo-movethroughcorner) |
+| Двері | [UO.OpenDoor](UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](UO-Topic-movement#uo-laststepquseddoor) · [UO.moveOpenDoor](UO-Topic-movement-Part-2#uo-moveopendoor) |
+| Перешкоди | [UO.IsWorldCellPassable](UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.SetBadLocation](UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](UO-Topic-movement-Part-2#uo-movethroughcorner) |
 | Налаштування руху | [UO.moveCheckStamina](UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveTurnCost](UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
-| Прогнозовані координати X, Y і Z | [UO.PredictedX](UO-Topic-movement#uo-predictedx) · [UO.PredictedY](UO-Topic-movement#uo-predictedy) · [UO.PredictedZ](UO-Topic-movement#uo-predictedz) |
+| Прогнозовані координати X, Y і Z | [UO.PredictedX](UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](UO-Topic-movement-Part-2#uo-predictedz) |
 | Таймери руху | [UO.GetRunMountTimer](UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](UO-Topic-movement-Part-2#uo-setwalkunmounttimer) |
 
 <a id="все-команды-темы"></a>
@@ -36,11 +36,11 @@
 
 ### Рух
 
-[UO.Move](UO-Topic-movement#uo-move) · [UO.MoveXY](UO-Topic-movement#uo-movexy) · [UO.MoveXYZ](UO-Topic-movement#uo-movexyz) · [UO.NewMoveXY](UO-Topic-movement#uo-newmovexy) · [UO.Step](UO-Topic-movement-Part-2#uo-step) · [UO.StepQ](UO-Topic-movement-Part-2#uo-stepq) · [UO.PMove](UO-Topic-movement#uo-pmove) · [UO.MoveOn](UO-Topic-movement#uo-moveon) · [UO.MoveOff](UO-Topic-movement#uo-moveoff) · [UO.MoverStop](UO-Topic-movement#uo-moverstop) · [UO.CancelMove](UO-Topic-movement#uo-cancelmove) · [UO.Moving](UO-Topic-movement#uo-moving) · [UO.IsMoving](UO-Topic-movement#uo-ismoving) · [UO.GetRun](UO-Topic-movement#uo-getrun) · [UO.IsRunning](UO-Topic-movement#uo-isrunning) · [UO.AlwaysRun](UO-Topic-movement#uo-alwaysrun) · [UO.FixWalk](UO-Topic-movement#uo-fixwalk)
+[UO.Move](UO-Topic-movement#uo-move) · [UO.MoveXY](UO-Topic-movement#uo-movexy) · [UO.MoveXYZ](UO-Topic-movement#uo-movexyz) · [UO.NewMoveXY](UO-Topic-movement-Part-2#uo-newmovexy) · [UO.Step](UO-Topic-movement-Part-2#uo-step) · [UO.StepQ](UO-Topic-movement-Part-2#uo-stepq) · [UO.PMove](UO-Topic-movement-Part-2#uo-pmove) · [UO.MoveOn](UO-Topic-movement#uo-moveon) · [UO.MoveOff](UO-Topic-movement#uo-moveoff) · [UO.MoverStop](UO-Topic-movement#uo-moverstop) · [UO.CancelMove](UO-Topic-movement#uo-cancelmove) · [UO.Moving](UO-Topic-movement#uo-moving) · [UO.IsMoving](UO-Topic-movement#uo-ismoving) · [UO.GetRun](UO-Topic-movement#uo-getrun) · [UO.IsRunning](UO-Topic-movement#uo-isrunning) · [UO.AlwaysRun](UO-Topic-movement#uo-alwaysrun) · [UO.FixWalk](UO-Topic-movement#uo-fixwalk)
 
 ### Напрямок
 
-[UO.Dir](UO-Topic-movement#uo-dir) · [UO.Direction](UO-Topic-movement#uo-direction) · [UO.GetDir](UO-Topic-movement#uo-getdir) · [UO.GetDirection](UO-Topic-movement#uo-getdirection) · [UO.CalcDir](UO-Topic-movement#uo-calcdir) · [UO.PredictedDirection](UO-Topic-movement#uo-predicteddirection)
+[UO.Dir](UO-Topic-movement#uo-dir) · [UO.Direction](UO-Topic-movement#uo-direction) · [UO.GetDir](UO-Topic-movement#uo-getdir) · [UO.GetDirection](UO-Topic-movement#uo-getdirection) · [UO.CalcDir](UO-Topic-movement#uo-calcdir) · [UO.PredictedDirection](UO-Topic-movement-Part-2#uo-predicteddirection)
 
 ### Пошук шляху
 
@@ -48,7 +48,7 @@
 
 ### Двері
 
-[UO.OpenDoor](UO-Topic-movement#uo-opendoor) · [UO.LastStepQUsedDoor](UO-Topic-movement#uo-laststepquseddoor)
+[UO.OpenDoor](UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](UO-Topic-movement#uo-laststepquseddoor)
 
 ### Налаштування руху
 
@@ -56,7 +56,7 @@
 
 ### Прогнозовані координати X, Y і Z
 
-[UO.PredictedX](UO-Topic-movement#uo-predictedx) · [UO.PredictedY](UO-Topic-movement#uo-predictedy) · [UO.PredictedZ](UO-Topic-movement#uo-predictedz)
+[UO.PredictedX](UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](UO-Topic-movement-Part-2#uo-predictedz)
 
 ### Таймери руху
 
@@ -68,7 +68,7 @@
 
 ### UO.NewMoveXY
 
-[Параметри, результат та всі сценарії](UO-Topic-movement#uo-newmovexy)
+[Параметри, результат та всі сценарії](UO-Topic-movement-Part-2#uo-newmovexy)
 
 ```csharp
 var x = UO.GetX() + 3;
@@ -121,7 +121,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C#-сигнатури
 
 ```csharp
-void UO.AddDir(object? arg0);
+void UO.AddDir(object? directions);
 ```
 
 <a name="uo-adddir-параметри"></a>
@@ -175,8 +175,8 @@ UO.AddDir("E");
 - Передати значення зі змінної в legacy-список AddDir.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var directionEntry = "north-east";
     UO.AddDir(directionEntry);
@@ -193,7 +193,7 @@ async Task<object?> RunScenarioAsync()
 - Допоміжна процедура також не надсилає команду руху.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -210,7 +210,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         AddLegacyDirection("W");
         return null;
@@ -223,6 +223,44 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-adddir-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-adddir-uoadddirdirections--uoadddirany"></a>
+#### `UO.AddDir(directions)` — `UO.AddDir(Any)`
+
+**Параметри:** `directions` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-6#helper-685bbe2236caf830).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "adddir":
+
+                case "addfindlist":
+
+                case "addgate":
+
+                case "addrecall":
+
+                case "addstep":
+
+                    LegacyList(name).Add(string.Join("|", arguments.Select(value => value.ToString())));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-addstep"></a>
@@ -234,7 +272,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.AddStep(object? arg0);
+void UO.AddStep(object? directions);
 ```
 
 <a name="uo-addstep-параметри"></a>
@@ -288,8 +326,8 @@ UO.AddStep(2);
 - Надіслати текстове значення: воно зберігається як запис, а не виконується як напрямок.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var legacyValue = "east";
     UO.AddStep(legacyValue);
@@ -305,7 +343,7 @@ async Task<object?> RunScenarioAsync()
 - Кожен виклик додає окремий запис до AddStep поточного runtime.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -322,7 +360,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddStep(1);
         UO.AddStep(2);
@@ -330,6 +368,44 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addstep-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-addstep-uoaddstepdirections--uoaddstepany"></a>
+#### `UO.AddStep(directions)` — `UO.AddStep(Any)`
+
+**Параметри:** `directions` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-1#helper-17111d5c209122e5).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "adddir":
+
+                case "addfindlist":
+
+                case "addgate":
+
+                case "addrecall":
+
+                case "addstep":
+
+                    LegacyList(name).Add(string.Join("|", arguments.Select(value => value.ToString())));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -343,7 +419,7 @@ class ScriptScenario
 
 ```csharp
 int UO.AlwaysRun();
-void UO.AlwaysRun(object? arg0);
+void UO.AlwaysRun(object? enabled);
 ```
 
 Читає або змінює налаштування постійного бігу поточного профілю ClassicUO.
@@ -400,8 +476,8 @@ UO.Print(Convert.ToString(isAlwaysRunning));
 - Увімкнути постійний біг і зберегти налаштування поточного профілю.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AlwaysRun(1);
     return null;
@@ -416,7 +492,7 @@ async Task<object?> RunScenarioAsync()
 - Вимкнути постійний біг, тільки якщо він зараз увімкнений.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -433,7 +509,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.AlwaysRun() != 0))
         {
@@ -447,6 +523,48 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-alwaysrun-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-alwaysrun-uoalwaysrun--uoalwaysrun"></a>
+#### `UO.AlwaysRun()` — `UO.AlwaysRun()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.AlwaysRun`](Runtime-Helpers-A#helper-ac455260eed42009).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AlwaysRun`](Runtime-Helpers-A#helper-a4c9a7424f4cc4c4): `bridge.AlwaysRun()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int AlwaysRun() => bridge.AlwaysRun();
+```
+
+<a name="uo-alwaysrun-uoalwaysrunenabled--uoalwaysruninteger"></a>
+#### `UO.AlwaysRun(enabled)` — `UO.AlwaysRun(Integer)`
+
+**Параметри:** `enabled` (Integer)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.AlwaysRun`](Runtime-Helpers-B#helper-be2e98974c040621).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AlwaysRun`](Runtime-Helpers-4#helper-47521b8be5519992): `bridge.AlwaysRun(enabled)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void AlwaysRun(int enabled) => bridge.AlwaysRun(enabled);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-calcdir"></a>
@@ -458,7 +576,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.CalcDir(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.CalcDir(object? xfrom, object? yfrom, object? xto, object? yto);
 ```
 
 Обчислює напрямок від однієї світової точки до іншої. Персонаж у своїй не пересувається.
@@ -466,10 +584,10 @@ int UO.CalcDir(object? arg0, object? arg1, object? arg2, object? arg3);
 <a name="uo-calcdir-параметри"></a>
 ### Параметри
 
-- `Xfrom` - Координата X вихідної точки.
-- `Yfrom` - Координата Y вихідної точки.
-- `Xto` - Координата X призначення.
-- `Yto` - Координата Y призначення.
+- `xfrom` - Координата X вихідної точки.
+- `yfrom` - Координата Y вихідної точки.
+- `xto` - Координата X призначення.
+- `yto` - Координата Y призначення.
 
 <a name="uo-calcdir-повернене-значення"></a>
 ### Повернене значення
@@ -523,8 +641,8 @@ return UO.CalcDir(100,100,101,100);
 - З координат призначення віднімаються вихідні, потім перевіряються знаки різниці. Зменшення Y – північ, збільшення X – схід. Якщо обидві координати змінюються, вибирається діагональ незалежно від величини різниць. Якщо обидві різниці нульові - 100.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var direction = UO.CalcDir(100, 100, 100, 100);
     if (Truth(direction == 100))
@@ -549,7 +667,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - З координат призначення віднімаються вихідні, потім перевіряються знаки різниці. Зменшення Y – північ, збільшення X – схід. Якщо обидві координати змінюються, вибирається діагональ незалежно від величини різниць. Якщо обидві різниці нульові - 100.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -566,7 +684,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var actual = UO.CalcDir(20, 20, 19, 21);
         var rebuilt = RebuildDirection(20, 20, 19, 21);
@@ -624,6 +742,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-calcdir-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-calcdir-uocalcdirxfrom-yfrom-xto-yto--uocalcdiranyanyanyany"></a>
+#### `UO.CalcDir(xfrom, yfrom, xto, yto)` — `UO.CalcDir(Any,Any,Any,Any)`
+
+**Параметри:** `xfrom` (Any), `yfrom` (Any), `xto` (Any), `yto` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-3#helper-32ffd4a835a5d606).
+- [`InjectionScript.Runtime.InjectionApiUO.CalculateDirection`](Runtime-Helpers-6#helper-6ae8d30e9c9f4c69): `CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "calcdir": return new InjectionValue(CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -692,8 +836,8 @@ UO.CancelMove();
 - MoveOn явно відновлює дозвіл.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.CancelMove();
     UO.MoveOn();
@@ -709,7 +853,7 @@ async Task<object?> RunScenarioAsync()
 - Вимкнене з'єднання використовується як умова для заборони наступних кроків.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -726,7 +870,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (!(Truth(UO.Connected())))
         {
@@ -739,6 +883,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cancelmove-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-cancelmove-uocancelmove--uocancelmove"></a>
+#### `UO.CancelMove()` — `UO.CancelMove()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-0#helper-0b81f3e8d845601e).
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](Runtime-Helpers-E#helper-ea8c1cf03da978bf): `MoveOff()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "cancelmove": MoveOff(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -770,7 +939,7 @@ int - напрямок mobile без біта бігу: 0=N, 1=NE, 2=E, 3=SE, 4=
 ### Поведінка
 
 - Читаються вже отримані локальні дані. Запит не відкриває статус і не змушує сервер надіслати оновлення. Після смерті, переходу на карту або видалення об'єкта значення можуть змінитися між двома викликами.
-- Це функції читання: надання результату змінної зберігає знімок. Воно не змінює характеристику персонажа. Імена нечутливі до регістру; використовуйте саме показану форму з необхідною кількістю аргументів.
+- C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 
 <a name="uo-dir-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -811,8 +980,8 @@ UO.Print("Dir: " + Convert.ToString(value));
 - Числові пороги — приклад умов скрипту, а чи не нові межі клієнта. Поле зберігає серверні одиниці та обмеження, описані вище.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.Dir();
     if (Truth(value == 2))
@@ -870,6 +1039,37 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dir-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-dir-uodir--uodir"></a>
+#### `UO.Dir()` — `UO.Dir()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](Runtime-Helpers-3#helper-313e2091bc968b14).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.GetDir(bridge.Self)
+```
+
+**Створення API:** Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-direction"></a>
@@ -900,7 +1100,7 @@ int - напрямок mobile без біта бігу: 0=N, 1=NE, 2=E, 3=SE, 4=
 ### Поведінка
 
 - Читаються вже отримані локальні дані. Запит не відкриває статус і не змушує сервер надіслати оновлення. Після смерті, переходу на карту або видалення об'єкта значення можуть змінитися між двома викликами.
-- Це функції читання: надання результату змінної зберігає знімок. Воно не змінює характеристику персонажа. Імена нечутливі до регістру; використовуйте саме показану форму з необхідною кількістю аргументів.
+- C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 
 <a name="uo-direction-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -941,8 +1141,8 @@ UO.Print("Direction: " + Convert.ToString(value));
 - Числові пороги — приклад умов скрипту, а чи не нові межі клієнта. Поле зберігає серверні одиниці та обмеження, описані вище.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.Direction();
     if (Truth(value == 2))
@@ -999,6 +1199,37 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-direction-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-direction-uodirection--uodirection"></a>
+#### `UO.Direction()` — `UO.Direction()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](Runtime-Helpers-2#helper-28f4310893d7bccc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.GetDir(bridge.Self)
+```
+
+**Створення API:** Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1067,8 +1298,8 @@ UO.FixWalk();
 - Процедура сумісності не змінює світ ігор.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     CompatibilityNotice();
     return null;
@@ -1088,7 +1319,7 @@ void CompatibilityNotice()
 - Після діагностичного повідомлення виконання продовжується.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1105,7 +1336,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.FixWalk();
         UO.Print("continued");
@@ -1113,6 +1344,39 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-fixwalk-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-fixwalk-uofixwalk--uofixwalk"></a>
+#### `UO.FixWalk()` — `UO.FixWalk()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-0#helper-06d9ae6e2892a47c).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "boxhack":
+
+                case "fixtalk":
+
+                case "fixwalk":
+
+                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1126,12 +1390,12 @@ class ScriptScenario
 
 ```csharp
 int UO.Follow();
-int UO.Follow(object? arg0);
-int UO.Follow(object? arg0, object? arg1);
-int UO.Follow(object? arg0, object? arg1, object? arg2);
-int UO.Follow(object? arg0, object? arg1, object? arg2, object? arg3);
-int UO.Follow(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-int UO.Follow(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+int UO.Follow(object? target);
+int UO.Follow(object? target, object? distance);
+int UO.Follow(object? target, object? distance, object? running);
+int UO.Follow(object? target, object? distance, object? running, object? stopConditions);
+int UO.Follow(object? x, object? y, object? z, object? distance, object? running);
+int UO.Follow(object? x, object? y, object? z, object? distance, object? running, object? stopConditions);
 ```
 
 Включає фонове слідування за завантаженим персонажем/NPC або рух до точки X, Y, Z. Під час руху клієнт перевіряє передані умови зупинки; скрипт продовжує виконання одразу після виклику.
@@ -1340,8 +1604,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Зупиняємося, якщо мета зникла/померла/перестала бути Ally, залишилося не більше 5 витривалості або перепад Z перевищив 16. false означає йти пішки. ToArray передає список рядків умов; розмір заздалегідь не задається. Якщо мета вже не Ally, рух не розпочнеться.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var checks = new List<object?>();
     checks.Add(StopWhen("target.hidden", "=", true));
@@ -1373,7 +1637,7 @@ dynamic StopWhen(dynamic field, dynamic comparison, dynamic threshold)
 - Підтримувана дистанція 1, умова зупинки <=3; перевірка кожні 250 мс може помітити досягнення із затримкою. Таймаут 15000 мс не дозволяє супроводжувати нескінченно. Повернення Follow все ще означає прийняття, не досягнення трьох клітин.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1390,7 +1654,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         dynamic[] conditions = new dynamic[checked((int)(1) + 1)];
         conditions[0] = StopWhen("distance", "<=", 3);
@@ -1456,8 +1720,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - StopEscort(leader, startedAt) повертає bool-сумісні 1/0: мета далі 12 клітин АБО свої HP <=30 АБО минуло 30 секунд. Додайте || (ще_умова); для обов'язкового поєднання двох перевірок використовуйте (умову A && умову B). Невідомі HP можуть читатися як 0; приклад тоді відмовляється розпочинати. Поки скрипт виконується, він перевіряє вирази приблизно кожні 250 мс; пауза скрипта зупиняє ці перевірки. Finally відправляє зупинку за звичайного виходу/помилки; скасування власника додатково відстежує клієнт. Якщо ціль зникла і клієнт вже зупинив Follow, цей цикл завершиться за своїми умовами, пізніше перевірки таймууту. Для роботи після закінчення методу використовуйте четвертий аргумент, як у попередніх прикладах.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var leader = UO.GetSerial("lasttarget");
     var startedAt = Now();
@@ -1503,7 +1767,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - П'ять аргументів: X = 1445, Y = 1690, Z = 0, допуск X / Y = 0, біг. Повернення 1 означає ухвалення, а не вже виконане прибуття. На місці завдання повністю вимкнеться. Для дострокової ручної зупинки викличте UO.Follow(0).
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1520,7 +1784,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var accepted = UO.Follow(1445, 1690, 0, 0, true);
         if (Truth(accepted == 0))
@@ -1576,8 +1840,8 @@ dynamic StopWhen(dynamic field, dynamic comparison, dynamic threshold)
 Кроки, маршрути, Follow, керування мишею/клавішами та карта використовують загальну чергу персонажа. Заміна маршруту, поворот або корекція позиції сервером не скасовують паузу, що залишилася після запиту кроку. Після затримки немає прискореної серії компенсації пропущених кадрів. Очікування підтвердження, перешкоди та поганий зв'язок можуть сповільнити рух.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var checks = new List<object?>();
     checks.Add(StopWhen("distance", "<=", 3));
@@ -1600,6 +1864,220 @@ dynamic StopWhen(dynamic field, dynamic comparison, dynamic threshold)
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-follow-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-follow-uofollow--uofollow"></a>
+#### `UO.Follow()` — `UO.Follow()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(bridge is IApiFollowBridge follow
+
+                        ? follow.Follow(count == 0 ? 0 : GetObject(values[0]),
+
+                            count < 2 ? 1 : NumberConversions.ToInt(values[1]),
+
+                            count < 3 || NumberConversions.ToInt(values[2]) != 0) : 0)
+```
+
+<a name="uo-follow-uofollowtarget--uofollowany"></a>
+#### `UO.Follow(target)` — `UO.Follow(Any)`
+
+**Параметри:** `target` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(bridge is IApiFollowBridge follow
+
+                        ? follow.Follow(count == 0 ? 0 : GetObject(values[0]),
+
+                            count < 2 ? 1 : NumberConversions.ToInt(values[1]),
+
+                            count < 3 || NumberConversions.ToInt(values[2]) != 0) : 0)
+```
+
+<a name="uo-follow-uofollowtarget-distance--uofollowanyany"></a>
+#### `UO.Follow(target, distance)` — `UO.Follow(Any,Any)`
+
+**Параметри:** `target` (Any), `distance` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(bridge is IApiFollowBridge follow
+
+                        ? follow.Follow(count == 0 ? 0 : GetObject(values[0]),
+
+                            count < 2 ? 1 : NumberConversions.ToInt(values[1]),
+
+                            count < 3 || NumberConversions.ToInt(values[2]) != 0) : 0)
+```
+
+<a name="uo-follow-uofollowtarget-distance-running--uofollowanyanyany"></a>
+#### `UO.Follow(target, distance, running)` — `UO.Follow(Any,Any,Any)`
+
+**Параметри:** `target` (Any), `distance` (Any), `running` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(bridge is IApiFollowBridge follow
+
+                        ? follow.Follow(count == 0 ? 0 : GetObject(values[0]),
+
+                            count < 2 ? 1 : NumberConversions.ToInt(values[1]),
+
+                            count < 3 || NumberConversions.ToInt(values[2]) != 0) : 0)
+```
+
+<a name="uo-follow-uofollowtarget-distance-running-stopconditions--uofollowanyanyanyany"></a>
+#### `UO.Follow(target, distance, running, stopConditions)` — `UO.Follow(Any,Any,Any,Any)`
+
+**Параметри:** `target` (Any), `distance` (Any), `running` (Any), `stopConditions` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-F#helper-ffb51c852a49da33).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[3])`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[2])`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                {
+
+                    FollowStopCondition[] conditions = FollowStopCondition.Parse(values[3]);
+
+                    return new InjectionValue(bridge is IApiConditionalFollowBridge follow
+
+                        ? follow.Follow(GetObject(values[0]), NumberConversions.ToInt(values[1]), ToBoolean(values[2]), conditions) : 0);
+
+                }
+```
+
+<a name="uo-follow-uofollowx-y-z-distance-running--uofollowanyanyanyanyany"></a>
+#### `UO.Follow(x, y, z, distance, running)` — `UO.Follow(Any,Any,Any,Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any), `z` (Any), `distance` (Any), `running` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        FollowStopCondition[] conditions = count == 6
+
+                            ? FollowStopCondition.Parse(values[5], coordinateGoal: true) : Array.Empty<FollowStopCondition>();
+
+                        return new InjectionValue(bridge is IApiCoordinateFollowBridge follow
+
+                            ? follow.FollowPoint(NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]),
+
+                                NumberConversions.ToInt(values[2]), NumberConversions.ToInt(values[3]), ToBoolean(values[4]), conditions) : 0);
+
+                    }
+```
+
+<a name="uo-follow-uofollowx-y-z-distance-running-stopconditions--uofollowanyanyanyanyanyany"></a>
+#### `UO.Follow(x, y, z, distance, running, stopConditions)` — `UO.Follow(Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any), `z` (Any), `distance` (Any), `running` (Any), `stopConditions` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        FollowStopCondition[] conditions = count == 6
+
+                            ? FollowStopCondition.Parse(values[5], coordinateGoal: true) : Array.Empty<FollowStopCondition>();
+
+                        return new InjectionValue(bridge is IApiCoordinateFollowBridge follow
+
+                            ? follow.FollowPoint(NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]),
+
+                                NumberConversions.ToInt(values[2]), NumberConversions.ToInt(values[3]), ToBoolean(values[4]), conditions) : 0);
+
+                    }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getdir"></a>
@@ -1612,7 +2090,7 @@ dynamic StopWhen(dynamic field, dynamic comparison, dynamic threshold)
 
 ```csharp
 int UO.GetDir();
-int UO.GetDir(object? arg0);
+int UO.GetDir(object? id);
 ```
 
 Читає напрямок персонажа з моделі клієнта.
@@ -1631,7 +2109,7 @@ int - напрямок mobile без біта бігу: 0=N, 1=NE, 2=E, 3=SE, 4=
 ### Поведінка
 
 - Читаються вже отримані локальні дані. Запит не відкриває статус і не змушує сервер надіслати оновлення. Після смерті, переходу на карту або видалення об'єкта значення можуть змінитися між двома викликами.
-- Це функції читання: надання результату змінної зберігає знімок. Воно не змінює характеристику персонажа. Імена нечутливі до регістру; використовуйте саме показану форму з необхідною кількістю аргументів.
+- C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 
 <a name="uo-getdir-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -1672,8 +2150,8 @@ UO.Print("GetDir: " + Convert.ToString(value));
 - Числові пороги — приклад умов скрипту, а чи не нові межі клієнта. Поле зберігає серверні одиниці та обмеження, описані вище.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.GetDir();
     if (Truth(value == 2))
@@ -1696,7 +2174,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Дані іншого об'єкта можуть бути невідомі навіть за позитивного Exists. Для координат предмета у сумці виходить позиція контейнера, а чи не точка світу.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1713,7 +2191,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Exists("lasttarget")))
         {
@@ -1732,6 +2210,66 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getdir-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getdir-uogetdir--uogetdir"></a>
+#### `UO.GetDir()` — `UO.GetDir()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](Runtime-Helpers-F#helper-f980607d06f5862f).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](Runtime-Helpers-F#helper-fd1142a34d004147): `GetDir("self")`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetDir() => GetDir("self");
+```
+
+<a name="uo-getdir-uogetdirid--uogetdirinteger"></a>
+#### `UO.GetDir(id)` — `UO.GetDir(Integer)`
+
+**Параметри:** `id` (Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](Runtime-Helpers-5#helper-524e6476c4489f1e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetDir(int id) => bridge.GetDir(id);
+```
+
+<a name="uo-getdir-uogetdirid--uogetdirstring"></a>
+#### `UO.GetDir(id)` — `UO.GetDir(String)`
+
+**Параметри:** `id` (Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](Runtime-Helpers-F#helper-fd1142a34d004147).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](Runtime-Helpers-5#helper-524e6476c4489f1e): `GetDir(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetDir(string id) => GetDir(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getdirection"></a>
@@ -1744,7 +2282,7 @@ class ScriptScenario
 
 ```csharp
 int UO.GetDirection();
-dynamic UO.GetDirection(object? arg0);
+dynamic UO.GetDirection(object? objID);
 ```
 
 Читає напрямок персонажа з моделі клієнта.
@@ -1752,7 +2290,7 @@ dynamic UO.GetDirection(object? arg0);
 <a name="uo-getdirection-параметри"></a>
 ### Параметри
 
-- `ObjID` — Необов'язковий об'єкт тільки у зазначених однопараметричних формах: serial числом/hex-рядком, "self", "lasttarget" або ім'я AddObject. Це не graphic/type. Без аргументу читається свій персонаж. Перед читанням іншого об'єкта перевіряйте UO.Exists; невідоме ім'я не відкриває прицілу.
+- `objID` — Необов'язковий об'єкт тільки у зазначених однопараметричних формах: serial числом/hex-рядком, "self", "lasttarget" або ім'я AddObject. Це не graphic/type. Без аргументу читається свій персонаж. Перед читанням іншого об'єкта перевіряйте UO.Exists; невідоме ім'я не відкриває прицілу.
 
 <a name="uo-getdirection-повернене-значення"></a>
 ### Повернене значення
@@ -1763,7 +2301,7 @@ int - напрямок mobile без біта бігу: 0=N, 1=NE, 2=E, 3=SE, 4=
 ### Поведінка
 
 - Читаються вже отримані локальні дані. Запит не відкриває статус і не змушує сервер надіслати оновлення. Після смерті, переходу на карту або видалення об'єкта значення можуть змінитися між двома викликами.
-- Це функції читання: надання результату змінної зберігає знімок. Воно не змінює характеристику персонажа. Імена нечутливі до регістру; використовуйте саме показану форму з необхідною кількістю аргументів.
+- C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 
 <a name="uo-getdirection-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -1804,8 +2342,8 @@ UO.Print("GetDirection: " + Convert.ToString(value));
 - Числові пороги — приклад умов скрипту, а чи не нові межі клієнта. Поле зберігає серверні одиниці та обмеження, описані вище.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.GetDirection();
     if (Truth(value == 2))
@@ -1828,7 +2366,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Дані іншого об'єкта можуть бути невідомі навіть за позитивного Exists. Для координат предмета у сумці виходить позиція контейнера, а чи не точка світу.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1845,7 +2383,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Exists("lasttarget")))
         {
@@ -1864,6 +2402,55 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getdirection-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getdirection-uogetdirection--uogetdirection"></a>
+#### `UO.GetDirection()` — `UO.GetDirection()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](Runtime-Helpers-E#helper-e83f04da6df95964).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.GetDir(bridge.Self)
+```
+
+**Створення API:** Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](Runtime-Helpers-1#helper-1127a889e367028d).
+
+<a name="uo-getdirection-uogetdirectionobjid--uogetdirectionany"></a>
+#### `UO.GetDirection(objID)` — `UO.GetDirection(Any)`
+
+**Параметри:** `objID` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-D#helper-d349da02eec52ab6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getdirection": return new InjectionValue(bridge.GetDir(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getpatharray"></a>
@@ -1875,7 +2462,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetPathArray(object? arg0, object? arg1, object? arg2, object? arg3);
+dynamic UO.GetPathArray(object? xdst, object? ydst, object? optimized, object? accuracy);
 ```
 
 Повертає шлях від поточного положення персонажа X/Y без виконання руху.
@@ -1883,12 +2470,10 @@ dynamic UO.GetPathArray(object? arg0, object? arg1, object? arg2, object? arg3);
 <a name="uo-getpatharray-параметри"></a>
 ### Параметри
 
-- `Xdst` — Світова координата X призначення, 0..65535. Це не serial та не позиція всередині гампа.
-- `x` — Світова координата X призначення, 0..65535. Це не serial та не позиція всередині гампа.
-- `Ydst` - Світова координата Y призначення, 0..65535.
-- `y` - Світова координата Y призначення, 0..65535.
-- `Optimized` - true дозволяє діагональні переходи; false залишає чотири прямі напрямки у цій сумісній формі. Це відрізняється від сенсу Optimized у MoveXY.
-- `Accuracy` — Допуск X і Y у клітинах: обидва відхилення повинні вкладатися в нього. Значення обмежується діапазоном 0..20; 0 вимагає точних X/Y.
+- `xdst` — Світова координата X призначення, 0..65535. Це не serial та не позиція всередині гампа.
+- `ydst` - Світова координата Y призначення, 0..65535.
+- `optimized` - true дозволяє діагональні переходи; false залишає чотири прямі напрямки у цій сумісній формі. Це відрізняється від сенсу Optimized у MoveXY.
+- `accuracy` — Допуск X і Y у клітинах: обидва відхилення повинні вкладатися в нього. Значення обмежується діапазоном 0..20; 0 вимагає точних X/Y.
 
 <a name="uo-getpatharray-повернене-значення"></a>
 ### Повернене значення
@@ -1956,8 +2541,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - point[0]/[1]/[2] - X/Y/Z. Це не graphic, serial або тип поверхні.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var path = UO.GetPathArray(1445, 1690, false, 1);
     var i = 0;
@@ -1984,7 +2569,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Якщо потрібно просто йти, попередній GetPathArray не обов'язковий та додає роботу.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2001,7 +2586,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var x = UO.GetX() + 3;
         var y = UO.GetY();
@@ -2020,6 +2605,41 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getpatharray-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getpatharray-uogetpatharrayxdst-ydst-optimized-accuracy--uogetpatharrayanyanyanyany"></a>
+#### `UO.GetPathArray(xdst, ydst, optimized, accuracy)` — `UO.GetPathArray(Any,Any,Any,Any)`
+
+**Параметри:** `xdst` (Any), `ydst` (Any), `optimized` (Any), `accuracy` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-0#helper-084436625bc54921).
+- [`InjectionScript.Runtime.InjectionApiUO.BuildPortablePath`](Runtime-Helpers-B#helper-be0df3cfc7b5aefb): `BuildPortablePath(bridge.GetX(bridge.Self), bridge.GetY(bridge.Self), bridge.GetZ(bridge.Self), Arg(0), Arg(1), bridge.GetZ(bridge.Self), bridge.WorldNumber, Arg(3), 255, Arg(2) != 0, false)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getpatharray":
+
+                    return BuildPortablePath(bridge.GetX(bridge.Self), bridge.GetY(bridge.Self), bridge.GetZ(bridge.Self),
+
+                        Arg(0), Arg(1), bridge.GetZ(bridge.Self), bridge.WorldNumber, Arg(3), 255, Arg(2) != 0, false);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getpatharray3d"></a>
@@ -2031,13 +2651,13 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors, object? allowDiagonal);
 ```
 
 Розраховує масив повного шляху між двома точками світу з контролем висоти та додатковими фільтрами.
@@ -2126,8 +2746,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Роздільна здатність дверей є припущенням для планування; гарантії відкриття та проходження немає.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var path = UO.GetPathArray3D(UO.GetX(), UO.GetY(), UO.GetZ(), 1445, 1690, 20, UO.WorldNum(), 1, 2, true, 80, 30, true, false, true, false);
     UO.Print("Points: " + Convert.ToString(ArrayLength(path)));
@@ -2146,7 +2766,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - last - останній запис плану, а не поточне положення персонажа. Команда не переміщує його.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2163,7 +2783,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var path = UO.GetPathArray3D(UO.GetX(), UO.GetY(), UO.GetZ(), 1445, 1690, 0, UO.WorldNum(), 2, 5, false, 100);
         var count = ArrayLength(path);
@@ -2181,6 +2801,147 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getpatharray3d-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run--uogetpatharray3danyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any)
+
+**Результат:** `dynamic` / `Array`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps--uogetpatharray3danyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any)
+
+**Результат:** `dynamic` / `Array`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps-maxdistance--uogetpatharray3danyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any)
+
+**Результат:** `dynamic` / `Array`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps-maxdistance-avoidmobiles--uogetpatharray3danyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any)
+
+**Результат:** `dynamic` / `Array`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps-maxdistance-avoidmobiles-avoidstatics--uogetpatharray3danyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any)
+
+**Результат:** `dynamic` / `Array`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps-maxdistance-avoidmobiles-avoidstatics-allowdoors--uogetpatharray3danyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any)
+
+**Результат:** `dynamic` / `Array`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps-maxdistance-avoidmobiles-avoidstatics-allowdoors-allowdiagonal--uogetpatharray3danyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any)
+
+**Результат:** `dynamic` / `Array`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getrun"></a>
@@ -2193,7 +2954,7 @@ class ScriptScenario
 
 ```csharp
 int UO.GetRun();
-int UO.GetRun(object? arg0);
+int UO.GetRun(object? id);
 ```
 
 Перевіряє прапор бігу у останньому відомому напрямку mobile.
@@ -2202,8 +2963,6 @@ int UO.GetRun(object? arg0);
 ### Параметри
 
 - `id` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. У GetRun також є форма GetRun() для self.
-- `ObjID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. У GetRun також є форма GetRun() для self.
-- `MobID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. У GetRun також є форма GetRun() для self.
 
 <a name="uo-getrun-повернене-значення"></a>
 ### Повернене значення
@@ -2260,8 +3019,8 @@ UO.Print("Self movement active: " + Convert.ToString(moving));
 - Результат відноситься до поля Direction. Running. Дані оновлюються лише після отримання відповідного стану клієнтом.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.IsNPC(target)))
@@ -2335,6 +3094,50 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getrun-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getrun-uogetrun--uogetrun"></a>
+#### `UO.GetRun()` — `UO.GetRun()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](Runtime-Helpers-7#helper-7a1dc780695f5b7f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetRun() => bridge.GetRun(bridge.Self);
+```
+
+<a name="uo-getrun-uogetrunid--uogetrunany"></a>
+#### `UO.GetRun(id)` — `UO.GetRun(Any)`
+
+**Параметри:** `id` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](Runtime-Helpers-B#helper-b08929da7711b8ca).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetRun(InjectionValue id) => bridge.GetRun(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getrunmounttimer"></a>
@@ -2407,8 +3210,8 @@ UO.Print("Movement delay, ms: " + Convert.ToString(delayMs));
 - steps = 5 - кількість кроків для оцінки, а не параметр команди. Множення дає лише вклад налаштованих затримок; це не обіцянка часу прибуття та не тайм-аут маршруту.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var steps = 5;
     var delayMs = UO.GetRunMountTimer();
@@ -2426,7 +3229,7 @@ async Task<object?> RunScenarioAsync()
 - previous порівнюється з 100 мс. Встановлюється стандартний інтервал, три інші режими зберігаються. Персонаж нікуди не рухається від виклику.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2443,7 +3246,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.GetRunMountTimer();
         if (Truth(previous > 100))
@@ -2457,6 +3260,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getrunmounttimer-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getrunmounttimer-uogetrunmounttimer--uogetrunmounttimer"></a>
+#### `UO.GetRunMountTimer()` — `UO.GetRunMountTimer()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-3#helper-30b91a6684eafd46).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getrunmounttimer": return new InjectionValue(state.RunMountTimer);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2530,8 +3357,8 @@ UO.Print("Movement delay, ms: " + Convert.ToString(delayMs));
 - steps = 5 - кількість кроків для оцінки, а не параметр команди. Множення дає лише вклад налаштованих затримок; це не обіцянка часу прибуття та не тайм-аут маршруту.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var steps = 5;
     var delayMs = UO.GetRunUnMountTimer();
@@ -2549,7 +3376,7 @@ async Task<object?> RunScenarioAsync()
 - previous порівнюється з 200 мс. Встановлюється стандартний інтервал, три інші режими зберігаються. Персонаж нікуди не рухається від виклику.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2566,7 +3393,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.GetRunUnMountTimer();
         if (Truth(previous > 200))
@@ -2580,6 +3407,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getrununmounttimer-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getrununmounttimer-uogetrununmounttimer--uogetrununmounttimer"></a>
+#### `UO.GetRunUnMountTimer()` — `UO.GetRunUnMountTimer()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-D#helper-d1ff5c2d53324701).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getrununmounttimer": return new InjectionValue(state.RunUnmountTimer);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2654,8 +3505,8 @@ UO.Print("Movement delay, ms: " + Convert.ToString(delayMs));
 - steps = 5 - кількість кроків для оцінки, а не параметр команди. Множення дає лише вклад налаштованих затримок; це не обіцянка часу прибуття та не тайм-аут маршруту.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var steps = 5;
     var delayMs = UO.GetWalkMountTimer();
@@ -2673,7 +3524,7 @@ async Task<object?> RunScenarioAsync()
 - previous порівнюється з 200 мс. Встановлюється стандартний інтервал, три інші режими зберігаються. Персонаж нікуди не рухається від виклику.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2690,7 +3541,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.GetWalkMountTimer();
         if (Truth(previous > 200))
@@ -2704,6 +3555,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getwalkmounttimer-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getwalkmounttimer-uogetwalkmounttimer--uogetwalkmounttimer"></a>
+#### `UO.GetWalkMountTimer()` — `UO.GetWalkMountTimer()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-9#helper-94b3a30973f11448).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getwalkmounttimer": return new InjectionValue(state.WalkMountTimer);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2778,8 +3653,8 @@ UO.Print("Movement delay, ms: " + Convert.ToString(delayMs));
 - steps = 5 - кількість кроків для оцінки, а не параметр команди. Множення дає лише вклад налаштованих затримок; це не обіцянка часу прибуття та не тайм-аут маршруту.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var steps = 5;
     var delayMs = UO.GetWalkUnmountTimer();
@@ -2797,7 +3672,7 @@ async Task<object?> RunScenarioAsync()
 - previous порівнюється з 400 мс. Встановлюється стандартний інтервал, три інші режими зберігаються. Персонаж нікуди не рухається від виклику.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2814,7 +3689,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.GetWalkUnmountTimer();
         if (Truth(previous > 400))
@@ -2828,6 +3703,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getwalkunmounttimer-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getwalkunmounttimer-uogetwalkunmounttimer--uogetwalkunmounttimer"></a>
+#### `UO.GetWalkUnmountTimer()` — `UO.GetWalkUnmountTimer()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-8#helper-8a6f53c3b388b9ba).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getwalkunmounttimer": return new InjectionValue(state.WalkUnmountTimer);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2861,7 +3760,7 @@ int bool (1/0): 1 - активний автоматичний Pathfinder або 
 ### Поведінка
 
 - Читаються вже отримані локальні дані. Запит не відкриває статус і не змушує сервер надіслати оновлення. Після смерті, переходу на карту або видалення об'єкта значення можуть змінитися між двома викликами.
-- Це функції читання: надання результату змінної зберігає знімок. Воно не змінює характеристику персонажа. Імена нечутливі до регістру; використовуйте саме показану форму з необхідною кількістю аргументів.
+- C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 
 <a name="uo-ismoving-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -2911,8 +3810,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Exists(self) перевіряє завантаженість гравця окремо від запитуваного прапора. Між перевірками світ може змінитися.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("self")))
     {
@@ -2970,6 +3869,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ismoving-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-ismoving-uoismoving--uoismoving"></a>
+#### `UO.IsMoving()` — `UO.IsMoving()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.IsMoving`](Runtime-Helpers-3#helper-3926f7f50155d8c9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int IsMoving() => bridge.IsMoving();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isrunning"></a>
@@ -2981,7 +3905,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.IsRunning(object? arg0);
+int UO.IsRunning(object? objID);
 ```
 
 Перевіряє прапор бігу у останньому відомому напрямку mobile.
@@ -2989,9 +3913,7 @@ int UO.IsRunning(object? arg0);
 <a name="uo-isrunning-параметри"></a>
 ### Параметри
 
-- `id` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Аргумент обов'язковий; для себе передайте self.
-- `ObjID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Аргумент обов'язковий; для себе передайте self.
-- `MobID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Аргумент обов'язковий; для себе передайте self.
+- `objID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Аргумент обов'язковий; для себе передайте self.
 
 <a name="uo-isrunning-повернене-значення"></a>
 ### Повернене значення
@@ -3048,8 +3970,8 @@ UO.Print("Self movement active: " + Convert.ToString(moving));
 - Результат відноситься до поля Direction. Running. Дані оновлюються лише після отримання відповідного стану клієнтом.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.IsNPC(target)))
@@ -3123,6 +4045,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isrunning-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-isrunning-uoisrunningobjid--uoisrunningany"></a>
+#### `UO.IsRunning(objID)` — `UO.IsRunning(Any)`
+
+**Параметри:** `objID` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-5#helper-5e617299a76d225d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "isrunning": return new InjectionValue(bridge.GetRun(Arg(0, bridge.Self)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-laststepquseddoor"></a>
@@ -3135,7 +4084,7 @@ class ScriptScenario
 
 ```csharp
 dynamic UO.LastStepQUsedDoor();
-dynamic UO.LastStepQUsedDoor(object? arg0);
+dynamic UO.LastStepQUsedDoor(object? value);
 ```
 
 Читає або вручну змінює позначку спроби відкриття дверей останньою командою StepQ.
@@ -3195,8 +4144,8 @@ UO.Print(Convert.ToString(UO.LastStepQUsedDoor()));
 - Результат StepQ та позначка дверей мають різні значення.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.LastStepQUsedDoor(0);
     var status = UO.StepQ(2, false);
@@ -3214,7 +4163,7 @@ async Task<object?> RunScenarioAsync()
 - Ручне відновлення не виконує жодних дій із дверима.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3231,7 +4180,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.LastStepQUsedDoor();
         UO.LastStepQUsedDoor(0);
@@ -3241,6 +4190,56 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-laststepquseddoor-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-laststepquseddoor-uolaststepquseddoor--uolaststepquseddoor"></a>
+#### `UO.LastStepQUsedDoor()` — `UO.LastStepQUsedDoor()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-F#helper-f6f5f16c273c671c).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "laststepquseddoor":
+
+                    if (arguments.Length > 0) state.LastStepUsedDoor = Arg(0);
+
+                    return new InjectionValue(state.LastStepUsedDoor);
+```
+
+<a name="uo-laststepquseddoor-uolaststepquseddoorvalue--uolaststepquseddoorany"></a>
+#### `UO.LastStepQUsedDoor(value)` — `UO.LastStepQUsedDoor(Any)`
+
+**Параметри:** `value` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-F#helper-f6f5f16c273c671c).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "laststepquseddoor":
+
+                    if (arguments.Length > 0) state.LastStepUsedDoor = Arg(0);
+
+                    return new InjectionValue(state.LastStepUsedDoor);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3341,7 +4340,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Вже надіслані пакети можуть ще підтверджуватись сервером.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3358,7 +4357,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Move()))
         {
@@ -3371,6 +4370,44 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-move-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-move-uomove--uomove"></a>
+#### `UO.Move()` — `UO.Move()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Move`](Runtime-Helpers-1#helper-154b50b709d95991).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](Runtime-Helpers-5#helper-51e2f2df2f86bdb0): `bridge.Move()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Move()
+
+        {
+
+            int result = bridge.Move();
+
+            if (result != 0)
+
+                ticksAnim = Timer();
+
+            return result;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3443,8 +4480,8 @@ UO.MoveOff();
 - Це послідовні команди; вимкнений прапор не є аварійною зупинкою всіх процедур.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.MoveOn();
     UO.PMove(UO.GetX() + 1, UO.GetY());
@@ -3462,7 +4499,7 @@ async Task<object?> RunScenarioAsync()
 - Move() читає автоматичний маршрут; не вважайте його перевіркою MoveEnabled.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3479,7 +4516,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.MoveOff();
         UO.MoverStop();
@@ -3488,6 +4525,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-moveoff-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-moveoff-uomoveoff--uomoveoff"></a>
+#### `UO.MoveOff()` — `UO.MoveOff()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](Runtime-Helpers-E#helper-ea8c1cf03da978bf).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(false)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void MoveOff() => bridge.EnableMove(false);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3560,8 +4622,8 @@ UO.MoveOn();
 - Це послідовні команди; вимкнений прапор не є аварійною зупинкою всіх процедур.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.MoveOn();
     UO.PMove(UO.GetX() + 1, UO.GetY());
@@ -3578,7 +4640,7 @@ async Task<object?> RunScenarioAsync()
 - MoveOn дозволяє сумісні клавіші PMove і не повертає значення. Результат переміщення перевіряється за координатами; MoveOn не керує всіма способами руху.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3595,7 +4657,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.MoveOn();
         int destinationX = UO.GetX() + 1;
@@ -3606,6 +4668,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-moveon-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-moveon-uomoveon--uomoveon"></a>
+#### `UO.MoveOn()` — `UO.MoveOn()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOn`](Runtime-Helpers-3#helper-390b4557b5fb67a5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(true)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void MoveOn() => bridge.EnableMove(true);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3618,7 +4705,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.MoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+dynamic UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running);
 ```
 
 Переміщає персонажа до X/Y з п'ятьма обов'язковими параметрами та очікує на результат.
@@ -3626,13 +4713,11 @@ dynamic UO.MoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object
 <a name="uo-movexy-параметри"></a>
 ### Параметри
 
-- `Xdst` — Світова координата X призначення, 0..65535. Це не serial та не позиція всередині гампа.
-- `x` — Світова координата X призначення, 0..65535. Це не serial та не позиція всередині гампа.
-- `Ydst` - Світова координата Y призначення, 0..65535.
-- `y` - Світова координата Y призначення, 0..65535.
-- `Optimized` - true - звичайний режим пошуку та перевірки шляху вперед; false — зменшена евристика та перевірка найближчого кроку. false не вимикає обхід перешкод.
-- `Accuracy` — Допуск X і Y у клітинах: обидва відхилення повинні вкладатися в нього. Значення обмежується діапазоном 0..20; 0 вимагає точних X/Y.
-- `Running` — true/1 — запит бігу, false/0 — крок. Серверні затримки руху зберігаються; це не множник швидкості.
+- `xdst` — Світова координата X призначення, 0..65535. Це не serial та не позиція всередині гампа.
+- `ydst` - Світова координата Y призначення, 0..65535.
+- `optimized` - true - звичайний режим пошуку та перевірки шляху вперед; false — зменшена евристика та перевірка найближчого кроку. false не вимикає обхід перешкод.
+- `accuracy` — Допуск X і Y у клітинах: обидва відхилення повинні вкладатися в нього. Значення обмежується діапазоном 0..20; 0 вимагає точних X/Y.
+- `running` — true/1 — запит бігу, false/0 — крок. Серверні затримки руху зберігаються; це не множник швидкості.
 
 <a name="uo-movexy-повернене-значення"></a>
 ### Повернене значення
@@ -3696,8 +4781,8 @@ UO.Print(Convert.ToString(ok));
 - Accuracy=1 дозволяє стати поруч; Running = true. Висота не обмежується цим викликом.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("lasttarget")))
     {
@@ -3729,7 +4814,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 Кроки, маршрути, Follow, керування мишею/клавішами та карта використовують загальну чергу персонажа. Заміна маршруту, поворот або корекція позиції сервером не скасовують паузу, що залишилася після запиту кроку. Після затримки немає прискореної серії компенсації пропущених кадрів. Очікування підтвердження, перешкоди та поганий зв'язок можуть сповільнити рух.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3746,7 +4831,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.moveCheckStamina();
         UO.moveCheckStamina(15);
@@ -3757,6 +4842,36 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-movexy-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-movexy-uomovexyxdst-ydst-optimized-accuracy-running--uomovexyanyanyanyanyany"></a>
+#### `UO.MoveXY(xdst, ydst, optimized, accuracy, running)` — `UO.MoveXY(Any,Any,Any,Any,Any)`
+
+**Параметри:** `xdst` (Any), `ydst` (Any), `optimized` (Any), `accuracy` (Any), `running` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-1#helper-1d551c3e6f81d380).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::MoveTo`](Runtime-Helpers-1#helper-199391bf84b8bf39): `MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "movexy":
+
+                    return new InjectionValue(MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3769,11 +4884,11 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.MoveXYZ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-int UO.MoveXYZ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
-int UO.MoveXYZ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
-int UO.MoveXYZ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8);
-int UO.MoveXYZ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9);
+int UO.MoveXYZ(object? x, object? y, object? z, object? accuracyXY, object? accuracyZ, object? running);
+int UO.MoveXYZ(object? x, object? y, object? z, object? accuracyXY, object? accuracyZ, object? running, object? timeout);
+int UO.MoveXYZ(object? x, object? y, object? z, object? accuracyXY, object? accuracyZ, object? running, object? timeout, object? maxSteps);
+int UO.MoveXYZ(object? x, object? y, object? z, object? accuracyXY, object? accuracyZ, object? running, object? timeout, object? maxSteps, object? avoidMobiles);
+int UO.MoveXYZ(object? x, object? y, object? z, object? accuracyXY, object? accuracyZ, object? running, object? timeout, object? maxSteps, object? avoidMobiles, object? openDoors);
 ```
 
 Переміщає персонажа до точки світу з окремими допусками по горизонталі та висоті.
@@ -3869,8 +4984,8 @@ UO.Print(Convert.ToString(ok));
 - Останній рядок виводить поточні X/Y/Z для перевірки. Під час аварійної зупинки процедури подальші рядки, включаючи цей висновок, не виконуються.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var destinationX = 1279;
     var destinationY = 540;
@@ -3908,7 +5023,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - timeout=5000, maxSteps=60 спостережуваних переміщень, avoidMobiles=true та openDoors=false.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3925,7 +5040,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var ok = UO.MoveXYZ(1445, 1690, 0, 1, 3, true, 5000, 60, true, false);
         UO.Print("Result: " + Convert.ToString(ok));
@@ -3976,6 +5091,109 @@ dynamic GoToPoint(dynamic x, dynamic y, dynamic z, dynamic accuracyXY, dynamic a
 
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-movexyz-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-movexyz-uomovexyzx-y-z-accuracyxy-accuracyz-running--uomovexyzanyanyanyanyanyany"></a>
+#### `UO.MoveXYZ(x, y, z, accuracyXY, accuracyZ, running)` — `UO.MoveXYZ(Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any), `z` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `running` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactMoveXYZ(values))
+```
+
+<a name="uo-movexyz-uomovexyzx-y-z-accuracyxy-accuracyz-running-timeout--uomovexyzanyanyanyanyanyanyany"></a>
+#### `UO.MoveXYZ(x, y, z, accuracyXY, accuracyZ, running, timeout)` — `UO.MoveXYZ(Any,Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any), `z` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `running` (Any), `timeout` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactMoveXYZ(values))
+```
+
+<a name="uo-movexyz-uomovexyzx-y-z-accuracyxy-accuracyz-running-timeout-maxsteps--uomovexyzanyanyanyanyanyanyanyany"></a>
+#### `UO.MoveXYZ(x, y, z, accuracyXY, accuracyZ, running, timeout, maxSteps)` — `UO.MoveXYZ(Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any), `z` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `running` (Any), `timeout` (Any), `maxSteps` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactMoveXYZ(values))
+```
+
+<a name="uo-movexyz-uomovexyzx-y-z-accuracyxy-accuracyz-running-timeout-maxsteps-avoidmobiles--uomovexyzanyanyanyanyanyanyanyanyany"></a>
+#### `UO.MoveXYZ(x, y, z, accuracyXY, accuracyZ, running, timeout, maxSteps, avoidMobiles)` — `UO.MoveXYZ(Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any), `z` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `running` (Any), `timeout` (Any), `maxSteps` (Any), `avoidMobiles` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactMoveXYZ(values))
+```
+
+<a name="uo-movexyz-uomovexyzx-y-z-accuracyxy-accuracyz-running-timeout-maxsteps-avoidmobiles-opendoors--uomovexyzanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.MoveXYZ(x, y, z, accuracyXY, accuracyZ, running, timeout, maxSteps, avoidMobiles, openDoors)` — `UO.MoveXYZ(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any), `z` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `running` (Any), `timeout` (Any), `maxSteps` (Any), `avoidMobiles` (Any), `openDoors` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactMoveXYZ(values))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4047,8 +5265,8 @@ UO.MoverStop();
 - Print – локальне повідомлення скрипта; воно не є підтвердженням сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Move()))
     {
@@ -4100,6 +5318,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-moverstop-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-moverstop-uomoverstop--uomoverstop"></a>
+#### `UO.MoverStop()` — `UO.MoverStop()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-C#helper-cb77bbb81037f93d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopMoving`](Runtime-Helpers-F#helper-f8d64fb3c413a3c5): `bridge.StopMoving()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "moverstop": bridge.StopMoving(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-moving"></a>
@@ -4132,7 +5375,7 @@ int bool (1/0): 1 - активний автоматичний Pathfinder або 
 ### Поведінка
 
 - Читаються вже отримані локальні дані. Запит не відкриває статус і не змушує сервер надіслати оновлення. Після смерті, переходу на карту або видалення об'єкта значення можуть змінитися між двома викликами.
-- Це функції читання: надання результату змінної зберігає знімок. Воно не змінює характеристику персонажа. Імена нечутливі до регістру; використовуйте саме показану форму з необхідною кількістю аргументів.
+- C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 
 <a name="uo-moving-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -4182,8 +5425,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Exists(self) перевіряє завантаженість гравця окремо від запитуваного прапора. Між перевірками світ може змінитися.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("self")))
     {
@@ -4241,1048 +5484,32 @@ class ScriptScenario
 }
 ```
 
----
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-moving-реалізація-команди"></a>
+### Реалізація команди
 
-<a name="uo-newmovexy"></a>
-## UO.NewMoveXY
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 
-[Українська](UO-Topic-movement#uo-newmovexy) · [Русский](RU-UO-Topic-movement#uo-newmovexy) · [English](EN-UO-Topic-movement#uo-newmovexy) · [Deutsch](DE-UO-Topic-movement#uo-newmovexy) · [Français](FR-UO-Topic-movement#uo-newmovexy) · [Italiano](IT-UO-Topic-movement#uo-newmovexy) · [Español](ES-UO-Topic-movement#uo-newmovexy) · [繁體中文](ZH-TW-UO-Topic-movement#uo-newmovexy) · [日本語](JA-UO-Topic-movement#uo-newmovexy) · [한국어](KO-UO-Topic-movement#uo-newmovexy)
+<a name="uo-moving-uomoving--uomoving"></a>
+#### `UO.Moving()` — `UO.Moving()`
 
-<a name="uo-newmovexy-c-сигнатури"></a>
-### C#-сигнатури
+**Параметри:** Немає параметрів.
 
-```csharp
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12);
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](Runtime-Helpers-F#helper-f340681abf4115e4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.IsMoving()
 ```
 
-Переміщає персонажа до X/Y, чекає закінчення та перевіряє досягнення мети; підтримує додаткові обмеження та callback.
+**Створення API:** Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](Runtime-Helpers-1#helper-1127a889e367028d).
 
-<a name="uo-newmovexy-параметри"></a>
-### Параметри
-
-- `Xdst` — Світова координата X призначення, 0..65535. Це не serial та не позиція всередині гампа.
-- `x` — Світова координата X призначення, 0..65535. Це не serial та не позиція всередині гампа.
-- `Ydst` - Світова координата Y призначення, 0..65535.
-- `y` - Світова координата Y призначення, 0..65535.
-- `Optimized` - true - звичайний режим пошуку та перевірки шляху вперед; false — зменшена евристика та перевірка найближчого кроку. false не вимикає обхід перешкод.
-- `Accuracy` — Допуск X і Y у клітинах: обидва відхилення повинні вкладатися в нього. Значення обмежується діапазоном 0..20; 0 вимагає точних X/Y.
-- `Running` — true/1 — запит бігу, false/0 — крок. Серверні затримки руху зберігаються; це не множник швидкості.
-- `timeout` — необов'язкова межа очікування в мілісекундах; відсутній аргумент, 0 та негативне значення означають відсутність цієї додаткової межі.
-- `maxSteps` — Необов'язкова межа помічених змін позиції, не мережних пакетів. 0/негативне/відсутність — без цього ліміту. Між опитуваннями може пройти кілька кроків, тому це не точний лічильник клітин.
-- `maxDistance` — Необов'язкова межа вихідної відстані max(abs(dx),abs(dy)) до мети. 0/відсутність відключають його. Це не дозволене відхилення при обході та не довжина знайденого шляху.
-- `AccuracyZ` — Допуск висоти: abs(фактична Z - потрібна Z), обмежується 0..255. Нуль потребує точної висоти; 255 практично відключає обмеження Z. Для NewMoveXY цільовий Z дорівнює Z персонажа під час виклику; за промовчанням допуск 255.
-- `avoidMobiles` — Необов'язковий прапор: true забороняє прохід крізь персонажів, що враховуються; false дозволяє спробу. Без аргументу використовується moveThroughNPC. Сервер може заборонити прохід.
-- `openDoors` — Необов'язковий прапор відчинення дверей по дорозі. Без аргументу використовується moveOpenDoor; true не надає доступу до замкнених дверей.
-- `stopOnStuck` — true завершує рух з 0, якщо після планування приблизно 1000 мс не змінювалися X/Y/Z. Активні порції пошуку та перерахунку скидають цей таймер; окремий timeout продовжує діяти. За замовчуванням false.
-
-<a name="uo-newmovexy-повернене-значення"></a>
-### Повернене значення
-
-int 1 — наприкінці перевірки персонаж перебуває у заданому допуску X/Y/Z, зокрема коли був там до виклику. int 0 — неприпустимі координати, відмова запуску, недосягнута точка або умова зупинки, що спрацювала. Це не число кроків та не serial; при аварійному скасуванні процедура переривається замість звичайного повернення 0.
-
-Результат команди — числовий прапор: 1 означає виконану умову, 0 — невиконану. Після var result = команда (...) перевіряйте if (result != 0) або if (result == 0). Збережіть результат одного виклику: повторний виклик може виконати дію знову або прочитати стан, що вже змінився.
-
-<a name="uo-newmovexy-поведінка"></a>
-### Поведінка
-
-- Повний маршрут A* будується до першого кроку, короткими порціями між оновленнями клієнта. За Optimized=true перевіряються наступні 4 клітинки шляху; за false — найближчий крок. Це перевірка вже розрахованого шляху, не дальність усього маршруту й не повзунки обходу під час руху мишею.
-- Відмова сервера DenyWalk або нова перешкода запитує перерахунок від поточної позиції після завершення черги кроків. Число повторів та частота перерахунку обмежені; відсутність шляху може завершити рух з 0.
-- Маршрут належить процедурі, що запустила: її аварійна зупинка скасовує автоматичний шлях, що залишився. Якщо інший запуск або користувач замінив маршрут, скасування колишнього власника новий маршрут не торкається. Вже надіслані кроки не відгукуються.
-- SetBadLocation та SetBadObject застосовуються як знімок заборон поточного runtime при запуску маршруту. Вони зберігаються за його внутрішньому перерахунку. Зміна чи очищення списків впливає на наступний маршрут, а не переписує той, що вже виконується.
-- Після прийняття запиту, виклик чекає на потоці скрипта. Початковий пошук та перерахунок виконуються на ігровому потоці порціями: максимум 32 розкриття вузлів та м'який бюджет близько 1 мс за порцію. Одна складна перевірка клітки чи читання картки може перевищити цей бюджет. Між порціями клієнт продовжує оновлення; повний ліміт пошуку залишається 10000 вузлів.
-- timeout відраховується після прийняття запиту та включає наступні порції пошуку та перерахунку. stopOnStuck не вважає працюючий пошук застряганням персонажа; після завершення планування відсутність змін позиції знову враховується. Підсумковий 1/0 перевіряє фактичні координати, а не лише готовність шляху.
-- Результат враховує локальну позицію клієнта; наступна серверна корекція все ще можлива. Запуск конкуруючих команд руху із різних процедур змінює загальний маршрут персонажа.
-- Налаштування moveCheckStamina, moveExitOnDisconnect, moveOpenDoor, moveThroughCorner, moveThroughNPC, moveHeuristicMult, moveTurnCost і moveBetweenTwoCorners впливають на виконання. Явні avoidMobiles/openDoors замінюють відповідні значення для цього дзвінка.
-- Результат 0 не повідомляє точну причину. Перевіряйте координати, з'єднання, витривалість та журнал; не повторюйте рух нескінченно без UO.Wait та ліміту спроб.
-- Основний bridge фіксує номер запиту, екземпляри гравця/Pathfinder/карти та індекс картки. Новий запит, зміна контексту або остаточна відмова дають 0; Перевірка повторюється після читання координат та останнього callback. Timeout, maxSteps та callback=0 зупиняють лише збережений запит, не новий чужий маршрут. Тимчасовий Blocked при ще активному відновленні не втрачає володіння: очікування продовжується. Для зовнішнього legacy-bridge без IApiMovementOwnershipBridge збережено колишній сумісний механізм.
-- Загальний Pathfinder зберігає до 8 тимчасових заборон спрямованості X/Y/Z на 2000 мс, лише якщо відхилений рух відповідного активного запиту. Ротація, невідома послідовність, повторна синхронізація та старий/чужий запит не створюють такої заборони. Новий зовнішній запит і втрата контексту карти/програвача очищає їх. Пошук завантаженої геометрії намагається обійти перехід; це не знання всіх перешкод на сервері. Без зміни X/Y/Z гравця дозволено внутрішні перерахунки до 8 з паузою щонайменше 40 мс. Немає повного шляху або цей бюджет вичерпано – маршрут закінчується. Потім завдання координат завершується після обробки поданих кроків; mobile-Follow може повторити спробу через затримку.
-
-Callback кроку у C# явно реєструється через RegisterStepCallback(name, Func<int,int,int,bool>) або Func<int,int,int,int>. Координати x/y/z передаються як int; false/0 зупиняє маршрут, true/ненульове число продовжує. Реєстрація діє у поточному виконанні та звільняється разом із ним.
-
-<a name="uo-newmovexy-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-newmovexy-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
-
-```csharp
-var result = UO.NewMoveXY((UO.GetX() + 3), UO.GetY(), true, 0, false);
-UO.Print("NewMoveXY: " + Convert.ToString(result));
-```
-
-<a name="uo-newmovexy-1-дійти-до-сусідньої-точки-та-перевірити-результат--прямий-скрипт"></a>
-#### 1. Дійти до сусідньої точки та перевірити результат — прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- x/y - світова мета; Optimized=true, Accuracy=0 вимагають точних X/Y, Running=false задає ходьбу.
-- ok — int 1 або 0, а не кількість пройдених клітин. Ціль повинна бути доступна на поточній карті.
-
-```csharp
-var x = UO.GetX() + 3;
-var y = UO.GetY();
-var ok = UO.NewMoveXY(x, y, true, 0, false);
-if (Truth(ok))
-{
-    UO.Print("Destination reached");
-}
-else
-{
-    UO.Print("Destination not reached");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-newmovexy-2-біг-з-межею-часу-та-відстані--функція-сценарію"></a>
-#### 2. Біг з межею часу та відстані – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- 1445/1690 - приклад мети; Accuracy=1 дозволяє зупинку поряд. Running = true. StepCallback=0 відключає callback.
-- timeout=5000 мс; maxSteps=100 спостережуваних переміщень; maxDistance=30 перевіряється від вихідної точки.
-- AccuracyZ=255 не вимагає поверху; avoidMobiles=true, openDoors=true, stopOnStuck=true включають ці умови.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var ok = UO.NewMoveXY(1445, 1690, true, 1, true, 0, 5000, 100, 30, 255, true, true, true);
-    UO.Print("Move result: " + Convert.ToString(ok));
-    return null;
-}
-```
-
-<a name="uo-newmovexy-3-перевіряти-витривалість-у-callback---клас-сценарію"></a>
-#### 3. Перевіряти витривалість у callback - клас сценарію
-
-**Параметри та порядок виконання:**
-
-- StepCallback="AfterStep" отримує три координати. Реєстрація RegisterStepCallback пов'язує ім'я з bool-делегатом. При Stamina <= 10 він повертає false і припиняє рух; true продовжує маршрут.
-- timeout=5000 мс обмежує очікування. Callback викликається після поміченого зміни, а чи не гарантовано кожен мережевий крок; не виконуйте в ньому довге очікування або новий маршрут.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var stepRegistration = RegisterStepCallback("AfterStep", AfterStep);
-        var ok = UO.NewMoveXY(UO.GetX() + 5, UO.GetY(), true, 0, false, "AfterStep", 5000);
-        UO.Print("Move result: " + Convert.ToString(ok));
-        return null;
-    }
-
-    bool AfterStep(int x, int y, int z)
-    {
-        UO.Print("Position: " + Convert.ToString(x) + "," + Convert.ToString(y) + "," + Convert.ToString(z));
-        return UO.Stamina() > 10;
-    }
-
-    private IDisposable RegisterStepCallback(string name, Func<int, int, int, bool> handler) => global::ClassicUO.CSharp.CSharpScriptContext.Current.RegisterStepCallback(name, handler);
-    private IDisposable RegisterStepCallback(string name, Func<int, int, int, int> handler) => global::ClassicUO.CSharp.CSharpScriptContext.Current.RegisterStepCallback(name, handler);
-}
-```
-
-<a name="uo-newmovexy-4-gotopoint-повний-код-допоміжної-функції-та-main---прямий-скрипт"></a>
-#### 4. GoToPoint: повний код допоміжної функції та Main - прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- GoToPoint — допоміжна функція цього прикладу. Її чотири параметри x/y/accuracy/running описані над оголошенням функції; повне тіло функції знаходиться в тому ж копіюваному блоці.
-- Main обчислює ціль і викликає GoToPoint. Вона додає optimized=true, callback=0, timeout=8000 та maxSteps=100, викликає NewMoveXY один раз і передає повернутий int назад у Main.
-- NewMoveXY є вбудованою командою клієнта. Її пошук A*, перевірка прохідності та обробка серверних кроків реалізовані в клієнті, а не додаткових прихованих процедур цього скрипту.
-- У цьому прикладі callback вимкнено. Якщо в іншому прикладі задається ім'я callback або викликається додаткова функція скрипта, її визначення також має бути наведене цілком.
-- У C# перевіряйте if (reached != 0); числовий результат 0 означає неуспіх. Пряме порівняння int з bool неприпустиме. Аварійне скасування перериває виконання і має повертати false.
-
-```csharp
-var x = UO.GetX() + 3;
-var y = UO.GetY();
-var reached = GoToPoint(x, y, 0, true);
-if (Truth(Truth(reached) == true))
-{
-    UO.Print("Destination reached");
-}
-else
-{
-    UO.Print("Destination not reached");
-}
-
-dynamic GoToPoint(dynamic x, dynamic y, dynamic accuracy, dynamic running)
-{
-    dynamic optimized = true;
-    var callback = 0;
-    var timeout = 8000;
-    var maxSteps = 100;
-    var reached = UO.NewMoveXY(x, y, optimized, accuracy, running, callback, timeout, maxSteps);
-    return reached;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
----
-
-<a name="uo-opendoor"></a>
-## UO.OpenDoor
-
-[Українська](UO-Topic-movement#uo-opendoor) · [Русский](RU-UO-Topic-movement#uo-opendoor) · [English](EN-UO-Topic-movement#uo-opendoor) · [Deutsch](DE-UO-Topic-movement#uo-opendoor) · [Français](FR-UO-Topic-movement#uo-opendoor) · [Italiano](IT-UO-Topic-movement#uo-opendoor) · [Español](ES-UO-Topic-movement#uo-opendoor) · [繁體中文](ZH-TW-UO-Topic-movement#uo-opendoor) · [日本語](JA-UO-Topic-movement#uo-opendoor) · [한국어](KO-UO-Topic-movement#uo-opendoor)
-
-<a name="uo-opendoor-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-void UO.OpenDoor();
-```
-
-Запитує відчинення дверей перед персонажем.
-
-<a name="uo-opendoor-параметри"></a>
-### Параметри
-
-Параметрів немає.
-
-<a name="uo-opendoor-повернене-значення"></a>
-### Повернене значення
-
-void - значення немає. Викликайте окремим рядком; завершення не підтверджує дію сервера.
-
-<a name="uo-opendoor-поведінка"></a>
-### Поведінка
-
-- OpenDoor викликає GameActions.OpenDoor через Invoke. Serial двері не приймається; пошук та правила відкриття належать GameActions/серверу.
-- У прикладах UO.Wait задає лише паузу скрипта; закінчення паузи не доводить виконання запиту сервером.
-
-<a name="uo-opendoor-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-opendoor-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
-
-```csharp
-UO.Print("Calling UO.OpenDoor");
-UO.OpenDoor();
-```
-
-<a name="uo-opendoor-1-прямий-виклик--прямий-скрипт"></a>
-#### 1. Прямий виклик – прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- Запитує відчинення дверей перед персонажем.
-
-```csharp
-UO.OpenDoor();
-```
-
-<a name="uo-opendoor-2-явний-варіант--функція-сценарію"></a>
-#### 2. Явний варіант – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- OpenDoor викликає GameActions.OpenDoor через Invoke. Serial двері не приймається; пошук та правила відкриття належать GameActions/серверу.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.IsOnline()))
-    {
-        UO.OpenDoor();
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-opendoor-3-повна-допоміжна-функція--клас-сценарію"></a>
-#### 3. Повна допоміжна функція – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- У прикладах UO.Wait задає лише паузу скрипта; закінчення паузи не доводить виконання запиту сервером.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        UO.OpenDoor();
-        UO.Wait(250);
-        UO.Print("Door request sent");
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-pmove"></a>
-## UO.PMove
-
-[Українська](UO-Topic-movement#uo-pmove) · [Русский](RU-UO-Topic-movement#uo-pmove) · [English](EN-UO-Topic-movement#uo-pmove) · [Deutsch](DE-UO-Topic-movement#uo-pmove) · [Français](FR-UO-Topic-movement#uo-pmove) · [Italiano](IT-UO-Topic-movement#uo-pmove) · [Español](ES-UO-Topic-movement#uo-pmove) · [繁體中文](ZH-TW-UO-Topic-movement#uo-pmove) · [日本語](JA-UO-Topic-movement#uo-pmove) · [한국어](KO-UO-Topic-movement#uo-pmove)
-
-<a name="uo-pmove-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-void UO.PMove(object? arg0, object? arg1);
-void UO.PMove(object? arg0, object? arg1, object? arg2);
-```
-
-Сумісна команда руху до X/Y через окремі клавішні кроки з межею 30 секунд.
-
-<a name="uo-pmove-параметри"></a>
-### Параметри
-
-- `targetX` - Цільовий світовий X.
-- `x` - Цільовий світовий X.
-- `targetY` - Цільовий світовий Y.
-- `y` - Цільовий світовий Y.
-- `z` - Третій сумісний аргумент приймається, але ігнорується. Використовуйте MoveXYZ для контролю висоти.
-
-<a name="uo-pmove-повернене-значення"></a>
-### Повернене значення
-
-void - значення, що повертається немає. Викликайте окремим рядком; це не true/false та не число кроків.
-
-<a name="uo-pmove-поведінка"></a>
-### Поведінка
-
-- Це простий рух у бік мети з паузою 75 мс між спробами, без повноцінного пошуку обходу. Для нових сценаріїв із перешкодами використовуйте NewMoveXY.
-- Якщо за 30 секунд не досягнуто точних X/Y, виводиться повідомлення. З результату void не можна здобути успіх; порівнюйте координати.
-- MoveOff забороняє клавішні кроки цієї команди, MoveOn знову дозволяє. PMove при вимкненому русі все одно може чекати до краю.
-
-<a name="uo-pmove-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-pmove-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
-
-```csharp
-UO.Print("Calling UO.PMove");
-UO.PMove((UO.GetX() + 1), UO.GetY());
-```
-
-<a name="uo-pmove-1-пройти-сусідню-клітинку---прямий-скрипт"></a>
-#### 1. Пройти сусідню клітинку - прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- x/y задають призначення. MoveOn дозволяє клавішні кроки.
-- PMove не повертає число: позиція читається окремо.
-
-```csharp
-var x = UO.GetX() + 1;
-var y = UO.GetY();
-UO.MoveOn();
-UO.PMove(x, y);
-UO.Print("X=" + Convert.ToString(UO.GetX()));
-```
-
-<a name="uo-pmove-2-перевірити-результат-за-координатами--функція-сценарію"></a>
-#### 2. Перевірити результат за координатами – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- 1445/1690 замініть доступною точкою.
-- Перевірка порівнює обидві координати; Unit не підходить для if UO.PMove(...).
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var x = 1445;
-    var y = 1690;
-    UO.PMove(x, y);
-    if (Truth(UO.GetX() == x) && Truth(UO.GetY() == y))
-    {
-        UO.Print("Exact XY reached");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-pmove-3-сумісна-форма-з-третім-аргументом--клас-сценарію"></a>
-#### 3. Сумісна форма з третім аргументом – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- X/Y збігаються з поточними, тому йти не потрібно.
-- z=20 ігнорується та не піднімає на верхній поверх. Для цього потрібний MoveXYZ із реальною точкою сходів.
-
-<a name="uo-pmove-стандартна-швидкість-руху"></a>
-### Стандартна швидкість руху
-
-Мінімальний інтервал кроку: пішки — ходьба 400 мс, біг 200 мс; верхи - ходьба 200 мс, біг 100 мс.
-
-Це стандартні межі клієнта, а не автоматично визначені налаштування вашого шарда. Серверні режими швидкості й політ враховуються окремо. Таймери скрипта можуть уповільнити рух, але не зменшити ці межі.
-
-Кроки, маршрути, Follow, керування мишею/клавішами та карта використовують загальну чергу персонажа. Заміна маршруту, поворот або корекція позиції сервером не скасовують паузу, що залишилася після запиту кроку. Після затримки немає прискореної серії компенсації пропущених кадрів. Очікування підтвердження, перешкоди та поганий зв'язок можуть сповільнити рух.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        UO.PMove(UO.GetX(), UO.GetY(), 20);
-        UO.Print("Actual Z=" + Convert.ToString(UO.GetZ()));
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-predicteddirection"></a>
-## UO.PredictedDirection
-
-[Українська](UO-Topic-movement#uo-predicteddirection) · [Русский](RU-UO-Topic-movement#uo-predicteddirection) · [English](EN-UO-Topic-movement#uo-predicteddirection) · [Deutsch](DE-UO-Topic-movement#uo-predicteddirection) · [Français](FR-UO-Topic-movement#uo-predicteddirection) · [Italiano](IT-UO-Topic-movement#uo-predicteddirection) · [Español](ES-UO-Topic-movement#uo-predicteddirection) · [繁體中文](ZH-TW-UO-Topic-movement#uo-predicteddirection) · [日本語](JA-UO-Topic-movement#uo-predicteddirection) · [한국어](KO-UO-Topic-movement#uo-predicteddirection)
-
-<a name="uo-predicteddirection-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-int UO.PredictedDirection();
-```
-
-Читає прогнозовану сторону напряму після вже поставлених у чергу кроків персонажа.
-
-<a name="uo-predicteddirection-параметри"></a>
-### Параметри
-
-Параметрів немає.
-
-<a name="uo-predicteddirection-повернене-значення"></a>
-### Повернене значення
-
-int напрямки 0..7, без біта бігу. 0 - північ чи відсутність персонажа.
-
-<a name="uo-predicteddirection-поведінка"></a>
-### Поведінка
-
-- Тільки показана у синтаксисі функція UO без аргументів. Немає параметрів target, serial, type, мети, дистанції або timeout. Число не bool, ID або запис tile: 1 не означає досягнення мети.
-- GetEndPosition читає X/Y/Z/напрямок останнього вже доданого Mobile.Step. При порожній черзі читає поточне положення/напрямок персонажа. Це читання O(1): крок не витягується, рух та пакет не відправляються, маршрут не розраховується, досягнення команда не чекає.
-- Напрямки світу: 0 північ, 1 північний схід, 2 схід, 3 південний схід, 4 південь, 5 південний захід, 6 захід, 7 північний захід. Ізометричний екран. Direction.Mask прибирає прапор бігу; швидкість не повертається.
-- Це локальний прогноз, що не підтверджене прибуття. Нові/завершені кроки, відмова сервера, очищення черги або телепорт можуть його змінити. Окремі виклики компонентів не є атомарними; збіг X не доводить збіг Y/Z або підтвердження сервера.
-- Invoke виконує читання на ігровому потоці; з робочого потоку очікується обробка запиту менеджером. Скасування скрипта перериває очікування. Паузи та додаткові запити мережі не додаються.
-- Зовнішні реалізації IApiBridge без IPredictedMovementBridge зберігають запасне читання поточних координат/напряму. Classic UO реалізує інтерфейс з урахуванням черги.
-
-<a name="uo-predicteddirection-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-predicteddirection-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
-
-```csharp
-var result = UO.PredictedDirection();
-UO.Print("PredictedDirection: " + Convert.ToString(result));
-```
-
-<a name="uo-predicteddirection-1-прочитати-один-компонент---прямий-скрипт"></a>
-#### 1. Прочитати один компонент - прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- predicted зберігає один виклик без аргументів; Convert.ToString форматує число для журналу.
-
-```csharp
-var predicted = UO.PredictedDirection();
-UO.Print("Predicted: " + Convert.ToString(predicted));
-```
-
-<a name="uo-predicteddirection-2-спостерігати-зміну-прогнозу--функція-сценарію"></a>
-#### 2. Спостерігати зміну прогнозу – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- UO.Wait(100) призупиняє приклад на 100 мс. before і after можуть збігтися навіть за проміжному русі; ці читання рух не запускають.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.PredictedDirection();
-    await Delay(100);
-    var after = UO.PredictedDirection();
-    if (Truth(before != after))
-    {
-        UO.Print("Prediction changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-    }
-
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-predicteddirection-3-повна-функція-порівняння---клас-сценарію"></a>
-#### 3. Повна функція порівняння - клас сценарію
-
-**Параметри та порядок виконання:**
-
-- expected - приклад координати/висоти/напряму, не аргумент нативної команди. PredictionEquals перевіряє UO.Self(), читає значення один раз і повертає 1 (умова виконано) при рівності, інакше 0 (умова не виконано). Весь код функції показано нижче Main. Збіг одного компонента означає прибуття.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(PredictionEquals(4)) == true))
-        {
-            UO.Print("Queued endpoint matches this component");
-        }
-        else
-        {
-            UO.Print("Different component or no player");
-        }
-
-        return null;
-    }
-
-    dynamic PredictionEquals(dynamic expected)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var predicted = UO.PredictedDirection();
-        return Truth(predicted == expected);
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-predictedx"></a>
-## UO.PredictedX
-
-[Українська](UO-Topic-movement#uo-predictedx) · [Русский](RU-UO-Topic-movement#uo-predictedx) · [English](EN-UO-Topic-movement#uo-predictedx) · [Deutsch](DE-UO-Topic-movement#uo-predictedx) · [Français](FR-UO-Topic-movement#uo-predictedx) · [Italiano](IT-UO-Topic-movement#uo-predictedx) · [Español](ES-UO-Topic-movement#uo-predictedx) · [繁體中文](ZH-TW-UO-Topic-movement#uo-predictedx) · [日本語](JA-UO-Topic-movement#uo-predictedx) · [한국어](KO-UO-Topic-movement#uo-predictedx)
-
-<a name="uo-predictedx-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-int UO.PredictedX();
-```
-
-Читає прогнозовану координату X після вже поставлених у чергу кроків персонажа.
-
-<a name="uo-predictedx-параметри"></a>
-### Параметри
-
-Параметрів немає.
-
-<a name="uo-predictedx-повернене-значення"></a>
-### Повернене значення
-
-int X у клітинках картки. 0 - допустима координата або відсутність персонажа.
-
-<a name="uo-predictedx-поведінка"></a>
-### Поведінка
-
-- Тільки показана у синтаксисі функція UO без аргументів. Немає параметрів target, serial, type, мети, дистанції або timeout. Число не bool, ID або запис tile: 1 не означає досягнення мети.
-- GetEndPosition читає X/Y/Z/напрямок останнього вже доданого Mobile.Step. При порожній черзі читає поточне положення/напрямок персонажа. Це читання O(1): крок не витягується, рух та пакет не відправляються, маршрут не розраховується, досягнення команда не чекає.
-- X і Y — координати світу/карти, не пікселі гампа контейнера. Z — висота, не номер поверху. Повертається один компонент, не масив і не кінцева ціль усього маршруту.
-- Це локальний прогноз, що не підтверджене прибуття. Нові/завершені кроки, відмова сервера, очищення черги або телепорт можуть його змінити. Окремі виклики компонентів не є атомарними; збіг X не доводить збіг Y/Z або підтвердження сервера.
-- Invoke виконує читання на ігровому потоці; з робочого потоку очікується обробка запиту менеджером. Скасування скрипта перериває очікування. Паузи та додаткові запити мережі не додаються.
-- Зовнішні реалізації IApiBridge без IPredictedMovementBridge зберігають запасне читання поточних координат/напряму. Classic UO реалізує інтерфейс з урахуванням черги.
-
-<a name="uo-predictedx-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-predictedx-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
-
-```csharp
-var result = UO.PredictedX();
-UO.Print("PredictedX: " + Convert.ToString(result));
-```
-
-<a name="uo-predictedx-1-прочитати-один-компонент---прямий-скрипт"></a>
-#### 1. Прочитати один компонент - прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- predicted зберігає один виклик без аргументів; Convert.ToString форматує число для журналу.
-
-```csharp
-var predicted = UO.PredictedX();
-UO.Print("Predicted: " + Convert.ToString(predicted));
-```
-
-<a name="uo-predictedx-2-спостерігати-зміну-прогнозу--функція-сценарію"></a>
-#### 2. Спостерігати зміну прогнозу – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- UO.Wait(100) призупиняє приклад на 100 мс. before і after можуть збігтися навіть за проміжному русі; ці читання рух не запускають.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.PredictedX();
-    await Delay(100);
-    var after = UO.PredictedX();
-    if (Truth(before != after))
-    {
-        UO.Print("Prediction changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-    }
-
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-predictedx-3-повна-функція-порівняння---клас-сценарію"></a>
-#### 3. Повна функція порівняння - клас сценарію
-
-**Параметри та порядок виконання:**
-
-- expected - приклад координати/висоти/напряму, не аргумент нативної команди. PredictionEquals перевіряє UO.Self(), читає значення один раз і повертає 1 (умова виконано) при рівності, інакше 0 (умова не виконано). Весь код функції показано нижче Main. Збіг одного компонента означає прибуття.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(PredictionEquals(1445)) == true))
-        {
-            UO.Print("Queued endpoint matches this component");
-        }
-        else
-        {
-            UO.Print("Different component or no player");
-        }
-
-        return null;
-    }
-
-    dynamic PredictionEquals(dynamic expected)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var predicted = UO.PredictedX();
-        return Truth(predicted == expected);
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-predictedy"></a>
-## UO.PredictedY
-
-[Українська](UO-Topic-movement#uo-predictedy) · [Русский](RU-UO-Topic-movement#uo-predictedy) · [English](EN-UO-Topic-movement#uo-predictedy) · [Deutsch](DE-UO-Topic-movement#uo-predictedy) · [Français](FR-UO-Topic-movement#uo-predictedy) · [Italiano](IT-UO-Topic-movement#uo-predictedy) · [Español](ES-UO-Topic-movement#uo-predictedy) · [繁體中文](ZH-TW-UO-Topic-movement#uo-predictedy) · [日本語](JA-UO-Topic-movement#uo-predictedy) · [한국어](KO-UO-Topic-movement#uo-predictedy)
-
-<a name="uo-predictedy-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-int UO.PredictedY();
-```
-
-Читає прогнозовану координату Y після вже поставлених у чергу кроків персонажа.
-
-<a name="uo-predictedy-параметри"></a>
-### Параметри
-
-Параметрів немає.
-
-<a name="uo-predictedy-повернене-значення"></a>
-### Повернене значення
-
-int Y у клітинках картки. 0 - допустима координата або відсутність персонажа.
-
-<a name="uo-predictedy-поведінка"></a>
-### Поведінка
-
-- Тільки показана у синтаксисі функція UO без аргументів. Немає параметрів target, serial, type, мети, дистанції або timeout. Число не bool, ID або запис tile: 1 не означає досягнення мети.
-- GetEndPosition читає X/Y/Z/напрямок останнього вже доданого Mobile.Step. При порожній черзі читає поточне положення/напрямок персонажа. Це читання O(1): крок не витягується, рух та пакет не відправляються, маршрут не розраховується, досягнення команда не чекає.
-- X і Y — координати світу/карти, не пікселі гампа контейнера. Z — висота, не номер поверху. Повертається один компонент, не масив і не кінцева ціль усього маршруту.
-- Це локальний прогноз, що не підтверджене прибуття. Нові/завершені кроки, відмова сервера, очищення черги або телепорт можуть його змінити. Окремі виклики компонентів не є атомарними; збіг X не доводить збіг Y/Z або підтвердження сервера.
-- Invoke виконує читання на ігровому потоці; з робочого потоку очікується обробка запиту менеджером. Скасування скрипта перериває очікування. Паузи та додаткові запити мережі не додаються.
-- Зовнішні реалізації IApiBridge без IPredictedMovementBridge зберігають запасне читання поточних координат/напряму. Classic UO реалізує інтерфейс з урахуванням черги.
-
-<a name="uo-predictedy-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-predictedy-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
-
-```csharp
-var result = UO.PredictedY();
-UO.Print("PredictedY: " + Convert.ToString(result));
-```
-
-<a name="uo-predictedy-1-прочитати-один-компонент---прямий-скрипт"></a>
-#### 1. Прочитати один компонент - прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- predicted зберігає один виклик без аргументів; Convert.ToString форматує число для журналу.
-
-```csharp
-var predicted = UO.PredictedY();
-UO.Print("Predicted: " + Convert.ToString(predicted));
-```
-
-<a name="uo-predictedy-2-спостерігати-зміну-прогнозу--функція-сценарію"></a>
-#### 2. Спостерігати зміну прогнозу – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- UO.Wait(100) призупиняє приклад на 100 мс. before і after можуть збігтися навіть за проміжному русі; ці читання рух не запускають.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.PredictedY();
-    await Delay(100);
-    var after = UO.PredictedY();
-    if (Truth(before != after))
-    {
-        UO.Print("Prediction changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-    }
-
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-predictedy-3-повна-функція-порівняння---клас-сценарію"></a>
-#### 3. Повна функція порівняння - клас сценарію
-
-**Параметри та порядок виконання:**
-
-- expected - приклад координати/висоти/напряму, не аргумент нативної команди. PredictionEquals перевіряє UO.Self(), читає значення один раз і повертає 1 (умова виконано) при рівності, інакше 0 (умова не виконано). Весь код функції показано нижче Main. Збіг одного компонента означає прибуття.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(PredictionEquals(1690)) == true))
-        {
-            UO.Print("Queued endpoint matches this component");
-        }
-        else
-        {
-            UO.Print("Different component or no player");
-        }
-
-        return null;
-    }
-
-    dynamic PredictionEquals(dynamic expected)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var predicted = UO.PredictedY();
-        return Truth(predicted == expected);
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-predictedz"></a>
-## UO.PredictedZ
-
-[Українська](UO-Topic-movement#uo-predictedz) · [Русский](RU-UO-Topic-movement#uo-predictedz) · [English](EN-UO-Topic-movement#uo-predictedz) · [Deutsch](DE-UO-Topic-movement#uo-predictedz) · [Français](FR-UO-Topic-movement#uo-predictedz) · [Italiano](IT-UO-Topic-movement#uo-predictedz) · [Español](ES-UO-Topic-movement#uo-predictedz) · [繁體中文](ZH-TW-UO-Topic-movement#uo-predictedz) · [日本語](JA-UO-Topic-movement#uo-predictedz) · [한국어](KO-UO-Topic-movement#uo-predictedz)
-
-<a name="uo-predictedz-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-int UO.PredictedZ();
-```
-
-Читає прогнозовану висоту Z після поставлених у чергу кроків персонажа.
-
-<a name="uo-predictedz-параметри"></a>
-### Параметри
-
-Параметрів немає.
-
-<a name="uo-predictedz-повернене-значення"></a>
-### Повернене значення
-
-int Z, знакова висота - 128..127; негативне значення зберігається. 0 - допустима висота або відсутність персонажа.
-
-<a name="uo-predictedz-поведінка"></a>
-### Поведінка
-
-- Тільки показана у синтаксисі функція UO без аргументів. Немає параметрів target, serial, type, мети, дистанції або timeout. Число не bool, ID або запис tile: 1 не означає досягнення мети.
-- GetEndPosition читає X/Y/Z/напрямок останнього вже доданого Mobile.Step. При порожній черзі читає поточне положення/напрямок персонажа. Це читання O(1): крок не витягується, рух та пакет не відправляються, маршрут не розраховується, досягнення команда не чекає.
-- X і Y — координати світу/карти, не пікселі гампа контейнера. Z — висота, не номер поверху. Повертається один компонент, не масив і не кінцева ціль усього маршруту.
-- Це локальний прогноз, що не підтверджене прибуття. Нові/завершені кроки, відмова сервера, очищення черги або телепорт можуть його змінити. Окремі виклики компонентів не є атомарними; збіг X не доводить збіг Y/Z або підтвердження сервера.
-- Invoke виконує читання на ігровому потоці; з робочого потоку очікується обробка запиту менеджером. Скасування скрипта перериває очікування. Паузи та додаткові запити мережі не додаються.
-- Зовнішні реалізації IApiBridge без IPredictedMovementBridge зберігають запасне читання поточних координат/напряму. Classic UO реалізує інтерфейс з урахуванням черги.
-
-<a name="uo-predictedz-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-predictedz-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
-
-```csharp
-var result = UO.PredictedZ();
-UO.Print("PredictedZ: " + Convert.ToString(result));
-```
-
-<a name="uo-predictedz-1-прочитати-один-компонент---прямий-скрипт"></a>
-#### 1. Прочитати один компонент - прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- predicted зберігає один виклик без аргументів; Convert.ToString форматує число для журналу.
-
-```csharp
-var predicted = UO.PredictedZ();
-UO.Print("Predicted: " + Convert.ToString(predicted));
-```
-
-<a name="uo-predictedz-2-спостерігати-зміну-прогнозу--функція-сценарію"></a>
-#### 2. Спостерігати зміну прогнозу – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- UO.Wait(100) призупиняє приклад на 100 мс. before і after можуть збігтися навіть за проміжному русі; ці читання рух не запускають.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.PredictedZ();
-    await Delay(100);
-    var after = UO.PredictedZ();
-    if (Truth(before != after))
-    {
-        UO.Print("Prediction changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-    }
-
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-predictedz-3-повна-функція-порівняння---клас-сценарію"></a>
-#### 3. Повна функція порівняння - клас сценарію
-
-**Параметри та порядок виконання:**
-
-- expected - приклад координати/висоти/напряму, не аргумент нативної команди. PredictionEquals перевіряє UO.Self(), читає значення один раз і повертає 1 (умова виконано) при рівності, інакше 0 (умова не виконано). Весь код функції показано нижче Main. Збіг одного компонента означає прибуття.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(PredictionEquals(-4)) == true))
-        {
-            UO.Print("Queued endpoint matches this component");
-        }
-        else
-        {
-            UO.Print("Different component or no player");
-        }
-
-        return null;
-    }
-
-    dynamic PredictionEquals(dynamic expected)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var predicted = UO.PredictedZ();
-        return Truth(predicted == expected);
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

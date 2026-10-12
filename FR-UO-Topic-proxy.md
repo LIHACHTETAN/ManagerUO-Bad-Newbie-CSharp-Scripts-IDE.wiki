@@ -111,8 +111,8 @@ return UO.ProxyIP();
 - Le tableau contient deux adresses résolues avec une correspondance exacte. La boucle compare le nom configuré uniquement si UseProxy == 1 et renvoie 1 s'il y a une correspondance, sinon 0. Replace the names with your own. Il s'agit d'une vérification de la configuration et non de l'authenticité du proxy distant.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] allowed = new dynamic[checked((int)(1) + 1)];
     allowed[0] = "proxy.example.invalid";
@@ -147,7 +147,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequireRoute reçoit l'adresse="proxy.example.invalid", port=1080. Vérifie les trois paramètres jusqu'à UO.Connect. Un décalage donne 0 sans connexion. Le match demande à se connecter et donne 1 ; Il s'agit d'une demande et non d'une confirmation d'entrée dans le jeu. Remplacez les deux fiches ; UO.Connected vérifier séparément.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -164,7 +164,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequireRoute("proxy.example.invalid", 1080);
         return null;
@@ -189,6 +189,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-proxyip-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-proxyip-uoproxyip--uoproxyip"></a>
+#### `UO.ProxyIP()` — `UO.ProxyIP()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `dynamic` / `Any`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-5#helper-553e956dc1c03feb).
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "proxyip": return new InjectionValue((bridge as IProxyMetadataBridge)?.ProxyAddress ?? string.Empty);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -257,8 +281,8 @@ return UO.ProxyPort();
 - RouteLabel construit la signature de la route configurée : adresse:port ou « direct » pour une connexion directe. Le login et le mot de passe ne sont pas lisibles.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     return RouteLabel();
     return null;
@@ -285,7 +309,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequireRoute reçoit l'adresse="proxy.example.invalid", port=1080. Vérifie les trois paramètres jusqu'à UO.Connect. Un décalage donne 0 sans connexion. Le match demande à se connecter et donne 1 ; Il s'agit d'une demande et non d'une confirmation d'entrée dans le jeu. Remplacez les deux fiches ; UO.Connected vérifier séparément.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -302,7 +326,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequireRoute("proxy.example.invalid", 1080);
         return null;
@@ -327,6 +351,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-proxyport-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-proxyport-uoproxyport--uoproxyport"></a>
+#### `UO.ProxyPort()` — `UO.ProxyPort()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `dynamic` / `Any`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-9#helper-9bb9af5afb96e1a3).
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "proxyport": return new InjectionValue((bridge as IProxyMetadataBridge)?.ProxyPort ?? 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -395,8 +443,8 @@ return UO.UseProxy();
 - RouteLabel construit la signature de la route configurée : adresse:port ou « direct » pour une connexion directe. Le login et le mot de passe ne sont pas lisibles.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     return RouteLabel();
     return null;
@@ -423,7 +471,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequireRoute reçoit l'adresse="proxy.example.invalid", port=1080. Vérifie les trois paramètres jusqu'à UO.Connect. Un décalage donne 0 sans connexion. Le match demande à se connecter et donne 1 ; Il s'agit d'une demande et non d'une confirmation d'entrée dans le jeu. Remplacez les deux fiches ; UO.Connected vérifier séparément.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -440,7 +488,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequireRoute("proxy.example.invalid", 1080);
         return null;
@@ -465,3 +513,27 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-useproxy-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-useproxy-uouseproxy--uouseproxy"></a>
+#### `UO.UseProxy()` — `UO.UseProxy()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `dynamic` / `Any`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-D#helper-d6e629239f63f115).
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "useproxy": return new InjectionValue((bridge as IProxyMetadataBridge)?.UsesProxy == true ? 1 : 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

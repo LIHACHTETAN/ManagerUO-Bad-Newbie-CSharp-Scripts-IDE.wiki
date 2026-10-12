@@ -121,8 +121,8 @@ UO.BookClearText();
 - Tutti gli esempi presuppongono che il libro richiesto sia già aperto, che le pagine richieste siano state ricevute e che il libro sia in fase di modifica per la registrazione. I numeri 1, 2 e 3 sono i numeri di pagina; assicurati che esistano. I testi/nomi sono a scopo dimostrativo.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.BookClearText();
     UO.BookSetHeader("New expedition", "Alice");
@@ -139,7 +139,7 @@ async Task<object?> RunScenarioAsync()
 - Tutti gli esempi presuppongono che il libro richiesto sia già aperto, che le pagine richieste siano state ricevute e che il libro sia in fase di modifica per la registrazione. I numeri 1, 2 e 3 sono i numeri di pagina; assicurati che esistano. I testi/nomi sono a scopo dimostrativo.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -156,7 +156,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ResetNotebook("Supply list", "Alice", "Bandages" + Chr(10) + "Food");
         return null;
@@ -173,6 +173,37 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-bookcleartext-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-bookcleartext-uobookcleartext--uobookcleartext"></a>
+#### `UO.BookClearText()` — `UO.BookClearText()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-E#helper-e3eab5e7c1bde597).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookClearText`](IT-Runtime-Helpers-4#helper-4db928076a593dac): `bridge.BookClearText()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "bookcleartext":
+
+                    state.BookPages.Clear();
+
+                    bridge.BookClearText();
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-bookgetpagetext"></a>
@@ -184,7 +215,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-dynamic UO.BookGetPageText(object? arg0);
+dynamic UO.BookGetPageText(object? page);
 ```
 
 Legge il testo di una pagina dell'ultimo libro aperto.
@@ -192,7 +223,7 @@ Legge il testo di una pagina dell'ultimo libro aperto.
 <a name="uo-bookgetpagetext-parametri"></a>
 ### Parametri
 
-- `Page` — Numero di pagina da 1, non serial libro. Il limite superiore è il numero di pagine segnalate dal server.
+- `page` — Numero di pagina da 1, non serial libro. Il limite superiore è il numero di pagine segnalate dal server.
 
 <a name="uo-bookgetpagetext-valore-restituito"></a>
 ### Valore restituito
@@ -248,8 +279,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Tutti gli esempi presuppongono che il libro richiesto sia già aperto, che le pagine richieste siano state ricevute e che il libro sia in fase di modifica per la registrazione. I numeri 1, 2 e 3 sono i numeri di pagina; assicurati che esistano. I testi/nomi sono a scopo dimostrativo.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var firstPage = UO.BookGetPageText(1);
     if (Truth(firstPage != ""))
@@ -271,7 +302,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Tutti gli esempi presuppongono che il libro richiesto sia già aperto, che le pagine richieste siano state ricevute e che il libro sia in fase di modifica per la registrazione. I numeri 1, 2 e 3 sono i numeri di pagina; assicurati che esistano. I testi/nomi sono a scopo dimostrativo.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -288,7 +319,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ReplaceCampNote(2);
         return null;
@@ -307,6 +338,48 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-bookgetpagetext-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-bookgetpagetext-uobookgetpagetextpage--uobookgetpagetextany"></a>
+#### `UO.BookGetPageText(page)` — `UO.BookGetPageText(Any)`
+
+**Parametri:** `page` (Any)
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-4#helper-465000504b0a8abf).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookGetPageText`](IT-Runtime-Helpers-B#helper-b3e14f363e684ee9): `bridge.BookGetPageText(pageNumber)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "bookgetpagetext":
+
+                {
+
+                    int pageNumber = Math.Max(1, Arg(0));
+
+                    string liveText = bridge.BookGetPageText(pageNumber);
+
+                    if (!string.IsNullOrEmpty(liveText))
+
+                        return new InjectionValue(liveText);
+
+                    int page = pageNumber - 1;
+
+                    return new InjectionValue(page < state.BookPages.Count ? state.BookPages[page] : string.Empty);
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-booksetheader"></a>
@@ -318,7 +391,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.BookSetHeader(object? arg0, object? arg1);
+void UO.BookSetHeader(object? title, object? author);
 ```
 
 Specifica il titolo e l'autore del libro modificabile aperto.
@@ -326,8 +399,8 @@ Specifica il titolo e l'autore del libro modificabile aperto.
 <a name="uo-booksetheader-parametri"></a>
 ### Parametri
 
-- `Title` - Titolo; L'editor grafico e il comando salvano i primi caratteri 47.
-- `Author` — Autore; I primi caratteri 29 vengono salvati.
+- `title` - Titolo; L'editor grafico e il comando salvano i primi caratteri 47.
+- `author` — Autore; I primi caratteri 29 vengono salvati.
 
 <a name="uo-booksetheader-valore-restituito"></a>
 ### Valore restituito
@@ -377,8 +450,8 @@ UO.BookSetHeader("Mining route", "Alice");
 - Tutti gli esempi presuppongono che il libro richiesto sia già aperto, che le pagine richieste siano state ricevute e che il libro sia in fase di modifica per la registrazione. I numeri 1, 2 e 3 sono i numeri di pagina; assicurati che esistano. I testi/nomi sono a scopo dimostrativo.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var route = "Northern mine";
     var author = "Alice";
@@ -396,7 +469,7 @@ async Task<object?> RunScenarioAsync()
 - La funzione ausiliaria è data integralmente. Il suo true significa eseguire solo il controllo e la chiamata locale; non restituisce conferma dell'avvenuta registrazione da parte del server.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -413,7 +486,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var requested = SetNotebookHeader("Supply list", "Alice");
         return null;
@@ -435,6 +508,40 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-booksetheader-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-booksetheader-uobooksetheadertitle-author--uobooksetheaderanyany"></a>
+#### `UO.BookSetHeader(title, author)` — `UO.BookSetHeader(Any,Any)`
+
+**Parametri:** `title` (Any), `author` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-5#helper-579aec939d22a9b8).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookSetHeader`](IT-Runtime-Helpers-4#helper-49eba810446d32e3): `bridge.BookSetHeader(state.BookTitle, state.BookAuthor)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "booksetheader":
+
+                    state.BookTitle = Text(0);
+
+                    state.BookAuthor = Text(1);
+
+                    bridge.BookSetHeader(state.BookTitle, state.BookAuthor);
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-booksetpagetext"></a>
@@ -446,7 +553,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.BookSetPageText(object? arg0, object? arg1);
+void UO.BookSetPageText(object? page, object? text);
 ```
 
 Sostituisce il testo di una pagina di un libro modificabile aperto.
@@ -454,8 +561,8 @@ Sostituisce il testo di una pagina di un libro modificabile aperto.
 <a name="uo-booksetpagetext-parametri"></a>
 ### Parametri
 
-- `Page` — Numero di pagina da 1, non serial libro. Il limite superiore è il numero di pagine segnalate dal server.
-- `Text` — Testo. Le linee sono separate da Chr(10); Chr(13) viene rimosso. Fino a 10 righe per pagina e 53 caratteri per riga. Il carattere null è vietato.
+- `page` — Numero di pagina da 1, non serial libro. Il limite superiore è il numero di pagine segnalate dal server.
+- `text` — Testo. Le linee sono separate da Chr(10); Chr(13) viene rimosso. Fino a 10 righe per pagina e 53 caratteri per riga. Il carattere null è vietato.
 
 <a name="uo-booksetpagetext-valore-restituito"></a>
 ### Valore restituito
@@ -505,8 +612,8 @@ UO.BookSetPageText(2, "Camp A");
 - Tutti gli esempi presuppongono che il libro richiesto sia già aperto, che le pagine richieste siano state ricevute e che il libro sia in fase di modifica per la registrazione. I numeri 1, 2 e 3 sono i numeri di pagina; assicurati che esistano. I testi/nomi sono a scopo dimostrativo.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.BookSetPageText(1, "Supplies" + Chr(10) + "Bandages" + Chr(10) + "Food");
     return null;
@@ -524,7 +631,7 @@ string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 - La funzione ausiliaria è data integralmente. Il suo true significa eseguire solo il controllo e la chiamata locale; non restituisce conferma dell'avvenuta registrazione da parte del server.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -541,7 +648,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var requested = AppendNote(1, "Return before night");
         return null;
@@ -592,6 +699,47 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-booksetpagetext-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-booksetpagetext-uobooksetpagetextpage-text--uobooksetpagetextanyany"></a>
+#### `UO.BookSetPageText(page, text)` — `UO.BookSetPageText(Any,Any)`
+
+**Parametri:** `page` (Any), `text` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-1#helper-1e19e43953f9ca87).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookSetPageText`](IT-Runtime-Helpers-7#helper-73460fb3f74c0e45): `bridge.BookSetPageText(page + 1, state.BookPages[page])`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "booksetpagetext":
+
+                {
+
+                    int page = Math.Max(0, Arg(0) - 1);
+
+                    while (state.BookPages.Count <= page) state.BookPages.Add(string.Empty);
+
+                    state.BookPages[page] = Text(1);
+
+                    bridge.BookSetPageText(page + 1, state.BookPages[page]);
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-booksettext"></a>
@@ -603,7 +751,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.BookSetText(object? arg0);
+void UO.BookSetText(object? text);
 ```
 
 Scrive il testo dalla prima pagina di un libro modificabile aperto.
@@ -611,7 +759,7 @@ Scrive il testo dalla prima pagina di un libro modificabile aperto.
 <a name="uo-booksettext-parametri"></a>
 ### Parametri
 
-- `Text` — Testo. Le linee sono separate da Chr(10); Chr(13) viene rimosso. Fino a 10 righe per pagina e 53 caratteri per riga. Il carattere null è vietato.
+- `text` — Testo. Le linee sono separate da Chr(10); Chr(13) viene rimosso. Fino a 10 righe per pagina e 53 caratteri per riga. Il carattere null è vietato.
 
 <a name="uo-booksettext-valore-restituito"></a>
 ### Valore restituito
@@ -664,8 +812,8 @@ string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 - Tutti gli esempi presuppongono che il libro richiesto sia già aperto, che le pagine richieste siano state ricevute e che il libro sia in fase di modifica per la registrazione. I numeri 1, 2 e 3 sono i numeri di pagina; assicurati che esistano. I testi/nomi sono a scopo dimostrativo.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.BookSetText("Camp A" + Chr(12) + "Camp B" + Chr(12) + "Return home");
     return null;
@@ -682,7 +830,7 @@ string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 - Tutti gli esempi presuppongono che il libro richiesto sia già aperto, che le pagine richieste siano state ricevute e che il libro sia in fase di modifica per la registrazione. I numeri 1, 2 e 3 sono i numeri di pagina; assicurati che esistano. I testi/nomi sono a scopo dimostrativo.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -699,7 +847,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         WriteRoute("Northern mine", "Bring bandages");
         return null;
@@ -715,3 +863,43 @@ class ScriptScenario
     string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-booksettext-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-booksettext-uobooksettexttext--uobooksettextany"></a>
+#### `UO.BookSetText(text)` — `UO.BookSetText(Any)`
+
+**Parametri:** `text` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-B#helper-b2e2c2aba8883238).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookSetText`](IT-Runtime-Helpers-0#helper-0c15188c1ae2b350): `bridge.BookSetText(bookText)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "booksettext":
+
+                {
+
+                    string bookText = Text(0) ?? string.Empty;
+
+                    state.BookPages.Clear();
+
+                    state.BookPages.AddRange(bookText.Split(new[] { '\f' }, StringSplitOptions.None));
+
+                    bridge.BookSetText(bookText);
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

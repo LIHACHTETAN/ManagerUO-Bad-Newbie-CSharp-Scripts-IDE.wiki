@@ -49,7 +49,7 @@ Lee el valor registrado del carácter/estado del cliente actual o del tiempo de 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](ES-UO-Topic-character-Part-2#uo-hidden)
+### [UO.Hidden](ES-UO-Topic-character-Part-3#uo-hidden)
 
 [Personaje](ES-UO-Topic-character)
 
@@ -84,14 +84,14 @@ el móvil está oculto (invisible), false en caso contrario.
 el móvil está envenenado, false en caso contrario.
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](ES-UO-Topic-character-Part-3#uo-poison)
+### [UO.Poison](ES-UO-Topic-character-Part-4#uo-poison)
 
 [Personaje](ES-UO-Topic-character)
 
 Aplica envenenamiento de habilidad a la botella de veneno y al objeto.
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](ES-UO-Topic-character-Part-3#uo-poisoned)
+### [UO.Poisoned](ES-UO-Topic-character-Part-4#uo-poisoned)
 
 [Personaje](ES-UO-Topic-character)
 

@@ -121,8 +121,8 @@ UO.BookClearText();
 - 所有範例都假設所需的書籍已打開，所需的頁面已收到，並且正在編輯該書籍以進行記錄。數字1、2和3是頁碼；確保它們存在。文本/名称用于演示目的。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.BookClearText();
     UO.BookSetHeader("New expedition", "Alice");
@@ -139,7 +139,7 @@ async Task<object?> RunScenarioAsync()
 - 所有範例都假設所需的書籍已打開，所需的頁面已收到，並且正在編輯該書籍以進行記錄。數字1、2和3是頁碼；確保它們存在。文本/名称用于演示目的。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -156,7 +156,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ResetNotebook("Supply list", "Alice", "Bandages" + Chr(10) + "Food");
         return null;
@@ -173,6 +173,37 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-bookcleartext-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-bookcleartext-uobookcleartext--uobookcleartext"></a>
+#### `UO.BookClearText()` — `UO.BookClearText()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#helper-e3eab5e7c1bde597).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookClearText`](ZH-TW-Runtime-Helpers-4#helper-4db928076a593dac): `bridge.BookClearText()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "bookcleartext":
+
+                    state.BookPages.Clear();
+
+                    bridge.BookClearText();
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-bookgetpagetext"></a>
@@ -184,7 +215,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-dynamic UO.BookGetPageText(object? arg0);
+dynamic UO.BookGetPageText(object? page);
 ```
 
 閱讀最後打開的一本書的一頁文字。
@@ -192,7 +223,7 @@ dynamic UO.BookGetPageText(object? arg0);
 <a name="uo-bookgetpagetext-參數"></a>
 ### 參數
 
-- `Page` — 1 的頁碼，而非 serial 書。上限是伺服器報告的頁數。
+- `page` — 1 的頁碼，而非 serial 書。上限是伺服器報告的頁數。
 
 <a name="uo-bookgetpagetext-傳回值"></a>
 ### 傳回值
@@ -248,8 +279,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 所有範例都假設所需的書籍已打開，所需的頁面已收到，並且正在編輯該書籍以進行記錄。數字1、2和3是頁碼；確保它們存在。文本/名称用于演示目的。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var firstPage = UO.BookGetPageText(1);
     if (Truth(firstPage != ""))
@@ -271,7 +302,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 所有範例都假設所需的書籍已打開，所需的頁面已收到，並且正在編輯該書籍以進行記錄。數字1、2和3是頁碼；確保它們存在。文本/名称用于演示目的。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -288,7 +319,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ReplaceCampNote(2);
         return null;
@@ -307,6 +338,48 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-bookgetpagetext-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-bookgetpagetext-uobookgetpagetextpage--uobookgetpagetextany"></a>
+#### `UO.BookGetPageText(page)` — `UO.BookGetPageText(Any)`
+
+**參數:** `page` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-4#helper-465000504b0a8abf).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookGetPageText`](ZH-TW-Runtime-Helpers-B#helper-b3e14f363e684ee9): `bridge.BookGetPageText(pageNumber)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "bookgetpagetext":
+
+                {
+
+                    int pageNumber = Math.Max(1, Arg(0));
+
+                    string liveText = bridge.BookGetPageText(pageNumber);
+
+                    if (!string.IsNullOrEmpty(liveText))
+
+                        return new InjectionValue(liveText);
+
+                    int page = pageNumber - 1;
+
+                    return new InjectionValue(page < state.BookPages.Count ? state.BookPages[page] : string.Empty);
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-booksetheader"></a>
@@ -318,7 +391,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.BookSetHeader(object? arg0, object? arg1);
+void UO.BookSetHeader(object? title, object? author);
 ```
 
 指定開啟的可編輯書籍的標題和作者。
@@ -326,8 +399,8 @@ void UO.BookSetHeader(object? arg0, object? arg1);
 <a name="uo-booksetheader-參數"></a>
 ### 參數
 
-- `Title`——標題；圖形編輯器和命令保存前 47 字元。
-- `Author`——作者；前 29 字符被保存。
+- `title`——標題；圖形編輯器和命令保存前 47 字元。
+- `author`——作者；前 29 字符被保存。
 
 <a name="uo-booksetheader-傳回值"></a>
 ### 傳回值
@@ -377,8 +450,8 @@ UO.BookSetHeader("Mining route", "Alice");
 - 所有範例都假設所需的書籍已打開，所需的頁面已收到，並且正在編輯該書籍以進行記錄。數字1、2和3是頁碼；確保它們存在。文本/名称用于演示目的。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var route = "Northern mine";
     var author = "Alice";
@@ -396,7 +469,7 @@ async Task<object?> RunScenarioAsync()
 - 輔助功能完整給出。 true 表示只進行本機檢查和呼叫；它不會傳回伺服器對錄製的確認。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -413,7 +486,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var requested = SetNotebookHeader("Supply list", "Alice");
         return null;
@@ -435,6 +508,40 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-booksetheader-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-booksetheader-uobooksetheadertitle-author--uobooksetheaderanyany"></a>
+#### `UO.BookSetHeader(title, author)` — `UO.BookSetHeader(Any,Any)`
+
+**參數:** `title` (Any), `author` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-5#helper-579aec939d22a9b8).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookSetHeader`](ZH-TW-Runtime-Helpers-4#helper-49eba810446d32e3): `bridge.BookSetHeader(state.BookTitle, state.BookAuthor)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "booksetheader":
+
+                    state.BookTitle = Text(0);
+
+                    state.BookAuthor = Text(1);
+
+                    bridge.BookSetHeader(state.BookTitle, state.BookAuthor);
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-booksetpagetext"></a>
@@ -446,7 +553,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.BookSetPageText(object? arg0, object? arg1);
+void UO.BookSetPageText(object? page, object? text);
 ```
 
 替換已開啟的可編輯書籍的一頁文字。
@@ -454,8 +561,8 @@ void UO.BookSetPageText(object? arg0, object? arg1);
 <a name="uo-booksetpagetext-參數"></a>
 ### 參數
 
-- `Page` — 1 的頁碼，而非 serial 書。上限是伺服器報告的頁數。
-- `Text` — 文本。行由 Chr(10) ​​分隔； Chr(13) 被刪除。每頁最多 10 行，每行最多 53 個字元。禁止使用空字符。
+- `page` — 1 的頁碼，而非 serial 書。上限是伺服器報告的頁數。
+- `text` — 文本。行由 Chr(10) ​​分隔； Chr(13) 被刪除。每頁最多 10 行，每行最多 53 個字元。禁止使用空字符。
 
 <a name="uo-booksetpagetext-傳回值"></a>
 ### 傳回值
@@ -505,8 +612,8 @@ UO.BookSetPageText(2, "Camp A");
 - 所有範例都假設所需的書籍已打開，所需的頁面已收到，並且正在編輯該書籍以進行記錄。數字1、2和3是頁碼；確保它們存在。文本/名称用于演示目的。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.BookSetPageText(1, "Supplies" + Chr(10) + "Bandages" + Chr(10) + "Food");
     return null;
@@ -524,7 +631,7 @@ string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 - 輔助功能完整給出。 true 表示只進行本機檢查和呼叫；它不會傳回伺服器對錄製的確認。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -541,7 +648,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var requested = AppendNote(1, "Return before night");
         return null;
@@ -592,6 +699,47 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-booksetpagetext-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-booksetpagetext-uobooksetpagetextpage-text--uobooksetpagetextanyany"></a>
+#### `UO.BookSetPageText(page, text)` — `UO.BookSetPageText(Any,Any)`
+
+**參數:** `page` (Any), `text` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-1#helper-1e19e43953f9ca87).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookSetPageText`](ZH-TW-Runtime-Helpers-7#helper-73460fb3f74c0e45): `bridge.BookSetPageText(page + 1, state.BookPages[page])`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "booksetpagetext":
+
+                {
+
+                    int page = Math.Max(0, Arg(0) - 1);
+
+                    while (state.BookPages.Count <= page) state.BookPages.Add(string.Empty);
+
+                    state.BookPages[page] = Text(1);
+
+                    bridge.BookSetPageText(page + 1, state.BookPages[page]);
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-booksettext"></a>
@@ -603,7 +751,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.BookSetText(object? arg0);
+void UO.BookSetText(object? text);
 ```
 
 從打開的可編輯書籍的第一頁寫入文字。
@@ -611,7 +759,7 @@ void UO.BookSetText(object? arg0);
 <a name="uo-booksettext-參數"></a>
 ### 參數
 
-- `Text` — 文本。行由 Chr(10) ​​分隔； Chr(13) 被刪除。每頁最多 10 行，每行最多 53 個字元。禁止使用空字符。
+- `text` — 文本。行由 Chr(10) ​​分隔； Chr(13) 被刪除。每頁最多 10 行，每行最多 53 個字元。禁止使用空字符。
 
 <a name="uo-booksettext-傳回值"></a>
 ### 傳回值
@@ -664,8 +812,8 @@ string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 - 所有範例都假設所需的書籍已打開，所需的頁面已收到，並且正在編輯該書籍以進行記錄。數字1、2和3是頁碼；確保它們存在。文本/名称用于演示目的。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.BookSetText("Camp A" + Chr(12) + "Camp B" + Chr(12) + "Return home");
     return null;
@@ -682,7 +830,7 @@ string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 - 所有範例都假設所需的書籍已打開，所需的頁面已收到，並且正在編輯該書籍以進行記錄。數字1、2和3是頁碼；確保它們存在。文本/名称用于演示目的。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -699,7 +847,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         WriteRoute("Northern mine", "Bring bandages");
         return null;
@@ -715,3 +863,43 @@ class ScriptScenario
     string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-booksettext-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-booksettext-uobooksettexttext--uobooksettextany"></a>
+#### `UO.BookSetText(text)` — `UO.BookSetText(Any)`
+
+**參數:** `text` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-B#helper-b2e2c2aba8883238).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookSetText`](ZH-TW-Runtime-Helpers-0#helper-0c15188c1ae2b350): `bridge.BookSetText(bookText)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "booksettext":
+
+                {
+
+                    string bookText = Text(0) ?? string.Empty;
+
+                    state.BookPages.Clear();
+
+                    state.BookPages.AddRange(bookText.Split(new[] { '\f' }, StringSplitOptions.None));
+
+                    bridge.BookSetText(bookText);
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

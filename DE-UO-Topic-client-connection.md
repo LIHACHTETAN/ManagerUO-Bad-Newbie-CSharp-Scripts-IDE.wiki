@@ -70,8 +70,8 @@ UO.Print(address);
 
 ```csharp
 int UO.CheckLag();
-dynamic UO.CheckLag(object? arg0);
-int UO.CheckLag(object? arg0, object? arg1);
+dynamic UO.CheckLag(object? timeoutMS);
+int UO.CheckLag(object? timeout, object? retries);
 ```
 
 Überprüft, ob innerhalb der vorgegebenen Zeit eine neue Antwort vom Spieleserver empfangen wurde. Praktisch, bevor das Skript nach einer Netzwerkverzögerung fortgesetzt wird.
@@ -140,8 +140,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 250 – Warten auf einen Versuch, 3 – Gesamtzahl der Versuche. Bei Erfolg werden keine weiteren Versuche unternommen; mit 0 wird das Skript nicht fortgesetzt. Dies ist keine 250 ms-Ping-Messung oder drei zusätzliche Wiederholungen.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var responsive = UO.CheckLag(250, 3);
     if (Truth(responsive == 0))
@@ -165,7 +165,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CanContinue(timeoutMs, Versuche) prüft zuerst UO.IsOnline, dann die neueste Antwort. false und 0 sind für dieses Prädikat äquivalent. 500 ms und 2 Versuche werden separat angegeben; Die Funktion löst keine automatische Wiederverbindung aus.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -182,7 +182,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (!(Truth(CanContinue(500, 2))))
         {
@@ -206,6 +206,87 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-checklag-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-checklag-uochecklag--uochecklag"></a>
+#### `UO.CheckLag()` — `UO.CheckLag()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.CheckLag`](DE-Runtime-Helpers-5#helper-5b8ef4d5ca9a4cd5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CheckLag`](DE-Runtime-Helpers-C#helper-c0511d537dcbec22): `bridge.CheckLag(10_000)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int CheckLag() => bridge.CheckLag(10_000);
+```
+
+<a name="uo-checklag-uochecklagtimeoutms--uochecklagany"></a>
+#### `UO.CheckLag(timeoutMS)` — `UO.CheckLag(Any)`
+
+**Parameter:** `timeoutMS` (Any)
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-8#helper-80a2a28531973060).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CheckLag`](DE-Runtime-Helpers-C#helper-c0511d537dcbec22): `bridge.CheckLag(Arg(0, 10_000))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, 10_000)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "checklag": return new InjectionValue(bridge.CheckLag(Arg(0, 10_000)));
+```
+
+<a name="uo-checklag-uochecklagtimeout-retries--uochecklaganyany"></a>
+#### `UO.CheckLag(timeout, retries)` — `UO.CheckLag(Any,Any)`
+
+**Parameter:** `timeout` (Any), `retries` (Any)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.CheckLag`](DE-Runtime-Helpers-7#helper-756e27fce6e13197).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(timeout)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CheckLag`](DE-Runtime-Helpers-C#helper-c0511d537dcbec22): `bridge.CheckLag(timeoutMs)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int CheckLag(InjectionValue timeout, InjectionValue retries)
+
+        {
+
+            int timeoutMs = Math.Max(0, NumberConversions.ToInt(timeout));
+
+            int attempts = Math.Max(1, NumberConversions.ToInt(retries));
+
+            for (int attempt = 0; attempt < attempts; attempt++)
+
+            {
+
+                if (bridge.CheckLag(timeoutMs) != 0)
+
+                    return 1;
+
+            }
+
+            return 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -274,8 +355,8 @@ UO.CloseUO();
 - Das Beispiel zeigt einen kontrollierten Zustand; Der Wert 0 hält den Client geöffnet.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var finishClient = 0;
     if (Truth(finishClient))
@@ -297,7 +378,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Ein vollständig deklarierter Helfer ermöglicht die explizite Exit-Aktivierung.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -314,7 +395,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         FinishClient(0);
         return null;
@@ -331,6 +412,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-closeuo-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-closeuo-uocloseuo--uocloseuo"></a>
+#### `UO.CloseUO()` — `UO.CloseUO()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-6#helper-634d90973f26a75a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseHandle`](DE-Runtime-Helpers-E#helper-ec566364e3fede18): `bridge.CloseHandle()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "closeuo": bridge.CloseHandle(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -401,8 +507,8 @@ UO.Connect();
 - Durch die Überprüfung kann eine erneute Anfrage vermieden werden.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (!(Truth(UO.Connected())))
     {
@@ -451,6 +557,31 @@ class ScriptScenario
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-connect-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-connect-uoconnect--uoconnect"></a>
+#### `UO.Connect()` — `UO.Connect()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-6#helper-683a7c75997f0e48).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ConnectClient`](DE-Runtime-Helpers-0#helper-0b7b94537669ae8f): `bridge.ConnectClient()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "connect": bridge.ConnectClient(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -531,8 +662,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Der Befehl liest nur den lokalen Status. Es sendet keinen Ping, stellt keine Verbindung her, pausiert nicht und prüft nicht die Verfügbarkeit des Internets. Nach dem Lesen kann sich der Zusammenhang ändern; 1 garantiert nicht den Erfolg der nächsten Aktion.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Connected() == 0))
     {
@@ -611,6 +742,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-connected-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-connected-uoconnected--uoconnected"></a>
+#### `UO.Connected()` — `UO.Connected()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-E#helper-ecffddb947da13f9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsOnline`](DE-Runtime-Helpers-C#helper-c5014b34d35385e7): `bridge.IsOnline()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "connected": return new InjectionValue(bridge.IsOnline());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -761,6 +917,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-connectedtime-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-connectedtime-uoconnectedtime--uoconnectedtime"></a>
+#### `UO.ConnectedTime()` — `UO.ConnectedTime()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-0#helper-06397325882cc544).
+- [`InjectionScript.Runtime.InjectionApiUO.UpdateConnectionState`](DE-Runtime-Helpers-0#helper-08d0c1fed024f5dd): `UpdateConnectionState()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "connectedtime":
+
+                    UpdateConnectionState();
+
+                    return new InjectionValue(state.ConnectedTime == default(DateTime) ? 0d : state.ConnectedTime.ToOADate());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-disconnect"></a>
@@ -850,7 +1035,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - Die Bedingung verwendet ein lokales Flag für die aktuelle Sitzung.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -867,7 +1052,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Connected()))
         {
@@ -880,6 +1065,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-disconnect-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-disconnect-uodisconnect--uodisconnect"></a>
+#### `UO.Disconnect()` — `UO.Disconnect()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-A#helper-aa5e997230af991e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DisconnectClient`](DE-Runtime-Helpers-2#helper-2a4afc6277ef0107): `bridge.DisconnectClient()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "disconnect": bridge.DisconnectClient(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1050,6 +1260,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-disconnectedtime-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-disconnectedtime-uodisconnectedtime--uodisconnectedtime"></a>
+#### `UO.DisconnectedTime()` — `UO.DisconnectedTime()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-F#helper-f230bc603d709397).
+- [`InjectionScript.Runtime.InjectionApiUO.UpdateConnectionState`](DE-Runtime-Helpers-0#helper-08d0c1fed024f5dd): `UpdateConnectionState()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "disconnectedtime":
+
+                    UpdateConnectionState();
+
+                    return new InjectionValue(state.DisconnectedTime.ToOADate());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gameserveripstring"></a>
@@ -1118,8 +1357,8 @@ UO.Print(address);
 - Ein leerer Wert weist auf keine Konfiguration und keinen gemessenen Netzwerkfehler hin.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var address = UO.GameServerIPString();
     if (Truth(Len(address) == 0))
@@ -1170,6 +1409,31 @@ class ScriptScenario
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gameserveripstring-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-gameserveripstring-uogameserveripstring--uogameserveripstring"></a>
+#### `UO.GameServerIPString()` — `UO.GameServerIPString()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-B#helper-b50592c00ec700c3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GameServerAddress`](DE-Runtime-Helpers-0#helper-0b4808ae21b970c2): `bridge.GameServerAddress`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "gameserveripstring": return new InjectionValue(bridge.GameServerAddress);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1245,8 +1509,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - Der Index 0 wird nur für ein nicht leeres Array verwendet.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var names = UO.GetCharsListForShard();
     if (Truth(ArrayLength(names) > 0))
@@ -1269,7 +1533,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Die Listengröße gibt nicht die Anzahl der Kontoslots auf dem Server an.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1286,7 +1550,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var names = UO.GetCharsListForShard();
         UO.Print(Convert.ToString(ArrayLength(names)));
@@ -1296,6 +1560,32 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getcharslistforshard-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-getcharslistforshard-uogetcharslistforshard--uogetcharslistforshard"></a>
+#### `UO.GetCharsListForShard()` — `UO.GetCharsListForShard()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-5#helper-5f02184f796848f3).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](DE-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetCharactersForCurrentShard())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetCharactersForCurrentShard`](DE-Runtime-Helpers-B#helper-b37c85b903c71b6b): `bridge.GetCharactersForCurrentShard()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "getcharslistforshard": return StringArray(bridge.GetCharactersForCurrentShard());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1309,7 +1599,7 @@ class ScriptScenario
 
 ```csharp
 int UO.GetPing();
-int UO.GetPing(object? arg0);
+int UO.GetPing(object? timeout);
 ```
 
 Liest die Antwortverzögerung des Spielservers. Ohne Argument wird die letzte Dimension verwendet; mit einer Zeitüberschreitung fordert eine neue Antwort an.
@@ -1381,8 +1671,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 1000 – maximale Wartezeit auf eine neue Antwort in Millisekunden. Bei -1 endet der Vorgang. Bei erfolgreicher Messung wird das Ausblenden angefordert; Eine Echoantwort ist kein Beweis für den erfolgreichen Einsatz der Fertigkeit.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var pingMs = UO.GetPing(1000);
     if (Truth(pingMs == -1))
@@ -1472,6 +1762,49 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getping-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-getping-uogetping--uogetping"></a>
+#### `UO.GetPing()` — `UO.GetPing()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetPing`](DE-Runtime-Helpers-3#helper-3bb5c75fbeec5653).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPing`](DE-Runtime-Helpers-7#helper-7899f3921eaa1062): `bridge.GetPing()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetPing() => bridge.GetPing();
+```
+
+<a name="uo-getping-uogetpingtimeout--uogetpingany"></a>
+#### `UO.GetPing(timeout)` — `UO.GetPing(Any)`
+
+**Parameter:** `timeout` (Any)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetPing`](DE-Runtime-Helpers-D#helper-d7cf481b45ce31a1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPing`](DE-Runtime-Helpers-F#helper-fb7713c0209f6d32): `bridge.GetPing(Math.Max(0, NumberConversions.ToInt(timeout)))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(timeout)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetPing(InjectionValue timeout) => bridge.GetPing(Math.Max(0, NumberConversions.ToInt(timeout)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isonline"></a>
@@ -1551,8 +1884,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Der Befehl liest nur den lokalen Status. Es sendet keinen Ping, stellt keine Verbindung her, pausiert nicht und prüft nicht die Verfügbarkeit des Internets. Nach dem Lesen kann sich der Zusammenhang ändern; 1 garantiert nicht den Erfolg der nächsten Aktion.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsOnline() == 0))
     {
@@ -1631,6 +1964,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isonline-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-isonline-uoisonline--uoisonline"></a>
+#### `UO.IsOnline()` — `UO.IsOnline()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.IsOnline`](DE-Runtime-Helpers-E#helper-e487a1d4bacc6e0f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsOnline`](DE-Runtime-Helpers-C#helper-c5014b34d35385e7): `bridge.IsOnline()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int IsOnline() => bridge.IsOnline();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1711,8 +2069,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Der Befehl liest nur den lokalen Status. Es sendet keinen Ping, stellt keine Verbindung her, pausiert nicht und prüft nicht die Verfügbarkeit des Internets. Nach dem Lesen kann sich der Zusammenhang ändern; 1 garantiert nicht den Erfolg der nächsten Aktion.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Online() == 0))
     {
@@ -1792,6 +2150,36 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-online-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-online-uoonline--uoonline"></a>
+#### `UO.Online()` — `UO.Online()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Online]`](DE-Runtime-Helpers-C#helper-ca87f1a438835003).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsOnline`](DE-Runtime-Helpers-C#helper-c5014b34d35385e7): `bridge.IsOnline()`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.IsOnline()
+```
+
+**API-Erstellung:** Diese Funktionen registrieren die API. Sie werden nicht bei jedem Befehlsaufruf erneut ausgeführt.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](DE-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-resend"></a>
@@ -1860,8 +2248,8 @@ UO.Resend();
 - Resync sendet NetClient.Socket.Send_Resync im Spielthread. Hierbei handelt es sich um eine Aktualisierungsanforderung, nicht um eine erneute Verbindung oder um eine Bestätigung, dass Daten empfangen wurden.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsOnline()))
     {
@@ -1882,7 +2270,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - In den Beispielen gibt UO.Wait nur eine Skriptpause an; Das Ende der Pause beweist nicht, dass der Server die Anfrage abgeschlossen hat.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1899,7 +2287,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Resend();
         UO.Wait(500);
@@ -1908,6 +2296,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-resend-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-resend-uoresend--uoresend"></a>
+#### `UO.Resend()` — `UO.Resend()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-6#helper-6643cc21b6afb88c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Resync`](DE-Runtime-Helpers-D#helper-d2e129ec6a079fc8): `bridge.Resync()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "resend": bridge.Resync(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1978,8 +2391,8 @@ UO.Print(value);
 - ExecuteClientApiCompatibility gibt Bridge.ShardName zurück, ohne das Profil oder die Serverauswahl zu ändern.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.ShardName();
     if (Truth(Len(value) > 0))
@@ -2002,7 +2415,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Liest den aktuellen lokalen Status. Es gibt kein Paket, Ziel oder automatische Aktualisierung; Einzelne Lesevorgänge können unterschiedliche Zustände aufweisen.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2019,7 +2432,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.ShardName();
         UO.Wait(500);
@@ -2029,6 +2442,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-shardname-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-shardname-uoshardname--uoshardname"></a>
+#### `UO.ShardName()` — `UO.ShardName()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-9#helper-9ecd8c4659ef2bff).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](DE-Runtime-Helpers-5#helper-5684d2f5dc1b72c2): `bridge.ShardName`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "shardname":
+
+                case "profileshardname": return new InjectionValue(bridge.ShardName);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2099,8 +2539,8 @@ UO.Print(value);
 - ExecuteClientApiCompatibility gibt Bridge.CurrentProfilePath zurück, ohne das Profil oder die Serverauswahl zu ändern.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.ShardPath();
     if (Truth(Len(value) > 0))
@@ -2123,7 +2563,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Liest den aktuellen lokalen Status. Es gibt kein Paket, Ziel oder automatische Aktualisierung; Einzelne Lesevorgänge können unterschiedliche Zustände aufweisen.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2140,7 +2580,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.ShardPath();
         UO.Wait(500);
@@ -2150,3 +2590,30 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-shardpath-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-shardpath-uoshardpath--uoshardpath"></a>
+#### `UO.ShardPath()` — `UO.ShardPath()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-C#helper-c573b56e1240b078).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CurrentProfilePath`](DE-Runtime-Helpers-0#helper-03791d9cd245078e): `bridge.CurrentProfilePath`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "shardpath":
+
+                case "clientprofilepath": return new InjectionValue(bridge.CurrentProfilePath);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

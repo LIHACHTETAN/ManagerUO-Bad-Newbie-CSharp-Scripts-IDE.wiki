@@ -118,8 +118,8 @@ UO.Light(15);
 - ExecuteLegacyManualAlias очищає state.RecordedAction і задає recordNextLegacyAction=true. Наступний виклик того ж legacy-dispatcher, окрім SetRec/UseRec, серіалізує ім'я та аргументи до виконання команди, потім знімає прапор.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetRec();
     UO.Sound(0x0040);
@@ -136,7 +136,7 @@ async Task<object?> RunScenarioAsync()
 - Це не запис усіх дій мишею, будь-яких UO getters або серверних подій. Повторює лише одну команду підтримуваного legacy-dispatcher. Старе збереження стирається відразу.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -153,7 +153,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SetRec();
         UO.TextPrint("This is not a legacy recording route");
@@ -163,6 +163,36 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setrec-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-setrec-uosetrec--uosetrec"></a>
+#### `UO.SetRec()` — `UO.SetRec()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-3#helper-3990a714d447d5bb).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "setrec":
+
+                    state.RecordedAction = string.Empty;
+
+                    recordNextLegacyAction = true;
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -237,8 +267,8 @@ UO.UseRec();
 - TryDeserializeRecordedLegacyAction перевіряє префікс YOKOREC1 та typed-аргументи. Ні/невірний запис – локальне повідомлення, дії немає. Допустимий запис викликає ExecuteLegacyManualAlias із збереженим ім'ям та аргументами.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetRec();
     UO.Sound(0x0040);
@@ -256,7 +286,7 @@ async Task<object?> RunScenarioAsync()
 - Прапор replayingLegacyAction захищає повтор від запису самого себе і скидається `finally`, навіть при помилці. Запис не видаляється після повтору: UseRec можна викликати знову. Імена/serial дозволяються відповідно до збережених типів та поточного світу.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -273,7 +303,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SetRec();
         UO.Light(15);
@@ -284,3 +314,60 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-userec-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-userec-uouserec--uouserec"></a>
+#### `UO.UseRec()` — `UO.UseRec()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-A#helper-a8f7074a0b563cc9).
+- [`InjectionScript.Runtime.InjectionApiUO.TryDeserializeRecordedLegacyAction`](Runtime-Helpers-7#helper-7815ddb7b91c6fe1): `TryDeserializeRecordedLegacyAction(state.RecordedAction, out string recordedName, out InjectionValue[] recordedArguments)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("UseRec: no recorded UO action is available. Call UO.SetRec() before the action to record.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-E#helper-e61e45c2b595e6b9): `ExecuteLegacyManualAlias(recordedName, recordedArguments)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "userec":
+
+                    if (!TryDeserializeRecordedLegacyAction(state.RecordedAction, out string recordedName, out InjectionValue[] recordedArguments))
+
+                    {
+
+                        if (bridge != null) SystemMessage("UseRec: no recorded UO action is available. Call UO.SetRec() before the action to record.");
+
+                        break;
+
+                    }
+
+                    replayingLegacyAction = true;
+
+                    try
+
+                    {
+
+                        ExecuteLegacyManualAlias(recordedName, recordedArguments);
+
+                    }
+
+                    finally
+
+                    {
+
+                        replayingLegacyAction = false;
+
+                    }
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

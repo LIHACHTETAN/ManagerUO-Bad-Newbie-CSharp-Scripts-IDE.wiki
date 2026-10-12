@@ -42,14 +42,14 @@ Reads the actual loaded ClassicUO multi/house component collection. Each returne
 セル x、y にある土地、静的、およびロードされたワールド アイテムのレコードの配列を返します。マップがない場合は、現在のマップが使用されます。各エントリは、レイヤー タイプ、serial、graphic、座標、色、およびタイルデータのプロパティを説明します。これは文字列 serial ではなく、レコードの配列です。
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](JA-UO-Topic-search#uo-getworlditems)
+### [UO.GetWorldItems](JA-UO-Topic-search-Part-2#uo-getworlditems)
 
 [検索](JA-UO-Topic-search)
 
 Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](JA-UO-Topic-world-geometry#uo-isworldcellpassable)
+### [UO.IsWorldCellPassable](JA-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 

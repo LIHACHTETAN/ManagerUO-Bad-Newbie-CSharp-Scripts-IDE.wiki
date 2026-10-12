@@ -83,7 +83,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - 최소=80는 클라이언트 제한이 아닌 요구 사항의 예입니다. AttributeAtLeast(최소)는 누락된 문자를 거부하고 특성을 한 번 읽고 bool를 반환합니다: true 또는 >= 최소인 경우 false. 논리적 의미는 특성 자체가 아닌 비교에 의해 부여됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -100,7 +100,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(AttributeAtLeast(80)) == true))
         {
@@ -128,3 +128,26 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+## 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+### `UO.Str()` — `UO.Str()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-9#helper-95a87c2c1cd4184f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Strength`](KO-Runtime-Helpers-1#helper-126cfe9679ef7bc9): `bridge.Strength`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "str": return new InjectionValue(bridge.Strength);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

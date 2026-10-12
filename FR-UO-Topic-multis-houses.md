@@ -67,7 +67,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### Signatures C#
 
 ```csharp
-dynamic UO.GetMultiAllParts(object? arg0);
+dynamic UO.GetMultiAllParts(object? multiID);
 ```
 
 Lit les enregistrements d'un composant d'une maison.
@@ -75,7 +75,7 @@ Lit les enregistrements d'un composant d'une maison.
 <a name="uo-getmultiallparts-paramètres"></a>
 ### Paramètres
 
-- `MultiID` — Série/ID d'un objet spécifique : int, chaîne décimale/hexadécimale ou alias défini self, backpack, lasttarget, lastobject ou nom AddObject. Ce n'est pas graphic/type. Il devrait y avoir ID chargé à la maison dans HouseManager.
+- `multiID` — Série/ID d'un objet spécifique : int, chaîne décimale/hexadécimale ou alias défini self, backpack, lasttarget, lastobject ou nom AddObject. Ce n'est pas graphic/type. Il devrait y avoir ID chargé à la maison dans HouseManager.
 
 <a name="uo-getmultiallparts-valeur-de-retour"></a>
 ### Valeur de retour
@@ -137,8 +137,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Les indices [5]/[6]/[7] contiennent à la place des décalages relatifs.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var houses = UO.GetMultis();
     if (Truth(ArrayLength(houses) == 0))
@@ -171,7 +171,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Ne transmettez pas part[0] à une commande attendant serial à la maison : c'est graphic d'un composant distinct.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -188,7 +188,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var houses = UO.GetMultis();
         if (Truth(ArrayLength(houses) == 0))
@@ -214,6 +214,36 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmultiallparts-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-getmultiallparts-uogetmultiallpartsmultiid--uogetmultiallpartsany"></a>
+#### `UO.GetMultiAllParts(multiID)` — `UO.GetMultiAllParts(Any)`
+
+**Paramètres:** `multiID` (Any)
+
+**Résultat:** `dynamic` / `Any`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-A#helper-a77295c6341adaf1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMultiAllParts`](FR-Runtime-Helpers-B#helper-b43c0e81f545fcfc): `bridge.GetMultiAllParts(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "getmultiallparts":
+
+                    return new InjectionValue((bridge.GetMultiAllParts(Arg(0)) ?? Array.Empty<int[]>())
+
+                        .Select(part => new InjectionValue((part ?? Array.Empty<int>()).Select(value => new InjectionValue(value)).ToArray())).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getmultipartsatposition"></a>
@@ -225,7 +255,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-dynamic UO.GetMultiPartsAtPosition(object? arg0, object? arg1);
+dynamic UO.GetMultiPartsAtPosition(object? x, object? y);
 ```
 
 Lit les composants des maisons dans la cellule mondiale spécifiée.
@@ -233,8 +263,8 @@ Lit les composants des maisons dans la cellule mondiale spécifiée.
 <a name="uo-getmultipartsatposition-paramètres"></a>
 ### Paramètres
 
-- `X` — Coordonnée mondiale X de la cellule actuelle de la carte, pas le décalage à l'intérieur de la maison.
-- `Y` — Coordonnée mondiale Y de la cellule. Les composants de toutes les maisons chargées dans cette cellule, à toutes les hauteurs Z, sont renvoyés.
+- `x` — Coordonnée mondiale X de la cellule actuelle de la carte, pas le décalage à l'intérieur de la maison.
+- `y` — Coordonnée mondiale Y de la cellule. Les composants de toutes les maisons chargées dans cette cellule, à toutes les hauteurs Z, sont renvoyés.
 
 <a name="uo-getmultipartsatposition-valeur-de-retour"></a>
 ### Valeur de retour
@@ -289,8 +319,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - Les indices [5]/[6]/[7] contiennent à la place des décalages relatifs.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var parts = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY());
     if (Truth(ArrayLength(parts) > 0))
@@ -317,7 +347,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Ne transmettez pas part[0] à une commande attendant serial à la maison : c'est graphic d'un composant distinct.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -334,7 +364,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var parts = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY());
         var i = 0;
@@ -353,6 +383,36 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmultipartsatposition-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-getmultipartsatposition-uogetmultipartsatpositionx-y--uogetmultipartsatpositionanyany"></a>
+#### `UO.GetMultiPartsAtPosition(x, y)` — `UO.GetMultiPartsAtPosition(Any,Any)`
+
+**Paramètres:** `x` (Any), `y` (Any)
+
+**Résultat:** `dynamic` / `Any`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-A#helper-a5a455f20bc891e5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMultiPartsAtPosition`](FR-Runtime-Helpers-D#helper-db7518b811eda830): `bridge.GetMultiPartsAtPosition(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "getmultipartsatposition":
+
+                    return new InjectionValue((bridge.GetMultiPartsAtPosition(Arg(0), Arg(1)) ?? Array.Empty<int[]>())
+
+                        .Select(part => new InjectionValue((part ?? Array.Empty<int>()).Select(value => new InjectionValue(value)).ToArray())).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -428,8 +488,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - items[i] — numérique serial. Hex est utilisé uniquement pour la sortie. La boucle n'accède pas au dernier index.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var items = UO.GetMultis();
     var i = 0;
@@ -456,7 +516,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Deux choses différentes sont vérifiées : l'enregistrement dans l'instantané et l'existence actuelle de l'objet. Ordre sans tri explicite ne signifie pas proximité.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -473,7 +533,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetMultis();
         if (Truth(ArrayLength(items) > 0))
@@ -497,6 +557,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmultis-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-getmultis-uogetmultis--uogetmultis"></a>
+#### `UO.GetMultis()` — `UO.GetMultis()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `dynamic` / `Any`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-B#helper-b365aecac816c8c2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWorldItems`](FR-Runtime-Helpers-2#helper-23d42981a758d0ff): `bridge.GetWorldItems()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsHouse`](FR-Runtime-Helpers-8#helper-83a7a9a92f5dce8e): `bridge.IsHouse(id)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "getmultis":
+
+                    return new InjectionValue(bridge.GetWorldItems().Where(id => bridge.IsHouse(id) != 0).Select(id => new InjectionValue(id)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-ishouse"></a>
@@ -508,7 +596,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-int UO.IsHouse(object? arg0);
+int UO.IsHouse(object? objID);
 ```
 
 Vérifie le drapeau multi pour un objet chargé : une maison, un navire ou une autre structure multi-tuiles.
@@ -516,7 +604,7 @@ Vérifie le drapeau multi pour un objet chargé : une maison, un navire ou une 
 <a name="uo-ishouse-paramètres"></a>
 ### Paramètres
 
-- `ObjID` — Obligatoire serial/ID d'un objet spécifique : int, chaîne hexadécimale ou alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse ou nom AddObject. Ce n'est pas graphic/type. Le nom non spécifié se résout en 0 ; la commande n'ouvre aucune nouvelle cible.
+- `objID` — Obligatoire serial/ID d'un objet spécifique : int, chaîne hexadécimale ou alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse ou nom AddObject. Ce n'est pas graphic/type. Le nom non spécifié se résout en 0 ; la commande n'ouvre aucune nouvelle cible.
 
 <a name="uo-ishouse-valeur-de-retour"></a>
 ### Valeur de retour
@@ -575,8 +663,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Un zéro sans Exists pourrait signifier aucun objet, plutôt qu'un objet ordinaire.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.Exists(target)))
@@ -609,7 +697,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Pour tester une construction, transmettez son propre serial ; l'équipe ne cherche pas une maison autour du personnage.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -626,7 +714,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var selfIsMulti = UO.IsHouse("self");
         var selectedIsMulti = UO.IsHouse("lasttarget");
@@ -636,3 +724,29 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ishouse-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-ishouse-uoishouseobjid--uoishouseany"></a>
+#### `UO.IsHouse(objID)` — `UO.IsHouse(Any)`
+
+**Paramètres:** `objID` (Any)
+
+**Résultat:** `int` / `Integer`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-3#helper-31ceefd5d2745d00).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsHouse`](FR-Runtime-Helpers-8#helper-83a7a9a92f5dce8e): `bridge.IsHouse(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "ishouse": return new InjectionValue(bridge.IsHouse(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

@@ -35,7 +35,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
 
 <a id="api-uo-getsex"></a>
-### [UO.GetSex](ZH-TW-UO-Topic-character-Part-2#uo-getsex)
+### [UO.GetSex](ZH-TW-UO-Topic-character-Part-3#uo-getsex)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -56,7 +56,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 以十六進位 0xHHHH 記錄物件的顏色。如果沒有參數，則使用lasttarget；沒有傳回值。
 
 <a id="api-uo-race"></a>
-### [UO.Race](ZH-TW-UO-Topic-character-Part-3#uo-race)
+### [UO.Race](ZH-TW-UO-Topic-character-Part-4#uo-race)
 
 [人物](ZH-TW-UO-Topic-character)
 

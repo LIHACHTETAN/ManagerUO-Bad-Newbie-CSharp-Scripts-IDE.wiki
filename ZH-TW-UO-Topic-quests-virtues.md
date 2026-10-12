@@ -62,7 +62,7 @@ UO.Print(UO.UseVirtue("Honor"));
 
 ```csharp
 dynamic UO.GetQuestArrow();
-dynamic UO.GetQuestArrow(object? arg0);
+dynamic UO.GetQuestArrow(object? point);
 ```
 
 讀取伺服器任務箭頭的位置。允許腳本知道從伺服器接收的箭頭指向哪裡；它不讀取命令Track。
@@ -126,8 +126,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 將伺服器箭頭的座標複製到本地標記Track。這不是一場運動。如果伺服器稍後移動箭頭，則本機箭頭將保持在同一點。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var arrow = UO.GetQuestArrow();
     if (Truth(arrow[0] == 1))
@@ -149,7 +149,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ArrowDistance 回傳UO.GetDistance(x,y) 到伺服器點的距離，如果沒有箭頭，則回傳 −1。在最多兩個單元格的距離處，僅移除本地Track，伺服器箭頭保留。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -166,7 +166,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var distance = ArrowDistance();
         if (Truth(distance >= 0) && Truth(distance <= 2))
@@ -191,6 +191,52 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getquestarrow-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getquestarrow-uogetquestarrow--uogetquestarrow"></a>
+#### `UO.GetQuestArrow()` — `UO.GetQuestArrow()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Array`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-5#helper-55dc4f0a1c9aac86).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetQuestArrow`](ZH-TW-Runtime-Helpers-2#helper-27b53088f3dd3320): `bridge.GetQuestArrow()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getquestarrow":
+
+                    return new InjectionValue(bridge.GetQuestArrow().Select(value => new InjectionValue(value)).ToArray());
+```
+
+<a name="uo-getquestarrow-uogetquestarrowpoint--uogetquestarrowany"></a>
+#### `UO.GetQuestArrow(point)` — `UO.GetQuestArrow(Any)`
+
+**參數:** `point` (Any)
+
+**結果:** `dynamic` / `Array`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-5#helper-55dc4f0a1c9aac86).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetQuestArrow`](ZH-TW-Runtime-Helpers-2#helper-27b53088f3dd3320): `bridge.GetQuestArrow()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getquestarrow":
+
+                    return new InjectionValue(bridge.GetQuestArrow().Select(value => new InjectionValue(value)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -260,8 +306,8 @@ UO.QuestRequest();
 - QuestRequest 將 GameActions.RequestQuestMenu(_world) 傳遞到遊戲串流。團隊不讀取或建立任務。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsOnline()))
     {
@@ -282,7 +328,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 在範例中，UO.Wait僅指定腳本暫停；暫停的結束並不能證明伺服器已經完成了請求。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -299,7 +345,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.QuestRequest();
         UO.Wait(500);
@@ -308,6 +354,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-questrequest-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-questrequest-uoquestrequest--uoquestrequest"></a>
+#### `UO.QuestRequest()` — `UO.QuestRequest()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#helper-ff20f15b59b31eb1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.QuestRequest`](ZH-TW-Runtime-Helpers-D#helper-da6b3ab7c1fdb4cf): `bridge.QuestRequest()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "questrequest": bridge.QuestRequest(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -377,8 +448,8 @@ UO.ReqVirtuesGump();
 - RequestVirtuesGump，若有玩家，則用gumpID=0x1CD，按鈕=1和serial字元呼叫ReplyGump。沒有玩家就沒有請求。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Self() != 0))
     {
@@ -399,7 +470,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 在範例中，UO.Wait僅指定腳本暫停；暫停的結束並不能證明伺服器已經完成了請求。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -416,7 +487,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ReqVirtuesGump();
         UO.Wait(500);
@@ -425,6 +496,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-reqvirtuesgump-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-reqvirtuesgump-uoreqvirtuesgump--uoreqvirtuesgump"></a>
+#### `UO.ReqVirtuesGump()` — `UO.ReqVirtuesGump()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-A#helper-a6d8fc3e1551d9d6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestVirtuesGump`](ZH-TW-Runtime-Helpers-6#helper-6289b0b09ce205e6): `bridge.RequestVirtuesGump()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "reqvirtuesgump": bridge.RequestVirtuesGump(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -437,7 +533,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-dynamic UO.UseVirtue(object? arg0);
+dynamic UO.UseVirtue(object? virtueName);
 ```
 
 要求運用美德。
@@ -445,7 +541,7 @@ dynamic UO.UseVirtue(object? arg0);
 <a name="uo-usevirtue-參數"></a>
 ### 參數
 
-- `VirtueName` — 名稱榮譽/犧牲/勇敢/同情/誠實/謙遜/正義/靈性，不區分大小寫，刪除外部空格，或double-文本ID1..8。
+- `virtueName` — 名稱榮譽/犧牲/勇敢/同情/誠實/謙遜/正義/靈性，不區分大小寫，刪除外部空格，或double-文本ID1..8。
 
 <a name="uo-usevirtue-傳回值"></a>
 ### 傳回值
@@ -494,8 +590,8 @@ UO.Print(UO.UseVirtue("Honor"));
 - 名字匹配 ID: Honor=1, Sacrifice=2, Valor=3, Compassion=4, Honesty=5, Humility=6, Justice=7, Spirituality=8。此函數的數字解析使用 int.TryParse，不是 0x 轉換。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.UseVirtue("1"));
     return null;
@@ -510,7 +606,7 @@ async Task<object?> RunScenarioAsync()
 - 團隊本身不設定後續目標或檢查美德點/可用性；這是由伺服器決定的。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -527,7 +623,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var accepted = UO.UseVirtue("Honor");
         if (Truth(accepted))
@@ -541,3 +637,29 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-usevirtue-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-usevirtue-uousevirtuevirtuename--uousevirtueany"></a>
+#### `UO.UseVirtue(virtueName)` — `UO.UseVirtue(Any)`
+
+**參數:** `virtueName` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-4#helper-4b1bdd32ce5382e1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseVirtue`](ZH-TW-Runtime-Helpers-F#helper-fc4696da57854248): `bridge.UseVirtue(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "usevirtue": return new InjectionValue(bridge.UseVirtue(Text(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

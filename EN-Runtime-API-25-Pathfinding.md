@@ -14,7 +14,7 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 Returns the full path to the script file with index ScriptIndex .
 
 <a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](EN-UO-Topic-movement#uo-newmovexy)
+### [UO.NewMoveXY](EN-UO-Topic-movement-Part-2#uo-newmovexy)
 
 [Movement](EN-UO-Topic-movement)
 

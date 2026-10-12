@@ -61,7 +61,7 @@ UO.Print(text);
 ### C# signatures
 
 ```csharp
-dynamic UO.GetCliloc(object? arg0);
+dynamic UO.GetCliloc(object? objID);
 ```
 
 Reads the finished object properties text from OPL. GetTooltip and GetCliloc are synonyms.
@@ -69,7 +69,7 @@ Reads the finished object properties text from OPL. GetTooltip and GetCliloc are
 <a name="uo-getcliloc-parameters"></a>
 ### Parameters
 
-- `ObjID` — Required serial/ID object, not type and not cliloc. Allows int, decimal/hex string, self, backpack, lasttarget, finditem or name AddObject. 0 means no object.
+- `objID` — Required serial/ID object, not type and not cliloc. Allows int, decimal/hex string, self, backpack, lasttarget, finditem or name AddObject. 0 means no object.
 
 <a name="uo-getcliloc-return-value"></a>
 ### Return value
@@ -127,8 +127,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - An empty string is processed separately; There is no need to automatically repeat the request in an endless loop.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.GetCliloc("lasttarget");
     if (Truth(text == ""))
@@ -155,7 +155,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - saved will not change automatically if the properties on the server later change.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -172,7 +172,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.GetSerial("lasttarget");
         var saved = UO.GetCliloc(id);
@@ -185,6 +185,36 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getcliloc-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-getcliloc-uogetclilocobjid--uogetclilocany"></a>
+#### `UO.GetCliloc(objID)` — `UO.GetCliloc(Any)`
+
+**Parameters:** `objID` (Any)
+
+**Result:** `dynamic` / `Any`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-C#helper-c73e33b424a5fa35).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTooltip`](EN-Runtime-Helpers-A#helper-a6274cedb9841759): `bridge.GetTooltip(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "getcliloc":
+
+                case "gettooltip":
+
+                    return new InjectionValue(bridge.GetTooltip(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getclilocbyid"></a>
@@ -196,7 +226,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-dynamic UO.GetClilocByID(object? arg0, object? arg1);
+dynamic UO.GetClilocByID(object? clilocID, object? @params);
 ```
 
 Translates the cliloc template from game files and substitutes the passed parameters.
@@ -204,8 +234,8 @@ Translates the cliloc template from game files and substitutes the passed parame
 <a name="uo-getclilocbyid-parameters"></a>
 ### Parameters
 
-- `ClilocID` - Required int - ID localized message, not a serial object and not a graphic. For example, the number from row[0] of the result GetTooltipRec.
-- `Params` — Mandatory Array<string> of substitutions in order ~1_...~, ~2_...~. One scalar value is allowed: it becomes an array of one string. For a template without parameters, you can pass an empty string. The #number element refers to another cliloc. Elements are converted to strings; It's preferable to pass strings explicitly.
+- `clilocID` - Required int - ID localized message, not a serial object and not a graphic. For example, the number from row[0] of the result GetTooltipRec.
+- `params` — Mandatory Array<string> of substitutions in order ~1_...~, ~2_...~. One scalar value is allowed: it becomes an array of one string. For a template without parameters, you can pass an empty string. The #number element refers to another cliloc. Elements are converted to strings; It's preferable to pass strings explicitly.
 
 <a name="uo-getclilocbyid-return-value"></a>
 ### Return value
@@ -256,8 +286,8 @@ UO.Print(text);
 - The index variable declaration[1] creates two elements: 0 through 1. Use the ID template, which expects appropriate parameters.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] args = new dynamic[checked((int)(1) + 1)];
     args[0] = "iron";
@@ -276,7 +306,7 @@ async Task<object?> RunScenarioAsync()
 - The presence of at least one record is checked. All parameters are received from the server and transmitted along with their ID.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -293,7 +323,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var rows = UO.GetTooltipRec("lasttarget");
         if (Truth(ArrayLength(rows) > 0))
@@ -309,6 +339,35 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getclilocbyid-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-getclilocbyid-uogetclilocbyidclilocid-params--uogetclilocbyidanyany"></a>
+#### `UO.GetClilocByID(clilocID, params)` — `UO.GetClilocByID(Any,Any)`
+
+**Parameters:** `clilocID` (Any), `params` (Any)
+
+**Result:** `dynamic` / `Any`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-9#helper-95f80075846420fe).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetClilocById`](EN-Runtime-Helpers-D#helper-d453afc01b0c4f48): `bridge.GetClilocById(Arg(0), StringArrayArg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::StringArrayArg`](EN-Runtime-Helpers-F#helper-f89f9eff6553a20c): `StringArrayArg(1)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "getclilocbyid":
+
+                    return new InjectionValue(bridge.GetClilocById(Arg(0), StringArrayArg(1)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -378,8 +437,8 @@ UO.Print(UO.GetUserCodepage());
 - Returns Encoding.Default.CodePage without reading profile settings. Value depends on environment .NET; it cannot be considered guaranteed Windows ANSI.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var codepage = UO.GetUserCodepage();
     if (Truth(codepage == 65001))
@@ -401,7 +460,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Reads the current local state. There is no package, target or automatic update; individual reads may see different states.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -418,7 +477,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.GetUserCodepage();
         UO.Wait(500);
@@ -429,3 +488,27 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getusercodepage-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-getusercodepage-uogetusercodepage--uogetusercodepage"></a>
+#### `UO.GetUserCodepage()` — `UO.GetUserCodepage()`
+
+**Parameters:** No parameters.
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetUserCodepage`](EN-Runtime-Helpers-5#helper-5ad8f0934b2d1581).
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetUserCodepage() => Encoding.Default.CodePage;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

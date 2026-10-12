@@ -83,7 +83,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - mínimo=80 es un ejemplo de requisito, no de límite de clientes. AttributeAtLeast(mínimo) rechaza el carácter faltante, lee la característica una vez y devuelve bool: true o false si >= mínimo. El significado lógico lo da la comparación, no la característica en sí.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -100,7 +100,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(AttributeAtLeast(80)) == true))
         {
@@ -128,3 +128,26 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+## Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+### `UO.Str()` — `UO.Str()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-9#helper-95a87c2c1cd4184f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Strength`](ES-Runtime-Helpers-1#helper-126cfe9679ef7bc9): `bridge.Strength`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "str": return new InjectionValue(bridge.Strength);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

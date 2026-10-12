@@ -72,7 +72,7 @@ UO.GlobalChatSendMsg("Hello");
 ### C# のシグネチャ
 
 ```csharp
-void UO.AddChatUserIgnore(object? arg0);
+void UO.AddChatUserIgnore(object? userName);
 ```
 
 送信者の名前をローカルのログ メッセージ フィルタリング リストに追加します。フィルターはこのクライアント上で動作し、サーバーにリクエストを送信しません。
@@ -80,7 +80,7 @@ void UO.AddChatUserIgnore(object? arg0);
 <a name="uo-addchatuserignore-引数"></a>
 ### 引数
 
-- `UserName` はログ送信者の名前です。空の値またはスペースが含まれる値は無視されます。エッジスペースが削除されます。
+- `userName` はログ送信者の名前です。空の値またはスペースが含まれる値は無視されます。エッジスペースが削除されます。
 
 <a name="uo-addchatuserignore-戻り値"></a>
 ### 戻り値
@@ -128,8 +128,8 @@ UO.AddChatUserIgnore("ExampleVendor");
 - 文字列変数を介して名前を渡します。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var sender = "ExampleVendor";
     UO.AddChatUserIgnore(sender);
@@ -145,7 +145,7 @@ async Task<object?> RunScenarioAsync()
 - ローカル フィルターに 2 つの名前を追加します。呼び出しはサーバー上でそれらをブロックしません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -162,7 +162,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddChatUserIgnore("ExampleVendor");
         UO.AddChatUserIgnore("ExamplePlayer");
@@ -170,6 +170,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addchatuserignore-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-addchatuserignore-uoaddchatuserignoreusername--uoaddchatuserignoreany"></a>
+#### `UO.AddChatUserIgnore(userName)` — `UO.AddChatUserIgnore(Any)`
+
+**引数:** `userName` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-0#helper-09563d39850bb9de).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddChatUserIgnore`](JA-Runtime-Helpers-6#helper-6aed3108867cf0c8): `bridge.AddChatUserIgnore(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "addchatuserignore": bridge.AddChatUserIgnore(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -238,8 +264,8 @@ UO.Bow();
 - アクションを送信する前に、接続を確認します。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Connected()))
     {
@@ -260,7 +286,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 完全に宣言されたプロシージャは同じアクションをディスパッチします。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -277,7 +303,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         Greet();
         return null;
@@ -289,6 +315,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-bow-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-bow-uobow--uobow"></a>
+#### `UO.Bow()` — `UO.Bow()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-B#helper-b5c49ece93be294e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Bow`](JA-Runtime-Helpers-7#helper-7e1c42317e683b25): `bridge.Bow()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "bow": bridge.Bow(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -357,8 +408,8 @@ UO.ClearChatUserIgnore();
 - ベンダーに代わってメッセージの表示を再度有効にします。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddChatUserIgnore("Vendor");
     UO.ClearChatUserIgnore();
@@ -374,7 +425,7 @@ async Task<object?> RunScenarioAsync()
 - 空のセットをクリアすることは許容され、新しい設定は作成されません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -391,7 +442,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearChatUserIgnore();
         UO.ClearChatUserIgnore();
@@ -399,6 +450,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearchatuserignore-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-clearchatuserignore-uoclearchatuserignore--uoclearchatuserignore"></a>
+#### `UO.ClearChatUserIgnore()` — `UO.ClearChatUserIgnore()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-5#helper-55c3395fc29a09fc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearChatUserIgnore`](JA-Runtime-Helpers-D#helper-df67821e71bcc138): `bridge.ClearChatUserIgnore()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "clearchatuserignore": bridge.ClearChatUserIgnore(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -411,7 +487,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.EmoteAction(object? arg0);
+void UO.EmoteAction(object? action);
 ```
 
 キャラクターアクション/アニメーション文字列名をGameActions.EmoteActionに送信します。
@@ -467,8 +543,8 @@ UO.EmoteAction("bow");
 - アクション名敬礼が渡されます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.EmoteAction("salute");
     return null;
@@ -483,7 +559,7 @@ async Task<object?> RunScenarioAsync()
 - アクション文字列は、オブジェクト ターゲットを割り当てずに渡されます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -500,7 +576,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var action = "bow";
         UO.EmoteAction(action);
@@ -508,6 +584,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-emoteaction-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-emoteaction-uoemoteactionaction--uoemoteactionany"></a>
+#### `UO.EmoteAction(action)` — `UO.EmoteAction(Any)`
+
+**引数:** `action` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-B#helper-b444e90bbe174b77).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EmoteAction`](JA-Runtime-Helpers-5#helper-51064afdc3c824fd): `bridge.EmoteAction(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](JA-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "emoteaction": bridge.EmoteAction(Text(0)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -521,7 +623,7 @@ class ScriptScenario
 
 ```csharp
 void UO.FilterSpeech();
-void UO.FilterSpeech(object? arg0);
+void UO.FilterSpeech(object? enabled);
 ```
 
 クライアント音声フィルタを有効または無効にします。
@@ -577,8 +679,8 @@ UO.FilterSpeech();
 - 明示的な 0 はクライアント フィルターをオフにします。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.FilterSpeech(0);
     return null;
@@ -593,7 +695,7 @@ async Task<object?> RunScenarioAsync()
 - フィルターがオンになり、明らかにオフ状態に戻ります。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -610,7 +712,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.FilterSpeech(1);
         UO.FilterSpeech(0);
@@ -618,6 +720,50 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-filterspeech-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-filterspeech-uofilterspeech--uofilterspeech"></a>
+#### `UO.FilterSpeech()` — `UO.FilterSpeech()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-E#helper-e816ec42616b9761).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSpeechFilter`](JA-Runtime-Helpers-8#helper-86f8746f23acdc2f): `bridge.SetSpeechFilter(state.SpeechFilter)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "filterspeech": state.SpeechFilter = arguments.Length == 0 || Arg(0) != 0 ? 1 : 0; bridge.SetSpeechFilter(state.SpeechFilter); break;
+```
+
+<a name="uo-filterspeech-uofilterspeechenabled--uofilterspeechany"></a>
+#### `UO.FilterSpeech(enabled)` — `UO.FilterSpeech(Any)`
+
+**引数:** `enabled` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-E#helper-e816ec42616b9761).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSpeechFilter`](JA-Runtime-Helpers-8#helper-86f8746f23acdc2f): `bridge.SetSpeechFilter(state.SpeechFilter)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "filterspeech": state.SpeechFilter = arguments.Length == 0 || Arg(0) != 0 ? 1 : 0; bridge.SetSpeechFilter(state.SpeechFilter); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -686,8 +832,8 @@ UO.FixTalk();
 - 互換性手順によってゲームの世界が変わるわけではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     CompatibilityNotice();
     return null;
@@ -707,7 +853,7 @@ void CompatibilityNotice()
 - 診断メッセージの後、実行は続行されます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -724,7 +870,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.FixTalk();
         UO.Print("continued");
@@ -732,6 +878,39 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-fixtalk-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-fixtalk-uofixtalk--uofixtalk"></a>
+#### `UO.FixTalk()` — `UO.FixTalk()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-0#helper-0801ea8753b9905a).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "boxhack":
+
+                case "fixtalk":
+
+                case "fixwalk":
+
+                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -801,8 +980,8 @@ UO.Print(UO.GlobalChatActiveChannel());
 - ChatManager.CurrentChannelName を読み取ります。空行 - 名前もエラーコードもありません。チャンネル自体は入力されません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var channel = UO.GlobalChatActiveChannel();
     if (Truth(Len(channel) > 0))
@@ -825,7 +1004,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -842,7 +1021,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.GlobalChatActiveChannel();
         UO.Wait(500);
@@ -853,6 +1032,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-globalchatactivechannel-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-globalchatactivechannel-uoglobalchatactivechannel--uoglobalchatactivechannel"></a>
+#### `UO.GlobalChatActiveChannel()` — `UO.GlobalChatActiveChannel()`
+
+**引数:** 引数はありません。
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#helper-f699f03db152709c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatActiveChannel`](JA-Runtime-Helpers-1#helper-1d3bf3541ea9ea75): `bridge.GlobalChatActiveChannel()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "globalchatactivechannel": return new InjectionValue(bridge.GlobalChatActiveChannel());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -923,8 +1127,8 @@ UO.Print(UO.GetArrayLength(channels));
 - Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。このリストはクライアントに認識されており、サーバーが更新されるまで完成しない可能性があります。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var channels = UO.GlobalChatChannelsList();
     if (Truth(UO.GetArrayLength(channels) > 0))
@@ -946,7 +1150,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -963,7 +1167,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.GlobalChatChannelsList();
         UO.Wait(500);
@@ -974,6 +1178,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-globalchatchannelslist-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-globalchatchannelslist-uoglobalchatchannelslist--uoglobalchatchannelslist"></a>
+#### `UO.GlobalChatChannelsList()` — `UO.GlobalChatChannelsList()`
+
+**引数:** 引数はありません。
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#helper-ab8887dbb9e34da5).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](JA-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GlobalChatChannels())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatChannels`](JA-Runtime-Helpers-1#helper-118ee599099eb245): `bridge.GlobalChatChannels()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "globalchatchannelslist": return StringArray(bridge.GlobalChatChannels());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -986,7 +1216,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.GlobalChatJoinChannel(object? arg0);
+void UO.GlobalChatJoinChannel(object? chName);
 ```
 
 グローバル チャット チャネルへの参加を要求します。
@@ -994,7 +1224,7 @@ void UO.GlobalChatJoinChannel(object? arg0);
 <a name="uo-globalchatjoinchannel-引数"></a>
 ### 引数
 
-- `ChName` — テキスト経由 ToString;送信済みとして保存されます。
+- `chName` — テキスト経由 ToString;送信済みとして保存されます。
 
 <a name="uo-globalchatjoinchannel-戻り値"></a>
 ### 戻り値
@@ -1043,8 +1273,8 @@ UO.GlobalChatJoinChannel("General");
 - 指定されたチャネル名を使用して Send_ChatJoinCommand を送信します。チャネルの存在と参入許可はサーバーによって決定されます。ローカルのアクティブなチャネルの名前は個別に読み取られます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var message = "General";
     if (Truth(UO.IsOnline()))
@@ -1066,7 +1296,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge はゲーム ストリームでリクエストを送信します。サーバールールが適用されます。確認を待つ組み込み機能はありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1083,7 +1313,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         SendText("General");
         return null;
@@ -1101,6 +1331,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-globalchatjoinchannel-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-globalchatjoinchannel-uoglobalchatjoinchannelchname--uoglobalchatjoinchannelany"></a>
+#### `UO.GlobalChatJoinChannel(chName)` — `UO.GlobalChatJoinChannel(Any)`
+
+**引数:** `chName` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-2#helper-22e59a9eced3b948).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatJoin`](JA-Runtime-Helpers-8#helper-8dde0acad3ce0eab): `bridge.GlobalChatJoin(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "globalchatjoinchannel": bridge.GlobalChatJoin(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1170,8 +1426,8 @@ UO.GlobalChatLeaveChannel();
 - GlobalChatLeave は Send_ChatLeaveChannelCommand を送信します。ローカル チャネル名は、チャット データが処理された後に変更されます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.GlobalChatActiveChannel());
     UO.GlobalChatLeaveChannel();
@@ -1187,7 +1443,7 @@ async Task<object?> RunScenarioAsync()
 - 例では、UO.Wait はスクリプトの一時停止のみを指定します。一時停止が終了しても、サーバーがリクエストを完了したことは証明されません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1204,7 +1460,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GlobalChatLeaveChannel();
         UO.Wait(500);
@@ -1213,6 +1469,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-globalchatleavechannel-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-globalchatleavechannel-uoglobalchatleavechannel--uoglobalchatleavechannel"></a>
+#### `UO.GlobalChatLeaveChannel()` — `UO.GlobalChatLeaveChannel()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#helper-f22f86662f5910e3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatLeave`](JA-Runtime-Helpers-A#helper-a07dd956e0152d3b): `bridge.GlobalChatLeave()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "globalchatleavechannel": bridge.GlobalChatLeave(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1225,7 +1506,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.GlobalChatSendMsg(object? arg0);
+void UO.GlobalChatSendMsg(object? msgText);
 ```
 
 グローバル チャットにメッセージを送信します。
@@ -1233,7 +1514,7 @@ void UO.GlobalChatSendMsg(object? arg0);
 <a name="uo-globalchatsendmsg-引数"></a>
 ### 引数
 
-- `MsgText` — テキスト経由 ToString;送信済みとして保存されます。
+- `msgText` — テキスト経由 ToString;送信済みとして保存されます。
 
 <a name="uo-globalchatsendmsg-戻り値"></a>
 ### 戻り値
@@ -1282,8 +1563,8 @@ UO.GlobalChatSendMsg("Hello");
 - 送信されたテキストを含む Send_ChatMessageCommand を送信します。チャネルはクライアント/サーバーのチャット状態を使用します。チーム自体がチャンネルを選択するわけではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var message = "Hello";
     if (Truth(UO.IsOnline()))
@@ -1305,7 +1586,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge はゲーム ストリームでリクエストを送信します。サーバールールが適用されます。確認を待つ組み込み機能はありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1322,7 +1603,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         SendText("Hello");
         return null;
@@ -1341,6 +1622,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-globalchatsendmsg-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-globalchatsendmsg-uoglobalchatsendmsgmsgtext--uoglobalchatsendmsgany"></a>
+#### `UO.GlobalChatSendMsg(msgText)` — `UO.GlobalChatSendMsg(Any)`
+
+**引数:** `msgText` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-6#helper-6a1f49a0b42e2c49).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatSend`](JA-Runtime-Helpers-F#helper-f754b355dd89436c): `bridge.GlobalChatSend(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "globalchatsendmsg": bridge.GlobalChatSend(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-msg"></a>
@@ -1352,7 +1659,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.Msg(object? arg0);
+void UO.Msg(object? message);
 ```
 
 スクリプトの進行状況または停止条件に関するローカル メッセージを表示します。他のプレイヤーではなく、あなたがそれを見ます。
@@ -1410,8 +1717,8 @@ UO.Msg("Processed item entries: " + Convert.ToString(processed));
 - キャラクターの体重と最大値を読み取ります。ゼロまたは不明な最大値は過負荷とみなされません。重み >= 最大の場合、1 行が印刷され、メインが終了します。アイテムは捨てられません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -1435,7 +1742,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main は重みを記憶し、1000 ミリ秒待機して、完全に宣言された ReportWeight を呼び出します。アシスタントは、重量が変更された場合にのみ印刷し、次のチェックのために新しい重量を返します。それ自体は無限ループを作成しません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1452,7 +1759,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -1473,6 +1780,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-msg-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-msg-uomsgmessage--uomsgstring"></a>
+#### `UO.Msg(message)` — `UO.Msg(String)`
+
+**引数:** `message` (String)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Msg`](JA-Runtime-Helpers-0#helper-0153fb60b97570b9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`](JA-Runtime-Helpers-A#helper-a346bde8beea23df): `bridge.ServerPrint(message)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void Msg(string message) => bridge.ServerPrint(message);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1542,8 +1874,8 @@ UO.Salute();
 - Salute は Invoke 経由で GameActions.EmoteAction(「salute」) を呼び出します。これはUO.Say テキストではなく、キャラクターのアクションです。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsOnline()))
     {
@@ -1564,7 +1896,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 例では、UO.Wait はスクリプトの一時停止のみを指定します。一時停止が終了しても、サーバーがリクエストを完了したことは証明されません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1581,7 +1913,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Salute();
         UO.Wait(1000);
@@ -1590,6 +1922,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-salute-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-salute-uosalute--uosalute"></a>
+#### `UO.Salute()` — `UO.Salute()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-B#helper-b3399a6a704b1b77).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Salute`](JA-Runtime-Helpers-8#helper-8bbd2de8d27cc8d9): `bridge.Salute()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "salute": bridge.Salute(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1602,7 +1959,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.Say(object? arg0);
+void UO.Say(object? message);
 ```
 
 キャラクターの通常の音声 (銀行家への住所やペットへのコマンドなど) をサーバーに送信します。
@@ -1662,8 +2019,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - petName はペットの名前です。ここではシャドウです。それは 1 行になります。シャドウは私に従ってください。これは、キャラクターを動かすUO.Followではなく、ペットがあなたに従う命令です。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var petName = "Shadow";
     if (Truth(UO.Connected()))
@@ -1685,7 +2042,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequestBankIfHeavy は接続と信頼できる正の最大重量をチェックします。オーバーロードの場合にのみ、バンクを送信し、送信されたリクエストの兆候として 1 を返します。 0 - リクエストは送信されませんでした。この結果は音声コマンドではなくアシスタントに属します。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1702,7 +2059,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequestBankIfHeavy();
         return null;
@@ -1729,6 +2086,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-say-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-say-uosaymessage--uosaystring"></a>
+#### `UO.Say(message)` — `UO.Say(String)`
+
+**引数:** `message` (String)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Say`](JA-Runtime-Helpers-7#helper-768e8e197d391cd4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Say`](JA-Runtime-Helpers-8#helper-8bd8b705484ddc52): `bridge.Say(message)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void Say(string message) => bridge.Say(message);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-sayu"></a>
@@ -1740,7 +2122,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.SayU(object? arg0);
+void UO.SayU(object? text);
 ```
 
 キャラクターの通常の音声 (銀行家への住所やペットへのコマンドなど) をサーバーに送信します。
@@ -1800,8 +2182,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - petName はペットの名前です。ここではシャドウです。それは 1 行になります。シャドウは私に従ってください。これは、キャラクターを動かすUO.Followではなく、ペットがあなたに従う命令です。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var petName = "Shadow";
     if (Truth(UO.Connected()))
@@ -1823,7 +2205,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequestBankIfHeavy は接続と信頼できる正の最大重量をチェックします。オーバーロードの場合にのみ、バンクを送信し、送信されたリクエストの兆候として 1 を返します。 0 - リクエストは送信されませんでした。この結果は音声コマンドではなくアシスタントに属します。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1840,7 +2222,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequestBankIfHeavy();
         return null;
@@ -1867,6 +2249,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-sayu-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-sayu-uosayutext--uosayuany"></a>
+#### `UO.SayU(text)` — `UO.SayU(Any)`
+
+**引数:** `text` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-4#helper-42b888ecdbe82df7).
+- [`InjectionScript.Runtime.InjectionApiUO.Say`](JA-Runtime-Helpers-7#helper-768e8e197d391cd4): `Say(arguments.Length > 0 ? arguments[0].ToString() : string.Empty)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "sayu": Say(arguments.Length > 0 ? arguments[0].ToString() : string.Empty); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-uoamessage"></a>
@@ -1878,7 +2286,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.UOAMessage(object? arg0);
+void UO.UOAMessage(object? text);
 ```
 
 hue を UO.FontColor に設定して、ClassicUO でローカル メッセージを印刷します。インベントリ、ルートステータス、ステージ完了に関するスクリプト通知に適しています。
@@ -1944,8 +2352,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 完全な通知はテキストと hue を受け入れます。最後にインストールされた hue は、このランタイムの次の UOAMessage まで残ります。ここには読み取り用の組み込み FontColor() はありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     Notice("Supplies checked", 0x0044);
     Notice("Restock needed", 0x0021);
@@ -1967,7 +2375,7 @@ void Notice(dynamic text, dynamic hue)
 - 0x03B2 — 新しいランタイムの初期値 FontColor。最後に、通常の完了/エラー処理に基づいて、選択されたものを正確に返します。不明な以前の値は復元されません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1984,7 +2392,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var baseHue = 0x03B2;
         try
@@ -2004,6 +2412,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-uoamessage-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-uoamessage-uouoamessagetext--uouoamessageany"></a>
+#### `UO.UOAMessage(text)` — `UO.UOAMessage(Any)`
+
+**引数:** `text` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-9#helper-9d04d05271e2912b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](JA-Runtime-Helpers-C#helper-c717484eee38f833): `bridge.Print(state.FontColor, Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](JA-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "uoamessage": bridge.Print(state.FontColor, Text(0)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-uosay"></a>
@@ -2015,7 +2449,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.UOSay(object? arg0);
+void UO.UOSay(object? text);
 ```
 
 キャラクターの通常の音声 (銀行家への住所やペットへのコマンドなど) をサーバーに送信します。
@@ -2075,8 +2509,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - petName はペットの名前です。ここではシャドウです。それは 1 行になります。シャドウは私に従ってください。これは、キャラクターを動かすUO.Followではなく、ペットがあなたに従う命令です。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var petName = "Shadow";
     if (Truth(UO.Connected()))
@@ -2098,7 +2532,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequestBankIfHeavy は接続と信頼できる正の最大重量をチェックします。オーバーロードの場合にのみ、バンクを送信し、送信されたリクエストの兆候として 1 を返します。 0 - リクエストは送信されませんでした。この結果は音声コマンドではなくアシスタントに属します。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2115,7 +2549,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequestBankIfHeavy();
         return null;
@@ -2142,6 +2576,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-uosay-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-uosay-uouosaytext--uouosayany"></a>
+#### `UO.UOSay(text)` — `UO.UOSay(Any)`
+
+**引数:** `text` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-5#helper-582011eed19aca09).
+- [`InjectionScript.Runtime.InjectionApiUO.Say`](JA-Runtime-Helpers-7#helper-768e8e197d391cd4): `Say(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "uosay": Say(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-uosaycolor"></a>
@@ -2153,7 +2613,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.UOSayColor(object? arg0, object? arg1);
+void UO.UOSayColor(object? text, object? color);
 ```
 
 キャラクターの通常の音声 (銀行家への住所やペットへのコマンドなど) をサーバーに送信します。
@@ -2215,8 +2675,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - petName はペットの名前です。ここではシャドウです。それは 1 行になります。シャドウは私に従ってください。これは、キャラクターを動かすUO.Followではなく、ペットがあなたに従う命令です。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var petName = "Shadow";
     if (Truth(UO.Connected()))
@@ -2238,7 +2698,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequestBankIfHeavy は接続と信頼できる正の最大重量をチェックします。オーバーロードの場合にのみ、バンクを送信し、送信されたリクエストの兆候として 1 を返します。 0 - リクエストは送信されませんでした。この結果は音声コマンドではなくアシスタントに属します。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2255,7 +2715,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequestBankIfHeavy();
         return null;
@@ -2281,3 +2741,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-uosaycolor-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-uosaycolor-uouosaycolortext-color--uouosaycoloranyany"></a>
+#### `UO.UOSayColor(text, color)` — `UO.UOSayColor(Any,Any)`
+
+**引数:** `text` (Any), `color` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-B#helper-b6f1a0b6298c4afc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Say`](JA-Runtime-Helpers-F#helper-f3521d4999bb4b41): `bridge.Say(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "uosaycolor": bridge.Say(Text(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

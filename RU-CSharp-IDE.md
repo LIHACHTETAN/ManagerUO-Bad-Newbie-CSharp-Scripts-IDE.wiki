@@ -37,3 +37,13 @@
 <!-- CSharp-ENTRY-START -->
 В обычном `.cs` или `.csproj` точка входа `Main` или код верхнего уровня имеет приоритет, даже если сборка также содержит `ICSharpScript`. Если исполняемой точки входа нет, нужен один открытый, не абстрактный класс `ICSharpScript` с открытым конструктором без параметров. Игровой API в обычном коде доступен через переданный контекст или `CSharpScriptContext.Current`, а не через необъявленную глобальную переменную `UO`.
 <!-- CSharp-ENTRY-END -->
+
+<!-- CSHARP-ARTIFACT-GUIDES -->
+
+- [Компиляция и декомпиляция C#](RU-CSharp-Compile-and-Decompile)
+- [Защищённые C# скрипты и пароль](RU-CSharp-Protected-Scripts)
+
+
+<!-- SHARED_CSHARP_SESSION -->
+
+Client и Full_Client содержат C#-скрипты и AutoLoad и работают в общей сессии с Manager. Закрытие и повторное открытие игрового окна сохраняет соединение и работающие скрипты. Встроенный C# Scripts IDE доступен в Full_Client. В обычном Client скриптами можно управлять через Manager и Macros; в Bad Newbie можно включить или выключить C# и AutoLoad.

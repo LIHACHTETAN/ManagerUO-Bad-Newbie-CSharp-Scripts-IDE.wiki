@@ -105,7 +105,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C# 시그니처
 
 ```csharp
-dynamic UO.GetArrayLength(object? arg0);
+dynamic UO.GetArrayLength(object? arg);
 ```
 
 제한된 반복과 안전한 인덱스 읽기를 위해 즉시 배열 셀을 계산합니다.
@@ -172,8 +172,8 @@ return total;
 - 로컬 확인: 서버에 요청을 보내지 않고 항목을 이동하거나 배열을 수정하지 않습니다. 예시에는 실시간 인벤토리가 아닌 교육 데이터가 포함되어 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] first = new dynamic[checked((int)(2) + 1)];
     first[0] = 100;
@@ -200,7 +200,7 @@ async Task<object?> RunScenarioAsync()
 - 로컬 확인: 서버에 요청을 보내지 않고 항목을 이동하거나 배열을 수정하지 않습니다. 예시에는 실시간 인벤토리가 아닌 교육 데이터가 포함되어 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -217,7 +217,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var route = "not an array";
         if (Truth(UO.GetArrayLength(route) == 0))
@@ -233,6 +233,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getarraylength-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getarraylength-uogetarraylengtharg--uogetarraylengthany"></a>
+#### `UO.GetArrayLength(arg)` — `UO.GetArrayLength(Any)`
+
+**매개변수:** `arg` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InternalSubrutines.GetArrayLength`](KO-Runtime-Helpers-E#helper-ee0f76bf3ef1645f).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public static InjectionValue GetArrayLength(InjectionValue arg) => arg.Kind==InjectionValueKind.Array?new InjectionValue(arg.Array.Length):InjectionValue.Zero;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getword"></a>
@@ -244,8 +268,8 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-string UO.GetWord(object? arg0, object? arg1);
-string UO.GetWord(object? arg0, object? arg1, object? arg2);
+string UO.GetWord(object? value, object? wordIndex);
+string UO.GetWord(object? value, object? wordIndex, object? delimiter);
 ```
 
 텍스트에서 단일 단어나 필드를 가져옵니다. 좌표, 우선순위 목록 또는 저장된 스크립트 설정을 구문 분석하는 데 유용합니다.
@@ -335,8 +359,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - PriorityAt는 "mage||tank|archer|" 목록을 얻습니다. 그리고 인덱스=1. 구분자 | 빈 요소를 버리므로 결과는 탱크입니다. 이름은 임의적입니다. 여기서는 ClassMask을 등록하거나 옷을 확인하지 않습니다. 계산하고 선택할 때 동일한 분할 규칙을 사용하십시오.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     return PriorityAt("mage||tank|archer|", 1);
     return null;
@@ -356,7 +380,7 @@ dynamic PriorityAt(dynamic names, dynamic index)
 - ReadPlace는 "Britain::Bank:west"를 정확한 구분 기호 ::로 나눕니다. 인덱스 1는 Bank:west를 반환하며 내부 단일 콜론은 그대로 둡니다. 비어 있지 않은 부분이 정확히 두 개가 아닌 경우 도우미는 ""를 반환합니다. 부품 주위의 공간은 보존됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -373,7 +397,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return ReadPlace("Britain::Bank:west");
         return null;
@@ -393,6 +417,51 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getword-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getword-uogetwordvalue-wordindex--uogetwordstringinteger"></a>
+#### `UO.GetWord(value, wordIndex)` — `UO.GetWord(String,Integer)`
+
+**매개변수:** `value` (String), `wordIndex` (Integer)
+
+**결과:** `string` / `String`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApi.GetWord`](KO-Runtime-Helpers-6#helper-62767f59c1ed5eff).
+- [`InjectionScript.Runtime.InjectionApi.GetWord`](KO-Runtime-Helpers-4#helper-43a601d890170d61): `GetWord(value,wordIndex," ")`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+private static string GetWord(string value,int wordIndex) => GetWord(value,wordIndex," ");
+```
+
+<a name="uo-getword-uogetwordvalue-wordindex-delimiter--uogetwordstringintegerstring"></a>
+#### `UO.GetWord(value, wordIndex, delimiter)` — `UO.GetWord(String,Integer,String)`
+
+**매개변수:** `value` (String), `wordIndex` (Integer), `delimiter` (String)
+
+**결과:** `string` / `String`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApi.GetWord`](KO-Runtime-Helpers-4#helper-43a601d890170d61).
+- [`InjectionScript.Runtime.InjectionApi.SplitWords`](KO-Runtime-Helpers-6#helper-64929a41121b2aea): `SplitWords(value,delimiter)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+private static string GetWord(string value,int wordIndex,string delimiter)
+        {
+            var words=SplitWords(value,delimiter);return wordIndex>=0&&wordIndex<words.Length?words[wordIndex]:string.Empty;
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getwordcount"></a>
@@ -404,8 +473,8 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-int UO.GetWordCount(object? arg0);
-int UO.GetWordCount(object? arg0, object? arg1);
+int UO.GetWordCount(object? value);
+int UO.GetWordCount(object? value, object? delimiter);
 ```
 
 비어 있지 않은 텍스트 필드의 수를 셉니다. 구문 분석하기 전에 좌표 수를 확인하고 목록 열거 범위를 결정할 수 있습니다.
@@ -490,8 +559,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - JoinPriorities는 "mage||tank|archer|"를 얻습니다. 비어 있지 않은 세 개의 요소를 한 번 계산하고, 인덱스 0..2를 반복하고 "mage > Tank > Archer"를 반환합니다. 시작, 끝 및 반복 | 별도의 우선순위를 만들지 마세요.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     return JoinPriorities("mage||tank|archer|");
     return null;
@@ -527,7 +596,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CountPlaces는 "Britain::Bank:west::"를 얻습니다. :: 구분 기호는 두 개의 필드를 제공하고 뒤따르는 빈 필드는 제거됩니다. 결과는 2입니다. 단일: Bank:west는 내부에서 텍스트를 분할하지 않습니다. 이는 클라이언트의 도시 목록이 아니라 설정 형식의 예입니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -544,7 +613,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return CountPlaces("Britain::Bank:west::");
         return null;
@@ -557,6 +626,48 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getwordcount-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getwordcount-uogetwordcountvalue--uogetwordcountstring"></a>
+#### `UO.GetWordCount(value)` — `UO.GetWordCount(String)`
+
+**매개변수:** `value` (String)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApi.GetWordCount`](KO-Runtime-Helpers-8#helper-8114e5dcdc5389d5).
+- [`InjectionScript.Runtime.InjectionApi.GetWordCount`](KO-Runtime-Helpers-F#helper-f9e5e3193e9db113): `GetWordCount(value," ")`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+private static int GetWordCount(string value) => GetWordCount(value," ");
+```
+
+<a name="uo-getwordcount-uogetwordcountvalue-delimiter--uogetwordcountstringstring"></a>
+#### `UO.GetWordCount(value, delimiter)` — `UO.GetWordCount(String,String)`
+
+**매개변수:** `value` (String), `delimiter` (String)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApi.GetWordCount`](KO-Runtime-Helpers-F#helper-f9e5e3193e9db113).
+- [`InjectionScript.Runtime.InjectionApi.SplitWords`](KO-Runtime-Helpers-6#helper-64929a41121b2aea): `SplitWords(value,delimiter)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+private static int GetWordCount(string value,string delimiter) => SplitWords(value,delimiter).Length;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-random"></a>
@@ -568,8 +679,8 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-int UO.Random(object? arg0);
-int UO.Random(object? arg0, object? arg1);
+int UO.Random(object? max);
+int UO.Random(object? min, object? max);
 ```
 
 임의의 정수를 반환합니다. 새로운 양식 UO.Random(min, max)는 최소부터 최대까지의 숫자를 선택합니다. 이전 형식 UO.Random(max)은 그대로 유지됩니다. 즉, 0에서 max−1까지 선택됩니다. 결과는 변수에 저장되어 지연, 좌표, 인덱스 또는 조건으로 사용될 수 있습니다.
@@ -637,8 +748,8 @@ UO.Print("Roll: " + Convert.ToString(roll));
 - 서버의 작업 및 요구 사항에 따라 하한을 선택하십시오. 무작위 지연은 다음 작업에 해당 응답이 필요한 경우 서버가 응답할 때까지 기다리는 것을 대체하지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var delay = UO.Random(350, 700);
     UO.Print("Waiting " + Convert.ToString(delay) + " ms");
@@ -658,7 +769,7 @@ async Task<object?> RunScenarioAsync()
 - Print를 스크립트에서 원하는 작업으로 바꾸고 해당 작업에 대한 조건, 범위 및 서버 응답 확인을 유지합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -675,7 +786,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var choice = UO.Random(1, 3);
         if (Truth(choice == 1))
@@ -728,8 +839,8 @@ UO.Print("Drag a source item; position: " + Convert.ToString(x) + ", " + Convert
 - 무작위 셀은 통과할 수 없거나 지도 경계를 넘어설 수 있습니다. 게임 동작 전에 적절한 좌표와 경로 확인을 사용하십시오.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var offsetX = UO.Random(-2, 2);
     var offsetY = UO.Random(-2, 2);
@@ -750,7 +861,7 @@ async Task<object?> RunScenarioAsync()
 - 인덱스를 선택하려면 count가 양수여야 합니다. 특별한 호환 사례인 Random(0)=0은 빈 컬렉션의 인덱스 0에 요소가 있다는 의미는 아닙니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -767,7 +878,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var count = 10;
         var index = UO.Random(count);
@@ -797,3 +908,95 @@ UO.Print("Fixed: " + Convert.ToString(fixedValue));
 UO.Print("Negative: " + Convert.ToString(negative));
 UO.Print("Signed Integer: " + Convert.ToString(signedValue));
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-random-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-random-uorandommax--uorandominteger"></a>
+#### `UO.Random(max)` — `UO.Random(Integer)`
+
+**매개변수:** `max` (Integer)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Random`](KO-Runtime-Helpers-A#helper-a767e5ec40eb6013).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int Random(int max)
+
+        {
+
+            lock (randomSync) return random.Next(max);
+
+        }
+```
+
+<a name="uo-random-uorandommin-max--uorandomintegerinteger"></a>
+#### `UO.Random(min, max)` — `UO.Random(Integer,Integer)`
+
+**매개변수:** `min` (Integer), `max` (Integer)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Random`](KO-Runtime-Helpers-7#helper-728aeedd59e7f6e1).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int Random(int min, int max)
+
+        {
+
+            if (min > max)
+
+                throw new NativeSubrutineException("UO.Random(min, max): min must not exceed max.");
+
+            if (min == max) return min;
+
+            long count = (long)max - min + 1;
+
+            lock (randomSync)
+
+            {
+
+                if (count <= int.MaxValue)
+
+                    return (int)(min + (long)random.Next((int)count));
+
+
+
+                // Inclusive Int32.MaxValue and the full signed range must not
+
+                // overflow. Rejection avoids modulo bias; reuse the four bytes.
+
+                const ulong domain = 1UL << 32;
+
+                ulong limit = domain - domain % (ulong)count;
+
+                uint sample;
+
+                do
+
+                {
+
+                    random.NextBytes(randomRangeBytes);
+
+                    sample = BitConverter.ToUInt32(randomRangeBytes, 0);
+
+                } while (sample >= limit);
+
+                return (int)(min + (long)(sample % (ulong)count));
+
+            }
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

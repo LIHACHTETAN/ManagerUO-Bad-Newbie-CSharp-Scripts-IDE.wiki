@@ -21,7 +21,7 @@ Choose what you want to do. The catalog contains real names and meanings; follow
 - **I want to direct the skill to a character:** [UseSkill](EN-UO-Topic-skills#uo-useskill) takes one name; the target prepares WaitTargetObject separately.
 - **I want to use a movement spell:** [Cast](EN-UO-Topic-magic#uo-cast) takes the name from [spell catalog](EN-Spell-Catalog); For the rune, set [target](EN-UO-Topic-targeting#uo-waittargetobject) separately.
 - **I want to check the flight:** [Flying](EN-UO-Topic-character#uo-flying) reads the status; [ToggleFly](EN-UO-Topic-character-Part-4#uo-togglefly) requests switching.
-- **I want several notoriety at the same time:** [FindNotoriety](EN-UO-Topic-search#uo-findnotoriety) explains the mask 5|6; Cast does not accept such filters.
+- **I want several notoriety at the same time:** [FindNotoriety](EN-UO-Topic-search-Part-2#uo-findnotoriety) explains the mask 5|6; Cast does not accept such filters.
 
 
 [Home](EN-Home) · [C#](EN-CSharp-Language-Manual) · [IDE](EN-CSharp-IDE) · [API](EN-Runtime-API-Alphabetical-Index) · [Examples](EN-Examples-and-Recipes)

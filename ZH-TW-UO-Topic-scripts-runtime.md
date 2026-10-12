@@ -91,7 +91,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C# 簽章
 
 ```csharp
-void UO.CallSub(object? arg0);
+void UO.CallSub(object? subrutineName);
 ```
 
 啟動前透過 RegisterRoutine(name, handler) 在目前執行中註冊的 C# 委託。呼叫在助手完成之前返回控制權；一項已註冊的任務不能強加給自己。
@@ -99,7 +99,7 @@ void UO.CallSub(object? arg0);
 <a name="uo-callsub-參數"></a>
 ### 參數
 
-- `arg0` 是RegisterRoutine 給出的字串名稱。邊緣周圍的空白被刪除；註冊名稱搜尋不區分大小寫。
+- `subrutineName` 是RegisterRoutine 給出的字串名稱。邊緣周圍的空白被刪除；註冊名稱搜尋不區分大小寫。
 
 <a name="uo-callsub-傳回值"></a>
 ### 傳回值
@@ -294,6 +294,43 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-callsub-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-callsub-uocallsubsubrutinename--uocallsubstring"></a>
+#### `UO.CallSub(subrutineName)` — `UO.CallSub(String)`
+
+**參數:** `subrutineName` (String)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](ZH-TW-Runtime-Helpers-C#helper-caa7d4eeab0ee40d).
+- [`InjectionScript.Runtime.InjectionApiUO.CallSub`](ZH-TW-Runtime-Helpers-B#helper-b956df90f4c1f5ef).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exec`](ZH-TW-Runtime-Helpers-6#helper-69fd37d20bf83ac7): `bridge.Exec(subrutineName)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "CallSub":
+                string called = Convert.ToString(arguments[0]) ?? "";
+                if (Exists(called)) Start(called);
+                else if (events is ICSharpScriptHost host && host.HasCSharpScript(called)) host.ExecuteCSharpScript("exec \"" + called + "\"");
+                else throw new ArgumentException($"Register the C# routine or load a C# script entry named '{called}' before calling it.");
+                return true;
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void CallSub(string subrutineName) => bridge.Exec(subrutineName);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-date"></a>
@@ -398,7 +435,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - MonthPart（戳記）完整顯示：除法向下捨入，MOD 100 提取月份。天——最後兩位數字； shortYear——不完整的年份。對於260930，我們得到26，9，30。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -415,7 +452,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var stamp = UO.Date();
         var month = MonthPart(stamp);
@@ -432,6 +469,38 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-date-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-date-uodate--uodate"></a>
+#### `UO.Date()` — `UO.Date()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Date`](ZH-TW-Runtime-Helpers-7#helper-7f10b330acaf02c0).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int Date()
+
+        {
+
+            var now = timeSource.Now;
+
+            return (now.Year % 100) * 10000 + now.Month * 100 + now.Day;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-exec"></a>
@@ -443,7 +512,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.Exec(object? arg0);
+void UO.Exec(object? parameters);
 ```
 
 執行文字遊戲指令或執行註冊的 C# 委託或載入的 C# 檔案。
@@ -451,7 +520,7 @@ void UO.Exec(object? arg0);
 <a name="uo-exec-參數"></a>
 ### 參數
 
-- `arg0` - 指令字串：例如「useskill Hiding」、「exec Worker 42」或「exec Child.csx::Main '北門'42」。字串內的表達式 C#（如 2+3）不會自動求值。
+- `parameters` - 指令字串：例如「useskill Hiding」、「exec Worker 42」或「exec Child.csx::Main '北門'42」。字串內的表達式 C#（如 2+3）不會自動求值。
 
 <a name="uo-exec-傳回值"></a>
 ### 傳回值
@@ -597,6 +666,88 @@ class ScriptScenario
 UO.Exec("startscript 'C:\\UO Scripts\\Gather.csx'");
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-exec-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-exec-uoexecparameters--uoexecstring"></a>
+#### `UO.Exec(parameters)` — `UO.Exec(String)`
+
+**參數:** `parameters` (String)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](ZH-TW-Runtime-Helpers-2#helper-29a2deba6b49fe23).
+- [`InjectionScript.Runtime.InjectionRuntime.Exec`](ZH-TW-Runtime-Helpers-6#helper-6751cde95d7a6bca).
+- [`InjectionScript.Runtime.InjectionRuntime.Tokenize`](ZH-TW-Runtime-Helpers-5#helper-54572e913ee302db): `Tokenize(parameters)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exec`](ZH-TW-Runtime-Helpers-6#helper-69fd37d20bf83ac7): `bridge.Exec(parts[1].Text)`.
+- [`InjectionScript.Runtime.InjectionRuntime.TryHandleLegacyConsoleCommand`](ZH-TW-Runtime-Helpers-4#helper-4f59834924636595): `TryHandleLegacyConsoleCommand(command, rawArguments)`.
+- [`InjectionScript.Runtime.InjectionRuntime.NormalizeConsoleAlias`](ZH-TW-Runtime-Helpers-C#helper-c203c9d1727f4137): `NormalizeConsoleAlias(command)`.
+- [`InjectionScript.Runtime.InjectionRuntime.IsRemainderTextCommand`](ZH-TW-Runtime-Helpers-0#helper-00d4e9f87cda2172): `IsRemainderTextCommand(command)`.
+- [`InjectionScript.Runtime.InjectionRuntime.ToConsoleValue`](ZH-TW-Runtime-Helpers-C#helper-c19541b157b986d7): `ToConsoleValue(token.Text)`.
+- [`InjectionScript.Runtime.InjectionRuntime.CallNativeSubrutine`](ZH-TW-Runtime-Helpers-6#helper-6deb2edd03db077c): `CallNativeSubrutine(command, args)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "Exec":
+                var words = CommandWords(Convert.ToString(arguments[0]) ?? "");
+                if (words.Length == 0) return false;
+                int offset = words[0].Equals("exec", StringComparison.OrdinalIgnoreCase) || words[0].Equals("_exec", StringComparison.OrdinalIgnoreCase) ? 1 : 0;
+                if (words.Length > offset && Exists(words[offset]))
+                { Start(words[offset], words.Skip(offset + 1).ToArray()); return true; }
+                if (words.Length > offset && events is ICSharpScriptHost scriptHost
+                    && (offset == 1 || scriptHost.HasCSharpScript(words[offset])))
+                {
+                    string command = Convert.ToString(arguments[0]) ?? "";
+                    if (words[0].Equals("_exec", StringComparison.OrdinalIgnoreCase)) command = "exec" + command.TrimStart()[5..];
+                    scriptHost.ExecuteCSharpScript(command); return true;
+                }
+                return false;
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void Exec(string parameters)
+        {
+            ConsoleToken[] parts = Tokenize(parameters).ToArray();
+            if (parts.Length == 0)
+                return;
+
+            string command = parts[0].Text;
+            if (command.Equals("exec", StringComparison.OrdinalIgnoreCase))
+            {
+                if (parts.Length != 2 || string.IsNullOrWhiteSpace(parts[1].Text))
+                    throw new NativeSubrutineException("Usage: exec script_function");
+                bridge.Exec(parts[1].Text);
+                return;
+            }
+
+            ConsoleToken[] arguments = parts.Skip(1).ToArray();
+            string[] rawArguments = arguments.Select(token => token.Text).ToArray();
+            if (TryHandleLegacyConsoleCommand(command, rawArguments))
+                return;
+
+            command = NormalizeConsoleAlias(command);
+            if (IsRemainderTextCommand(command) && rawArguments.Length > 0)
+                arguments = new[] { new ConsoleToken(string.Join(" ", rawArguments), true) };
+            else if (command.Equals("ColorPrint", StringComparison.OrdinalIgnoreCase) && rawArguments.Length > 1)
+                arguments = new[] { arguments[0], new ConsoleToken(string.Join(" ", rawArguments.Skip(1)), true) };
+            else if (command.Equals("CharPrint", StringComparison.OrdinalIgnoreCase) && rawArguments.Length > 2)
+                arguments = new[] { arguments[0], arguments[1], new ConsoleToken(string.Join(" ", rawArguments.Skip(2)), true) };
+
+            InjectionValue[] args = arguments.Select(token => token.Quoted
+                ? new InjectionValue(token.Text) : ToConsoleValue(token.Text)).ToArray();
+            CallNativeSubrutine(command, args);
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-funrunning"></a>
@@ -608,7 +759,7 @@ UO.Exec("startscript 'C:\\UO Scripts\\Gather.csx'");
 ### C# 簽章
 
 ```csharp
-int UO.FunRunning(object? arg0);
+int UO.FunRunning(object? subrutineName);
 ```
 
 檢查是否執行已註冊的指定名稱的C#回呼。結果1啟用手動暫停；完成或取消的任務給出0。
@@ -616,7 +767,7 @@ int UO.FunRunning(object? arg0);
 <a name="uo-funrunning-參數"></a>
 ### 參數
 
-- `arg0` 是RegisterRoutine 給出的字串名稱。邊緣周圍的空白被刪除；註冊名稱搜尋不區分大小寫。
+- `subrutineName` 是RegisterRoutine 給出的字串名稱。邊緣周圍的空白被刪除；註冊名稱搜尋不區分大小寫。
 
 <a name="uo-funrunning-傳回值"></a>
 ### 傳回值
@@ -762,6 +913,41 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-funrunning-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-funrunning-uofunrunningsubrutinename--uofunrunningstring"></a>
+#### `UO.FunRunning(subrutineName)` — `UO.FunRunning(String)`
+
+**參數:** `subrutineName` (String)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](ZH-TW-Runtime-Helpers-7#helper-70d5a8bfb8058b88).
+- [`InjectionScript.Runtime.InjectionApiUO.FunRunning`](ZH-TW-Runtime-Helpers-E#helper-e59ef452343e10c2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FunRunning`](ZH-TW-Runtime-Helpers-5#helper-5e623a5fe213fe14): `bridge.FunRunning(subrutineName)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "FunRunning":
+                string runningName = Convert.ToString(arguments[0]) ?? "";
+                result = IsRunning(runningName) || events is ICSharpScriptHost runningHost && runningHost.IsCSharpScriptRunning(runningName) ? 1 : 0;
+                return true;
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int FunRunning(string subrutineName) => bridge.FunRunning(subrutineName) ? 1 : 0;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getpausescriptondisconnectstatus"></a>
@@ -830,8 +1016,8 @@ UO.Print(Convert.ToString(enabled));
 - 配置標誌和連接是獨立讀取的。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var pauseOnDisconnect = UO.GetPauseScriptOnDisconnectStatus();
     var online = UO.Connected();
@@ -877,6 +1063,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getpausescriptondisconnectstatus-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getpausescriptondisconnectstatus-uogetpausescriptondisconnectstatus--uogetpausescriptondisconnectstatus"></a>
+#### `UO.GetPauseScriptOnDisconnectStatus()` — `UO.GetPauseScriptOnDisconnectStatus()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-A#helper-ab4f4e8aec086a7e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPauseScriptOnDisconnectStatus`](ZH-TW-Runtime-Helpers-9#helper-91a6521675ace3d8): `bridge.GetPauseScriptOnDisconnectStatus()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getpausescriptondisconnectstatus": return new InjectionValue(bridge.GetPauseScriptOnDisconnectStatus());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getscriptname"></a>
@@ -888,7 +1099,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-string UO.GetScriptName(object? arg0);
+string UO.GetScriptName(object? scriptIndex);
 ```
 
 讀取活動運行的顯示名稱。
@@ -896,7 +1107,7 @@ string UO.GetScriptName(object? arg0);
 <a name="uo-getscriptname-參數"></a>
 ### 參數
 
-- `ScriptIndex` - 強制 ScriptIndex - 整數，索引從零開始，從新鮮GetScriptsList開始。對於負數或缺失索引，將傳回所描述的空/未知結果。不要傳遞主題的serial、過程名稱或從IDE啟動的ID。
+- `scriptIndex` - 強制 ScriptIndex - 整數，索引從零開始，從新鮮GetScriptsList開始。對於負數或缺失索引，將傳回所描述的空/未知結果。不要傳遞主題的serial、過程名稱或從IDE啟動的ID。
 
 <a name="uo-getscriptname-傳回值"></a>
 ### 傳回值
@@ -955,8 +1166,8 @@ UO.Print(name);
 - 強制ScriptIndex是一個整數，從新的GetScriptsList開始索引從零開始。對於負數或缺失索引，將傳回所描述的空/未知結果。不要傳遞專案的serial、流程名稱或從IDE啟動的ID。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var indices = UO.GetScriptsList();
     foreach (var index in indices)
@@ -980,7 +1191,7 @@ async Task<object?> RunScenarioAsync()
 - 強制ScriptIndex是一個整數，從新的GetScriptsList開始索引從零開始。對於負數或缺失索引，將傳回所描述的空/未知結果。不要傳遞專案的serial、流程名稱或從IDE啟動的ID。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -997,7 +1208,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print(DescribeScript(0));
         return null;
@@ -1017,6 +1228,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getscriptname-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getscriptname-uogetscriptnamescriptindex--uogetscriptnameany"></a>
+#### `UO.GetScriptName(scriptIndex)` — `UO.GetScriptName(Any)`
+
+**參數:** `scriptIndex` (Any)
+
+**結果:** `string` / `String`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-1#helper-1e01ecd282c95acb).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptName`](ZH-TW-Runtime-Helpers-9#helper-979764bb197ce411): `bridge.GetScriptName(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getscriptname": return new InjectionValue(bridge.GetScriptName(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getscriptpath"></a>
@@ -1028,7 +1265,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-string UO.GetScriptPath(object? arg0);
+string UO.GetScriptPath(object? scriptIndex);
 ```
 
 讀取活動啟動來源檔案路徑。
@@ -1036,7 +1273,7 @@ string UO.GetScriptPath(object? arg0);
 <a name="uo-getscriptpath-參數"></a>
 ### 參數
 
-- `ScriptIndex` - 強制 ScriptIndex - 整數，索引從零開始，從新鮮GetScriptsList開始。對於負數或缺失索引，將傳回所描述的空/未知結果。不要傳遞主題的serial、過程名稱或從IDE啟動的ID。
+- `scriptIndex` - 強制 ScriptIndex - 整數，索引從零開始，從新鮮GetScriptsList開始。對於負數或缺失索引，將傳回所描述的空/未知結果。不要傳遞主題的serial、過程名稱或從IDE啟動的ID。
 
 <a name="uo-getscriptpath-傳回值"></a>
 ### 傳回值
@@ -1100,8 +1337,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 強制ScriptIndex是一個整數，從新的GetScriptsList開始索引從零開始。對於負數或缺失索引，將傳回所描述的空/未知結果。不要傳遞專案的serial、流程名稱或從IDE啟動的ID。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var indices = UO.GetScriptsList();
     foreach (var index in indices)
@@ -1124,7 +1361,7 @@ async Task<object?> RunScenarioAsync()
 - 強制ScriptIndex是一個整數，從新的GetScriptsList開始索引從零開始。對於負數或缺失索引，將傳回所描述的空/未知結果。不要傳遞專案的serial、流程名稱或從IDE啟動的ID。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1141,7 +1378,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print(ReadScriptPath(0, "path unavailable"));
         return null;
@@ -1162,6 +1399,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getscriptpath-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getscriptpath-uogetscriptpathscriptindex--uogetscriptpathany"></a>
+#### `UO.GetScriptPath(scriptIndex)` — `UO.GetScriptPath(Any)`
+
+**參數:** `scriptIndex` (Any)
+
+**結果:** `string` / `String`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-2#helper-21f819697225012f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptPath`](ZH-TW-Runtime-Helpers-6#helper-6f6c1fa4aa5de610): `bridge.GetScriptPath(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getscriptpath": return new InjectionValue(bridge.GetScriptPath(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getscriptstate"></a>
@@ -1173,7 +1436,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.GetScriptState(object? arg0);
+int UO.GetScriptState(object? scriptIndex);
 ```
 
 透過索引讀取執行狀態。
@@ -1181,7 +1444,7 @@ int UO.GetScriptState(object? arg0);
 <a name="uo-getscriptstate-參數"></a>
 ### 參數
 
-- `ScriptIndex` - 強制 ScriptIndex - 整數，索引從零開始，從新鮮GetScriptsList開始。對於負數或缺失索引，將傳回所描述的空/未知結果。不要傳遞主題的serial、過程名稱或從IDE啟動的ID。
+- `scriptIndex` - 強制 ScriptIndex - 整數，索引從零開始，從新鮮GetScriptsList開始。對於負數或缺失索引，將傳回所描述的空/未知結果。不要傳遞主題的serial、過程名稱或從IDE啟動的ID。
 
 <a name="uo-getscriptstate-傳回值"></a>
 ### 傳回值
@@ -1245,8 +1508,8 @@ UO.Print(text);
 - 強制ScriptIndex是一個整數，從新的GetScriptsList開始索引從零開始。對於負數或缺失索引，將傳回所描述的空/未知結果。不要傳遞專案的serial、流程名稱或從IDE啟動的ID。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var paused = 0;
     var indices = UO.GetScriptsList();
@@ -1276,7 +1539,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 強制ScriptIndex是一個整數，從新的GetScriptsList開始索引從零開始。對於負數或缺失索引，將傳回所描述的空/未知結果。不要傳遞專案的serial、流程名稱或從IDE啟動的ID。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1293,7 +1556,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(IsScriptActive(0)) == true))
         {
@@ -1316,6 +1579,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getscriptstate-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getscriptstate-uogetscriptstatescriptindex--uogetscriptstateany"></a>
+#### `UO.GetScriptState(scriptIndex)` — `UO.GetScriptState(Any)`
+
+**參數:** `scriptIndex` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#helper-9499adacc04b2f7f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptState`](ZH-TW-Runtime-Helpers-A#helper-ad680e5140d33730): `bridge.GetScriptState(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getscriptstate": return new InjectionValue(bridge.GetScriptState(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1415,7 +1704,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - int >= 0：活動運行的數量，包括暫停的運行。這是一個數量，而不是 bool 或腳本索引。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1432,7 +1721,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(HasOtherScripts()))
         {
@@ -1455,6 +1744,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getscriptscount-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getscriptscount-uogetscriptscount--uogetscriptscount"></a>
+#### `UO.GetScriptsCount()` — `UO.GetScriptsCount()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#helper-9de90986fa11e19a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptsCount`](ZH-TW-Runtime-Helpers-D#helper-d51576b6e7175e89): `bridge.GetScriptsCount()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getscriptscount": return new InjectionValue(bridge.GetScriptsCount());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1534,8 +1848,8 @@ foreach (var index in indices)
 - int 陣列：索引 0..N-1 或空數組。這些元素是數字，而不是名稱或文字條目。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var indices = UO.GetScriptsList();
     if (Truth(ArrayLength(indices) > 0))
@@ -1561,7 +1875,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - int 陣列：索引 0..N-1 或空數組。這些元素是數字，而不是名稱或文字條目。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1578,7 +1892,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var index = FindNamedScript("Mining");
         if (Truth(index >= 0))
@@ -1611,6 +1925,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getscriptslist-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getscriptslist-uogetscriptslist--uogetscriptslist"></a>
+#### `UO.GetScriptsList()` — `UO.GetScriptsList()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Array`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-2#helper-29d518509a5bdef2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptsList`](ZH-TW-Runtime-Helpers-8#helper-81fff8c572040f2d): `bridge.GetScriptsList()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getscriptslist": return new InjectionValue(bridge.GetScriptsList().Select(value => new InjectionValue(value)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-launch"></a>
@@ -1622,10 +1961,10 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.Launch(object? arg0);
-int UO.Launch(object? arg0, object? arg1);
-int UO.Launch(object? arg0, object? arg1, object? arg2);
-int UO.Launch(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.Launch(object? file);
+int UO.Launch(object? file, object? parameters);
+int UO.Launch(object? file, object? parameters, object? workingDirectory);
+int UO.Launch(object? file, object? parameters, object? workingDirectory, object? hidden);
 ```
 
 <a name="uo-launch-參數"></a>
@@ -1684,8 +2023,8 @@ return started;
 - 資料夾和報告必須存在；用你自己的替換它們。 Chr(34) ​​在參數內用雙引號將報告的完整路徑括起來。 notepad.exe 必須可供系統存取。 false 啟用普通編輯器視窗。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var report = "C:\\UO Scripts\\loot report.txt";
     var arguments = Chr(34) + report + Chr(34);
@@ -1704,7 +2043,7 @@ string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 - Windows 範例執行內建的 cmd.exe。在腳本資料夾中，將建立或覆寫包含 *.logs 清單的 log-files.txt。空的第三個參數保存腳本資料夾，true隱藏控制台。 Main 中的true 表示僅啟動：文件可能尚未準備好，並且缺少 *.log 或實用程式錯誤不會更改已獲得的結果Launch。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1721,7 +2060,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var started = UO.Launch("cmd.exe", "/d /c dir /b *.log > log-files.txt", "", true);
         if (Truth(started == 0))
@@ -1737,6 +2076,90 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-launch-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-launch-uolaunchfile--uolaunchany"></a>
+#### `UO.Launch(file)` — `UO.Launch(Any)`
+
+**參數:** `file` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](ZH-TW-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](ZH-TW-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactLaunch(values))
+```
+
+<a name="uo-launch-uolaunchfile-parameters--uolaunchanyany"></a>
+#### `UO.Launch(file, parameters)` — `UO.Launch(Any,Any)`
+
+**參數:** `file` (Any), `parameters` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](ZH-TW-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](ZH-TW-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactLaunch(values))
+```
+
+<a name="uo-launch-uolaunchfile-parameters-workingdirectory--uolaunchanyanyany"></a>
+#### `UO.Launch(file, parameters, workingDirectory)` — `UO.Launch(Any,Any,Any)`
+
+**參數:** `file` (Any), `parameters` (Any), `workingDirectory` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](ZH-TW-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](ZH-TW-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactLaunch(values))
+```
+
+<a name="uo-launch-uolaunchfile-parameters-workingdirectory-hidden--uolaunchanyanyanyany"></a>
+#### `UO.Launch(file, parameters, workingDirectory, hidden)` — `UO.Launch(Any,Any,Any,Any)`
+
+**參數:** `file` (Any), `parameters` (Any), `workingDirectory` (Any), `hidden` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](ZH-TW-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](ZH-TW-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactLaunch(values))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-pauseresumescript"></a>
@@ -1748,7 +2171,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.PauseResumeScript(object? arg0);
+void UO.PauseResumeScript(object? scriptIndex);
 ```
 
 手動暫停一項活動運行。用於暫時停止採礦或其他過程，而不丟失當前進度。
@@ -1756,7 +2179,7 @@ void UO.PauseResumeScript(object? arg0);
 <a name="uo-pauseresumescript-參數"></a>
 ### 參數
 
-- `ScriptIndex` - 必需的 ScriptIndex — 目前啟動指數： 0 表示第一個，然後 1, 2……透過獲取它 GetScriptsList;它不是 serial，檔名而不是結果 StartScript。負數/缺失索引不會改變任何東西。
+- `scriptIndex` - 必需的 ScriptIndex — 目前啟動指數： 0 表示第一個，然後 1, 2……透過獲取它 GetScriptsList;它不是 serial，檔名而不是結果 StartScript。負數/缺失索引不會改變任何東西。
 
 <a name="uo-pauseresumescript-傳回值"></a>
 ### 傳回值
@@ -1826,8 +2249,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 指數是動態的：在另一次運行完成後，頭寸可能會改變。多個API呼叫不是原子操作。這些範例是為了避免對清單進行並行變更而設計的；在操作之前再次尋找所需的運行，並且不通過UO.Wait儲存索引。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var index = FindNamedRun("MineOre");
     if (Truth(index >= 0))
@@ -1867,7 +2290,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 指數是動態的：在另一次運行完成後，頭寸可能會改變。多個API呼叫不是原子操作。這些範例是為了避免對清單進行並行變更而設計的；在操作之前再次尋找所需的運行，並且不通過UO.Wait儲存索引。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1884,7 +2307,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var wantedPath = "D:/Game/AutoLoad/Scripts/Worker.csx";
         var index = FindFileRun(wantedPath);
@@ -1916,6 +2339,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-pauseresumescript-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-pauseresumescript-uopauseresumescriptscriptindex--uopauseresumescriptany"></a>
+#### `UO.PauseResumeScript(scriptIndex)` — `UO.PauseResumeScript(Any)`
+
+**參數:** `scriptIndex` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#helper-ee0180e0a4ce62fc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PauseResumeScript`](ZH-TW-Runtime-Helpers-E#helper-eb45b6d1694177c2): `bridge.PauseResumeScript(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "pauseresumescript": bridge.PauseResumeScript(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setevent"></a>
@@ -1927,9 +2376,9 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.SetEvent(object? arg0, object? arg1);
-void UO.SetEvent(object? arg0, object? arg1, object? arg2);
-void UO.SetEvent(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.SetEvent(object? name, object? stateValue);
+void UO.SetEvent(object? name, object? stateValue, object? repeatOrHandler);
+void UO.SetEvent(object? nameValue, object? stateValue, object? repeatValue, object? subNameValue);
 ```
 
 啟用或停用對角色狀態變化的監控，並允許您選擇一次性或重複反應。例如，您可以在死亡後取消一次剩餘目標，或收到有關耐力不足的警告。處理程序與條件分開指定；主腳本應該繼續執行UO.Wait。
@@ -2030,8 +2479,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - true、「OnFatigue」與true、true不同：後一個選項指定重複而無需過程。該腳本不會增加耐力或改變伺服器速度。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var registrationOnFatigue = RegisterRoutine("OnFatigue", OnFatigue);
     UO.SetEvent("evChangeStamina", true, "OnFatigue");
@@ -2071,7 +2520,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 替換不會中斷已經運行的舊過程。這些短處理程序不使用 Main 局部變數。如果禁止實施程序，則管理員可以拒絕啟動 - 對於此模式，請直接在 Main 檢查 Mana。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2088,7 +2537,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var registrationOnManaLog = RegisterRoutine("OnManaLog", OnManaLog);
         var registrationOnLowMana = RegisterRoutine("OnLowMana", OnLowMana);
@@ -2128,6 +2577,170 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setevent-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-setevent-uoseteventname-statevalue--uoseteventanyany"></a>
+#### `UO.SetEvent(name, stateValue)` — `UO.SetEvent(Any,Any)`
+
+**參數:** `name` (Any), `stateValue` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](ZH-TW-Runtime-Helpers-9#helper-9b4351c0ffc4b828).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](ZH-TW-Runtime-Helpers-F#helper-f1e1a34fe9b9b2fe).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](ZH-TW-Runtime-Helpers-B#helper-bdda263848663aa6): `SetEvent(name, stateValue, InjectionValue.True, new InjectionValue(string.Empty))`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "SetEvent": SetStateEvent(arguments); return true;
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void SetEvent(InjectionValue name, InjectionValue stateValue)
+
+            => SetEvent(name, stateValue, InjectionValue.True, new InjectionValue(string.Empty));
+```
+
+<a name="uo-setevent-uoseteventname-statevalue-repeatorhandler--uoseteventanyanyany"></a>
+#### `UO.SetEvent(name, stateValue, repeatOrHandler)` — `UO.SetEvent(Any,Any,Any)`
+
+**參數:** `name` (Any), `stateValue` (Any), `repeatOrHandler` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](ZH-TW-Runtime-Helpers-9#helper-9b4351c0ffc4b828).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](ZH-TW-Runtime-Helpers-6#helper-6e981e93342a160d).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `repeatOrHandler.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](ZH-TW-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(raw, out _)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](ZH-TW-Runtime-Helpers-B#helper-bdda263848663aa6): `SetEvent(name, stateValue, InjectionValue.True, repeatOrHandler)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "SetEvent": SetStateEvent(arguments); return true;
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void SetEvent(InjectionValue name, InjectionValue stateValue, InjectionValue repeatOrHandler)
+
+        {
+
+            string raw = repeatOrHandler.ToString() ?? string.Empty;
+
+            if (!string.IsNullOrWhiteSpace(raw) && !NumberConversions.TryStr2Int(raw, out _))
+
+                SetEvent(name, stateValue, InjectionValue.True, repeatOrHandler);
+
+            else
+
+                SetEvent(name, stateValue, repeatOrHandler, new InjectionValue(string.Empty));
+
+        }
+```
+
+<a name="uo-setevent-uoseteventnamevalue-statevalue-repeatvalue-subnamevalue--uoseteventanyanyanyany"></a>
+#### `UO.SetEvent(nameValue, stateValue, repeatValue, subNameValue)` — `UO.SetEvent(Any,Any,Any,Any)`
+
+**參數:** `nameValue` (Any), `stateValue` (Any), `repeatValue` (Any), `subNameValue` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](ZH-TW-Runtime-Helpers-9#helper-9b4351c0ffc4b828).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](ZH-TW-Runtime-Helpers-B#helper-bdda263848663aa6).
+- [`InjectionScript.Runtime.InjectionApiUO.NormalizeLegacyEventName`](ZH-TW-Runtime-Helpers-9#helper-9a7f589b32243acf): `NormalizeLegacyEventName(nameValue.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `nameValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(stateValue)`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsSupportedLegacyEventName`](ZH-TW-Runtime-Helpers-F#helper-faeff96fcf78e8f0): `IsSupportedLegacyEventName(name)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"SetEvent: unsupported event '{name}'. Supported: SeeNewPlayer, Death, ChangeHitPoints, ChangeMana, ChangeStamina.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.NormalizeLegacyEventHandler`](ZH-TW-Runtime-Helpers-3#helper-32a7e0e316faee7b): `NormalizeLegacyEventHandler(subNameValue.ToString())`.
+- [`InjectionScript.Runtime.InjectionApiUO.CaptureLegacyEventSnapshot`](ZH-TW-Runtime-Helpers-D#helper-ddfeb819996655c4): `CaptureLegacyEventSnapshot(subscription)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "SetEvent": SetStateEvent(arguments); return true;
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void SetEvent(InjectionValue nameValue, InjectionValue stateValue, InjectionValue repeatValue, InjectionValue subNameValue)
+
+        {
+
+            string name = NormalizeLegacyEventName(nameValue.ToString());
+
+            if (string.IsNullOrEmpty(name))
+
+                return;
+
+
+
+            bool enabled = NumberConversions.ToInt(stateValue) != 0;
+
+            eventStates[name] = enabled ? 1 : 0;
+
+            if (!enabled)
+
+            {
+
+                legacyEvents.Remove(name);
+
+                return;
+
+            }
+
+
+
+            if (!IsSupportedLegacyEventName(name))
+
+            {
+
+                eventStates[name] = 0;
+
+                legacyEvents.Remove(name);
+
+                SystemMessage($"SetEvent: unsupported event '{name}'. Supported: SeeNewPlayer, Death, ChangeHitPoints, ChangeMana, ChangeStamina.");
+
+                return;
+
+            }
+
+
+
+            var subscription = new LegacyEventSubscription
+
+            {
+
+                Name = name,
+
+                Repeat = NumberConversions.ToInt(repeatValue) != 0,
+
+                Handler = NormalizeLegacyEventHandler(subNameValue.ToString())
+
+            };
+
+            CaptureLegacyEventSnapshot(subscription);
+
+            legacyEvents[name] = subscription;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-seteventproc"></a>
@@ -2139,7 +2752,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.SetEventProc(object? arg0, object? arg1);
+void UO.SetEventProc(object? eventname, object? procname);
 ```
 
 指定當觀察到的狀態改變時客戶端將運作的過程：例如，當生命值遺失、法力變化或出現新的mobile時。讓您將反應與主循環分開。註冊本身不運行任何東西：主腳本必須保持活動狀態； C#-控制點，WaitAsync和UO.Wait處理事件。
@@ -2147,7 +2760,7 @@ void UO.SetEventProc(object? arg0, object? arg1);
 <a name="uo-seteventproc-參數"></a>
 ### 參數
 
-- `Eventname` — 具有以下五個名稱之一的字串：ChangeHitPoints、ChangeMana、ChangeStamina、Death、SeeNewPlayer。大小寫並不重要；前綴 ev 是可以接受的，例如 evChangeMana。邊緣周圍的空白被刪除。沒有事件的數字目錄；任意名稱不會建立新事件。
+- `eventname` — 具有以下五個名稱之一的字串：ChangeHitPoints、ChangeMana、ChangeStamina、Death、SeeNewPlayer。大小寫並不重要；前綴 ev 是可以接受的，例如 evChangeMana。邊緣周圍的空白被刪除。沒有事件的數字目錄；任意名稱不會建立新事件。
 
 <a name="uo-seteventproc-傳回值"></a>
 ### 傳回值
@@ -2237,8 +2850,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 等待持續5秒。也會偵測資源回收，但當該值已高於閾值時不會發出警告。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var registrationOnManaChanged = RegisterRoutine("OnManaChanged", OnManaChanged);
     var registrationOnStaminaChanged = RegisterRoutine("OnStaminaChanged", OnStaminaChanged);
@@ -2288,7 +2901,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - GetMobiles() - 單獨讀取實際集合，而不是從事件中讀取ID。選擇敵人需要明確的條件；此範例無意攻擊任何人。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2305,7 +2918,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var registrationOnMobileAppeared = RegisterRoutine("OnMobileAppeared", OnMobileAppeared);
         UO.SetEventProc("SeeNewPlayer", "OnMobileAppeared");
@@ -2336,6 +2949,56 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-seteventproc-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-seteventproc-uoseteventproceventname-procname--uoseteventprocanyany"></a>
+#### `UO.SetEventProc(eventname, procname)` — `UO.SetEventProc(Any,Any)`
+
+**參數:** `eventname` (Any), `procname` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](ZH-TW-Runtime-Helpers-2#helper-224030bee2c1a030).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-4#helper-4467855f6896290e).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](ZH-TW-Runtime-Helpers-F#helper-f1e1a34fe9b9b2fe): `SetEvent(arguments[0], InjectionValue.False)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](ZH-TW-Runtime-Helpers-B#helper-bdda263848663aa6): `SetEvent(arguments[0], InjectionValue.True, InjectionValue.True, arguments[1])`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "SetEventProc":
+                SetStateEvent([arguments[0], !string.IsNullOrWhiteSpace(Convert.ToString(arguments[1])), true, arguments[1]]);
+                return true;
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "seteventproc":
+
+                {
+
+                    if (string.IsNullOrWhiteSpace(Text(1)))
+
+                        SetEvent(arguments[0], InjectionValue.False);
+
+                    else
+
+                        SetEvent(arguments[0], InjectionValue.True, InjectionValue.True, arguments[1]);
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setpausescriptondisconnectstatus"></a>
@@ -2347,7 +3010,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.SetPauseScriptOnDisconnectStatus(object? arg0);
+void UO.SetPauseScriptOnDisconnectStatus(object? value);
 ```
 
 更改腳本在連線遺失時暫停的規則。
@@ -2355,7 +3018,7 @@ void UO.SetPauseScriptOnDisconnectStatus(object? arg0);
 <a name="uo-setpausescriptondisconnectstatus-參數"></a>
 ### 參數
 
-- `Value` - 0 關閉；任何非零整數包括。
+- `value` - 0 關閉；任何非零整數包括。
 
 <a name="uo-setpausescriptondisconnectstatus-傳回值"></a>
 ### 傳回值
@@ -2404,8 +3067,8 @@ UO.SetPauseScriptOnDisconnectStatus(1);
 - SetPauseScriptOnDisconnectStatus 設定 _manager。 PauseScriptsOnDisconnect = 啟用！ = 0。已經執行的腳本不會在此處收到 PauseResumeScript 命令。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetPauseScriptOnDisconnectStatus(0);
     return null;
@@ -2420,7 +3083,7 @@ async Task<object?> RunScenarioAsync()
 - 更改客戶端設定。該值不是連接測試的結果，並且不確認伺服器的處理。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2437,7 +3100,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyMode(1);
         return null;
@@ -2450,6 +3113,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setpausescriptondisconnectstatus-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-setpausescriptondisconnectstatus-uosetpausescriptondisconnectstatusvalue--uosetpausescriptondisconnectstatusany"></a>
+#### `UO.SetPauseScriptOnDisconnectStatus(value)` — `UO.SetPauseScriptOnDisconnectStatus(Any)`
+
+**參數:** `value` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-5#helper-5934c6f6cf0a52f5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetPauseScriptOnDisconnectStatus`](ZH-TW-Runtime-Helpers-7#helper-7a9010838e65ce91): `bridge.SetPauseScriptOnDisconnectStatus(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "setpausescriptondisconnectstatus": bridge.SetPauseScriptOnDisconnectStatus(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setscriptname"></a>
@@ -2461,7 +3150,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.SetScriptName(object? arg0, object? arg1);
+void UO.SetScriptName(object? scriptIndex, object? value);
 ```
 
 變更一項活動運行的顯示名稱。幫助區分清單中和通過GetScriptName正在運行的任務。
@@ -2469,8 +3158,8 @@ void UO.SetScriptName(object? arg0, object? arg1);
 <a name="uo-setscriptname-參數"></a>
 ### 參數
 
-- `ScriptIndex` - 必需的 ScriptIndex — 目前啟動指數： 0 表示第一個，然後 1, 2……透過獲取它 GetScriptsList;它不是 serial，檔名而不是結果 StartScript。負數/缺失索引不會改變任何東西。
-- `Value` - 必需值 - 新名稱，轉換為字串。允許有空格；空字串也是可以接受的。這是當前運行的簽名，而不是來源中文件或過程的新名稱。
+- `scriptIndex` - 必需的 ScriptIndex — 目前啟動指數： 0 表示第一個，然後 1, 2……透過獲取它 GetScriptsList;它不是 serial，檔名而不是結果 StartScript。負數/缺失索引不會改變任何東西。
+- `value` - 必需值 - 新名稱，轉換為字串。允許有空格；空字串也是可以接受的。這是當前運行的簽名，而不是來源中文件或過程的新名稱。
 
 <a name="uo-setscriptname-傳回值"></a>
 ### 傳回值
@@ -2539,8 +3228,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 指數是動態的：在另一次運行完成後，頭寸可能會改變。多個API呼叫不是原子操作。這些範例是為了避免對清單進行並行變更而設計的；在操作之前再次尋找所需的運行，並且不通過UO.Wait儲存索引。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var wantedPath = "D:/Game/AutoLoad/Scripts/Worker.csx";
     var index = FindFileRun(wantedPath);
@@ -2580,7 +3269,7 @@ string ReplaceText(object? value, object? oldValue, object? newValue) => (Conver
 - 指數是動態的：在另一次運行完成後，頭寸可能會改變。多個API呼叫不是原子操作。這些範例是為了避免對清單進行並行變更而設計的；在操作之前再次尋找所需的運行，並且不通過UO.Wait儲存索引。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2597,7 +3286,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var index = FindNamedRun("Mining");
         if (Truth(index >= 0))
@@ -2632,6 +3321,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setscriptname-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-setscriptname-uosetscriptnamescriptindex-value--uosetscriptnameanyany"></a>
+#### `UO.SetScriptName(scriptIndex, value)` — `UO.SetScriptName(Any,Any)`
+
+**參數:** `scriptIndex` (Any), `value` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#helper-9a2b91d921b5e9eb).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetScriptName`](ZH-TW-Runtime-Helpers-1#helper-1c5a38d2cc7b62ef): `bridge.SetScriptName(Arg(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "setscriptname": bridge.SetScriptName(Arg(0), Text(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-startscript"></a>
@@ -2643,7 +3359,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.StartScript(object? arg0);
+int UO.StartScript(object? scriptPath);
 ```
 
 <a name="uo-startscript-參數"></a>
@@ -2713,8 +3429,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 強制 ScriptPath 是一個字串。相對路徑從該客戶端的AutoLoad資料夾開始；絕對路徑是可以接受的。用引號將有空格的路徑括起來。您需要帶有頂級程式碼的 .csx 或帶有受支援入口點 C# 的常規 .cs/.csproj。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var count = UO.StartScript("Scripts/My Worker.csx");
     if (Truth(count != 65535))
@@ -2743,7 +3459,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 強制 ScriptPath 是一個字串。相對路徑從該客戶端的AutoLoad資料夾開始；絕對路徑是可以接受的。用引號將有空格的路徑括起來。您需要帶有頂級程式碼的 .csx 或帶有受支援入口點 C# 的常規 .cs/.csproj。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2760,7 +3476,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(TryStartCSharp("Scripts/Worker.csx")))
         {
@@ -2783,6 +3499,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-startscript-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-startscript-uostartscriptscriptpath--uostartscriptany"></a>
+#### `UO.StartScript(scriptPath)` — `UO.StartScript(Any)`
+
+**參數:** `scriptPath` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#helper-f1b52d1eb691c526).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StartScript`](ZH-TW-Runtime-Helpers-6#helper-6daa5764082c0242): `bridge.StartScript(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "startscript": return new InjectionValue(bridge.StartScript(Text(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2853,8 +3595,8 @@ UO.StopAllScripts();
 - 指數是動態的：在另一次運行完成後，頭寸可能會改變。多個API呼叫不是原子操作。這些範例是為了避免對清單進行並行變更而設計的；在操作之前再次尋找所需的運行，並且不通過UO.Wait儲存索引。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Connected()))
     {
@@ -2879,7 +3621,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 指數是動態的：在另一次運行完成後，頭寸可能會改變。多個API呼叫不是原子操作。這些範例是為了避免對清單進行並行變更而設計的；在操作之前再次尋找所需的運行，並且不通過UO.Wait儲存索引。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2896,7 +3638,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var delayMs = 5000;
         UO.Wait(delayMs);
@@ -2905,6 +3647,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-stopallscripts-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-stopallscripts-uostopallscripts--uostopallscripts"></a>
+#### `UO.StopAllScripts()` — `UO.StopAllScripts()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-8#helper-80a311c6a670e078).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopAllScripts`](ZH-TW-Runtime-Helpers-2#helper-26c16927859ea765): `bridge.StopAllScripts()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "stopallscripts": bridge.StopAllScripts(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2917,7 +3684,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.StopScript(object? arg0);
+void UO.StopScript(object? scriptIndex);
 ```
 
 請求取消一項活動啟動，包括一項已暫停的啟動。當需要完成此運行而不是稍後繼續運行時使用。
@@ -2925,7 +3692,7 @@ void UO.StopScript(object? arg0);
 <a name="uo-stopscript-參數"></a>
 ### 參數
 
-- `ScriptIndex` - 必需的 ScriptIndex — 目前啟動指數： 0 表示第一個，然後 1, 2……透過獲取它 GetScriptsList;它不是 serial，檔名而不是結果 StartScript。負數/缺失索引不會改變任何東西。
+- `scriptIndex` - 必需的 ScriptIndex — 目前啟動指數： 0 表示第一個，然後 1, 2……透過獲取它 GetScriptsList;它不是 serial，檔名而不是結果 StartScript。負數/缺失索引不會改變任何東西。
 
 <a name="uo-stopscript-傳回值"></a>
 ### 傳回值
@@ -2995,8 +3762,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 指數是動態的：在另一次運行完成後，頭寸可能會改變。多個API呼叫不是原子操作。這些範例是為了避免對清單進行並行變更而設計的；在操作之前再次尋找所需的運行，並且不通過UO.Wait儲存索引。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var index = FindNamedRun("MineOre");
     if (Truth(index >= 0))
@@ -3036,7 +3803,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 指數是動態的：在另一次運行完成後，頭寸可能會改變。多個API呼叫不是原子操作。這些範例是為了避免對清單進行並行變更而設計的；在操作之前再次尋找所需的運行，並且不通過UO.Wait儲存索引。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3053,7 +3820,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var wantedPath = "D:/Game/AutoLoad/Scripts/Worker.csx";
         var index = FindFileRun(wantedPath);
@@ -3085,6 +3852,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-stopscript-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-stopscript-uostopscriptscriptindex--uostopscriptany"></a>
+#### `UO.StopScript(scriptIndex)` — `UO.StopScript(Any)`
+
+**參數:** `scriptIndex` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-D#helper-dda0275558da7740).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopScript`](ZH-TW-Runtime-Helpers-0#helper-0f2495420db3eec3): `bridge.StopScript(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "stopscript": bridge.StopScript(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-subexists"></a>
@@ -3096,7 +3889,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.SubExists(object? arg0);
+int UO.SubExists(object? subrutineName);
 ```
 
 檢查具有指定名稱的C#委託是否已在目前執行中註冊。這是給定會話的回調函數的註冊表，不會透過反射自動搜尋任意方法；明確載入的檔案輸入也可以透過按鍵存取。
@@ -3104,7 +3897,7 @@ int UO.SubExists(object? arg0);
 <a name="uo-subexists-參數"></a>
 ### 參數
 
-- `arg0` 是RegisterRoutine 給出的字串名稱。邊緣周圍的空白被刪除；註冊名稱搜尋不區分大小寫。
+- `subrutineName` 是RegisterRoutine 給出的字串名稱。邊緣周圍的空白被刪除；註冊名稱搜尋不區分大小寫。
 
 <a name="uo-subexists-傳回值"></a>
 ### 傳回值
@@ -3299,6 +4092,41 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-subexists-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-subexists-uosubexistssubrutinename--uosubexistsstring"></a>
+#### `UO.SubExists(subrutineName)` — `UO.SubExists(String)`
+
+**參數:** `subrutineName` (String)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](ZH-TW-Runtime-Helpers-A#helper-ab1077c24570fa16).
+- [`InjectionScript.Runtime.InjectionApiUO.SubExists`](ZH-TW-Runtime-Helpers-9#helper-9b79b7dc9c0bb1f9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SubExists`](ZH-TW-Runtime-Helpers-2#helper-2b08de49206f3314): `bridge.SubExists(subrutineName)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "SubExists":
+                string requested = Convert.ToString(arguments[0]) ?? "";
+                result = Exists(requested) || events is ICSharpScriptHost known && known.HasCSharpScript(requested) ? 1 : 0;
+                return true;
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int SubExists(string subrutineName) => bridge.SubExists(subrutineName) ? 1 : 0;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-terminate"></a>
@@ -3311,7 +4139,7 @@ class ScriptScenario
 
 ```csharp
 void UO.Terminate();
-void UO.Terminate(object? arg0);
+void UO.Terminate(object? subrutineName);
 ```
 
 <a name="uo-terminate-參數"></a>
@@ -3368,8 +4196,8 @@ UO.Print("Cancellation requested for harvest.csx::Main");
 確切鍵 `harvest.csx::Main` 與 `heal.csx::Main` 不同。請換成已載入檔案的鍵。`#2` 等任意後綴不會建立另一個入口。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var procedureKey = "harvest.csx::Main";
     UO.Terminate(procedureKey);
@@ -3384,7 +4212,7 @@ async Task<object?> RunScenarioAsync()
 字串 `terminate harvest.csx::Main` 透過 `UO.Exec` 傳入相同的鍵。含空白的鍵必須在指令字串中加上引號。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3401,7 +4229,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var command = "terminate harvest.csx::Main";
         UO.Exec(command);
@@ -3425,6 +4253,59 @@ if (UO.GetHP() <= 30)
     UO.Terminate();
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-terminate-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-terminate-uoterminate--uoterminate"></a>
+#### `UO.Terminate()` — `UO.Terminate()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Terminate`](ZH-TW-Runtime-Helpers-6#helper-66fb45b9e4b6fdd2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](ZH-TW-Runtime-Helpers-9#helper-95d64ec97c642bfc): `bridge.Terminate(string.Empty)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void Terminate() => bridge.Terminate(string.Empty);
+```
+
+<a name="uo-terminate-uoterminatesubrutinename--uoterminatestring"></a>
+#### `UO.Terminate(subrutineName)` — `UO.Terminate(String)`
+
+**參數:** `subrutineName` (String)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](ZH-TW-Runtime-Helpers-7#helper-7695f77f11e1d761).
+- [`InjectionScript.Runtime.InjectionApiUO.Terminate`](ZH-TW-Runtime-Helpers-6#helper-6205bb5821527188).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](ZH-TW-Runtime-Helpers-9#helper-95d64ec97c642bfc): `bridge.Terminate(subrutineName)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "Terminate" when arguments.Length == 1:
+                string routine = Convert.ToString(arguments[0]) ?? "";
+                if (Exists(routine)) { Cancel(routine); return true; }
+                if (Cancel(routine)) return true;
+                return false;
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void Terminate(string subrutineName) => bridge.Terminate(subrutineName);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3509,8 +4390,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 對於緊急遊戲鍵，請使用第一個範例中的單行命令：單獨的過程EmergencyStop本身受到並行運行禁止的約束。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print("Stopping all C# scripts");
     UO.Terminate("all");
@@ -3528,7 +4409,7 @@ async Task<object?> RunScenarioAsync()
 - 首先，顯示停止原因。一旦提出取消請求，則當前流程也終止；不能指望下一步。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3545,7 +4426,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var bag = UO.GetSerial("backpack");
         if (Truth(UO.Exists(bag) == 0))
@@ -3575,6 +4456,31 @@ if (UO.Connected() == 0)
     UO.TerminateAll();
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-terminateall-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-terminateall-uoterminateall--uoterminateall"></a>
+#### `UO.TerminateAll()` — `UO.TerminateAll()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.TerminateAll`](ZH-TW-Runtime-Helpers-0#helper-0673761e99013dfe).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](ZH-TW-Runtime-Helpers-9#helper-95d64ec97c642bfc): `bridge.Terminate("all")`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void TerminateAll() => bridge.Terminate("all");
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3650,8 +4556,8 @@ UO.Print(Convert.ToString(hour) + ":" + Convert.ToString(minute) + ":" + Convert
 - 180000 - 18:00:00（含）； 220000 - 22:00:00 不包括在內。一項檢查決定是否繼續 Main。日程未註冊，系列不會自動開始。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var stamp = UO.Time();
     if (Truth(stamp >= 180000) && Truth(stamp < 220000))
@@ -3678,7 +4584,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ClockInWindow(stamp,first,last) 接受有效的HHMMSS。 230000..20000 表示從 23:00（含）到 02:00（不含）：OR 考慮午夜。等邊界意味著空間隔。在安靜期間，主賽結束；該函數已完整給出。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3695,7 +4601,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(ClockInWindow(UO.Time(), 230000, 20000)))
         {
@@ -3725,6 +4631,38 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-time-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-time-uotime--uotime"></a>
+#### `UO.Time()` — `UO.Time()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Time`](ZH-TW-Runtime-Helpers-A#helper-ae980b23d1c98929).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int Time()
+
+        {
+
+            var now = timeSource.Now;
+
+            return now.Hour * 10000 + now.Minute * 100 + now.Second;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3892,6 +4830,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-timer-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-timer-uotimer--uotimer"></a>
+#### `UO.Timer()` — `UO.Timer()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](ZH-TW-Runtime-Helpers-D#helper-da88028ce0608a94).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int Timer() => (int)Math.Max(0d, Math.Min(int.MaxValue, timeSource.SinceStart.TotalMilliseconds / 100d));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-wait"></a>
@@ -3903,7 +4865,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.Wait(object? arg0);
+void UO.Wait(object? waitTimeMS);
 ```
 
 將目前腳本暫停指定的毫秒數。在重複狀態檢查之間很有用，可防止腳本連續循環運行。
@@ -3911,7 +4873,7 @@ void UO.Wait(object? arg0);
 <a name="uo-wait-參數"></a>
 ### 參數
 
-- `WaitTimeMS` — 以毫秒為單位的整數時間：1000 = 一秒。使用0..2147483647。這不是步數，不是秒數，也不是伺服器確認逾時。
+- `waitTimeMS` — 以毫秒為單位的整數時間：1000 = 一秒。使用0..2147483647。這不是步數，不是秒數，也不是伺服器確認逾時。
 
 <a name="uo-wait-傳回值"></a>
 ### 傳回值
@@ -3969,8 +4931,8 @@ UO.Print("Delay complete");
 - WaitForOnline 已在此腳本中完整聲明。參數20表示最多二十個250毫秒的暫停。在暫停前檢查連接，並在最後一次暫停後再次檢查連接。助手返回狀態 Connected (1/0)； wait 指令本身不回傳任何內容，也不連接到伺服器。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     return WaitForOnline(20);
     return null;
@@ -4003,7 +4965,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 此循環恰好讀取三個重量讀數。讀數之間有兩次 500 毫秒的暫停，最後一次之後沒有暫停。第一次讀取和重量發生變化時會列印一則訊息。前面的變數儲存要比較的值，而不是調整遊戲權重。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4020,7 +4982,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = -1;
         var checks = 0;
@@ -4046,6 +5008,51 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-wait-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-wait-uowaitwaittimems--uowaitany"></a>
+#### `UO.Wait(waitTimeMS)` — `UO.Wait(Any)`
+
+**參數:** `waitTimeMS` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`ClassicUO.CSharp.CSharpScriptGlobals.WaitAsync`](ZH-TW-Runtime-Helpers-9#helper-9c101b0f584344bd).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#helper-cdc8797b38537800).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitWithEvents`](ZH-TW-Runtime-Helpers-0#helper-0b888612bd2babbf): `WaitWithEvents(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public async Task WaitAsync(int milliseconds)
+    {
+        ArgumentOutOfRangeException.ThrowIfNegative(milliseconds);
+        Checkpoint();
+        // Short slices allow Pause to suspend further script progress promptly.
+        int remaining = milliseconds;
+        while (remaining > 0)
+        {
+            int slice = Math.Min(remaining, 25);
+            await Task.Delay(slice, Cancellation).ConfigureAwait(false);
+            Checkpoint(); remaining -= slice;
+        }
+    }
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "wait": WaitWithEvents(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4152,7 +5159,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 沒有遊標的佇列和沒有佇列的遊標都是可以的；這些值不可互換。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4169,7 +5176,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print("Queued: " + Convert.ToString(UO.Waiting()));
         UO.Print("Cursor: " + Convert.ToString(UO.TargetPresent()));
@@ -4177,3 +5184,28 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waiting-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-waiting-uowaiting--uowaiting"></a>
+#### `UO.Waiting()` — `UO.Waiting()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Waiting`](ZH-TW-Runtime-Helpers-E#helper-e1bada92fcb5c152).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWaitTargetQueue`](ZH-TW-Runtime-Helpers-6#helper-645bfb722a27829f): `bridge.GetWaitTargetQueue()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int Waiting() => bridge.GetWaitTargetQueue().Length > 0 ? 1 : 0;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

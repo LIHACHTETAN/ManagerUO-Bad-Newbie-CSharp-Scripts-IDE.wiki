@@ -57,7 +57,7 @@ UO.KeyPress(0x70);
 ### C# のシグネチャ
 
 ```csharp
-void UO.Click(object? arg0);
+void UO.Click(object? name);
 ```
 
 GameActions.SingleClick 経由でオブジェクトのシングルクリックを送信します。
@@ -113,8 +113,8 @@ UO.Click("self");
 - 送信する前に、ターゲットがローカルに存在するかどうかがチェックされます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.LastTarget();
     if (Truth(UO.Exists(target)))
@@ -136,7 +136,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - バックパックをシングルクリックしても、ダブルクリックのように開きません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -153,7 +153,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var bag = UO.Backpack();
         if (Truth(bag != 0))
@@ -168,6 +168,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-click-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-click-uoclickname--uoclickany"></a>
+#### `UO.Click(name)` — `UO.Click(Any)`
+
+**引数:** `name` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Click`](JA-Runtime-Helpers-4#helper-49dc839cfccb5dba).
+- [`InjectionScript.Runtime.InjectionApiUO.ObjectChecked`](JA-Runtime-Helpers-E#helper-e3fd377b33eb7902): `ObjectChecked(name, id => Click(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.Click`](JA-Runtime-Helpers-C#helper-c3c0e744ec0ddecc): `Click(id)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void Click(InjectionValue name) => ObjectChecked(name, id => Click(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-keypress"></a>
@@ -179,9 +205,9 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.KeyPress(object? arg0);
-void UO.KeyPress(object? arg0, object? arg1);
-void UO.KeyPress(object? arg0, object? arg1, object? arg2);
+void UO.KeyPress(object? key);
+void UO.KeyPress(object? key, object? count);
+void UO.KeyPress(object? key, object? count, object? delay);
 ```
 
 1 つ以上の仮想キーの押下を合成します。
@@ -240,8 +266,8 @@ UO.KeyPress(0x70);
 - Press はすべてのフォームを KeyPress に転送します。 KeyPress はループ count>0 を実行します: ブリッジ。KeyPress(キー)、ブリッジ。Wait(遅延)、カウント--。ブリッジは user32 keybd_event をダウン/アップに送信します。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.KeyPress(0x70, 2, 250);
     return null;
@@ -256,7 +282,7 @@ async Task<object?> RunScenarioAsync()
 - 入力フォーカスを使用して Graphics ClassicUO を開く必要があります。それ以外の場合、RequireGameInput はエラーをスローします。クリックすると現在のインターフェイス/マクロが処理されますが、サーバー コマンドの結果は返されません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -273,7 +299,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.KeyPress(0x70, 0);
         UO.Print("Zero count sends no key");
@@ -281,6 +307,82 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-keypress-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-keypress-uokeypresskey--uokeypressinteger"></a>
+#### `UO.KeyPress(key)` — `UO.KeyPress(Integer)`
+
+**引数:** `key` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](JA-Runtime-Helpers-B#helper-bf13ca12b8aed727).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](JA-Runtime-Helpers-E#helper-e08ad21e0d20a63d): `KeyPress(key, 1)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void KeyPress(int key) => KeyPress(key, 1);
+```
+
+<a name="uo-keypress-uokeypresskey-count--uokeypressintegerinteger"></a>
+#### `UO.KeyPress(key, count)` — `UO.KeyPress(Integer,Integer)`
+
+**引数:** `key` (Integer), `count` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](JA-Runtime-Helpers-E#helper-e08ad21e0d20a63d).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](JA-Runtime-Helpers-4#helper-40017d6d528c3ba6): `KeyPress(key, count, 105)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void KeyPress(int key, int count) => KeyPress(key, count, 105);
+```
+
+<a name="uo-keypress-uokeypresskey-count-delay--uokeypressintegerintegerinteger"></a>
+#### `UO.KeyPress(key, count, delay)` — `UO.KeyPress(Integer,Integer,Integer)`
+
+**引数:** `key` (Integer), `count` (Integer), `delay` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](JA-Runtime-Helpers-4#helper-40017d6d528c3ba6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.KeyPress`](JA-Runtime-Helpers-F#helper-f2bbd82ff5829c85): `bridge.KeyPress(key)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](JA-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(delay)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void KeyPress(int key, int count, int delay)
+
+        {
+
+            while (count > 0)
+
+            {
+
+                bridge.KeyPress(key);
+
+                bridge.Wait(delay);
+
+                count--;
+
+            }
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -293,7 +395,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.LClick(object? arg0, object? arg1);
+void UO.LClick(object? x, object? y);
 ```
 
 マウスの 1 回のクリック (左ボタン) を合成します。
@@ -351,8 +453,8 @@ UO.LClick(100, 100);
 - Bridge は WarpMouse(x,y) を呼び出し、Mouse.Position と SDL_WarpMouseInWindow を更新してから、MouseButton を 1 回ダウン/アップします。ダブルクリックの間に一時停止はありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 120;
     var y = 140;
@@ -369,7 +471,7 @@ async Task<object?> RunScenarioAsync()
 - 入力フォーカスのある開いた ClassicUO グラフィックス ウィンドウが必要です。それ以外の場合、RequireGameInput は InvalidOperationException をスローします。 user32 Mouse_even は Windows で使用できます。ドットの下のボタン/オブジェクトは、現在のインターフェイスによって異なります。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -386,7 +488,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ClickAt(100, 100);
         return null;
@@ -399,6 +501,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lclick-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-lclick-uolclickx-y--uolclickintegerinteger"></a>
+#### `UO.LClick(x, y)` — `UO.LClick(Integer,Integer)`
+
+**引数:** `x` (Integer), `y` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.LClick`](JA-Runtime-Helpers-B#helper-b2a0be5ea5699171).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LClick`](JA-Runtime-Helpers-E#helper-ee3bc2e231659a50): `bridge.LClick(x, y)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void LClick(int x, int y) => bridge.LClick(x, y);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-ldblclick"></a>
@@ -410,7 +537,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.LDblClick(object? arg0, object? arg1);
+void UO.LDblClick(object? x, object? y);
 ```
 
 マウスのダブルクリック: 左ボタンを合成します。
@@ -468,8 +595,8 @@ UO.LDblClick(100, 100);
 - Bridge は WarpMouse(x,y) を呼び出し、Mouse.Position と SDL_WarpMouseInWindow を更新し、次に MouseButton を 2 回ダウン/アップします。ダブルクリックの間に一時停止はありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 120;
     var y = 140;
@@ -486,7 +613,7 @@ async Task<object?> RunScenarioAsync()
 - 入力フォーカスのある開いた ClassicUO グラフィックス ウィンドウが必要です。それ以外の場合、RequireGameInput は InvalidOperationException をスローします。 user32 Mouse_even は Windows で使用できます。ドットの下のボタン/オブジェクトは、現在のインターフェイスによって異なります。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -503,7 +630,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ClickAt(100, 100);
         return null;
@@ -516,6 +643,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ldblclick-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-ldblclick-uoldblclickx-y--uoldblclickintegerinteger"></a>
+#### `UO.LDblClick(x, y)` — `UO.LDblClick(Integer,Integer)`
+
+**引数:** `x` (Integer), `y` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.LDblClick`](JA-Runtime-Helpers-B#helper-bf2a627e05e1d679).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LDblClick`](JA-Runtime-Helpers-5#helper-5e8a900043d0a164): `bridge.LDblClick(x, y)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void LDblClick(int x, int y) => bridge.LDblClick(x, y);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-press"></a>
@@ -527,9 +679,9 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.Press(object? arg0);
-void UO.Press(object? arg0, object? arg1);
-void UO.Press(object? arg0, object? arg1, object? arg2);
+void UO.Press(object? key);
+void UO.Press(object? key, object? count);
+void UO.Press(object? key, object? count, object? delay);
 ```
 
 1 つ以上の仮想キーの押下を合成します。
@@ -588,8 +740,8 @@ UO.Press(0x70);
 - Press はすべてのフォームを KeyPress に転送します。 KeyPress はループ count>0 を実行します: ブリッジ。KeyPress(キー)、ブリッジ。Wait(遅延)、カウント--。ブリッジは user32 keybd_event をダウン/アップに送信します。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Press(0x70, 2, 250);
     return null;
@@ -604,7 +756,7 @@ async Task<object?> RunScenarioAsync()
 - 入力フォーカスを使用して Graphics ClassicUO を開く必要があります。それ以外の場合、RequireGameInput はエラーをスローします。クリックすると現在のインターフェイス/マクロが処理されますが、サーバー コマンドの結果は返されません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -621,7 +773,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Press(0x70, 0);
         UO.Print("Zero count sends no key");
@@ -629,6 +781,65 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-press-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-press-uopresskey--uopressinteger"></a>
+#### `UO.Press(key)` — `UO.Press(Integer)`
+
+**引数:** `key` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Press`](JA-Runtime-Helpers-8#helper-86c1ba7c248bd5b3).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](JA-Runtime-Helpers-B#helper-bf13ca12b8aed727): `KeyPress(key)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void Press(int key) => KeyPress(key);
+```
+
+<a name="uo-press-uopresskey-count--uopressintegerinteger"></a>
+#### `UO.Press(key, count)` — `UO.Press(Integer,Integer)`
+
+**引数:** `key` (Integer), `count` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Press`](JA-Runtime-Helpers-4#helper-49017d38d65f4f75).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](JA-Runtime-Helpers-E#helper-e08ad21e0d20a63d): `KeyPress(key, count)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void Press(int key, int count) => KeyPress(key, count);
+```
+
+<a name="uo-press-uopresskey-count-delay--uopressintegerintegerinteger"></a>
+#### `UO.Press(key, count, delay)` — `UO.Press(Integer,Integer,Integer)`
+
+**引数:** `key` (Integer), `count` (Integer), `delay` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Press`](JA-Runtime-Helpers-A#helper-a21a08da92d099ca).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](JA-Runtime-Helpers-4#helper-40017d6d528c3ba6): `KeyPress(key, count, delay)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void Press(int key, int count, int delay) => KeyPress(key, count, delay);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -641,7 +852,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.RClick(object? arg0, object? arg1);
+void UO.RClick(object? x, object? y);
 ```
 
 マウスの 1 回のクリック、つまり右ボタンを合成します。
@@ -699,8 +910,8 @@ UO.RClick(100, 100);
 - Bridge は WarpMouse(x,y) を呼び出し、Mouse.Position と SDL_WarpMouseInWindow を更新してから、MouseButton を 1 回ダウン/アップします。ダブルクリックの間に一時停止はありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 120;
     var y = 140;
@@ -717,7 +928,7 @@ async Task<object?> RunScenarioAsync()
 - 入力フォーカスのある開いた ClassicUO グラフィックス ウィンドウが必要です。それ以外の場合、RequireGameInput は InvalidOperationException をスローします。 user32 Mouse_even は Windows で使用できます。ドットの下のボタン/オブジェクトは、現在のインターフェイスによって異なります。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -734,7 +945,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ClickAt(100, 100);
         return null;
@@ -747,6 +958,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-rclick-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-rclick-uorclickx-y--uorclickintegerinteger"></a>
+#### `UO.RClick(x, y)` — `UO.RClick(Integer,Integer)`
+
+**引数:** `x` (Integer), `y` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RClick`](JA-Runtime-Helpers-E#helper-edca463230848e48).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RClick`](JA-Runtime-Helpers-3#helper-37aafedad230a938): `bridge.RClick(x, y)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void RClick(int x, int y) => bridge.RClick(x, y);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-rdblclick"></a>
@@ -758,7 +994,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.RDblClick(object? arg0, object? arg1);
+void UO.RDblClick(object? x, object? y);
 ```
 
 マウスのダブルクリック、つまり右ボタンを合成します。
@@ -816,8 +1052,8 @@ UO.RDblClick(100, 100);
 - Bridge は WarpMouse(x,y) を呼び出し、Mouse.Position と SDL_WarpMouseInWindow を更新し、次に MouseButton を 2 回ダウン/アップします。ダブルクリックの間に一時停止はありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 120;
     var y = 140;
@@ -834,7 +1070,7 @@ async Task<object?> RunScenarioAsync()
 - 入力フォーカスのある開いた ClassicUO グラフィックス ウィンドウが必要です。それ以外の場合、RequireGameInput は InvalidOperationException をスローします。 user32 Mouse_even は Windows で使用できます。ドットの下のボタン/オブジェクトは、現在のインターフェイスによって異なります。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -851,7 +1087,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ClickAt(100, 100);
         return null;
@@ -863,3 +1099,28 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-rdblclick-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-rdblclick-uordblclickx-y--uordblclickintegerinteger"></a>
+#### `UO.RDblClick(x, y)` — `UO.RDblClick(Integer,Integer)`
+
+**引数:** `x` (Integer), `y` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RDblClick`](JA-Runtime-Helpers-6#helper-6a68a1150730bca4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RDblClick`](JA-Runtime-Helpers-E#helper-e9d0cde1421da7f8): `bridge.RDblClick(x, y)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void RDblClick(int x, int y) => bridge.RDblClick(x, y);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

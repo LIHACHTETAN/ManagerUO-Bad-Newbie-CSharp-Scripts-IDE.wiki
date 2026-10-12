@@ -73,7 +73,7 @@ UO.WaitMenu("Craft", "Tools");
 ### C# のシグネチャ
 
 ```csharp
-void UO.AutoMenu(object? arg0, object? arg1);
+void UO.AutoMenu(object? prompt, object? choice);
 ```
 
 永続的なメニュー フックを登録します。適切なキャプションを持つサーバー メニューが表示されると、クライアントは適切な項目を選択します。この呼び出しではメニューは開かず、メニューを同期的に待機しません。
@@ -130,8 +130,8 @@ UO.AutoMenu("Choose material", "Copper");
 - 部分文字列は大文字と小文字を区別せずに比較されます。フックは、その後に一致するメニューにも影響します。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var menuCaption = "choose color";
     var itemCaption = "blue";
@@ -149,7 +149,7 @@ async Task<object?> RunScenarioAsync()
 - メニューが表示される前に、他のスクリプト アクションを実行できます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -166,7 +166,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AutoMenu("Choose material", "Iron");
         UO.CancelMenu();
@@ -174,6 +174,36 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-automenu-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-automenu-uoautomenuprompt-choice--uoautomenuanyany"></a>
+#### `UO.AutoMenu(prompt, choice)` — `UO.AutoMenu(Any,Any)`
+
+**引数:** `prompt` (Any), `choice` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-B#helper-b5a1aaeac4db1917).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddMenuHook`](JA-Runtime-Helpers-6#helper-62800ff204dc86e1): `bridge.AddMenuHook(arguments[0].ToString(), arguments[1].ToString(), true)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "automenu":
+
+                    if (arguments.Length >= 2) bridge.AddMenuHook(arguments[0].ToString(), arguments[1].ToString(), true);
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -242,8 +272,8 @@ UO.CancelAllMenuHooks();
 - フックはすぐに取り外されます。今後、一致するメニューは自動的に選択されなくなります。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AutoMenu("Choose material", "Iron");
     UO.CancelAllMenuHooks();
@@ -259,7 +289,7 @@ async Task<object?> RunScenarioAsync()
 - 最初のコマンドはフックを削除します。 2 つ目は、開いている古いメニューを個別にキャンセルします。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -276,7 +306,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.CancelAllMenuHooks();
         UO.CloseMenu();
@@ -284,6 +314,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cancelallmenuhooks-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-cancelallmenuhooks-uocancelallmenuhooks--uocancelallmenuhooks"></a>
+#### `UO.CancelAllMenuHooks()` — `UO.CancelAllMenuHooks()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-5#helper-5d0fb477b04eb64e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMenuHooks`](JA-Runtime-Helpers-4#helper-4093f957f4a9f620): `bridge.ClearMenuHooks()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "cancelallmenuhooks": bridge.ClearMenuHooks(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -352,8 +407,8 @@ UO.CancelMenu();
 - フックはすぐに取り外されます。今後、一致するメニューは自動的に選択されなくなります。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AutoMenu("Choose material", "Iron");
     UO.CancelMenu();
@@ -369,7 +424,7 @@ async Task<object?> RunScenarioAsync()
 - 最初のコマンドはフックを削除します。 2 つ目は、開いている古いメニューを個別にキャンセルします。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -386,7 +441,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.CancelMenu();
         UO.CloseMenu();
@@ -394,6 +449,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cancelmenu-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-cancelmenu-uocancelmenu--uocancelmenu"></a>
+#### `UO.CancelMenu()` — `UO.CancelMenu()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-6#helper-6b8a413e6e01e9de).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMenuHooks`](JA-Runtime-Helpers-4#helper-4093f957f4a9f620): `bridge.ClearMenuHooks()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "cancelmenu": bridge.ClearMenuHooks(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -462,8 +542,8 @@ UO.ClearContextMenu();
 - スナップショットの読み取り後にローカル コンテキスト メニューを削除します。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var entries = UO.GetContextMenu();
     UO.ClearContextMenu();
@@ -479,7 +559,7 @@ async Task<object?> RunScenarioAsync()
 - 空のセットをクリアすることは許容され、新しい設定は作成されません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -496,7 +576,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearContextMenu();
         UO.ClearContextMenu();
@@ -504,6 +584,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearcontextmenu-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-clearcontextmenu-uoclearcontextmenu--uoclearcontextmenu"></a>
+#### `UO.ClearContextMenu()` — `UO.ClearContextMenu()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#helper-fcfa5ca733504de5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearContextMenu`](JA-Runtime-Helpers-1#helper-1fe5ea627519f4a1): `bridge.ClearContextMenu()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "clearcontextmenu": bridge.ClearContextMenu(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -572,8 +677,8 @@ UO.CloseMenu();
 - 自動選択と開いたメニューは別のコマンドで処理されます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.CancelAllMenuHooks();
     UO.CloseMenu();
@@ -589,7 +694,7 @@ async Task<object?> RunScenarioAsync()
 - メニューをキャンセルした後でも、リストのスナップショットはアイテムに保存されます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -606,7 +711,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetLastMenuItems();
         UO.Print(Convert.ToString(ArrayLength(items)));
@@ -617,6 +722,31 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-closemenu-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-closemenu-uoclosemenu--uoclosemenu"></a>
+#### `UO.CloseMenu()` — `UO.CloseMenu()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-2#helper-2101e20177ad39a6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseMenu`](JA-Runtime-Helpers-7#helper-75da68b15225de74): `bridge.CloseMenu()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "closemenu": bridge.CloseMenu(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -629,7 +759,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.ConsoleEntryReply(object? arg0);
+void UO.ConsoleEntryReply(object? text);
 ```
 
 MessageManager.SendServerPromptResponse を介してアクティブなサーバー プロンプトにテキストで応答します。
@@ -637,7 +767,7 @@ MessageManager.SendServerPromptResponse を介してアクティブなサーバ�
 <a name="uo-consoleentryreply-引数"></a>
 ### 引数
 
-- `Text` — 文字列に変換される値。空の文字列は空の応答として送信されます。
+- `text` — 文字列に変換される値。空の文字列は空の応答として送信されます。
 
 <a name="uo-consoleentryreply-戻り値"></a>
 ### 戻り値
@@ -685,8 +815,8 @@ UO.ConsoleEntryReply("reply");
 - 空のテキストは空の応答としてマネージャーに送信されます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ConsoleEntryReply("");
     return null;
@@ -701,7 +831,7 @@ async Task<object?> RunScenarioAsync()
 - 変数名は、選択したサーバー プロンプト形式には影響しません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -718,7 +848,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var reply = "New item name";
         UO.ConsoleEntryReply(reply);
@@ -726,6 +856,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-consoleentryreply-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-consoleentryreply-uoconsoleentryreplytext--uoconsoleentryreplyany"></a>
+#### `UO.ConsoleEntryReply(text)` — `UO.ConsoleEntryReply(Any)`
+
+**引数:** `text` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-B#helper-b4d790a925d5619c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ReplyServerPrompt`](JA-Runtime-Helpers-F#helper-fa1dd6bd15c9fbeb): `bridge.ReplyServerPrompt(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "consoleentryreply":
+
+                case "consoleentryunicodereply": bridge.ReplyServerPrompt(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -738,7 +896,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.ConsoleEntryUnicodeReply(object? arg0);
+void UO.ConsoleEntryUnicodeReply(object? text);
 ```
 
 MessageManager.SendServerPromptResponse を介してアクティブなサーバー プロンプトにテキストで応答します。
@@ -746,7 +904,7 @@ MessageManager.SendServerPromptResponse を介してアクティブなサーバ�
 <a name="uo-consoleentryunicodereply-引数"></a>
 ### 引数
 
-- `Text` — 文字列に変換される値。空の文字列は空の応答として送信されます。
+- `text` — 文字列に変換される値。空の文字列は空の応答として送信されます。
 
 <a name="uo-consoleentryunicodereply-戻り値"></a>
 ### 戻り値
@@ -794,8 +952,8 @@ UO.ConsoleEntryUnicodeReply("reply");
 - 空のテキストは空の応答としてマネージャーに送信されます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ConsoleEntryUnicodeReply("");
     return null;
@@ -810,7 +968,7 @@ async Task<object?> RunScenarioAsync()
 - 変数名は、選択したサーバー プロンプト形式には影響しません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -827,7 +985,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var reply = "New item name";
         UO.ConsoleEntryUnicodeReply(reply);
@@ -835,6 +993,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-consoleentryunicodereply-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-consoleentryunicodereply-uoconsoleentryunicodereplytext--uoconsoleentryunicodereplyany"></a>
+#### `UO.ConsoleEntryUnicodeReply(text)` — `UO.ConsoleEntryUnicodeReply(Any)`
+
+**引数:** `text` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-C#helper-c42afa26aa1b7747).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ReplyServerPrompt`](JA-Runtime-Helpers-F#helper-fa1dd6bd15c9fbeb): `bridge.ReplyServerPrompt(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "consoleentryreply":
+
+                case "consoleentryunicodereply": bridge.ReplyServerPrompt(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -931,7 +1117,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - 保存した配列はメニューモデルをクリアしても消えません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -948,7 +1134,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var entries = UO.GetContextMenu();
         UO.ClearContextMenu();
@@ -959,6 +1145,32 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getcontextmenu-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getcontextmenu-uogetcontextmenu--uogetcontextmenu"></a>
+#### `UO.GetContextMenu()` — `UO.GetContextMenu()`
+
+**引数:** 引数はありません。
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-5#helper-5b1e5fe065df28d0).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](JA-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetContextMenu())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetContextMenu`](JA-Runtime-Helpers-5#helper-5aa8284336e1c877): `bridge.GetContextMenu()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "getcontextmenu": return StringArray(bridge.GetContextMenu());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1034,8 +1246,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - インデックス 0 は、サイズを確認した後にのみ読み取られます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var items = UO.GetLastMenuItems();
     if (Truth(ArrayLength(items) > 0))
@@ -1058,7 +1270,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - サーバー メニューをキャンセルした後も、アレイは引き続き使用できます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1075,7 +1287,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetLastMenuItems();
         UO.CloseMenu();
@@ -1086,6 +1298,32 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getlastmenuitems-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getlastmenuitems-uogetlastmenuitems--uogetlastmenuitems"></a>
+#### `UO.GetLastMenuItems()` — `UO.GetLastMenuItems()`
+
+**引数:** 引数はありません。
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-D#helper-d43a5d5e58f4574b).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](JA-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetLastMenuItems())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastMenuItems`](JA-Runtime-Helpers-E#helper-e9ab1447f350d576): `bridge.GetLastMenuItems()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "getlastmenuitems": return StringArray(bridge.GetLastMenuItems());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1098,7 +1336,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-dynamic UO.GetMenuItems(object? arg0);
+dynamic UO.GetMenuItems(object? caption);
 ```
 
 すでに開いている古いサーバーメニューの項目を読み取ります。
@@ -1106,7 +1344,7 @@ dynamic UO.GetMenuItems(object? arg0);
 <a name="uo-getmenuitems-引数"></a>
 ### 引数
 
-- `Caption` — 古いサーバー メニューのタイトルの部分文字列。 OrdinalIgnoreCase を検索してください。空の行は任意のヘッダーと一致します。
+- `caption` — 古いサーバー メニューのタイトルの部分文字列。 OrdinalIgnoreCase を検索してください。空の行は任意のヘッダーと一致します。
 
 <a name="uo-getmenuitems-戻り値"></a>
 ### 戻り値
@@ -1161,8 +1399,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - インデックス 0 は、サイズを確認した後にのみ読み取られます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var items = UO.GetMenuItems("");
     if (Truth(ArrayLength(items) > 0))
@@ -1185,7 +1423,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - サーバー メニューをキャンセルした後も、アレイは引き続き使用できます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1202,7 +1440,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetMenuItems("");
         UO.CloseMenu();
@@ -1213,6 +1451,33 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmenuitems-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getmenuitems-uogetmenuitemscaption--uogetmenuitemsany"></a>
+#### `UO.GetMenuItems(caption)` — `UO.GetMenuItems(Any)`
+
+**引数:** `caption` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-6#helper-6d2cfed2c462cfe9).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](JA-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetMenuItems(Text(0), false))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMenuItems`](JA-Runtime-Helpers-0#helper-007451697e3063b0): `bridge.GetMenuItems(Text(0), false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "getmenuitems": return StringArray(bridge.GetMenuItems(Text(0), false));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1225,7 +1490,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-dynamic UO.GetMenuItemsEx(object? arg0);
+dynamic UO.GetMenuItemsEx(object? caption);
 ```
 
 すでに開いている古いサーバーメニューの項目を読み取ります。
@@ -1233,7 +1498,7 @@ dynamic UO.GetMenuItemsEx(object? arg0);
 <a name="uo-getmenuitemsex-引数"></a>
 ### 引数
 
-- `Caption` — 古いサーバー メニューのタイトルの部分文字列。 OrdinalIgnoreCase を検索してください。空の行は任意のヘッダーと一致します。
+- `caption` — 古いサーバー メニューのタイトルの部分文字列。 OrdinalIgnoreCase を検索してください。空の行は任意のヘッダーと一致します。
 
 <a name="uo-getmenuitemsex-戻り値"></a>
 ### 戻り値
@@ -1288,8 +1553,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - インデックス 0 は、サイズを確認した後にのみ読み取られます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var items = UO.GetMenuItemsEx("");
     if (Truth(ArrayLength(items) > 0))
@@ -1312,7 +1577,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - サーバー メニューをキャンセルした後も、アレイは引き続き使用できます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1329,7 +1594,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetMenuItemsEx("");
         UO.CloseMenu();
@@ -1340,6 +1605,33 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmenuitemsex-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getmenuitemsex-uogetmenuitemsexcaption--uogetmenuitemsexany"></a>
+#### `UO.GetMenuItemsEx(caption)` — `UO.GetMenuItemsEx(Any)`
+
+**引数:** `caption` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#helper-fba3d54c9d334e2a).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](JA-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetMenuItems(Text(0), true))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMenuItems`](JA-Runtime-Helpers-0#helper-007451697e3063b0): `bridge.GetMenuItems(Text(0), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "getmenuitemsex": return StringArray(bridge.GetMenuItems(Text(0), true));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1409,8 +1701,8 @@ UO.Print(UO.MenuHookPresent());
 - 登録されているメニューフックの有無を読み取ります。メニューを待たず、サーバーのガンプをチェックせず、フックも消費しません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.WaitMenu("Craft", "Tools");
     UO.Print(UO.MenuHookPresent());
@@ -1426,7 +1718,7 @@ async Task<object?> RunScenarioAsync()
 - 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1443,7 +1735,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.MenuHookPresent();
         UO.Wait(500);
@@ -1454,6 +1746,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-menuhookpresent-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-menuhookpresent-uomenuhookpresent--uomenuhookpresent"></a>
+#### `UO.MenuHookPresent()` — `UO.MenuHookPresent()`
+
+**引数:** 引数はありません。
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-0#helper-0f0f8a149464c280).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MenuHookPresent`](JA-Runtime-Helpers-5#helper-5cac47b67425f76b): `bridge.MenuHookPresent()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "menuhookpresent": return new InjectionValue(bridge.MenuHookPresent());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1523,8 +1840,8 @@ UO.Print(UO.MenuPresent());
 - MenuPresent は WaitingMenu を直接呼び出します。 GetGumpsCount、コンテキスト メニュー、または登録されたフックはチェックしません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.MenuPresent()))
     {
@@ -1545,7 +1862,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1562,7 +1879,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.MenuPresent();
         UO.Wait(500);
@@ -1573,6 +1890,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-menupresent-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-menupresent-uomenupresent--uomenupresent"></a>
+#### `UO.MenuPresent()` — `UO.MenuPresent()`
+
+**引数:** 引数はありません。
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-D#helper-d6f4fb62dbe5bb03).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MenuPresent`](JA-Runtime-Helpers-0#helper-076caedfd3dc2711): `bridge.MenuPresent()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "menupresent": return new InjectionValue(bridge.MenuPresent());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1585,7 +1927,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.RequestContextMenu(object? arg0);
+void UO.RequestContextMenu(object? objID);
 ```
 
 オブジェクトのコンテキスト メニューを要求します。
@@ -1593,9 +1935,7 @@ void UO.RequestContextMenu(object? arg0);
 <a name="uo-requestcontextmenu-引数"></a>
 ### 引数
 
-- `id` — シリアル/ID オブジェクト: int、数値/16 進文字列、または確立されたエイリアス (例: "lasttarget")。これはgraphic/typeではありません。アクションを実行する前に、ロードされたオブジェクトを確認してください。
-- `ObjID` — シリアル/ID オブジェクト: int、数値/16 進文字列、または確立されたエイリアス (例: "lasttarget")。これはgraphic/typeではありません。アクションを実行する前に、ロードされたオブジェクトを確認してください。
-- `serialOrName` — シリアル/ID オブジェクト: int、数値/16 進文字列、または確立されたエイリアス (例: "lasttarget")。これはgraphic/typeではありません。アクションを実行する前に、ロードされたオブジェクトを確認してください。
+- `objID` — シリアル/ID オブジェクト: int、数値/16 進文字列、または確立されたエイリアス (例: "lasttarget")。これはgraphic/typeではありません。アクションを実行する前に、ロードされたオブジェクトを確認してください。
 
 <a name="uo-requestcontextmenu-戻り値"></a>
 ### 戻り値
@@ -1650,8 +1990,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ブリッジは GameActions.OpenPopupMenu を呼び出します。答えは別に保存され、GetContextMenu を読んでください。このコマンドはメニュー バーを選択しません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("self");
     if (Truth(UO.Exists(id)))
@@ -1673,7 +2013,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge はゲーム ストリームでリクエストを送信します。サーバールールが適用されます。確認を待つ組み込み機能はありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1690,7 +2030,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyToLoaded(UO.GetSerial("lasttarget"));
         return null;
@@ -1708,6 +2048,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-requestcontextmenu-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-requestcontextmenu-uorequestcontextmenuobjid--uorequestcontextmenuany"></a>
+#### `UO.RequestContextMenu(objID)` — `UO.RequestContextMenu(Any)`
+
+**引数:** `objID` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-6#helper-64030c7faa9d8334).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestContextMenu`](JA-Runtime-Helpers-D#helper-d8aa8bddee0bd98d): `bridge.RequestContextMenu(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "requestcontextmenu": bridge.RequestContextMenu(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setcontextmenuhook"></a>
@@ -1719,7 +2085,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.SetContextMenuHook(object? arg0, object? arg1);
+void UO.SetContextMenuHook(object? menuID, object? entryNumber);
 ```
 
 コンテキスト メニュー項目の 1 回限りの選択を登録します。
@@ -1727,8 +2093,8 @@ void UO.SetContextMenuHook(object? arg0, object? arg1);
 <a name="uo-setcontextmenuhook-引数"></a>
 ### 引数
 
-- `MenuID` — メニューオブジェクトのシリアル。uint に縮小されます。 0 はすべての serial に適合します。これはサーバーガンプIDではありません。
-- `EntryNumber` — ゼロ点インデックス。負の値を指定すると、保留中のコンテキスト フックが無効になります。 0..GetArrayLength(UO.GetContextMenu())-1。
+- `menuID` — メニューオブジェクトのシリアル。uint に縮小されます。 0 はすべての serial に適合します。これはサーバーガンプIDではありません。
+- `entryNumber` — ゼロ点インデックス。負の値を指定すると、保留中のコンテキスト フックが無効になります。 0..GetArrayLength(UO.GetContextMenu())-1。
 
 <a name="uo-setcontextmenuhook-戻り値"></a>
 ### 戻り値
@@ -1777,8 +2143,8 @@ UO.SetContextMenuHook(0, 0);
 - Bridge はデータを _manager.SetContextMenuHook に渡します。ここには、_contextMenuSerial/_contextMenuEntry が保存されます。 ProcessMenuHooks ハンドラーは、既存の一致するコンテキスト メニューを待ちます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("lasttarget");
     UO.SetContextMenuHook(UO.Hex2Int(id), 0);
@@ -1795,7 +2161,7 @@ async Task<object?> RunScenarioAsync()
 - SelectYokoItem が成功すると、フィールドは 0/-1 にクリアされます。メニューはこのセッターによって要求されません。RequestContextMenu を単独で使用してください。呼び出し自体は、サーバーのアクションをブロックしたり確認したりしません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1812,7 +2178,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SetContextMenuHook(0, -1);
         UO.Print(UO.GetContextMenu());
@@ -1820,6 +2186,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setcontextmenuhook-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-setcontextmenuhook-uosetcontextmenuhookmenuid-entrynumber--uosetcontextmenuhookanyany"></a>
+#### `UO.SetContextMenuHook(menuID, entryNumber)` — `UO.SetContextMenuHook(Any,Any)`
+
+**引数:** `menuID` (Any), `entryNumber` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-7#helper-74c7c5f8331e76b1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetContextMenuHook`](JA-Runtime-Helpers-2#helper-2cf5f101752a3007): `bridge.SetContextMenuHook(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "setcontextmenuhook": bridge.SetContextMenuHook(Arg(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1832,9 +2224,9 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.WaitMenu(object? arg0, object? arg1);
-void UO.WaitMenu(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.WaitMenu(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+void UO.WaitMenu(object? menuCaption, object? elementCaption);
+void UO.WaitMenu(object? prompt1, object? choice1, object? prompt2, object? choice2);
+void UO.WaitMenu(object? prompt1, object? choice1, object? prompt2, object? choice2, object? prompt3, object? choice3);
 ```
 
 ワンタイムメニューフックを3つまで登録できます。
@@ -1842,13 +2234,13 @@ void UO.WaitMenu(object? arg0, object? arg1, object? arg2, object? arg3, object?
 <a name="uo-waitmenu-引数"></a>
 ### 引数
 
-- `prompt` — サーバーメニューのタイトルテンプレート文字列。ペアはヘッダー、要素の順に渡されます。
-- `MenuCaption` — サーバーメニューのタイトルテンプレート文字列。ペアはヘッダー、要素の順に渡されます。
+- `menuCaption / prompt1 / prompt2 / prompt3` — サーバーメニューのタイトルテンプレート文字列。ペアはヘッダー、要素の順に渡されます。
+- `menuCaption` — サーバーメニューのタイトルテンプレート文字列。ペアはヘッダー、要素の順に渡されます。
 - `prompt1` — サーバーメニューのタイトルテンプレート文字列。ペアはヘッダー、要素の順に渡されます。
 - `prompt2` — サーバーメニューのタイトルテンプレート文字列。ペアはヘッダー、要素の順に渡されます。
 - `prompt3` — サーバーメニューのタイトルテンプレート文字列。ペアはヘッダー、要素の順に渡されます。
-- `choice` — 対応するヘッダーの要素を選択するための行。 ID 通常のガンプ ボタンではありません。
-- `ElementCaption` — 対応するヘッダーの要素を選択するための行。 ID 通常のガンプ ボタンではありません。
+- `elementCaption / choice1 / choice2 / choice3` — 対応するヘッダーの要素を選択するための行。 ID 通常のガンプ ボタンではありません。
+- `elementCaption` — 対応するヘッダーの要素を選択するための行。 ID 通常のガンプ ボタンではありません。
 - `choice1` — 対応するヘッダーの要素を選択するための行。 ID 通常のガンプ ボタンではありません。
 - `choice2` — 対応するヘッダーの要素を選択するための行。 ID 通常のガンプ ボタンではありません。
 - `choice3` — 対応するヘッダーの要素を選択するための行。 ID 通常のガンプ ボタンではありません。
@@ -1901,8 +2293,8 @@ UO.WaitMenu("Craft", "Tools");
 - 各ペアは _manager.AddMenuHook(prompt、choice、false) に渡されます。登録されている形式は、2/4/6 引数です。 false は 1 回限りのフックを示します。 AutoMenu/2 つの引数 VendorMenu は定数フックを使用します。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.WaitMenu("Craft", "Tools", "Tools", "Shovel");
     return null;
@@ -1917,7 +2309,7 @@ async Task<object?> RunScenarioAsync()
 - メニューが表示されるまでスクリプトをブロックしません。フックは、メニューが適切な場合にマネージャーによって消費されます。サーバーによる実行結果は返されません。メニューの場合は WaitingMenu、フックの場合は MenuHookPresent を使用します。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1934,7 +2326,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitMenu("Craft", "Tools", "Tools", "Shovel", "Amount", "One");
         UO.Print(UO.MenuHookPresent());
@@ -1942,6 +2334,86 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitmenu-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-waitmenu-uowaitmenumenucaption-elementcaption--uowaitmenuanyany"></a>
+#### `UO.WaitMenu(menuCaption, elementCaption)` — `UO.WaitMenu(Any,Any)`
+
+**引数:** `menuCaption` (Any/String), `elementCaption` (Any/String)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-C#helper-ca2bf5c629352996).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitMenu`](JA-Runtime-Helpers-4#helper-4f492f6405e8fa07): `bridge.WaitMenu(arguments.Select(value => value.ToString()).ToArray())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "waitmenu": bridge.WaitMenu(arguments.Select(value => value.ToString()).ToArray()); return InjectionValue.Unit;
+```
+
+<a name="uo-waitmenu-uowaitmenumenucaption-elementcaption--uowaitmenustringstring"></a>
+#### `UO.WaitMenu(menuCaption, elementCaption)` — `UO.WaitMenu(String,String)`
+
+**引数:** `menuCaption` (Any/String), `elementCaption` (Any/String)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitMenu`](JA-Runtime-Helpers-1#helper-1dd638591e5553ef).
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitMenu(string prompt, string choice)
+
+            => bridge.WaitMenu(prompt, choice);
+```
+
+<a name="uo-waitmenu-uowaitmenuprompt1-choice1-prompt2-choice2--uowaitmenustringstringstringstring"></a>
+#### `UO.WaitMenu(prompt1, choice1, prompt2, choice2)` — `UO.WaitMenu(String,String,String,String)`
+
+**引数:** `prompt1` (String), `choice1` (String), `prompt2` (String), `choice2` (String)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitMenu`](JA-Runtime-Helpers-2#helper-20cd9b71fe8a3996).
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitMenu(string prompt1, string choice1, string prompt2, string choice2)
+
+            => bridge.WaitMenu(prompt1, choice1, prompt2, choice2);
+```
+
+<a name="uo-waitmenu-uowaitmenuprompt1-choice1-prompt2-choice2-prompt3-choice3--uowaitmenustringstringstringstringstringstring"></a>
+#### `UO.WaitMenu(prompt1, choice1, prompt2, choice2, prompt3, choice3)` — `UO.WaitMenu(String,String,String,String,String,String)`
+
+**引数:** `prompt1` (String), `choice1` (String), `prompt2` (String), `choice2` (String), `prompt3` (String), `choice3` (String)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitMenu`](JA-Runtime-Helpers-5#helper-54212fbd911f8ed9).
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitMenu(string prompt1, string choice1, string prompt2, string choice2, string prompt3, string choice3)
+
+            => bridge.WaitMenu(prompt1, choice1, prompt2, choice2, prompt3, choice3);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1954,7 +2426,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.WaitTextEntry(object? arg0);
+void UO.WaitTextEntry(object? value);
 ```
 
 現在のガンプの textentry にテキストを書き込もうとします。
@@ -1962,7 +2434,7 @@ void UO.WaitTextEntry(object? arg0);
 <a name="uo-waittextentry-引数"></a>
 ### 引数
 
-- `Value` — テキスト経由 ToString;送信済みとして保存されます。
+- `value` — テキスト経由 ToString;送信済みとして保存されます。
 
 <a name="uo-waittextentry-戻り値"></a>
 ### 戻り値
@@ -2011,8 +2483,8 @@ UO.WaitTextEntry("Example");
 - ExecuteClientApiCompatibility は SetGumpValue(-1, "textentry", -1, Text(0)) を呼び出します。 key=-1 は通常の null インデックスではありません。書き込みは、gump 実装で既存のフィールドがそのような ID にマップされる場合にのみ可能です。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetGumpsCount() > 0))
     {
@@ -2033,7 +2505,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 将来のガンプを待たず、プロンプトも開かず、フックも登録しません。一致するフィールドがない場合、SetGumpValue はメッセージを表示します。既知のフィールドの場合は、明示的な ID/index とともに SetGump を使用します。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2050,7 +2522,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitTextEntry("Example");
         UO.Print("Check the target field in the current gump");
@@ -2058,6 +2530,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittextentry-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-waittextentry-uowaittextentryvalue--uowaittextentryany"></a>
+#### `UO.WaitTextEntry(value)` — `UO.WaitTextEntry(Any)`
+
+**引数:** `value` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-B#helper-b7165142cbef3cf4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](JA-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "textentry", -1, Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "waittextentry": bridge.SetGumpValue(-1, "textentry", -1, Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2070,11 +2568,11 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-int UO.WaitingForMenu(object? arg0);
-int UO.WaitingForMenu(object? arg0, object? arg1);
-int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2);
-int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2, object? arg3);
-int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+int UO.WaitingForMenu(object? delay);
+int UO.WaitingForMenu(object? delay, object? menuCount);
+int UO.WaitingForMenu(object? delay, object? menuCount, object? blockMenu);
+int UO.WaitingForMenu(object? delay, object? menuCount, object? blockMenu, object? menuName);
+int UO.WaitingForMenu(object? delayValue, object? menuCountValue, object? blockMenuValue, object? menuNameValue, object? skillOrSerial);
 ```
 
 必要なサーバー メニューの表示数には制限があります。
@@ -2139,8 +2637,8 @@ UO.Print(UO.WaitingForMenu(3000));
 - TriggerWaitAction が GetLastMenuIdentity を読み取った後。新しいアイデンティティによりカウンターが増加します。空の ID は前の ID のメモリをリセットするため、閉じたり再度開いたりした後に同じメニューを再度カウントできます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.WaitingForMenu(3000, 1, 1, "Craft"));
     return null;
@@ -2155,7 +2653,7 @@ async Task<object?> RunScenarioAsync()
 - カウント境界は、新しい ID を使用してのみチェックされます。と が一致する場合、blockMenu はメニューを閉じます。チェック間 UO.Wait から 25 ミリ秒。ヘッダーは部分文字列ではなく序数によってチェックされます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2172,7 +2670,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var found = UO.WaitingForMenu(3000, 1, 0, "Craft", "lasttarget");
         if (Truth(found))
@@ -2186,6 +2684,191 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitingformenu-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-waitingformenu-uowaitingformenudelay--uowaitingformenuany"></a>
+#### `UO.WaitingForMenu(delay)` — `UO.WaitingForMenu(Any)`
+
+**引数:** `delay` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](JA-Runtime-Helpers-C#helper-c266c0e309441c25).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](JA-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, InjectionValue.Zero, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingForMenu(InjectionValue delay) => WaitingForMenu(delay, InjectionValue.Zero, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero);
+```
+
+<a name="uo-waitingformenu-uowaitingformenudelay-menucount--uowaitingformenuanyany"></a>
+#### `UO.WaitingForMenu(delay, menuCount)` — `UO.WaitingForMenu(Any,Any)`
+
+**引数:** `delay` (Any), `menuCount` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](JA-Runtime-Helpers-1#helper-1d8ff5e268bceb82).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](JA-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, menuCount, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount) => WaitingForMenu(delay, menuCount, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero);
+```
+
+<a name="uo-waitingformenu-uowaitingformenudelay-menucount-blockmenu--uowaitingformenuanyanyany"></a>
+#### `UO.WaitingForMenu(delay, menuCount, blockMenu)` — `UO.WaitingForMenu(Any,Any,Any)`
+
+**引数:** `delay` (Any), `menuCount` (Any), `blockMenu` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](JA-Runtime-Helpers-4#helper-4e33d14c3de6e531).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](JA-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, menuCount, blockMenu, new InjectionValue(string.Empty), InjectionValue.Zero)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount, InjectionValue blockMenu) => WaitingForMenu(delay, menuCount, blockMenu, new InjectionValue(string.Empty), InjectionValue.Zero);
+```
+
+<a name="uo-waitingformenu-uowaitingformenudelay-menucount-blockmenu-menuname--uowaitingformenuanyanyanyany"></a>
+#### `UO.WaitingForMenu(delay, menuCount, blockMenu, menuName)` — `UO.WaitingForMenu(Any,Any,Any,Any)`
+
+**引数:** `delay` (Any), `menuCount` (Any), `blockMenu` (Any), `menuName` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](JA-Runtime-Helpers-1#helper-16bd62baa91c74d2).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](JA-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, menuCount, blockMenu, menuName, InjectionValue.Zero)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount, InjectionValue blockMenu, InjectionValue menuName) => WaitingForMenu(delay, menuCount, blockMenu, menuName, InjectionValue.Zero);
+```
+
+<a name="uo-waitingformenu-uowaitingformenudelayvalue-menucountvalue-blockmenuvalue-menunamevalue-skillorserial--uowaitingformenuanyanyanyanyany"></a>
+#### `UO.WaitingForMenu(delayValue, menuCountValue, blockMenuValue, menuNameValue, skillOrSerial)` — `UO.WaitingForMenu(Any,Any,Any,Any,Any)`
+
+**引数:** `delayValue` (Any), `menuCountValue` (Any), `blockMenuValue` (Any), `menuNameValue` (Any), `skillOrSerial` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](JA-Runtime-Helpers-6#helper-60bebe6b17e89fb4).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(delayValue)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `menuNameValue.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.TriggerWaitAction`](JA-Runtime-Helpers-4#helper-4b34b4cd7f79f627): `TriggerWaitAction(skillOrSerial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastMenuIdentity`](JA-Runtime-Helpers-B#helper-b1dc7714eb69ca02): `bridge.GetLastMenuIdentity()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastMenuCaption`](JA-Runtime-Helpers-D#helper-de73435894a0a88c): `bridge.GetLastMenuCaption()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseMenu`](JA-Runtime-Helpers-7#helper-75da68b15225de74): `bridge.CloseMenu()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](JA-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(Math.Min(25, Math.Max(1, delay)))`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingForMenu(InjectionValue delayValue, InjectionValue menuCountValue, InjectionValue blockMenuValue, InjectionValue menuNameValue, InjectionValue skillOrSerial)
+
+        {
+
+            int delay = Math.Max(0, NumberConversions.ToInt(delayValue));
+
+            int requiredMenuCount = Math.Max(1, NumberConversions.ToInt(menuCountValue));
+
+            bool blockMenu = NumberConversions.ToInt(blockMenuValue) != 0;
+
+            string expectedName = menuNameValue.ToString() ?? string.Empty;
+
+            DateTime deadline = timeSource.Now.AddMilliseconds(delay);
+
+            string previousIdentity = string.Empty;
+
+            int observedMenuCount = 0;
+
+
+
+            TriggerWaitAction(skillOrSerial);
+
+
+
+            do
+
+            {
+
+                string identity = bridge.GetLastMenuIdentity() ?? string.Empty;
+
+                if (identity.Length == 0)
+
+                {
+
+                    // Reset between server menus so an identical menu opened again
+
+                    // still counts as a new appearance.
+
+                    previousIdentity = string.Empty;
+
+                }
+
+                else if (!identity.Equals(previousIdentity, StringComparison.Ordinal))
+
+                {
+
+                    previousIdentity = identity;
+
+                    observedMenuCount++;
+
+                    string caption = bridge.GetLastMenuCaption() ?? string.Empty;
+
+                    bool nameMatches = expectedName.Length == 0
+
+                        || caption.Equals(expectedName, StringComparison.Ordinal);
+
+                    if (observedMenuCount >= requiredMenuCount && nameMatches)
+
+                    {
+
+                        if (blockMenu)
+
+                            bridge.CloseMenu();
+
+                        return 1;
+
+                    }
+
+                }
+
+
+
+                if (timeSource.Now >= deadline)
+
+                    break;
+
+                bridge.Wait(Math.Min(25, Math.Max(1, delay)));
+
+            }
+
+            while (true);
+
+
+
+            return 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2255,8 +2938,8 @@ UO.Print(UO.WaitingMenu());
 - _world.ServerMenus.Snapshot().Length != 0 を読み取ります。レガシー サーバー メニューは、通常のサーバー ガンプおよびコンテキスト メニューとは別のものです。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.WaitingMenu()))
     {
@@ -2277,7 +2960,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2294,7 +2977,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.WaitingMenu();
         UO.Wait(500);
@@ -2305,3 +2988,28 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitingmenu-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-waitingmenu-uowaitingmenu--uowaitingmenu"></a>
+#### `UO.WaitingMenu()` — `UO.WaitingMenu()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingMenu`](JA-Runtime-Helpers-6#helper-65f2988ae4ec998c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitingMenu`](JA-Runtime-Helpers-A#helper-aaf35b54c1fdea1d): `bridge.WaitingMenu()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingMenu() => bridge.WaitingMenu();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

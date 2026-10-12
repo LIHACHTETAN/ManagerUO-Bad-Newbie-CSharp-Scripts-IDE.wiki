@@ -113,8 +113,8 @@ UO.Alarm();
 - Alarm non ha un'opzione di testo. Life restituisce il numero HP; Print aggiunge una chiara descrizione del motivo.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Life() < 30))
     {
@@ -136,7 +136,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 0x0EED - tipo oro, -1 - qualsiasi colore, backpack - zaino. Alarm viene chiamato solo quando viene trovato serial; Non mettere in loop una chiamata del genere senza indugio.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -153,7 +153,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var item = UO.FindType(0x0EED, -1, "backpack");
         if (Truth(item != ""))
@@ -173,6 +173,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-alarm-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-alarm-uoalarm--uoalarm"></a>
+#### `UO.Alarm()` — `UO.Alarm()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-E#helper-e93ee3951357252b).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](IT-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(arguments.Length > 0 ? Text(0) : "Alarm")`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "alarm":
+
+                    SystemMessage(arguments.Length > 0 ? Text(0) : "Alarm"); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-filterweather"></a>
@@ -185,7 +213,7 @@ class ScriptScenario
 
 ```csharp
 void UO.FilterWeather();
-void UO.FilterWeather(object? arg0);
+void UO.FilterWeather(object? enabled);
 ```
 
 Abilita o disabilita il filtro meteo del client.
@@ -241,8 +269,8 @@ UO.FilterWeather();
 - Un 0 esplicito disattiva il filtro client.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.FilterWeather(0);
     return null;
@@ -257,7 +285,7 @@ async Task<object?> RunScenarioAsync()
 - Il filtro si accende e ritorna chiaramente allo stato spento.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -274,7 +302,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.FilterWeather(1);
         UO.FilterWeather(0);
@@ -282,6 +310,50 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-filterweather-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-filterweather-uofilterweather--uofilterweather"></a>
+#### `UO.FilterWeather()` — `UO.FilterWeather()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-D#helper-d3563e5a8bb96ad2).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetWeatherFilter`](IT-Runtime-Helpers-5#helper-5b46c764fe89922a): `bridge.SetWeatherFilter(state.WeatherFilter)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "filterweather": state.WeatherFilter = arguments.Length == 0 || Arg(0) != 0 ? 1 : 0; bridge.SetWeatherFilter(state.WeatherFilter); break;
+```
+
+<a name="uo-filterweather-uofilterweatherenabled--uofilterweatherany"></a>
+#### `UO.FilterWeather(enabled)` — `UO.FilterWeather(Any)`
+
+**Parametri:** `enabled` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-D#helper-d3563e5a8bb96ad2).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetWeatherFilter`](IT-Runtime-Helpers-5#helper-5b46c764fe89922a): `bridge.SetWeatherFilter(state.WeatherFilter)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "filterweather": state.WeatherFilter = arguments.Length == 0 || Arg(0) != 0 ? 1 : 0; bridge.SetWeatherFilter(state.WeatherFilter); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -295,7 +367,7 @@ class ScriptScenario
 
 ```csharp
 void UO.Light();
-void UO.Light(object? arg0);
+void UO.Light(object? value);
 ```
 
 Imposta localmente l'illuminazione generale del client.
@@ -352,8 +424,8 @@ UO.Light();
 - ExecuteLegacyManualAlias passa Arg(0), dove l'argomento mancante è 0. SetLight assegna a Light.Overall e Light.RealOverall un valore in byte limitato.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Light(15);
     return null;
@@ -368,7 +440,7 @@ async Task<object?> RunScenarioAsync()
 - Non modifica l'illuminazione degli altri giocatori e non lo richiede al server. Il seguente pacchetto di server di illuminazione può sostituire il valore.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -385,7 +457,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Light(99);
         UO.Print("Light clamped to 30");
@@ -393,6 +465,50 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-light-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-light-uolight--uolight"></a>
+#### `UO.Light()` — `UO.Light()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-F#helper-f39840976ee8ced2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetLight`](IT-Runtime-Helpers-1#helper-152c5cffc72a9404): `bridge.SetLight(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "light": bridge.SetLight(Arg(0)); break;
+```
+
+<a name="uo-light-uolightvalue--uolightany"></a>
+#### `UO.Light(value)` — `UO.Light(Any)`
+
+**Parametri:** `value` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-F#helper-f39840976ee8ced2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetLight`](IT-Runtime-Helpers-1#helper-152c5cffc72a9404): `bridge.SetLight(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "light": bridge.SetLight(Arg(0)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -405,7 +521,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-int UO.PlayWav(object? arg0);
+int UO.PlayWav(object? file);
 ```
 
 Riproduce un file audio locale.
@@ -414,7 +530,6 @@ Riproduce un file audio locale.
 ### Parametri
 
 - `file`: percorso del file audio. Il percorso assoluto viene preservato, il percorso relativo viene risolto da CUOEnviroment.ExecutablePath. L'estensione stessa non viene controllata: il file legge SoundEffect.FromStream.
-- `FileName`: percorso del file audio. Il percorso assoluto viene preservato, il percorso relativo viene risolto da CUOEnviroment.ExecutablePath. L'estensione stessa non viene controllata: il file legge SoundEffect.FromStream.
 
 <a name="uo-playwav-valore-restituito"></a>
 ### Valore restituito
@@ -463,8 +578,8 @@ UO.Print(UO.PlayWav("alert.wav"));
 - Bridge apre il file per la lettura, decodifica SoundEffect.FromStream, memorizza i suoni ricevuti in un elenco limitato di _sounds ed elimina/elimina quelli vecchi quando viene raggiunto il limite.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.PlayWav("C:\\UO Sounds\\alert.wav"));
     return null;
@@ -479,7 +594,7 @@ async Task<object?> RunScenarioAsync()
 - Se un file/errore non esiste, viene visualizzato un messaggio, il risultato è 0. Il comando non attende la fine del suono e non trasferisce il file sul server.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -496,7 +611,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var accepted = UO.PlayWav("alert.wav");
         if (Truth(accepted == 0))
@@ -511,6 +626,49 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-playwav-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-playwav-uoplaywavfile--uoplaywavany"></a>
+#### `UO.PlayWav(file)` — `UO.PlayWav(Any)`
+
+**Parametri:** `file` (Any/String)
+
+**Risultato:** `int` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-8#helper-8747d5e23e05a90a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PlayWav`](IT-Runtime-Helpers-C#helper-c05195e3122cc807): `bridge.PlayWav(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "playwav": return new InjectionValue(bridge.PlayWav(Text(0)));
+```
+
+<a name="uo-playwav-uoplaywavfile--uoplaywavstring"></a>
+#### `UO.PlayWav(file)` — `UO.PlayWav(String)`
+
+**Parametri:** `file` (Any/String)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.PlayWav`](IT-Runtime-Helpers-0#helper-0c56c2e0e2c64b21).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PlayWav`](IT-Runtime-Helpers-C#helper-c05195e3122cc807): `bridge.PlayWav(file)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int PlayWav(string file) => bridge.PlayWav(file);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setseason"></a>
@@ -522,7 +680,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.SetSeason(object? arg0);
+void UO.SetSeason(object? season);
 ```
 
 Cambia localmente la stagione visualizzata.
@@ -579,8 +737,8 @@ UO.SetSeason(0);
 - Bridge.SetSeason chiama _world.ChangeSeason((Season)clamp(season,0,4), -1). Questa è una visualizzazione del mondo del cliente e non una richiesta di cambiare la stagione del server.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetSeason(4);
     return null;
@@ -595,7 +753,7 @@ async Task<object?> RunScenarioAsync()
 - I dati del server potrebbero successivamente cambiare nuovamente la stagione. Il comando non modifica la mappa, il meteo del server o la data del calendario.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -612,7 +770,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SetSeason(99);
         UO.Print("Season clamped to 4");
@@ -620,6 +778,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setseason-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-setseason-uosetseasonseason--uosetseasonany"></a>
+#### `UO.SetSeason(season)` — `UO.SetSeason(Any)`
+
+**Parametri:** `season` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-5#helper-58f150932377d959).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSeason`](IT-Runtime-Helpers-1#helper-1a8ab3f50f01fd2c): `bridge.SetSeason(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "setseason": bridge.SetSeason(Arg(0)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -632,7 +816,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.Sound(object? arg0);
+void UO.Sound(object? soundId);
 ```
 
 Riproduce l'audio su ID dalle risorse client.
@@ -689,8 +873,8 @@ UO.Sound(0x0040);
 - ExecuteLegacyManualAlias chiama bridge.PlaySound, dove RequireGameView("PlaySound").Audio.PlaySound(suono) viene eseguito nel thread del gioco.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var soundId = 0x0040;
     UO.Sound(soundId);
@@ -706,7 +890,7 @@ async Task<object?> RunScenarioAsync()
 - Richiede una finestra grafica aperta con audio. Un errore mancante GUI potrebbe terminare la chiamata; Questo comando Unit non restituisce un risultato di riproduzione. Per un file locale, utilizzare PlayWav.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -723,7 +907,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Sound(0x0040);
         UO.Wait(250);
@@ -732,6 +916,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-sound-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-sound-uosoundsoundid--uosoundany"></a>
+#### `UO.Sound(soundId)` — `UO.Sound(Any)`
+
+**Parametri:** `soundId` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-3#helper-37309b211b6d5c48).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PlaySound`](IT-Runtime-Helpers-A#helper-abbca7b8e344f051): `bridge.PlaySound(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "sound": bridge.PlaySound(Arg(0)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -802,8 +1012,8 @@ UO.Print(stamp);
 - Restituisce il campo ticksAnim. Viene aggiornato da Morph o da un risultato diverso da zero Move; non si tratta di un'osservazione automatica di tutte le attività manuali/server. Il comando in sé non modifica il segno.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var stamp = UO.TicksAnim();
     var ageTenths = UO.Timer() - stamp;
@@ -820,7 +1030,7 @@ async Task<object?> RunScenarioAsync()
 - UO.Timer() - il voto calcola l'età in decimi di secondo. I voti non vengono confrontati tra tempi di esecuzione diversi.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -837,7 +1047,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.TicksAnim();
         UO.Wait(250);
@@ -847,3 +1057,27 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ticksanim-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-ticksanim-uoticksanim--uoticksanim"></a>
+#### `UO.TicksAnim()` — `UO.TicksAnim()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.TicksAnim`](IT-Runtime-Helpers-9#helper-957d579448ef70b2).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int TicksAnim() => ticksAnim;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

@@ -49,7 +49,7 @@ Legge il valore registrato dello stato corrente del carattere/client o del runti
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](IT-UO-Topic-character-Part-2#uo-hidden)
+### [UO.Hidden](IT-UO-Topic-character-Part-3#uo-hidden)
 
 [Carattere](IT-UO-Topic-character)
 
@@ -84,14 +84,14 @@ il cellulare è nascosto (invisibile), false altrimenti.
 il cellulare è avvelenato, false altrimenti.
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](IT-UO-Topic-character-Part-3#uo-poison)
+### [UO.Poison](IT-UO-Topic-character-Part-4#uo-poison)
 
 [Carattere](IT-UO-Topic-character)
 
 Applica l'avvelenamento da abilità alla bottiglia di veleno e all'oggetto.
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](IT-UO-Topic-character-Part-3#uo-poisoned)
+### [UO.Poisoned](IT-UO-Topic-character-Part-4#uo-poisoned)
 
 [Carattere](IT-UO-Topic-character)
 

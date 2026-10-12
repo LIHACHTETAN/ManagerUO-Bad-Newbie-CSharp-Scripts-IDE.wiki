@@ -49,7 +49,7 @@ Reads the registered value of the current character/client state or runtime. The
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](EN-UO-Topic-character-Part-2#uo-hidden)
+### [UO.Hidden](EN-UO-Topic-character-Part-3#uo-hidden)
 
 [Character](EN-UO-Topic-character)
 
@@ -84,14 +84,14 @@ mobile is hidden (invisible), false otherwise.
 mobile is poisoned, false otherwise.
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](EN-UO-Topic-character-Part-3#uo-poison)
+### [UO.Poison](EN-UO-Topic-character-Part-4#uo-poison)
 
 [Character](EN-UO-Topic-character)
 
 Applies Skill Poisoning to the poison bottle and object.
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](EN-UO-Topic-character-Part-3#uo-poisoned)
+### [UO.Poisoned](EN-UO-Topic-character-Part-4#uo-poisoned)
 
 [Character](EN-UO-Topic-character)
 

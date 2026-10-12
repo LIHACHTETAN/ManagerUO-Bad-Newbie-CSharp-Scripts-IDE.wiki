@@ -132,8 +132,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 변수를 재사용해도 변경된 그룹을 다시 읽지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var inParty = UO.InParty();
     UO.Print("Party 1/0: " + Convert.ToString(inParty));
@@ -193,6 +193,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-inparty-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-inparty-uoinparty--uoinparty"></a>
+#### `UO.InParty()` — `UO.InParty()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#helper-39f3a6828881564b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.InParty`](KO-Runtime-Helpers-F#helper-f143eb7f3ad9292f): `bridge.InParty()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "inparty": return new InjectionValue(bridge.InParty());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-invitetoparty"></a>
@@ -204,7 +229,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.InviteToParty(object? arg0);
+void UO.InviteToParty(object? objID);
 ```
 
 그룹에 가입할 캐릭터의 초대를 요청합니다.
@@ -212,9 +237,7 @@ void UO.InviteToParty(object? arg0);
 <a name="uo-invitetoparty-매개변수"></a>
 ### 매개변수
 
-- `id` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
-- `ObjID` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
-- `serialOrName` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `objID` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
 
 <a name="uo-invitetoparty-반환값"></a>
 ### 반환값
@@ -269,8 +292,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - PartyInvite는 serial를 _manager.QueueTarget에 넣은 다음 RequestPartyInviteByTarget를 호출합니다. 먼저 대상의 대기열이 준비된 다음 초대 요청이 전송됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("self");
     if (Truth(UO.Exists(id)))
@@ -292,7 +315,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -309,7 +332,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyToLoaded(UO.GetSerial("lasttarget"));
         return null;
@@ -326,6 +349,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-invitetoparty-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-invitetoparty-uoinvitetopartyobjid--uoinvitetopartyany"></a>
+#### `UO.InviteToParty(objID)` — `UO.InviteToParty(Any)`
+
+**매개변수:** `objID` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-5#helper-5f7c0c873d001ef9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyInvite`](KO-Runtime-Helpers-E#helper-e1e5a090ee2ceb80): `bridge.PartyInvite(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "invitetoparty": bridge.PartyInvite(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -395,8 +444,8 @@ UO.PartyAcceptInvite();
 - PartyAcceptInvite Party.Inviter가 0이 아닌 경우 RequestPartyAccept를 보내고 로컬에서 Leader=Inviter를 할당하고 Inviter를 지웁니다. 초대가 없으면 아무 조치도 없습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.PartyAcceptInvite();
     UO.Print(UO.InParty());
@@ -412,7 +461,7 @@ async Task<object?> RunScenarioAsync()
 - 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -429,7 +478,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.PartyAcceptInvite();
         UO.Wait(500);
@@ -438,6 +487,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partyacceptinvite-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-partyacceptinvite-uopartyacceptinvite--uopartyacceptinvite"></a>
+#### `UO.PartyAcceptInvite()` — `UO.PartyAcceptInvite()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#helper-7e84cbf9516be394).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyAcceptInvite`](KO-Runtime-Helpers-2#helper-27205c40bd7c2bd4): `bridge.PartyAcceptInvite()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "partyacceptinvite": bridge.PartyAcceptInvite(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -450,7 +524,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.PartyCanLootMe(object? arg0);
+void UO.PartyCanLootMe(object? value);
 ```
 
 파티원이 시체에서 아이템을 제거할 수 있는지 여부를 변경합니다.
@@ -458,7 +532,7 @@ void UO.PartyCanLootMe(object? arg0);
 <a name="uo-partycanlootme-매개변수"></a>
 ### 매개변수
 
-- `Value` - 0가 꺼집니다. 0이 아닌 모든 정수가 포함됩니다.
+- `value` - 0가 꺼집니다. 0이 아닌 모든 정수가 포함됩니다.
 
 <a name="uo-partycanlootme-반환값"></a>
 ### 반환값
@@ -507,8 +581,8 @@ UO.PartyCanLootMe(1);
 - PartyCanLoot는 로컬에서 Party.CanLoot를 설정하고 RequestPartyLootState(활성화)를 호출합니다. 0이 아닌 값이 켜지고, 0가 꺼집니다. 서버는 여전히 규칙을 확인합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.PartyCanLootMe(0);
     return null;
@@ -523,7 +597,7 @@ async Task<object?> RunScenarioAsync()
 - Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -540,7 +614,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyMode(1);
         return null;
@@ -552,6 +626,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partycanlootme-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-partycanlootme-uopartycanlootmevalue--uopartycanlootmeany"></a>
+#### `UO.PartyCanLootMe(value)` — `UO.PartyCanLootMe(Any)`
+
+**매개변수:** `value` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-8#helper-8e3b20d44576e177).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyCanLoot`](KO-Runtime-Helpers-1#helper-1f2ec060ab360d7d): `bridge.PartyCanLoot(Arg(0) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "partycanlootme": bridge.PartyCanLoot(Arg(0) != 0); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -621,8 +721,8 @@ UO.PartyDeclineInvite();
 - PartyDeclineInvite Party.Inviter가 0이 아니면 Send_PartyDecline을 보내고 Inviter를 지웁니다. 초대가 없으면 아무 조치도 없습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.PartyDeclineInvite();
     UO.Print(UO.InParty());
@@ -638,7 +738,7 @@ async Task<object?> RunScenarioAsync()
 - 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -655,7 +755,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.PartyDeclineInvite();
         UO.Wait(500);
@@ -664,6 +764,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partydeclineinvite-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-partydeclineinvite-uopartydeclineinvite--uopartydeclineinvite"></a>
+#### `UO.PartyDeclineInvite()` — `UO.PartyDeclineInvite()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#helper-7ce7397bff30c9c4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyDeclineInvite`](KO-Runtime-Helpers-4#helper-4dd2b45d8ec7b8b8): `bridge.PartyDeclineInvite()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "partydeclineinvite": bridge.PartyDeclineInvite(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -733,8 +858,8 @@ UO.PartyLeave();
 - PartyLeave 플레이어가 있으면 GameActions.RequestPartyQuit(_world.Player)를 호출합니다. 플레이어가 없으면 아무 것도 보내지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.InParty()))
     {
@@ -755,7 +880,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -772,7 +897,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.PartyLeave();
         UO.Wait(500);
@@ -781,6 +906,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partyleave-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-partyleave-uopartyleave--uopartyleave"></a>
+#### `UO.PartyLeave()` — `UO.PartyLeave()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#helper-7753cf59007b65e8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyLeave`](KO-Runtime-Helpers-E#helper-ec77b11e3257b27d): `bridge.PartyLeave()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "partyleave": bridge.PartyLeave(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -851,8 +1001,8 @@ UO.Print(UO.GetArrayLength(members));
 - Bridge는 비어 있지 않은 Party.Members 항목을 필터링하고 목록 순서대로 serial 저장합니다. 호출은 서버에서 그룹을 업데이트하지 않으며 구성원을 초대하지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var members = UO.PartyMembersList();
     if (Truth(UO.GetArrayLength(members) > 0))
@@ -875,7 +1025,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 현재 로컬 상태를 읽습니다. 패키지, 대상 또는 자동 업데이트가 없습니다. 개별 읽기에서는 다른 상태가 나타날 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -892,7 +1042,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.PartyMembersList();
         UO.Wait(500);
@@ -903,6 +1053,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partymemberslist-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-partymemberslist-uopartymemberslist--uopartymemberslist"></a>
+#### `UO.PartyMembersList()` — `UO.PartyMembersList()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-F#helper-f57d4a0c8a2f4e9d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyMembersList`](KO-Runtime-Helpers-E#helper-e7392d5628e42c16): `bridge.PartyMembersList()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "partymemberslist":
+
+                    return new InjectionValue(bridge.PartyMembersList().Select(serial => new InjectionValue(serial)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -915,7 +1092,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.PartyPrivateMessageTo(object? arg0, object? arg1);
+void UO.PartyPrivateMessageTo(object? objID, object? msg);
 ```
 
 그룹 구성원에게 비공개 메시지를 보냅니다.
@@ -923,8 +1100,8 @@ void UO.PartyPrivateMessageTo(object? arg0, object? arg1);
 <a name="uo-partyprivatemessageto-매개변수"></a>
 ### 매개변수
 
-- `ObjID` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
-- `Msg` — ToString을 통한 텍스트; 전송된 상태로 저장됩니다.
+- `objID` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `msg` — ToString을 통한 텍스트; 전송된 상태로 저장됩니다.
 
 <a name="uo-partyprivatemessageto-반환값"></a>
 ### 반환값
@@ -973,8 +1150,8 @@ UO.PartyPrivateMessageTo("lasttarget", "Ready");
 - PartySay는 Text(1) 및 Arg(0)를 가져옵니다. GameActions.SayParty(text, serial)는 전송된 serial에 메시지 주소를 지정합니다. 순서는 먼저 ObjID이고 그 다음이 Msg입니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("lasttarget");
     if (Truth(UO.Exists(id)))
@@ -996,7 +1173,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1013,7 +1190,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         SendPartyMessage(UO.GetSerial("lasttarget"), "Ready");
         return null;
@@ -1032,6 +1209,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partyprivatemessageto-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-partyprivatemessageto-uopartyprivatemessagetoobjid-msg--uopartyprivatemessagetoanyany"></a>
+#### `UO.PartyPrivateMessageTo(objID, msg)` — `UO.PartyPrivateMessageTo(Any,Any)`
+
+**매개변수:** `objID` (Any), `msg` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-8#helper-8773db800170fd7c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartySay`](KO-Runtime-Helpers-5#helper-5b4dd54cb4f3c7c1): `bridge.PartySay(Text(1), Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "partyprivatemessageto": bridge.PartySay(Text(1), Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-partysay"></a>
@@ -1043,7 +1247,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.PartySay(object? arg0);
+void UO.PartySay(object? msg);
 ```
 
 전체 그룹에 메시지를 보냅니다.
@@ -1051,7 +1255,7 @@ void UO.PartySay(object? arg0);
 <a name="uo-partysay-매개변수"></a>
 ### 매개변수
 
-- `Msg` — ToString을 통한 텍스트; 전송된 상태로 저장됩니다.
+- `msg` — ToString을 통한 텍스트; 전송된 상태로 저장됩니다.
 
 <a name="uo-partysay-반환값"></a>
 ### 반환값
@@ -1100,8 +1304,8 @@ UO.PartySay("Ready");
 - GameActions.SayParty(문자, 0)로 전화합니다. Null serial는 그룹 메시지를 의미합니다. 그룹 구성 및 전달은 서버에 의해 결정됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var message = "Ready";
     if (Truth(UO.IsOnline()))
@@ -1123,7 +1327,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1140,7 +1344,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         SendText("Ready");
         return null;
@@ -1159,6 +1363,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partysay-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-partysay-uopartysaymsg--uopartysayany"></a>
+#### `UO.PartySay(msg)` — `UO.PartySay(Any)`
+
+**매개변수:** `msg` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-1#helper-1e4971317e7327c9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartySay`](KO-Runtime-Helpers-5#helper-5b4dd54cb4f3c7c1): `bridge.PartySay(Text(0), 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "partysay": bridge.PartySay(Text(0), 0); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-removefromparty"></a>
@@ -1170,7 +1400,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.RemoveFromParty(object? arg0);
+void UO.RemoveFromParty(object? objID);
 ```
 
 serial까지 그룹 회원 삭제를 요청합니다.
@@ -1178,9 +1408,7 @@ serial까지 그룹 회원 삭제를 요청합니다.
 <a name="uo-removefromparty-매개변수"></a>
 ### 매개변수
 
-- `id` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
-- `ObjID` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
-- `serialOrName` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `objID` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
 
 <a name="uo-removefromparty-반환값"></a>
 ### 반환값
@@ -1235,8 +1463,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - PartyRemove가 RequestPartyRemoveMember에게 전화를 겁니다. 해상도는 현재 캐릭터와 서버의 역할에 따라 다릅니다. 참가자 목록은 이 명령에 의해 동기적으로 변경되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("self");
     if (Truth(UO.Exists(id)))
@@ -1258,7 +1486,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1275,7 +1503,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyToLoaded(UO.GetSerial("lasttarget"));
         return null;
@@ -1292,3 +1520,29 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-removefromparty-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-removefromparty-uoremovefrompartyobjid--uoremovefrompartyany"></a>
+#### `UO.RemoveFromParty(objID)` — `UO.RemoveFromParty(Any)`
+
+**매개변수:** `objID` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-5#helper-5135f5c72290f1f2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyRemove`](KO-Runtime-Helpers-5#helper-567c42d9e71b0547): `bridge.PartyRemove(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "removefromparty": bridge.PartyRemove(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

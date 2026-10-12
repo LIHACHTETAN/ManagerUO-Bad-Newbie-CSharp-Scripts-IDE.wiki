@@ -85,7 +85,7 @@ UO.Print(Convert.ToString(value));
 ### C#-сигнатури
 
 ```csharp
-double UO.GetSkillCap(object? arg0);
+double UO.GetSkillCap(object? skillName);
 ```
 
 Читає межу навички, отриману від сервера.
@@ -93,7 +93,7 @@ double UO.GetSkillCap(object? arg0);
 <a name="uo-getskillcap-параметри"></a>
 ### Параметри
 
-- `SkillName` — Обов'язкова навичка: ім'я з даних клієнта, наприклад "Mining" або "Animal Lore", або десятковий індекс від 0 до Skills.Length−1, числом або рядком. Регістр імені не важливий, крайні прогалини видаляються, _ замінюється пропуском. Індекс не є ID предмета або індексом від 1. Числовий рядок завжди означає індекс.
+- `skillName` — Обов'язкова навичка: ім'я з даних клієнта, наприклад "Mining" або "Animal Lore", або десятковий індекс від 0 до Skills.Length−1, числом або рядком. Регістр імені не важливий, крайні прогалини видаляються, _ замінюється пропуском. Індекс не є ID предмета або індексом від 1. Числовий рядок завжди означає індекс.
 
 <a name="uo-getskillcap-повернене-значення"></a>
 ### Повернене значення
@@ -145,8 +145,8 @@ UO.Print(Convert.ToString(value));
 - Поріг 95.1 та режими 0/1/2 задані для прикладу. −1 перевіряється до зміни режиму. Після запису читається лише локальна копія; це не очікування відповіді сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetSkillLockState("Mining") >= 0))
     {
@@ -211,6 +211,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getskillcap-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getskillcap-uogetskillcapskillname--uogetskillcapany"></a>
+#### `UO.GetSkillCap(skillName)` — `UO.GetSkillCap(Any)`
+
+**Параметри:** `skillName` (Any)
+
+**Результат:** `double` / `Decimal`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-4#helper-41bd3a14bc8cc243).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetSkillValue`](Runtime-Helpers-F#helper-fb34eeee9450033d): `bridge.GetSkillValue(Text(0), false, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getskillcap": return new InjectionValue(bridge.GetSkillValue(Text(0), false, true));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getskillcurrentvalue"></a>
@@ -222,7 +248,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-double UO.GetSkillCurrentValue(object? arg0);
+double UO.GetSkillCurrentValue(object? skillName);
 ```
 
 Читає ефективне значення навички з модифікаторами.
@@ -230,7 +256,7 @@ double UO.GetSkillCurrentValue(object? arg0);
 <a name="uo-getskillcurrentvalue-параметри"></a>
 ### Параметри
 
-- `SkillName` — Обов'язкова навичка: ім'я з даних клієнта, наприклад "Mining" або "Animal Lore", або десятковий індекс від 0 до Skills.Length−1, числом або рядком. Регістр імені не важливий, крайні прогалини видаляються, _ замінюється пропуском. Індекс не є ID предмета або індексом від 1. Числовий рядок завжди означає індекс.
+- `skillName` — Обов'язкова навичка: ім'я з даних клієнта, наприклад "Mining" або "Animal Lore", або десятковий індекс від 0 до Skills.Length−1, числом або рядком. Регістр імені не важливий, крайні прогалини видаляються, _ замінюється пропуском. Індекс не є ID предмета або індексом від 1. Числовий рядок завжди означає індекс.
 
 <a name="uo-getskillcurrentvalue-повернене-значення"></a>
 ### Повернене значення
@@ -282,8 +308,8 @@ UO.Print(Convert.ToString(value));
 - Поріг 95.1 та режими 0/1/2 задані для прикладу. −1 перевіряється до зміни режиму. Після запису читається лише локальна копія; це не очікування відповіді сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetSkillLockState("Mining") >= 0))
     {
@@ -348,6 +374,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getskillcurrentvalue-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getskillcurrentvalue-uogetskillcurrentvalueskillname--uogetskillcurrentvalueany"></a>
+#### `UO.GetSkillCurrentValue(skillName)` — `UO.GetSkillCurrentValue(Any)`
+
+**Параметри:** `skillName` (Any)
+
+**Результат:** `double` / `Decimal`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-1#helper-1cc8aa1bae70065b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetSkillValue`](Runtime-Helpers-F#helper-fb34eeee9450033d): `bridge.GetSkillValue(Text(0), true, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getskillcurrentvalue": return new InjectionValue(bridge.GetSkillValue(Text(0), true, false));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getskilllockstate"></a>
@@ -359,7 +411,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.GetSkillLockState(object? arg0);
+int UO.GetSkillLockState(object? skillName);
 ```
 
 Читає локальний режим зміни навички.
@@ -367,7 +419,7 @@ int UO.GetSkillLockState(object? arg0);
 <a name="uo-getskilllockstate-параметри"></a>
 ### Параметри
 
-- `SkillName` — Обов'язкова навичка: ім'я з даних клієнта, наприклад "Mining" або "Animal Lore", або десятковий індекс від 0 до Skills.Length−1, числом або рядком. Регістр імені не важливий, крайні прогалини видаляються, _ замінюється пропуском. Індекс не є ID предмета або індексом від 1. Числовий рядок завжди означає індекс.
+- `skillName` — Обов'язкова навичка: ім'я з даних клієнта, наприклад "Mining" або "Animal Lore", або десятковий індекс від 0 до Skills.Length−1, числом або рядком. Регістр імені не важливий, крайні прогалини видаляються, _ замінюється пропуском. Індекс не є ID предмета або індексом від 1. Числовий рядок завжди означає індекс.
 
 <a name="uo-getskilllockstate-повернене-значення"></a>
 ### Повернене значення
@@ -419,8 +471,8 @@ UO.Print(Convert.ToString(mode));
 - Поріг 95.1 та режими 0/1/2 задані для прикладу. −1 перевіряється до зміни режиму. Після запису читається лише локальна копія; це не очікування відповіді сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var mode = UO.GetSkillLockState("Mining");
     if (Truth(mode == 2))
@@ -493,6 +545,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getskilllockstate-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getskilllockstate-uogetskilllockstateskillname--uogetskilllockstateany"></a>
+#### `UO.GetSkillLockState(skillName)` — `UO.GetSkillLockState(Any)`
+
+**Параметри:** `skillName` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-E#helper-e84fb89f2c16a4fe).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetSkillLockState`](Runtime-Helpers-B#helper-b47b0bdf8849fe10): `bridge.GetSkillLockState(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getskilllockstate": return new InjectionValue(bridge.GetSkillLockState(Text(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getskillvalue"></a>
@@ -504,7 +582,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-double UO.GetSkillValue(object? arg0);
+double UO.GetSkillValue(object? skillName);
 ```
 
 Читає базове значення навички без модифікаторів.
@@ -512,7 +590,7 @@ double UO.GetSkillValue(object? arg0);
 <a name="uo-getskillvalue-параметри"></a>
 ### Параметри
 
-- `SkillName` — Обов'язкова навичка: ім'я з даних клієнта, наприклад "Mining" або "Animal Lore", або десятковий індекс від 0 до Skills.Length−1, числом або рядком. Регістр імені не важливий, крайні прогалини видаляються, _ замінюється пропуском. Індекс не є ID предмета або індексом від 1. Числовий рядок завжди означає індекс.
+- `skillName` — Обов'язкова навичка: ім'я з даних клієнта, наприклад "Mining" або "Animal Lore", або десятковий індекс від 0 до Skills.Length−1, числом або рядком. Регістр імені не важливий, крайні прогалини видаляються, _ замінюється пропуском. Індекс не є ID предмета або індексом від 1. Числовий рядок завжди означає індекс.
 
 <a name="uo-getskillvalue-повернене-значення"></a>
 ### Повернене значення
@@ -564,8 +642,8 @@ UO.Print(Convert.ToString(value));
 - Поріг 95.1 та режими 0/1/2 задані для прикладу. −1 перевіряється до зміни режиму. Після запису читається лише локальна копія; це не очікування відповіді сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetSkillLockState("Mining") >= 0))
     {
@@ -630,6 +708,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getskillvalue-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getskillvalue-uogetskillvalueskillname--uogetskillvalueany"></a>
+#### `UO.GetSkillValue(skillName)` — `UO.GetSkillValue(Any)`
+
+**Параметри:** `skillName` (Any)
+
+**Результат:** `double` / `Decimal`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-5#helper-587fbf94ab7ebb1c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetSkillValue`](Runtime-Helpers-F#helper-fb34eeee9450033d): `bridge.GetSkillValue(Text(0), false, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getskillvalue": return new InjectionValue(bridge.GetSkillValue(Text(0), false, false));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setskilllockstate"></a>
@@ -641,7 +745,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.SetSkillLockState(object? arg0, object? arg1);
+void UO.SetSkillLockState(object? skillName, object? skillState);
 ```
 
 Запитує зміну режиму навички.
@@ -649,7 +753,7 @@ void UO.SetSkillLockState(object? arg0, object? arg1);
 <a name="uo-setskilllockstate-параметри"></a>
 ### Параметри
 
-- `SkillName` — Обов'язкова навичка: ім'я з даних клієнта, наприклад "Mining" або "Animal Lore", або десятковий індекс від 0 до Skills.Length−1, числом або рядком. Регістр імені не важливий, крайні прогалини видаляються, _ замінюється пропуском. Індекс не є ID предмета або індексом від 1. Числовий рядок завжди означає індекс.
+- `skillName` — Обов'язкова навичка: ім'я з даних клієнта, наприклад "Mining" або "Animal Lore", або десятковий індекс від 0 до Skills.Length−1, числом або рядком. Регістр імені не важливий, крайні прогалини видаляються, _ замінюється пропуском. Індекс не є ID предмета або індексом від 1. Числовий рядок завжди означає індекс.
 - `skillState` — Обов'язковий режим: ?0? — підвищення, ?1? — зниження, ?2? — блокування. Це три коди, не bool; true/false не замінюють назви всіх режимів.
 
 <a name="uo-setskilllockstate-повернене-значення"></a>
@@ -703,8 +807,8 @@ UO.Print(Convert.ToString(UO.GetSkillLockState(selector)));
 - Поріг 95.1 та режими 0/1/2 задані для прикладу. −1 перевіряється до зміни режиму. Після запису читається лише локальна копія; це не очікування відповіді сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var selector = "Mining";
     var before = UO.GetSkillLockState(selector);
@@ -733,7 +837,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 [Skills/Навички](Skill-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -750,7 +854,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyMode("Mining", 2);
         return null;
@@ -775,6 +879,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setskilllockstate-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-setskilllockstate-uosetskilllockstateskillname-skillstate--uosetskilllockstateanyany"></a>
+#### `UO.SetSkillLockState(skillName, skillState)` — `UO.SetSkillLockState(Any,Any)`
+
+**Параметри:** `skillName` (Any), `skillState` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-9#helper-9a257937f8dcf08e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSkillLockState`](Runtime-Helpers-E#helper-ed1b5b511a5836cd): `bridge.SetSkillLockState(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "setskilllockstate":
+
+                case "skilllockstate": bridge.SetSkillLockState(Text(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-skilllockstate"></a>
@@ -786,7 +919,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.SkillLockState(object? arg0, object? arg1);
+void UO.SkillLockState(object? skillName, object? skillState);
 ```
 
 Запитує зміну режиму навички.
@@ -794,7 +927,7 @@ void UO.SkillLockState(object? arg0, object? arg1);
 <a name="uo-skilllockstate-параметри"></a>
 ### Параметри
 
-- `SkillName` — Обов'язкова навичка: ім'я з даних клієнта, наприклад "Mining" або "Animal Lore", або десятковий індекс від 0 до Skills.Length−1, числом або рядком. Регістр імені не важливий, крайні прогалини видаляються, _ замінюється пропуском. Індекс не є ID предмета або індексом від 1. Числовий рядок завжди означає індекс.
+- `skillName` — Обов'язкова навичка: ім'я з даних клієнта, наприклад "Mining" або "Animal Lore", або десятковий індекс від 0 до Skills.Length−1, числом або рядком. Регістр імені не важливий, крайні прогалини видаляються, _ замінюється пропуском. Індекс не є ID предмета або індексом від 1. Числовий рядок завжди означає індекс.
 - `skillState` — Обов'язковий режим: ?0? — підвищення, ?1? — зниження, ?2? — блокування. Це три коди, не bool; true/false не замінюють назви всіх режимів.
 
 <a name="uo-skilllockstate-повернене-значення"></a>
@@ -848,8 +981,8 @@ UO.Print(Convert.ToString(UO.GetSkillLockState(selector)));
 - Поріг 95.1 та режими 0/1/2 задані для прикладу. −1 перевіряється до зміни режиму. Після запису читається лише локальна копія; це не очікування відповіді сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var selector = "Mining";
     var before = UO.GetSkillLockState(selector);
@@ -873,7 +1006,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Весь код помічника наведено нижче Main. selector вибирає навичку/характеристику, mode визначає режим запису. ReadValue/ReadMode повертають вихідне число; ApplyMode перевіряє аргументи, виконує дію та не повертає значення. UO.Wait(1000) у прикладі читання розділяє два знімки.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -890,7 +1023,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyMode("Mining", 2);
         return null;
@@ -915,6 +1048,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-skilllockstate-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-skilllockstate-uoskilllockstateskillname-skillstate--uoskilllockstateanyany"></a>
+#### `UO.SkillLockState(skillName, skillState)` — `UO.SkillLockState(Any,Any)`
+
+**Параметри:** `skillName` (Any), `skillState` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-A#helper-a6bbf283af267e7a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSkillLockState`](Runtime-Helpers-E#helper-ed1b5b511a5836cd): `bridge.SetSkillLockState(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "setskilllockstate":
+
+                case "skilllockstate": bridge.SetSkillLockState(Text(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-skillval"></a>
@@ -926,8 +1088,8 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.SkillVal(object? arg0);
-int UO.SkillVal(object? arg0, object? arg1);
+int UO.SkillVal(object? skillName);
+int UO.SkillVal(object? skill, object? variant);
 ```
 
 Читає legacy-значення навички або його режим/приріст.
@@ -987,8 +1149,8 @@ UO.Print(UO.SkillVal("Mining", 1));
 - Перед вибором variant береться SkillBaseVal і, якщо навичка вперше читається, зберігається baseline. Тому навіть читання variant=0/1/3 встановлює початкову точку майбутнього приросту variant=2.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var baseline = UO.SkillVal("Mining", 2);
     UO.Wait(1000);
@@ -1010,7 +1172,7 @@ async Task<object?> RunScenarioAsync()
 [Skills/Навички](Skill-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1027,7 +1189,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var lockMode = UO.SkillVal("Mining", 3);
         if (Truth(lockMode == 2))
@@ -1042,6 +1204,52 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-skillval-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-skillval-uoskillvalskillname--uoskillvalstring"></a>
+#### `UO.SkillVal(skillName)` — `UO.SkillVal(String)`
+
+**Параметри:** `skillName` (String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.SkillVal`](Runtime-Helpers-C#helper-cd2c5ac597adcd0a).
+- [`InjectionScript.Runtime.InjectionApiUO.SkillVal`](Runtime-Helpers-F#helper-ffca0e5f05af8228): `SkillVal(skillName, 0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int SkillVal(string skillName) => SkillVal(skillName, 0);
+```
+
+<a name="uo-skillval-uoskillvalskill-variant--uoskillvalanyany"></a>
+#### `UO.SkillVal(skill, variant)` — `UO.SkillVal(Any,Any)`
+
+**Параметри:** `skill` (Any), `variant` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [SkillVal]`](Runtime-Helpers-6#helper-6aed10a9d1f6aee8).
+- [`InjectionScript.Runtime.InjectionApiUO.SkillVal`](Runtime-Helpers-F#helper-ffca0e5f05af8228): `SkillVal(values[0].ToString(), NumberConversions.ToInt(values[1]))`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `values[0].ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(SkillVal(values[0].ToString(), NumberConversions.ToInt(values[1])))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-snoop"></a>
@@ -1054,7 +1262,7 @@ class ScriptScenario
 
 ```csharp
 void UO.Snoop();
-void UO.Snoop(object? arg0);
+void UO.Snoop(object? container);
 ```
 
 Використовує контейнер/об'єкт, зазвичай запитуючи його відкриття.
@@ -1111,8 +1319,8 @@ UO.Snoop();
 - ExecuteLegacyManualAlias викликає bridge.UseObject(Arg(0,bridge.LastTarget)). Це звичайний double-click запит, а не окремий алгоритм клієнта навички Snooping.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsContainer("lasttarget")))
     {
@@ -1133,7 +1341,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge надсилає запит на ігровому потоці. Діють правила сервера; вбудованого очікування підтвердження немає.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1150,7 +1358,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.GetSerial("lasttarget");
         if (Truth(UO.Exists(id)))
@@ -1166,6 +1374,52 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-snoop-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-snoop-uosnoop--uosnoop"></a>
+#### `UO.Snoop()` — `UO.Snoop()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-1#helper-1cab56e6adce20d0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "snoop": bridge.UseObject(Arg(0, bridge.LastTarget)); break;
+```
+
+<a name="uo-snoop-uosnoopcontainer--uosnoopany"></a>
+#### `UO.Snoop(container)` — `UO.Snoop(Any)`
+
+**Параметри:** `container` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-1#helper-1cab56e6adce20d0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "snoop": bridge.UseObject(Arg(0, bridge.LastTarget)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1235,8 +1489,8 @@ UO.Print(UO.StealthCnt());
 - Без Player або коли Player не прихований, скидає count = 0 і зберігає поточні X/Y (або - 1). При скритності порівнює з попередніми збереженими X/Y, додає зміщення та оновлює координати.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var before = UO.StealthCnt();
     UO.Wait(500);
@@ -1253,7 +1507,7 @@ async Task<object?> RunScenarioAsync()
 - Лічильник змінюється під час читання. Переміщення туди та назад між викликами може бути пропущено; Зміна Z без X/Y не збільшує лічильник.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1270,7 +1524,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Hidden()))
         {
@@ -1287,6 +1541,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-stealthcnt-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-stealthcnt-uostealthcnt--uostealthcnt"></a>
+#### `UO.StealthCnt()` — `UO.StealthCnt()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.StealthCnt`](Runtime-Helpers-2#helper-23e4362d84b102fd).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StealthCnt`](Runtime-Helpers-3#helper-3943568c1fcaa32b): `bridge.StealthCnt()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int StealthCnt() => bridge.StealthCnt();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1357,8 +1636,8 @@ UO.Print(stamp);
 - Повертає поле ticksSkill. Його оновлює успішно прийнятий UseSkill/UseSkillAtTarget; це не автоматичне відстеження всіх ручних/серверних дій. Сама команда позначку не змінює.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var stamp = UO.TicksSkill();
     var ageTenths = UO.Timer() - stamp;
@@ -1380,7 +1659,7 @@ async Task<object?> RunScenarioAsync()
 [Skills/Навички](Skill-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1397,7 +1676,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.TicksSkill();
         UO.Wait(250);
@@ -1407,6 +1686,30 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ticksskill-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-ticksskill-uoticksskill--uoticksskill"></a>
+#### `UO.TicksSkill()` — `UO.TicksSkill()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.TicksSkill`](Runtime-Helpers-8#helper-8413268c9ac41c6f).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int TicksSkill() => ticksSkill;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1420,8 +1723,8 @@ class ScriptScenario
 
 ```csharp
 void UO.Track();
-void UO.Track(object? arg0);
-void UO.Track(object? arg0, object? arg1, object? arg2);
+void UO.Track(object? flag);
+void UO.Track(object? flagRaw, object? x, object? y);
 ```
 
 Створює або видаляє локальну стрілку до координат. Допомагає відзначити місце повернення. Не запускає досвід Tracking, не шукає істот і не переміщає персонажа.
@@ -1482,8 +1785,8 @@ UO.Track();
 - Показується локальна стрілка до 1450,1690 на поточній карті. Якщо ви вже в межах однієї клітини, Track(0) прибирає її. Підставте свої координати.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 1450;
     var y = 1690;
@@ -1507,7 +1810,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Функція MarkIfDistant використовує самі X/Y і distance: якщо мета далі двох клітин, ставить стрілку, інакше прибирає. Функція повністю наведена нижче; руху чи очікування досягнення тут немає.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1524,7 +1827,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         MarkIfDistant(1450, 1690);
         return null;
@@ -1546,6 +1849,73 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-track-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-track-uotrack--uotrack"></a>
+#### `UO.Track()` — `UO.Track()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](Runtime-Helpers-C#helper-cfd336780e1cc50d).
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](Runtime-Helpers-5#helper-51a1670bee6192d4): `Track(1, GetX(), GetY())`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetX`](Runtime-Helpers-3#helper-387ce7e60dc28bc5): `GetX()`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetY`](Runtime-Helpers-2#helper-20df63e0a5a77e91): `GetY()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void Track() => Track(1, GetX(), GetY());
+```
+
+<a name="uo-track-uotrackflag--uotrackany"></a>
+#### `UO.Track(flag)` — `UO.Track(Any)`
+
+**Параметри:** `flag` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](Runtime-Helpers-6#helper-6cbc3862ce739a06).
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](Runtime-Helpers-5#helper-51a1670bee6192d4): `Track(NumberConversions.ToInt(flag), GetX(), GetY())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(flag)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetX`](Runtime-Helpers-3#helper-387ce7e60dc28bc5): `GetX()`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetY`](Runtime-Helpers-2#helper-20df63e0a5a77e91): `GetY()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void Track(InjectionValue flag) => Track(NumberConversions.ToInt(flag), GetX(), GetY());
+```
+
+<a name="uo-track-uotrackflagraw-x-y--uotrackanyanyany"></a>
+#### `UO.Track(flagRaw, x, y)` — `UO.Track(Any,Any,Any)`
+
+**Параметри:** `flagRaw` (Any), `x` (Any), `y` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](Runtime-Helpers-8#helper-8d9d6e46aa94a6d8).
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](Runtime-Helpers-5#helper-51a1670bee6192d4): `Track(NumberConversions.ToInt(flagRaw), NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(flagRaw)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void Track(InjectionValue flagRaw, InjectionValue x, InjectionValue y)
+
+            => Track(NumberConversions.ToInt(flagRaw), NumberConversions.ToInt(x), NumberConversions.ToInt(y));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-useskill"></a>
@@ -1557,7 +1927,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.UseSkill(object? arg0);
+int UO.UseSkill(object? skillName);
 ```
 
 Просить сервер застосувати навичку за назвою. Рівно один параметр: skillName. UO.UseSkill("Hiding") намагається приховати власного персонажа. Якщо потрібна мета, виберіть її ігровим прицілом або заздалегідь окремою командою WaitTargetObject.
@@ -1738,3 +2108,34 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-useskill-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-useskill-uouseskillskillname--uouseskillstring"></a>
+#### `UO.UseSkill(skillName)` — `UO.UseSkill(String)`
+
+**Параметри:** `skillName` (String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.UseSkill`](Runtime-Helpers-3#helper-3ebd18055033b48c).
+- [`InjectionScript.Runtime.InjectionApiUO.UseSkillCore`](Runtime-Helpers-F#helper-fdd3c128357cc5f2): `UseSkillCore(skillName)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int UseSkill(string skillName)
+
+        {
+
+            return UseSkillCore(skillName) ? 1 : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

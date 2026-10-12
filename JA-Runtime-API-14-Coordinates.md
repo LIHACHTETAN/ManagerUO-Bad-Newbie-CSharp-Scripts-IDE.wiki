@@ -21,14 +21,14 @@
 指定された ObjID を持つオブジェクトまたはモバイルの Y 座標を返します。
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](JA-UO-Topic-character-Part-2#uo-getyellowbar)
+### [UO.GetYellowBar](JA-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [キャラクター](JA-UO-Topic-character)
 
 ロードされたキャラクターに黄色のヘルスバーフラグが設定されている場合 (IsYellowHits) は 1 を返し、それ以外の場合は 0 を返します。これはクライアントのフラグであり、サーバーの無脆弱性を独立して証明するものではありません。
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](JA-UO-Topic-world-geometry#uo-getz)
+### [UO.GetZ](JA-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 

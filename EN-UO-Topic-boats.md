@@ -53,7 +53,7 @@ UO.StopBoat();
 ### C# signatures
 
 ```csharp
-void UO.MoveBoat(object? arg0, object? arg1);
+void UO.MoveBoat(object? direction, object? speed);
 ```
 
 Requests the direction and speed of the boat.
@@ -61,8 +61,8 @@ Requests the direction and speed of the boat.
 <a name="uo-moveboat-parameters"></a>
 ### Parameters
 
-- `Direction` - int, low 3 bits specify the direction 0..7: N,NE,E,SE,S,SW,W,NW.
-- `Speed` - int, limited to 0..255 and reduced to byte; 0—stop request. Protocol code, not speed in cells/second.
+- `direction` - int, low 3 bits specify the direction 0..7: N,NE,E,SE,S,SW,W,NW.
+- `speed` - int, limited to 0..255 and reduced to byte; 0—stop request. Protocol code, not speed in cells/second.
 
 <a name="uo-moveboat-return-value"></a>
 ### Return value
@@ -111,8 +111,8 @@ UO.MoveBoat(0, 1);
 - Bridge.MoveBoat calls BoatMovingManager.MoveRequest((Direction)(direction&7), clamp(speed,0,255)). The current boat and control rights are determined by the client/server.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.MoveBoat(2, 1);
     UO.Wait(500);
@@ -129,7 +129,7 @@ async Task<object?> RunScenarioAsync()
 - Does not move the character through Pathfinder, does not wait for a step, and does not return boat coordinates. The server may reject the request.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -146,13 +146,39 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.MoveBoat(0, 0);
         return null;
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-moveboat-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-moveboat-uomoveboatdirection-speed--uomoveboatanyany"></a>
+#### `UO.MoveBoat(direction, speed)` — `UO.MoveBoat(Any,Any)`
+
+**Parameters:** `direction` (Any), `speed` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-7#helper-7779ba0956bfcc20).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MoveBoat`](EN-Runtime-Helpers-3#helper-325b0fc7a7004202): `bridge.MoveBoat(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "moveboat": bridge.MoveBoat(Arg(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -222,8 +248,8 @@ UO.StopBoat();
 - StopBoat calls BoatMovingManager.MoveRequest with Player.Direction (or North without Player) and speed=0. The request does not return the server position of the boat.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsOnline()))
     {
@@ -244,7 +270,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - In the examples, UO.Wait specifies only a script pause; the end of the pause does not prove that the server has completed the request.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -261,7 +287,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.StopBoat();
         UO.Wait(250);
@@ -270,3 +296,28 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-stopboat-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-stopboat-uostopboat--uostopboat"></a>
+#### `UO.StopBoat()` — `UO.StopBoat()`
+
+**Parameters:** No parameters.
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-E#helper-e460f47bf939d01c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopBoat`](EN-Runtime-Helpers-3#helper-37051420ade6521c): `bridge.StopBoat()`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "stopboat": bridge.StopBoat(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

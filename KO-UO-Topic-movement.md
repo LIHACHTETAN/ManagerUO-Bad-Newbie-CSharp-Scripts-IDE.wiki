@@ -14,21 +14,21 @@
 | Move | [UO.Move](KO-UO-Topic-movement#uo-move) |
 | MoveXY | [UO.MoveXY](KO-UO-Topic-movement#uo-movexy) |
 | MoveXYZ | [UO.MoveXYZ](KO-UO-Topic-movement#uo-movexyz) |
-| NewMoveXY | [UO.NewMoveXY](KO-UO-Topic-movement#uo-newmovexy) |
+| NewMoveXY | [UO.NewMoveXY](KO-UO-Topic-movement-Part-2#uo-newmovexy) |
 | Step | [UO.Step](KO-UO-Topic-movement-Part-2#uo-step) |
 | StepQ | [UO.StepQ](KO-UO-Topic-movement-Part-2#uo-stepq) |
-| PMove | [UO.PMove](KO-UO-Topic-movement#uo-pmove) |
+| PMove | [UO.PMove](KO-UO-Topic-movement-Part-2#uo-pmove) |
 | Direction | [UO.Direction](KO-UO-Topic-movement#uo-direction) |
 | CalcDir | [UO.CalcDir](KO-UO-Topic-movement#uo-calcdir) |
 | AlwaysRun | [UO.AlwaysRun](KO-UO-Topic-movement#uo-alwaysrun) |
-| 길 찾기 | [UO.GetPathArray](KO-UO-Topic-movement#uo-getpatharray) · [UO.GetPathArray3D](KO-UO-Topic-movement#uo-getpatharray3d) · [UO.NewMoveXY](KO-UO-Topic-movement#uo-newmovexy) |
+| 길 찾기 | [UO.GetPathArray](KO-UO-Topic-movement#uo-getpatharray) · [UO.GetPathArray3D](KO-UO-Topic-movement#uo-getpatharray3d) · [UO.NewMoveXY](KO-UO-Topic-movement-Part-2#uo-newmovexy) |
 | GetPathArray | [UO.GetPathArray](KO-UO-Topic-movement#uo-getpatharray) |
 | GetPathArray3D | [UO.GetPathArray3D](KO-UO-Topic-movement#uo-getpatharray3d) |
 | ClientPath | [UO.ClientPath](KO-UO-Topic-profiles-configuration#uo-clientpath) - 게임 경로가 아닌 클라이언트 폴더 경로입니다. 프로필 및 구성을 참조하세요. |
-| Doors | [UO.OpenDoor](KO-UO-Topic-movement#uo-opendoor) · [UO.LastStepQUsedDoor](KO-UO-Topic-movement#uo-laststepquseddoor) · [UO.moveOpenDoor](KO-UO-Topic-movement-Part-2#uo-moveopendoor) |
-| Obstacles | [UO.IsWorldCellPassable](KO-UO-Topic-world-geometry#uo-isworldcellpassable) · [UO.SetBadLocation](KO-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](KO-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](KO-UO-Topic-movement-Part-2#uo-movethroughcorner) |
+| Doors | [UO.OpenDoor](KO-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](KO-UO-Topic-movement#uo-laststepquseddoor) · [UO.moveOpenDoor](KO-UO-Topic-movement-Part-2#uo-moveopendoor) |
+| Obstacles | [UO.IsWorldCellPassable](KO-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.SetBadLocation](KO-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](KO-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](KO-UO-Topic-movement-Part-2#uo-movethroughcorner) |
 | 이동 설정 | [UO.moveCheckStamina](KO-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](KO-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](KO-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveTurnCost](KO-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](KO-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
-| Predicted X / Y / Z | [UO.PredictedX](KO-UO-Topic-movement#uo-predictedx) · [UO.PredictedY](KO-UO-Topic-movement#uo-predictedy) · [UO.PredictedZ](KO-UO-Topic-movement#uo-predictedz) |
+| Predicted X / Y / Z | [UO.PredictedX](KO-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](KO-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](KO-UO-Topic-movement-Part-2#uo-predictedz) |
 | 운동 타이머 | [UO.GetRunMountTimer](KO-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](KO-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](KO-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](KO-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](KO-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](KO-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](KO-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](KO-UO-Topic-movement-Part-2#uo-setwalkunmounttimer) |
 
 <a id="все-команды-темы"></a>
@@ -36,11 +36,11 @@
 
 ### 움직임
 
-[UO.Move](KO-UO-Topic-movement#uo-move) · [UO.MoveXY](KO-UO-Topic-movement#uo-movexy) · [UO.MoveXYZ](KO-UO-Topic-movement#uo-movexyz) · [UO.NewMoveXY](KO-UO-Topic-movement#uo-newmovexy) · [UO.Step](KO-UO-Topic-movement-Part-2#uo-step) · [UO.StepQ](KO-UO-Topic-movement-Part-2#uo-stepq) · [UO.PMove](KO-UO-Topic-movement#uo-pmove) · [UO.MoveOn](KO-UO-Topic-movement#uo-moveon) · [UO.MoveOff](KO-UO-Topic-movement#uo-moveoff) · [UO.MoverStop](KO-UO-Topic-movement#uo-moverstop) · [UO.CancelMove](KO-UO-Topic-movement#uo-cancelmove) · [UO.Moving](KO-UO-Topic-movement#uo-moving) · [UO.IsMoving](KO-UO-Topic-movement#uo-ismoving) · [UO.GetRun](KO-UO-Topic-movement#uo-getrun) · [UO.IsRunning](KO-UO-Topic-movement#uo-isrunning) · [UO.AlwaysRun](KO-UO-Topic-movement#uo-alwaysrun) · [UO.FixWalk](KO-UO-Topic-movement#uo-fixwalk)
+[UO.Move](KO-UO-Topic-movement#uo-move) · [UO.MoveXY](KO-UO-Topic-movement#uo-movexy) · [UO.MoveXYZ](KO-UO-Topic-movement#uo-movexyz) · [UO.NewMoveXY](KO-UO-Topic-movement-Part-2#uo-newmovexy) · [UO.Step](KO-UO-Topic-movement-Part-2#uo-step) · [UO.StepQ](KO-UO-Topic-movement-Part-2#uo-stepq) · [UO.PMove](KO-UO-Topic-movement-Part-2#uo-pmove) · [UO.MoveOn](KO-UO-Topic-movement#uo-moveon) · [UO.MoveOff](KO-UO-Topic-movement#uo-moveoff) · [UO.MoverStop](KO-UO-Topic-movement#uo-moverstop) · [UO.CancelMove](KO-UO-Topic-movement#uo-cancelmove) · [UO.Moving](KO-UO-Topic-movement#uo-moving) · [UO.IsMoving](KO-UO-Topic-movement#uo-ismoving) · [UO.GetRun](KO-UO-Topic-movement#uo-getrun) · [UO.IsRunning](KO-UO-Topic-movement#uo-isrunning) · [UO.AlwaysRun](KO-UO-Topic-movement#uo-alwaysrun) · [UO.FixWalk](KO-UO-Topic-movement#uo-fixwalk)
 
 ### Direction
 
-[UO.Dir](KO-UO-Topic-movement#uo-dir) · [UO.Direction](KO-UO-Topic-movement#uo-direction) · [UO.GetDir](KO-UO-Topic-movement#uo-getdir) · [UO.GetDirection](KO-UO-Topic-movement#uo-getdirection) · [UO.CalcDir](KO-UO-Topic-movement#uo-calcdir) · [UO.PredictedDirection](KO-UO-Topic-movement#uo-predicteddirection)
+[UO.Dir](KO-UO-Topic-movement#uo-dir) · [UO.Direction](KO-UO-Topic-movement#uo-direction) · [UO.GetDir](KO-UO-Topic-movement#uo-getdir) · [UO.GetDirection](KO-UO-Topic-movement#uo-getdirection) · [UO.CalcDir](KO-UO-Topic-movement#uo-calcdir) · [UO.PredictedDirection](KO-UO-Topic-movement-Part-2#uo-predicteddirection)
 
 ### 길찾기
 
@@ -48,7 +48,7 @@
 
 ### 문
 
-[UO.OpenDoor](KO-UO-Topic-movement#uo-opendoor) · [UO.LastStepQUsedDoor](KO-UO-Topic-movement#uo-laststepquseddoor)
+[UO.OpenDoor](KO-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](KO-UO-Topic-movement#uo-laststepquseddoor)
 
 ### 움직임 설정
 
@@ -56,7 +56,7 @@
 
 ### 예측됨 X / Y / Z
 
-[UO.PredictedX](KO-UO-Topic-movement#uo-predictedx) · [UO.PredictedY](KO-UO-Topic-movement#uo-predictedy) · [UO.PredictedZ](KO-UO-Topic-movement#uo-predictedz)
+[UO.PredictedX](KO-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](KO-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](KO-UO-Topic-movement-Part-2#uo-predictedz)
 
 ### 이동 타이머
 
@@ -68,7 +68,7 @@
 
 ### UO.NewMoveXY
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-movement#uo-newmovexy)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-movement-Part-2#uo-newmovexy)
 
 ```csharp
 var x = UO.GetX() + 3;
@@ -121,7 +121,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C# 시그니처
 
 ```csharp
-void UO.AddDir(object? arg0);
+void UO.AddDir(object? directions);
 ```
 
 <a name="uo-adddir-매개변수"></a>
@@ -175,8 +175,8 @@ UO.AddDir("E");
 - 변수의 값을 레거시 목록 AddDir로 전달합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var directionEntry = "north-east";
     UO.AddDir(directionEntry);
@@ -193,7 +193,7 @@ async Task<object?> RunScenarioAsync()
 - 보조 절차도 동작 명령을 보내지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -210,7 +210,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         AddLegacyDirection("W");
         return null;
@@ -223,6 +223,44 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-adddir-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-adddir-uoadddirdirections--uoadddirany"></a>
+#### `UO.AddDir(directions)` — `UO.AddDir(Any)`
+
+**매개변수:** `directions` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-6#helper-685bbe2236caf830).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](KO-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "adddir":
+
+                case "addfindlist":
+
+                case "addgate":
+
+                case "addrecall":
+
+                case "addstep":
+
+                    LegacyList(name).Add(string.Join("|", arguments.Select(value => value.ToString())));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-addstep"></a>
@@ -234,7 +272,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.AddStep(object? arg0);
+void UO.AddStep(object? directions);
 ```
 
 <a name="uo-addstep-매개변수"></a>
@@ -288,8 +326,8 @@ UO.AddStep(2);
 - 텍스트 값 전달: 방향으로 실행되지 않고 레코드로 저장됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var legacyValue = "east";
     UO.AddStep(legacyValue);
@@ -305,7 +343,7 @@ async Task<object?> RunScenarioAsync()
 - 각 호출은 현재 런타임의 AddStep에 별도의 항목을 추가합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -322,7 +360,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddStep(1);
         UO.AddStep(2);
@@ -330,6 +368,44 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addstep-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-addstep-uoaddstepdirections--uoaddstepany"></a>
+#### `UO.AddStep(directions)` — `UO.AddStep(Any)`
+
+**매개변수:** `directions` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-1#helper-17111d5c209122e5).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](KO-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "adddir":
+
+                case "addfindlist":
+
+                case "addgate":
+
+                case "addrecall":
+
+                case "addstep":
+
+                    LegacyList(name).Add(string.Join("|", arguments.Select(value => value.ToString())));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -343,7 +419,7 @@ class ScriptScenario
 
 ```csharp
 int UO.AlwaysRun();
-void UO.AlwaysRun(object? arg0);
+void UO.AlwaysRun(object? enabled);
 ```
 
 현재 ClassicUO 프로필의 지속적인 실행 설정을 읽거나 변경합니다.
@@ -400,8 +476,8 @@ UO.Print(Convert.ToString(isAlwaysRunning));
 - 지속적인 실행을 활성화하고 현재 프로필 설정을 저장합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AlwaysRun(1);
     return null;
@@ -416,7 +492,7 @@ async Task<object?> RunScenarioAsync()
 - 현재 활성화되어 있는 경우에만 지속적인 실행을 비활성화하십시오.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -433,7 +509,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.AlwaysRun() != 0))
         {
@@ -447,6 +523,48 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-alwaysrun-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-alwaysrun-uoalwaysrun--uoalwaysrun"></a>
+#### `UO.AlwaysRun()` — `UO.AlwaysRun()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.AlwaysRun`](KO-Runtime-Helpers-A#helper-ac455260eed42009).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AlwaysRun`](KO-Runtime-Helpers-A#helper-a4c9a7424f4cc4c4): `bridge.AlwaysRun()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int AlwaysRun() => bridge.AlwaysRun();
+```
+
+<a name="uo-alwaysrun-uoalwaysrunenabled--uoalwaysruninteger"></a>
+#### `UO.AlwaysRun(enabled)` — `UO.AlwaysRun(Integer)`
+
+**매개변수:** `enabled` (Integer)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.AlwaysRun`](KO-Runtime-Helpers-B#helper-be2e98974c040621).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AlwaysRun`](KO-Runtime-Helpers-4#helper-47521b8be5519992): `bridge.AlwaysRun(enabled)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void AlwaysRun(int enabled) => bridge.AlwaysRun(enabled);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-calcdir"></a>
@@ -458,7 +576,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-int UO.CalcDir(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.CalcDir(object? xfrom, object? yfrom, object? xto, object? yto);
 ```
 
 한 세계 지점에서 다른 세계 지점으로의 방향을 계산합니다. 캐릭터가 움직이지 않습니다.
@@ -466,10 +584,10 @@ int UO.CalcDir(object? arg0, object? arg1, object? arg2, object? arg3);
 <a name="uo-calcdir-매개변수"></a>
 ### 매개변수
 
-- `Xfrom` — 시작점의 X 좌표입니다.
-- `Yfrom` — 시작점의 Y 좌표입니다.
-- `Xto` — X 할당 좌표입니다.
-- `Yto` — Y 할당 좌표입니다.
+- `xfrom` — 시작점의 X 좌표입니다.
+- `yfrom` — 시작점의 Y 좌표입니다.
+- `xto` — X 할당 좌표입니다.
+- `yto` — Y 할당 좌표입니다.
 
 <a name="uo-calcdir-반환값"></a>
 ### 반환값
@@ -523,8 +641,8 @@ return UO.CalcDir(100,100,101,100);
 - 원래 좌표를 대상 좌표에서 뺀 다음 차이의 부호를 확인합니다. Y 감소 - 북쪽, 증가 X - 동쪽. 두 좌표가 모두 변경되면 차이 크기에 관계없이 대각선이 선택됩니다. 두 차이가 모두 0인 경우 - 100.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var direction = UO.CalcDir(100, 100, 100, 100);
     if (Truth(direction == 100))
@@ -549,7 +667,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 원래 좌표를 대상 좌표에서 뺀 다음 차이의 부호를 확인합니다. Y 감소 - 북쪽, 증가 X - 동쪽. 두 좌표가 모두 변경되면 차이 크기에 관계없이 대각선이 선택됩니다. 두 차이가 모두 0인 경우 - 100.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -566,7 +684,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var actual = UO.CalcDir(20, 20, 19, 21);
         var rebuilt = RebuildDirection(20, 20, 19, 21);
@@ -624,6 +742,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-calcdir-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-calcdir-uocalcdirxfrom-yfrom-xto-yto--uocalcdiranyanyanyany"></a>
+#### `UO.CalcDir(xfrom, yfrom, xto, yto)` — `UO.CalcDir(Any,Any,Any,Any)`
+
+**매개변수:** `xfrom` (Any), `yfrom` (Any), `xto` (Any), `yto` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#helper-32ffd4a835a5d606).
+- [`InjectionScript.Runtime.InjectionApiUO.CalculateDirection`](KO-Runtime-Helpers-6#helper-6ae8d30e9c9f4c69): `CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "calcdir": return new InjectionValue(CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -692,8 +836,8 @@ UO.CancelMove();
 - MoveOn는 명시적으로 해상도를 복원합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.CancelMove();
     UO.MoveOn();
@@ -709,7 +853,7 @@ async Task<object?> RunScenarioAsync()
 - 연결 끊김은 후속 단계를 금지하는 조건으로 사용됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -726,7 +870,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (!(Truth(UO.Connected())))
         {
@@ -739,6 +883,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cancelmove-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-cancelmove-uocancelmove--uocancelmove"></a>
+#### `UO.CancelMove()` — `UO.CancelMove()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-0#helper-0b81f3e8d845601e).
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](KO-Runtime-Helpers-E#helper-ea8c1cf03da978bf): `MoveOff()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "cancelmove": MoveOff(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -770,7 +939,7 @@ int — 실행 비트가 없는 방향 mobile: 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=SW, 
 ### 동작
 
 - 이미 수신된 로컬 데이터를 읽습니다. 요청은 공개 상태가 아니며 서버가 업데이트를 보내도록 강제하지 않습니다. 사망, 맵 전환 또는 객체 삭제 후 두 호출 사이에 값이 변경될 수 있습니다.
-- 이는 읽기 기능입니다. 결과를 변수에 할당하면 스냅샷이 저장됩니다. 캐릭터의 특성은 바뀌지 않습니다. 이름은 대소문자를 구분하지 않습니다. 필요한 수의 인수와 함께 표시된 형식을 정확하게 사용하십시오.
+- C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
 
 <a name="uo-dir-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -811,8 +980,8 @@ UO.Print("Dir: " + Convert.ToString(value));
 - 숫자 임계값은 스크립트 조건의 예이며 새로운 클라이언트 제한이 아닙니다. 필드에는 위에 설명된 서버 단위 및 제한 사항이 저장됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.Dir();
     if (Truth(value == 2))
@@ -870,6 +1039,37 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dir-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-dir-uodir--uodir"></a>
+#### `UO.Dir()` — `UO.Dir()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](KO-Runtime-Helpers-3#helper-313e2091bc968b14).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](KO-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.GetDir(bridge.Self)
+```
+
+**API 생성:** 이 함수들은 API를 등록합니다. 명령을 호출할 때마다 다시 실행되지 않습니다.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](KO-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-direction"></a>
@@ -900,7 +1100,7 @@ int — 실행 비트가 없는 방향 mobile: 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=SW, 
 ### 동작
 
 - 이미 수신된 로컬 데이터를 읽습니다. 요청은 공개 상태가 아니며 서버가 업데이트를 보내도록 강제하지 않습니다. 사망, 맵 전환 또는 객체 삭제 후 두 호출 사이에 값이 변경될 수 있습니다.
-- 이는 읽기 기능입니다. 결과를 변수에 할당하면 스냅샷이 저장됩니다. 캐릭터의 특성은 바뀌지 않습니다. 이름은 대소문자를 구분하지 않습니다. 필요한 수의 인수와 함께 표시된 형식을 정확하게 사용하십시오.
+- C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
 
 <a name="uo-direction-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -941,8 +1141,8 @@ UO.Print("Direction: " + Convert.ToString(value));
 - 숫자 임계값은 스크립트 조건의 예이며 새로운 클라이언트 제한이 아닙니다. 필드에는 위에 설명된 서버 단위 및 제한 사항이 저장됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.Direction();
     if (Truth(value == 2))
@@ -999,6 +1199,37 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-direction-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-direction-uodirection--uodirection"></a>
+#### `UO.Direction()` — `UO.Direction()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](KO-Runtime-Helpers-2#helper-28f4310893d7bccc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](KO-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.GetDir(bridge.Self)
+```
+
+**API 생성:** 이 함수들은 API를 등록합니다. 명령을 호출할 때마다 다시 실행되지 않습니다.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](KO-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1067,8 +1298,8 @@ UO.FixWalk();
 - 호환성 절차는 게임 세계를 바꾸지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     CompatibilityNotice();
     return null;
@@ -1088,7 +1319,7 @@ void CompatibilityNotice()
 - 진단 메시지 후에 실행이 계속됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1105,7 +1336,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.FixWalk();
         UO.Print("continued");
@@ -1113,6 +1344,39 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-fixwalk-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-fixwalk-uofixwalk--uofixwalk"></a>
+#### `UO.FixWalk()` — `UO.FixWalk()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-0#helper-06d9ae6e2892a47c).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "boxhack":
+
+                case "fixtalk":
+
+                case "fixwalk":
+
+                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1126,12 +1390,12 @@ class ScriptScenario
 
 ```csharp
 int UO.Follow();
-int UO.Follow(object? arg0);
-int UO.Follow(object? arg0, object? arg1);
-int UO.Follow(object? arg0, object? arg1, object? arg2);
-int UO.Follow(object? arg0, object? arg1, object? arg2, object? arg3);
-int UO.Follow(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-int UO.Follow(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+int UO.Follow(object? target);
+int UO.Follow(object? target, object? distance);
+int UO.Follow(object? target, object? distance, object? running);
+int UO.Follow(object? target, object? distance, object? running, object? stopConditions);
+int UO.Follow(object? x, object? y, object? z, object? distance, object? running);
+int UO.Follow(object? x, object? y, object? z, object? distance, object? running, object? stopConditions);
 ```
 
 로드된 캐릭터/NPC의 배경 추적 또는 X, Y, Z 지점으로의 이동을 활성화합니다. 이동 중에 클라이언트는 전송된 중지 조건을 확인합니다. 호출 직후 스크립트가 계속 실행됩니다.
@@ -1340,8 +1604,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 대상이 사라지거나 사망하거나 더 이상 아군이 아니거나, 지구력이 5 이상 남지 않거나, Z 차이가 16를 초과한 경우 중지합니다. false는 걷는다는 뜻입니다. ToArray는 조건 줄 목록을 전달합니다. 크기는 미리 지정되지 않습니다. 대상이 더 이상 아군이 아닌 경우 이동이 시작되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var checks = new List<object?>();
     checks.Add(StopWhen("target.hidden", "=", true));
@@ -1373,7 +1637,7 @@ dynamic StopWhen(dynamic field, dynamic comparison, dynamic threshold)
 - 유지거리 1, 정지상태 <=3; 250ms마다 확인하면 성과가 지연되는 것을 확인할 수 있습니다. 15000 ms 시간 제한은 추적을 무기한으로 허용하지 않습니다. Follow를 반환하면 여전히 수락을 의미하며 세 칸에 도달하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1390,7 +1654,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         dynamic[] conditions = new dynamic[checked((int)(1) + 1)];
         conditions[0] = StopWhen("distance", "<=", 3);
@@ -1456,8 +1720,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - StopEscort(리더, startedAt)는 bool 호환 1/0을 반환합니다. 12 셀을 초과하는 대상 또는 자신의 HP <=30 또는 30초가 지났습니다. 추가 || (다른_조건); 두 가지 검사를 필수로 조합하려면 (conditionA && ConditionB)를 사용하세요. 알 수 없음 HP는 0로 읽을 수 있습니다. 그러면 예제가 시작을 거부합니다. 스크립트가 실행되는 동안 대략 250 ms마다 표현식을 확인합니다. 스크립트를 일시 중지하면 이러한 검사가 일시 중지됩니다. 마지막으로 정상적인 종료/오류 시 중지를 전달합니다. 소유자 취소는 클라이언트에 의해 추가로 추적됩니다. 대상이 사라지고 클라이언트가 이미 Follow 중지된 경우 이 루프는 시간 초과 확인 이전에 자체적으로 종료됩니다. 메서드가 끝난 후에 작업하려면 이전 예제와 같이 네 번째 인수를 사용합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var leader = UO.GetSerial("lasttarget");
     var startedAt = Now();
@@ -1503,7 +1767,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 5개의 인수: X=1445, Y=1690, Z=0, 공차 X/Y=0, 실행. 반품 1는 이미 도착이 완료된 것이 아니라 수락을 의미합니다. 거기에 도달하면 작업이 완전히 꺼집니다. 수동으로 조기 중지하려면 UO.Follow(0)를 호출하세요.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1520,7 +1784,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var accepted = UO.Follow(1445, 1690, 0, 0, true);
         if (Truth(accepted == 0))
@@ -1576,8 +1840,8 @@ dynamic StopWhen(dynamic field, dynamic comparison, dynamic threshold)
 단계, 경로, Follow, 마우스/키 제어 및 지도는 캐릭터의 공유 대기열을 사용합니다. 서버가 경로를 바꾸거나 방향을 바꾸거나 위치를 조정해도 걸음 요청 후 남은 일시정지는 취소되지 않습니다. 지연 후에는 손실된 프레임을 보상할 빠른 버스트가 없습니다. 확인을 기다리는 동안 장애물, 의사소통 불량으로 인해 움직임이 느려질 수 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var checks = new List<object?>();
     checks.Add(StopWhen("distance", "<=", 3));
@@ -1600,6 +1864,220 @@ dynamic StopWhen(dynamic field, dynamic comparison, dynamic threshold)
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-follow-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-follow-uofollow--uofollow"></a>
+#### `UO.Follow()` — `UO.Follow()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](KO-Runtime-Helpers-7#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(bridge is IApiFollowBridge follow
+
+                        ? follow.Follow(count == 0 ? 0 : GetObject(values[0]),
+
+                            count < 2 ? 1 : NumberConversions.ToInt(values[1]),
+
+                            count < 3 || NumberConversions.ToInt(values[2]) != 0) : 0)
+```
+
+<a name="uo-follow-uofollowtarget--uofollowany"></a>
+#### `UO.Follow(target)` — `UO.Follow(Any)`
+
+**매개변수:** `target` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](KO-Runtime-Helpers-7#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(bridge is IApiFollowBridge follow
+
+                        ? follow.Follow(count == 0 ? 0 : GetObject(values[0]),
+
+                            count < 2 ? 1 : NumberConversions.ToInt(values[1]),
+
+                            count < 3 || NumberConversions.ToInt(values[2]) != 0) : 0)
+```
+
+<a name="uo-follow-uofollowtarget-distance--uofollowanyany"></a>
+#### `UO.Follow(target, distance)` — `UO.Follow(Any,Any)`
+
+**매개변수:** `target` (Any), `distance` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](KO-Runtime-Helpers-7#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(bridge is IApiFollowBridge follow
+
+                        ? follow.Follow(count == 0 ? 0 : GetObject(values[0]),
+
+                            count < 2 ? 1 : NumberConversions.ToInt(values[1]),
+
+                            count < 3 || NumberConversions.ToInt(values[2]) != 0) : 0)
+```
+
+<a name="uo-follow-uofollowtarget-distance-running--uofollowanyanyany"></a>
+#### `UO.Follow(target, distance, running)` — `UO.Follow(Any,Any,Any)`
+
+**매개변수:** `target` (Any), `distance` (Any), `running` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](KO-Runtime-Helpers-7#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(bridge is IApiFollowBridge follow
+
+                        ? follow.Follow(count == 0 ? 0 : GetObject(values[0]),
+
+                            count < 2 ? 1 : NumberConversions.ToInt(values[1]),
+
+                            count < 3 || NumberConversions.ToInt(values[2]) != 0) : 0)
+```
+
+<a name="uo-follow-uofollowtarget-distance-running-stopconditions--uofollowanyanyanyany"></a>
+#### `UO.Follow(target, distance, running, stopConditions)` — `UO.Follow(Any,Any,Any,Any)`
+
+**매개변수:** `target` (Any), `distance` (Any), `running` (Any), `stopConditions` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](KO-Runtime-Helpers-F#helper-ffb51c852a49da33).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](KO-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[3])`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[2])`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                {
+
+                    FollowStopCondition[] conditions = FollowStopCondition.Parse(values[3]);
+
+                    return new InjectionValue(bridge is IApiConditionalFollowBridge follow
+
+                        ? follow.Follow(GetObject(values[0]), NumberConversions.ToInt(values[1]), ToBoolean(values[2]), conditions) : 0);
+
+                }
+```
+
+<a name="uo-follow-uofollowx-y-z-distance-running--uofollowanyanyanyanyany"></a>
+#### `UO.Follow(x, y, z, distance, running)` — `UO.Follow(Any,Any,Any,Any,Any)`
+
+**매개변수:** `x` (Any), `y` (Any), `z` (Any), `distance` (Any), `running` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](KO-Runtime-Helpers-E#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](KO-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        FollowStopCondition[] conditions = count == 6
+
+                            ? FollowStopCondition.Parse(values[5], coordinateGoal: true) : Array.Empty<FollowStopCondition>();
+
+                        return new InjectionValue(bridge is IApiCoordinateFollowBridge follow
+
+                            ? follow.FollowPoint(NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]),
+
+                                NumberConversions.ToInt(values[2]), NumberConversions.ToInt(values[3]), ToBoolean(values[4]), conditions) : 0);
+
+                    }
+```
+
+<a name="uo-follow-uofollowx-y-z-distance-running-stopconditions--uofollowanyanyanyanyanyany"></a>
+#### `UO.Follow(x, y, z, distance, running, stopConditions)` — `UO.Follow(Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `x` (Any), `y` (Any), `z` (Any), `distance` (Any), `running` (Any), `stopConditions` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](KO-Runtime-Helpers-E#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](KO-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        FollowStopCondition[] conditions = count == 6
+
+                            ? FollowStopCondition.Parse(values[5], coordinateGoal: true) : Array.Empty<FollowStopCondition>();
+
+                        return new InjectionValue(bridge is IApiCoordinateFollowBridge follow
+
+                            ? follow.FollowPoint(NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]),
+
+                                NumberConversions.ToInt(values[2]), NumberConversions.ToInt(values[3]), ToBoolean(values[4]), conditions) : 0);
+
+                    }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getdir"></a>
@@ -1612,7 +2090,7 @@ dynamic StopWhen(dynamic field, dynamic comparison, dynamic threshold)
 
 ```csharp
 int UO.GetDir();
-int UO.GetDir(object? arg0);
+int UO.GetDir(object? id);
 ```
 
 클라이언트 모델에서 캐릭터 방향을 읽습니다.
@@ -1631,7 +2109,7 @@ int — 실행 비트가 없는 방향 mobile: 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=SW, 
 ### 동작
 
 - 이미 수신된 로컬 데이터를 읽습니다. 요청은 공개 상태가 아니며 서버가 업데이트를 보내도록 강제하지 않습니다. 사망, 맵 전환 또는 객체 삭제 후 두 호출 사이에 값이 변경될 수 있습니다.
-- 이는 읽기 기능입니다. 결과를 변수에 할당하면 스냅샷이 저장됩니다. 캐릭터의 특성은 바뀌지 않습니다. 이름은 대소문자를 구분하지 않습니다. 필요한 수의 인수와 함께 표시된 형식을 정확하게 사용하십시오.
+- C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
 
 <a name="uo-getdir-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -1672,8 +2150,8 @@ UO.Print("GetDir: " + Convert.ToString(value));
 - 숫자 임계값은 스크립트 조건의 예이며 새로운 클라이언트 제한이 아닙니다. 필드에는 위에 설명된 서버 단위 및 제한 사항이 저장됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.GetDir();
     if (Truth(value == 2))
@@ -1696,7 +2174,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Exists가 양수인 경우에도 다른 객체의 데이터를 알 수 없을 수 있습니다. 가방 속 아이템의 좌표는 월드 포인트가 아닌 컨테이너의 위치를 ​​구합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1713,7 +2191,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Exists("lasttarget")))
         {
@@ -1732,6 +2210,66 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getdir-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getdir-uogetdir--uogetdir"></a>
+#### `UO.GetDir()` — `UO.GetDir()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](KO-Runtime-Helpers-F#helper-f980607d06f5862f).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](KO-Runtime-Helpers-F#helper-fd1142a34d004147): `GetDir("self")`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetDir() => GetDir("self");
+```
+
+<a name="uo-getdir-uogetdirid--uogetdirinteger"></a>
+#### `UO.GetDir(id)` — `UO.GetDir(Integer)`
+
+**매개변수:** `id` (Integer/String)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](KO-Runtime-Helpers-5#helper-524e6476c4489f1e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](KO-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(id)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetDir(int id) => bridge.GetDir(id);
+```
+
+<a name="uo-getdir-uogetdirid--uogetdirstring"></a>
+#### `UO.GetDir(id)` — `UO.GetDir(String)`
+
+**매개변수:** `id` (Integer/String)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](KO-Runtime-Helpers-F#helper-fd1142a34d004147).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](KO-Runtime-Helpers-5#helper-524e6476c4489f1e): `GetDir(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetDir(string id) => GetDir(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getdirection"></a>
@@ -1744,7 +2282,7 @@ class ScriptScenario
 
 ```csharp
 int UO.GetDirection();
-dynamic UO.GetDirection(object? arg0);
+dynamic UO.GetDirection(object? objID);
 ```
 
 클라이언트 모델에서 캐릭터 방향을 읽습니다.
@@ -1752,7 +2290,7 @@ dynamic UO.GetDirection(object? arg0);
 <a name="uo-getdirection-매개변수"></a>
 ### 매개변수
 
-- `ObjID` — 지정된 단일 매개변수 형식의 선택적 개체: serial 숫자/16진수 문자열, "self", "lasttarget" 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 논쟁이 없으면 자신의 성격이 읽혀집니다. 다른 객체를 읽기 전에 UO.Exists를 확인하세요. 알 수 없는 이름은 범위를 열지 않습니다.
+- `objID` — 지정된 단일 매개변수 형식의 선택적 개체: serial 숫자/16진수 문자열, "self", "lasttarget" 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 논쟁이 없으면 자신의 성격이 읽혀집니다. 다른 객체를 읽기 전에 UO.Exists를 확인하세요. 알 수 없는 이름은 범위를 열지 않습니다.
 
 <a name="uo-getdirection-반환값"></a>
 ### 반환값
@@ -1763,7 +2301,7 @@ int — 실행 비트가 없는 방향 mobile: 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=SW, 
 ### 동작
 
 - 이미 수신된 로컬 데이터를 읽습니다. 요청은 공개 상태가 아니며 서버가 업데이트를 보내도록 강제하지 않습니다. 사망, 맵 전환 또는 객체 삭제 후 두 호출 사이에 값이 변경될 수 있습니다.
-- 이는 읽기 기능입니다. 결과를 변수에 할당하면 스냅샷이 저장됩니다. 캐릭터의 특성은 바뀌지 않습니다. 이름은 대소문자를 구분하지 않습니다. 필요한 수의 인수와 함께 표시된 형식을 정확하게 사용하십시오.
+- C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
 
 <a name="uo-getdirection-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -1804,8 +2342,8 @@ UO.Print("GetDirection: " + Convert.ToString(value));
 - 숫자 임계값은 스크립트 조건의 예이며 새로운 클라이언트 제한이 아닙니다. 필드에는 위에 설명된 서버 단위 및 제한 사항이 저장됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.GetDirection();
     if (Truth(value == 2))
@@ -1828,7 +2366,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Exists가 양수인 경우에도 다른 객체의 데이터를 알 수 없을 수 있습니다. 가방 속 아이템의 좌표는 월드 포인트가 아닌 컨테이너의 위치를 ​​구합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1845,7 +2383,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Exists("lasttarget")))
         {
@@ -1864,6 +2402,55 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getdirection-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getdirection-uogetdirection--uogetdirection"></a>
+#### `UO.GetDirection()` — `UO.GetDirection()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](KO-Runtime-Helpers-E#helper-e83f04da6df95964).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](KO-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.GetDir(bridge.Self)
+```
+
+**API 생성:** 이 함수들은 API를 등록합니다. 명령을 호출할 때마다 다시 실행되지 않습니다.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](KO-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<a name="uo-getdirection-uogetdirectionobjid--uogetdirectionany"></a>
+#### `UO.GetDirection(objID)` — `UO.GetDirection(Any)`
+
+**매개변수:** `objID` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-D#helper-d349da02eec52ab6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](KO-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getdirection": return new InjectionValue(bridge.GetDir(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getpatharray"></a>
@@ -1875,7 +2462,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-dynamic UO.GetPathArray(object? arg0, object? arg1, object? arg2, object? arg3);
+dynamic UO.GetPathArray(object? xdst, object? ydst, object? optimized, object? accuracy);
 ```
 
 이동을 수행하지 않고 캐릭터의 현재 위치에서 X/Y까지의 경로를 반환합니다.
@@ -1883,12 +2470,10 @@ dynamic UO.GetPathArray(object? arg0, object? arg1, object? arg2, object? arg3);
 <a name="uo-getpatharray-매개변수"></a>
 ### 매개변수
 
-- `Xdst` — 목적지의 세계 좌표 X, 0..65535. 이것은 serial도 아니고 검프 내부의 위치도 아닙니다.
-- `x` — 목적지의 세계 좌표 X, 0..65535. 이것은 serial도 아니고 검프 내부의 위치도 아닙니다.
-- `Ydst` — 목적지의 세계 Y 좌표, 0..65535.
-- `y` — 목적지의 세계 Y 좌표, 0..65535.
-- `Optimized` - true는 대각선 전환을 허용합니다. false 이 호환 가능한 형태에서는 4개의 직선 방향이 남습니다. 이는 MoveXY의 Optimized 의미와 다릅니다.
-- `Accuracy` — 셀의 X 및 Y에 대한 공차: 두 편차가 모두 그 안에 맞아야 합니다. 값은 0..20 범위로 제한됩니다. 0에는 정확한 X/Y가 필요합니다.
+- `xdst` — 목적지의 세계 좌표 X, 0..65535. 이것은 serial도 아니고 검프 내부의 위치도 아닙니다.
+- `ydst` — 목적지의 세계 Y 좌표, 0..65535.
+- `optimized` - true는 대각선 전환을 허용합니다. false 이 호환 가능한 형태에서는 4개의 직선 방향이 남습니다. 이는 MoveXY의 Optimized 의미와 다릅니다.
+- `accuracy` — 셀의 X 및 Y에 대한 공차: 두 편차가 모두 그 안에 맞아야 합니다. 값은 0..20 범위로 제한됩니다. 0에는 정확한 X/Y가 필요합니다.
 
 <a name="uo-getpatharray-반환값"></a>
 ### 반환값
@@ -1956,8 +2541,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 포인트[0]/[1]/[2] - X/Y/Z. graphic, serial 또는 표면형이 아닙니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var path = UO.GetPathArray(1445, 1690, false, 1);
     var i = 0;
@@ -1984,7 +2569,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 그냥 가야 한다면 예비 GetPathArray는 선택사항이며 작업을 추가합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2001,7 +2586,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var x = UO.GetX() + 3;
         var y = UO.GetY();
@@ -2020,6 +2605,41 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getpatharray-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getpatharray-uogetpatharrayxdst-ydst-optimized-accuracy--uogetpatharrayanyanyanyany"></a>
+#### `UO.GetPathArray(xdst, ydst, optimized, accuracy)` — `UO.GetPathArray(Any,Any,Any,Any)`
+
+**매개변수:** `xdst` (Any), `ydst` (Any), `optimized` (Any), `accuracy` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-0#helper-084436625bc54921).
+- [`InjectionScript.Runtime.InjectionApiUO.BuildPortablePath`](KO-Runtime-Helpers-B#helper-be0df3cfc7b5aefb): `BuildPortablePath(bridge.GetX(bridge.Self), bridge.GetY(bridge.Self), bridge.GetZ(bridge.Self), Arg(0), Arg(1), bridge.GetZ(bridge.Self), bridge.WorldNumber, Arg(3), 255, Arg(2) != 0, false)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](KO-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](KO-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](KO-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](KO-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getpatharray":
+
+                    return BuildPortablePath(bridge.GetX(bridge.Self), bridge.GetY(bridge.Self), bridge.GetZ(bridge.Self),
+
+                        Arg(0), Arg(1), bridge.GetZ(bridge.Self), bridge.WorldNumber, Arg(3), 255, Arg(2) != 0, false);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getpatharray3d"></a>
@@ -2031,13 +2651,13 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors, object? allowDiagonal);
 ```
 
 높이 제어 및 추가 필터를 사용하여 세계의 두 지점 사이의 전체 경로 배열을 계산합니다.
@@ -2126,8 +2746,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 문 정리는 계획상의 가정입니다. 개방 및 통과에 대한 보장은 없습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var path = UO.GetPathArray3D(UO.GetX(), UO.GetY(), UO.GetZ(), 1445, 1690, 20, UO.WorldNum(), 1, 2, true, 80, 30, true, false, true, false);
     UO.Print("Points: " + Convert.ToString(ArrayLength(path)));
@@ -2146,7 +2766,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - last는 캐릭터의 현재 위치가 아니라 계획의 마지막 항목입니다. 팀은 그를 움직이지 않는다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2163,7 +2783,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var path = UO.GetPathArray3D(UO.GetX(), UO.GetY(), UO.GetZ(), 1445, 1690, 0, UO.WorldNum(), 2, 5, false, 100);
         var count = ArrayLength(path);
@@ -2181,6 +2801,147 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getpatharray3d-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run--uogetpatharray3danyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any)
+
+**결과:** `dynamic` / `Array`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](KO-Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps--uogetpatharray3danyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any)
+
+**결과:** `dynamic` / `Array`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](KO-Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps-maxdistance--uogetpatharray3danyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any)
+
+**결과:** `dynamic` / `Array`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](KO-Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps-maxdistance-avoidmobiles--uogetpatharray3danyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any)
+
+**결과:** `dynamic` / `Array`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](KO-Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps-maxdistance-avoidmobiles-avoidstatics--uogetpatharray3danyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any)
+
+**결과:** `dynamic` / `Array`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](KO-Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps-maxdistance-avoidmobiles-avoidstatics-allowdoors--uogetpatharray3danyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any)
+
+**결과:** `dynamic` / `Array`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](KO-Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps-maxdistance-avoidmobiles-avoidstatics-allowdoors-allowdiagonal--uogetpatharray3danyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any)
+
+**결과:** `dynamic` / `Array`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](KO-Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getrun"></a>
@@ -2193,7 +2954,7 @@ class ScriptScenario
 
 ```csharp
 int UO.GetRun();
-int UO.GetRun(object? arg0);
+int UO.GetRun(object? id);
 ```
 
 마지막으로 알려진 방향 mobile에서 실행 플래그를 확인합니다.
@@ -2202,8 +2963,6 @@ int UO.GetRun(object? arg0);
 ### 매개변수
 
 - `id` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다. GetRun에는 self에 대한 GetRun() 형식도 있습니다.
-- `ObjID` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다. GetRun에는 self에 대한 GetRun() 형식도 있습니다.
-- `MobID` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다. GetRun에는 self에 대한 GetRun() 형식도 있습니다.
 
 <a name="uo-getrun-반환값"></a>
 ### 반환값
@@ -2260,8 +3019,8 @@ UO.Print("Self movement active: " + Convert.ToString(moving));
 - 결과는 Direction.Running 필드를 참조합니다. 클라이언트가 적절한 상태를 수신한 후에만 데이터가 업데이트됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.IsNPC(target)))
@@ -2335,6 +3094,50 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getrun-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getrun-uogetrun--uogetrun"></a>
+#### `UO.GetRun()` — `UO.GetRun()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](KO-Runtime-Helpers-7#helper-7a1dc780695f5b7f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](KO-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetRun() => bridge.GetRun(bridge.Self);
+```
+
+<a name="uo-getrun-uogetrunid--uogetrunany"></a>
+#### `UO.GetRun(id)` — `UO.GetRun(Any)`
+
+**매개변수:** `id` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](KO-Runtime-Helpers-B#helper-b08929da7711b8ca).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](KO-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetRun(InjectionValue id) => bridge.GetRun(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getrunmounttimer"></a>
@@ -2407,8 +3210,8 @@ UO.Print("Movement delay, ms: " + Convert.ToString(delayMs));
 - steps=5는 명령 매개변수가 아니라 평가할 단계 수입니다. 곱셈은 ​​구성된 지연의 기여만 제공합니다. 이는 도착 시간이나 경로 시간 초과에 대한 약속이 아닙니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var steps = 5;
     var delayMs = UO.GetRunMountTimer();
@@ -2426,7 +3229,7 @@ async Task<object?> RunScenarioAsync()
 - 이전은 100 ms와 비교됩니다. 표준 간격이 설정되고 나머지 세 가지 모드가 저장됩니다. 캐릭터는 도전 자체에서 아무데도 움직이지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2443,7 +3246,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.GetRunMountTimer();
         if (Truth(previous > 100))
@@ -2457,6 +3260,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getrunmounttimer-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getrunmounttimer-uogetrunmounttimer--uogetrunmounttimer"></a>
+#### `UO.GetRunMountTimer()` — `UO.GetRunMountTimer()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#helper-30b91a6684eafd46).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getrunmounttimer": return new InjectionValue(state.RunMountTimer);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2530,8 +3357,8 @@ UO.Print("Movement delay, ms: " + Convert.ToString(delayMs));
 - steps=5는 명령 매개변수가 아니라 평가할 단계 수입니다. 곱셈은 ​​구성된 지연의 기여만 제공합니다. 이는 도착 시간이나 경로 시간 초과에 대한 약속이 아닙니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var steps = 5;
     var delayMs = UO.GetRunUnMountTimer();
@@ -2549,7 +3376,7 @@ async Task<object?> RunScenarioAsync()
 - 이전은 200 ms와 비교됩니다. 표준 간격이 설정되고 나머지 세 가지 모드가 저장됩니다. 캐릭터는 도전 자체에서 아무데도 움직이지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2566,7 +3393,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.GetRunUnMountTimer();
         if (Truth(previous > 200))
@@ -2580,6 +3407,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getrununmounttimer-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getrununmounttimer-uogetrununmounttimer--uogetrununmounttimer"></a>
+#### `UO.GetRunUnMountTimer()` — `UO.GetRunUnMountTimer()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-D#helper-d1ff5c2d53324701).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getrununmounttimer": return new InjectionValue(state.RunUnmountTimer);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2654,8 +3505,8 @@ UO.Print("Movement delay, ms: " + Convert.ToString(delayMs));
 - steps=5는 명령 매개변수가 아니라 평가할 단계 수입니다. 곱셈은 ​​구성된 지연의 기여만 제공합니다. 이는 도착 시간이나 경로 시간 초과에 대한 약속이 아닙니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var steps = 5;
     var delayMs = UO.GetWalkMountTimer();
@@ -2673,7 +3524,7 @@ async Task<object?> RunScenarioAsync()
 - 이전은 200 ms와 비교됩니다. 표준 간격이 설정되고 나머지 세 가지 모드가 저장됩니다. 캐릭터는 도전 자체에서 아무데도 움직이지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2690,7 +3541,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.GetWalkMountTimer();
         if (Truth(previous > 200))
@@ -2704,6 +3555,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getwalkmounttimer-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getwalkmounttimer-uogetwalkmounttimer--uogetwalkmounttimer"></a>
+#### `UO.GetWalkMountTimer()` — `UO.GetWalkMountTimer()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-9#helper-94b3a30973f11448).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getwalkmounttimer": return new InjectionValue(state.WalkMountTimer);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2778,8 +3653,8 @@ UO.Print("Movement delay, ms: " + Convert.ToString(delayMs));
 - steps=5는 명령 매개변수가 아니라 평가할 단계 수입니다. 곱셈은 ​​구성된 지연의 기여만 제공합니다. 이는 도착 시간이나 경로 시간 초과에 대한 약속이 아닙니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var steps = 5;
     var delayMs = UO.GetWalkUnmountTimer();
@@ -2797,7 +3672,7 @@ async Task<object?> RunScenarioAsync()
 - 이전은 400 ms와 비교됩니다. 표준 간격이 설정되고 나머지 세 가지 모드가 저장됩니다. 캐릭터는 도전 자체에서 아무데도 움직이지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2814,7 +3689,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.GetWalkUnmountTimer();
         if (Truth(previous > 400))
@@ -2828,6 +3703,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getwalkunmounttimer-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getwalkunmounttimer-uogetwalkunmounttimer--uogetwalkunmounttimer"></a>
+#### `UO.GetWalkUnmountTimer()` — `UO.GetWalkUnmountTimer()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-8#helper-8a6f53c3b388b9ba).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getwalkunmounttimer": return new InjectionValue(state.WalkUnmountTimer);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2861,7 +3760,7 @@ int bool (1/0): 1 - 자동 패스파인더가 활성화되어 있거나 캐릭�
 ### 동작
 
 - 이미 수신된 로컬 데이터를 읽습니다. 요청은 공개 상태가 아니며 서버가 업데이트를 보내도록 강제하지 않습니다. 사망, 맵 전환 또는 객체 삭제 후 두 호출 사이에 값이 변경될 수 있습니다.
-- 이는 읽기 기능입니다. 결과를 변수에 할당하면 스냅샷이 저장됩니다. 캐릭터의 특성은 바뀌지 않습니다. 이름은 대소문자를 구분하지 않습니다. 필요한 수의 인수와 함께 표시된 형식을 정확하게 사용하십시오.
+- C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
 
 <a name="uo-ismoving-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -2911,8 +3810,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Exists(self)는 요청된 플래그와 별도로 플레이어의 로드를 확인합니다. 세상은 수표 사이에 바뀔 수 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("self")))
     {
@@ -2970,6 +3869,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ismoving-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-ismoving-uoismoving--uoismoving"></a>
+#### `UO.IsMoving()` — `UO.IsMoving()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.IsMoving`](KO-Runtime-Helpers-3#helper-3926f7f50155d8c9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](KO-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int IsMoving() => bridge.IsMoving();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isrunning"></a>
@@ -2981,7 +3905,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-int UO.IsRunning(object? arg0);
+int UO.IsRunning(object? objID);
 ```
 
 마지막으로 알려진 방향 mobile에서 실행 플래그를 확인합니다.
@@ -2989,9 +3913,7 @@ int UO.IsRunning(object? arg0);
 <a name="uo-isrunning-매개변수"></a>
 ### 매개변수
 
-- `id` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다. 인수는 필수입니다. 직접 self를 통과하세요.
-- `ObjID` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다. 인수는 필수입니다. 직접 self를 통과하세요.
-- `MobID` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다. 인수는 필수입니다. 직접 self를 통과하세요.
+- `objID` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다. 인수는 필수입니다. 직접 self를 통과하세요.
 
 <a name="uo-isrunning-반환값"></a>
 ### 반환값
@@ -3048,8 +3970,8 @@ UO.Print("Self movement active: " + Convert.ToString(moving));
 - 결과는 Direction.Running 필드를 참조합니다. 클라이언트가 적절한 상태를 수신한 후에만 데이터가 업데이트됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.IsNPC(target)))
@@ -3123,6 +4045,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isrunning-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-isrunning-uoisrunningobjid--uoisrunningany"></a>
+#### `UO.IsRunning(objID)` — `UO.IsRunning(Any)`
+
+**매개변수:** `objID` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-5#helper-5e617299a76d225d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](KO-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "isrunning": return new InjectionValue(bridge.GetRun(Arg(0, bridge.Self)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-laststepquseddoor"></a>
@@ -3135,7 +4084,7 @@ class ScriptScenario
 
 ```csharp
 dynamic UO.LastStepQUsedDoor();
-dynamic UO.LastStepQUsedDoor(object? arg0);
+dynamic UO.LastStepQUsedDoor(object? value);
 ```
 
 마지막 StepQ 명령의 도어 열기 시도 플래그를 읽거나 수동으로 변경합니다.
@@ -3195,8 +4144,8 @@ UO.Print(Convert.ToString(UO.LastStepQUsedDoor()));
 - StepQ 결과와 도어마크는 다른 의미를 가지고 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.LastStepQUsedDoor(0);
     var status = UO.StepQ(2, false);
@@ -3214,7 +4163,7 @@ async Task<object?> RunScenarioAsync()
 - 수동 복구는 도어에 대해 어떤 작업도 수행하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3231,7 +4180,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.LastStepQUsedDoor();
         UO.LastStepQUsedDoor(0);
@@ -3241,6 +4190,56 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-laststepquseddoor-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-laststepquseddoor-uolaststepquseddoor--uolaststepquseddoor"></a>
+#### `UO.LastStepQUsedDoor()` — `UO.LastStepQUsedDoor()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-F#helper-f6f5f16c273c671c).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "laststepquseddoor":
+
+                    if (arguments.Length > 0) state.LastStepUsedDoor = Arg(0);
+
+                    return new InjectionValue(state.LastStepUsedDoor);
+```
+
+<a name="uo-laststepquseddoor-uolaststepquseddoorvalue--uolaststepquseddoorany"></a>
+#### `UO.LastStepQUsedDoor(value)` — `UO.LastStepQUsedDoor(Any)`
+
+**매개변수:** `value` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-F#helper-f6f5f16c273c671c).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "laststepquseddoor":
+
+                    if (arguments.Length > 0) state.LastStepUsedDoor = Arg(0);
+
+                    return new InjectionValue(state.LastStepUsedDoor);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3341,7 +4340,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 이미 전송된 패킷은 서버에서 계속 확인할 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3358,7 +4357,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Move()))
         {
@@ -3371,6 +4370,44 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-move-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-move-uomove--uomove"></a>
+#### `UO.Move()` — `UO.Move()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Move`](KO-Runtime-Helpers-1#helper-154b50b709d95991).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](KO-Runtime-Helpers-5#helper-51e2f2df2f86bdb0): `bridge.Move()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](KO-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int Move()
+
+        {
+
+            int result = bridge.Move();
+
+            if (result != 0)
+
+                ticksAnim = Timer();
+
+            return result;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3443,8 +4480,8 @@ UO.MoveOff();
 - 이는 순차적 명령입니다. 비활성화된 플래그는 모든 절차에 대한 비상 중지를 의미하지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.MoveOn();
     UO.PMove(UO.GetX() + 1, UO.GetY());
@@ -3462,7 +4499,7 @@ async Task<object?> RunScenarioAsync()
 - Move()는 자동 경로를 읽습니다. MoveEnabled 테스트라고 생각하지 마세요.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3479,7 +4516,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.MoveOff();
         UO.MoverStop();
@@ -3488,6 +4525,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-moveoff-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-moveoff-uomoveoff--uomoveoff"></a>
+#### `UO.MoveOff()` — `UO.MoveOff()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](KO-Runtime-Helpers-E#helper-ea8c1cf03da978bf).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](KO-Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(false)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void MoveOff() => bridge.EnableMove(false);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3560,8 +4622,8 @@ UO.MoveOn();
 - 이는 순차적 명령입니다. 비활성화된 플래그는 모든 절차에 대한 비상 중지를 의미하지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.MoveOn();
     UO.PMove(UO.GetX() + 1, UO.GetY());
@@ -3578,7 +4640,7 @@ async Task<object?> RunScenarioAsync()
 - MoveOn는 호환 가능한 PMove 키 단계를 활성화하고 값을 반환하지 않습니다. 이동 결과는 좌표로 확인됩니다. MoveOn는 모든 이동 모드를 제어하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3595,7 +4657,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.MoveOn();
         int destinationX = UO.GetX() + 1;
@@ -3606,6 +4668,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-moveon-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-moveon-uomoveon--uomoveon"></a>
+#### `UO.MoveOn()` — `UO.MoveOn()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOn`](KO-Runtime-Helpers-3#helper-390b4557b5fb67a5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](KO-Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(true)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void MoveOn() => bridge.EnableMove(true);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3618,7 +4705,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-dynamic UO.MoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+dynamic UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running);
 ```
 
 5개의 필수 매개변수를 사용하여 캐릭터를 X/Y로 이동하고 결과를 기다립니다.
@@ -3626,13 +4713,11 @@ dynamic UO.MoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object
 <a name="uo-movexy-매개변수"></a>
 ### 매개변수
 
-- `Xdst` — 목적지의 세계 좌표 X, 0..65535. 이것은 serial도 아니고 검프 내부의 위치도 아닙니다.
-- `x` — 목적지의 세계 좌표 X, 0..65535. 이것은 serial도 아니고 검프 내부의 위치도 아닙니다.
-- `Ydst` — 목적지의 세계 Y 좌표, 0..65535.
-- `y` — 목적지의 세계 Y 좌표, 0..65535.
-- `Optimized` - true - 앞으로의 경로를 검색하고 확인하는 일반 모드입니다. false - 감소된 경험적 방법과 가장 가까운 단계 확인. false는 장애물 회피를 비활성화하지 않습니다.
-- `Accuracy` — 셀의 X 및 Y에 대한 공차: 두 편차가 모두 그 안에 맞아야 합니다. 값은 0..20 범위로 제한됩니다. 0에는 정확한 X/Y가 필요합니다.
-- `Running` - true/1 - 실행 요청, false/0 - 단계. 서버 동작 지연이 지속됩니다. 속도 승수가 아닙니다.
+- `xdst` — 목적지의 세계 좌표 X, 0..65535. 이것은 serial도 아니고 검프 내부의 위치도 아닙니다.
+- `ydst` — 목적지의 세계 Y 좌표, 0..65535.
+- `optimized` - true - 앞으로의 경로를 검색하고 확인하는 일반 모드입니다. false - 감소된 경험적 방법과 가장 가까운 단계 확인. false는 장애물 회피를 비활성화하지 않습니다.
+- `accuracy` — 셀의 X 및 Y에 대한 공차: 두 편차가 모두 그 안에 맞아야 합니다. 값은 0..20 범위로 제한됩니다. 0에는 정확한 X/Y가 필요합니다.
+- `running` - true/1 - 실행 요청, false/0 - 단계. 서버 동작 지연이 지속됩니다. 속도 승수가 아닙니다.
 
 <a name="uo-movexy-반환값"></a>
 ### 반환값
@@ -3696,8 +4781,8 @@ UO.Print(Convert.ToString(ok));
 - 정확도=1를 사용하면 가까이 다가갈 수 있습니다. 실행중=true. Heights는 이 도전에만 국한되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("lasttarget")))
     {
@@ -3729,7 +4814,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 단계, 경로, Follow, 마우스/키 제어 및 지도는 캐릭터의 공유 대기열을 사용합니다. 서버가 경로를 바꾸거나 방향을 바꾸거나 위치를 조정해도 걸음 요청 후 남은 일시정지는 취소되지 않습니다. 지연 후에는 손실된 프레임을 보상할 빠른 버스트가 없습니다. 확인을 기다리는 동안 장애물, 의사소통 불량으로 인해 움직임이 느려질 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3746,7 +4831,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.moveCheckStamina();
         UO.moveCheckStamina(15);
@@ -3757,6 +4842,36 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-movexy-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-movexy-uomovexyxdst-ydst-optimized-accuracy-running--uomovexyanyanyanyanyany"></a>
+#### `UO.MoveXY(xdst, ydst, optimized, accuracy, running)` — `UO.MoveXY(Any,Any,Any,Any,Any)`
+
+**매개변수:** `xdst` (Any), `ydst` (Any), `optimized` (Any), `accuracy` (Any), `running` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-1#helper-1d551c3e6f81d380).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::MoveTo`](KO-Runtime-Helpers-1#helper-199391bf84b8bf39): `MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](KO-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "movexy":
+
+                    return new InjectionValue(MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3769,11 +4884,11 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-int UO.MoveXYZ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-int UO.MoveXYZ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
-int UO.MoveXYZ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
-int UO.MoveXYZ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8);
-int UO.MoveXYZ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9);
+int UO.MoveXYZ(object? x, object? y, object? z, object? accuracyXY, object? accuracyZ, object? running);
+int UO.MoveXYZ(object? x, object? y, object? z, object? accuracyXY, object? accuracyZ, object? running, object? timeout);
+int UO.MoveXYZ(object? x, object? y, object? z, object? accuracyXY, object? accuracyZ, object? running, object? timeout, object? maxSteps);
+int UO.MoveXYZ(object? x, object? y, object? z, object? accuracyXY, object? accuracyZ, object? running, object? timeout, object? maxSteps, object? avoidMobiles);
+int UO.MoveXYZ(object? x, object? y, object? z, object? accuracyXY, object? accuracyZ, object? running, object? timeout, object? maxSteps, object? avoidMobiles, object? openDoors);
 ```
 
 별도의 수평 및 수직 허용 오차가 있는 세계의 한 지점으로 캐릭터를 이동합니다.
@@ -3869,8 +4984,8 @@ UO.Print(Convert.ToString(ok));
 - 마지막 줄은 확인을 위해 현재 X/Y/Z를 인쇄합니다. 프로시저가 중단되면 이 출력을 포함하여 더 이상 행이 실행되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var destinationX = 1279;
     var destinationY = 540;
@@ -3908,7 +5023,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 시간 초과=5000, 관찰된 움직임의 maxSteps=60, avoidMobiles=true 및 openDoors=false.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3925,7 +5040,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var ok = UO.MoveXYZ(1445, 1690, 0, 1, 3, true, 5000, 60, true, false);
         UO.Print("Result: " + Convert.ToString(ok));
@@ -3976,6 +5091,109 @@ dynamic GoToPoint(dynamic x, dynamic y, dynamic z, dynamic accuracyXY, dynamic a
 
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-movexyz-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-movexyz-uomovexyzx-y-z-accuracyxy-accuracyz-running--uomovexyzanyanyanyanyanyany"></a>
+#### `UO.MoveXYZ(x, y, z, accuracyXY, accuracyZ, running)` — `UO.MoveXYZ(Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `x` (Any), `y` (Any), `z` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `running` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](KO-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactMoveXYZ(values))
+```
+
+<a name="uo-movexyz-uomovexyzx-y-z-accuracyxy-accuracyz-running-timeout--uomovexyzanyanyanyanyanyanyany"></a>
+#### `UO.MoveXYZ(x, y, z, accuracyXY, accuracyZ, running, timeout)` — `UO.MoveXYZ(Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `x` (Any), `y` (Any), `z` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `running` (Any), `timeout` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](KO-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactMoveXYZ(values))
+```
+
+<a name="uo-movexyz-uomovexyzx-y-z-accuracyxy-accuracyz-running-timeout-maxsteps--uomovexyzanyanyanyanyanyanyanyany"></a>
+#### `UO.MoveXYZ(x, y, z, accuracyXY, accuracyZ, running, timeout, maxSteps)` — `UO.MoveXYZ(Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `x` (Any), `y` (Any), `z` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `running` (Any), `timeout` (Any), `maxSteps` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](KO-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactMoveXYZ(values))
+```
+
+<a name="uo-movexyz-uomovexyzx-y-z-accuracyxy-accuracyz-running-timeout-maxsteps-avoidmobiles--uomovexyzanyanyanyanyanyanyanyanyany"></a>
+#### `UO.MoveXYZ(x, y, z, accuracyXY, accuracyZ, running, timeout, maxSteps, avoidMobiles)` — `UO.MoveXYZ(Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `x` (Any), `y` (Any), `z` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `running` (Any), `timeout` (Any), `maxSteps` (Any), `avoidMobiles` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](KO-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactMoveXYZ(values))
+```
+
+<a name="uo-movexyz-uomovexyzx-y-z-accuracyxy-accuracyz-running-timeout-maxsteps-avoidmobiles-opendoors--uomovexyzanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.MoveXYZ(x, y, z, accuracyXY, accuracyZ, running, timeout, maxSteps, avoidMobiles, openDoors)` — `UO.MoveXYZ(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `x` (Any), `y` (Any), `z` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `running` (Any), `timeout` (Any), `maxSteps` (Any), `avoidMobiles` (Any), `openDoors` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](KO-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactMoveXYZ(values))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4047,8 +5265,8 @@ UO.MoverStop();
 - Print — 로컬 스크립트 메시지; 서버 확인이 아닙니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Move()))
     {
@@ -4100,6 +5318,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-moverstop-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-moverstop-uomoverstop--uomoverstop"></a>
+#### `UO.MoverStop()` — `UO.MoverStop()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-C#helper-cb77bbb81037f93d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopMoving`](KO-Runtime-Helpers-F#helper-f8d64fb3c413a3c5): `bridge.StopMoving()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "moverstop": bridge.StopMoving(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-moving"></a>
@@ -4132,7 +5375,7 @@ int bool (1/0): 1 - 자동 패스파인더가 활성화되어 있거나 캐릭�
 ### 동작
 
 - 이미 수신된 로컬 데이터를 읽습니다. 요청은 공개 상태가 아니며 서버가 업데이트를 보내도록 강제하지 않습니다. 사망, 맵 전환 또는 객체 삭제 후 두 호출 사이에 값이 변경될 수 있습니다.
-- 이는 읽기 기능입니다. 결과를 변수에 할당하면 스냅샷이 저장됩니다. 캐릭터의 특성은 바뀌지 않습니다. 이름은 대소문자를 구분하지 않습니다. 필요한 수의 인수와 함께 표시된 형식을 정확하게 사용하십시오.
+- C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
 
 <a name="uo-moving-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -4182,8 +5425,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Exists(self)는 요청된 플래그와 별도로 플레이어의 로드를 확인합니다. 세상은 수표 사이에 바뀔 수 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("self")))
     {
@@ -4241,1048 +5484,32 @@ class ScriptScenario
 }
 ```
 
----
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-moving-명령-구현"></a>
+### 명령 구현
 
-<a name="uo-newmovexy"></a>
-## UO.NewMoveXY
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
 
-[Українська](UO-Topic-movement#uo-newmovexy) · [Русский](RU-UO-Topic-movement#uo-newmovexy) · [English](EN-UO-Topic-movement#uo-newmovexy) · [Deutsch](DE-UO-Topic-movement#uo-newmovexy) · [Français](FR-UO-Topic-movement#uo-newmovexy) · [Italiano](IT-UO-Topic-movement#uo-newmovexy) · [Español](ES-UO-Topic-movement#uo-newmovexy) · [繁體中文](ZH-TW-UO-Topic-movement#uo-newmovexy) · [日本語](JA-UO-Topic-movement#uo-newmovexy) · [한국어](KO-UO-Topic-movement#uo-newmovexy)
+<a name="uo-moving-uomoving--uomoving"></a>
+#### `UO.Moving()` — `UO.Moving()`
 
-<a name="uo-newmovexy-c-시그니처"></a>
-### C# 시그니처
+**매개변수:** 매개변수가 없습니다.
 
-```csharp
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12);
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](KO-Runtime-Helpers-F#helper-f340681abf4115e4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](KO-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.IsMoving()
 ```
 
-캐릭터를 X/Y로 이동시킨 후 종료를 기다리며 목표 달성 여부를 확인합니다. 추가 제한 사항 및 콜백을 지원합니다.
+**API 생성:** 이 함수들은 API를 등록합니다. 명령을 호출할 때마다 다시 실행되지 않습니다.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](KO-Runtime-Helpers-1#helper-1127a889e367028d).
 
-<a name="uo-newmovexy-매개변수"></a>
-### 매개변수
-
-- `Xdst` — 목적지의 세계 좌표 X, 0..65535. 이것은 serial도 아니고 검프 내부의 위치도 아닙니다.
-- `x` — 목적지의 세계 좌표 X, 0..65535. 이것은 serial도 아니고 검프 내부의 위치도 아닙니다.
-- `Ydst` — 목적지의 세계 Y 좌표, 0..65535.
-- `y` — 목적지의 세계 Y 좌표, 0..65535.
-- `Optimized` - true - 앞으로의 경로를 검색하고 확인하는 일반 모드입니다. false - 감소된 경험적 방법과 가장 가까운 단계 확인. false는 장애물 회피를 비활성화하지 않습니다.
-- `Accuracy` — 셀의 X 및 Y에 대한 공차: 두 편차가 모두 그 안에 맞아야 합니다. 값은 0..20 범위로 제한됩니다. 0에는 정확한 X/Y가 필요합니다.
-- `Running` - true/1 - 실행 요청, false/0 - 단계. 서버 동작 지연이 지속됩니다. 속도 승수가 아닙니다.
-- `timeout` — 선택적 대기 제한(밀리초). 누락된 인수 0 및 음수 값은 이 추가 제한이 없음을 나타냅니다.
-- `maxSteps` — 네트워크 패킷이 아닌 관찰된 위치 변경의 선택적 제한입니다. 0/negative/absent - 이 제한은 없습니다. 폴링 사이에는 여러 단계가 있을 수 있으므로 이는 정확한 셀 카운터가 아닙니다.
-- `maxDistance` — 대상까지의 초기 거리 max(abs(dx),abs(dy))에 대한 선택적 제한입니다. 0/absence는 이를 비활성화합니다. 이는 탐색 중에 허용되는 편차가 아니며 발견된 경로의 길이도 아닙니다.
-- `AccuracyZ` — 높이 허용 오차: abs(실제 Z - 필수 Z), 0..255로 제한됩니다. 0에는 정확한 고도가 필요합니다. 255는 실질적으로 Z 제한을 비활성화합니다. NewMoveXY의 경우 대상 Z는 소환 시 캐릭터의 Z와 동일합니다. 기본 공차는 255입니다.
-- `avoidMobiles` — 선택적 플래그: true는 고려되는 문자 통과를 금지합니다. false는 시도를 허용합니다. 인수가 없으면 moveThroughNPC가 사용됩니다. 서버가 여전히 액세스를 거부할 수 있습니다.
-- `openDoors` — 도중에 문을 여는 데 사용되는 선택적 플래그입니다. 인수가 없으면 moveOpenDoor가 사용됩니다. true에서는 잠긴 문에 접근할 수 없습니다.
-- `stopOnStuck` - true는 0로 이동을 완료합니다. 약 1000ms X/Y/Z를 계획한 후 변경되지 않은 경우입니다. 활성 검색 및 재계산 부분은 이 타이머를 재설정합니다. 별도의 시간 초과는 계속 작동합니다. 기본값은 false입니다.
-
-<a name="uo-newmovexy-반환값"></a>
-### 반환값
-
-int 1 - 확인이 끝나면 캐릭터는 주어진 허용 오차 X/Y/Z(챌린지 전에 이미 거기에 있었을 때 포함) 내에 있습니다. int 0 - 잘못된 좌표, 발사 실패, 도달하지 못한 지점 또는 트리거된 정지 조건. 걸음 수나 serial가 아닙니다. 긴급취소의 경우 정상적으로 복귀하지 않고 절차를 중단합니다 0.
-
-명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
-
-<a name="uo-newmovexy-동작"></a>
-### 동작
-
-- 완전한 A* 경로는 클라이언트 업데이트 사이의 짧은 부분에서 첫 번째 단계 전에 구축됩니다. Optimized=true이면 경로의 다음 4 셀이 확인됩니다. false이 가장 가까운 단계일 때. 이는 전체 경로의 거리가 아닌 이미 계산된 경로를 확인하는 것이며 마우스를 움직일 때 우회 슬라이더를 확인하는 것이 아닙니다.
-- 서버 장애 DenyWalk 또는 새로운 장애물로 인해 단계 대기열을 완료한 후 현재 위치에서 재계산을 요청합니다. 반복 횟수와 재계산 빈도는 제한되어 있습니다. 어떤 경로도 0로 이동을 끝낼 수 없습니다.
-- 경로는 경로를 시작한 절차에 속합니다. 비상 정지는 나머지 자동 경로를 취소합니다. 다른 달리기나 사용자가 이미 경로를 교체한 경우 이전 소유자를 취소해도 새 경로에는 영향을 미치지 않습니다. 이미 전송된 단계는 회수되지 않습니다.
-- SetBadLocation 및 SetBadObject는 경로가 시작될 때 현재 런타임 금지 사항의 스냅샷으로 사용됩니다. 내부 재계산 중에 저장됩니다. 목록을 변경하거나 지우면 이미 진행 중인 경로를 덮어쓰는 것이 아니라 다음 경로에 영향을 줍니다.
-- 요청을 수락한 후 호출은 스크립트 스레드에서 기다립니다. 초기 검색 및 재계산은 게임 스트림에서 청크로 수행됩니다. 최대 32 노드 확장과 청크당 약 1ms의 소프트 예산입니다. 하나의 복잡한 셀 확인이나 카드 판독이 이 예산을 초과할 수 있습니다. 부분 사이에 클라이언트는 계속 업데이트됩니다. 총 검색 제한은 10000 노드로 유지됩니다.
-- 시간 초과는 요청이 수락된 후에 계산되며 검색 및 재계산의 후속 부분을 포함합니다. stopOnStuck는 실행 중인 검색을 문자가 멈춘 것으로 간주하지 않습니다. 계획이 완료된 후에는 위치 변경이 다시 고려되지 않습니다. 마지막 1/0는 경로의 준비 상태뿐만 아니라 실제 좌표를 확인합니다.
-- 결과는 클라이언트의 로컬 위치를 고려합니다. 후속 서버 수정은 여전히 ​​가능합니다. 다양한 루틴에서 경쟁적인 이동 명령을 실행하면 캐릭터의 전체 경로가 변경됩니다.
-- moveCheckStamina, moveExitOnDisconnect, moveOpenDoor, moveThroughCorner, moveThroughNPC, moveHeuristicMult, moveTurnCost 및 moveBetweenTwoCorners 설정은 성능에 영향을 미칩니다. 명시적 avoidMobiles/openDoors는 이 호출에 해당하는 값을 재정의합니다.
-- 결과 0는 정확한 원인을 나타내지 않습니다. 좌표, 연결, 체력, 로그를 확인하세요. UO.Wait 및 시도 횟수 제한 없이 끝없이 동작을 반복하지 마세요.
-- 메인 브리지는 요청 번호, 플레이어/패스파인더/맵 인스턴스 및 지도 인덱스를 기록합니다. 새로운 요청, 상황 변경 또는 최종 거부는 0; 좌표와 마지막 콜백을 읽은 후 확인이 반복됩니다. Timeout, maxSteps 및 callback=0는 저장된 요청만 중지하며 새로운 외부 경로는 중지하지 않습니다. 임시 차단됨은 복구가 활성화되어 있는 동안 소유권을 잃지 않고 대기가 계속됩니다. IApiMovementOwnershipBridge가 없는 외부 레거시 브리지의 경우 이전 호환 메커니즘이 유지됩니다.
-- 일반 Pathfinder는 해당 활성 요청의 거부된 이동에만 2000 ms 동안 방향 전환 X/Y/Z에 대한 최대 8 임시 금지를 저장합니다. 회전, 알 수 없는 시퀀스, 재동기화 및 이전/외부 요청은 이러한 금지를 생성하지 않습니다. 새로운 외부 요청 및 지도/플레이어 컨텍스트 손실로 인해 해당 컨텍스트가 지워집니다. 로드된 형상 검색은 전환을 우회하려고 시도합니다. 서버의 모든 장애물을 아는 것은 아닙니다. 플레이어의 X/Y/Z를 변경하지 않고 최소 40 ms의 일시 중지를 통해 최대 8 내부 재계산이 허용됩니다. 완전한 경로가 없거나 이 예산이 소진되었습니다. 경로가 종료됩니다. 그런 다음 제출된 단계를 처리한 후 조정 작업이 완료됩니다. mobile~Follow는 지연 시간에 따라 다시 시도할 수 있습니다.
-
-C#의 단계 콜백은 RegisterStepCallback(name, Func<int,int,int,bool>) 또는 Func<int,int,int,int>를 통해 명시적으로 등록됩니다. x/y/z 좌표는 int로 전송됩니다. false/0는 경로를 중지하고, true/0이 아닌 숫자는 계속됩니다. 등록은 현재 실행에서 유효하며 함께 해제됩니다.
-
-<a name="uo-newmovexy-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-newmovexy-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-var result = UO.NewMoveXY((UO.GetX() + 3), UO.GetY(), true, 0, false);
-UO.Print("NewMoveXY: " + Convert.ToString(result));
-```
-
-<a name="uo-newmovexy-1-다음-지점에-도달하여-결과-확인---직접-스크립트"></a>
-#### 1. 다음 지점에 도달하여 결과 확인 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- x/y — 월드 타겟; 최적화=true, 정확도=0는 정밀한 X/Y, 달리기=false는 걷기를 지정합니다.
-- ok - int 1 또는 0, 통과된 셀 수가 아닙니다. 현재 지도에서 대상을 사용할 수 있어야 합니다.
-
-```csharp
-var x = UO.GetX() + 3;
-var y = UO.GetY();
-var ok = UO.NewMoveXY(x, y, true, 0, false);
-if (Truth(ok))
-{
-    UO.Print("Destination reached");
-}
-else
-{
-    UO.Print("Destination not reached");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-newmovexy-2-시간-및-거리-제한을-두고-달리기---스크립트-기능"></a>
-#### 2. 시간 및 거리 제한을 두고 달리기 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 1445/1690 - 골의 예; 정확성=1 근처에 주차가 가능합니다. 달리기=true. StepCallback=0 콜백을 비활성화합니다.
-- 시간 초과=5000ms; maxSteps=100 움직임이 관찰되었습니다. maxDistance=30는 원점에서 확인됩니다.
-- AccuracyZ=255에는 바닥이 필요하지 않습니다. avoidMobiles=true, openDoors=true, stopOnStuck=true에는 이러한 조건이 포함됩니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var ok = UO.NewMoveXY(1445, 1690, true, 1, true, 0, 5000, 100, 30, 255, true, true, true);
-    UO.Print("Move result: " + Convert.ToString(ok));
-    return null;
-}
-```
-
-<a name="uo-newmovexy-3-콜백의-내구성-테스트---스크립트-클래스"></a>
-#### 3. 콜백의 내구성 테스트 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- StepCallback="AfterStep"은 세 개의 좌표를 받습니다. RegisterStepCallback 등록은 이름을 bool 위임과 연결합니다. Stamina <= 10이면 false를 반환하고 이동을 멈춥니다. true는 경로를 계속합니다.
-- timeout=5000 ms는 대기 시간을 제한합니다. 콜백은 변경 사항이 감지된 후에 호출되며 모든 네트워크 단계에서 보장되지는 않습니다. 그 안에서 오래 기다리거나 새로운 경로를 선택하지 마십시오.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var stepRegistration = RegisterStepCallback("AfterStep", AfterStep);
-        var ok = UO.NewMoveXY(UO.GetX() + 5, UO.GetY(), true, 0, false, "AfterStep", 5000);
-        UO.Print("Move result: " + Convert.ToString(ok));
-        return null;
-    }
-
-    bool AfterStep(int x, int y, int z)
-    {
-        UO.Print("Position: " + Convert.ToString(x) + "," + Convert.ToString(y) + "," + Convert.ToString(z));
-        return UO.Stamina() > 10;
-    }
-
-    private IDisposable RegisterStepCallback(string name, Func<int, int, int, bool> handler) => global::ClassicUO.CSharp.CSharpScriptContext.Current.RegisterStepCallback(name, handler);
-    private IDisposable RegisterStepCallback(string name, Func<int, int, int, int> handler) => global::ClassicUO.CSharp.CSharpScriptContext.Current.RegisterStepCallback(name, handler);
-}
-```
-
-<a name="uo-newmovexy-4-gotopoint-완전한-도우미-함수-코드-및-메인---직접-스크립트"></a>
-#### 4. GoToPoint: 완전한 도우미 함수 코드 및 메인 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- GoToPoint는 이 예제에만 사용되는 도우미 함수입니다. 4개의 매개변수 x/y/accuracy/running은 함수 선언 위에 설명되어 있습니다. 함수의 전체 본문은 동일한 복사 블록에 있습니다.
-- Main은 대상을 평가하고 GoToPoint를 호출합니다. optimized=true, callback=0, timeout=8000 및 maxSteps=100를 추가하고 NewMoveXY를 한 번 호출하고 반환된 int를 Main으로 다시 전달합니다.
-- NewMoveXY는 내장된 클라이언트 명령입니다. A* 검색, 개통성 확인 및 서버 단계 처리는 이 스크립트의 추가 숨겨진 프로시저가 아닌 클라이언트에서 구현됩니다.
-- 이 예에서는 콜백이 비활성화되었습니다. 다른 예시에서 콜백 이름을 지정하거나 추가 스크립트 함수를 호출하는 경우 해당 정의도 전체적으로 제공되어야 합니다.
-- C#에서 (도달 != 0)인지 확인하세요. 0 수치 결과는 실패를 나타냅니다. int과 bool를 직접 비교하는 것은 허용되지 않습니다. 긴급 취소는 실행을 중단하며 false를 반환할 필요가 없습니다.
-
-```csharp
-var x = UO.GetX() + 3;
-var y = UO.GetY();
-var reached = GoToPoint(x, y, 0, true);
-if (Truth(Truth(reached) == true))
-{
-    UO.Print("Destination reached");
-}
-else
-{
-    UO.Print("Destination not reached");
-}
-
-dynamic GoToPoint(dynamic x, dynamic y, dynamic accuracy, dynamic running)
-{
-    dynamic optimized = true;
-    var callback = 0;
-    var timeout = 8000;
-    var maxSteps = 100;
-    var reached = UO.NewMoveXY(x, y, optimized, accuracy, running, callback, timeout, maxSteps);
-    return reached;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
----
-
-<a name="uo-opendoor"></a>
-## UO.OpenDoor
-
-[Українська](UO-Topic-movement#uo-opendoor) · [Русский](RU-UO-Topic-movement#uo-opendoor) · [English](EN-UO-Topic-movement#uo-opendoor) · [Deutsch](DE-UO-Topic-movement#uo-opendoor) · [Français](FR-UO-Topic-movement#uo-opendoor) · [Italiano](IT-UO-Topic-movement#uo-opendoor) · [Español](ES-UO-Topic-movement#uo-opendoor) · [繁體中文](ZH-TW-UO-Topic-movement#uo-opendoor) · [日本語](JA-UO-Topic-movement#uo-opendoor) · [한국어](KO-UO-Topic-movement#uo-opendoor)
-
-<a name="uo-opendoor-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-void UO.OpenDoor();
-```
-
-캐릭터에게 문을 열어달라고 요청합니다.
-
-<a name="uo-opendoor-매개변수"></a>
-### 매개변수
-
-매개변수가 없습니다.
-
-<a name="uo-opendoor-반환값"></a>
-### 반환값
-
-void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
-
-<a name="uo-opendoor-동작"></a>
-### 동작
-
-- OpenDoor는 Invoke를 통해 GameActions.OpenDoor를 호출합니다. 직렬 도어는 허용되지 않습니다. 검색 및 발견 규칙은 GameActions/server에 속합니다.
-- 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
-
-<a name="uo-opendoor-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-opendoor-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
-
-```csharp
-UO.Print("Calling UO.OpenDoor");
-UO.OpenDoor();
-```
-
-<a name="uo-opendoor-1-직접-통화---직접-스크립트"></a>
-#### 1. 직접 통화 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 캐릭터에게 문을 열어달라고 요청합니다.
-
-```csharp
-UO.OpenDoor();
-```
-
-<a name="uo-opendoor-2-명시적-옵션---스크립트-기능"></a>
-#### 2. 명시적 옵션 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- OpenDoor는 Invoke를 통해 GameActions.OpenDoor를 호출합니다. 직렬 도어는 허용되지 않습니다. 검색 및 발견 규칙은 GameActions/server에 속합니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.IsOnline()))
-    {
-        UO.OpenDoor();
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-opendoor-3-전체-도우미-기능---스크립트-클래스"></a>
-#### 3. 전체 도우미 기능 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        UO.OpenDoor();
-        UO.Wait(250);
-        UO.Print("Door request sent");
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-pmove"></a>
-## UO.PMove
-
-[Українська](UO-Topic-movement#uo-pmove) · [Русский](RU-UO-Topic-movement#uo-pmove) · [English](EN-UO-Topic-movement#uo-pmove) · [Deutsch](DE-UO-Topic-movement#uo-pmove) · [Français](FR-UO-Topic-movement#uo-pmove) · [Italiano](IT-UO-Topic-movement#uo-pmove) · [Español](ES-UO-Topic-movement#uo-pmove) · [繁體中文](ZH-TW-UO-Topic-movement#uo-pmove) · [日本語](JA-UO-Topic-movement#uo-pmove) · [한국어](KO-UO-Topic-movement#uo-pmove)
-
-<a name="uo-pmove-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-void UO.PMove(object? arg0, object? arg1);
-void UO.PMove(object? arg0, object? arg1, object? arg2);
-```
-
-30초 제한으로 별도의 주요 단계를 통해 X/Y로 이동 명령이 호환됩니다.
-
-<a name="uo-pmove-매개변수"></a>
-### 매개변수
-
-- `targetX` — 대상 세계 X.
-- `x` — 대상 세계 X.
-- `targetY` — 대상 세계 Y.
-- `y` — 대상 세계 Y.
-- `z` — 세 번째 호환 인수가 허용되지만 무시됩니다. 높이를 조절하려면 MoveXYZ를 사용하세요.
-
-<a name="uo-pmove-반환값"></a>
-### 반환값
-
-void - 반환 값이 없습니다. 별도의 회선으로 전화하세요. true/false 또는 걸음 수가 아닙니다.
-
-<a name="uo-pmove-동작"></a>
-### 동작
-
-- 이는 우회에 대한 전체 검색 없이 시도 사이에 75ms의 일시 중지를 통해 대상을 향한 간단한 이동입니다. 장애물이 있는 새로운 시나리오의 경우 NewMoveXY를 사용하세요.
-- 30초 내에 정확한 X/Y에 도달하지 못하면 메시지가 표시됩니다. 결과 void에서는 성공할 수 없습니다. 좌표를 비교해보세요.
-- MoveOff는 이 명령의 주요 단계를 비활성화하고, MoveOn는 다시 활성화합니다. PMove 동작이 꺼진 상태에서도 여전히 한계까지 기다릴 수 있습니다.
-
-<a name="uo-pmove-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-pmove-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
-
-```csharp
-UO.Print("Calling UO.PMove");
-UO.PMove((UO.GetX() + 1), UO.GetY());
-```
-
-<a name="uo-pmove-1-다음-셀-전달---직접-스크립트"></a>
-#### 1. 다음 셀 전달 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- x/y는 목적지를 지정합니다. MoveOn는 주요 단계를 활성화합니다.
-- PMove는 숫자를 반환하지 않습니다. 위치를 별도로 읽습니다.
-
-```csharp
-var x = UO.GetX() + 1;
-var y = UO.GetY();
-UO.MoveOn();
-UO.PMove(x, y);
-UO.Print("X=" + Convert.ToString(UO.GetX()));
-```
-
-<a name="uo-pmove-2-좌표별-결과-확인---스크립트-기능"></a>
-#### 2. 좌표별 결과 확인 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 1445/1690를 접근 가능한 지점으로 바꾸세요.
-- 검사는 두 좌표를 모두 비교합니다. UO.PMove(...)인 경우에는 장치가 적합하지 않습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var x = 1445;
-    var y = 1690;
-    UO.PMove(x, y);
-    if (Truth(UO.GetX() == x) && Truth(UO.GetY() == y))
-    {
-        UO.Print("Exact XY reached");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-pmove-3-세-번째-인수와-호환되는-형식은-스크립트-클래스입니다"></a>
-#### 3. 세 번째 인수와 호환되는 형식은 스크립트 클래스입니다.
-
-**매개변수와 실행 흐름:**
-
-- X/Y는 현재와 동일하므로 갈 필요가 없습니다.
-- z=20는 무시되어 최상층으로 올라가지 않습니다. 이를 위해서는 실제 계단 지점이 있는 MoveXYZ가 필요합니다.
-
-<a name="uo-pmove-표준-주행-속도"></a>
-### 표준 주행 속도
-
-최소 걸음 간격: 걷기 - 걷기 400 ms, 달리기 200 ms; 라이딩 - 걷기 200 ms, 달리기 100 ms.
-
-이는 샤드에 대해 자동으로 정의된 설정이 아닌 표준 클라이언트 제한입니다. 서버 속도와 비행 모드는 별도로 계산됩니다. 스크립트 타이머는 이동 속도를 늦출 수 있지만 이러한 제한을 줄이지는 않습니다.
-
-단계, 경로, Follow, 마우스/키 제어 및 지도는 캐릭터의 공유 대기열을 사용합니다. 서버가 경로를 바꾸거나 방향을 바꾸거나 위치를 조정해도 걸음 요청 후 남은 일시정지는 취소되지 않습니다. 지연 후에는 손실된 프레임을 보상할 빠른 버스트가 없습니다. 확인을 기다리는 동안 장애물, 의사소통 불량으로 인해 움직임이 느려질 수 있습니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        UO.PMove(UO.GetX(), UO.GetY(), 20);
-        UO.Print("Actual Z=" + Convert.ToString(UO.GetZ()));
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-predicteddirection"></a>
-## UO.PredictedDirection
-
-[Українська](UO-Topic-movement#uo-predicteddirection) · [Русский](RU-UO-Topic-movement#uo-predicteddirection) · [English](EN-UO-Topic-movement#uo-predicteddirection) · [Deutsch](DE-UO-Topic-movement#uo-predicteddirection) · [Français](FR-UO-Topic-movement#uo-predicteddirection) · [Italiano](IT-UO-Topic-movement#uo-predicteddirection) · [Español](ES-UO-Topic-movement#uo-predicteddirection) · [繁體中文](ZH-TW-UO-Topic-movement#uo-predicteddirection) · [日本語](JA-UO-Topic-movement#uo-predicteddirection) · [한국어](KO-UO-Topic-movement#uo-predicteddirection)
-
-<a name="uo-predicteddirection-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-int UO.PredictedDirection();
-```
-
-캐릭터가 이미 대기 중인 단계 이후에 예상되는 방향을 읽습니다.
-
-<a name="uo-predicteddirection-매개변수"></a>
-### 매개변수
-
-매개변수가 없습니다.
-
-<a name="uo-predicteddirection-반환값"></a>
-### 반환값
-
-int 방향 0..7, 실행 비트 없음. 0 - 북쪽 또는 문자가 없습니다.
-
-<a name="uo-predicteddirection-동작"></a>
-### 동작
-
-- 구문에 표시된 함수만 인수가 없는 UO입니다. 목표, serial, type, 목표, 거리 또는 시간 제한 매개변수가 없습니다. bool, ID이 아닌 숫자 또는 타일 표기: 1는 목표 달성을 의미하지 않습니다.
-- GetEndPosition는 이미 마지막으로 추가된 모바일의 X/Y/Z/방향을 읽습니다.Step. 대기열이 비어 있으면 캐릭터의 현재 위치/방향을 읽습니다. 이는 O(1) 읽기입니다. 단계가 검색되지 않고, 모션과 패킷이 전송되지 않고, 경로가 계산되지 않고, 명령이 성취를 기다리지 않습니다.
-- 세계 방향: 0 북쪽, 1 북동쪽, 2 동쪽, 3 남동쪽, 4 남쪽, 5 남서쪽, 6 서쪽, 7 북서쪽. 화면은 아이소메트릭입니다. Direction.Mask는 실행 플래그를 제거합니다. 속도가 돌아오지 않습니다.
-- 이는 확정된 도착이 아닌 현지 예보입니다. 새로운/완료된 단계, 서버 오류, 대기열 삭제 또는 순간 이동으로 인해 변경될 수 있습니다. 개별 구성요소 호출은 원자적이지 않습니다. X 일치는 Y/Z 일치 또는 서버 확인을 증명하지 않습니다.
-- Invoke는 게임 스레드에서 읽기를 수행합니다. 작업자 스레드는 관리자가 요청을 처리하기를 기다리고 있습니다. 스크립트를 취소하면 대기가 중단됩니다. 일시중지 및 추가 네트워크 요청은 추가되지 않습니다.
-- IPredictedMovementBridge가 없는 IApiBridge의 외부 구현은 현재 좌표/방향의 대체 판독값을 유지합니다. 클래식 UO은 대기열 인식 인터페이스를 구현합니다.
-
-<a name="uo-predicteddirection-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-predicteddirection-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-var result = UO.PredictedDirection();
-UO.Print("PredictedDirection: " + Convert.ToString(result));
-```
-
-<a name="uo-predicteddirection-1-하나의-구성요소-읽기---직접-스크립트"></a>
-#### 1. 하나의 구성요소 읽기 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 예측은 인수 없이 호출 하나를 저장합니다. Convert.ToString는 로그 번호의 형식을 지정합니다.
-
-```csharp
-var predicted = UO.PredictedDirection();
-UO.Print("Predicted: " + Convert.ToString(predicted));
-```
-
-<a name="uo-predicteddirection-2-예측-변화-관찰---스크립트-기능"></a>
-#### 2. 예측 변화 관찰 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- UO.Wait(100)는 100ms 동안 예제를 일시 중지합니다. 전후는 중간 움직임과도 일치할 수 있습니다. 이 판독값은 움직임을 시작하지 않습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.PredictedDirection();
-    await Delay(100);
-    var after = UO.PredictedDirection();
-    if (Truth(before != after))
-    {
-        UO.Print("Prediction changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-    }
-
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-predicteddirection-3-완전한-비교-기능---스크립트-클래스"></a>
-#### 3. 완전한 비교 기능 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- 예상 - 기본 명령에 대한 인수가 아닌 좌표/높이/방향의 예입니다. PredictionEquals는 UO.Self()를 확인하고 값을 한 번 읽고 같으면 1(조건 충족)을 반환하고, 그렇지 않으면 0(조건 충족되지 않음)을 반환합니다. 전체 기능 코드는 Main 아래에 표시됩니다. 하나의 구성요소가 일치한다고 해서 도착을 의미하는 것은 아닙니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(PredictionEquals(4)) == true))
-        {
-            UO.Print("Queued endpoint matches this component");
-        }
-        else
-        {
-            UO.Print("Different component or no player");
-        }
-
-        return null;
-    }
-
-    dynamic PredictionEquals(dynamic expected)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var predicted = UO.PredictedDirection();
-        return Truth(predicted == expected);
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-predictedx"></a>
-## UO.PredictedX
-
-[Українська](UO-Topic-movement#uo-predictedx) · [Русский](RU-UO-Topic-movement#uo-predictedx) · [English](EN-UO-Topic-movement#uo-predictedx) · [Deutsch](DE-UO-Topic-movement#uo-predictedx) · [Français](FR-UO-Topic-movement#uo-predictedx) · [Italiano](IT-UO-Topic-movement#uo-predictedx) · [Español](ES-UO-Topic-movement#uo-predictedx) · [繁體中文](ZH-TW-UO-Topic-movement#uo-predictedx) · [日本語](JA-UO-Topic-movement#uo-predictedx) · [한국어](KO-UO-Topic-movement#uo-predictedx)
-
-<a name="uo-predictedx-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-int UO.PredictedX();
-```
-
-캐릭터가 이미 대기 중인 단계 이후에 예측된 X 좌표를 읽습니다.
-
-<a name="uo-predictedx-매개변수"></a>
-### 매개변수
-
-매개변수가 없습니다.
-
-<a name="uo-predictedx-반환값"></a>
-### 반환값
-
-맵 셀의 int X. 0 - 유효한 좌표 또는 문자가 없습니다.
-
-<a name="uo-predictedx-동작"></a>
-### 동작
-
-- 구문에 표시된 함수만 인수가 없는 UO입니다. 목표, serial, type, 목표, 거리 또는 시간 제한 매개변수가 없습니다. bool, ID이 아닌 숫자 또는 타일 표기: 1는 목표 달성을 의미하지 않습니다.
-- GetEndPosition는 이미 마지막으로 추가된 모바일의 X/Y/Z/방향을 읽습니다.Step. 대기열이 비어 있으면 캐릭터의 현재 위치/방향을 읽습니다. 이는 O(1) 읽기입니다. 단계가 검색되지 않고, 모션과 패킷이 전송되지 않고, 경로가 계산되지 않고, 명령이 성취를 기다리지 않습니다.
-- X 및 Y는 컨테이너 검프 픽셀이 아닌 세계/지도 좌표입니다. Z - 층수가 아닌 높이입니다. 전체 경로의 배열이나 최종 대상이 아닌 단일 구성 요소가 반환됩니다.
-- 이는 확정된 도착이 아닌 현지 예보입니다. 새로운/완료된 단계, 서버 오류, 대기열 삭제 또는 순간 이동으로 인해 변경될 수 있습니다. 개별 구성요소 호출은 원자적이지 않습니다. X 일치는 Y/Z 일치 또는 서버 확인을 증명하지 않습니다.
-- Invoke는 게임 스레드에서 읽기를 수행합니다. 작업자 스레드는 관리자가 요청을 처리하기를 기다리고 있습니다. 스크립트를 취소하면 대기가 중단됩니다. 일시중지 및 추가 네트워크 요청은 추가되지 않습니다.
-- IPredictedMovementBridge가 없는 IApiBridge의 외부 구현은 현재 좌표/방향의 대체 판독값을 유지합니다. 클래식 UO은 대기열 인식 인터페이스를 구현합니다.
-
-<a name="uo-predictedx-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-predictedx-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-var result = UO.PredictedX();
-UO.Print("PredictedX: " + Convert.ToString(result));
-```
-
-<a name="uo-predictedx-1-하나의-구성요소-읽기---직접-스크립트"></a>
-#### 1. 하나의 구성요소 읽기 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 예측은 인수 없이 호출 하나를 저장합니다. Convert.ToString는 로그 번호의 형식을 지정합니다.
-
-```csharp
-var predicted = UO.PredictedX();
-UO.Print("Predicted: " + Convert.ToString(predicted));
-```
-
-<a name="uo-predictedx-2-예측-변화-관찰---스크립트-기능"></a>
-#### 2. 예측 변화 관찰 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- UO.Wait(100)는 100ms 동안 예제를 일시 중지합니다. 전후는 중간 움직임과도 일치할 수 있습니다. 이 판독값은 움직임을 시작하지 않습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.PredictedX();
-    await Delay(100);
-    var after = UO.PredictedX();
-    if (Truth(before != after))
-    {
-        UO.Print("Prediction changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-    }
-
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-predictedx-3-완전한-비교-기능---스크립트-클래스"></a>
-#### 3. 완전한 비교 기능 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- 예상 - 기본 명령에 대한 인수가 아닌 좌표/높이/방향의 예입니다. PredictionEquals는 UO.Self()를 확인하고 값을 한 번 읽고 같으면 1(조건 충족)을 반환하고, 그렇지 않으면 0(조건 충족되지 않음)을 반환합니다. 전체 기능 코드는 Main 아래에 표시됩니다. 하나의 구성요소가 일치한다고 해서 도착을 의미하는 것은 아닙니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(PredictionEquals(1445)) == true))
-        {
-            UO.Print("Queued endpoint matches this component");
-        }
-        else
-        {
-            UO.Print("Different component or no player");
-        }
-
-        return null;
-    }
-
-    dynamic PredictionEquals(dynamic expected)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var predicted = UO.PredictedX();
-        return Truth(predicted == expected);
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-predictedy"></a>
-## UO.PredictedY
-
-[Українська](UO-Topic-movement#uo-predictedy) · [Русский](RU-UO-Topic-movement#uo-predictedy) · [English](EN-UO-Topic-movement#uo-predictedy) · [Deutsch](DE-UO-Topic-movement#uo-predictedy) · [Français](FR-UO-Topic-movement#uo-predictedy) · [Italiano](IT-UO-Topic-movement#uo-predictedy) · [Español](ES-UO-Topic-movement#uo-predictedy) · [繁體中文](ZH-TW-UO-Topic-movement#uo-predictedy) · [日本語](JA-UO-Topic-movement#uo-predictedy) · [한국어](KO-UO-Topic-movement#uo-predictedy)
-
-<a name="uo-predictedy-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-int UO.PredictedY();
-```
-
-캐릭터가 이미 대기 중인 단계 이후에 예측된 Y 좌표를 읽습니다.
-
-<a name="uo-predictedy-매개변수"></a>
-### 매개변수
-
-매개변수가 없습니다.
-
-<a name="uo-predictedy-반환값"></a>
-### 반환값
-
-맵 셀의 int Y. 0 - 유효한 좌표 또는 문자가 없습니다.
-
-<a name="uo-predictedy-동작"></a>
-### 동작
-
-- 구문에 표시된 함수만 인수가 없는 UO입니다. 목표, serial, type, 목표, 거리 또는 시간 제한 매개변수가 없습니다. bool, ID이 아닌 숫자 또는 타일 표기: 1는 목표 달성을 의미하지 않습니다.
-- GetEndPosition는 이미 마지막으로 추가된 모바일의 X/Y/Z/방향을 읽습니다.Step. 대기열이 비어 있으면 캐릭터의 현재 위치/방향을 읽습니다. 이는 O(1) 읽기입니다. 단계가 검색되지 않고, 모션과 패킷이 전송되지 않고, 경로가 계산되지 않고, 명령이 성취를 기다리지 않습니다.
-- X 및 Y는 컨테이너 검프 픽셀이 아닌 세계/지도 좌표입니다. Z - 층수가 아닌 높이입니다. 전체 경로의 배열이나 최종 대상이 아닌 단일 구성 요소가 반환됩니다.
-- 이는 확정된 도착이 아닌 현지 예보입니다. 새로운/완료된 단계, 서버 오류, 대기열 삭제 또는 순간 이동으로 인해 변경될 수 있습니다. 개별 구성요소 호출은 원자적이지 않습니다. X 일치는 Y/Z 일치 또는 서버 확인을 증명하지 않습니다.
-- Invoke는 게임 스레드에서 읽기를 수행합니다. 작업자 스레드는 관리자가 요청을 처리하기를 기다리고 있습니다. 스크립트를 취소하면 대기가 중단됩니다. 일시중지 및 추가 네트워크 요청은 추가되지 않습니다.
-- IPredictedMovementBridge가 없는 IApiBridge의 외부 구현은 현재 좌표/방향의 대체 판독값을 유지합니다. 클래식 UO은 대기열 인식 인터페이스를 구현합니다.
-
-<a name="uo-predictedy-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-predictedy-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-var result = UO.PredictedY();
-UO.Print("PredictedY: " + Convert.ToString(result));
-```
-
-<a name="uo-predictedy-1-하나의-구성요소-읽기---직접-스크립트"></a>
-#### 1. 하나의 구성요소 읽기 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 예측은 인수 없이 호출 하나를 저장합니다. Convert.ToString는 로그 번호의 형식을 지정합니다.
-
-```csharp
-var predicted = UO.PredictedY();
-UO.Print("Predicted: " + Convert.ToString(predicted));
-```
-
-<a name="uo-predictedy-2-예측-변화-관찰---스크립트-기능"></a>
-#### 2. 예측 변화 관찰 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- UO.Wait(100)는 100ms 동안 예제를 일시 중지합니다. 전후는 중간 움직임과도 일치할 수 있습니다. 이 판독값은 움직임을 시작하지 않습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.PredictedY();
-    await Delay(100);
-    var after = UO.PredictedY();
-    if (Truth(before != after))
-    {
-        UO.Print("Prediction changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-    }
-
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-predictedy-3-완전한-비교-기능---스크립트-클래스"></a>
-#### 3. 완전한 비교 기능 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- 예상 - 기본 명령에 대한 인수가 아닌 좌표/높이/방향의 예입니다. PredictionEquals는 UO.Self()를 확인하고 값을 한 번 읽고 같으면 1(조건 충족)을 반환하고, 그렇지 않으면 0(조건 충족되지 않음)을 반환합니다. 전체 기능 코드는 Main 아래에 표시됩니다. 하나의 구성요소가 일치한다고 해서 도착을 의미하는 것은 아닙니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(PredictionEquals(1690)) == true))
-        {
-            UO.Print("Queued endpoint matches this component");
-        }
-        else
-        {
-            UO.Print("Different component or no player");
-        }
-
-        return null;
-    }
-
-    dynamic PredictionEquals(dynamic expected)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var predicted = UO.PredictedY();
-        return Truth(predicted == expected);
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-predictedz"></a>
-## UO.PredictedZ
-
-[Українська](UO-Topic-movement#uo-predictedz) · [Русский](RU-UO-Topic-movement#uo-predictedz) · [English](EN-UO-Topic-movement#uo-predictedz) · [Deutsch](DE-UO-Topic-movement#uo-predictedz) · [Français](FR-UO-Topic-movement#uo-predictedz) · [Italiano](IT-UO-Topic-movement#uo-predictedz) · [Español](ES-UO-Topic-movement#uo-predictedz) · [繁體中文](ZH-TW-UO-Topic-movement#uo-predictedz) · [日本語](JA-UO-Topic-movement#uo-predictedz) · [한국어](KO-UO-Topic-movement#uo-predictedz)
-
-<a name="uo-predictedz-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-int UO.PredictedZ();
-```
-
-캐릭터가 이미 대기열에 넣은 단계 이후에 예측된 Z 높이를 읽습니다.
-
-<a name="uo-predictedz-매개변수"></a>
-### 매개변수
-
-매개변수가 없습니다.
-
-<a name="uo-predictedz-반환값"></a>
-### 반환값
-
-int Z, 기호 높이 -128..127; 음수 값이 유지됩니다. 0 - 허용되는 키 또는 문자 없음.
-
-<a name="uo-predictedz-동작"></a>
-### 동작
-
-- 구문에 표시된 함수만 인수가 없는 UO입니다. 목표, serial, type, 목표, 거리 또는 시간 제한 매개변수가 없습니다. bool, ID이 아닌 숫자 또는 타일 표기: 1는 목표 달성을 의미하지 않습니다.
-- GetEndPosition는 이미 마지막으로 추가된 모바일의 X/Y/Z/방향을 읽습니다.Step. 대기열이 비어 있으면 캐릭터의 현재 위치/방향을 읽습니다. 이는 O(1) 읽기입니다. 단계가 검색되지 않고, 모션과 패킷이 전송되지 않고, 경로가 계산되지 않고, 명령이 성취를 기다리지 않습니다.
-- X 및 Y는 컨테이너 검프 픽셀이 아닌 세계/지도 좌표입니다. Z - 층수가 아닌 높이입니다. 전체 경로의 배열이나 최종 대상이 아닌 단일 구성 요소가 반환됩니다.
-- 이는 확정된 도착이 아닌 현지 예보입니다. 새로운/완료된 단계, 서버 오류, 대기열 삭제 또는 순간 이동으로 인해 변경될 수 있습니다. 개별 구성요소 호출은 원자적이지 않습니다. X 일치는 Y/Z 일치 또는 서버 확인을 증명하지 않습니다.
-- Invoke는 게임 스레드에서 읽기를 수행합니다. 작업자 스레드는 관리자가 요청을 처리하기를 기다리고 있습니다. 스크립트를 취소하면 대기가 중단됩니다. 일시중지 및 추가 네트워크 요청은 추가되지 않습니다.
-- IPredictedMovementBridge가 없는 IApiBridge의 외부 구현은 현재 좌표/방향의 대체 판독값을 유지합니다. 클래식 UO은 대기열 인식 인터페이스를 구현합니다.
-
-<a name="uo-predictedz-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-predictedz-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-var result = UO.PredictedZ();
-UO.Print("PredictedZ: " + Convert.ToString(result));
-```
-
-<a name="uo-predictedz-1-하나의-구성요소-읽기---직접-스크립트"></a>
-#### 1. 하나의 구성요소 읽기 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 예측은 인수 없이 호출 하나를 저장합니다. Convert.ToString는 로그 번호의 형식을 지정합니다.
-
-```csharp
-var predicted = UO.PredictedZ();
-UO.Print("Predicted: " + Convert.ToString(predicted));
-```
-
-<a name="uo-predictedz-2-예측-변화-관찰---스크립트-기능"></a>
-#### 2. 예측 변화 관찰 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- UO.Wait(100)는 100ms 동안 예제를 일시 중지합니다. 전후는 중간 움직임과도 일치할 수 있습니다. 이 판독값은 움직임을 시작하지 않습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.PredictedZ();
-    await Delay(100);
-    var after = UO.PredictedZ();
-    if (Truth(before != after))
-    {
-        UO.Print("Prediction changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-    }
-
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-predictedz-3-완전한-비교-기능---스크립트-클래스"></a>
-#### 3. 완전한 비교 기능 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- 예상 - 기본 명령에 대한 인수가 아닌 좌표/높이/방향의 예입니다. PredictionEquals는 UO.Self()를 확인하고 값을 한 번 읽고 같으면 1(조건 충족)을 반환하고, 그렇지 않으면 0(조건 충족되지 않음)을 반환합니다. 전체 기능 코드는 Main 아래에 표시됩니다. 하나의 구성요소가 일치한다고 해서 도착을 의미하는 것은 아닙니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(PredictionEquals(-4)) == true))
-        {
-            UO.Print("Queued endpoint matches this component");
-        }
-        else
-        {
-            UO.Print("Different component or no player");
-        }
-
-        return null;
-    }
-
-    dynamic PredictionEquals(dynamic expected)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var predicted = UO.PredictedZ();
-        return Truth(predicted == expected);
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

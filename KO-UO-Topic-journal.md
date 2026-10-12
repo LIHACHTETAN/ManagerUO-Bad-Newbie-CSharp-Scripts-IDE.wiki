@@ -13,8 +13,8 @@
 | Journal | [UO.Journal](KO-UO-Topic-journal#uo-journal) |
 | InJournal | [UO.InJournal](KO-UO-Topic-journal#uo-injournal) |
 | InJournalBetweenTimes | [UO.InJournalBetweenTimes](KO-UO-Topic-journal#uo-injournalbetweentimes) |
-| WaitJournalLine | [UO.WaitJournalLine](KO-UO-Topic-journal#uo-waitjournalline) |
-| System Journal | [UO.AddToSystemJournal](KO-UO-Topic-journal#uo-addtosystemjournal) · [UO.AddToSystemJournalEx](KO-UO-Topic-journal#uo-addtosystemjournalex) · [UO.ClearSystemJournal](KO-UO-Topic-journal#uo-clearsystemjournal) · [UO.WaitJournalLineSystem](KO-UO-Topic-journal#uo-waitjournallinesystem) |
+| WaitJournalLine | [UO.WaitJournalLine](KO-UO-Topic-journal-Part-2#uo-waitjournalline) |
+| System Journal | [UO.AddToSystemJournal](KO-UO-Topic-journal#uo-addtosystemjournal) · [UO.AddToSystemJournalEx](KO-UO-Topic-journal#uo-addtosystemjournalex) · [UO.ClearSystemJournal](KO-UO-Topic-journal#uo-clearsystemjournal) · [UO.WaitJournalLineSystem](KO-UO-Topic-journal-Part-2#uo-waitjournallinesystem) |
 | Journal Ignore | [UO.AddJournalIgnore](KO-UO-Topic-journal#uo-addjournalignore) · [UO.ClearJournalIgnore](KO-UO-Topic-journal#uo-clearjournalignore) |
 | Journal Color | [UO.JournalColor](KO-UO-Topic-journal#uo-journalcolor) · [UO.GetJournalColor](KO-UO-Topic-journal#uo-getjournalcolor) |
 | Journal Serial | [UO.JournalSerial](KO-UO-Topic-journal#uo-journalserial) · [UO.GetJournalSerial](KO-UO-Topic-journal#uo-getjournalserial) |
@@ -30,7 +30,7 @@
 
 ### Waiting
 
-[UO.WaitJournalLine](KO-UO-Topic-journal#uo-waitjournalline) · [UO.WaitJournalLineSystem](KO-UO-Topic-journal#uo-waitjournallinesystem) · [UO.WaitingForJournalText](KO-UO-Topic-journal#uo-waitingforjournaltext)
+[UO.WaitJournalLine](KO-UO-Topic-journal-Part-2#uo-waitjournalline) · [UO.WaitJournalLineSystem](KO-UO-Topic-journal-Part-2#uo-waitjournallinesystem) · [UO.WaitingForJournalText](KO-UO-Topic-journal-Part-2#uo-waitingforjournaltext)
 
 ### 시스템 Journal
 
@@ -69,7 +69,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.WaitJournalLine
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-journal#uo-waitjournalline)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-journal-Part-2#uo-waitjournalline)
 
 ```csharp
 var started = Now();
@@ -86,6 +86,10 @@ else
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
+## 참조 구성
+
+[1](KO-UO-Topic-journal) · [2](KO-UO-Topic-journal-Part-2)
+
 ## 전체 명령 참조
 
 ---
@@ -99,7 +103,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C# 시그니처
 
 ```csharp
-void UO.AddJournalIgnore(object? arg0);
+void UO.AddJournalIgnore(object? str);
 ```
 
 ClassicUO 게임 로그 항목에 대한 로컬 텍스트 필터를 추가합니다.
@@ -107,7 +111,7 @@ ClassicUO 게임 로그 항목에 대한 로컬 텍스트 필터를 추가합니
 <a name="uo-addjournalignore-매개변수"></a>
 ### 매개변수
 
-- `Convert.ToString` - 저널 항목의 텍스트에서 검색할 비어 있지 않은 텍스트 조각입니다.
+- `str` - 저널 항목의 텍스트에서 검색할 비어 있지 않은 텍스트 조각입니다.
 
 <a name="uo-addjournalignore-반환값"></a>
 ### 반환값
@@ -155,8 +159,8 @@ UO.AddJournalIgnore("You see");
 - 필터는 대소문자를 구분하지 않는 하위 문자열을 검색합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var phrase = "vendor";
     UO.AddJournalIgnore(phrase);
@@ -172,7 +176,7 @@ async Task<object?> RunScenarioAsync()
 - 여러 통화를 하면 독립적인 텍스트 필터가 추가됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -189,7 +193,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddJournalIgnore("You see");
         UO.AddJournalIgnore("vendor");
@@ -197,6 +201,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addjournalignore-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-addjournalignore-uoaddjournalignorestr--uoaddjournalignoreany"></a>
+#### `UO.AddJournalIgnore(str)` — `UO.AddJournalIgnore(Any)`
+
+**매개변수:** `str` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-0#helper-00bbd67be8deef42).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddJournalIgnore`](KO-Runtime-Helpers-1#helper-18f04ebe48a83b58): `bridge.AddJournalIgnore(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "addjournalignore": bridge.AddJournalIgnore(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -209,7 +239,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.AddToJournal(object? arg0);
+void UO.AddToJournal(object? text);
 ```
 
 스크립트 진행 또는 중지 조건에 대한 로컬 메시지를 표시합니다. 보시다시피 다른 플레이어는 아닙니다.
@@ -267,8 +297,8 @@ UO.AddToJournal("Processed item entries: " + Convert.ToString(processed));
 - 캐릭터의 무게와 최대값을 읽어옵니다. 0/알 수 없는 최대값은 과부하로 간주되지 않습니다. 무게가 최대값보다 크면 한 줄이 인쇄되고 Main이 끝납니다. 물건은 버리지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -292,7 +322,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main은 가중치를 기억하고 1000 밀리초를 기다린 후 완전히 선언된 ReportWeight를 호출합니다. 보조자는 무게가 변경된 경우에만 인쇄하고 다음 점검을 위해 새 무게를 반환합니다. 그 자체로는 무한 루프를 생성하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -309,7 +339,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -331,6 +361,38 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addtojournal-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-addtojournal-uoaddtojournaltext--uoaddtojournalany"></a>
+#### `UO.AddToJournal(text)` — `UO.AddToJournal(Any)`
+
+**매개변수:** `text` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-6#helper-6a597fd08c5390b6).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "addtojournal":
+
+                case "addtosystemjournal":
+
+                case "clientprint":
+
+                    SystemMessage(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-addtosystemjournal"></a>
@@ -342,7 +404,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.AddToSystemJournal(object? arg0);
+void UO.AddToSystemJournal(object? text);
 ```
 
 스크립트 진행 또는 중지 조건에 대한 로컬 메시지를 표시합니다. 보시다시피 다른 플레이어는 아닙니다.
@@ -400,8 +462,8 @@ UO.AddToSystemJournal("Processed item entries: " + Convert.ToString(processed));
 - 캐릭터의 무게와 최대값을 읽어옵니다. 0/알 수 없는 최대값은 과부하로 간주되지 않습니다. 무게가 최대값보다 크면 한 줄이 인쇄되고 Main이 끝납니다. 물건은 버리지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -425,7 +487,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main은 가중치를 기억하고 1000 밀리초를 기다린 후 완전히 선언된 ReportWeight를 호출합니다. 보조자는 무게가 변경된 경우에만 인쇄하고 다음 점검을 위해 새 무게를 반환합니다. 그 자체로는 무한 루프를 생성하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -442,7 +504,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -464,6 +526,38 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addtosystemjournal-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-addtosystemjournal-uoaddtosystemjournaltext--uoaddtosystemjournalany"></a>
+#### `UO.AddToSystemJournal(text)` — `UO.AddToSystemJournal(Any)`
+
+**매개변수:** `text` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-E#helper-ebbffb998462ea08).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "addtojournal":
+
+                case "addtosystemjournal":
+
+                case "clientprint":
+
+                    SystemMessage(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-addtosystemjournalex"></a>
@@ -475,7 +569,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.AddToSystemJournalEx(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+void UO.AddToSystemJournalEx(object? text, object? textColor, object? bgColor, object? fontSize, object? fontName);
 ```
 
 게임 창에 로컬 라인을 출력하고 지정된 디자인의 대략적인 표시를 기록합니다. 구별 가능한 스크립트 진단 메시지에 유용합니다.
@@ -483,10 +577,10 @@ void UO.AddToSystemJournalEx(object? arg0, object? arg1, object? arg2, object? a
 <a name="uo-addtosystemjournalex-매개변수"></a>
 ### 매개변수
 
-- `TextColor` — UO hue가 아닌 0xRRGGBB 형식의 텍스트 색상입니다. 알파 채널은 사용되지 않습니다. 예 0xFF8800 - 주황색; 엔진은 UO 팔레트에서 가장 가까운 색상을 선택합니다.
-- `BGColor` - 음수 - 기본 배경; 음수가 아닌 - RGB 0xRRGGBB. 요청한 배경은 IDE의 출력에 기록되지만 게임 창에는 선 뒤에 별도의 색상이 지정된 사각형이 그려지지 않습니다.
-- `FontSize` — 요청된 크기(포인트): <= 0 값이 10로 대체된 다음 4..72 범위가 적용됩니다. 게임 글꼴 번호는 (크기 + 1) / 3로 정수로 계산됩니다. 게임 창에는 정확한 바탕 화면 크기가 없습니다.
-- `FontName` — 출력 IDE에 디자인 정보를 쓰는 글꼴 이름입니다. 가장자리 주변의 공백이 제거됩니다. 빈 값은 Consolas를 의미합니다. 이 명령은 임의의 Windows 글꼴을 게임 창에 로드하지 않습니다.
+- `textColor` — UO hue가 아닌 0xRRGGBB 형식의 텍스트 색상입니다. 알파 채널은 사용되지 않습니다. 예 0xFF8800 - 주황색; 엔진은 UO 팔레트에서 가장 가까운 색상을 선택합니다.
+- `bgColor` - 음수 - 기본 배경; 음수가 아닌 - RGB 0xRRGGBB. 요청한 배경은 IDE의 출력에 기록되지만 게임 창에는 선 뒤에 별도의 색상이 지정된 사각형이 그려지지 않습니다.
+- `fontSize` — 요청된 크기(포인트): <= 0 값이 10로 대체된 다음 4..72 범위가 적용됩니다. 게임 글꼴 번호는 (크기 + 1) / 3로 정수로 계산됩니다. 게임 창에는 정확한 바탕 화면 크기가 없습니다.
+- `fontName` — 출력 IDE에 디자인 정보를 쓰는 글꼴 이름입니다. 가장자리 주변의 공백이 제거됩니다. 빈 값은 Consolas를 의미합니다. 이 명령은 임의의 Windows 글꼴을 게임 창에 로드하지 않습니다.
 
 <a name="uo-addtosystemjournalex-반환값"></a>
 ### 반환값
@@ -536,8 +630,8 @@ UO.AddToSystemJournalEx("Route started", 0xFF8800, -1, 12, "Consolas");
 - 0x112233의 양수 BGColor 값은 IDE에 백그라운드 요청을 저장합니다. FontSize=0 10가 사용되는 경우 빈 FontName가 Consolas가 됩니다. 게임 창에서는 이 매개변수에 따라 배경이 칠해지지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddToSystemJournalEx("Formatting details", 0x33AAFF, 0x112233, 0, "");
     return null;
@@ -552,7 +646,7 @@ async Task<object?> RunScenarioAsync()
 - ReportCount는 완전히 선언된 절차입니다. 수량의 변화만 보고하며, 증가하는 경우 녹색 RGB을 선택하고 감소하는 경우 빨간색을 선택합니다. 다음 비교를 위해 새 수량을 반환합니다. 결과는 AddToSystemJournalEx가 아닌 ReportCount에 속합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -569,7 +663,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = 10;
         previous = ReportCount(previous, 12);
@@ -596,6 +690,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addtosystemjournalex-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-addtosystemjournalex-uoaddtosystemjournalextext-textcolor-bgcolor-fontsize-fontname--uoaddtosystemjournalexanyanyanyanyany"></a>
+#### `UO.AddToSystemJournalEx(text, textColor, bgColor, fontSize, fontName)` — `UO.AddToSystemJournalEx(Any,Any,Any,Any,Any)`
+
+**매개변수:** `text` (Any), `textColor` (Any), `bgColor` (Any), `fontSize` (Any), `fontName` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-C#helper-cefdce47724a7b30).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PrintFormattedJournal`](KO-Runtime-Helpers-8#helper-8981d83be496a9f8): `bridge.PrintFormattedJournal(Text(0), Arg(1), Arg(2), Arg(3), Text(4))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "addtosystemjournalex":
+
+                    bridge.PrintFormattedJournal(Text(0), Arg(1), Arg(2), Arg(3), Text(4)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-changejournallength"></a>
@@ -607,7 +730,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.ChangeJournalLength(object? arg0);
+void UO.ChangeJournalLength(object? newLength);
 ```
 
 유지되는 클라이언트 로그 기록 제한을 변경합니다.
@@ -663,8 +786,8 @@ UO.ChangeJournalLength(100);
 - 제한이 줄어들면 오래된 항목이 삭제됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ChangeJournalLength(1);
     return null;
@@ -679,7 +802,7 @@ async Task<object?> RunScenarioAsync()
 - 로그를 지우는 대신 0이 1로 정규화됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -696,13 +819,39 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ChangeJournalLength(0);
         return null;
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-changejournallength-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-changejournallength-uochangejournallengthnewlength--uochangejournallengthany"></a>
+#### `UO.ChangeJournalLength(newLength)` — `UO.ChangeJournalLength(Any)`
+
+**매개변수:** `newLength` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-F#helper-fe4fd1249a6c11f9).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, 100)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLength`](KO-Runtime-Helpers-3#helper-3faa5230498c7973): `bridge.SetJournalLength(state.JournalLength)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "changejournallength": state.JournalLength = Math.Max(1, Arg(0, 100)); bridge.SetJournalLength(state.JournalLength); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -776,8 +925,8 @@ UO.Print("Search matches after clear: " + Convert.ToString(count));
 - 일반적으로 타임스탬프는 오래된 메시지를 제외하는 데 충분합니다. 정리는 다른 스크립트에도 영향을 미칩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClearJournal();
     var started = Now();
@@ -796,7 +945,7 @@ async Task<object?> RunScenarioAsync()
 - 텍스트 변수는 이전에 읽은 복사본을 저장하며 GetFoundedText는 이미 지워졌습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -813,7 +962,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = UO.Journal(0);
         UO.ClearJournal();
@@ -823,6 +972,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearjournal-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-clearjournal-uoclearjournal--uoclearjournal"></a>
+#### `UO.ClearJournal()` — `UO.ClearJournal()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-0#helper-062ccd5908b91ff8).
+- [`InjectionScript.Runtime.InjectionApiUO.DeleteJournal`](KO-Runtime-Helpers-9#helper-9e196c36580c027b): `DeleteJournal()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearjournal": DeleteJournal(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -891,8 +1065,8 @@ UO.ClearJournalIgnore();
 - You see 텍스트가 다시 표시되도록 허용합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddJournalIgnore("You see");
     UO.ClearJournalIgnore();
@@ -908,7 +1082,7 @@ async Task<object?> RunScenarioAsync()
 - 빈 세트를 지우는 것은 허용되며 새 설정을 생성하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -925,7 +1099,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearJournalIgnore();
         UO.ClearJournalIgnore();
@@ -933,6 +1107,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearjournalignore-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-clearjournalignore-uoclearjournalignore--uoclearjournalignore"></a>
+#### `UO.ClearJournalIgnore()` — `UO.ClearJournalIgnore()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-1#helper-10fd624dfcfa2ea5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearJournalIgnore`](KO-Runtime-Helpers-5#helper-51362c06d1211035): `bridge.ClearJournalIgnore()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearjournalignore": bridge.ClearJournalIgnore(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1006,8 +1205,8 @@ UO.Print("Search matches after clear: " + Convert.ToString(count));
 - 일반적으로 타임스탬프는 오래된 메시지를 제외하는 데 충분합니다. 정리는 다른 스크립트에도 영향을 미칩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClearSystemJournal();
     var started = Now();
@@ -1026,7 +1225,7 @@ async Task<object?> RunScenarioAsync()
 - 텍스트 변수는 이전에 읽은 복사본을 저장하며 GetFoundedText는 이미 지워졌습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1043,7 +1242,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = UO.Journal(0);
         UO.ClearSystemJournal();
@@ -1053,6 +1252,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearsystemjournal-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-clearsystemjournal-uoclearsystemjournal--uoclearsystemjournal"></a>
+#### `UO.ClearSystemJournal()` — `UO.ClearSystemJournal()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-E#helper-edcc14212f74c013).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DeleteSystemJournal`](KO-Runtime-Helpers-A#helper-a39e54070f27000e): `bridge.DeleteSystemJournal()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SelectJournalEntry`](KO-Runtime-Helpers-F#helper-f235666fb4823fd4): `SelectJournalEntry(null)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearsystemjournal": bridge.DeleteSystemJournal(); SelectJournalEntry(null); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1066,7 +1291,7 @@ class ScriptScenario
 
 ```csharp
 void UO.DeleteJournal();
-void UO.DeleteJournal(object? arg0);
+void UO.DeleteJournal(object? text);
 ```
 
 공유 로컬 로그에서 줄을 제거합니다.
@@ -1127,8 +1352,8 @@ UO.Print("Search matches after clear: " + Convert.ToString(count));
 - 일반적으로 타임스탬프는 오래된 메시지를 제외하는 데 충분합니다. 정리는 다른 스크립트에도 영향을 미칩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.DeleteJournal();
     var started = Now();
@@ -1147,7 +1372,7 @@ async Task<object?> RunScenarioAsync()
 - 텍스트 변수는 이전에 읽은 복사본을 저장하며 GetFoundedText는 이미 지워졌습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1164,7 +1389,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = UO.Journal(0);
         UO.DeleteJournal();
@@ -1188,6 +1413,57 @@ UO.DeleteJournal("notice|warning");
 var found = UO.InJournal("notice|warning", -1);
 UO.Print(Convert.ToString(found));
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-deletejournal-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-deletejournal-uodeletejournal--uodeletejournal"></a>
+#### `UO.DeleteJournal()` — `UO.DeleteJournal()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.DeleteJournal`](KO-Runtime-Helpers-9#helper-9e196c36580c027b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DeleteJournal`](KO-Runtime-Helpers-F#helper-fda6a446931d9cc3): `bridge.DeleteJournal()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SelectJournalEntry`](KO-Runtime-Helpers-F#helper-f235666fb4823fd4): `SelectJournalEntry(null)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void DeleteJournal()
+
+        {
+
+            bridge.DeleteJournal();
+
+            SelectJournalEntry(null);
+
+        }
+```
+
+<a name="uo-deletejournal-uodeletejournaltext--uodeletejournalany"></a>
+#### `UO.DeleteJournal(text)` — `UO.DeleteJournal(Any)`
+
+**매개변수:** `text` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.DeleteJournal`](KO-Runtime-Helpers-7#helper-71e8848d1c868570).
+- [`InjectionScript.Runtime.InjectionApiUO.DeleteJournal`](KO-Runtime-Helpers-6#helper-64562784cdf6cc56): `DeleteJournal((string)text)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void DeleteJournal(InjectionValue text) => DeleteJournal((string)text);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1273,8 +1549,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 문자열에 여러 옵션이 포함된 경우 순서대로 첫 번째로 일치하는 패턴이 반환됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.InJournal("mining|ore|empty", -1) > 0))
     {
@@ -1297,7 +1573,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Journal 이후의 새로운 getter 호출은 더 이상 이전 패턴을 설명하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1314,7 +1590,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success|failed") > 0))
         {
@@ -1329,6 +1605,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-foundedparamid-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-foundedparamid-uofoundedparamid--uofoundedparamid"></a>
+#### `UO.FoundedParamId()` — `UO.FoundedParamId()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-E#helper-e2e42de373948061).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "foundedparamid":
+
+                    return new InjectionValue(foundedTextId >= 0 ? foundedTextId : 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1407,8 +1709,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 색인 검사를 통해 레코드가 없는지와 유효한 null 또는 빈 필드를 구별할 수 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -1433,7 +1735,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 저장된 var는 새로 검색하거나 메시지를 지우거나 수신해도 변경되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1450,7 +1752,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -1465,6 +1767,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtext-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getfoundedtext-uogetfoundedtext--uogetfoundedtext"></a>
+#### `UO.GetFoundedText()` — `UO.GetFoundedText()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `string` / `String`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedText`](KO-Runtime-Helpers-5#helper-58d03a841356c8d0).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetFoundedText() => selectedJournalEntry?.Text ?? string.Empty;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1543,8 +1869,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 색인 검사를 통해 레코드가 없는지와 유효한 null 또는 빈 필드를 구별할 수 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -1569,7 +1895,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 저장된 var는 새로 검색하거나 메시지를 지우거나 수신해도 변경되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1586,7 +1912,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -1601,6 +1927,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtextcolor-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getfoundedtextcolor-uogetfoundedtextcolor--uogetfoundedtextcolor"></a>
+#### `UO.GetFoundedTextColor()` — `UO.GetFoundedTextColor()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `string` / `String`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextColor`](KO-Runtime-Helpers-2#helper-2b2c43d5b6c03355).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetFoundedTextColor() => selectedJournalEntry != null ? $"0x{selectedJournalEntry.Color:X4}" : "0x0000";
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1686,8 +2036,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 문자열에 여러 옵션이 포함된 경우 순서대로 첫 번째로 일치하는 패턴이 반환됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.InJournal("mining|ore|empty", -1) > 0))
     {
@@ -1710,7 +2060,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Journal 이후의 새로운 getter 호출은 더 이상 이전 패턴을 설명하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1727,7 +2077,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success|failed") > 0))
         {
@@ -1742,6 +2092,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtextid-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getfoundedtextid-uogetfoundedtextid--uogetfoundedtextid"></a>
+#### `UO.GetFoundedTextID()` — `UO.GetFoundedTextID()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextID`](KO-Runtime-Helpers-7#helper-74a835b808fee54b).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetFoundedTextID() => foundedTextId >= 0 ? foundedTextId : 0;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1820,8 +2194,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 유효한 항목에는 빈 텍스트가 허용됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     if (Truth(UO.GetFoundedTextIndex() >= 0))
@@ -1844,7 +2218,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 제거되면 이후가 증가하거나 -1가 될 수 있습니다. GetFoundedText에는 여전히 저장된 텍스트가 포함되어 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1861,7 +2235,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("needle") > 0))
         {
@@ -1877,6 +2251,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtextindex-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getfoundedtextindex-uogetfoundedtextindex--uogetfoundedtextindex"></a>
+#### `UO.GetFoundedTextIndex()` — `UO.GetFoundedTextIndex()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextIndex`](KO-Runtime-Helpers-7#helper-79dc02fd3f22786f).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetFoundedTextIndex() => selectedJournalEntry != null && bridge is IApiJournalReader reader
+
+            ? reader.FindJournalEntryIndex(selectedJournalEntry.Identity) : foundedTextIndex;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1955,8 +2355,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 색인 검사를 통해 레코드가 없는지와 유효한 null 또는 빈 필드를 구별할 수 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -1981,7 +2381,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 저장된 var는 새로 검색하거나 메시지를 지우거나 수신해도 변경되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1998,7 +2398,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -2013,6 +2413,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtextserial-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getfoundedtextserial-uogetfoundedtextserial--uogetfoundedtextserial"></a>
+#### `UO.GetFoundedTextSerial()` — `UO.GetFoundedTextSerial()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `string` / `String`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextSerial`](KO-Runtime-Helpers-7#helper-7bd938355a6f56f6).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetFoundedTextSerial() => selectedJournalEntry != null
+
+            ? $"0x{unchecked((uint)selectedJournalEntry.Serial):X8}" : "0x00000000";
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2091,8 +2517,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 색인 검사를 통해 레코드가 없는지와 유효한 null 또는 빈 필드를 구별할 수 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -2117,7 +2543,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 저장된 var는 새로 검색하거나 메시지를 지우거나 수신해도 변경되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2134,7 +2560,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -2150,6 +2576,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtexttimer-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getfoundedtexttimer-uogetfoundedtexttimer--uogetfoundedtexttimer"></a>
+#### `UO.GetFoundedTextTimer()` — `UO.GetFoundedTextTimer()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextTimer`](KO-Runtime-Helpers-1#helper-1ec5610288d63166).
+- [`InjectionScript.Runtime.InjectionApiUO.JournalEntryTime`](KO-Runtime-Helpers-D#helper-dc5c2005cb4a8ac5): `JournalEntryTime(selectedJournalEntry.Timestamp)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetFoundedTextTimer() => selectedJournalEntry != null ? JournalEntryTime(selectedJournalEntry.Timestamp) : 0;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getjournal"></a>
@@ -2161,7 +2612,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-string UO.GetJournal(object? arg0);
+string UO.GetJournal(object? index);
 ```
 
 현재 인덱스에 있는 줄의 텍스트를 읽고 GetFoundedText/Line*에 대한 해당 항목을 선택합니다.
@@ -2170,7 +2621,6 @@ string UO.GetJournal(object? arg0);
 ### 매개변수
 
 - `index` - 필수 int - 현재 색인: 0는 최신 줄을 의미하고, 1 - 이전 줄을 의미합니다. 메시지가 도착하면 인덱스가 이동됩니다. 이는 serial도 아니고 패턴의 ID 변형도 아니며 InJournal의 긍정적인 결과도 아닙니다.
-- `StringIndex` - 필수 int - 현재 색인: 0는 최신 줄을 의미하고, 1 - 이전 줄을 의미합니다. 메시지가 도착하면 인덱스가 이동됩니다. 이는 serial도 아니고 패턴의 ID 변형도 아니며 InJournal의 긍정적인 결과도 아닙니다.
 
 <a name="uo-getjournal-반환값"></a>
 ### 반환값
@@ -2224,8 +2674,8 @@ UO.Print(author + ": " + text);
 - 통화 간에 로그가 변경될 수 있습니다. 이미 발견된 행의 데이터에 대해서는 GetFoundedText를 사용하세요.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -2248,7 +2698,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 진단 출력이 로그에 추가될 때까지 테스트 결과를 저장합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2265,7 +2715,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = UO.GetJournal(0);
         var index = UO.LineIndex();
@@ -2286,6 +2736,40 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getjournal-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getjournal-uogetjournalindex--uogetjournalinteger"></a>
+#### `UO.GetJournal(index)` — `UO.GetJournal(Integer)`
+
+**매개변수:** `index` (Integer)
+
+**결과:** `string` / `String`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetJournalText`](KO-Runtime-Helpers-0#helper-06acf6150c9a526d).
+- [`InjectionScript.Runtime.InjectionApiUO.SelectJournalEntry`](KO-Runtime-Helpers-F#helper-f235666fb4823fd4): `SelectJournalEntry(ReadJournalSnapshot(index))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ReadJournalSnapshot`](KO-Runtime-Helpers-F#helper-f57873b3e2886c31): `ReadJournalSnapshot(index)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetJournalText(int index)
+
+        {
+
+            SelectJournalEntry(ReadJournalSnapshot(index));
+
+            return selectedJournalEntry?.Text ?? string.Empty;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getjournalcolor"></a>
@@ -2297,7 +2781,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-string UO.GetJournalColor(object? arg0);
+string UO.GetJournalColor(object? index);
 ```
 
 선택한 항목을 변경하지 않고 현재 인덱스에 있는 행의 hue 필드를 읽습니다.
@@ -2361,8 +2845,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 검색에서 선택한 항목 GetFoundedText/Line*은 변경되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -2385,7 +2869,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 현재 줄 0을 다시 읽으려면 명령을 다시 호출하세요. 이것은 이미 다른 항목일 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2402,7 +2886,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.GetJournalColor(0);
         UO.Wait(100);
@@ -2411,6 +2895,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getjournalcolor-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getjournalcolor-uogetjournalcolorindex--uogetjournalcolorinteger"></a>
+#### `UO.GetJournalColor(index)` — `UO.GetJournalColor(Integer)`
+
+**매개변수:** `index` (Integer)
+
+**결과:** `string` / `String`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.JournalColor`](KO-Runtime-Helpers-8#helper-83a282b59164d61f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalColor`](KO-Runtime-Helpers-D#helper-d9a8be7a6f1f9354): `bridge.JournalColor(index)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public string JournalColor(int index) => bridge.JournalColor(index);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2423,7 +2932,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-string UO.GetJournalSerial(object? arg0);
+string UO.GetJournalSerial(object? index);
 ```
 
 선택한 항목을 변경하지 않고 현재 인덱스에 있는 행의 serial 필드를 읽습니다.
@@ -2487,8 +2996,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 검색에서 선택한 항목 GetFoundedText/Line*은 변경되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -2511,7 +3020,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 현재 줄 0을 다시 읽으려면 명령을 다시 호출하세요. 이것은 이미 다른 항목일 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2528,7 +3037,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.GetJournalSerial(0);
         UO.Wait(100);
@@ -2537,6 +3046,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getjournalserial-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getjournalserial-uogetjournalserialindex--uogetjournalserialinteger"></a>
+#### `UO.GetJournalSerial(index)` — `UO.GetJournalSerial(Integer)`
+
+**매개변수:** `index` (Integer)
+
+**결과:** `string` / `String`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.JournalSerial`](KO-Runtime-Helpers-1#helper-14f838d465e5408e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalSerial`](KO-Runtime-Helpers-D#helper-d1c5e4d2e9f5248f): `bridge.JournalSerial(index)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public string JournalSerial(int index) => bridge.JournalSerial(index);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2612,8 +3146,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 이는 로컬에 저장된 총 행 수입니다. LineCount는 마지막 검색을 의미합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var total = UO.HighJournal() + 1;
     UO.Print("Rows: " + Convert.ToString(total));
@@ -2630,7 +3164,7 @@ async Task<object?> RunScenarioAsync()
 - 색인은 들어오는 메시지에 따라 이동할 수 있습니다. 버퍼는 호출 사이에 고정되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2647,7 +3181,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var index = UO.HighJournal();
         if (Truth(index >= 0))
@@ -2663,6 +3197,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-highjournal-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-highjournal-uohighjournal--uohighjournal"></a>
+#### `UO.HighJournal()` — `UO.HighJournal()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-D#helper-d9c13e4475dd62d7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalEntryCount`](KO-Runtime-Helpers-6#helper-6a5f444900d40366): `bridge.JournalEntryCount()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "highjournal": return new InjectionValue(bridge.JournalEntryCount() == 0 ? -1 : bridge.JournalEntryCount() - 1);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-injournal"></a>
@@ -2674,13 +3233,13 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-int UO.InJournal(object? arg0);
-int UO.InJournal(object? arg0, object? arg1);
-int UO.InJournal(object? arg0, object? arg1, object? arg2);
-int UO.InJournal(object? arg0, object? arg1, object? arg2, object? arg3);
-int UO.InJournal(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-int UO.InJournal(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-int UO.InJournal(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+int UO.InJournal(object? pattern);
+int UO.InJournal(object? pattern, object? maxLinesOrIgnoreCase);
+int UO.InJournal(object? pattern, object? serial, object? color);
+int UO.InJournal(object? pattern, object? serial, object? color, object? startTime);
+int UO.InJournal(object? pattern, object? serial, object? color, object? startTime, object? endTime);
+int UO.InJournal(object? pattern, object? serial, object? color, object? startTime, object? endTime, object? newestOnly);
+int UO.InJournal(object? pattern, object? serial, object? color, object? startTime, object? endTime, object? newestOnly, object? caseSensitive);
 ```
 
 로컬 로그에서 메시지를 검색하고 찾은 레코드를 해당 필드와 함께 저장합니다.
@@ -2689,7 +3248,6 @@ int UO.InJournal(object? arg0, object? arg1, object? arg2, object? arg3, object?
 ### 매개변수
 
 - `pattern` — |를 통해 검색된 하위 문자열 또는 여러 대안(예: 성공|실패). 각 대안의 가장자리에 있는 공백은 제거되고, 빈 대안은 건너뜁니다. 이는 정규식이 아닌 일반 텍스트입니다. 비어 있지 않은 템플릿을 사용하세요.
-- `Convert.ToString` — |를 통해 검색된 하위 문자열 또는 여러 대안(예: 성공|실패). 각 대안의 가장자리에 있는 공백은 제거되고, 빈 대안은 건너뜁니다. 이는 정규식이 아닌 일반 텍스트입니다. 비어 있지 않은 템플릿을 사용하세요.
 - `maxLinesOrIgnoreCase` — 두 개의 인수 형식만 사용됩니다. -1 — 대소문자를 구분하지 않고 사용 가능한 전체 로그입니다. 0 - 어떤 줄도 확인하지 마세요. 양수 - 이 마지막 줄 수 이하로 확인하세요. 대소문자를 구분합니다. 다른 음수 값은 0로 제한됩니다.
 - `serial` — 세 번째 및 후속 인수에는 확장 형식이 포함됩니다. 이 형식의 두 번째 인수는 graphic/type가 아니라 메시지 작성자의 숫자 serial입니다. -1는 필터를 비활성화합니다. 0는 serial=0을 선택합니다. 숫자를 포함하는 16진수 문자열도 숫자로 변환됩니다. 여기서는 개체 별칭 이름이 허용되지 않습니다.
 - `color` — 확장 형식의 세 번째 인수는 숫자입니다. UO hue; -1 또는 0xFFFF는 필터를 비활성화합니다. 0는 hue=0을 선택합니다. 이것은 RGB가 아닙니다.
@@ -2757,8 +3315,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - results=0 성공, 1 실패; 이것은 화자의 ID가 아닌 대안의 숫자입니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var found = UO.InJournal("success|failed", -1);
     if (Truth(found > 0))
@@ -2782,7 +3340,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 발견된 위치에는 일치하지 않는 1 플러스 위치가 포함되어 있습니다. 진단 텍스트를 작성하면 로그에 추가될 수도 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2799,7 +3357,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var found = UO.InJournal("bank", 20);
         var matches = UO.LineCount();
@@ -2838,8 +3396,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - newestOnly 및 caseSensitive 생략: false 및 false. 일치하는 항목이 없으면 0가 반환됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var started = Now();
     UO.Wait(100);
@@ -2855,6 +3413,169 @@ async Task<object?> RunScenarioAsync()
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-injournal-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-injournal-uoinjournalpattern--uoinjournalany"></a>
+#### `UO.InJournal(pattern)` — `UO.InJournal(Any)`
+
+**매개변수:** `pattern` (Any/String)
+
+**결과:** `int` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-6#helper-63120908418238ad).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournal`](KO-Runtime-Helpers-0#helper-09adaceb2be61ed2): `InJournal(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "injournal": return new InjectionValue(InJournal(Text(0)));
+```
+
+<a name="uo-injournal-uoinjournalpattern--uoinjournalstring"></a>
+#### `UO.InJournal(pattern)` — `UO.InJournal(String)`
+
+**매개변수:** `pattern` (Any/String)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.InJournal`](KO-Runtime-Helpers-0#helper-09adaceb2be61ed2).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalCore`](KO-Runtime-Helpers-B#helper-be348883783d5ef9): `InJournalCore(pattern, -1, ignoreCase: false)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int InJournal(string pattern)
+
+            => InJournalCore(pattern, -1, ignoreCase: false);
+```
+
+<a name="uo-injournal-uoinjournalpattern-maxlinesorignorecase--uoinjournalstringinteger"></a>
+#### `UO.InJournal(pattern, maxLinesOrIgnoreCase)` — `UO.InJournal(String,Integer)`
+
+**매개변수:** `pattern` (String), `maxLinesOrIgnoreCase` (Integer)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.InJournal`](KO-Runtime-Helpers-6#helper-68c36f19cb529c1a).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalCore`](KO-Runtime-Helpers-B#helper-be348883783d5ef9): `InJournalCore(pattern, maxLinesOrIgnoreCase == -1 ? -1 : Math.Max(0, maxLinesOrIgnoreCase), ignoreCase: maxLinesOrIgnoreCase == -1)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int InJournal(string pattern, int maxLinesOrIgnoreCase)
+
+            => InJournalCore(pattern,
+
+                maxLinesOrIgnoreCase == -1 ? -1 : Math.Max(0, maxLinesOrIgnoreCase),
+
+                ignoreCase: maxLinesOrIgnoreCase == -1);
+```
+
+<a name="uo-injournal-uoinjournalpattern-serial-color--uoinjournalanyanyany"></a>
+#### `UO.InJournal(pattern, serial, color)` — `UO.InJournal(Any,Any,Any)`
+
+**매개변수:** `pattern` (Any), `serial` (Any), `color` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](KO-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](KO-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactInJournal(values))
+```
+
+<a name="uo-injournal-uoinjournalpattern-serial-color-starttime--uoinjournalanyanyanyany"></a>
+#### `UO.InJournal(pattern, serial, color, startTime)` — `UO.InJournal(Any,Any,Any,Any)`
+
+**매개변수:** `pattern` (Any), `serial` (Any), `color` (Any), `startTime` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](KO-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](KO-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactInJournal(values))
+```
+
+<a name="uo-injournal-uoinjournalpattern-serial-color-starttime-endtime--uoinjournalanyanyanyanyany"></a>
+#### `UO.InJournal(pattern, serial, color, startTime, endTime)` — `UO.InJournal(Any,Any,Any,Any,Any)`
+
+**매개변수:** `pattern` (Any), `serial` (Any), `color` (Any), `startTime` (Any), `endTime` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](KO-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](KO-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactInJournal(values))
+```
+
+<a name="uo-injournal-uoinjournalpattern-serial-color-starttime-endtime-newestonly--uoinjournalanyanyanyanyanyany"></a>
+#### `UO.InJournal(pattern, serial, color, startTime, endTime, newestOnly)` — `UO.InJournal(Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `pattern` (Any), `serial` (Any), `color` (Any), `startTime` (Any), `endTime` (Any), `newestOnly` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](KO-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](KO-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactInJournal(values))
+```
+
+<a name="uo-injournal-uoinjournalpattern-serial-color-starttime-endtime-newestonly-casesensitive--uoinjournalanyanyanyanyanyanyany"></a>
+#### `UO.InJournal(pattern, serial, color, startTime, endTime, newestOnly, caseSensitive)` — `UO.InJournal(Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `pattern` (Any), `serial` (Any), `color` (Any), `startTime` (Any), `endTime` (Any), `newestOnly` (Any), `caseSensitive` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](KO-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](KO-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactInJournal(values))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-injournalbetweentimes"></a>
@@ -2866,9 +3587,9 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C# 시그니처
 
 ```csharp
-int UO.InJournalBetweenTimes(object? arg0, object? arg1);
-int UO.InJournalBetweenTimes(object? arg0, object? arg1, object? arg2);
-int UO.InJournalBetweenTimes(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.InJournalBetweenTimes(object? pattern, object? startTime);
+int UO.InJournalBetweenTimes(object? pattern, object? startTime, object? endTime);
+int UO.InJournalBetweenTimes(object? pattern, object? startTime, object? endTime, object? limit);
 ```
 
 두 실행 타임스탬프 사이의 문자열을 검색하고 일치하는 최신 항목을 저장합니다.
@@ -2877,11 +3598,9 @@ int UO.InJournalBetweenTimes(object? arg0, object? arg1, object? arg2, object? a
 ### 매개변수
 
 - `pattern` — |를 통해 검색된 하위 문자열 또는 여러 대안(예: 성공|실패). 각 대안의 가장자리에 있는 공백은 제거되고, 빈 대안은 건너뜁니다. 이는 정규식이 아닌 일반 텍스트입니다. 비어 있지 않은 템플릿을 사용하세요.
-- `text` — |를 통해 검색된 하위 문자열 또는 여러 대안(예: 성공|실패). 각 대안의 가장자리에 있는 공백은 제거되고, 빈 대안은 건너뜁니다. 이는 정규식이 아닌 일반 텍스트입니다. 비어 있지 않은 템플릿을 사용하세요.
 - `startTime` — 필수 라벨 Now(): 런타임 시작부터 int 밀리초입니다. 0 - 실행 시작. 이는 기록의 연대나 분수 날짜 LineTime가 아닙니다.
 - `endTime` — 선택 사항 Now() 종료 라벨. 생략되거나 양수가 아닌 경우 현재 시간이 사용됩니다. 양의 경계는 역순으로 전달될 수 있습니다. 미래 경계는 현재 시간으로 제한됩니다.
 - `limit` - 선택적인 네 번째 인수: -1 - 제한이 없으며 대소문자를 구분하지 않습니다. 양수 — 간격의 최대 줄, 대소문자를 구분합니다. 0 및 -1를 제외한 음수 값 - 문자열을 확인하지 않습니다.
-- `maxLinesOrIgnoreCase` — 호환 등록에서 제한할 네 번째 인수의 또 다른 이름: -1는 제한과 대소문자 구분을 비활성화합니다. 그렇지 않으면 음수가 아닌 행 제한을 사용합니다.
 
 <a name="uo-injournalbetweentimes-반환값"></a>
 ### 반환값
@@ -2942,8 +3661,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 종료된 이후의 새 메시지는 포함되지 않습니다. 런타임 이전의 오래된 레코드도 간격을 벗어났습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ended = Now();
     var found = UO.InJournalBetweenTimes("notice", 0, ended);
@@ -2961,7 +3680,7 @@ async Task<object?> RunScenarioAsync()
 - 결과 ID: 성공의 경우 0, 실패의 경우 1. 발견 확인 > 0가 필요합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2978,7 +3697,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var started = Now();
         UO.Wait(350);
@@ -2996,6 +3715,167 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-injournalbetweentimes-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime--uoinjournalbetweentimesanyany"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime)` — `UO.InJournalBetweenTimes(Any,Any)`
+
+**매개변수:** `pattern` (Any/String), `startTime` (Any/Integer)
+
+**결과:** `int` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#helper-3cd57e690d4f6d37).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](KO-Runtime-Helpers-D#helper-dbe2274817a55478): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](KO-Runtime-Helpers-B#helper-b775a713963ea1f5): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](KO-Runtime-Helpers-0#helper-0c02891ca0c0f4fa): `InJournalBetweenTimes(Text(0), Arg(1))`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "injournalbetweentimes":
+
+                    if (arguments.Length > 3)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3)));
+
+                    if (arguments.Length > 2)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2)));
+
+                    return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1)));
+```
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime--uoinjournalbetweentimesstringinteger"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime)` — `UO.InJournalBetweenTimes(String,Integer)`
+
+**매개변수:** `pattern` (Any/String), `startTime` (Any/Integer)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](KO-Runtime-Helpers-0#helper-0c02891ca0c0f4fa).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimesCore`](KO-Runtime-Helpers-B#helper-baa8378f0b60387c): `InJournalBetweenTimesCore(pattern, startTime, CurrentJournalTime(), -1, ignoreCase: false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CurrentJournalTime`](KO-Runtime-Helpers-8#helper-8d396f97bf6e0f77): `CurrentJournalTime()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int InJournalBetweenTimes(string pattern, int startTime)
+
+            => InJournalBetweenTimesCore(pattern, startTime, CurrentJournalTime(), -1, ignoreCase: false);
+```
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime-endtime--uoinjournalbetweentimesanyanyany"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime, endTime)` — `UO.InJournalBetweenTimes(Any,Any,Any)`
+
+**매개변수:** `pattern` (Any/String), `startTime` (Any/Integer), `endTime` (Any/Integer)
+
+**결과:** `int` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#helper-3cd57e690d4f6d37).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](KO-Runtime-Helpers-D#helper-dbe2274817a55478): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](KO-Runtime-Helpers-B#helper-b775a713963ea1f5): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](KO-Runtime-Helpers-0#helper-0c02891ca0c0f4fa): `InJournalBetweenTimes(Text(0), Arg(1))`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "injournalbetweentimes":
+
+                    if (arguments.Length > 3)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3)));
+
+                    if (arguments.Length > 2)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2)));
+
+                    return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1)));
+```
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime-endtime--uoinjournalbetweentimesstringintegerinteger"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime, endTime)` — `UO.InJournalBetweenTimes(String,Integer,Integer)`
+
+**매개변수:** `pattern` (Any/String), `startTime` (Any/Integer), `endTime` (Any/Integer)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](KO-Runtime-Helpers-B#helper-b775a713963ea1f5).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimesCore`](KO-Runtime-Helpers-B#helper-baa8378f0b60387c): `InJournalBetweenTimesCore(pattern, startTime, endTime, -1, ignoreCase: false)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int InJournalBetweenTimes(string pattern, int startTime, int endTime)
+
+            => InJournalBetweenTimesCore(pattern, startTime, endTime, -1, ignoreCase: false);
+```
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime-endtime-limit--uoinjournalbetweentimesanyanyanyany"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime, endTime, limit)` — `UO.InJournalBetweenTimes(Any,Any,Any,Any)`
+
+**매개변수:** `pattern` (Any/String), `startTime` (Any/Integer), `endTime` (Any/Integer), `limit` (Any/Integer)
+
+**결과:** `int` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#helper-3cd57e690d4f6d37).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](KO-Runtime-Helpers-D#helper-dbe2274817a55478): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](KO-Runtime-Helpers-B#helper-b775a713963ea1f5): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](KO-Runtime-Helpers-0#helper-0c02891ca0c0f4fa): `InJournalBetweenTimes(Text(0), Arg(1))`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "injournalbetweentimes":
+
+                    if (arguments.Length > 3)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3)));
+
+                    if (arguments.Length > 2)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2)));
+
+                    return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1)));
+```
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime-endtime-limit--uoinjournalbetweentimesstringintegerintegerinteger"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime, endTime, limit)` — `UO.InJournalBetweenTimes(String,Integer,Integer,Integer)`
+
+**매개변수:** `pattern` (Any/String), `startTime` (Any/Integer), `endTime` (Any/Integer), `limit` (Any/Integer)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](KO-Runtime-Helpers-D#helper-dbe2274817a55478).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimesCore`](KO-Runtime-Helpers-B#helper-baa8378f0b60387c): `InJournalBetweenTimesCore(pattern, startTime, endTime, limit == -1 ? -1 : Math.Max(0, limit), ignoreCase: limit == -1)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int InJournalBetweenTimes(string pattern, int startTime, int endTime, int limit)
+
+            => InJournalBetweenTimesCore(pattern, startTime, endTime,
+
+                limit == -1 ? -1 : Math.Max(0, limit), ignoreCase: limit == -1);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-journal"></a>
@@ -3007,7 +3887,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-string UO.Journal(object? arg0);
+string UO.Journal(object? index);
 ```
 
 현재 인덱스에 있는 줄의 텍스트를 읽고 GetFoundedText/Line*에 대한 해당 항목을 선택합니다.
@@ -3016,7 +3896,6 @@ string UO.Journal(object? arg0);
 ### 매개변수
 
 - `index` - 필수 int - 현재 색인: 0는 최신 줄을 의미하고, 1 - 이전 줄을 의미합니다. 메시지가 도착하면 인덱스가 이동됩니다. 이는 serial도 아니고 패턴의 ID 변형도 아니며 InJournal의 긍정적인 결과도 아닙니다.
-- `StringIndex` - 필수 int - 현재 색인: 0는 최신 줄을 의미하고, 1 - 이전 줄을 의미합니다. 메시지가 도착하면 인덱스가 이동됩니다. 이는 serial도 아니고 패턴의 ID 변형도 아니며 InJournal의 긍정적인 결과도 아닙니다.
 
 <a name="uo-journal-반환값"></a>
 ### 반환값
@@ -3070,8 +3949,8 @@ UO.Print(author + ": " + text);
 - 통화 간에 로그가 변경될 수 있습니다. 이미 발견된 행의 데이터에 대해서는 GetFoundedText를 사용하세요.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -3094,7 +3973,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 진단 출력이 로그에 추가될 때까지 테스트 결과를 저장합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3111,7 +3990,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = UO.Journal(0);
         var index = UO.LineIndex();
@@ -3132,6 +4011,58 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-journal-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-journal-uojournalindex--uojournalany"></a>
+#### `UO.Journal(index)` — `UO.Journal(Any)`
+
+**매개변수:** `index` (Any/Integer)
+
+**결과:** `string` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#helper-3168d49df456227a).
+- [`InjectionScript.Runtime.InjectionApiUO.GetJournalText`](KO-Runtime-Helpers-0#helper-06acf6150c9a526d): `GetJournalText(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "journal": return new InjectionValue(GetJournalText(Arg(0)));
+```
+
+<a name="uo-journal-uojournalindex--uojournalinteger"></a>
+#### `UO.Journal(index)` — `UO.Journal(Integer)`
+
+**매개변수:** `index` (Any/Integer)
+
+**결과:** `string` / `String`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetJournalText`](KO-Runtime-Helpers-0#helper-06acf6150c9a526d).
+- [`InjectionScript.Runtime.InjectionApiUO.SelectJournalEntry`](KO-Runtime-Helpers-F#helper-f235666fb4823fd4): `SelectJournalEntry(ReadJournalSnapshot(index))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ReadJournalSnapshot`](KO-Runtime-Helpers-F#helper-f57873b3e2886c31): `ReadJournalSnapshot(index)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetJournalText(int index)
+
+        {
+
+            SelectJournalEntry(ReadJournalSnapshot(index));
+
+            return selectedJournalEntry?.Text ?? string.Empty;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-journalcolor"></a>
@@ -3143,7 +4074,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-string UO.JournalColor(object? arg0);
+string UO.JournalColor(object? index);
 ```
 
 선택한 항목을 변경하지 않고 현재 인덱스에 있는 행의 hue 필드를 읽습니다.
@@ -3207,8 +4138,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 검색에서 선택한 항목 GetFoundedText/Line*은 변경되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -3231,7 +4162,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 현재 줄 0을 다시 읽으려면 명령을 다시 호출하세요. 이것은 이미 다른 항목일 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3248,7 +4179,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.JournalColor(0);
         UO.Wait(100);
@@ -3257,6 +4188,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-journalcolor-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-journalcolor-uojournalcolorindex--uojournalcolorinteger"></a>
+#### `UO.JournalColor(index)` — `UO.JournalColor(Integer)`
+
+**매개변수:** `index` (Integer)
+
+**결과:** `string` / `String`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.JournalColor`](KO-Runtime-Helpers-8#helper-83a282b59164d61f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalColor`](KO-Runtime-Helpers-D#helper-d9a8be7a6f1f9354): `bridge.JournalColor(index)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public string JournalColor(int index) => bridge.JournalColor(index);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3269,7 +4225,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-string UO.JournalSerial(object? arg0);
+string UO.JournalSerial(object? index);
 ```
 
 선택한 항목을 변경하지 않고 현재 인덱스에 있는 행의 serial 필드를 읽습니다.
@@ -3333,8 +4289,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 검색에서 선택한 항목 GetFoundedText/Line*은 변경되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -3357,7 +4313,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 현재 줄 0을 다시 읽으려면 명령을 다시 호출하세요. 이것은 이미 다른 항목일 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3374,7 +4330,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.JournalSerial(0);
         UO.Wait(100);
@@ -3383,6 +4339,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-journalserial-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-journalserial-uojournalserialindex--uojournalserialinteger"></a>
+#### `UO.JournalSerial(index)` — `UO.JournalSerial(Integer)`
+
+**매개변수:** `index` (Integer)
+
+**결과:** `string` / `String`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.JournalSerial`](KO-Runtime-Helpers-1#helper-14f838d465e5408e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalSerial`](KO-Runtime-Helpers-D#helper-d1c5e4d2e9f5248f): `bridge.JournalSerial(index)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public string JournalSerial(int index) => bridge.JournalSerial(index);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3395,7 +4376,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-int UO.JournalTimer(object? arg0);
+int UO.JournalTimer(object? index);
 ```
 
 선택한 항목을 변경하지 않고 현재 인덱스에 있는 행의 타임스탬프 필드를 읽습니다.
@@ -3459,8 +4440,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 검색에서 선택한 항목 GetFoundedText/Line*은 변경되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -3483,7 +4464,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 현재 줄 0을 다시 읽으려면 명령을 다시 호출하세요. 이것은 이미 다른 항목일 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3500,7 +4481,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.JournalTimer(0);
         UO.Wait(100);
@@ -3509,6 +4490,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-journaltimer-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-journaltimer-uojournaltimerindex--uojournaltimerinteger"></a>
+#### `UO.JournalTimer(index)` — `UO.JournalTimer(Integer)`
+
+**매개변수:** `index` (Integer)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.JournalTimer`](KO-Runtime-Helpers-0#helper-0c35a47d75a68f4f).
+- [`InjectionScript.Runtime.InjectionApiUO.JournalEntryTime`](KO-Runtime-Helpers-6#helper-6f9bab2b0df7c587): `JournalEntryTime(index)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int JournalTimer(int index) => JournalEntryTime(index);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3581,8 +4587,8 @@ UO.Print(text);
 - 전체 로그를 검색하려면 InJournal를 사용하세요.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.LastJournalMessage();
     if (Truth(FindText(text, "bank") > 0))
@@ -3611,7 +4617,7 @@ int FindText(int start, object? text, object? value)
 - 마지막 메시지는 발견된 메시지와 다를 수 있습니다. 발견 > 0는 검색 성공을 의미합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3628,7 +4634,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var found = UO.InJournal("needle");
         var matched = UO.GetFoundedText();
@@ -3639,6 +4645,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lastjournalmessage-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-lastjournalmessage-uolastjournalmessage--uolastjournalmessage"></a>
+#### `UO.LastJournalMessage()` — `UO.LastJournalMessage()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-9#helper-9262b63927d260f2).
+- [`InjectionScript.Runtime.InjectionApiUO.GetJournalText`](KO-Runtime-Helpers-0#helper-06acf6150c9a526d): `GetJournalText(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "lastjournalmessage": return new InjectionValue(GetJournalText(0));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3711,8 +4742,8 @@ UO.Print(text);
 - 전체 로그를 검색하려면 InJournal를 사용하세요.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.LastMessage();
     if (Truth(FindText(text, "bank") > 0))
@@ -3741,7 +4772,7 @@ int FindText(int start, object? text, object? value)
 - 마지막 메시지는 발견된 메시지와 다를 수 있습니다. 발견 > 0는 검색 성공을 의미합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3758,7 +4789,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var found = UO.InJournal("needle");
         var matched = UO.GetFoundedText();
@@ -3769,6 +4800,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lastmessage-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-lastmessage-uolastmessage--uolastmessage"></a>
+#### `UO.LastMessage()` — `UO.LastMessage()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `string` / `String`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.LastMessage`](KO-Runtime-Helpers-F#helper-fee22eee2bf104fb).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastMessage`](KO-Runtime-Helpers-1#helper-11649e9542d02552): `bridge.LastMessage()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public string LastMessage() => bridge.LastMessage();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3841,8 +4897,8 @@ UO.Print(Convert.ToString(matches));
 - 이전 일치 항목이 더 많더라도 개수의 범위는 0부터 10까지입니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var result = UO.InJournal("ore", 10);
     UO.Print(Convert.ToString(UO.LineCount()));
@@ -3859,7 +4915,7 @@ async Task<object?> RunScenarioAsync()
 - checkedMatches는 0 또는 1와 동일하며 전체 로그의 총 일치 수를 나타내지는 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3876,7 +4932,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var result = UO.InJournal("ore", -1, -1, 0, 0, true, false);
         var checkedMatches = UO.LineCount();
@@ -3885,6 +4941,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linecount-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-linecount-uolinecount--uolinecount"></a>
+#### `UO.LineCount()` — `UO.LineCount()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#helper-72b8d5fc64d5e7f5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalMatchCount`](KO-Runtime-Helpers-6#helper-65c6654762b535b4): `bridge.JournalMatchCount()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "linecount": return new InjectionValue(bridge.JournalMatchCount());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3962,8 +5043,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 색인 검사를 통해 레코드가 없는지와 유효한 null 또는 빈 필드를 구별할 수 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -3988,7 +5069,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 저장된 var는 새로 검색하거나 메시지를 지우거나 수신해도 변경되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4005,7 +5086,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4020,6 +5101,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lineid-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-lineid-uolineid--uolineid"></a>
+#### `UO.LineID()` — `UO.LineID()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-B#helper-bb547dc37a78e6a8).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "lineid": return new InjectionValue(selectedJournalEntry?.Serial ?? 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4098,8 +5203,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 유효한 항목에는 빈 텍스트가 허용됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     if (Truth(UO.LineIndex() >= 0))
@@ -4122,7 +5227,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 제거되면 이후가 증가하거나 -1가 될 수 있습니다. GetFoundedText에는 여전히 저장된 텍스트가 포함되어 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4139,7 +5244,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("needle") > 0))
         {
@@ -4155,6 +5260,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lineindex-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-lineindex-uolineindex--uolineindex"></a>
+#### `UO.LineIndex()` — `UO.LineIndex()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-E#helper-e2d002807cd83e19).
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextIndex`](KO-Runtime-Helpers-7#helper-79dc02fd3f22786f): `GetFoundedTextIndex()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "lineindex": return new InjectionValue(GetFoundedTextIndex());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4232,8 +5362,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 색인 검사를 통해 레코드가 없는지와 유효한 null 또는 빈 필드를 구별할 수 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4258,7 +5388,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 저장된 var는 새로 검색하거나 메시지를 지우거나 수신해도 변경되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4275,7 +5405,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4290,6 +5420,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linemsgtype-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-linemsgtype-uolinemsgtype--uolinemsgtype"></a>
+#### `UO.LineMsgType()` — `UO.LineMsgType()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-A#helper-a7a56a0cf5b45d41).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "linemsgtype": return new InjectionValue(selectedJournalEntry?.MessageType ?? 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4367,8 +5521,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 색인 검사를 통해 레코드가 없는지와 유효한 null 또는 빈 필드를 구별할 수 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4393,7 +5547,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 저장된 var는 새로 검색하거나 메시지를 지우거나 수신해도 변경되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4410,7 +5564,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4425,6 +5579,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linename-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-linename-uolinename--uolinename"></a>
+#### `UO.LineName()` — `UO.LineName()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-5#helper-593d5eb131733ee0).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "linename": return new InjectionValue(selectedJournalEntry?.Name ?? string.Empty);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4502,8 +5680,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 색인 검사를 통해 레코드가 없는지와 유효한 null 또는 빈 필드를 구별할 수 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4528,7 +5706,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 저장된 var는 새로 검색하거나 메시지를 지우거나 수신해도 변경되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4545,7 +5723,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4560,6 +5738,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linetextcolor-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-linetextcolor-uolinetextcolor--uolinetextcolor"></a>
+#### `UO.LineTextColor()` — `UO.LineTextColor()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-6#helper-6d0780633fdeb8be).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "linetextcolor":
+
+                    return new InjectionValue(selectedJournalEntry?.Color ?? 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4637,8 +5841,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 색인 검사를 통해 레코드가 없는지와 유효한 null 또는 빈 필드를 구별할 수 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4663,7 +5867,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 저장된 var는 새로 검색하거나 메시지를 지우거나 수신해도 변경되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4680,7 +5884,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4695,6 +5899,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linetextfont-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-linetextfont-uolinetextfont--uolinetextfont"></a>
+#### `UO.LineTextFont()` — `UO.LineTextFont()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-8#helper-8a3e7a99e0656c67).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "linetextfont": return new InjectionValue(selectedJournalEntry?.Font ?? 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4772,8 +6000,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 색인 검사를 통해 레코드가 없는지와 유효한 null 또는 빈 필드를 구별할 수 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4798,7 +6026,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 저장된 var는 새로 검색하거나 메시지를 지우거나 수신해도 변경되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4815,7 +6043,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4830,6 +6058,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linetime-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-linetime-uolinetime--uolinetime"></a>
+#### `UO.LineTime()` — `UO.LineTime()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-0#helper-0255997a1657c575).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "linetime": return new InjectionValue(selectedJournalEntry?.Timestamp ?? 0d);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4907,8 +6159,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 색인 검사를 통해 레코드가 없는지와 유효한 null 또는 빈 필드를 구별할 수 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4933,7 +6185,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 저장된 var는 새로 검색하거나 메시지를 지우거나 수신해도 변경되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4950,7 +6202,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4965,6 +6217,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linetype-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-linetype-uolinetype--uolinetype"></a>
+#### `UO.LineType()` — `UO.LineType()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-9#helper-96546328b6a7f779).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "linetype": return new InjectionValue(selectedJournalEntry?.TextType ?? 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -5040,8 +6316,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 색인은 들어오는 메시지에 따라 이동할 수 있습니다. 버퍼는 호출 사이에 고정되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var index = UO.LowJournal();
     if (Truth(index >= 0))
@@ -5064,7 +6340,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - LowJournal 및 HighJournal는 인덱스의 경계를 형성합니다. 줄 수가 아닙니다. 통화 간에 로그 내용이 변경될 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -5081,7 +6357,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int first = UO.LowJournal();
         int last = UO.HighJournal();
@@ -5094,6 +6370,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lowjournal-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-lowjournal-uolowjournal--uolowjournal"></a>
+#### `UO.LowJournal()` — `UO.LowJournal()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-A#helper-a21f1e736cd3677b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalEntryCount`](KO-Runtime-Helpers-6#helper-6a5f444900d40366): `bridge.JournalEntryCount()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "lowjournal": return new InjectionValue(bridge.JournalEntryCount() == 0 ? -1 : 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setjournalline"></a>
@@ -5105,8 +6406,8 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.SetJournalLine(object? arg0);
-void UO.SetJournalLine(object? arg0, object? arg1);
+void UO.SetJournalLine(object? index);
+void UO.SetJournalLine(object? stringIndex, object? text);
 ```
 
 줄의 텍스트를 변경합니다. 별도의 단일 인수 형식은 검색의 하한을 지정합니다.
@@ -5115,9 +6416,8 @@ void UO.SetJournalLine(object? arg0, object? arg1);
 ### 매개변수
 
 - `index` — 양식(색인,텍스트)의 경우: 0의 현재 색인입니다. 여기서 0은 새 줄입니다. 형식(색인)의 경우: 내부 버퍼의 시작 부분에서 건너뛴 이전 줄 수, 색인 Journal 아님; 0는 제한을 제거합니다. 음수 단일 인수 범위는 0로 제한됩니다.
-- `StringIndex` — 호환되는 두 인수 로깅의 인덱스 이름: 0의 현재 인덱스 Journal.
+- `stringIndex` — 호환되는 두 인수 로깅의 인덱스 이름: 0의 현재 인덱스 Journal.
 - `text` — 빈 줄을 포함하여 기존 줄의 새 텍스트입니다. 텍스트 대체 양식에 필요합니다.
-- `Text` — 호환 등록에서 동일한 텍스트 값입니다.
 
 <a name="uo-setjournalline-반환값"></a>
 ### 반환값
@@ -5174,8 +6474,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 잘못된 인덱스는 건너뜁니다. 존재하는 것은 text=""인 경우에도 true일 수 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetJournalLine(0, "");
     var text = UO.Journal(0);
@@ -5194,7 +6494,7 @@ async Task<object?> RunScenarioAsync()
 - 제한 없이 검색하고 대소문자를 구분하지 않습니다. 이 양식으로 대체되는 텍스트는 없습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -5211,7 +6511,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SetJournalLine(0);
         var found = UO.InJournal("notice", -1);
@@ -5221,433 +6521,70 @@ class ScriptScenario
 }
 ```
 
----
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setjournalline-명령-구현"></a>
+### 명령 구현
 
-<a name="uo-waitjournalline"></a>
-## UO.WaitJournalLine
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
 
-[Українська](UO-Topic-journal#uo-waitjournalline) · [Русский](RU-UO-Topic-journal#uo-waitjournalline) · [English](EN-UO-Topic-journal#uo-waitjournalline) · [Deutsch](DE-UO-Topic-journal#uo-waitjournalline) · [Français](FR-UO-Topic-journal#uo-waitjournalline) · [Italiano](IT-UO-Topic-journal#uo-waitjournalline) · [Español](ES-UO-Topic-journal#uo-waitjournalline) · [繁體中文](ZH-TW-UO-Topic-journal#uo-waitjournalline) · [日本語](JA-UO-Topic-journal#uo-waitjournalline) · [한국어](KO-UO-Topic-journal#uo-waitjournalline)
+<a name="uo-setjournalline-uosetjournallineindex--uosetjournallineinteger"></a>
+#### `UO.SetJournalLine(index)` — `UO.SetJournalLine(Integer)`
 
-<a name="uo-waitjournalline-c-시그니처"></a>
-### C# 시그니처
+**매개변수:** `index` (Integer)
 
-```csharp
-dynamic UO.WaitJournalLine(object? arg0, object? arg1, object? arg2);
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetJournalLine`](KO-Runtime-Helpers-6#helper-6699aaed56b144e0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLine`](KO-Runtime-Helpers-5#helper-58d3c68d5de2b9af): `bridge.SetJournalLine(index)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetJournalLine(int index) => bridge.SetJournalLine(index);
 ```
 
-로컬 로그에서 적절한 메시지를 기다립니다.
+<a name="uo-setjournalline-uosetjournallinestringindex-text--uosetjournallineanyany"></a>
+#### `UO.SetJournalLine(stringIndex, text)` — `UO.SetJournalLine(Any,Any)`
 
-<a name="uo-waitjournalline-매개변수"></a>
-### 매개변수
+**매개변수:** `stringIndex` (Any/Integer), `text` (Any/String)
 
-- `StartTime` - 필수 시작 라벨: int Now()(밀리초 단위), 0 - 실행 시작. 또한 LineTime 이후의 double OLE 날짜(현대 날짜 20000…100000일)도 허용됩니다. 전체 20000…100000는 항상 날짜가 아닌 밀리초입니다. 참가 연령을 알려주지 마세요.
-- `Convert.ToString` — |를 통해 검색된 하위 문자열 또는 여러 대안(예: 성공|실패). 각 대안의 가장자리에 있는 공백은 제거되고, 빈 대안은 건너뜁니다. 이는 정규식이 아닌 일반 텍스트입니다. 비어 있지 않은 템플릿을 사용하세요. 대소문자를 구분하지 않는 검색.
-- `MaxWaitTimeMS` — 필수 int 시간 초과(밀리초). 양수 값은 대기를 제한하고, 0는 제한 없는 대기를 의미합니다. 음수 값은 0로 제한됩니다. 스크립트를 중지하면 대기가 중단됩니다.
+**결과:** `void` / `Unit`.
 
-<a name="uo-waitjournalline-반환값"></a>
-### 반환값
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-E#helper-e42d8462f81b4443).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLine`](KO-Runtime-Helpers-8#helper-8b45c5b28accf6aa): `bridge.SetJournalLine(Arg(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLine`](KO-Runtime-Helpers-5#helper-58d3c68d5de2b9af): `bridge.SetJournalLine(Arg(0))`.
 
-bool - true 텍스트가 발견되면 false 일치하지 않고 긍정적인 시간 초과가 발생한 경우입니다. 이것은 지수나 양이 아닙니다. 불리언 값은 스크립트에서 1/0로 표시할 수도 있습니다.
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
-명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
+```csharp INTERNALIMPLEMENTATION
+case "setjournalline":
 
-<a name="uo-waitjournalline-동작"></a>
-### 동작
+                    if (arguments.Length > 1) bridge.SetJournalLine(Arg(0), Text(1));
 
-- 검색 및 Journal/GetJournal/LastJournalMessage는 현재 스크립트에서 단일 항목의 텍스트와 필드를 저장합니다. 새 메시지는 이 필드를 대체하지 않습니다. 제한된 저널에서 레코드가 제거되면 유지된 필드는 유지되지만 LineIndex/GetFoundedTextIndex는 -1를 반환합니다. 다음 검색 또는 읽기에서는 다른 항목이 선택됩니다. 실패한 검색, 잘못된 색인 및 이 스크립트를 통한 삭제는 선택을 재설정합니다.
-- 호출 시 초기 경계는 고정되며 폴링은 대략 25ms마다 발생합니다. 기대 자체가 스킬이나 아이템을 발동시키지는 않습니다. LineCount 대기 후 마지막 검색을 의미합니다.
-- 시스템 문자열만 필터링하려면 WaitJournalLineSystem를 사용하세요.
+                    else bridge.SetJournalLine(Arg(0));
 
-<a name="uo-waitjournalline-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-waitjournalline-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-object? result = UO.WaitJournalLine(Now(), "success|failed", 3000);
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+                    return InjectionValue.Unit;
 ```
 
-<a name="uo-waitjournalline-1-저장된-라벨-이후-대기---직접-스크립트"></a>
-#### 1. 저장된 라벨 이후 대기 - 직접 스크립트
+<a name="uo-setjournalline-uosetjournallinestringindex-text--uosetjournallineintegerstring"></a>
+#### `UO.SetJournalLine(stringIndex, text)` — `UO.SetJournalLine(Integer,String)`
 
-**매개변수와 실행 흐름:**
+**매개변수:** `stringIndex` (Any/Integer), `text` (Any/String)
 
-- 시작됨 — 기다리기 전의 한도입니다. 3000 — 최대 대기 시간(밀리초). 패턴에는 두 가지 결과가 포함됩니다.
-- false — 이 기간 내에 텍스트를 찾을 수 없습니다. 서버가 다른 표현을 사용했을 수도 있습니다.
+**결과:** `void` / `Unit`.
 
-```csharp
-var started = Now();
-var found = UO.WaitJournalLine(started, "success|failed", 3000);
-if (Truth(found))
-{
-    UO.Print(UO.GetFoundedText());
-}
-else
-{
-    UO.Print("Timeout");
-}
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetJournalLine`](KO-Runtime-Helpers-E#helper-e68190c3f3ad0b29).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLine`](KO-Runtime-Helpers-8#helper-8b45c5b28accf6aa): `bridge.SetJournalLine(index, text)`.
 
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetJournalLine(int index, string text) => bridge.SetJournalLine(index, text);
 ```
 
-<a name="uo-waitjournalline-2-실행-시작부터-간단한-확인---스크립트-기능"></a>
-#### 2. 실행 시작부터 간단한 확인 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 0 - 타임아웃을 비활성화하지 않고 런타임을 시작합니다. 100 - 시간 초과.
-- 찾은 줄은 통화 전에 이미 로그에 있을 수 있습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.WaitJournalLine(0, "notice", 100)))
-    {
-        var author = UO.LineName();
-        UO.Print(author);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-waitjournalline-3-선택한-행의-달력-경계---스크립트-클래스"></a>
-#### 3. 선택한 행의 달력 경계 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- 스탬프는 Convert.ToInt32/Convert.ToString 없이 double LineTime를 저장합니다. 이는 Now()가 아닌 달력 날짜입니다. 1500 — 대기 시간은 밀리초입니다.
-- 테두리가 켜져 있습니다. 선택한 문자열 자체에 응답이 포함되어 있으면 적합할 수 있습니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var text = UO.Journal(0);
-        if (Truth(UO.LineIndex() >= 0))
-        {
-            var stamp = UO.LineTime();
-            var found = UO.WaitJournalLine(stamp, "response", 1500);
-            UO.Print(Convert.ToString(found));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-waitjournallinesystem"></a>
-## UO.WaitJournalLineSystem
-
-[Українська](UO-Topic-journal#uo-waitjournallinesystem) · [Русский](RU-UO-Topic-journal#uo-waitjournallinesystem) · [English](EN-UO-Topic-journal#uo-waitjournallinesystem) · [Deutsch](DE-UO-Topic-journal#uo-waitjournallinesystem) · [Français](FR-UO-Topic-journal#uo-waitjournallinesystem) · [Italiano](IT-UO-Topic-journal#uo-waitjournallinesystem) · [Español](ES-UO-Topic-journal#uo-waitjournallinesystem) · [繁體中文](ZH-TW-UO-Topic-journal#uo-waitjournallinesystem) · [日本語](JA-UO-Topic-journal#uo-waitjournallinesystem) · [한국어](KO-UO-Topic-journal#uo-waitjournallinesystem)
-
-<a name="uo-waitjournallinesystem-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-dynamic UO.WaitJournalLineSystem(object? arg0, object? arg1, object? arg2);
-```
-
-작성자 시스템의 이름이 포함된 적절한 메시지를 기다립니다.
-
-<a name="uo-waitjournallinesystem-매개변수"></a>
-### 매개변수
-
-- `StartTime` - 필수 시작 라벨: int Now()(밀리초 단위), 0 - 실행 시작. 또한 LineTime 이후의 double OLE 날짜(현대 날짜 20000…100000일)도 허용됩니다. 전체 20000…100000는 항상 날짜가 아닌 밀리초입니다. 참가 연령을 알려주지 마세요.
-- `Convert.ToString` — |를 통해 검색된 하위 문자열 또는 여러 대안(예: 성공|실패). 각 대안의 가장자리에 있는 공백은 제거되고, 빈 대안은 건너뜁니다. 이는 정규식이 아닌 일반 텍스트입니다. 비어 있지 않은 템플릿을 사용하세요. 대소문자를 구분하지 않는 검색.
-- `MaxWaitTimeMS` — 필수 int 시간 초과(밀리초). 양수 값은 대기를 제한하고, 0는 제한 없는 대기를 의미합니다. 음수 값은 0로 제한됩니다. 스크립트를 중지하면 대기가 중단됩니다.
-
-<a name="uo-waitjournallinesystem-반환값"></a>
-### 반환값
-
-bool - true 텍스트가 발견되면 false 일치하지 않고 긍정적인 시간 초과가 발생한 경우입니다. 이것은 지수나 양이 아닙니다. 불리언 값은 스크립트에서 1/0로 표시할 수도 있습니다.
-
-명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
-
-<a name="uo-waitjournallinesystem-동작"></a>
-### 동작
-
-- 검색 및 Journal/GetJournal/LastJournalMessage는 현재 스크립트에서 단일 항목의 텍스트와 필드를 저장합니다. 새 메시지는 이 필드를 대체하지 않습니다. 제한된 저널에서 레코드가 제거되면 유지된 필드는 유지되지만 LineIndex/GetFoundedTextIndex는 -1를 반환합니다. 다음 검색 또는 읽기에서는 다른 항목이 선택됩니다. 실패한 검색, 잘못된 색인 및 이 스크립트를 통한 삭제는 선택을 재설정합니다.
-- 호출 시 초기 경계는 고정되며 폴링은 대략 25ms마다 발생합니다. 기대 자체가 스킬이나 아이템을 발동시키지는 않습니다. LineCount 대기 후 마지막 검색을 의미합니다.
-- 이 적응에서 시스템은 대소문자를 구분하지 않고 작성자 이름으로 식별됩니다. 이 명령은 일반 저널 ClassicUO에서 작동합니다.
-
-<a name="uo-waitjournallinesystem-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-waitjournallinesystem-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-object? result = UO.WaitJournalLineSystem(Now(), "success|failed", 3000);
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
-
-<a name="uo-waitjournallinesystem-1-저장된-라벨-이후-대기---직접-스크립트"></a>
-#### 1. 저장된 라벨 이후 대기 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 시작됨 — 기다리기 전의 한도입니다. 3000 — 최대 대기 시간(밀리초). 패턴에는 두 가지 결과가 포함됩니다.
-- false — 이 기간 내에 텍스트를 찾을 수 없습니다. 서버가 다른 표현을 사용했을 수도 있습니다.
-
-```csharp
-var started = Now();
-var found = UO.WaitJournalLineSystem(started, "success|failed", 3000);
-if (Truth(found))
-{
-    UO.Print(UO.GetFoundedText());
-}
-else
-{
-    UO.Print("Timeout");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-waitjournallinesystem-2-실행-시작부터-간단한-확인---스크립트-기능"></a>
-#### 2. 실행 시작부터 간단한 확인 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 0 - 타임아웃을 비활성화하지 않고 런타임을 시작합니다. 100 - 시간 초과.
-- 찾은 줄은 통화 전에 이미 로그에 있을 수 있습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.WaitJournalLineSystem(0, "notice", 100)))
-    {
-        var author = UO.LineName();
-        UO.Print(author);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-waitjournallinesystem-3-선택한-행의-달력-경계---스크립트-클래스"></a>
-#### 3. 선택한 행의 달력 경계 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- 스탬프는 Convert.ToInt32/Convert.ToString 없이 double LineTime를 저장합니다. 이는 Now()가 아닌 달력 날짜입니다. 1500 — 대기 시간은 밀리초입니다.
-- 테두리가 켜져 있습니다. 선택한 문자열 자체에 응답이 포함되어 있으면 적합할 수 있습니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var text = UO.Journal(0);
-        if (Truth(UO.LineIndex() >= 0))
-        {
-            var stamp = UO.LineTime();
-            var found = UO.WaitJournalLineSystem(stamp, "response", 1500);
-            UO.Print(Convert.ToString(found));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-waitingforjournaltext"></a>
-## UO.WaitingForJournalText
-
-[Українська](UO-Topic-journal#uo-waitingforjournaltext) · [Русский](RU-UO-Topic-journal#uo-waitingforjournaltext) · [English](EN-UO-Topic-journal#uo-waitingforjournaltext) · [Deutsch](DE-UO-Topic-journal#uo-waitingforjournaltext) · [Français](FR-UO-Topic-journal#uo-waitingforjournaltext) · [Italiano](IT-UO-Topic-journal#uo-waitingforjournaltext) · [Español](ES-UO-Topic-journal#uo-waitingforjournaltext) · [繁體中文](ZH-TW-UO-Topic-journal#uo-waitingforjournaltext) · [日本語](JA-UO-Topic-journal#uo-waitingforjournaltext) · [한국어](KO-UO-Topic-journal#uo-waitingforjournaltext)
-
-<a name="uo-waitingforjournaltext-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-void UO.WaitingForJournalText(object? arg0, object? arg1, object? arg2);
-void UO.WaitingForJournalText(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.WaitingForJournalText(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-void UO.WaitingForJournalText(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-```
-
-추가 비교 모드와 선택적 스킬/아이템 실행이 포함된 텍스트가 필요합니다.
-
-<a name="uo-waitingforjournaltext-매개변수"></a>
-### 매개변수
-
-- `startTime` — 필수 라벨 Now(), int 런타임 시작부터 밀리초. startTime 이상의 라벨이 있는 라인이 검사됩니다. 0에는 라벨이 0인 항목이 포함되어 있습니다.
-- `maxDelay` — 필수 최대 대기 시간(밀리초)입니다. 0 및 음수 값은 무한 대기가 아닌 즉시 1회 통과를 의미합니다.
-- `text` — |를 통해 검색된 하위 문자열 또는 여러 대안(예: 성공|실패). 각 대안의 가장자리에 있는 공백은 제거되고, 빈 대안은 건너뜁니다. 이는 정규식이 아닌 일반 텍스트입니다. 비어 있지 않은 템플릿을 사용하세요.
-- `equals` - 선택 사항 int: 0 (기본값) - 하위 문자열; 0이 아닌 값 - 모든 텍스트는 하나의 대안과 일치해야 합니다.
-- `ignoreCase` — 선택적 int: 0 (기본값) — 대소문자를 구분합니다. 0이 아님 - 무시합니다.
-- `skillNameOrObjectId` - Optional skill by name, serial/hex string or resolvable object alias. The name of the skill is recognized first, otherwise the object is used. 0/빈 줄은 작업을 비활성화합니다. The skill/item is triggered once before searching.
-
-<a name="uo-waitingforjournaltext-반환값"></a>
-### 반환값
-
-void - 반환 값이 없습니다. 호출을 변수에 할당하지 않습니다. 완료되면 GetFoundedTextIndex >= 0는 선택한 항목을 계속 사용할 수 있음을 의미합니다. -1 - 찾을 수 없음/기록이 삭제되었습니다. GetFoundedTextID 선택이 성공한 경우에만 일치하는 대안을 표시합니다.
-
-<a name="uo-waitingforjournaltext-동작"></a>
-### 동작
-
-- 검색 및 Journal/GetJournal/LastJournalMessage는 현재 스크립트에서 단일 항목의 텍스트와 필드를 저장합니다. 새 메시지는 이 필드를 대체하지 않습니다. 제한된 저널에서 레코드가 제거되면 유지된 필드는 유지되지만 LineIndex/GetFoundedTextIndex는 -1를 반환합니다. 다음 검색 또는 읽기에서는 다른 항목이 선택됩니다. 실패한 검색, 잘못된 색인 및 이 스크립트를 통한 삭제는 선택을 재설정합니다.
-- 최대 25 ms 동안 일시 정지하여 폴링합니다. 스크립트를 중지하면 스크립트가 중단됩니다. 빈 대안 목록에서는 텍스트를 찾을 수 없습니다. bool 결과를 얻으려면 자체 매개변수와 제로 타임아웃의 의미와 함께 WaitJournalLine를 사용하세요.
-
-<a name="uo-waitingforjournaltext-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-waitingforjournaltext-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
-
-```csharp
-UO.Print("Calling UO.WaitingForJournalText");
-UO.WaitingForJournalText(Now(), 2000, "notice");
-```
-
-<a name="uo-waitingforjournaltext-1-하나의-하위-문자열이-필요합니다---직접-스크립트"></a>
-#### 1. 하나의 하위 문자열이 필요합니다 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- startTime — 기다리기 전에 표시합니다. maxDelay=2000 ms; 대소문자를 구분하는 하위 문자열 비교.
-- 명령이 true/false을 반환하지 않습니다. 선택한 항목이 확인됩니다.
-
-```csharp
-var started = Now();
-UO.WaitingForJournalText(started, 2000, "notice");
-if (Truth(UO.GetFoundedTextIndex() >= 0))
-{
-    UO.Print(UO.GetFoundedText());
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-waitingforjournaltext-2-대소문자-없이-정확히-일치---스크립트-기능"></a>
-#### 2. 대소문자 없이 정확히 일치 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- startTime=0; maxDelay=0 - 1회 통과. 같음=1 — 모든 텍스트, ignoreCase=1 — 대소문자 없음.
-- 대체 번호 0 또는 1가 표시됩니다. 추가 단어가 포함된 긴 줄은 작동하지 않습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    UO.WaitingForJournalText(0, 0, "success|failed", 1, 1);
-    if (Truth(UO.GetFoundedTextIndex() >= 0))
-    {
-        UO.Print(Convert.ToString(UO.GetFoundedTextID()));
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-waitingforjournaltext-3-스킬을-실행하고-결과를-기대하세요---스크립트-클래스"></a>
-#### 3. 스킬을 실행하고 결과를 기대하세요 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- Hiding의 여섯 번째 인수는 스킬을 한 번 실행합니다. 같음=0 — 하위 문자열, ignoreCase=1 — 대소문자 없음.
-- 숨김/실패라는 단어는 예시이므로 서버의 텍스트로 바꾸세요. 스킬 대신 serial 또는 lastobject를 지정하여 아이템을 사용할 수 있습니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var started = Now();
-        UO.WaitingForJournalText(started, 3000, "hidden|failed", 0, 1, "Hiding");
-        if (Truth(UO.GetFoundedTextIndex() >= 0))
-        {
-            UO.Print(UO.GetFoundedText());
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-    private int Now() => global::ClassicUO.CSharp.CSharpScriptContext.Current.Now();
-}
-```
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

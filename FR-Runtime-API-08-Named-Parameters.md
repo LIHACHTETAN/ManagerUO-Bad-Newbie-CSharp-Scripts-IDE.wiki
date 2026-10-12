@@ -70,7 +70,7 @@ Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime.
 Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](FR-UO-Topic-character#uo-getgold)
+### [UO.GetGold](FR-UO-Topic-character-Part-2#uo-getgold)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -98,7 +98,7 @@ Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime.
 Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](FR-UO-Topic-character-Part-2#uo-gold)
+### [UO.Gold](FR-UO-Topic-character-Part-3#uo-gold)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -140,7 +140,7 @@ Renvoie le numéro de série (ID) du dernier objet ou mobile ciblé.
 Lit l'état de mouvement actuel du personnage : 1 - en mouvement, 0 - ne bouge pas. La lecture elle-même ne déclenche pas de mouvement.
 
 <a id="api-uo-name"></a>
-### [UO.Name](FR-UO-Topic-items#uo-name)
+### [UO.Name](FR-UO-Topic-items-Part-2#uo-name)
 
 [Objets](FR-UO-Topic-items)
 

@@ -57,7 +57,7 @@ UO.KeyPress(0x70);
 ### C#-сигнатури
 
 ```csharp
-void UO.Click(object? arg0);
+void UO.Click(object? name);
 ```
 
 Відправляє одиночне клацання по об'єкту через GameActions.SingleClick.
@@ -113,8 +113,8 @@ UO.Click("self");
 - Перед відправкою перевіряється локальне існування цілі.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.LastTarget();
     if (Truth(UO.Exists(target)))
@@ -136,7 +136,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Одиночне клацання по рюкзаку не відкриває його як подвійне клацання.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -153,7 +153,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var bag = UO.Backpack();
         if (Truth(bag != 0))
@@ -168,6 +168,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-click-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-click-uoclickname--uoclickany"></a>
+#### `UO.Click(name)` — `UO.Click(Any)`
+
+**Параметри:** `name` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Click`](Runtime-Helpers-4#helper-49dc839cfccb5dba).
+- [`InjectionScript.Runtime.InjectionApiUO.ObjectChecked`](Runtime-Helpers-E#helper-e3fd377b33eb7902): `ObjectChecked(name, id => Click(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.Click`](Runtime-Helpers-C#helper-c3c0e744ec0ddecc): `Click(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void Click(InjectionValue name) => ObjectChecked(name, id => Click(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-keypress"></a>
@@ -179,9 +205,9 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.KeyPress(object? arg0);
-void UO.KeyPress(object? arg0, object? arg1);
-void UO.KeyPress(object? arg0, object? arg1, object? arg2);
+void UO.KeyPress(object? key);
+void UO.KeyPress(object? key, object? count);
+void UO.KeyPress(object? key, object? count, object? delay);
 ```
 
 Синтезує одне чи кілька натискань virtual-key.
@@ -240,8 +266,8 @@ UO.KeyPress(0x70);
 - Press пересилає всі форми KeyPress. KeyPress виконує цикл count>0: bridge.KeyPress(key), bridge.Wait(delay), count--. Bridge відправляє user32 keybd_event вниз/вгору.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.KeyPress(0x70, 2, 250);
     return null;
@@ -256,7 +282,7 @@ async Task<object?> RunScenarioAsync()
 - Потрібен відкритий графічний ClassicUO з ​​фокусом введення; інакше RequireGameInput кидає помилку. Натискання обробляє поточний інтерфейс/макро, результат серверної команди не повертається.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -273,7 +299,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.KeyPress(0x70, 0);
         UO.Print("Zero count sends no key");
@@ -281,6 +307,82 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-keypress-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-keypress-uokeypresskey--uokeypressinteger"></a>
+#### `UO.KeyPress(key)` — `UO.KeyPress(Integer)`
+
+**Параметри:** `key` (Integer)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](Runtime-Helpers-B#helper-bf13ca12b8aed727).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](Runtime-Helpers-E#helper-e08ad21e0d20a63d): `KeyPress(key, 1)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void KeyPress(int key) => KeyPress(key, 1);
+```
+
+<a name="uo-keypress-uokeypresskey-count--uokeypressintegerinteger"></a>
+#### `UO.KeyPress(key, count)` — `UO.KeyPress(Integer,Integer)`
+
+**Параметри:** `key` (Integer), `count` (Integer)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](Runtime-Helpers-E#helper-e08ad21e0d20a63d).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](Runtime-Helpers-4#helper-40017d6d528c3ba6): `KeyPress(key, count, 105)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void KeyPress(int key, int count) => KeyPress(key, count, 105);
+```
+
+<a name="uo-keypress-uokeypresskey-count-delay--uokeypressintegerintegerinteger"></a>
+#### `UO.KeyPress(key, count, delay)` — `UO.KeyPress(Integer,Integer,Integer)`
+
+**Параметри:** `key` (Integer), `count` (Integer), `delay` (Integer)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](Runtime-Helpers-4#helper-40017d6d528c3ba6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.KeyPress`](Runtime-Helpers-F#helper-f2bbd82ff5829c85): `bridge.KeyPress(key)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(delay)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void KeyPress(int key, int count, int delay)
+
+        {
+
+            while (count > 0)
+
+            {
+
+                bridge.KeyPress(key);
+
+                bridge.Wait(delay);
+
+                count--;
+
+            }
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -293,7 +395,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.LClick(object? arg0, object? arg1);
+void UO.LClick(object? x, object? y);
 ```
 
 Синтезує поодиноке натискання миші: ліва кнопка.
@@ -351,8 +453,8 @@ UO.LClick(100, 100);
 - Bridge викликає WarpMouse(x,y), оновлює Mouse.Position та SDL_WarpMouseInWindow, потім один раз MouseButton down/up. Пауза між подвійними кліками не додається.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 120;
     var y = 140;
@@ -369,7 +471,7 @@ async Task<object?> RunScenarioAsync()
 - Потрібне відкрите графічне вікно ClassicUO із фокусом введення; інакше RequireGameInput кидає InvalidOperationException. user32 mouse_event доступний на Windows. Кнопка/об'єкт під точкою залежить від поточного інтерфейсу.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -386,7 +488,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ClickAt(100, 100);
         return null;
@@ -399,6 +501,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lclick-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-lclick-uolclickx-y--uolclickintegerinteger"></a>
+#### `UO.LClick(x, y)` — `UO.LClick(Integer,Integer)`
+
+**Параметри:** `x` (Integer), `y` (Integer)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.LClick`](Runtime-Helpers-B#helper-b2a0be5ea5699171).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LClick`](Runtime-Helpers-E#helper-ee3bc2e231659a50): `bridge.LClick(x, y)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void LClick(int x, int y) => bridge.LClick(x, y);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-ldblclick"></a>
@@ -410,7 +537,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.LDblClick(object? arg0, object? arg1);
+void UO.LDblClick(object? x, object? y);
 ```
 
 Синтезує подвійне натискання миші: ліва кнопка.
@@ -468,8 +595,8 @@ UO.LDblClick(100, 100);
 - Bridge викликає WarpMouse(x,y), оновлює Mouse.Position та SDL_WarpMouseInWindow, потім двічі MouseButton down/up. Пауза між подвійними кліками не додається.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 120;
     var y = 140;
@@ -486,7 +613,7 @@ async Task<object?> RunScenarioAsync()
 - Потрібне відкрите графічне вікно ClassicUO із фокусом введення; інакше RequireGameInput кидає InvalidOperationException. user32 mouse_event доступний на Windows. Кнопка/об'єкт під точкою залежить від поточного інтерфейсу.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -503,7 +630,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ClickAt(100, 100);
         return null;
@@ -516,6 +643,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ldblclick-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-ldblclick-uoldblclickx-y--uoldblclickintegerinteger"></a>
+#### `UO.LDblClick(x, y)` — `UO.LDblClick(Integer,Integer)`
+
+**Параметри:** `x` (Integer), `y` (Integer)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.LDblClick`](Runtime-Helpers-B#helper-bf2a627e05e1d679).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LDblClick`](Runtime-Helpers-5#helper-5e8a900043d0a164): `bridge.LDblClick(x, y)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void LDblClick(int x, int y) => bridge.LDblClick(x, y);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-press"></a>
@@ -527,9 +679,9 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.Press(object? arg0);
-void UO.Press(object? arg0, object? arg1);
-void UO.Press(object? arg0, object? arg1, object? arg2);
+void UO.Press(object? key);
+void UO.Press(object? key, object? count);
+void UO.Press(object? key, object? count, object? delay);
 ```
 
 Синтезує одне чи кілька натискань virtual-key.
@@ -588,8 +740,8 @@ UO.Press(0x70);
 - Press пересилає всі форми KeyPress. KeyPress виконує цикл count>0: bridge.KeyPress(key), bridge.Wait(delay), count--. Bridge відправляє user32 keybd_event вниз/вгору.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Press(0x70, 2, 250);
     return null;
@@ -604,7 +756,7 @@ async Task<object?> RunScenarioAsync()
 - Потрібен відкритий графічний ClassicUO з ​​фокусом введення; інакше RequireGameInput кидає помилку. Натискання обробляє поточний інтерфейс/макро, результат серверної команди не повертається.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -621,7 +773,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Press(0x70, 0);
         UO.Print("Zero count sends no key");
@@ -629,6 +781,65 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-press-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-press-uopresskey--uopressinteger"></a>
+#### `UO.Press(key)` — `UO.Press(Integer)`
+
+**Параметри:** `key` (Integer)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Press`](Runtime-Helpers-8#helper-86c1ba7c248bd5b3).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](Runtime-Helpers-B#helper-bf13ca12b8aed727): `KeyPress(key)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void Press(int key) => KeyPress(key);
+```
+
+<a name="uo-press-uopresskey-count--uopressintegerinteger"></a>
+#### `UO.Press(key, count)` — `UO.Press(Integer,Integer)`
+
+**Параметри:** `key` (Integer), `count` (Integer)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Press`](Runtime-Helpers-4#helper-49017d38d65f4f75).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](Runtime-Helpers-E#helper-e08ad21e0d20a63d): `KeyPress(key, count)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void Press(int key, int count) => KeyPress(key, count);
+```
+
+<a name="uo-press-uopresskey-count-delay--uopressintegerintegerinteger"></a>
+#### `UO.Press(key, count, delay)` — `UO.Press(Integer,Integer,Integer)`
+
+**Параметри:** `key` (Integer), `count` (Integer), `delay` (Integer)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Press`](Runtime-Helpers-A#helper-a21a08da92d099ca).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](Runtime-Helpers-4#helper-40017d6d528c3ba6): `KeyPress(key, count, delay)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void Press(int key, int count, int delay) => KeyPress(key, count, delay);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -641,7 +852,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.RClick(object? arg0, object? arg1);
+void UO.RClick(object? x, object? y);
 ```
 
 Синтезує одиночний натиск миші: права кнопка.
@@ -699,8 +910,8 @@ UO.RClick(100, 100);
 - Bridge викликає WarpMouse(x,y), оновлює Mouse.Position та SDL_WarpMouseInWindow, потім один раз MouseButton down/up. Пауза між подвійними кліками не додається.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 120;
     var y = 140;
@@ -717,7 +928,7 @@ async Task<object?> RunScenarioAsync()
 - Потрібне відкрите графічне вікно ClassicUO із фокусом введення; інакше RequireGameInput кидає InvalidOperationException. user32 mouse_event доступний на Windows. Кнопка/об'єкт під точкою залежить від поточного інтерфейсу.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -734,7 +945,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ClickAt(100, 100);
         return null;
@@ -747,6 +958,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-rclick-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-rclick-uorclickx-y--uorclickintegerinteger"></a>
+#### `UO.RClick(x, y)` — `UO.RClick(Integer,Integer)`
+
+**Параметри:** `x` (Integer), `y` (Integer)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RClick`](Runtime-Helpers-E#helper-edca463230848e48).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RClick`](Runtime-Helpers-3#helper-37aafedad230a938): `bridge.RClick(x, y)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void RClick(int x, int y) => bridge.RClick(x, y);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-rdblclick"></a>
@@ -758,7 +994,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.RDblClick(object? arg0, object? arg1);
+void UO.RDblClick(object? x, object? y);
 ```
 
 Синтезує подвійне натискання миші: права кнопка.
@@ -816,8 +1052,8 @@ UO.RDblClick(100, 100);
 - Bridge викликає WarpMouse(x,y), оновлює Mouse.Position та SDL_WarpMouseInWindow, потім двічі MouseButton down/up. Пауза між подвійними кліками не додається.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 120;
     var y = 140;
@@ -834,7 +1070,7 @@ async Task<object?> RunScenarioAsync()
 - Потрібне відкрите графічне вікно ClassicUO із фокусом введення; інакше RequireGameInput кидає InvalidOperationException. user32 mouse_event доступний на Windows. Кнопка/об'єкт під точкою залежить від поточного інтерфейсу.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -851,7 +1087,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ClickAt(100, 100);
         return null;
@@ -863,3 +1099,28 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-rdblclick-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-rdblclick-uordblclickx-y--uordblclickintegerinteger"></a>
+#### `UO.RDblClick(x, y)` — `UO.RDblClick(Integer,Integer)`
+
+**Параметри:** `x` (Integer), `y` (Integer)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RDblClick`](Runtime-Helpers-6#helper-6a68a1150730bca4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RDblClick`](Runtime-Helpers-E#helper-e9d0cde1421da7f8): `bridge.RDblClick(x, y)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void RDblClick(int x, int y) => bridge.RDblClick(x, y);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

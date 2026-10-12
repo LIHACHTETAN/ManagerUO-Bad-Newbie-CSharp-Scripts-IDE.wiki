@@ -35,7 +35,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 현재 캐릭터/클라이언트 상태 또는 런타임의 등록된 값을 읽습니다. 유형은 서명에 지정됩니다. 쓰려면 등록된 경우 적절한 Set 메서드를 사용하세요.
 
 <a id="api-uo-getsex"></a>
-### [UO.GetSex](KO-UO-Topic-character-Part-2#uo-getsex)
+### [UO.GetSex](KO-UO-Topic-character-Part-3#uo-getsex)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -56,7 +56,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 개체의 색상을 16진수 0xHHHH로 기록합니다. 인수가 없으면 lasttarget가 사용됩니다. 반환 값이 없습니다.
 
 <a id="api-uo-race"></a>
-### [UO.Race](KO-UO-Topic-character-Part-3#uo-race)
+### [UO.Race](KO-UO-Topic-character-Part-4#uo-race)
 
 [캐릭터](KO-UO-Topic-character)
 

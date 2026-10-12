@@ -57,7 +57,7 @@ UO.KeyPress(0x70);
 ### Signatures C#
 
 ```csharp
-void UO.Click(object? arg0);
+void UO.Click(object? name);
 ```
 
 Envoie un simple clic sur un objet via GameActions.SingleClick.
@@ -113,8 +113,8 @@ UO.Click("self");
 - Avant l'envoi, l'existence locale de la cible est vérifiée.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.LastTarget();
     if (Truth(UO.Exists(target)))
@@ -136,7 +136,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Un simple clic sur un sac à dos ne l'ouvre pas comme un double-clic dessus.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -153,7 +153,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var bag = UO.Backpack();
         if (Truth(bag != 0))
@@ -168,6 +168,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-click-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-click-uoclickname--uoclickany"></a>
+#### `UO.Click(name)` — `UO.Click(Any)`
+
+**Paramètres:** `name` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Click`](FR-Runtime-Helpers-4#helper-49dc839cfccb5dba).
+- [`InjectionScript.Runtime.InjectionApiUO.ObjectChecked`](FR-Runtime-Helpers-E#helper-e3fd377b33eb7902): `ObjectChecked(name, id => Click(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.Click`](FR-Runtime-Helpers-C#helper-c3c0e744ec0ddecc): `Click(id)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void Click(InjectionValue name) => ObjectChecked(name, id => Click(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-keypress"></a>
@@ -179,9 +205,9 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.KeyPress(object? arg0);
-void UO.KeyPress(object? arg0, object? arg1);
-void UO.KeyPress(object? arg0, object? arg1, object? arg2);
+void UO.KeyPress(object? key);
+void UO.KeyPress(object? key, object? count);
+void UO.KeyPress(object? key, object? count, object? delay);
 ```
 
 Synthétise une ou plusieurs pressions de touches virtuelles.
@@ -240,8 +266,8 @@ UO.KeyPress(0x70);
 - Press transmet tous les formulaires à KeyPress. KeyPress exécute un nombre de boucles>0 : bridge.KeyPress(key), bridge.Wait(delay), count--. Bridge envoie user32 keybd_event vers le bas/vers le haut.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.KeyPress(0x70, 2, 250);
     return null;
@@ -256,7 +282,7 @@ async Task<object?> RunScenarioAsync()
 - Nécessite un Graphics ClassicUO ouvert avec le focus d'entrée ; sinon RequireGameInput renvoie une erreur. Le clic traite l'interface/macro actuelle, le résultat de la commande serveur n'est pas renvoyé.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -273,7 +299,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.KeyPress(0x70, 0);
         UO.Print("Zero count sends no key");
@@ -281,6 +307,82 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-keypress-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-keypress-uokeypresskey--uokeypressinteger"></a>
+#### `UO.KeyPress(key)` — `UO.KeyPress(Integer)`
+
+**Paramètres:** `key` (Integer)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](FR-Runtime-Helpers-B#helper-bf13ca12b8aed727).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](FR-Runtime-Helpers-E#helper-e08ad21e0d20a63d): `KeyPress(key, 1)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void KeyPress(int key) => KeyPress(key, 1);
+```
+
+<a name="uo-keypress-uokeypresskey-count--uokeypressintegerinteger"></a>
+#### `UO.KeyPress(key, count)` — `UO.KeyPress(Integer,Integer)`
+
+**Paramètres:** `key` (Integer), `count` (Integer)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](FR-Runtime-Helpers-E#helper-e08ad21e0d20a63d).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](FR-Runtime-Helpers-4#helper-40017d6d528c3ba6): `KeyPress(key, count, 105)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void KeyPress(int key, int count) => KeyPress(key, count, 105);
+```
+
+<a name="uo-keypress-uokeypresskey-count-delay--uokeypressintegerintegerinteger"></a>
+#### `UO.KeyPress(key, count, delay)` — `UO.KeyPress(Integer,Integer,Integer)`
+
+**Paramètres:** `key` (Integer), `count` (Integer), `delay` (Integer)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](FR-Runtime-Helpers-4#helper-40017d6d528c3ba6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.KeyPress`](FR-Runtime-Helpers-F#helper-f2bbd82ff5829c85): `bridge.KeyPress(key)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](FR-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(delay)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void KeyPress(int key, int count, int delay)
+
+        {
+
+            while (count > 0)
+
+            {
+
+                bridge.KeyPress(key);
+
+                bridge.Wait(delay);
+
+                count--;
+
+            }
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -293,7 +395,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.LClick(object? arg0, object? arg1);
+void UO.LClick(object? x, object? y);
 ```
 
 Synthétise un simple clic de souris : bouton gauche.
@@ -351,8 +453,8 @@ UO.LClick(100, 100);
 - Bridge appelle WarpMouse(x,y), met à jour Mouse.Position et SDL_WarpMouseInWindow, puis MouseButton vers le bas/vers le haut une fois. Il n'y a pas de pause entre les doubles clics.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 120;
     var y = 140;
@@ -369,7 +471,7 @@ async Task<object?> RunScenarioAsync()
 - Nécessite une fenêtre graphique ClassicUO ouverte avec le focus d'entrée ; sinon RequireGameInput lance InvalidOperationException. user32 mouse_event est disponible sous Windows. Le bouton/objet sous le point dépend de l'interface actuelle.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -386,7 +488,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ClickAt(100, 100);
         return null;
@@ -399,6 +501,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lclick-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-lclick-uolclickx-y--uolclickintegerinteger"></a>
+#### `UO.LClick(x, y)` — `UO.LClick(Integer,Integer)`
+
+**Paramètres:** `x` (Integer), `y` (Integer)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.LClick`](FR-Runtime-Helpers-B#helper-b2a0be5ea5699171).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LClick`](FR-Runtime-Helpers-E#helper-ee3bc2e231659a50): `bridge.LClick(x, y)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void LClick(int x, int y) => bridge.LClick(x, y);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-ldblclick"></a>
@@ -410,7 +537,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.LDblClick(object? arg0, object? arg1);
+void UO.LDblClick(object? x, object? y);
 ```
 
 Synthétise un double clic de souris : bouton gauche.
@@ -468,8 +595,8 @@ UO.LDblClick(100, 100);
 - Bridge appelle WarpMouse(x,y), met à jour Mouse.Position et SDL_WarpMouseInWindow, puis MouseButton vers le bas/vers le haut deux fois. Il n'y a pas de pause entre les doubles clics.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 120;
     var y = 140;
@@ -486,7 +613,7 @@ async Task<object?> RunScenarioAsync()
 - Nécessite une fenêtre graphique ClassicUO ouverte avec le focus d'entrée ; sinon RequireGameInput lance InvalidOperationException. user32 mouse_event est disponible sous Windows. Le bouton/objet sous le point dépend de l'interface actuelle.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -503,7 +630,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ClickAt(100, 100);
         return null;
@@ -516,6 +643,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ldblclick-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-ldblclick-uoldblclickx-y--uoldblclickintegerinteger"></a>
+#### `UO.LDblClick(x, y)` — `UO.LDblClick(Integer,Integer)`
+
+**Paramètres:** `x` (Integer), `y` (Integer)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.LDblClick`](FR-Runtime-Helpers-B#helper-bf2a627e05e1d679).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LDblClick`](FR-Runtime-Helpers-5#helper-5e8a900043d0a164): `bridge.LDblClick(x, y)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void LDblClick(int x, int y) => bridge.LDblClick(x, y);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-press"></a>
@@ -527,9 +679,9 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.Press(object? arg0);
-void UO.Press(object? arg0, object? arg1);
-void UO.Press(object? arg0, object? arg1, object? arg2);
+void UO.Press(object? key);
+void UO.Press(object? key, object? count);
+void UO.Press(object? key, object? count, object? delay);
 ```
 
 Synthétise une ou plusieurs pressions de touches virtuelles.
@@ -588,8 +740,8 @@ UO.Press(0x70);
 - Press transmet tous les formulaires à KeyPress. KeyPress exécute un nombre de boucles>0 : bridge.KeyPress(key), bridge.Wait(delay), count--. Bridge envoie user32 keybd_event vers le bas/vers le haut.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Press(0x70, 2, 250);
     return null;
@@ -604,7 +756,7 @@ async Task<object?> RunScenarioAsync()
 - Nécessite un Graphics ClassicUO ouvert avec le focus d'entrée ; sinon RequireGameInput renvoie une erreur. Le clic traite l'interface/macro actuelle, le résultat de la commande serveur n'est pas renvoyé.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -621,7 +773,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Press(0x70, 0);
         UO.Print("Zero count sends no key");
@@ -629,6 +781,65 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-press-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-press-uopresskey--uopressinteger"></a>
+#### `UO.Press(key)` — `UO.Press(Integer)`
+
+**Paramètres:** `key` (Integer)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Press`](FR-Runtime-Helpers-8#helper-86c1ba7c248bd5b3).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](FR-Runtime-Helpers-B#helper-bf13ca12b8aed727): `KeyPress(key)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void Press(int key) => KeyPress(key);
+```
+
+<a name="uo-press-uopresskey-count--uopressintegerinteger"></a>
+#### `UO.Press(key, count)` — `UO.Press(Integer,Integer)`
+
+**Paramètres:** `key` (Integer), `count` (Integer)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Press`](FR-Runtime-Helpers-4#helper-49017d38d65f4f75).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](FR-Runtime-Helpers-E#helper-e08ad21e0d20a63d): `KeyPress(key, count)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void Press(int key, int count) => KeyPress(key, count);
+```
+
+<a name="uo-press-uopresskey-count-delay--uopressintegerintegerinteger"></a>
+#### `UO.Press(key, count, delay)` — `UO.Press(Integer,Integer,Integer)`
+
+**Paramètres:** `key` (Integer), `count` (Integer), `delay` (Integer)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Press`](FR-Runtime-Helpers-A#helper-a21a08da92d099ca).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](FR-Runtime-Helpers-4#helper-40017d6d528c3ba6): `KeyPress(key, count, delay)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void Press(int key, int count, int delay) => KeyPress(key, count, delay);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -641,7 +852,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.RClick(object? arg0, object? arg1);
+void UO.RClick(object? x, object? y);
 ```
 
 Synthétise un simple clic de souris : bouton droit.
@@ -699,8 +910,8 @@ UO.RClick(100, 100);
 - Bridge appelle WarpMouse(x,y), met à jour Mouse.Position et SDL_WarpMouseInWindow, puis MouseButton vers le bas/vers le haut une fois. Il n'y a pas de pause entre les doubles clics.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 120;
     var y = 140;
@@ -717,7 +928,7 @@ async Task<object?> RunScenarioAsync()
 - Nécessite une fenêtre graphique ClassicUO ouverte avec le focus d'entrée ; sinon RequireGameInput lance InvalidOperationException. user32 mouse_event est disponible sous Windows. Le bouton/objet sous le point dépend de l'interface actuelle.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -734,7 +945,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ClickAt(100, 100);
         return null;
@@ -747,6 +958,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-rclick-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-rclick-uorclickx-y--uorclickintegerinteger"></a>
+#### `UO.RClick(x, y)` — `UO.RClick(Integer,Integer)`
+
+**Paramètres:** `x` (Integer), `y` (Integer)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.RClick`](FR-Runtime-Helpers-E#helper-edca463230848e48).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RClick`](FR-Runtime-Helpers-3#helper-37aafedad230a938): `bridge.RClick(x, y)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void RClick(int x, int y) => bridge.RClick(x, y);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-rdblclick"></a>
@@ -758,7 +994,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.RDblClick(object? arg0, object? arg1);
+void UO.RDblClick(object? x, object? y);
 ```
 
 Synthétise un double clic de souris : bouton droit.
@@ -816,8 +1052,8 @@ UO.RDblClick(100, 100);
 - Bridge appelle WarpMouse(x,y), met à jour Mouse.Position et SDL_WarpMouseInWindow, puis MouseButton vers le bas/vers le haut deux fois. Il n'y a pas de pause entre les doubles clics.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 120;
     var y = 140;
@@ -834,7 +1070,7 @@ async Task<object?> RunScenarioAsync()
 - Nécessite une fenêtre graphique ClassicUO ouverte avec le focus d'entrée ; sinon RequireGameInput lance InvalidOperationException. user32 mouse_event est disponible sous Windows. Le bouton/objet sous le point dépend de l'interface actuelle.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -851,7 +1087,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ClickAt(100, 100);
         return null;
@@ -863,3 +1099,28 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-rdblclick-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-rdblclick-uordblclickx-y--uordblclickintegerinteger"></a>
+#### `UO.RDblClick(x, y)` — `UO.RDblClick(Integer,Integer)`
+
+**Paramètres:** `x` (Integer), `y` (Integer)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.RDblClick`](FR-Runtime-Helpers-6#helper-6a68a1150730bca4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RDblClick`](FR-Runtime-Helpers-E#helper-e9d0cde1421da7f8): `bridge.RDblClick(x, y)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void RDblClick(int x, int y) => bridge.RDblClick(x, y);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

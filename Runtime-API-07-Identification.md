@@ -35,7 +35,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Читає зареєстроване значення поточного стану персонажа/клієнта чи runtime. Тип вказаний у сигнатурі; для запису використовуйте відповідний Set-метод, якщо він зареєстрований.
 
 <a id="api-uo-getsex"></a>
-### [UO.GetSex](UO-Topic-character-Part-2#uo-getsex)
+### [UO.GetSex](UO-Topic-character-Part-3#uo-getsex)
 
 [Персонаж](UO-Topic-character)
 
@@ -56,7 +56,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Виводить колір об'єкта в журнал у шістнадцятковому вигляді 0xHHHH. Без аргументу використовується lasttarget; возвращаемого значения нет.
 
 <a id="api-uo-race"></a>
-### [UO.Race](UO-Topic-character-Part-3#uo-race)
+### [UO.Race](UO-Topic-character-Part-4#uo-race)
 
 [Персонаж](UO-Topic-character)
 

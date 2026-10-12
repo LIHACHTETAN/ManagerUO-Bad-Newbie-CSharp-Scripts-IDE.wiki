@@ -95,7 +95,7 @@ double Val(object? value) => double.TryParse(Convert.ToString(value), System.Glo
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.ChangeProfile(object? arg0);
+dynamic UO.ChangeProfile(object? name);
 ```
 
 Змінює вибраний профіль наступного підключення самостійного клієнта, коли сесія вимкнена.
@@ -103,8 +103,7 @@ dynamic UO.ChangeProfile(object? arg0);
 <a name="uo-changeprofile-параметри"></a>
 ### Параметри
 
-- `ProfileName` — Ім'я збереженого профілю/персонажу, що дозволяється TryResolveProfileCharacter для вибраного shard. Порожнє/невідоме ім'я дає -4.
-- `Name` — Ім'я збереженого профілю/персонажу, що дозволяється TryResolveProfileCharacter для вибраного shard. Порожнє/невідоме ім'я дає -4.
+- `name` — Ім'я збереженого профілю/персонажу, що дозволяється TryResolveProfileCharacter для вибраного shard. Порожнє/невідоме ім'я дає -4.
 
 <a name="uo-changeprofile-повернене-значення"></a>
 ### Повернене значення
@@ -154,8 +153,8 @@ UO.Print(Convert.ToString(status));
 - Відключений standalone клієнт без іншого порушення повертає -4 для порожнього імені.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var status = UO.ChangeProfile("");
     UO.Print(Convert.ToString(status));
@@ -171,7 +170,7 @@ async Task<object?> RunScenarioAsync()
 - Connect викликається лише після коду 0; відповідь сервера ще не підтверджена.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -188,7 +187,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var status = UO.ChangeProfile("ExampleProfile");
         if (Truth(status == 0))
@@ -202,6 +201,34 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-changeprofile-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-changeprofile-uochangeprofilename--uochangeprofileany"></a>
+#### `UO.ChangeProfile(name)` — `UO.ChangeProfile(Any)`
+
+**Параметри:** `name` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-4#helper-48e2e9ffdaced83c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](Runtime-Helpers-8#helper-8cd1cf66093f5349): `bridge.ChangeProfileSelection(Text(0), string.Empty, string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "changeprofile":
+
+                    return new InjectionValue(bridge.ChangeProfileSelection(Text(0), string.Empty, string.Empty));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -280,8 +307,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Ці папки мають різне призначення. Скрипт виводить обидва рядки, не змінюючи конфігурацію чи профіль.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var client = UO.ClientPath();
     var profile = UO.ClientProfilePath();
@@ -310,7 +337,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Файл не створюється та не читається; спочатку можна перевірити отриманий рядок.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -327,7 +354,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var folder = UO.ClientPath();
         var filePath = ChildPath(folder, "sample.json");
@@ -364,6 +391,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clientpath-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-clientpath-uoclientpath--uoclientpath"></a>
+#### `UO.ClientPath()` — `UO.ClientPath()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-C#helper-cd6115196f08b7e0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientPath`](Runtime-Helpers-3#helper-3422af6b90270cdd): `bridge.ClientPath`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "clientpath": return new InjectionValue(bridge.ClientPath);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -442,8 +494,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Ці папки мають різне призначення. Скрипт виводить обидва рядки, не змінюючи конфігурацію чи профіль.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var client = UO.ClientPath();
     var profile = UO.ClientProfilePath();
@@ -472,7 +524,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Файл не створюється та не читається; спочатку можна перевірити отриманий рядок.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -489,7 +541,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var folder = UO.ClientProfilePath();
         var filePath = ChildPath(folder, "sample.json");
@@ -527,6 +579,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clientprofilepath-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-clientprofilepath-uoclientprofilepath--uoclientprofilepath"></a>
+#### `UO.ClientProfilePath()` — `UO.ClientProfilePath()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-A#helper-a7ddadfc918f28b2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CurrentProfilePath`](Runtime-Helpers-0#helper-03791d9cd245078e): `bridge.CurrentProfilePath`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "shardpath":
+
+                case "clientprofilepath": return new InjectionValue(bridge.CurrentProfilePath);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-extchangeprofile"></a>
@@ -538,9 +617,9 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.ExtChangeProfile(object? arg0);
-dynamic UO.ExtChangeProfile(object? arg0, object? arg1);
-dynamic UO.ExtChangeProfile(object? arg0, object? arg1, object? arg2);
+dynamic UO.ExtChangeProfile(object? profileName);
+dynamic UO.ExtChangeProfile(object? profileName, object? shardName);
+dynamic UO.ExtChangeProfile(object? profileName, object? shardName, object? charName);
 ```
 
 Змінює вибраний профіль наступного підключення самостійного клієнта, коли сесія вимкнена.
@@ -548,9 +627,9 @@ dynamic UO.ExtChangeProfile(object? arg0, object? arg1, object? arg2);
 <a name="uo-extchangeprofile-параметри"></a>
 ### Параметри
 
-- `ProfileName` — Ім'я збереженого профілю/персонажу, що дозволяється TryResolveProfileCharacter для вибраного shard. Порожнє/невідоме ім'я дає -4.
-- `ShardName` — Необов'язкове ім'я shard. Порожнє значення використовує CurrentProfile.ServerName, World.ServerName або LastServerName.
-- `CharName` - Необов'язкове ім'я персонажа. Порожнє значення використовує збережене ім'я профілю.
+- `profileName` — Ім'я збереженого профілю/персонажу, що дозволяється TryResolveProfileCharacter для вибраного shard. Порожнє/невідоме ім'я дає -4.
+- `shardName` — Необов'язкове ім'я shard. Порожнє значення використовує CurrentProfile.ServerName, World.ServerName або LastServerName.
+- `charName` - Необов'язкове ім'я персонажа. Порожнє значення використовує збережене ім'я профілю.
 
 <a name="uo-extchangeprofile-повернене-значення"></a>
 ### Повернене значення
@@ -600,8 +679,8 @@ UO.Print(Convert.ToString(status));
 - Відключений standalone клієнт без іншого порушення повертає -4 для порожнього імені.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var status = UO.ExtChangeProfile("");
     UO.Print(Convert.ToString(status));
@@ -617,7 +696,7 @@ async Task<object?> RunScenarioAsync()
 - Connect викликається лише після коду 0; відповідь сервера ще не підтверджена.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -634,7 +713,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var status = UO.ExtChangeProfile("ExampleProfile");
         if (Truth(status == 0))
@@ -648,6 +727,104 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-extchangeprofile-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-extchangeprofile-uoextchangeprofileprofilename--uoextchangeprofileany"></a>
+#### `UO.ExtChangeProfile(profileName)` — `UO.ExtChangeProfile(Any)`
+
+**Параметри:** `profileName` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-0#helper-01a1be0f4a8d445a).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](Runtime-Helpers-8#helper-8cd1cf66093f5349): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "extchangeprofile":
+
+                {
+
+                    string requestedProfile = Text(0);
+
+                    string requestedShard = arguments.Length > 1 ? Text(1) : string.Empty;
+
+                    string requestedCharacter = arguments.Length > 2 ? Text(2) : string.Empty;
+
+                    return new InjectionValue(bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter));
+
+                }
+```
+
+<a name="uo-extchangeprofile-uoextchangeprofileprofilename-shardname--uoextchangeprofileanyany"></a>
+#### `UO.ExtChangeProfile(profileName, shardName)` — `UO.ExtChangeProfile(Any,Any)`
+
+**Параметри:** `profileName` (Any), `shardName` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-0#helper-01a1be0f4a8d445a).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](Runtime-Helpers-8#helper-8cd1cf66093f5349): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "extchangeprofile":
+
+                {
+
+                    string requestedProfile = Text(0);
+
+                    string requestedShard = arguments.Length > 1 ? Text(1) : string.Empty;
+
+                    string requestedCharacter = arguments.Length > 2 ? Text(2) : string.Empty;
+
+                    return new InjectionValue(bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter));
+
+                }
+```
+
+<a name="uo-extchangeprofile-uoextchangeprofileprofilename-shardname-charname--uoextchangeprofileanyanyany"></a>
+#### `UO.ExtChangeProfile(profileName, shardName, charName)` — `UO.ExtChangeProfile(Any,Any,Any)`
+
+**Параметри:** `profileName` (Any), `shardName` (Any), `charName` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-0#helper-01a1be0f4a8d445a).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](Runtime-Helpers-8#helper-8cd1cf66093f5349): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "extchangeprofile":
+
+                {
+
+                    string requestedProfile = Text(0);
+
+                    string requestedShard = arguments.Length > 1 ? Text(1) : string.Empty;
+
+                    string requestedCharacter = arguments.Length > 2 ? Text(2) : string.Empty;
+
+                    return new InjectionValue(bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter));
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -727,8 +904,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Старі правила видаляються перед додаванням ore; перебір показує лише нове правило з graphic 0x19B9.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GListClear();
     UO.GListSet("bandage", 0x0E21);
@@ -758,7 +935,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Число, раніше прочитане в retained, залишається доступним після очищення списку. Список містить 0 записів.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -775,7 +952,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GListClear();
         UO.GListSet("bandage", 0x0E21);
@@ -789,6 +966,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-glistclear-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-glistclear-uoglistclear--uoglistclear"></a>
+#### `UO.GListClear()` — `UO.GListClear()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GListClear`](Runtime-Helpers-0#helper-0185522eca3ac0ef).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void GListClear() => globalList.Clear();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-glistget"></a>
@@ -800,7 +1001,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GListGet(object? arg0);
+dynamic UO.GListGet(object? nameValue);
 ```
 
 Читає значення з тимчасового списку на ім'я правила або лічильника.
@@ -868,8 +1069,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Повна функція HasEntry перебирає імена; так 0 у processed відрізняється від відсутнього missing. Для власних ключів тут використані ASCII-імена.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GListClear();
     UO.GListSet("processed", 0);
@@ -953,6 +1154,41 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-glistget-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-glistget-uoglistgetnamevalue--uoglistgetany"></a>
+#### `UO.GListGet(nameValue)` — `UO.GListGet(Any)`
+
+**Параметри:** `nameValue` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GListGet`](Runtime-Helpers-0#helper-07e0ea2a2ee1cbee).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `nameValue.ToString()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GListGet(InjectionValue nameValue)
+
+        {
+
+            string name = nameValue.ToString();
+
+            int index = globalList.FindIndex(pair => pair.Key.Equals(name, StringComparison.OrdinalIgnoreCase));
+
+            return index >= 0 ? globalList[index].Value : InjectionValue.Zero;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-glistposname"></a>
@@ -964,7 +1200,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-string UO.GListPosName(object? arg0);
+string UO.GListPosName(object? index);
 ```
 
 Читає ім'я запису за її позицією для перебору правил.
@@ -1033,8 +1269,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - HasEntry повертає true для записаного нульового лічильника та false для відсутнього імені.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GListClear();
     UO.GListSet("processed", 0);
@@ -1079,7 +1315,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Повторний запис BANDAGE змінює написання імені на першій позиції; gold залишається другий.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1096,7 +1332,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GListClear();
         UO.GListSet("bandage", 0x0E21);
@@ -1118,6 +1354,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-glistposname-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-glistposname-uoglistposnameindex--uoglistposnameinteger"></a>
+#### `UO.GListPosName(index)` — `UO.GListPosName(Integer)`
+
+**Параметри:** `index` (Integer)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GListPosName`](Runtime-Helpers-1#helper-149313f30e67ae7e).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GListPosName(int index) => index >= 0 && index < globalList.Count ? globalList[index].Key : string.Empty;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-glistposvalue"></a>
@@ -1129,7 +1389,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GListPosValue(object? arg0);
+dynamic UO.GListPosValue(object? index);
 ```
 
 Читає значення запису за позицією, наприклад graphic із заздалегідь заповненого списку.
@@ -1199,8 +1459,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Перебір шукає graphic бинта у правилах, а не предмет у світі; жодних ігрових запитів не надсилається.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GListClear();
     UO.GListSet("bandage", 0x0E21);
@@ -1232,7 +1492,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Індекс 0 існує, тому значення 0 є дійсним лічильником; перевірка значення на ненульове тут була б помилкою.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1249,7 +1509,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GListClear();
         UO.GListSet("processed", 0);
@@ -1267,6 +1527,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-glistposvalue-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-glistposvalue-uoglistposvalueindex--uoglistposvalueinteger"></a>
+#### `UO.GListPosValue(index)` — `UO.GListPosValue(Integer)`
+
+**Параметри:** `index` (Integer)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GListPosValue`](Runtime-Helpers-A#helper-ae7ded435b32a801).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GListPosValue(int index) => index >= 0 && index < globalList.Count ? globalList[index].Value : InjectionValue.Zero;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-glistset"></a>
@@ -1278,7 +1562,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.GListSet(object? arg0, object? arg1);
+void UO.GListSet(object? nameValue, object? value);
 ```
 
 Записує іменоване значення у тимчасовий список: наприклад, graphic правила лута чи лічильник оброблених предметів.
@@ -1349,8 +1633,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - processed починається з 0. Три кроки збільшують збережений лічильник до 3; ігрові предмети тут не переміщуються.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GListClear();
     UO.GListSet("processed", 0);
@@ -1372,7 +1656,7 @@ async Task<object?> RunScenarioAsync()
 - mode – рядок, limit – число 2. Режим вибирає гілку, число обмежує обробку двома кроками.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1389,7 +1673,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GListClear();
         UO.GListSet("mode", "inspect");
@@ -1408,6 +1692,49 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-glistset-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-glistset-uoglistsetnamevalue-value--uoglistsetanyany"></a>
+#### `UO.GListSet(nameValue, value)` — `UO.GListSet(Any,Any)`
+
+**Параметри:** `nameValue` (Any), `value` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GListSet`](Runtime-Helpers-C#helper-c6196ee8d35de5e7).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `nameValue.ToString()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void GListSet(InjectionValue nameValue, InjectionValue value)
+
+        {
+
+            string name = nameValue.ToString();
+
+            int index = globalList.FindIndex(pair => pair.Key.Equals(name, StringComparison.OrdinalIgnoreCase));
+
+            var entry = new KeyValuePair<string, InjectionValue>(name, value);
+
+            if (index >= 0)
+
+                globalList[index] = entry;
+
+            else
+
+                globalList.Add(entry);
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1485,8 +1812,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Два правила перебираються за індексами 0 та 1; умова i < Size не допускає звернення до індексу 2.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GListClear();
     UO.GListSet("bandage", 0x0E21);
@@ -1514,7 +1841,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Заміна BANDAGE не збільшує кількість імен; до та після Size дорівнює 2.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1531,7 +1858,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GListClear();
         UO.GListSet("bandage", 0x0E21);
@@ -1550,6 +1877,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-glistsize-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-glistsize-uoglistsize--uoglistsize"></a>
+#### `UO.GListSize()` — `UO.GListSize()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GListSize`](Runtime-Helpers-D#helper-d377d3de4a07781d).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GListSize() => globalList.Count;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-geteasyuo"></a>
@@ -1561,7 +1912,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-string UO.GetEasyUO(object? arg0);
+string UO.GetEasyUO(object? number);
 ```
 
 Читає рядок з користувача Windows registry EasyUO.
@@ -1618,8 +1969,8 @@ UO.Print(value);
 - Порожній рядок може бути відсутністю значення або пустим текстом.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.GetEasyUO(999);
     if (Truth(Len(value) == 0))
@@ -1642,7 +1993,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Номер визначає registry value, а чи не serial об'єкта.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1659,7 +2010,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var number = 2;
         var value = UO.GetEasyUO(number);
@@ -1668,6 +2019,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-geteasyuo-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-geteasyuo-uogeteasyuonumber--uogeteasyuoany"></a>
+#### `UO.GetEasyUO(number)` — `UO.GetEasyUO(Any)`
+
+**Параметри:** `number` (Any)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetEasyUO`](Runtime-Helpers-2#helper-205e7a43f3e4400d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetEasyUO`](Runtime-Helpers-8#helper-8487d2f608321491): `bridge.GetEasyUO(NumberConversions.ToInt(number))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(number)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetEasyUO(InjectionValue number) => bridge.GetEasyUO(NumberConversions.ToInt(number));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1680,16 +2057,16 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-string UO.GetGlobal(object? arg0);
-dynamic UO.GetGlobal(object? arg0, object? arg1);
+string UO.GetGlobal(object? name);
+dynamic UO.GetGlobal(object? globalRegion, object? varName);
 ```
 
 <a name="uo-getglobal-параметри"></a>
 ### Параметри
 
 - `name` - Ім'я в короткій формі. Регістр важливий: "Loot" та "loot" - різні ключі. Це не шлях до файлу.
-- `GlobalRegion` - GlobalRegion - користувальницька мітка області, VarName - ім'я всередині неї; обидва перетворюються на рядки. У цій формі регістр обох частин не є важливим. Мітки 0 та 1 допустимі, але НЕ включають обмін між профілями та НЕ вибирають серверне сховище. Не використовуйте роздільник U+001F у цих іменах.
-- `VarName` - GlobalRegion - користувальницька мітка області, VarName - ім'я всередині неї; обидва перетворюються на рядки. У цій формі регістр обох частин не є важливим. Мітки 0 та 1 допустимі, але НЕ включають обмін між профілями та НЕ вибирають серверне сховище. Не використовуйте роздільник U+001F у цих іменах.
+- `globalRegion` - GlobalRegion - користувальницька мітка області, VarName - ім'я всередині неї; обидва перетворюються на рядки. У цій формі регістр обох частин не є важливим. Мітки 0 та 1 допустимі, але НЕ включають обмін між профілями та НЕ вибирають серверне сховище. Не використовуйте роздільник U+001F у цих іменах.
+- `varName` - GlobalRegion - користувальницька мітка області, VarName - ім'я всередині неї; обидва перетворюються на рядки. У цій формі регістр обох частин не є важливим. Мітки 0 та 1 допустимі, але НЕ включають обмін між профілями та НЕ вибирають серверне сховище. Не використовуйте роздільник U+001F у цих іменах.
 
 <a name="uo-getglobal-повернене-значення"></a>
 ### Повернене значення
@@ -1754,8 +2131,8 @@ double Val(object? value) => double.TryParse(Convert.ToString(value), System.Glo
 - Режим: manual та gather - різні мітки області; mode – ключ. Читання MANUAL/MODE знаходить manual/mode. Тільки режим hide викликає навичку Hiding; сам SetGlobal нічого у грі не виконує.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetGlobal("manual", "mode", "hide");
     UO.SetGlobal("gather", "mode", "idle");
@@ -1835,6 +2212,55 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getglobal-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getglobal-uogetglobalname--uogetglobalstring"></a>
+#### `UO.GetGlobal(name)` — `UO.GetGlobal(String)`
+
+**Параметри:** `name` (String)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.State.Globals.GetGlobal`](Runtime-Helpers-6#helper-61d113cb989c02d8).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetGlobal(string name)
+        {
+            lock (globalsLock)
+                return globals.TryGetValue(name, out var value) ? value : "N/A";
+        }
+```
+
+<a name="uo-getglobal-uogetglobalglobalregion-varname--uogetglobalanyany"></a>
+#### `UO.GetGlobal(globalRegion, varName)` — `UO.GetGlobal(Any,Any)`
+
+**Параметри:** `globalRegion` (Any), `varName` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-A#helper-a666d9f923c5829a).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getglobal":
+
+                    return new InjectionValue(state.GlobalVariables.TryGetValue(Text(0) + "\u001F" + Text(1), out string globalValue)
+
+                        ? globalValue : string.Empty);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getprofile"></a>
@@ -1846,7 +2272,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-string UO.GetProfile(object? arg0);
+string UO.GetProfile(object? serial);
 ```
 
 Читає публічний опис персонажа, який сервер надсилає вікна Profile. Корисно для читання нотаток або пошуку тексту в описі вибраного персонажа. Це не налаштування профілю менеджера.
@@ -1908,8 +2334,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Потрібен існуючий lasttarget. FindText шукає регістрозалежне слово "Healer" у довільному тексті. При збігу AddObject зберігає вибраний serial під ім'ям healerNote. Це нотатка користувача, не доказ професії NPC.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (!(Truth(UO.Exists("lasttarget"))))
     {
@@ -1942,7 +2368,7 @@ int FindText(int start, object? text, object? value)
 - Вся функція HasPublicNote наведена нижче. Перевіряє існування об'єкта та підрядок, повертає true/false. "Guild" - демонстраційний текст; пуста відповідь не підтверджує відсутність такого запису на сервері.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1959,7 +2385,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(HasPublicNote("lasttarget", "Guild")))
         {
@@ -1988,6 +2414,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getprofile-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getprofile-uogetprofileserial--uogetprofileany"></a>
+#### `UO.GetProfile(serial)` — `UO.GetProfile(Any)`
+
+**Параметри:** `serial` (Any)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](Runtime-Helpers-B#helper-b2188aa159bbcf8f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetProfile`](Runtime-Helpers-5#helper-5990082e102ee666): `bridge.GetProfile(GetObject(serial))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(serial)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetProfile(InjectionValue serial) => bridge.GetProfile(GetObject(serial));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2057,8 +2509,8 @@ UO.LoadHotkeys();
 - LoadHotkeys викликає _world.Macros.Load через Invoke. Поточна таблиця макросів замінюється даними локального профілю.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.ProfileName());
     UO.LoadHotkeys();
@@ -2074,7 +2526,7 @@ async Task<object?> RunScenarioAsync()
 - Змінює або показує лише вказані локальні дані. Серверного підтвердження цієї команди немає.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2091,7 +2543,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.LoadHotkeys();
         UO.Print("Macros loaded");
@@ -2099,6 +2551,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-loadhotkeys-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-loadhotkeys-uoloadhotkeys--uoloadhotkeys"></a>
+#### `UO.LoadHotkeys()` — `UO.LoadHotkeys()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-2#helper-28cf5f8d3d289284).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LoadHotkeys`](Runtime-Helpers-F#helper-f64758d6b573bfc5): `bridge.LoadHotkeys()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "loadhotkeys": bridge.LoadHotkeys(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2169,8 +2646,8 @@ UO.Print(value);
 - ExecuteClientApiCompatibility повертає bridge.ProfileName без зміни вибору профілю або сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.ProfileName();
     if (Truth(Len(value) > 0))
@@ -2193,7 +2670,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Читає поточний локальний стан. Пакету, target та автоматичного оновлення немає; окремі читання можуть бачити різні стани.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2210,7 +2687,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.ProfileName();
         UO.Wait(500);
@@ -2220,6 +2697,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-profilename-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-profilename-uoprofilename--uoprofilename"></a>
+#### `UO.ProfileName()` — `UO.ProfileName()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-F#helper-f388616b2852ce1d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ProfileName`](Runtime-Helpers-A#helper-afe83dff6caaf76f): `bridge.ProfileName`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "profilename": return new InjectionValue(bridge.ProfileName);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2290,8 +2792,8 @@ UO.Print(value);
 - ExecuteClientApiCompatibility повертає bridge.ShardName без зміни вибору профілю або сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.ProfileShardName();
     if (Truth(Len(value) > 0))
@@ -2314,7 +2816,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Читає поточний локальний стан. Пакету, target та автоматичного оновлення немає; окремі читання можуть бачити різні стани.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2331,7 +2833,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.ProfileShardName();
         UO.Wait(500);
@@ -2341,6 +2843,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-profileshardname-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-profileshardname-uoprofileshardname--uoprofileshardname"></a>
+#### `UO.ProfileShardName()` — `UO.ProfileShardName()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-A#helper-af6cc269e52fb6a8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](Runtime-Helpers-5#helper-5684d2f5dc1b72c2): `bridge.ShardName`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "shardname":
+
+                case "profileshardname": return new InjectionValue(bridge.ShardName);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2354,7 +2883,7 @@ class ScriptScenario
 
 ```csharp
 void UO.ReqProfile();
-void UO.ReqProfile(object? arg0);
+void UO.ReqProfile(object? mobile);
 ```
 
 Друкує відомий profile-текст персонажа.
@@ -2411,8 +2940,8 @@ UO.ReqProfile();
 - ExecuteLegacyManualAlias викликає GetProfile, потім SystemMessage. Bridge.GetProfile відправляє RequestProfile, потім до 3 секунд перевіряє CharacterPanels.Profile.CurrentText з паузами 25 ms. Вже наявний текст може повернутися відразу; при timeout виводить повідомлення та дає порожній рядок. Ця команда друкує текст, але не повертає його.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ReqProfile("self");
     return null;
@@ -2427,7 +2956,7 @@ async Task<object?> RunScenarioAsync()
 - Для значення string використовуйте UO.GetProfile. Наявність тексту не є доказом успішного перейменування чи статусу персонажа.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2444,7 +2973,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.GetSerial("lasttarget");
         if (Truth(UO.Exists(id)))
@@ -2458,6 +2987,58 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-reqprofile-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-reqprofile-uoreqprofile--uoreqprofile"></a>
+#### `UO.ReqProfile()` — `UO.ReqProfile()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-0#helper-0e597eef8a2f6657).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget")))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](Runtime-Helpers-B#helper-b2188aa159bbcf8f): `GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget"))`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "reqprofile":
+
+                    SystemMessage(GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget")));
+
+                    break;
+```
+
+<a name="uo-reqprofile-uoreqprofilemobile--uoreqprofileany"></a>
+#### `UO.ReqProfile(mobile)` — `UO.ReqProfile(Any)`
+
+**Параметри:** `mobile` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-0#helper-0e597eef8a2f6657).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget")))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](Runtime-Helpers-B#helper-b2188aa159bbcf8f): `GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget"))`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "reqprofile":
+
+                    SystemMessage(GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget")));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2527,8 +3108,8 @@ UO.ResetProfile();
 - ResetProfile викликає ProfileManager.ResetCurrentProfileToDefault; якщо активного профілю немає, виводиться помилка. Змінює локальні налаштування, тому збережені значення користувача можуть бути втрачені.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.ProfileName());
     UO.ResetProfile();
@@ -2544,7 +3125,7 @@ async Task<object?> RunScenarioAsync()
 - Змінює або показує лише вказані локальні дані. Серверного підтвердження цієї команди немає.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2561,7 +3142,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ResetProfile();
         UO.SaveConfig();
@@ -2569,6 +3150,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-resetprofile-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-resetprofile-uoresetprofile--uoresetprofile"></a>
+#### `UO.ResetProfile()` — `UO.ResetProfile()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-C#helper-c9cec2dc5efa45f3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResetProfile`](Runtime-Helpers-0#helper-0b4cbedf06f0c46b): `bridge.ResetProfile()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "resetprofile": bridge.ResetProfile(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2638,8 +3244,8 @@ UO.SaveConfig();
 - SaveConfig викликає ProfileManager.SaveCurrentProfile через Invoke. Команда записує налаштування локального профілю; шлях береться у ProfileManager.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.ProfileName());
     UO.SaveConfig();
@@ -2655,7 +3261,7 @@ async Task<object?> RunScenarioAsync()
 - Змінює або показує лише вказані локальні дані. Серверного підтвердження цієї команди немає.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2672,7 +3278,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SaveConfig();
         UO.Print(UO.ShardPath());
@@ -2680,6 +3286,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-saveconfig-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-saveconfig-uosaveconfig--uosaveconfig"></a>
+#### `UO.SaveConfig()` — `UO.SaveConfig()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.SaveConfig`](Runtime-Helpers-D#helper-d550dc34614cab80).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SaveConfig`](Runtime-Helpers-5#helper-5a556197256f5342): `bridge.SaveConfig()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void SaveConfig() => bridge.SaveConfig();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2749,8 +3380,8 @@ UO.SaveHotkeys();
 - SaveHotkeys викликає _world.Macros.Save через Invoke. Зберігається локальна таблиця макросів поточного профілю.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.ProfileName());
     UO.SaveHotkeys();
@@ -2766,7 +3397,7 @@ async Task<object?> RunScenarioAsync()
 - Змінює або показує лише вказані локальні дані. Серверного підтвердження цієї команди немає.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2783,7 +3414,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SaveHotkeys();
         UO.LoadHotkeys();
@@ -2791,6 +3422,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-savehotkeys-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-savehotkeys-uosavehotkeys--uosavehotkeys"></a>
+#### `UO.SaveHotkeys()` — `UO.SaveHotkeys()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-3#helper-3a60414d2527c7fc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SaveHotkeys`](Runtime-Helpers-A#helper-a3639fbb024ad35f): `bridge.SaveHotkeys()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "savehotkeys": bridge.SaveHotkeys(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2803,7 +3459,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.Set(object? arg0, object? arg1);
+void UO.Set(object? name, object? value);
 ```
 
 Змінює одну з трьох legacy-налаштувань.
@@ -2813,7 +3469,6 @@ void UO.Set(object? arg0, object? arg1);
 
 - `name` - Рядок без урахування регістру: "finddistance", "grabdelay" або "equipfordress". Невідоме ім'я мовчки ігнорується.
 - `value` - int або double/0x-текст. Для рядкової форми TryStr2Int; неправильний текст перетворюється на 0, не помилку.
-- `valueStr` - int або double/0x-текст. Для рядкової форми TryStr2Int; неправильний текст перетворюється на 0, не помилку.
 
 <a name="uo-set-повернене-значення"></a>
 ### Повернене значення
@@ -2862,8 +3517,8 @@ UO.Set("finddistance", 10);
 - finddistance викликає bridge.SetFindDistance, grabdelay - bridge.SetGrabDelay, equipfordress присвоює state.UseEquipForDress. Це три окремі налаштування; універсального setter довільних властивостей немає.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Set("grabdelay", "250");
     return null;
@@ -2878,7 +3533,7 @@ async Task<object?> RunScenarioAsync()
 - Рядкове значення спочатку перетворюється TryStr2Int з fallback=0. Тому помилка може записати 0 у розпізнане налаштування. Сам Set не шукає предметів і не переодягає.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2895,7 +3550,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Set("equipfordress", 1);
         UO.Print(UO.FindDistance());
@@ -2903,6 +3558,86 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-set-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-set-uosetname-value--uosetstringinteger"></a>
+#### `UO.Set(name, value)` — `UO.Set(String,Integer)`
+
+**Параметри:** `name` (String), `value` (Integer/String)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Set`](Runtime-Helpers-4#helper-4024f7cce074d2cc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindDistance`](Runtime-Helpers-9#helper-9e86f2c1751a8fb7): `bridge.SetFindDistance(value)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGrabDelay`](Runtime-Helpers-9#helper-99c1232bc8992938): `bridge.SetGrabDelay(value)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void Set(string name, int value)
+
+        {
+
+            if (name.Equals("finddistance", StringComparison.OrdinalIgnoreCase))
+
+            {
+
+                bridge.SetFindDistance(value);
+
+            }
+
+            else if (name.Equals("grabdelay", StringComparison.OrdinalIgnoreCase))
+
+            {
+
+                bridge.SetGrabDelay(value);
+
+            }
+
+            else if (name.Equals("equipfordress", StringComparison.OrdinalIgnoreCase))
+
+            {
+
+                state.UseEquipForDress = value;
+
+            }
+
+        }
+```
+
+<a name="uo-set-uosetname-value--uosetstringstring"></a>
+#### `UO.Set(name, value)` — `UO.Set(String,String)`
+
+**Параметри:** `name` (String), `value` (Integer/String)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Set`](Runtime-Helpers-A#helper-ae035b8db8f18f06).
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(valueStr, out var value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Set`](Runtime-Helpers-4#helper-4024f7cce074d2cc): `Set(name, valueInt)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void Set(string name, string valueStr)
+
+        {
+
+            int valueInt = NumberConversions.TryStr2Int(valueStr, out var value) ? value : 0;
+
+            Set(name, valueInt);
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2915,7 +3650,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.SetDefault(object? arg0, object? arg1);
+void UO.SetDefault(object? name, object? @object);
 ```
 
 Зберігає іменований або serial в стані runtime.
@@ -2974,8 +3709,8 @@ UO.SetDefault("manualObject", UO.Self());
 - ExecuteLegacyManualAlias викликає state.Objects.Set(Text(0),Arg(1)). Інтерактивного вибору немає; існування serial не перевіряється.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetDefault("manualBag", UO.Backpack());
     UO.Print(UO.GetSerial("manualBag"));
@@ -2991,7 +3726,7 @@ async Task<object?> RunScenarioAsync()
 - Це запис імені об’єкта, не скидання профілю й не відновлення всіх налаштувань до defaults. Під час наступних викликів alias знову перетворюється на посилання на об’єкт.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3008,7 +3743,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.GetSerial("lasttarget");
         if (Truth(UO.Exists(id)))
@@ -3024,6 +3759,37 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setdefault-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-setdefault-uosetdefaultname-object--uosetdefaultanyany"></a>
+#### `UO.SetDefault(name, object)` — `UO.SetDefault(Any,Any)`
+
+**Параметри:** `name` (Any), `object` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-1#helper-1d212f3bf5c64e7c).
+- [`InjectionScript.Runtime.State.RuntimeDictionary.Set`](Runtime-Helpers-7#helper-7a1287893d4f497e): `state.Objects.Set(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(1)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "setdefault":
+
+                    if (arguments.Length > 1) state.Objects.Set(Text(0), Arg(1));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-seteasyuo"></a>
@@ -3035,7 +3801,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.SetEasyUO(object? arg0, object? arg1);
+void UO.SetEasyUO(object? number, object? value);
 ```
 
 Записує рядкове значення у Windows registry EasyUO.
@@ -3093,8 +3859,8 @@ UO.SetEasyUO(9001, "manual-example");
 - На Windows відкриває/створює HKCU\Software\EasyUO з правом запису, SetValue(decimalNumber,value,RegistryValueKind.String). На інших ОС виводить повідомлення та не записує.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetEasyUO(9001, "");
     return null;
@@ -3109,7 +3875,7 @@ async Task<object?> RunScenarioAsync()
 - Це зовнішній постійний запис в registry поточного користувача, не scoped global runtime і не ігровий serial. Помилки доступу до registra не приховуються цією функцією.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3126,7 +3892,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SetEasyUO(9001, "manual-example");
         UO.Print(UO.GetEasyUO(9001));
@@ -3134,6 +3900,35 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-seteasyuo-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-seteasyuo-uoseteasyuonumber-value--uoseteasyuoanyany"></a>
+#### `UO.SetEasyUO(number, value)` — `UO.SetEasyUO(Any,Any)`
+
+**Параметри:** `number` (Any), `value` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetEasyUO`](Runtime-Helpers-A#helper-a3c6ad4e4efe6b33).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetEasyUO`](Runtime-Helpers-5#helper-52a91cc86def7a37): `bridge.SetEasyUO(NumberConversions.ToInt(number), value.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(number)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetEasyUO(InjectionValue number, InjectionValue value)
+
+            => bridge.SetEasyUO(NumberConversions.ToInt(number), value.ToString());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3146,8 +3941,8 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.SetGlobal(object? arg0, object? arg1);
-void UO.SetGlobal(object? arg0, object? arg1, object? arg2);
+void UO.SetGlobal(object? name, object? value);
+void UO.SetGlobal(object? globalRegion, object? varName, object? varValue);
 ```
 
 Записує іменоване налаштування скрипта для подальшого читання через UO.GetGlobal. Повторний запис замінює значення того самого ключа.
@@ -3156,8 +3951,8 @@ void UO.SetGlobal(object? arg0, object? arg1, object? arg2);
 ### Параметри
 
 - `name` - Ім'я в короткій формі. Регістр важливий: "Loot" та "loot" - різні ключі. Це не шлях до файлу.
-- `GlobalRegion` - GlobalRegion - користувальницька мітка області, VarName - ім'я всередині неї; обидва перетворюються на рядки. У цій формі регістр обох частин не є важливим. Мітки 0 та 1 допустимі, але НЕ включають обмін між профілями та НЕ вибирають серверне сховище. Не використовуйте роздільник U+001F у цих іменах.
-- `VarName` - GlobalRegion - користувальницька мітка області, VarName - ім'я всередині неї; обидва перетворюються на рядки. У цій формі регістр обох частин не є важливим. Мітки 0 та 1 допустимі, але НЕ включають обмін між профілями та НЕ вибирають серверне сховище. Не використовуйте роздільник U+001F у цих іменах.
+- `globalRegion` - GlobalRegion - користувальницька мітка області, VarName - ім'я всередині неї; обидва перетворюються на рядки. У цій формі регістр обох частин не є важливим. Мітки 0 та 1 допустимі, але НЕ включають обмін між профілями та НЕ вибирають серверне сховище. Не використовуйте роздільник U+001F у цих іменах.
+- `varName` - GlobalRegion - користувальницька мітка області, VarName - ім'я всередині неї; обидва перетворюються на рядки. У цій формі регістр обох частин не є важливим. Мітки 0 та 1 допустимі, але НЕ включають обмін між профілями та НЕ вибирають серверне сховище. Не використовуйте роздільник U+001F у цих іменах.
 
 <a name="uo-setglobal-повернене-значення"></a>
 ### Повернене значення
@@ -3219,8 +4014,8 @@ double Val(object? value) => double.TryParse(Convert.ToString(value), System.Glo
 - Режим: manual та gather - різні мітки області; mode – ключ. Читання MANUAL/MODE знаходить manual/mode. Тільки режим hide викликає навичку Hiding; сам SetGlobal нічого у грі не виконує.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetGlobal("manual", "mode", "idle");
     UO.SetGlobal("gather", "mode", "hide");
@@ -3301,6 +4096,89 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setglobal-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-setglobal-uosetglobalname-value--uosetglobalstringdecimal"></a>
+#### `UO.SetGlobal(name, value)` — `UO.SetGlobal(String,Decimal)`
+
+**Параметри:** `name` (String), `value` (Decimal/Integer/String)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.State.Globals.SetGlobal`](Runtime-Helpers-9#helper-98cdec48a161e9fc).
+- [`InjectionScript.Runtime.State.Globals.SetGlobal`](Runtime-Helpers-E#helper-e96b85587a5d39f9): `SetGlobal(name, value.ToString())`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetGlobal(string name, double value) => SetGlobal(name, value.ToString());
+```
+
+<a name="uo-setglobal-uosetglobalname-value--uosetglobalstringinteger"></a>
+#### `UO.SetGlobal(name, value)` — `UO.SetGlobal(String,Integer)`
+
+**Параметри:** `name` (String), `value` (Decimal/Integer/String)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.State.Globals.SetGlobal`](Runtime-Helpers-8#helper-8e4e8203568b126e).
+- [`InjectionScript.Runtime.State.Globals.SetGlobal`](Runtime-Helpers-E#helper-e96b85587a5d39f9): `SetGlobal(name, value.ToString())`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetGlobal(string name, int value) => SetGlobal(name, value.ToString());
+```
+
+<a name="uo-setglobal-uosetglobalname-value--uosetglobalstringstring"></a>
+#### `UO.SetGlobal(name, value)` — `UO.SetGlobal(String,String)`
+
+**Параметри:** `name` (String), `value` (Decimal/Integer/String)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.State.Globals.SetGlobal`](Runtime-Helpers-E#helper-e96b85587a5d39f9).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetGlobal(string name, string value)
+        {
+            lock (globalsLock)
+                globals[name] = value;
+        }
+```
+
+<a name="uo-setglobal-uosetglobalglobalregion-varname-varvalue--uosetglobalanyanyany"></a>
+#### `UO.SetGlobal(globalRegion, varName, varValue)` — `UO.SetGlobal(Any,Any,Any)`
+
+**Параметри:** `globalRegion` (Any), `varName` (Any), `varValue` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-F#helper-fdb48d3c8e2796ee).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "setglobal":
+
+                    state.GlobalVariables[Text(0) + "\u001F" + Text(1)] = Text(2);
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setmulpath"></a>
@@ -3312,7 +4190,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.SetMulPath(object? arg0);
+void UO.SetMulPath(object? pathValue);
 ```
 
 Зберігає рядок шляху mulPath у runtime.
@@ -3369,8 +4247,8 @@ UO.SetMulPath("C:\\Ultima Online");
 - Надає mulPath = ToString або порожній рядок. Файл не відкривається, дані картки не перезавантажуються та доступність шляху не перевіряється цією функцією.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetMulPath("");
     return null;
@@ -3385,7 +4263,7 @@ async Task<object?> RunScenarioAsync()
 - Це compatibility-сховище поточного runtime. У проекті немає споживачів private mulPath/showZ; зміна не перезавантажує assets і не змінює відображення висоти.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3402,7 +4280,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyValue("C:\\Ultima Online");
         return null;
@@ -3414,3 +4292,28 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setmulpath-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-setmulpath-uosetmulpathpathvalue--uosetmulpathany"></a>
+#### `UO.SetMulPath(pathValue)` — `UO.SetMulPath(Any)`
+
+**Параметри:** `pathValue` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetMulPath`](Runtime-Helpers-4#helper-4dc7a96757270342).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `pathValue.ToString()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetMulPath(InjectionValue pathValue) => mulPath = pathValue.ToString() ?? string.Empty;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

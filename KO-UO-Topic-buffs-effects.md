@@ -11,11 +11,11 @@
 | 주제 | 명령 및 설명 |
 | --- | --- |
 | Buff Bar | [UO.GetBuffBarInfo](KO-UO-Topic-buffs-effects#uo-getbuffbarinfo) |
-| Poison | [UO.Poisoned](KO-UO-Topic-character-Part-3#uo-poisoned) |
-| Paralyze | [UO.Paralyzed](KO-UO-Topic-character-Part-3#uo-paralyzed) |
+| Poison | [UO.Poisoned](KO-UO-Topic-character-Part-4#uo-poisoned) |
+| Paralyze | [UO.Paralyzed](KO-UO-Topic-character-Part-4#uo-paralyzed) |
 | Frozen | [UO.Frozen](KO-UO-Topic-character#uo-frozen) |
 | Flying | [UO.Flying](KO-UO-Topic-character#uo-flying) |
-| 저항 | [UO.GetResist](KO-UO-Topic-character-Part-2#uo-getresist) · [UO.GetPhysicalResist](KO-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.GetFireResist](KO-UO-Topic-character#uo-getfireresist) · [UO.GetColdResist](KO-UO-Topic-character#uo-getcoldresist) · [UO.GetPoisonResist](KO-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.GetEnergyResist](KO-UO-Topic-character#uo-getenergyresist) |
+| 저항 | [UO.GetResist](KO-UO-Topic-character-Part-2#uo-getresist) · [UO.GetPhysicalResist](KO-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.GetFireResist](KO-UO-Topic-character-Part-2#uo-getfireresist) · [UO.GetColdResist](KO-UO-Topic-character#uo-getcoldresist) · [UO.GetPoisonResist](KO-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.GetEnergyResist](KO-UO-Topic-character#uo-getenergyresist) |
 
 <a id="все-команды-темы"></a>
 ## 모든 테마 명령
@@ -44,7 +44,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 
 ### UO.Paralyzed
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-character-Part-3#uo-paralyzed)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-character-Part-4#uo-paralyzed)
 
 ```csharp
 var state = UO.Paralyzed();
@@ -135,8 +135,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - 크기는 현재 클라이언트 아이콘을 반영합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var buffs = UO.GetBuffBarInfo();
     UO.Print(Convert.ToString(ArrayLength(buffs)));
@@ -184,3 +184,29 @@ class ScriptScenario
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getbuffbarinfo-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getbuffbarinfo-uogetbuffbarinfo--uogetbuffbarinfo"></a>
+#### `UO.GetBuffBarInfo()` — `UO.GetBuffBarInfo()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-0#helper-02a5ab52bd6b37e4).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](KO-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetBuffBarInfo())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetBuffBarInfo`](KO-Runtime-Helpers-3#helper-37c73cf1b3760623): `bridge.GetBuffBarInfo()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getbuffbarinfo": return StringArray(bridge.GetBuffBarInfo());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

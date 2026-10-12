@@ -85,7 +85,7 @@ UO.Print(Convert.ToString(value));
 ### Firme C#
 
 ```csharp
-double UO.GetSkillCap(object? arg0);
+double UO.GetSkillCap(object? skillName);
 ```
 
 Legge il limite di abilità ricevuto dal server.
@@ -93,7 +93,7 @@ Legge il limite di abilità ricevuto dal server.
 <a name="uo-getskillcap-parametri"></a>
 ### Parametri
 
-- `SkillName` - Abilità richiesta: un nome dai dati del cliente, come "Estrazione" o "Sapere animali", o un indice decimale da 0 a Skills.Length−1, numero o stringa. Il caso del nome non è importante, gli spazi finali vengono rimossi, _ viene sostituito con uno spazio. L'indice non è il ID del soggetto o l'indice di 1. Una stringa numerica indica sempre un indice.
+- `skillName` - Abilità richiesta: un nome dai dati del cliente, come "Estrazione" o "Sapere animali", o un indice decimale da 0 a Skills.Length−1, numero o stringa. Il caso del nome non è importante, gli spazi finali vengono rimossi, _ viene sostituito con uno spazio. L'indice non è il ID del soggetto o l'indice di 1. Una stringa numerica indica sempre un indice.
 
 <a name="uo-getskillcap-valore-restituito"></a>
 ### Valore restituito
@@ -145,8 +145,8 @@ UO.Print(Convert.ToString(value));
 - La soglia 95.1 e le modalità 0/1/2 sono fornite come esempio. −1 viene controllato prima di cambiare modalità. Dopo la scrittura viene letta solo la copia locale; non sta aspettando che il server risponda.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetSkillLockState("Mining") >= 0))
     {
@@ -211,6 +211,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getskillcap-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-getskillcap-uogetskillcapskillname--uogetskillcapany"></a>
+#### `UO.GetSkillCap(skillName)` — `UO.GetSkillCap(Any)`
+
+**Parametri:** `skillName` (Any)
+
+**Risultato:** `double` / `Decimal`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-4#helper-41bd3a14bc8cc243).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetSkillValue`](IT-Runtime-Helpers-F#helper-fb34eeee9450033d): `bridge.GetSkillValue(Text(0), false, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "getskillcap": return new InjectionValue(bridge.GetSkillValue(Text(0), false, true));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getskillcurrentvalue"></a>
@@ -222,7 +248,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-double UO.GetSkillCurrentValue(object? arg0);
+double UO.GetSkillCurrentValue(object? skillName);
 ```
 
 Legge il valore effettivo dell'abilità con i modificatori.
@@ -230,7 +256,7 @@ Legge il valore effettivo dell'abilità con i modificatori.
 <a name="uo-getskillcurrentvalue-parametri"></a>
 ### Parametri
 
-- `SkillName` - Abilità richiesta: un nome dai dati del cliente, come "Estrazione" o "Sapere animali", o un indice decimale da 0 a Skills.Length−1, numero o stringa. Il caso del nome non è importante, gli spazi finali vengono rimossi, _ viene sostituito con uno spazio. L'indice non è il ID del soggetto o l'indice di 1. Una stringa numerica indica sempre un indice.
+- `skillName` - Abilità richiesta: un nome dai dati del cliente, come "Estrazione" o "Sapere animali", o un indice decimale da 0 a Skills.Length−1, numero o stringa. Il caso del nome non è importante, gli spazi finali vengono rimossi, _ viene sostituito con uno spazio. L'indice non è il ID del soggetto o l'indice di 1. Una stringa numerica indica sempre un indice.
 
 <a name="uo-getskillcurrentvalue-valore-restituito"></a>
 ### Valore restituito
@@ -282,8 +308,8 @@ UO.Print(Convert.ToString(value));
 - La soglia 95.1 e le modalità 0/1/2 sono fornite come esempio. −1 viene controllato prima di cambiare modalità. Dopo la scrittura viene letta solo la copia locale; non sta aspettando che il server risponda.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetSkillLockState("Mining") >= 0))
     {
@@ -348,6 +374,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getskillcurrentvalue-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-getskillcurrentvalue-uogetskillcurrentvalueskillname--uogetskillcurrentvalueany"></a>
+#### `UO.GetSkillCurrentValue(skillName)` — `UO.GetSkillCurrentValue(Any)`
+
+**Parametri:** `skillName` (Any)
+
+**Risultato:** `double` / `Decimal`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-1#helper-1cc8aa1bae70065b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetSkillValue`](IT-Runtime-Helpers-F#helper-fb34eeee9450033d): `bridge.GetSkillValue(Text(0), true, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "getskillcurrentvalue": return new InjectionValue(bridge.GetSkillValue(Text(0), true, false));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getskilllockstate"></a>
@@ -359,7 +411,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-int UO.GetSkillLockState(object? arg0);
+int UO.GetSkillLockState(object? skillName);
 ```
 
 Legge la modalità di cambio abilità locale.
@@ -367,7 +419,7 @@ Legge la modalità di cambio abilità locale.
 <a name="uo-getskilllockstate-parametri"></a>
 ### Parametri
 
-- `SkillName` - Abilità richiesta: un nome dai dati del cliente, come "Estrazione" o "Sapere animali", o un indice decimale da 0 a Skills.Length−1, numero o stringa. Il caso del nome non è importante, gli spazi finali vengono rimossi, _ viene sostituito con uno spazio. L'indice non è il ID del soggetto o l'indice di 1. Una stringa numerica indica sempre un indice.
+- `skillName` - Abilità richiesta: un nome dai dati del cliente, come "Estrazione" o "Sapere animali", o un indice decimale da 0 a Skills.Length−1, numero o stringa. Il caso del nome non è importante, gli spazi finali vengono rimossi, _ viene sostituito con uno spazio. L'indice non è il ID del soggetto o l'indice di 1. Una stringa numerica indica sempre un indice.
 
 <a name="uo-getskilllockstate-valore-restituito"></a>
 ### Valore restituito
@@ -419,8 +471,8 @@ UO.Print(Convert.ToString(mode));
 - La soglia 95.1 e le modalità 0/1/2 sono fornite come esempio. −1 viene controllato prima di cambiare modalità. Dopo la scrittura viene letta solo la copia locale; non sta aspettando che il server risponda.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var mode = UO.GetSkillLockState("Mining");
     if (Truth(mode == 2))
@@ -493,6 +545,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getskilllockstate-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-getskilllockstate-uogetskilllockstateskillname--uogetskilllockstateany"></a>
+#### `UO.GetSkillLockState(skillName)` — `UO.GetSkillLockState(Any)`
+
+**Parametri:** `skillName` (Any)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-E#helper-e84fb89f2c16a4fe).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetSkillLockState`](IT-Runtime-Helpers-B#helper-b47b0bdf8849fe10): `bridge.GetSkillLockState(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "getskilllockstate": return new InjectionValue(bridge.GetSkillLockState(Text(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getskillvalue"></a>
@@ -504,7 +582,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-double UO.GetSkillValue(object? arg0);
+double UO.GetSkillValue(object? skillName);
 ```
 
 Legge il valore base dell'abilità senza modificatori.
@@ -512,7 +590,7 @@ Legge il valore base dell'abilità senza modificatori.
 <a name="uo-getskillvalue-parametri"></a>
 ### Parametri
 
-- `SkillName` - Abilità richiesta: un nome dai dati del cliente, come "Estrazione" o "Sapere animali", o un indice decimale da 0 a Skills.Length−1, numero o stringa. Il caso del nome non è importante, gli spazi finali vengono rimossi, _ viene sostituito con uno spazio. L'indice non è il ID del soggetto o l'indice di 1. Una stringa numerica indica sempre un indice.
+- `skillName` - Abilità richiesta: un nome dai dati del cliente, come "Estrazione" o "Sapere animali", o un indice decimale da 0 a Skills.Length−1, numero o stringa. Il caso del nome non è importante, gli spazi finali vengono rimossi, _ viene sostituito con uno spazio. L'indice non è il ID del soggetto o l'indice di 1. Una stringa numerica indica sempre un indice.
 
 <a name="uo-getskillvalue-valore-restituito"></a>
 ### Valore restituito
@@ -564,8 +642,8 @@ UO.Print(Convert.ToString(value));
 - La soglia 95.1 e le modalità 0/1/2 sono fornite come esempio. −1 viene controllato prima di cambiare modalità. Dopo la scrittura viene letta solo la copia locale; non sta aspettando che il server risponda.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetSkillLockState("Mining") >= 0))
     {
@@ -630,6 +708,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getskillvalue-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-getskillvalue-uogetskillvalueskillname--uogetskillvalueany"></a>
+#### `UO.GetSkillValue(skillName)` — `UO.GetSkillValue(Any)`
+
+**Parametri:** `skillName` (Any)
+
+**Risultato:** `double` / `Decimal`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-5#helper-587fbf94ab7ebb1c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetSkillValue`](IT-Runtime-Helpers-F#helper-fb34eeee9450033d): `bridge.GetSkillValue(Text(0), false, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "getskillvalue": return new InjectionValue(bridge.GetSkillValue(Text(0), false, false));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setskilllockstate"></a>
@@ -641,7 +745,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.SetSkillLockState(object? arg0, object? arg1);
+void UO.SetSkillLockState(object? skillName, object? skillState);
 ```
 
 Richiede una modifica alla modalità abilità.
@@ -649,7 +753,7 @@ Richiede una modifica alla modalità abilità.
 <a name="uo-setskilllockstate-parametri"></a>
 ### Parametri
 
-- `SkillName` - Abilità richiesta: un nome dai dati del cliente, come "Estrazione" o "Sapere animali", o un indice decimale da 0 a Skills.Length−1, numero o stringa. Il caso del nome non è importante, gli spazi finali vengono rimossi, _ viene sostituito con uno spazio. L'indice non è il ID del soggetto o l'indice di 1. Una stringa numerica indica sempre un indice.
+- `skillName` - Abilità richiesta: un nome dai dati del cliente, come "Estrazione" o "Sapere animali", o un indice decimale da 0 a Skills.Length−1, numero o stringa. Il caso del nome non è importante, gli spazi finali vengono rimossi, _ viene sostituito con uno spazio. L'indice non è il ID del soggetto o l'indice di 1. Una stringa numerica indica sempre un indice.
 - `skillState` — Modalità obbligatoria: 0 — aumento, 1 — diminuzione, 2 — blocco. Questi sono tre codici, non bool; true/false non sostituiscono i nomi di tutte le modalità.
 
 <a name="uo-setskilllockstate-valore-restituito"></a>
@@ -703,8 +807,8 @@ UO.Print(Convert.ToString(UO.GetSkillLockState(selector)));
 - La soglia 95.1 e le modalità 0/1/2 sono fornite come esempio. −1 viene controllato prima di cambiare modalità. Dopo la scrittura viene letta solo la copia locale; non sta aspettando che il server risponda.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var selector = "Mining";
     var before = UO.GetSkillLockState(selector);
@@ -733,7 +837,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 [Abilità](IT-Skill-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -750,7 +854,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyMode("Mining", 2);
         return null;
@@ -775,6 +879,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setskilllockstate-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-setskilllockstate-uosetskilllockstateskillname-skillstate--uosetskilllockstateanyany"></a>
+#### `UO.SetSkillLockState(skillName, skillState)` — `UO.SetSkillLockState(Any,Any)`
+
+**Parametri:** `skillName` (Any), `skillState` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-9#helper-9a257937f8dcf08e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSkillLockState`](IT-Runtime-Helpers-E#helper-ed1b5b511a5836cd): `bridge.SetSkillLockState(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "setskilllockstate":
+
+                case "skilllockstate": bridge.SetSkillLockState(Text(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-skilllockstate"></a>
@@ -786,7 +919,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.SkillLockState(object? arg0, object? arg1);
+void UO.SkillLockState(object? skillName, object? skillState);
 ```
 
 Richiede una modifica alla modalità abilità.
@@ -794,7 +927,7 @@ Richiede una modifica alla modalità abilità.
 <a name="uo-skilllockstate-parametri"></a>
 ### Parametri
 
-- `SkillName` - Abilità richiesta: un nome dai dati del cliente, come "Estrazione" o "Sapere animali", o un indice decimale da 0 a Skills.Length−1, numero o stringa. Il caso del nome non è importante, gli spazi finali vengono rimossi, _ viene sostituito con uno spazio. L'indice non è il ID del soggetto o l'indice di 1. Una stringa numerica indica sempre un indice.
+- `skillName` - Abilità richiesta: un nome dai dati del cliente, come "Estrazione" o "Sapere animali", o un indice decimale da 0 a Skills.Length−1, numero o stringa. Il caso del nome non è importante, gli spazi finali vengono rimossi, _ viene sostituito con uno spazio. L'indice non è il ID del soggetto o l'indice di 1. Una stringa numerica indica sempre un indice.
 - `skillState` — Modalità obbligatoria: 0 — aumento, 1 — diminuzione, 2 — blocco. Questi sono tre codici, non bool; true/false non sostituiscono i nomi di tutte le modalità.
 
 <a name="uo-skilllockstate-valore-restituito"></a>
@@ -848,8 +981,8 @@ UO.Print(Convert.ToString(UO.GetSkillLockState(selector)));
 - La soglia 95.1 e le modalità 0/1/2 sono fornite come esempio. −1 viene controllato prima di cambiare modalità. Dopo la scrittura viene letta solo la copia locale; non sta aspettando che il server risponda.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var selector = "Mining";
     var before = UO.GetSkillLockState(selector);
@@ -873,7 +1006,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Tutto il codice helper è riportato di seguito Main. il selettore seleziona un'abilità/caratteristica, la modalità imposta la modalità di registrazione. ReadValue/ReadMode restituisce il numero originale; ApplyMode controlla gli argomenti, esegue l'azione e non restituisce un valore. UO.Wait(1000) nell'esempio di lettura separa due immagini.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -890,7 +1023,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyMode("Mining", 2);
         return null;
@@ -915,6 +1048,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-skilllockstate-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-skilllockstate-uoskilllockstateskillname-skillstate--uoskilllockstateanyany"></a>
+#### `UO.SkillLockState(skillName, skillState)` — `UO.SkillLockState(Any,Any)`
+
+**Parametri:** `skillName` (Any), `skillState` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-A#helper-a6bbf283af267e7a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSkillLockState`](IT-Runtime-Helpers-E#helper-ed1b5b511a5836cd): `bridge.SetSkillLockState(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "setskilllockstate":
+
+                case "skilllockstate": bridge.SetSkillLockState(Text(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-skillval"></a>
@@ -926,8 +1088,8 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-int UO.SkillVal(object? arg0);
-int UO.SkillVal(object? arg0, object? arg1);
+int UO.SkillVal(object? skillName);
+int UO.SkillVal(object? skill, object? variant);
 ```
 
 Legge il valore ereditato di un'abilità o la sua modalità/crescita.
@@ -987,8 +1149,8 @@ UO.Print(UO.SkillVal("Mining", 1));
 - Prima di scegliere la variante, viene preso SkillBaseVal e, se l'abilità viene letta per la prima volta, viene salvata la linea di base. Pertanto, anche la lettura della variante=0/1/3 imposta il punto di partenza per la futura variante di crescita=2.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var baseline = UO.SkillVal("Mining", 2);
     UO.Wait(1000);
@@ -1010,7 +1172,7 @@ async Task<object?> RunScenarioAsync()
 [Abilità](IT-Skill-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1027,7 +1189,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var lockMode = UO.SkillVal("Mining", 3);
         if (Truth(lockMode == 2))
@@ -1042,6 +1204,52 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-skillval-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-skillval-uoskillvalskillname--uoskillvalstring"></a>
+#### `UO.SkillVal(skillName)` — `UO.SkillVal(String)`
+
+**Parametri:** `skillName` (String)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.SkillVal`](IT-Runtime-Helpers-C#helper-cd2c5ac597adcd0a).
+- [`InjectionScript.Runtime.InjectionApiUO.SkillVal`](IT-Runtime-Helpers-F#helper-ffca0e5f05af8228): `SkillVal(skillName, 0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int SkillVal(string skillName) => SkillVal(skillName, 0);
+```
+
+<a name="uo-skillval-uoskillvalskill-variant--uoskillvalanyany"></a>
+#### `UO.SkillVal(skill, variant)` — `UO.SkillVal(Any,Any)`
+
+**Parametri:** `skill` (Any), `variant` (Any)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [SkillVal]`](IT-Runtime-Helpers-6#helper-6aed10a9d1f6aee8).
+- [`InjectionScript.Runtime.InjectionApiUO.SkillVal`](IT-Runtime-Helpers-F#helper-ffca0e5f05af8228): `SkillVal(values[0].ToString(), NumberConversions.ToInt(values[1]))`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](IT-Runtime-Helpers-6#helper-62aab63838058ca3): `values[0].ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+
+La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(SkillVal(values[0].ToString(), NumberConversions.ToInt(values[1])))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-snoop"></a>
@@ -1054,7 +1262,7 @@ class ScriptScenario
 
 ```csharp
 void UO.Snoop();
-void UO.Snoop(object? arg0);
+void UO.Snoop(object? container);
 ```
 
 Utilizza un contenitore/oggetto, in genere richiedendone l'apertura.
@@ -1111,8 +1319,8 @@ UO.Snoop();
 - ExecuteLegacyManualAlias chiama bridge.UseObject(Arg(0,bridge.LastTarget)). Questa è una normale richiesta di clic double, non un algoritmo client separato per l'abilità Snooping.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsContainer("lasttarget")))
     {
@@ -1133,7 +1341,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge invia la richiesta sullo streaming del gioco. Si applicano le regole del server; Non è prevista l'attesa di conferma.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1150,7 +1358,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.GetSerial("lasttarget");
         if (Truth(UO.Exists(id)))
@@ -1166,6 +1374,52 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-snoop-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-snoop-uosnoop--uosnoop"></a>
+#### `UO.Snoop()` — `UO.Snoop()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-1#helper-1cab56e6adce20d0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](IT-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](IT-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "snoop": bridge.UseObject(Arg(0, bridge.LastTarget)); break;
+```
+
+<a name="uo-snoop-uosnoopcontainer--uosnoopany"></a>
+#### `UO.Snoop(container)` — `UO.Snoop(Any)`
+
+**Parametri:** `container` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-1#helper-1cab56e6adce20d0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](IT-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](IT-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "snoop": bridge.UseObject(Arg(0, bridge.LastTarget)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1235,8 +1489,8 @@ UO.Print(UO.StealthCnt());
 - Senza Giocatore o quando il Giocatore non è nascosto, reimposta il conteggio=0 e salva l'X/Y corrente (o -1). In modalità invisibile, confronta con X/Y salvati in precedenza, aggiunge offset e aggiorna le coordinate.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var before = UO.StealthCnt();
     UO.Wait(500);
@@ -1253,7 +1507,7 @@ async Task<object?> RunScenarioAsync()
 - Il contatore cambia man mano che viene letto. È possibile saltare lo spostamento avanti e indietro tra le chiamate; la modifica di Z senza X/Y non aumenta il contatore.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1270,7 +1524,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Hidden()))
         {
@@ -1287,6 +1541,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-stealthcnt-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-stealthcnt-uostealthcnt--uostealthcnt"></a>
+#### `UO.StealthCnt()` — `UO.StealthCnt()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.StealthCnt`](IT-Runtime-Helpers-2#helper-23e4362d84b102fd).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StealthCnt`](IT-Runtime-Helpers-3#helper-3943568c1fcaa32b): `bridge.StealthCnt()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int StealthCnt() => bridge.StealthCnt();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1357,8 +1636,8 @@ UO.Print(stamp);
 - Restituisce il campo ticksSkill. Viene aggiornato dal UseSkill/UseSkillAtTarget accettato con successo; non si tratta di un'osservazione automatica di tutte le attività manuali/server. Il comando in sé non modifica il segno.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var stamp = UO.TicksSkill();
     var ageTenths = UO.Timer() - stamp;
@@ -1380,7 +1659,7 @@ async Task<object?> RunScenarioAsync()
 [Abilità](IT-Skill-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1397,7 +1676,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.TicksSkill();
         UO.Wait(250);
@@ -1407,6 +1686,30 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ticksskill-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-ticksskill-uoticksskill--uoticksskill"></a>
+#### `UO.TicksSkill()` — `UO.TicksSkill()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.TicksSkill`](IT-Runtime-Helpers-8#helper-8413268c9ac41c6f).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int TicksSkill() => ticksSkill;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1420,8 +1723,8 @@ class ScriptScenario
 
 ```csharp
 void UO.Track();
-void UO.Track(object? arg0);
-void UO.Track(object? arg0, object? arg1, object? arg2);
+void UO.Track(object? flag);
+void UO.Track(object? flagRaw, object? x, object? y);
 ```
 
 Crea o rimuove una freccia locale alle coordinate. Aiuta a segnare il luogo del ritorno. Non attiva l'abilità Tracciamento, non cerca creature e non muove il personaggio.
@@ -1482,8 +1785,8 @@ UO.Track();
 - Mostra una freccia locale verso 1450,1690 sulla mappa corrente. Se sei già all'interno di un quadrato, Track(0) lo rimuove. Sostituisci le tue coordinate.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 1450;
     var y = 1690;
@@ -1507,7 +1810,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - La funzione MarkIfDistant utilizza gli stessi X/Y e la stessa distanza: se il bersaglio è più lontano di due celle, inserisce una freccia, altrimenti la rimuove. L'intera funzione è mostrata di seguito; non c'è movimento o aspettativa di realizzazione qui.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1524,7 +1827,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         MarkIfDistant(1450, 1690);
         return null;
@@ -1546,6 +1849,73 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-track-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-track-uotrack--uotrack"></a>
+#### `UO.Track()` — `UO.Track()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](IT-Runtime-Helpers-C#helper-cfd336780e1cc50d).
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](IT-Runtime-Helpers-5#helper-51a1670bee6192d4): `Track(1, GetX(), GetY())`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetX`](IT-Runtime-Helpers-3#helper-387ce7e60dc28bc5): `GetX()`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetY`](IT-Runtime-Helpers-2#helper-20df63e0a5a77e91): `GetY()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public void Track() => Track(1, GetX(), GetY());
+```
+
+<a name="uo-track-uotrackflag--uotrackany"></a>
+#### `UO.Track(flag)` — `UO.Track(Any)`
+
+**Parametri:** `flag` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](IT-Runtime-Helpers-6#helper-6cbc3862ce739a06).
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](IT-Runtime-Helpers-5#helper-51a1670bee6192d4): `Track(NumberConversions.ToInt(flag), GetX(), GetY())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(flag)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetX`](IT-Runtime-Helpers-3#helper-387ce7e60dc28bc5): `GetX()`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetY`](IT-Runtime-Helpers-2#helper-20df63e0a5a77e91): `GetY()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public void Track(InjectionValue flag) => Track(NumberConversions.ToInt(flag), GetX(), GetY());
+```
+
+<a name="uo-track-uotrackflagraw-x-y--uotrackanyanyany"></a>
+#### `UO.Track(flagRaw, x, y)` — `UO.Track(Any,Any,Any)`
+
+**Parametri:** `flagRaw` (Any), `x` (Any), `y` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](IT-Runtime-Helpers-8#helper-8d9d6e46aa94a6d8).
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](IT-Runtime-Helpers-5#helper-51a1670bee6192d4): `Track(NumberConversions.ToInt(flagRaw), NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(flagRaw)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public void Track(InjectionValue flagRaw, InjectionValue x, InjectionValue y)
+
+            => Track(NumberConversions.ToInt(flagRaw), NumberConversions.ToInt(x), NumberConversions.ToInt(y));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-useskill"></a>
@@ -1557,7 +1927,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-int UO.UseSkill(object? arg0);
+int UO.UseSkill(object? skillName);
 ```
 
 Chiede al server di utilizzare l'abilità per nome. Esattamente un parametro: skillName. UO.UseSkill("Hiding") cerca di nascondere il proprio carattere. Se l'abilità necessita di un bersaglio, selezionalo con il mirino del gioco o in anticipo con un comando separato WaitTargetObject.
@@ -1738,3 +2108,34 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-useskill-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-useskill-uouseskillskillname--uouseskillstring"></a>
+#### `UO.UseSkill(skillName)` — `UO.UseSkill(String)`
+
+**Parametri:** `skillName` (String)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.UseSkill`](IT-Runtime-Helpers-3#helper-3ebd18055033b48c).
+- [`InjectionScript.Runtime.InjectionApiUO.UseSkillCore`](IT-Runtime-Helpers-F#helper-fdd3c128357cc5f2): `UseSkillCore(skillName)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int UseSkill(string skillName)
+
+        {
+
+            return UseSkillCore(skillName) ? 1 : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

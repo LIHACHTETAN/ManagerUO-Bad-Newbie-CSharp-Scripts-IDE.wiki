@@ -11,11 +11,11 @@
 | Тема | Команди та пояснення |
 | --- | --- |
 | Панель ефектів | [UO.GetBuffBarInfo](UO-Topic-buffs-effects#uo-getbuffbarinfo) |
-| Отруєння | [UO.Poisoned](UO-Topic-character-Part-3#uo-poisoned) |
-| Параліч | [UO.Paralyzed](UO-Topic-character-Part-3#uo-paralyzed) |
+| Отруєння | [UO.Poisoned](UO-Topic-character-Part-4#uo-poisoned) |
+| Параліч | [UO.Paralyzed](UO-Topic-character-Part-4#uo-paralyzed) |
 | Знерухомлення | [UO.Frozen](UO-Topic-character#uo-frozen) |
 | Політ | [UO.Flying](UO-Topic-character#uo-flying) |
-| Опір | [UO.GetResist](UO-Topic-character-Part-2#uo-getresist) · [UO.GetPhysicalResist](UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.GetFireResist](UO-Topic-character#uo-getfireresist) · [UO.GetColdResist](UO-Topic-character#uo-getcoldresist) · [UO.GetPoisonResist](UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.GetEnergyResist](UO-Topic-character#uo-getenergyresist) |
+| Опір | [UO.GetResist](UO-Topic-character-Part-2#uo-getresist) · [UO.GetPhysicalResist](UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.GetFireResist](UO-Topic-character-Part-2#uo-getfireresist) · [UO.GetColdResist](UO-Topic-character#uo-getcoldresist) · [UO.GetPoisonResist](UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.GetEnergyResist](UO-Topic-character#uo-getenergyresist) |
 
 <a id="все-команды-темы"></a>
 ## Усі команди теми
@@ -44,7 +44,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 
 ### UO.Paralyzed
 
-[Параметри, результат та всі сценарії](UO-Topic-character-Part-3#uo-paralyzed)
+[Параметри, результат та всі сценарії](UO-Topic-character-Part-4#uo-paralyzed)
 
 ```csharp
 var state = UO.Paralyzed();
@@ -135,8 +135,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - Розмір відбиває поточні клієнтські іконки.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var buffs = UO.GetBuffBarInfo();
     UO.Print(Convert.ToString(ArrayLength(buffs)));
@@ -184,3 +184,29 @@ class ScriptScenario
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getbuffbarinfo-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getbuffbarinfo-uogetbuffbarinfo--uogetbuffbarinfo"></a>
+#### `UO.GetBuffBarInfo()` — `UO.GetBuffBarInfo()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-0#helper-02a5ab52bd6b37e4).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetBuffBarInfo())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetBuffBarInfo`](Runtime-Helpers-3#helper-37c73cf1b3760623): `bridge.GetBuffBarInfo()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getbuffbarinfo": return StringArray(bridge.GetBuffBarInfo());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

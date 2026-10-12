@@ -130,8 +130,8 @@ UO.ActivateHandle();
 - 게임에 연결하기 전에 창 포커스를 요청하지 마세요.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Connected()))
     {
@@ -153,7 +153,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 보조 프로시저를 통해 요청을 실행합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -170,7 +170,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         RunAction();
         return null;
@@ -183,6 +183,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-activatehandle-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-activatehandle-uoactivatehandle--uoactivatehandle"></a>
+#### `UO.ActivateHandle()` — `UO.ActivateHandle()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ActivateHandle`](KO-Runtime-Helpers-2#helper-29cd54cec880ce23).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ActivateHandle`](KO-Runtime-Helpers-6#helper-6051ff22f14bcce9): `bridge.ActivateHandle()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void ActivateHandle() => bridge.ActivateHandle();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-addfigure"></a>
@@ -194,7 +219,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-dynamic UO.AddFigure(object? arg0);
+dynamic UO.AddFigure(object? figure);
 ```
 
 ClassicUO 세계 지도에 지역 그림을 추가하고 해당 ID를 반환합니다. 수치는 클라이언트 측에 저장되며 게임 서버에는 통보되지 않습니다.
@@ -266,8 +291,8 @@ var figureId = UO.AddFigure(fig);
 - world 좌표 및 x2=0,y2=0를 사용하면 화살표의 원점은 그릴 때 캐릭터의 위치에서 가져옵니다. kind=3에 대해 East 값이 있는 텍스트는 출력되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] dirFig = new dynamic[checked((int)(11) + 1)];
     dirFig[0] = 3;
@@ -294,7 +319,7 @@ async Task<object?> RunScenarioAsync()
 - 현재 패싯의 두 점 사이에 파란색 선을 만듭니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -311,7 +336,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         dynamic[] lineFig = new dynamic[checked((int)(11) + 1)];
         lineFig[0] = 0;
@@ -331,6 +356,51 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addfigure-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-addfigure-uoaddfigurefigure--uoaddfigureany"></a>
+#### `UO.AddFigure(figure)` — `UO.AddFigure(Any)`
+
+**매개변수:** `figure` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-9#helper-94fcaa9dd57afb0a).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](KO-Runtime-Helpers-3#helper-35cf24539e81de11): `TryMapFigureArg(0, out int[] figure, out string figureText)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](KO-Runtime-Helpers-7#helper-75867d3798246055): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](KO-Runtime-Helpers-8#helper-82885928c6e118ce): `SerializeMapFigure(figure, figureText)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "addfigure":
+
+                {
+
+                    if (!TryMapFigureArg(0, out int[] figure, out string figureText))
+
+                        return InjectionValue.Zero;
+
+                    int id = state.NextMapFigureId++;
+
+                    if (bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText) == 0)
+
+                        return InjectionValue.Zero;
+
+                    state.MapFigures[id] = SerializeMapFigure(figure, figureText);
+
+                    return new InjectionValue(id);
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-charprint"></a>
@@ -342,8 +412,8 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.CharPrint(object? arg0, object? arg1);
-void UO.CharPrint(object? arg0, object? arg1, object? arg2);
+void UO.CharPrint(object? color, object? msg);
+void UO.CharPrint(object? id, object? color, object? msg);
 ```
 
 로드된 개체 위에 사용자에게만 표시되는 비문(예: 선택한 대상의 표시 또는 캐릭터 위의 경고)을 만듭니다. 이것은 캐릭터의 말이나 게임창 하단의 메시지가 아닙니다.
@@ -406,8 +476,8 @@ UO.CharPrint(0x0044, "Ready");
 - GetSerial는 16진수 문자열을 반환합니다. Hex2Int는 숫자 0와 비교하기 전에 int로 바꿉니다. 문자열 "0x00000000"은 숫자 0로 확인할 수 없습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.Hex2Int(UO.GetSerial("lasttarget"));
     if (Truth(target != 0))
@@ -430,7 +500,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - GetSerial는 16진수 문자열을 반환합니다. Hex2Int는 숫자 0와 비교하기 전에 int로 바꿉니다. 문자열 "0x00000000"은 숫자 0로 확인할 수 없습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -447,7 +517,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ShowWeightWarning(UO.Weight(), UO.MaxWeight());
         return null;
@@ -465,6 +535,89 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-charprint-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-charprint-uocharprintcolor-msg--uocharprintintegerstring"></a>
+#### `UO.CharPrint(color, msg)` — `UO.CharPrint(Integer,String)`
+
+**매개변수:** `color` (Integer/String), `msg` (String)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-4#helper-4166d51365284e2d).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(bridge.Self, color, msg)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void CharPrint(int color, string msg) => CharPrint(bridge.Self, color, msg);
+```
+
+<a name="uo-charprint-uocharprintcolor-msg--uocharprintstringstring"></a>
+#### `UO.CharPrint(color, msg)` — `UO.CharPrint(String,String)`
+
+**매개변수:** `color` (Integer/String), `msg` (String)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-E#helper-e6466a2cd818449b).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(bridge.Self, NumberConversions.ToInt(color), msg)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-9#helper-9b3e2faa64b683f5): `NumberConversions.ToInt(color)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void CharPrint(string color, string msg) => CharPrint(bridge.Self, NumberConversions.ToInt(color), msg);
+```
+
+<a name="uo-charprint-uocharprintid-color-msg--uocharprintanyanyany"></a>
+#### `UO.CharPrint(id, color, msg)` — `UO.CharPrint(Any,Any,Any)`
+
+**매개변수:** `id` (Any/Integer), `color` (Any/Integer), `msg` (Any/String)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-2#helper-23b284b581d4eff4).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(GetObject(id), NumberConversions.ToInt(color), (string)msg)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void CharPrint(InjectionValue id, InjectionValue color, InjectionValue msg) 
+
+            => CharPrint(GetObject(id), NumberConversions.ToInt(color), (string)msg);
+```
+
+<a name="uo-charprint-uocharprintid-color-msg--uocharprintintegerintegerstring"></a>
+#### `UO.CharPrint(id, color, msg)` — `UO.CharPrint(Integer,Integer,String)`
+
+**매개변수:** `id` (Any/Integer), `color` (Any/Integer), `msg` (Any/String)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-C#helper-c6b2d2eeab816add).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrint`](KO-Runtime-Helpers-C#helper-cc35463a1ff678fd): `bridge.CharPrint(id, color, msg)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void CharPrint(int id, int color, string msg) => bridge.CharPrint(id, color, msg);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-circletrans"></a>
@@ -477,7 +630,7 @@ class ScriptScenario
 
 ```csharp
 int UO.CircleTrans();
-void UO.CircleTrans(object? arg0);
+void UO.CircleTrans(object? enabled);
 ```
 
 활성 프로필의 투명도 원 설정을 읽거나 변경합니다.
@@ -534,8 +687,8 @@ UO.Print(Convert.ToString(enabled));
 - 녹음 시 투명도 원이 켜진 상태로 유지됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.CircleTrans(1);
     return null;
@@ -550,7 +703,7 @@ async Task<object?> RunScenarioAsync()
 - 임시 설정 변경 후 저장된 플래그가 복원됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -567,7 +720,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.CircleTrans();
         UO.CircleTrans(0);
@@ -576,6 +729,48 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-circletrans-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-circletrans-uocircletrans--uocircletrans"></a>
+#### `UO.CircleTrans()` — `UO.CircleTrans()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](KO-Runtime-Helpers-E#helper-e00f11bc787f52de).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](KO-Runtime-Helpers-F#helper-f82f7b8c0202ae8a): `bridge.CircleTrans()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int CircleTrans() => bridge.CircleTrans();
+```
+
+<a name="uo-circletrans-uocircletransenabled--uocircletransinteger"></a>
+#### `UO.CircleTrans(enabled)` — `UO.CircleTrans(Integer)`
+
+**매개변수:** `enabled` (Integer)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](KO-Runtime-Helpers-D#helper-d60653e1e790917d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](KO-Runtime-Helpers-5#helper-5f9c3819d88f5ee7): `bridge.CircleTrans(enabled)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void CircleTrans(int enabled) => bridge.CircleTrans(enabled);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -646,8 +841,8 @@ UO.ClearFigures();
 - 현재 지도에 대한 로컬 모양을 만든 다음 모든 사용자 정의 모양을 삭제합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] figure = new dynamic[checked((int)(9) + 1)];
     figure[0] = 0;
@@ -674,7 +869,7 @@ async Task<object?> RunScenarioAsync()
 - 빈 세트를 지우는 것은 허용되며 새 설정을 생성하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -691,7 +886,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearFigures();
         UO.ClearFigures();
@@ -699,6 +894,37 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearfigures-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-clearfigures-uoclearfigures--uoclearfigures"></a>
+#### `UO.ClearFigures()` — `UO.ClearFigures()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-C#helper-c03cec55412ccfa2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMapFigures`](KO-Runtime-Helpers-D#helper-d8671edf399a1709): `bridge.ClearMapFigures()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearfigures":
+
+                    bridge.ClearMapFigures();
+
+                    state.MapFigures.Clear();
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -767,8 +993,8 @@ UO.ClearInfoWindow();
 - 이전에 추가한 텍스트 창 줄을 지웁니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.FillInfoWindow("status");
     UO.ClearInfoWindow();
@@ -784,7 +1010,7 @@ async Task<object?> RunScenarioAsync()
 - 빈 세트를 지우는 것은 허용되며 새 설정을 생성하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -801,7 +1027,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearInfoWindow();
         UO.ClearInfoWindow();
@@ -809,6 +1035,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearinfowindow-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-clearinfowindow-uoclearinfowindow--uoclearinfowindow"></a>
+#### `UO.ClearInfoWindow()` — `UO.ClearInfoWindow()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#helper-7b60ca5d159440b4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](KO-Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearinfowindow": bridge.TextClear(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -821,7 +1072,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-dynamic UO.ClientHide(object? arg0);
+dynamic UO.ClientHide(object? objID);
 ```
 
 serial 로드된 아이템이나 ClassicUO 디스플레이의 기타 캐릭터(컨테이너, 종이인형, 장착된 아이템 포함)를 숨깁니다.
@@ -829,7 +1080,7 @@ serial 로드된 아이템이나 ClassicUO 디스플레이의 기타 캐릭터(�
 <a name="uo-clienthide-매개변수"></a>
 ### 매개변수
 
-- `ObjID` — 로드된 특정 객체의 일련번호: int 또는 16진수/10진수 문자열. 이것은 graphic/type가 아닙니다. 저장된 이름은 GetSerial(이름)을 사용하세요. 매개변수는 필수입니다. 광경은 나타나지 않습니다.
+- `objID` — 로드된 특정 객체의 일련번호: int 또는 16진수/10진수 문자열. 이것은 graphic/type가 아닙니다. 저장된 이름은 GetSerial(이름)을 사용하세요. 매개변수는 필수입니다. 광경은 나타나지 않습니다.
 
 <a name="uo-clienthide-반환값"></a>
 ### 반환값
@@ -889,8 +1140,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - FindType는 backpack에서 원하는 색상의 graphic 0x0EED를 검색합니다. 반환된 serial는 ClientHide로 전송됩니다. 전체 스택이 완전히 숨겨집니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var item = UO.FindType(0x0EED, -1, "backpack");
     if (Truth(item != ""))
@@ -913,7 +1164,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - GetSerial는 이전에 저장된 장식 이름을 확인합니다. 컨테이너를 여는 등 물품을 먼저 적재해야 합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -930,7 +1181,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var item = UO.GetSerial("decoration");
         if (Truth(UO.Exists(item)) && Truth(item != UO.GetSerial("self")))
@@ -945,6 +1196,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clienthide-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-clienthide-uoclienthideobjid--uoclienthideany"></a>
+#### `UO.ClientHide(objID)` — `UO.ClientHide(Any)`
+
+**매개변수:** `objID` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#helper-7c38c5d10758ead5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientHide`](KO-Runtime-Helpers-2#helper-207c56325672a43e): `bridge.ClientHide(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "clienthide": bridge.ClientHide(Arg(0)); return InjectionValue.True;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-clientmarkchar"></a>
@@ -956,7 +1233,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.ClientMarkChar(object? arg0, object? arg1);
+void UO.ClientMarkChar(object? actionIndex, object? id);
 ```
 
 클라이언트 라벨 LastTarget 및/또는 LastAttack을 업데이트합니다.
@@ -1013,8 +1290,8 @@ UO.ClientMarkChar(1,"self");
 - 후자의 대상은 두 클라이언트 태그 모두에 사용됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.LastTarget();
     if (Truth(UO.Exists(target)))
@@ -1036,7 +1313,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 0은 작업 세트의 일부가 아니며 오류 메시지가 표시됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1053,13 +1330,42 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClientMarkChar(0, "self");
         return null;
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clientmarkchar-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-clientmarkchar-uoclientmarkcharactionindex-id--uoclientmarkcharanyany"></a>
+#### `UO.ClientMarkChar(actionIndex, id)` — `UO.ClientMarkChar(Any,Any)`
+
+**매개변수:** `actionIndex` (Any), `id` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ClientMarkChar`](KO-Runtime-Helpers-C#helper-c93867236dc9ea37).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientMarkChar`](KO-Runtime-Helpers-3#helper-385eb9360b147d46): `bridge.ClientMarkChar(NumberConversions.ToInt(actionIndex), GetObject(id))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(actionIndex)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void ClientMarkChar(InjectionValue actionIndex, InjectionValue id)
+
+            => bridge.ClientMarkChar(NumberConversions.ToInt(actionIndex), GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1072,7 +1378,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.ClientPrint(object? arg0);
+void UO.ClientPrint(object? text);
 ```
 
 스크립트 진행 또는 중지 조건에 대한 로컬 메시지를 표시합니다. 보시다시피 다른 플레이어는 아닙니다.
@@ -1129,8 +1435,8 @@ UO.ClientPrint("Processed item entries: " + Convert.ToString(processed));
 - 캐릭터의 무게와 최대값을 읽어옵니다. 0/알 수 없는 최대값은 과부하로 간주되지 않습니다. 무게가 최대값보다 크면 한 줄이 인쇄되고 Main이 끝납니다. 물건은 버리지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -1154,7 +1460,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main은 가중치를 기억하고 1000 밀리초를 기다린 후 완전히 선언된 ReportWeight를 호출합니다. 보조자는 무게가 변경된 경우에만 인쇄하고 다음 점검을 위해 새 무게를 반환합니다. 그 자체로는 무한 루프를 생성하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1171,7 +1477,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -1193,6 +1499,38 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clientprint-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-clientprint-uoclientprinttext--uoclientprintany"></a>
+#### `UO.ClientPrint(text)` — `UO.ClientPrint(Any)`
+
+**매개변수:** `text` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-F#helper-fb3378221a657d3f).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "addtojournal":
+
+                case "addtosystemjournal":
+
+                case "clientprint":
+
+                    SystemMessage(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-clientprintex"></a>
@@ -1204,7 +1542,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.ClientPrintEx(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.ClientPrintEx(object? senderID, object? color, object? font, object? text);
 ```
 
 로드된 개체 위에 사용자에게만 표시되는 비문(예: 선택한 대상의 표시 또는 캐릭터 위의 경고)을 만듭니다. 이것은 캐릭터의 말이나 게임창 하단의 메시지가 아닙니다.
@@ -1212,9 +1550,9 @@ void UO.ClientPrintEx(object? arg0, object? arg1, object? arg2, object? arg3);
 <a name="uo-clientprintex-매개변수"></a>
 ### 매개변수
 
-- `SenderID`는 graphic/type 또는 좌표가 아닌 객체의 일련번호입니다. 3인수 형식의 UO.CharPrint은 self, lasttarget 및 저장된 개체 이름도 이해합니다. UO.ClientPrintEx의 SenderID에는 UO.Hex2Int(UO.GetSerial("self")와 같은 숫자를 사용하세요. 문자열 별칭은 개체로 확인되지 않습니다.
-- `Color`는 UO hue이고, RGB는 아닙니다. 숫자의 최하위 16 비트가 사용됩니다. 0x0044는 예시입니다. -1은 "모든 색상"을 의미하는 것이 아니라 0xFFFF이 됩니다. 여기서는 ConColor 색상이 사용되지 않습니다.
-- `Font` — 포인트 크기나 Windows 글꼴 이름이 아닌 글꼴 번호 UO. 숫자는 0..255 범위로 제한됩니다. 특정 글꼴의 사용 가능 여부는 게임 파일에 따라 다릅니다. 예에서 3는 일반 글꼴 번호입니다.
+- `senderID`는 graphic/type 또는 좌표가 아닌 객체의 일련번호입니다. 3인수 형식의 UO.CharPrint은 self, lasttarget 및 저장된 개체 이름도 이해합니다. UO.ClientPrintEx의 SenderID에는 UO.Hex2Int(UO.GetSerial("self")와 같은 숫자를 사용하세요. 문자열 별칭은 개체로 확인되지 않습니다.
+- `color`는 UO hue이고, RGB는 아닙니다. 숫자의 최하위 16 비트가 사용됩니다. 0x0044는 예시입니다. -1은 "모든 색상"을 의미하는 것이 아니라 0xFFFF이 됩니다. 여기서는 ConColor 색상이 사용되지 않습니다.
+- `font` — 포인트 크기나 Windows 글꼴 이름이 아닌 글꼴 번호 UO. 숫자는 0..255 범위로 제한됩니다. 특정 글꼴의 사용 가능 여부는 게임 파일에 따라 다릅니다. 예에서 3는 일반 글꼴 번호입니다.
 
 <a name="uo-clientprintex-반환값"></a>
 ### 반환값
@@ -1268,8 +1606,8 @@ UO.ClientPrintEx(UO.Hex2Int(UO.GetSerial("self")), 0x0044, 3, "Ready");
 - GetSerial는 16진수 문자열을 반환합니다. Hex2Int는 숫자 0와 비교하기 전에 int로 바꿉니다. 문자열 "0x00000000"은 숫자 0로 확인할 수 없습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.Hex2Int(UO.GetSerial("lasttarget"));
     if (Truth(target != 0))
@@ -1292,7 +1630,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - GetSerial는 16진수 문자열을 반환합니다. Hex2Int는 숫자 0와 비교하기 전에 int로 바꿉니다. 문자열 "0x00000000"은 숫자 0로 확인할 수 없습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1309,7 +1647,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ShowWeightWarning(UO.Weight(), UO.MaxWeight());
         return null;
@@ -1327,6 +1665,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clientprintex-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-clientprintex-uoclientprintexsenderid-color-font-text--uoclientprintexanyanyanyany"></a>
+#### `UO.ClientPrintEx(senderID, color, font, text)` — `UO.ClientPrintEx(Any,Any,Any,Any)`
+
+**매개변수:** `senderID` (Any), `color` (Any), `font` (Any), `text` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#helper-70cefee220f133ae).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrintEx`](KO-Runtime-Helpers-B#helper-bbd923faacaec229): `bridge.CharPrintEx(Arg(0), Arg(1), Arg(2), Text(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(3)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "clientprintex":
+
+                    bridge.CharPrintEx(Arg(0), Arg(1), Arg(2), Text(3)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-closeclientuiwindow"></a>
@@ -1338,7 +1705,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.CloseClientUIWindow(object? arg0, object? arg1);
+void UO.CloseClientUIWindow(object? uiWindowType, object? id);
 ```
 
 특정 개체에 대해 지정된 유형의 로컬 클라이언트 창을 닫습니다. 예를 들어, 캐릭터의 종이 인형, 상태, 배낭 창 등을 제거할 수 있습니다. 이 명령은 게임 클라이언트를 닫지 않으며 서버 검프 버튼에 응답하지 않습니다.
@@ -1346,8 +1713,8 @@ void UO.CloseClientUIWindow(object? arg0, object? arg1);
 <a name="uo-closeclientuiwindow-매개변수"></a>
 ### 매개변수
 
-- `UIWindowType` — 필수 숫자 창 코드: 0 — 종이인형(장비), 1 — 캐릭터 상태, 2 — 프로필, 3 — 컨테이너. 이것은 graphic/type 본문도 아니고 ID 서버 검프도 아닌 4개의 코드로 구성된 별도의 목록입니다. 다른 번호는 창을 찾을 수 없습니다.
-- `ID` — 창이 속한 개체의 일련 번호: 유형의 경우 self/serial 문자 0..2, 3 유형의 경우 backpack/serial 컨테이너. 숫자, 16진수 문자열 또는 확인 가능한 개체 별칭을 허용합니다. 이는 목록 InfoGumps에 있는 창 번호가 아닙니다. 알 수 없는 개체 별칭은 0로 변환됩니다.
+- `uiWindowType` — 필수 숫자 창 코드: 0 — 종이인형(장비), 1 — 캐릭터 상태, 2 — 프로필, 3 — 컨테이너. 이것은 graphic/type 본문도 아니고 ID 서버 검프도 아닌 4개의 코드로 구성된 별도의 목록입니다. 다른 번호는 창을 찾을 수 없습니다.
+- `id` — 창이 속한 개체의 일련 번호: 유형의 경우 self/serial 문자 0..2, 3 유형의 경우 backpack/serial 컨테이너. 숫자, 16진수 문자열 또는 확인 가능한 개체 별칭을 허용합니다. 이는 목록 InfoGumps에 있는 창 번호가 아닙니다. 알 수 없는 개체 별칭은 0로 변환됩니다.
 
 <a name="uo-closeclientuiwindow-반환값"></a>
 ### 반환값
@@ -1398,8 +1765,8 @@ UO.CloseClientUIWindow(0, "self");
 - 배낭이 열리지 않은 경우 해당 작업은 아무 것도 변경하지 않습니다. 이 명령은 항목을 이동하지 않으며 결과를 반환하지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Connected()) && Truth(UO.Exists("backpack")))
     {
@@ -1420,7 +1787,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 1 - 상태, 2 - 프로필. id는 선택된 mobile의 serial입니다. ASC(text,0) 여기서는 문자열 serial를 여분의 0이 있는 숫자로 구문 분석합니다. 사용자 프로시저에서는 창의 존재 여부를 약속하지 않습니다. 두 통화 모두 단위가 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1437,7 +1804,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var selected = Asc(UO.GetSerial("lasttarget"), 0);
         CloseMobilePanels(selected);
@@ -1466,6 +1833,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-closeclientuiwindow-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-closeclientuiwindow-uocloseclientuiwindowuiwindowtype-id--uocloseclientuiwindowanyany"></a>
+#### `UO.CloseClientUIWindow(uiWindowType, id)` — `UO.CloseClientUIWindow(Any,Any)`
+
+**매개변수:** `uiWindowType` (Any), `id` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-9#helper-90ee0776a55f40f1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseClientWindow`](KO-Runtime-Helpers-6#helper-6b064fd7a70d83c1): `bridge.CloseClientWindow(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "closeclientuiwindow": bridge.CloseClientWindow(Arg(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1534,8 +1927,8 @@ UO.CloseHandle();
 - 이 예에서는 제어된 조건을 보여줍니다. 0 값은 클라이언트를 열린 상태로 유지합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var finishClient = 0;
     if (Truth(finishClient))
@@ -1557,7 +1950,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 완전히 선언된 도우미는 명시적인 종료 활성화를 허용합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1574,7 +1967,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         FinishClient(0);
         return null;
@@ -1592,6 +1985,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-closehandle-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-closehandle-uoclosehandle--uoclosehandle"></a>
+#### `UO.CloseHandle()` — `UO.CloseHandle()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.CloseHandle`](KO-Runtime-Helpers-C#helper-cd31cbfe4370e6c4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseHandle`](KO-Runtime-Helpers-E#helper-ec566364e3fede18): `bridge.CloseHandle()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void CloseHandle() => bridge.CloseHandle();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-closesimplegump"></a>
@@ -1603,7 +2021,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.CloseSimpleGump(object? arg0);
+void UO.CloseSimpleGump(object? gumpIndex);
 ```
 
 엄격한 인덱스에 의해 닫힐 수 있는 서버 검프를 로컬에서 닫습니다.
@@ -1611,7 +2029,7 @@ void UO.CloseSimpleGump(object? arg0);
 <a name="uo-closesimplegump-매개변수"></a>
 ### 매개변수
 
-- `GumpIndex` — 필수 int — 0부터 GetGumpsCount()-1까지 활성 서버 검프의 인덱스입니다. GumpID/serial가 아닙니다. 목록 외부의 음수와 인덱스는 유효하지 않습니다. 창을 열고 닫고 재정렬하면 색인이 변경될 수 있습니다. 행동하기 전에 GetGumpID/GetGumpSerial를 확인하세요.
+- `gumpIndex` — 필수 int — 0부터 GetGumpsCount()-1까지 활성 서버 검프의 인덱스입니다. GumpID/serial가 아닙니다. 목록 외부의 음수와 인덱스는 유효하지 않습니다. 창을 열고 닫고 재정렬하면 색인이 변경될 수 있습니다. 행동하기 전에 GetGumpID/GetGumpSerial를 확인하세요.
 
 <a name="uo-closesimplegump-반환값"></a>
 ### 반환값
@@ -1661,8 +2079,8 @@ UO.CloseSimpleGump(0);
 - 역순회는 마감 후 지수 이동의 영향을 줄입니다. 새 창을 동시에 열 때 목록을 다시 확인하세요.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var i = UO.GetGumpsCount() - 1;
     while (Truth(i >= 0))
@@ -1685,7 +2103,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - info[1] - GumpID가 저장되었습니다. 작업은 아무것도 반환하지 않으므로 결과가 변수에 할당되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1702,7 +2120,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var info = UO.GetGumpInfo(0);
         if (Truth(ArrayLength(info) == 5))
@@ -1720,6 +2138,38 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-closesimplegump-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-closesimplegump-uoclosesimplegumpgumpindex--uoclosesimplegumpany"></a>
+#### `UO.CloseSimpleGump(gumpIndex)` — `UO.CloseSimpleGump(Any)`
+
+**매개변수:** `gumpIndex` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#helper-306d12871cfc2393).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseSimpleGump`](KO-Runtime-Helpers-5#helper-54e26b70a29761a4): `bridge.CloseSimpleGump(Arg(0))`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "closesimplegump":
+
+                    if (bridge is IApiGumpAccess gumpAccess) gumpAccess.CloseGumpAtIndex(Arg(0));
+
+                    else bridge.CloseSimpleGump(Arg(0));
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-colorprint"></a>
@@ -1731,7 +2181,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.ColorPrint(object? arg0, object? arg1);
+void UO.ColorPrint(object? color, object? msg);
 ```
 
 스크립트 진행 또는 중지 조건에 대한 로컬 메시지를 표시합니다. 보시다시피 다른 플레이어는 아닙니다.
@@ -1790,8 +2240,8 @@ UO.ColorPrint(0x0044, "Processed item entries: " + Convert.ToString(processed));
 - 캐릭터의 무게와 최대값을 읽어옵니다. 0/알 수 없는 최대값은 과부하로 간주되지 않습니다. 무게가 최대값보다 크면 한 줄이 인쇄되고 Main이 끝납니다. 물건은 버리지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -1815,7 +2265,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main은 가중치를 기억하고 1000 밀리초를 기다린 후 완전히 선언된 ReportWeight를 호출합니다. 보조자는 무게가 변경된 경우에만 인쇄하고 다음 점검을 위해 새 무게를 반환합니다. 그 자체로는 무한 루프를 생성하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1832,7 +2282,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -1854,6 +2304,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-colorprint-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-colorprint-uocolorprintcolor-msg--uocolorprintanyany"></a>
+#### `UO.ColorPrint(color, msg)` — `UO.ColorPrint(Any,Any)`
+
+**매개변수:** `color` (Any), `msg` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ColorPrint`](KO-Runtime-Helpers-5#helper-5728cbe63315896a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](KO-Runtime-Helpers-C#helper-c717484eee38f833): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void ColorPrint(InjectionValue color, InjectionValue msg) => bridge.Print(NumberConversions.ToInt(color), msg.ToString());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-concolor"></a>
@@ -1865,7 +2342,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.ConColor(object? arg0);
+void UO.ConColor(object? color);
 ```
 
 이 스크립트 런타임의 후속 시스템 메시지에 대해 UO hue를 설정합니다.
@@ -1923,8 +2400,8 @@ UO.AddToSystemJournal("Notice");
 - 일반 Print은 0x03B2 색상을 유지하고 AddToJournal는 지정된 0x0044를 사용합니다. 두 메시지 모두 로컬입니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ConColor(0x0044);
     UO.Print("Normal Print color");
@@ -1941,7 +2418,7 @@ async Task<object?> RunScenarioAsync()
 - usualHue=0x0440는 읽은 이전 값이 아니라 분명히 선택된 일반 색상입니다. 시도는 임시 0x0035를 사용합니다. `finally`는 usualHue를 반환하고 다음 줄은 다시 일반 색상으로 인쇄됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1958,7 +2435,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var usualHue = 0x0440;
         UO.ConColor(usualHue);
@@ -1978,6 +2455,37 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-concolor-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-concolor-uoconcolorcolor--uoconcolorany"></a>
+#### `UO.ConColor(color)` — `UO.ConColor(Any)`
+
+**매개변수:** `color` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ConColor`](KO-Runtime-Helpers-8#helper-893dcbb12d3c5ddf).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void ConColor(InjectionValue color)
+
+        {
+
+            systemMessageColor = NumberConversions.ToInt(color);
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-consoleprint"></a>
@@ -1989,7 +2497,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.ConsolePrint(object? arg0);
+void UO.ConsolePrint(object? msg);
 ```
 
 스크립트 진행 또는 중지 조건에 대한 로컬 메시지를 표시합니다. 보시다시피 다른 플레이어는 아닙니다.
@@ -2047,8 +2555,8 @@ UO.ConsolePrint("Processed item entries: " + Convert.ToString(processed));
 - 캐릭터의 무게와 최대값을 읽어옵니다. 0/알 수 없는 최대값은 과부하로 간주되지 않습니다. 무게가 최대값보다 크면 한 줄이 인쇄되고 Main이 끝납니다. 물건은 버리지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -2072,7 +2580,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main은 가중치를 기억하고 1000 밀리초를 기다린 후 완전히 선언된 ReportWeight를 호출합니다. 보조자는 무게가 변경된 경우에만 인쇄하고 다음 점검을 위해 새 무게를 반환합니다. 그 자체로는 무한 루프를 생성하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2089,7 +2597,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -2111,6 +2619,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-consoleprint-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-consoleprint-uoconsoleprintmsg--uoconsoleprintany"></a>
+#### `UO.ConsolePrint(msg)` — `UO.ConsolePrint(Any)`
+
+**매개변수:** `msg` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ConsolePrint`](KO-Runtime-Helpers-2#helper-22d94c2148dcd0f6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](KO-Runtime-Helpers-4#helper-41a6467268a37a5e): `bridge.Print(msg.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void ConsolePrint(InjectionValue msg) => bridge.Print(msg.ToString());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-fillinfowindow"></a>
@@ -2122,7 +2656,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.FillInfoWindow(object? arg0);
+void UO.FillInfoWindow(object? s);
 ```
 
 텍스트 창에 한 줄을 추가하여 표시합니다.
@@ -2130,7 +2664,7 @@ void UO.FillInfoWindow(object? arg0);
 <a name="uo-fillinfowindow-매개변수"></a>
 ### 매개변수
 
-- `S` — 줄 텍스트; 값은 string로 변환됩니다.
+- `s` — 줄 텍스트; 값은 string로 변환됩니다.
 
 <a name="uo-fillinfowindow-반환값"></a>
 ### 반환값
@@ -2179,8 +2713,8 @@ UO.FillInfoWindow("Status ready");
 - 스트링은 국부 전류 HP로 구성됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var status = "HP: " + Convert.ToString(UO.GetHP());
     UO.FillInfoWindow(status);
@@ -2196,7 +2730,7 @@ async Task<object?> RunScenarioAsync()
 - 두 번째 명령은 첫 번째 뒤에 두 번째를 추가합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2213,7 +2747,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.FillInfoWindow("first");
         UO.FillInfoWindow("second");
@@ -2221,6 +2755,39 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-fillinfowindow-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-fillinfowindow-uofillinfowindows--uofillinfowindowany"></a>
+#### `UO.FillInfoWindow(s)` — `UO.FillInfoWindow(Any)`
+
+**매개변수:** `s` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-8#helper-80c5f9c3300a8c95).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](KO-Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](KO-Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "fillinfowindow":
+
+                    bridge.TextPrint(Text(0));
+
+                    bridge.TextOpen();
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2233,7 +2800,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.FillNewWindow(object? arg0);
+void UO.FillNewWindow(object? s);
 ```
 
 텍스트 창을 지우고 한 줄을 추가하여 표시합니다.
@@ -2241,7 +2808,7 @@ void UO.FillNewWindow(object? arg0);
 <a name="uo-fillnewwindow-매개변수"></a>
 ### 매개변수
 
-- `S` — 줄 텍스트; 값은 string로 변환됩니다.
+- `s` — 줄 텍스트; 값은 string로 변환됩니다.
 
 <a name="uo-fillnewwindow-반환값"></a>
 ### 반환값
@@ -2290,8 +2857,8 @@ UO.FillNewWindow("Status ready");
 - 스트링은 국부 전류 HP로 구성됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var status = "HP: " + Convert.ToString(UO.GetHP());
     UO.FillNewWindow(status);
@@ -2307,7 +2874,7 @@ async Task<object?> RunScenarioAsync()
 - 두 번째 명령은 내용을 대체합니다. 남은 것은 두 번째입니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2324,7 +2891,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.FillNewWindow("first");
         UO.FillNewWindow("second");
@@ -2332,6 +2899,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-fillnewwindow-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-fillnewwindow-uofillnewwindows--uofillnewwindowany"></a>
+#### `UO.FillNewWindow(s)` — `UO.FillNewWindow(Any)`
+
+**매개변수:** `s` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-A#helper-a1d9f645af88ef54).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](KO-Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](KO-Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](KO-Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "fillnewwindow": bridge.TextClear(); bridge.TextPrint(Text(0)); bridge.TextOpen(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2344,7 +2939,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.FontColor(object? arg0);
+void UO.FontColor(object? color);
 ```
 
 hue를 이 스크립트의 후속 로컬 UO.UOAMessage로 설정합니다. 캐릭터의 음성 색상, 일반 UO.Print, InfoFindList 또는 IDE 테마를 변경하지 않습니다.
@@ -2412,8 +3007,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 전체 공지에는 텍스트와 hue가 허용됩니다. 마지막으로 설치된 hue는 이 런타임의 다음 UOAMessage에도 남아 있습니다. 여기에서는 읽을 수 있는 내장 FontColor()이 없습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     Notice("Supplies checked", 0x0044);
     Notice("Restock needed", 0x0021);
@@ -2435,7 +3030,7 @@ void Notice(dynamic text, dynamic hue)
 - 0x03B2 — 새 런타임의 초기 값 FontColor. 마지막으로 정상적인 완료/오류 처리 시 선택한 기반을 정확하게 반환합니다. 알 수 없는 이전 값은 복원되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2452,7 +3047,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var baseHue = 0x03B2;
         try
@@ -2471,6 +3066,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-fontcolor-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-fontcolor-uofontcolorcolor--uofontcolorany"></a>
+#### `UO.FontColor(color)` — `UO.FontColor(Any)`
+
+**매개변수:** `color` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-8#helper-89671fd2258300b2).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, state.FontColor)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "fontcolor": state.FontColor = Arg(0, state.FontColor); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2540,8 +3160,8 @@ UO.HelpRequest();
 - ExecuteClientApiCompatibility는 HelpRequest을 호출하고 Invoke를 통해 GameActions.RequestHelp를 보냅니다. 메뉴의 내용은 서버에 의해 결정됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsOnline()))
     {
@@ -2562,7 +3182,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2579,7 +3199,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.IsOnline()))
         {
@@ -2594,6 +3214,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-helprequest-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-helprequest-uohelprequest--uohelprequest"></a>
+#### `UO.HelpRequest()` — `UO.HelpRequest()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-4#helper-4f826a5e374c9f15).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HelpRequest`](KO-Runtime-Helpers-F#helper-fd3c134a852fbffb): `bridge.HelpRequest()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "helprequest": bridge.HelpRequest(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-hide"></a>
@@ -2606,7 +3251,7 @@ class ScriptScenario
 
 ```csharp
 void UO.Hide();
-void UO.Hide(object? arg0);
+void UO.Hide(object? serial);
 ```
 
 ClassicUO 화면에서 로드된 아이템이나 기타 캐릭터를 제거합니다. 간섭하는 물체를 제거하는 데 도움이 됩니다. 컨테이너 내부의 아이템 및 무역, 종이 인형에 장착된 아이템 및 작은 장비 슬롯과 함께 작동합니다.
@@ -2669,8 +3314,8 @@ UO.Print("Select an item to hide locally");
 - Hide은 검색결과의 ID를 받지만 0x0EED는 받지 않습니다. 결과가 없으면 호출이 실행되지 않습니다. Hide의 단위는 true/false와 비교할 수 없습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var item = UO.FindType(0x0EED, -1, "backpack");
     if (Truth(item == ""))
@@ -2695,7 +3340,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 명명된 객체는 먼저 GetSerial를 통해 해결됩니다. Exists을 확인하는 것은 성공적인 숨김이나 전송 가능 여부가 아니라 메모리에 존재함을 의미합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2712,7 +3357,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var item = UO.GetSerial("decoration");
         if (Truth(UO.Exists(item)) && Truth(item != UO.GetSerial("self")))
@@ -2750,6 +3395,65 @@ UO.Hide(robe);
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-hide-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-hide-uohide--uohide"></a>
+#### `UO.Hide()` — `UO.Hide()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Hide`](KO-Runtime-Helpers-1#helper-1f4b2be49b03433e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveHideTarget`](KO-Runtime-Helpers-B#helper-bfd98aef92996327): `bridge.RequestInteractiveHideTarget()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void Hide()
+
+        {
+
+            // Action command: the bridge owns UI/error reporting. A missing/non-interactive
+
+            // target surface must not turn a void compatibility command into a script failure.
+
+            bridge.RequestInteractiveHideTarget();
+
+        }
+```
+
+<a name="uo-hide-uohideserial--uohideany"></a>
+#### `UO.Hide(serial)` — `UO.Hide(Any)`
+
+**매개변수:** `serial` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Hide`](KO-Runtime-Helpers-1#helper-1e0b78a06ab57ff9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientHide`](KO-Runtime-Helpers-2#helper-207c56325672a43e): `bridge.ClientHide(NumberConversions.ToInt(serial))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(serial)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void Hide(InjectionValue serial)
+
+        {
+
+            bridge.ClientHide(NumberConversions.ToInt(serial));
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-morph"></a>
@@ -2761,7 +3465,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C# 시그니처
 
 ```csharp
-void UO.Morph(object? arg0);
+void UO.Morph(object? @type);
 ```
 
 현재 캐릭터의 graphic를 로컬에서 변경합니다.
@@ -2818,8 +3522,8 @@ UO.Morph("0x0190");
 - Bridge.Morph 플레이어가 없으면 아무 것도 변경되지 않습니다. 처음 호출되면 _originalGraphic을 저장한 다음 Player.Graphic에 할당합니다. 플레이어가 없어도 런타임 업데이트 ticksAnim=Timer.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Morph(0);
     return null;
@@ -2834,7 +3538,7 @@ async Task<object?> RunScenarioAsync()
 - 이는 서버 변신이나 종족/사용 가능 스킬의 변화가 아닌 로컬 모습입니다. ushort 외부의 값은 이 브리지 기능으로 확인되지 않으며 16 비트로 감소됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2851,7 +3555,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Morph("0x0190");
         UO.Wait(500);
@@ -2860,6 +3564,58 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-morph-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-morph-uomorphtype--uomorphinteger"></a>
+#### `UO.Morph(type)` — `UO.Morph(Integer)`
+
+**매개변수:** `type` (Integer/String)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](KO-Runtime-Helpers-6#helper-602327d3972ac4dc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Morph`](KO-Runtime-Helpers-1#helper-1cd0af3bc01b64c1): `bridge.Morph(type)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](KO-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void Morph(int type)
+
+        {
+
+            bridge.Morph(type);
+
+            ticksAnim = Timer();
+
+        }
+```
+
+<a name="uo-morph-uomorphtype--uomorphstring"></a>
+#### `UO.Morph(type)` — `UO.Morph(String)`
+
+**매개변수:** `type` (Integer/String)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](KO-Runtime-Helpers-5#helper-5a9beab88b0c9f6f).
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](KO-Runtime-Helpers-6#helper-602327d3972ac4dc): `Morph(ResolveType(type))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-B#helper-b7d1434bbe1d3ee1): `ResolveType(type)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void Morph(string type) => Morph(ResolveType(type));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2873,7 +3629,7 @@ class ScriptScenario
 
 ```csharp
 void UO.OpenIDE();
-void UO.OpenIDE(object? arg0);
+void UO.OpenIDE(object? filePath);
 ```
 
 <a name="uo-openide-매개변수"></a>
@@ -2928,8 +3684,8 @@ UO.OpenIDE();
 - Bridge.OpenIDE는 요청된 경로를 준비한 다음 Invoke 호출 YokoScriptEditorGump.Open(_world,requested)을 호출합니다. 파일의 스크립트는 OpenIDE 명령으로 실행되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.OpenIDE("Example.csx");
     return null;
@@ -2944,7 +3700,7 @@ async Task<object?> RunScenarioAsync()
 - 편집기는 외부 Launch 애플리케이션이 아닌 그래픽 창입니다. 파일 읽기/표시는 경로 및 편집기 논리의 존재 여부에 따라 달라집니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2961,7 +3717,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var path = "C:\\UO Scripts\\Example.csx";
         UO.OpenIDE(path);
@@ -2969,6 +3725,49 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-openide-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-openide-uoopenide--uoopenide"></a>
+#### `UO.OpenIDE()` — `UO.OpenIDE()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](KO-Runtime-Helpers-B#helper-b5e0620052939f11).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](KO-Runtime-Helpers-3#helper-36856a299c9b6306): `bridge.OpenIDE(string.Empty)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void OpenIDE() => bridge.OpenIDE(string.Empty);
+```
+
+<a name="uo-openide-uoopenidefilepath--uoopenideany"></a>
+#### `UO.OpenIDE(filePath)` — `UO.OpenIDE(Any)`
+
+**매개변수:** `filePath` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](KO-Runtime-Helpers-5#helper-5cf2a477abae6eea).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](KO-Runtime-Helpers-3#helper-36856a299c9b6306): `bridge.OpenIDE(filePath.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `filePath.ToString()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void OpenIDE(InjectionValue filePath) => bridge.OpenIDE(filePath.ToString());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2981,8 +3780,8 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.Print(object? arg0);
-void UO.Print(object? arg0, object? arg1);
+void UO.Print(object? msg);
+void UO.Print(object? msg, object? color);
 ```
 
 스크립트 진행 또는 중지 조건에 대한 로컬 메시지를 표시합니다. 보시다시피 다른 플레이어는 아닙니다.
@@ -3049,8 +3848,8 @@ UO.Print("Processed item entries: " + Convert.ToString(processed), 0x0044);
 - 캐릭터의 무게와 최대값을 읽어옵니다. 0/알 수 없는 최대값은 과부하로 간주되지 않습니다. 무게가 최대값보다 크면 한 줄이 인쇄되고 Main이 끝납니다. 물건은 버리지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -3074,7 +3873,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main은 가중치를 기억하고 1000 밀리초를 기다린 후 완전히 선언된 ReportWeight를 호출합니다. 보조자는 무게가 변경된 경우에만 인쇄하고 다음 점검을 위해 새 무게를 반환합니다. 그 자체로는 무한 루프를 생성하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3091,7 +3890,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -3113,6 +3912,63 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-print-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-print-uoprintmsg--uoprintany"></a>
+#### `UO.Print(msg)` — `UO.Print(Any)`
+
+**매개변수:** `msg` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Print`](KO-Runtime-Helpers-4#helper-4c2c34ebac4ab5a7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](KO-Runtime-Helpers-4#helper-41a6467268a37a5e): `bridge.Print(msg.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void Print(InjectionValue msg)
+
+        {
+
+            bridge.Print(msg.ToString());
+
+        }
+```
+
+<a name="uo-print-uoprintmsg-color--uoprintanyany"></a>
+#### `UO.Print(msg, color)` — `UO.Print(Any,Any)`
+
+**매개변수:** `msg` (Any), `color` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Print`](KO-Runtime-Helpers-5#helper-53434bcf4a88ec2d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](KO-Runtime-Helpers-C#helper-c717484eee38f833): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void Print(InjectionValue msg, InjectionValue color)
+
+        {
+
+            bridge.Print(NumberConversions.ToInt(color), msg.ToString());
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-removefigure"></a>
@@ -3124,7 +3980,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-dynamic UO.RemoveFigure(object? arg0);
+dynamic UO.RemoveFigure(object? figureID);
 ```
 
 ID로 지역 지도 그림을 삭제합니다.
@@ -3132,7 +3988,7 @@ ID로 지역 지도 그림을 삭제합니다.
 <a name="uo-removefigure-매개변수"></a>
 ### 매개변수
 
-- `FigureID` - int ID, AddFigure를 반환했습니다. 이것은 serial 아이템도 아니고 ID 검프도 아닙니다.
+- `figureID` - int ID, AddFigure를 반환했습니다. 이것은 serial 아이템도 아니고 ID 검프도 아닙니다.
 
 <a name="uo-removefigure-반환값"></a>
 ### 반환값
@@ -3180,8 +4036,8 @@ UO.Print(UO.RemoveFigure(1));
 - 먼저 bridge.RemoveMapFigure를 호출한 다음 state.MapFigures.Remove(id)를 호출하고 브리지 결과를 반환합니다. 알 수 없음 ID는 모양을 생성하지 않거나 서버 작업을 트리거하지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] figure = new dynamic[checked((int)(10) + 1)];
     figure[0] = 0;
@@ -3215,7 +4071,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 지도의 지역적 모습은 세계의 대상이 아니다. 다른 모양과 서버 형상은 변경되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3232,7 +4088,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = 1;
         var first = UO.RemoveFigure(id);
@@ -3242,6 +4098,44 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-removefigure-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-removefigure-uoremovefigurefigureid--uoremovefigureany"></a>
+#### `UO.RemoveFigure(figureID)` — `UO.RemoveFigure(Any)`
+
+**매개변수:** `figureID` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#helper-375a2e2749cb27c5).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveMapFigure`](KO-Runtime-Helpers-9#helper-9ea2278d07741555): `bridge.RemoveMapFigure(id)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "removefigure":
+
+                {
+
+                    int id = Arg(0);
+
+                    int removed = bridge.RemoveMapFigure(id);
+
+                    state.MapFigures.Remove(id);
+
+                    return new InjectionValue(removed);
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3254,7 +4148,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.ServerPrint(object? arg0);
+void UO.ServerPrint(object? message);
 ```
 
 스크립트 진행 또는 중지 조건에 대한 로컬 메시지를 표시합니다. 보시다시피 다른 플레이어는 아닙니다.
@@ -3312,8 +4206,8 @@ UO.ServerPrint("Processed item entries: " + Convert.ToString(processed));
 - 캐릭터의 무게와 최대값을 읽어옵니다. 0/알 수 없는 최대값은 과부하로 간주되지 않습니다. 무게가 최대값보다 크면 한 줄이 인쇄되고 Main이 끝납니다. 물건은 버리지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -3337,7 +4231,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main은 가중치를 기억하고 1000 밀리초를 기다린 후 완전히 선언된 ReportWeight를 호출합니다. 보조자는 무게가 변경된 경우에만 인쇄하고 다음 점검을 위해 새 무게를 반환합니다. 그 자체로는 무한 루프를 생성하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3354,7 +4248,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -3376,6 +4270,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-serverprint-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-serverprint-uoserverprintmessage--uoserverprintstring"></a>
+#### `UO.ServerPrint(message)` — `UO.ServerPrint(String)`
+
+**매개변수:** `message` (String)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ServerPrint`](KO-Runtime-Helpers-4#helper-4c8b1074e87c7147).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`](KO-Runtime-Helpers-A#helper-a346bde8beea23df): `bridge.ServerPrint(message)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void ServerPrint(string message) => bridge.ServerPrint(message);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setshowz"></a>
@@ -3387,7 +4306,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.SetShowZ(object? arg0);
+void UO.SetShowZ(object? stateValue);
 ```
 
 로컬 플래그 showZ 런타임을 변경합니다.
@@ -3444,8 +4363,8 @@ UO.SetShowZ(1);
 - showZ에 NumberConversions.ToInt 뒤에 0 또는 1 값을 할당합니다. 이 함수 자체는 좌표를 변경하지 않으며 패킷을 보내지도 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetShowZ(0);
     return null;
@@ -3460,7 +4379,7 @@ async Task<object?> RunScenarioAsync()
 - 이는 현재 런타임의 호환성 저장소입니다. 프로젝트 비공개 mulPath/showZ에는 소비자가 없습니다. 변경 사항은 자산을 다시 로드하거나 높이 표시를 변경하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3477,7 +4396,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyValue(1);
         return null;
@@ -3490,6 +4409,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setshowz-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-setshowz-uosetshowzstatevalue--uosetshowzany"></a>
+#### `UO.SetShowZ(stateValue)` — `UO.SetShowZ(Any)`
+
+**매개변수:** `stateValue` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetShowZ`](KO-Runtime-Helpers-0#helper-0001c359ff180853).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(stateValue)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetShowZ(InjectionValue stateValue) => showZ = NumberConversions.ToInt(stateValue) != 0 ? 1 : 0;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setsilentmode"></a>
@@ -3501,7 +4445,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.SetSilentMode(object? arg0);
+void UO.SetSilentMode(object? value);
 ```
 
 로컬 플래그 SilentMode 런타임을 변경합니다.
@@ -3509,7 +4453,7 @@ void UO.SetSilentMode(object? arg0);
 <a name="uo-setsilentmode-매개변수"></a>
 ### 매개변수
 
-- `Value` - 0가 꺼집니다. 0이 아닌 모든 정수가 포함됩니다.
+- `value` - 0가 꺼집니다. 0이 아닌 모든 정수가 포함됩니다.
 
 <a name="uo-setsilentmode-반환값"></a>
 ### 반환값
@@ -3558,8 +4502,8 @@ UO.SetSilentMode(1);
 - SilentMode를 0/1로 저장합니다. GumpLinesResult는 플래그를 읽습니다. 0를 사용하면 비어 있지 않은 결과 GetGumpShortLines/GetGumpFullLines/GetGumpButtonsDescription가 추가로 텍스트 창에 인쇄되어 열립니다. 1를 사용하면 이 추가 표시가 억제됩니다. 반환된 배열은 변경되지 않습니다. 기타 Print 사운드와 서버 메시지는 억제되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetSilentMode(0);
     return null;
@@ -3574,7 +4518,7 @@ async Task<object?> RunScenarioAsync()
 - SilentMode를 0/1로 저장합니다. GumpLinesResult는 플래그를 읽습니다. 0를 사용하면 비어 있지 않은 결과 GetGumpShortLines/GetGumpFullLines/GetGumpButtonsDescription가 추가로 텍스트 창에 인쇄되어 열립니다. 1를 사용하면 이 추가 표시가 억제됩니다. 반환된 배열은 변경되지 않습니다. 기타 Print 사운드와 서버 메시지는 억제되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3591,7 +4535,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyValue(1);
         return null;
@@ -3603,6 +4547,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setsilentmode-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-setsilentmode-uosetsilentmodevalue--uosetsilentmodeany"></a>
+#### `UO.SetSilentMode(value)` — `UO.SetSilentMode(Any)`
+
+**매개변수:** `value` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-6#helper-647432a633a9e16d).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "setsilentmode": state.SilentMode = Arg(0) != 0 ? 1 : 0; return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3672,8 +4641,8 @@ UO.ShowJournal();
 - ShowJournal는 GameActions.OpenJournal(_world)를 호출합니다. 기록이 지워지지 않으며 텍스트가 서버로 전송되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print("Journal example");
     UO.ShowJournal();
@@ -3689,7 +4658,7 @@ async Task<object?> RunScenarioAsync()
 - 지정된 로컬 데이터만 수정하거나 표시합니다. 이 명령에는 서버 확인이 없습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3706,7 +4675,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ShowJournal();
         UO.Print(UO.LineCount());
@@ -3714,6 +4683,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-showjournal-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-showjournal-uoshowjournal--uoshowjournal"></a>
+#### `UO.ShowJournal()` — `UO.ShowJournal()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-1#helper-1eba0520ab4ebf71).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowJournal`](KO-Runtime-Helpers-B#helper-b1efd5ddca8003bd): `bridge.ShowJournal()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "showjournal": bridge.ShowJournal(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3727,9 +4721,9 @@ class ScriptScenario
 
 ```csharp
 int UO.Snap();
-int UO.Snap(object? arg0);
-int UO.Snap(object? arg0, object? arg1);
-int UO.Snap(object? arg0, object? arg1, object? arg2);
+int UO.Snap(object? name);
+int UO.Snap(object? name, object? quality);
+int UO.Snap(object? file, object? quality, object? includeUI);
 ```
 
 클라이언트 그래픽 창의 스냅샷을 저장합니다.
@@ -3789,8 +4783,8 @@ UO.Print(UO.Snap());
 - TakeScreenshot는 ExecutablePath/Data/Client/Screenshots에 기록하고, 잘못된 이름 문자를 삭제하고, 비어 있는 경우 자동으로 날짜별로 이름을 선택하고, 기존 파일이 있는 경우 _2/_3을 추가합니다. 임의의 절대 경로는 사용되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.Snap("manual-example.jpg", 85));
     return null;
@@ -3805,7 +4799,7 @@ async Task<object?> RunScenarioAsync()
 - UI를 사용하면 백버퍼를 읽습니다. UI 없이 RenderTarget2D를 만들고 세상을 렌더링합니다. JPEG는 복원을 통해 FNA_GRAPHICS_JPEG_SAVE_QUALITY를 임시로 설정합니다. PNG SaveAsPng. TakeScreenshot 내부의 오류는 기록되어 0로 표시됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3822,13 +4816,94 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print(UO.Snap("manual-world.png", 100, false));
         return null;
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-snap-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-snap-uosnap--uosnap"></a>
+#### `UO.Snap()` — `UO.Snap()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](KO-Runtime-Helpers-D#helper-dc807891033dd955).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](KO-Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(null, 100, true)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int Snap() => bridge.Snap(null, 100, true);
+```
+
+<a name="uo-snap-uosnapname--uosnapstring"></a>
+#### `UO.Snap(name)` — `UO.Snap(String)`
+
+**매개변수:** `name` (String)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](KO-Runtime-Helpers-D#helper-df92ca5d6a13eed2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](KO-Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(name, 100, true)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int Snap(string name) => bridge.Snap(name, 100, true);
+```
+
+<a name="uo-snap-uosnapname-quality--uosnapstringinteger"></a>
+#### `UO.Snap(name, quality)` — `UO.Snap(String,Integer)`
+
+**매개변수:** `name` (String), `quality` (Integer)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](KO-Runtime-Helpers-7#helper-73e809a5f83cd494).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](KO-Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(name, Math.Max(1, Math.Min(100, quality)), true)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int Snap(string name, int quality) => bridge.Snap(name, Math.Max(1, Math.Min(100, quality)), true);
+```
+
+<a name="uo-snap-uosnapfile-quality-includeui--uosnapanyanyany"></a>
+#### `UO.Snap(file, quality, includeUI)` — `UO.Snap(Any,Any,Any)`
+
+**매개변수:** `file` (Any), `quality` (Any), `includeUI` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Snap]`](KO-Runtime-Helpers-B#helper-bd5c7087ebd39f47).
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](KO-Runtime-Helpers-7#helper-7a14a2c9e3eca7f4): `Snap(values[0].ToString(), NumberConversions.ToInt(values[1]), ToBoolean(values[2]))`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `values[0].ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[2])`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(Snap(values[0].ToString(), NumberConversions.ToInt(values[1]), ToBoolean(values[2])))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3898,8 +4973,8 @@ UO.TextClear();
 - _textWindow를 지웁니다. 창이 열려 있으면 빈 목록으로 다시 표시합니다. 닫힌 창은 닫힌 상태로 유지됩니다. 클라이언트 로그는 지워지지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.TextPrint("Old line");
     UO.TextClear();
@@ -3915,7 +4990,7 @@ async Task<object?> RunScenarioAsync()
 - 작업은 로컬 인터페이스/버퍼입니다. 네트워크 메시지나 서버 확인이 없습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3932,7 +5007,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.TextClose();
         UO.TextClear();
@@ -3941,6 +5016,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-textclear-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-textclear-uotextclear--uotextclear"></a>
+#### `UO.TextClear()` — `UO.TextClear()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.TextClear`](KO-Runtime-Helpers-0#helper-009cc8c5e186a5b0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](KO-Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void TextClear() => bridge.TextClear();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4010,8 +5110,8 @@ UO.TextClose();
 - _textWindowOpen=false를 설정하고 기존 YokoTextWindowGump를 삭제합니다. _textWindow 목록은 지워지지 않습니다. TextOpen는 해당 행을 다시 표시합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.TextPrint("Retained line");
     UO.TextClose();
@@ -4027,7 +5127,7 @@ async Task<object?> RunScenarioAsync()
 - 작업은 로컬 인터페이스/버퍼입니다. 네트워크 메시지나 서버 확인이 없습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4044,7 +5144,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.TextPrint("Retained line");
         UO.TextClose();
@@ -4054,6 +5154,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-textclose-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-textclose-uotextclose--uotextclose"></a>
+#### `UO.TextClose()` — `UO.TextClose()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.TextClose`](KO-Runtime-Helpers-9#helper-943f68a281f99c3d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClose`](KO-Runtime-Helpers-C#helper-ca59d5df4fb0f279): `bridge.TextClose()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void TextClose() => bridge.TextClose();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4123,8 +5248,8 @@ UO.TextOpen();
 - _textWindowOpen=true을 저장하고 YokoTextWindowGump를 호출합니다.현재 _textWindow로 표시합니다. 버퍼는 지워지지 않습니다. 다시 열면 누적된 행이 표시됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.TextPrint("Example");
     UO.TextOpen();
@@ -4140,7 +5265,7 @@ async Task<object?> RunScenarioAsync()
 - 작업은 로컬 인터페이스/버퍼입니다. 네트워크 메시지나 서버 확인이 없습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4157,7 +5282,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.TextOpen();
         UO.Wait(500);
@@ -4166,6 +5291,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-textopen-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-textopen-uotextopen--uotextopen"></a>
+#### `UO.TextOpen()` — `UO.TextOpen()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.TextOpen`](KO-Runtime-Helpers-6#helper-68926b02930238ec).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](KO-Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void TextOpen() => bridge.TextOpen();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4178,7 +5328,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.TextPrint(object? arg0);
+void UO.TextPrint(object? text);
 ```
 
 로컬 텍스트 창에 줄을 추가하고 엽니다.
@@ -4235,8 +5385,8 @@ UO.TextPrint("Example");
 - 한계에서 MaxTextWindowLines=2000는 이전 줄을 제거한 다음 텍스트나 빈 줄을 추가하고 _textWindowOpen=true를 설정하고 창을 표시합니다. 이는 로그의 UO.Print도 아니고 서버에 대한 음성도 아닙니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var message = "Line 1";
     UO.TextPrint(message);
@@ -4253,7 +5403,7 @@ async Task<object?> RunScenarioAsync()
 - 작업은 로컬 인터페이스/버퍼입니다. 네트워크 메시지나 서버 확인이 없습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4270,7 +5420,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.TextClear();
         UO.TextPrint("Fresh report");
@@ -4279,6 +5429,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-textprint-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-textprint-uotextprinttext--uotextprintstring"></a>
+#### `UO.TextPrint(text)` — `UO.TextPrint(String)`
+
+**매개변수:** `text` (String)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.TextPrint`](KO-Runtime-Helpers-C#helper-c869807c1683b0ea).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](KO-Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(text)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void TextPrint(string text) => bridge.TextPrint(text);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4291,7 +5466,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-dynamic UO.UpdateFigure(object? arg0, object? arg1);
+dynamic UO.UpdateFigure(object? figureID, object? figure);
 ```
 
 기존 지역 지도 그림의 설명을 대체합니다.
@@ -4299,7 +5474,7 @@ dynamic UO.UpdateFigure(object? arg0, object? arg1);
 <a name="uo-updatefigure-매개변수"></a>
 ### 매개변수
 
-- `FigureID` - int ID 상태입니다. MapFigures가 AddFigure에서 수신되었습니다. 알 수 없음 ID는 0를 제공합니다.
+- `figureID` - int ID 상태입니다. MapFigures가 AddFigure에서 수신되었습니다. 알 수 없음 ID는 0를 제공합니다.
 - `figure` — [kind,coord,x1,y1,x2,y2,brushColor,brushStyle,color,worldNum,text]가 포함된 배열 또는 문자열 | 최소 첫 번째 9 숫자 필드; worldNum는 기본적으로 현재 지도이고, 기본적으로 텍스트는 비어 있습니다.
 - `figure[0] (kind)` - 종류는 0..4, coord - 0..1, FigureID - 양수여야 합니다. WorldMapGump.SetYokoMapFigure는 이러한 경계를 위반하면 0를 반환합니다.
 - `figure[1] (coord)` - 종류는 0..4, coord - 0..1, FigureID - 양수여야 합니다. WorldMapGump.SetYokoMapFigure는 이러한 경계를 위반하면 0를 반환합니다.
@@ -4363,8 +5538,8 @@ UO.Print(UO.UpdateFigure(1, figure));
 - TryMapFigureArg는 배열 또는 |string를 허용합니다. 첫 번째 9 필드가 변환됩니다. 숫자 텍스트는 TryStr2Int로 확인됩니다. 지원되지 않는 보기/짧은 표기법 - 0, 기타 보기 변환 오류로 인해 스크립트가 중단될 수 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] figure = new dynamic[checked((int)(10) + 1)];
     figure[0] = 0;
@@ -4399,7 +5574,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 브릿지가 실패하면 기존 런타임 항목이 대체되지 않습니다. 성공하면 SerializeMapFigure를 10 숫자 필드 및 텍스트와 함께 저장합니다. 그림은 로컬에만 해당되며 서버 항목에는 해당되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4416,7 +5591,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var figure = "0|0|100|100|101|101|0|0|0";
         UO.Print(UO.UpdateFigure(1, figure));
@@ -4424,3 +5599,49 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-updatefigure-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-updatefigure-uoupdatefigurefigureid-figure--uoupdatefigureanyany"></a>
+#### `UO.UpdateFigure(figureID, figure)` — `UO.UpdateFigure(Any,Any)`
+
+**매개변수:** `figureID` (Any), `figure` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-8#helper-8bc5c88d4cb43eac).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](KO-Runtime-Helpers-3#helper-35cf24539e81de11): `TryMapFigureArg(1, out int[] figure, out string figureText)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](KO-Runtime-Helpers-7#helper-75867d3798246055): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](KO-Runtime-Helpers-8#helper-82885928c6e118ce): `SerializeMapFigure(figure, figureText)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "updatefigure":
+
+                {
+
+                    int id = Arg(0);
+
+                    if (!state.MapFigures.ContainsKey(id) || !TryMapFigureArg(1, out int[] figure, out string figureText))
+
+                        return InjectionValue.False;
+
+                    if (bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText) == 0)
+
+                        return InjectionValue.False;
+
+                    state.MapFigures[id] = SerializeMapFigure(figure, figureText);
+
+                    return InjectionValue.True;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

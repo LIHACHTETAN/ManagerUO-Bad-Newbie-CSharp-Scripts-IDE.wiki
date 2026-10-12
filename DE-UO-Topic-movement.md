@@ -14,21 +14,21 @@ Charakterbewegung, Wegaufbau, Türen, Hindernisse und Schrittverzögerungen. Bef
 | Move | [UO.Move](DE-UO-Topic-movement#uo-move) |
 | MoveXY | [UO.MoveXY](DE-UO-Topic-movement#uo-movexy) |
 | MoveXYZ | [UO.MoveXYZ](DE-UO-Topic-movement#uo-movexyz) |
-| NewMoveXY | [UO.NewMoveXY](DE-UO-Topic-movement#uo-newmovexy) |
+| NewMoveXY | [UO.NewMoveXY](DE-UO-Topic-movement-Part-2#uo-newmovexy) |
 | Step | [UO.Step](DE-UO-Topic-movement-Part-2#uo-step) |
 | StepQ | [UO.StepQ](DE-UO-Topic-movement-Part-2#uo-stepq) |
-| PMove | [UO.PMove](DE-UO-Topic-movement#uo-pmove) |
+| PMove | [UO.PMove](DE-UO-Topic-movement-Part-2#uo-pmove) |
 | Direction | [UO.Direction](DE-UO-Topic-movement#uo-direction) |
 | CalcDir | [UO.CalcDir](DE-UO-Topic-movement#uo-calcdir) |
 | AlwaysRun | [UO.AlwaysRun](DE-UO-Topic-movement#uo-alwaysrun) |
-| Wegfindung | [UO.GetPathArray](DE-UO-Topic-movement#uo-getpatharray) · [UO.GetPathArray3D](DE-UO-Topic-movement#uo-getpatharray3d) · [UO.NewMoveXY](DE-UO-Topic-movement#uo-newmovexy) |
+| Wegfindung | [UO.GetPathArray](DE-UO-Topic-movement#uo-getpatharray) · [UO.GetPathArray3D](DE-UO-Topic-movement#uo-getpatharray3d) · [UO.NewMoveXY](DE-UO-Topic-movement-Part-2#uo-newmovexy) |
 | GetPathArray | [UO.GetPathArray](DE-UO-Topic-movement#uo-getpatharray) |
 | GetPathArray3D | [UO.GetPathArray3D](DE-UO-Topic-movement#uo-getpatharray3d) |
 | ClientPath | [UO.ClientPath](DE-UO-Topic-profiles-configuration#uo-clientpath) – Pfad zum Client-Ordner, nicht zur Spielroute; siehe Profile & Konfiguration. |
-| Doors | [UO.OpenDoor](DE-UO-Topic-movement#uo-opendoor) · [UO.LastStepQUsedDoor](DE-UO-Topic-movement#uo-laststepquseddoor) · [UO.moveOpenDoor](DE-UO-Topic-movement-Part-2#uo-moveopendoor) |
-| Obstacles | [UO.IsWorldCellPassable](DE-UO-Topic-world-geometry#uo-isworldcellpassable) · [UO.SetBadLocation](DE-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](DE-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](DE-UO-Topic-movement-Part-2#uo-movethroughcorner) |
+| Doors | [UO.OpenDoor](DE-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](DE-UO-Topic-movement#uo-laststepquseddoor) · [UO.moveOpenDoor](DE-UO-Topic-movement-Part-2#uo-moveopendoor) |
+| Obstacles | [UO.IsWorldCellPassable](DE-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.SetBadLocation](DE-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](DE-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](DE-UO-Topic-movement-Part-2#uo-movethroughcorner) |
 | Bewegungseinstellungen | [UO.moveCheckStamina](DE-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](DE-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](DE-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveTurnCost](DE-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](DE-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
-| Predicted X / Y / Z | [UO.PredictedX](DE-UO-Topic-movement#uo-predictedx) · [UO.PredictedY](DE-UO-Topic-movement#uo-predictedy) · [UO.PredictedZ](DE-UO-Topic-movement#uo-predictedz) |
+| Predicted X / Y / Z | [UO.PredictedX](DE-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](DE-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](DE-UO-Topic-movement-Part-2#uo-predictedz) |
 | Bewegungstimer | [UO.GetRunMountTimer](DE-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](DE-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](DE-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](DE-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](DE-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](DE-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](DE-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](DE-UO-Topic-movement-Part-2#uo-setwalkunmounttimer) |
 
 <a id="все-команды-темы"></a>
@@ -36,11 +36,11 @@ Charakterbewegung, Wegaufbau, Türen, Hindernisse und Schrittverzögerungen. Bef
 
 ### Bewegung
 
-[UO.Move](DE-UO-Topic-movement#uo-move) · [UO.MoveXY](DE-UO-Topic-movement#uo-movexy) · [UO.MoveXYZ](DE-UO-Topic-movement#uo-movexyz) · [UO.NewMoveXY](DE-UO-Topic-movement#uo-newmovexy) · [UO.Step](DE-UO-Topic-movement-Part-2#uo-step) · [UO.StepQ](DE-UO-Topic-movement-Part-2#uo-stepq) · [UO.PMove](DE-UO-Topic-movement#uo-pmove) · [UO.MoveOn](DE-UO-Topic-movement#uo-moveon) · [UO.MoveOff](DE-UO-Topic-movement#uo-moveoff) · [UO.MoverStop](DE-UO-Topic-movement#uo-moverstop) · [UO.CancelMove](DE-UO-Topic-movement#uo-cancelmove) · [UO.Moving](DE-UO-Topic-movement#uo-moving) · [UO.IsMoving](DE-UO-Topic-movement#uo-ismoving) · [UO.GetRun](DE-UO-Topic-movement#uo-getrun) · [UO.IsRunning](DE-UO-Topic-movement#uo-isrunning) · [UO.AlwaysRun](DE-UO-Topic-movement#uo-alwaysrun) · [UO.FixWalk](DE-UO-Topic-movement#uo-fixwalk)
+[UO.Move](DE-UO-Topic-movement#uo-move) · [UO.MoveXY](DE-UO-Topic-movement#uo-movexy) · [UO.MoveXYZ](DE-UO-Topic-movement#uo-movexyz) · [UO.NewMoveXY](DE-UO-Topic-movement-Part-2#uo-newmovexy) · [UO.Step](DE-UO-Topic-movement-Part-2#uo-step) · [UO.StepQ](DE-UO-Topic-movement-Part-2#uo-stepq) · [UO.PMove](DE-UO-Topic-movement-Part-2#uo-pmove) · [UO.MoveOn](DE-UO-Topic-movement#uo-moveon) · [UO.MoveOff](DE-UO-Topic-movement#uo-moveoff) · [UO.MoverStop](DE-UO-Topic-movement#uo-moverstop) · [UO.CancelMove](DE-UO-Topic-movement#uo-cancelmove) · [UO.Moving](DE-UO-Topic-movement#uo-moving) · [UO.IsMoving](DE-UO-Topic-movement#uo-ismoving) · [UO.GetRun](DE-UO-Topic-movement#uo-getrun) · [UO.IsRunning](DE-UO-Topic-movement#uo-isrunning) · [UO.AlwaysRun](DE-UO-Topic-movement#uo-alwaysrun) · [UO.FixWalk](DE-UO-Topic-movement#uo-fixwalk)
 
 ### Direction
 
-[UO.Dir](DE-UO-Topic-movement#uo-dir) · [UO.Direction](DE-UO-Topic-movement#uo-direction) · [UO.GetDir](DE-UO-Topic-movement#uo-getdir) · [UO.GetDirection](DE-UO-Topic-movement#uo-getdirection) · [UO.CalcDir](DE-UO-Topic-movement#uo-calcdir) · [UO.PredictedDirection](DE-UO-Topic-movement#uo-predicteddirection)
+[UO.Dir](DE-UO-Topic-movement#uo-dir) · [UO.Direction](DE-UO-Topic-movement#uo-direction) · [UO.GetDir](DE-UO-Topic-movement#uo-getdir) · [UO.GetDirection](DE-UO-Topic-movement#uo-getdirection) · [UO.CalcDir](DE-UO-Topic-movement#uo-calcdir) · [UO.PredictedDirection](DE-UO-Topic-movement-Part-2#uo-predicteddirection)
 
 ### Wegfindung
 
@@ -48,7 +48,7 @@ Charakterbewegung, Wegaufbau, Türen, Hindernisse und Schrittverzögerungen. Bef
 
 ### Türen
 
-[UO.OpenDoor](DE-UO-Topic-movement#uo-opendoor) · [UO.LastStepQUsedDoor](DE-UO-Topic-movement#uo-laststepquseddoor)
+[UO.OpenDoor](DE-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](DE-UO-Topic-movement#uo-laststepquseddoor)
 
 ### Bewegungseinstellungen
 
@@ -56,7 +56,7 @@ Charakterbewegung, Wegaufbau, Türen, Hindernisse und Schrittverzögerungen. Bef
 
 ### Voraussichtlich X / Y / Z
 
-[UO.PredictedX](DE-UO-Topic-movement#uo-predictedx) · [UO.PredictedY](DE-UO-Topic-movement#uo-predictedy) · [UO.PredictedZ](DE-UO-Topic-movement#uo-predictedz)
+[UO.PredictedX](DE-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](DE-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](DE-UO-Topic-movement-Part-2#uo-predictedz)
 
 ### Bewegungstimer
 
@@ -68,7 +68,7 @@ Jede Befehlskarte verfügt über mehrere unabhängige Szenarien: Direktcode, Fun
 
 ### UO.NewMoveXY
 
-[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-movement#uo-newmovexy)
+[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-movement-Part-2#uo-newmovexy)
 
 ```csharp
 var x = UO.GetX() + 3;
@@ -121,7 +121,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C#-Signaturen
 
 ```csharp
-void UO.AddDir(object? arg0);
+void UO.AddDir(object? directions);
 ```
 
 <a name="uo-adddir-parameter"></a>
@@ -175,8 +175,8 @@ UO.AddDir("E");
 - Übergeben Sie den Wert von der Variablen an die Legacy-Liste AddDir.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var directionEntry = "north-east";
     UO.AddDir(directionEntry);
@@ -193,7 +193,7 @@ async Task<object?> RunScenarioAsync()
 - Auch die Hilfsprozedur sendet keinen Bewegungsbefehl.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -210,7 +210,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         AddLegacyDirection("W");
         return null;
@@ -223,6 +223,44 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-adddir-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-adddir-uoadddirdirections--uoadddirany"></a>
+#### `UO.AddDir(directions)` — `UO.AddDir(Any)`
+
+**Parameter:** `directions` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-6#helper-685bbe2236caf830).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](DE-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "adddir":
+
+                case "addfindlist":
+
+                case "addgate":
+
+                case "addrecall":
+
+                case "addstep":
+
+                    LegacyList(name).Add(string.Join("|", arguments.Select(value => value.ToString())));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-addstep"></a>
@@ -234,7 +272,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.AddStep(object? arg0);
+void UO.AddStep(object? directions);
 ```
 
 <a name="uo-addstep-parameter"></a>
@@ -288,8 +326,8 @@ UO.AddStep(2);
 - Textwert übergeben: Er wird als Datensatz gespeichert und nicht als Richtung ausgeführt.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var legacyValue = "east";
     UO.AddStep(legacyValue);
@@ -305,7 +343,7 @@ async Task<object?> RunScenarioAsync()
 - Jeder Aufruf fügt einen separaten Eintrag zu AddStep der aktuellen Laufzeit hinzu.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -322,7 +360,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddStep(1);
         UO.AddStep(2);
@@ -330,6 +368,44 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addstep-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-addstep-uoaddstepdirections--uoaddstepany"></a>
+#### `UO.AddStep(directions)` — `UO.AddStep(Any)`
+
+**Parameter:** `directions` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-1#helper-17111d5c209122e5).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](DE-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "adddir":
+
+                case "addfindlist":
+
+                case "addgate":
+
+                case "addrecall":
+
+                case "addstep":
+
+                    LegacyList(name).Add(string.Join("|", arguments.Select(value => value.ToString())));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -343,7 +419,7 @@ class ScriptScenario
 
 ```csharp
 int UO.AlwaysRun();
-void UO.AlwaysRun(object? arg0);
+void UO.AlwaysRun(object? enabled);
 ```
 
 Liest oder ändert die konstante Laufeinstellung des aktuellen ClassicUO-Profils.
@@ -400,8 +476,8 @@ UO.Print(Convert.ToString(isAlwaysRunning));
 - Aktivieren Sie den Dauerbetrieb und speichern Sie die aktuellen Profileinstellungen.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AlwaysRun(1);
     return null;
@@ -416,7 +492,7 @@ async Task<object?> RunScenarioAsync()
 - Deaktivieren Sie die ständige Ausführung nur, wenn sie derzeit aktiviert ist.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -433,7 +509,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.AlwaysRun() != 0))
         {
@@ -447,6 +523,48 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-alwaysrun-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-alwaysrun-uoalwaysrun--uoalwaysrun"></a>
+#### `UO.AlwaysRun()` — `UO.AlwaysRun()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.AlwaysRun`](DE-Runtime-Helpers-A#helper-ac455260eed42009).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AlwaysRun`](DE-Runtime-Helpers-A#helper-a4c9a7424f4cc4c4): `bridge.AlwaysRun()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int AlwaysRun() => bridge.AlwaysRun();
+```
+
+<a name="uo-alwaysrun-uoalwaysrunenabled--uoalwaysruninteger"></a>
+#### `UO.AlwaysRun(enabled)` — `UO.AlwaysRun(Integer)`
+
+**Parameter:** `enabled` (Integer)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.AlwaysRun`](DE-Runtime-Helpers-B#helper-be2e98974c040621).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AlwaysRun`](DE-Runtime-Helpers-4#helper-47521b8be5519992): `bridge.AlwaysRun(enabled)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void AlwaysRun(int enabled) => bridge.AlwaysRun(enabled);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-calcdir"></a>
@@ -458,7 +576,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-int UO.CalcDir(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.CalcDir(object? xfrom, object? yfrom, object? xto, object? yto);
 ```
 
 Berechnet die Richtung von einem Weltpunkt zum anderen. Der Charakter bewegt sich nicht.
@@ -466,10 +584,10 @@ Berechnet die Richtung von einem Weltpunkt zum anderen. Der Charakter bewegt sic
 <a name="uo-calcdir-parameter"></a>
 ### Parameter
 
-- `Xfrom` — X-Koordinate des Startpunkts.
-- `Yfrom` — Y-Koordinate des Startpunkts.
-- `Xto` – X-Koordinate des Ziels.
-- `Yto` – Y-Koordinate des Ziels.
+- `xfrom` — X-Koordinate des Startpunkts.
+- `yfrom` — Y-Koordinate des Startpunkts.
+- `xto` – X-Koordinate des Ziels.
+- `yto` – Y-Koordinate des Ziels.
 
 <a name="uo-calcdir-rückgabewert"></a>
 ### Rückgabewert
@@ -523,8 +641,8 @@ return UO.CalcDir(100,100,101,100);
 - Die ursprünglichen Koordinaten werden von den Zielkoordinaten subtrahiert und anschließend werden die Vorzeichen der Differenzen überprüft. Abnehmendes Y bedeutet Norden, zunehmendes X bedeutet Osten. Ändern sich beide Koordinaten, wird unabhängig von der Größe der Unterschiede die Diagonale gewählt. Wenn beide Differenzen Null sind – 100.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var direction = UO.CalcDir(100, 100, 100, 100);
     if (Truth(direction == 100))
@@ -549,7 +667,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Die ursprünglichen Koordinaten werden von den Zielkoordinaten subtrahiert und anschließend werden die Vorzeichen der Differenzen überprüft. Abnehmendes Y bedeutet Norden, zunehmendes X bedeutet Osten. Ändern sich beide Koordinaten, wird unabhängig von der Größe der Unterschiede die Diagonale gewählt. Wenn beide Differenzen Null sind – 100.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -566,7 +684,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var actual = UO.CalcDir(20, 20, 19, 21);
         var rebuilt = RebuildDirection(20, 20, 19, 21);
@@ -624,6 +742,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-calcdir-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-calcdir-uocalcdirxfrom-yfrom-xto-yto--uocalcdiranyanyanyany"></a>
+#### `UO.CalcDir(xfrom, yfrom, xto, yto)` — `UO.CalcDir(Any,Any,Any,Any)`
+
+**Parameter:** `xfrom` (Any), `yfrom` (Any), `xto` (Any), `yto` (Any)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-3#helper-32ffd4a835a5d606).
+- [`InjectionScript.Runtime.InjectionApiUO.CalculateDirection`](DE-Runtime-Helpers-6#helper-6ae8d30e9c9f4c69): `CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "calcdir": return new InjectionValue(CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -692,8 +836,8 @@ UO.CancelMove();
 - MoveOn stellt die Auflösung explizit wieder her.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.CancelMove();
     UO.MoveOn();
@@ -709,7 +853,7 @@ async Task<object?> RunScenarioAsync()
 - Eine getrennte Verbindung wird als Bedingung verwendet, um weitere Schritte zu verhindern.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -726,7 +870,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (!(Truth(UO.Connected())))
         {
@@ -739,6 +883,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cancelmove-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-cancelmove-uocancelmove--uocancelmove"></a>
+#### `UO.CancelMove()` — `UO.CancelMove()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-0#helper-0b81f3e8d845601e).
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](DE-Runtime-Helpers-E#helper-ea8c1cf03da978bf): `MoveOff()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "cancelmove": MoveOff(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -770,7 +939,7 @@ int — Richtung mobile ohne Laufbit: 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=SW, 6=W, 7=NW
 ### Verhalten
 
 - Bereits empfangene lokale Daten werden gelesen. Die Anfrage öffnet den Status nicht und zwingt den Server nicht, ein Update zu senden. Nach einem Tod, einem Kartenübergang oder einer Objektlöschung können sich die Werte zwischen zwei Aufrufen ändern.
-- Dabei handelt es sich um Lesefunktionen: Durch Zuweisen des Ergebnisses zu einer Variablen wird der Snapshot gespeichert. Die Eigenschaften des Charakters werden dadurch nicht verändert. Bei Namen wird die Groß-/Kleinschreibung nicht beachtet. Verwenden Sie genau die angezeigte Form mit der erforderlichen Anzahl von Argumenten.
+- C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
 
 <a name="uo-dir-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -811,8 +980,8 @@ UO.Print("Dir: " + Convert.ToString(value));
 - Numerische Schwellenwerte sind Beispiele für Skriptbedingungen und keine neuen Client-Grenzwerte. Das Feld speichert die oben beschriebenen Servereinheiten und Einschränkungen.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.Dir();
     if (Truth(value == 2))
@@ -870,6 +1039,37 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dir-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-dir-uodir--uodir"></a>
+#### `UO.Dir()` — `UO.Dir()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](DE-Runtime-Helpers-3#helper-313e2091bc968b14).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](DE-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](DE-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.GetDir(bridge.Self)
+```
+
+**API-Erstellung:** Diese Funktionen registrieren die API. Sie werden nicht bei jedem Befehlsaufruf erneut ausgeführt.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](DE-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-direction"></a>
@@ -900,7 +1100,7 @@ int — Richtung mobile ohne Laufbit: 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=SW, 6=W, 7=NW
 ### Verhalten
 
 - Bereits empfangene lokale Daten werden gelesen. Die Anfrage öffnet den Status nicht und zwingt den Server nicht, ein Update zu senden. Nach einem Tod, einem Kartenübergang oder einer Objektlöschung können sich die Werte zwischen zwei Aufrufen ändern.
-- Dabei handelt es sich um Lesefunktionen: Durch Zuweisen des Ergebnisses zu einer Variablen wird der Snapshot gespeichert. Die Eigenschaften des Charakters werden dadurch nicht verändert. Bei Namen wird die Groß-/Kleinschreibung nicht beachtet. Verwenden Sie genau die angezeigte Form mit der erforderlichen Anzahl von Argumenten.
+- C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
 
 <a name="uo-direction-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -941,8 +1141,8 @@ UO.Print("Direction: " + Convert.ToString(value));
 - Numerische Schwellenwerte sind Beispiele für Skriptbedingungen und keine neuen Client-Grenzwerte. Das Feld speichert die oben beschriebenen Servereinheiten und Einschränkungen.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.Direction();
     if (Truth(value == 2))
@@ -999,6 +1199,37 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-direction-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-direction-uodirection--uodirection"></a>
+#### `UO.Direction()` — `UO.Direction()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](DE-Runtime-Helpers-2#helper-28f4310893d7bccc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](DE-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](DE-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.GetDir(bridge.Self)
+```
+
+**API-Erstellung:** Diese Funktionen registrieren die API. Sie werden nicht bei jedem Befehlsaufruf erneut ausgeführt.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](DE-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1067,8 +1298,8 @@ UO.FixWalk();
 - Das Kompatibilitätsverfahren verändert die Spielwelt nicht.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     CompatibilityNotice();
     return null;
@@ -1088,7 +1319,7 @@ void CompatibilityNotice()
 - Nach der Diagnosemeldung wird die Ausführung fortgesetzt.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1105,7 +1336,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.FixWalk();
         UO.Print("continued");
@@ -1113,6 +1344,39 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-fixwalk-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-fixwalk-uofixwalk--uofixwalk"></a>
+#### `UO.FixWalk()` — `UO.FixWalk()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-0#helper-06d9ae6e2892a47c).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](DE-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "boxhack":
+
+                case "fixtalk":
+
+                case "fixwalk":
+
+                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1126,12 +1390,12 @@ class ScriptScenario
 
 ```csharp
 int UO.Follow();
-int UO.Follow(object? arg0);
-int UO.Follow(object? arg0, object? arg1);
-int UO.Follow(object? arg0, object? arg1, object? arg2);
-int UO.Follow(object? arg0, object? arg1, object? arg2, object? arg3);
-int UO.Follow(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-int UO.Follow(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+int UO.Follow(object? target);
+int UO.Follow(object? target, object? distance);
+int UO.Follow(object? target, object? distance, object? running);
+int UO.Follow(object? target, object? distance, object? running, object? stopConditions);
+int UO.Follow(object? x, object? y, object? z, object? distance, object? running);
+int UO.Follow(object? x, object? y, object? z, object? distance, object? running, object? stopConditions);
 ```
 
 Ermöglicht die Hintergrundverfolgung des geladenen Zeichens/NPC oder die Bewegung zu den Punkten X, Y, Z. Während der Bewegung prüft der Client die übermittelten Stoppbedingungen; Das Skript setzt die Ausführung unmittelbar nach dem Aufruf fort.
@@ -1340,8 +1604,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Wir hören auf, wenn das Ziel verschwunden ist/gestorben ist/kein Verbündeter mehr ist, nicht mehr als 5 Ausdauer übrig ist oder die Differenz in Z 16 überschritten hat. false bedeutet gehen. ToArray übergibt eine Liste von Bedingungszeilen; Die Größe wird nicht im Voraus angegeben. Wenn das Ziel kein Verbündeter mehr ist, beginnt die Bewegung nicht.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var checks = new List<object?>();
     checks.Add(StopWhen("target.hidden", "=", true));
@@ -1373,7 +1637,7 @@ dynamic StopWhen(dynamic field, dynamic comparison, dynamic threshold)
 - Eingehaltener Abstand 1, Stoppbedingung <=3; Bei der Überprüfung alle 250 ms kann es zu einer verzögerten Leistung kommen. Das 15000 ms-Timeout ermöglicht keine Verfolgung auf unbestimmte Zeit. Die Rückgabe von Follow bedeutet immer noch Akzeptanz und nicht das Erreichen von drei Feldern.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1390,7 +1654,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         dynamic[] conditions = new dynamic[checked((int)(1) + 1)];
         conditions[0] = StopWhen("distance", "<=", 3);
@@ -1456,8 +1720,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - StopEscort(Leader, startedAt) gibt bool-kompatibel 1/0 zurück: Ziel über 12 Zellen hinaus ODER eigene HP <=30 ODER 30 Sekunden sind vergangen. || hinzufügen (another_condition); Für eine obligatorische Kombination aus zwei Prüfungen verwenden Sie (BedingungA && BedingungB). Unbekannt HP kann als 0 gelesen werden; Das Beispiel weigert sich dann zu starten. Während das Skript ausgeführt wird, überprüft es Ausdrücke ungefähr alle 250 ms; Durch das Anhalten des Skripts werden diese Prüfungen angehalten. Löst schließlich einen Stopp bei normalem Exit/Fehler aus; Die Stornierung durch den Eigentümer wird zusätzlich vom Kunden verfolgt. Wenn das Ziel verschwunden ist und der Client bereits gestoppt wurde Follow, endet diese Schleife zu ihren eigenen Bedingungen, spätestens bei der Timeout-Prüfung. Um nach dem Ende der Methode zu arbeiten, verwenden Sie das vierte Argument, wie in den vorherigen Beispielen.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var leader = UO.GetSerial("lasttarget");
     var startedAt = Now();
@@ -1503,7 +1767,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Fünf Argumente: X=1445, Y=1690, Z=0, Toleranz X/Y=0, Lauf. Rückgabe 1 bedeutet Annahme, nicht bereits abgeschlossene Ankunft. Sobald Sie dort angekommen sind, wird die Aufgabe vollständig deaktiviert. Um manuell vorzeitig anzuhalten, rufen Sie UO.Follow(0) auf.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1520,7 +1784,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var accepted = UO.Follow(1445, 1690, 0, 0, true);
         if (Truth(accepted == 0))
@@ -1576,8 +1840,8 @@ Hierbei handelt es sich um Standard-Client-Limits und nicht um automatisch defin
 Schritte, Routen, Follow, Maus-/Tastensteuerung und Karte nutzen die gemeinsame Warteschlange des Charakters. Durch das Ersetzen der Route, das Abbiegen oder das Anpassen der Position durch den Server wird die verbleibende Pause nach der Schrittanforderung nicht aufgehoben. Nach der Verzögerung gibt es keinen schnellen Burst, um die verlorenen Frames auszugleichen. Das Warten auf eine Bestätigung, Hindernisse und schlechte Kommunikation können die Bewegung verlangsamen.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var checks = new List<object?>();
     checks.Add(StopWhen("distance", "<=", 3));
@@ -1600,6 +1864,220 @@ dynamic StopWhen(dynamic field, dynamic comparison, dynamic threshold)
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-follow-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-follow-uofollow--uofollow"></a>
+#### `UO.Follow()` — `UO.Follow()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](DE-Runtime-Helpers-7#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(bridge is IApiFollowBridge follow
+
+                        ? follow.Follow(count == 0 ? 0 : GetObject(values[0]),
+
+                            count < 2 ? 1 : NumberConversions.ToInt(values[1]),
+
+                            count < 3 || NumberConversions.ToInt(values[2]) != 0) : 0)
+```
+
+<a name="uo-follow-uofollowtarget--uofollowany"></a>
+#### `UO.Follow(target)` — `UO.Follow(Any)`
+
+**Parameter:** `target` (Any)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](DE-Runtime-Helpers-7#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(bridge is IApiFollowBridge follow
+
+                        ? follow.Follow(count == 0 ? 0 : GetObject(values[0]),
+
+                            count < 2 ? 1 : NumberConversions.ToInt(values[1]),
+
+                            count < 3 || NumberConversions.ToInt(values[2]) != 0) : 0)
+```
+
+<a name="uo-follow-uofollowtarget-distance--uofollowanyany"></a>
+#### `UO.Follow(target, distance)` — `UO.Follow(Any,Any)`
+
+**Parameter:** `target` (Any), `distance` (Any)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](DE-Runtime-Helpers-7#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(bridge is IApiFollowBridge follow
+
+                        ? follow.Follow(count == 0 ? 0 : GetObject(values[0]),
+
+                            count < 2 ? 1 : NumberConversions.ToInt(values[1]),
+
+                            count < 3 || NumberConversions.ToInt(values[2]) != 0) : 0)
+```
+
+<a name="uo-follow-uofollowtarget-distance-running--uofollowanyanyany"></a>
+#### `UO.Follow(target, distance, running)` — `UO.Follow(Any,Any,Any)`
+
+**Parameter:** `target` (Any), `distance` (Any), `running` (Any)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](DE-Runtime-Helpers-7#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(bridge is IApiFollowBridge follow
+
+                        ? follow.Follow(count == 0 ? 0 : GetObject(values[0]),
+
+                            count < 2 ? 1 : NumberConversions.ToInt(values[1]),
+
+                            count < 3 || NumberConversions.ToInt(values[2]) != 0) : 0)
+```
+
+<a name="uo-follow-uofollowtarget-distance-running-stopconditions--uofollowanyanyanyany"></a>
+#### `UO.Follow(target, distance, running, stopConditions)` — `UO.Follow(Any,Any,Any,Any)`
+
+**Parameter:** `target` (Any), `distance` (Any), `running` (Any), `stopConditions` (Any)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](DE-Runtime-Helpers-F#helper-ffb51c852a49da33).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](DE-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[3])`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](DE-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[2])`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                {
+
+                    FollowStopCondition[] conditions = FollowStopCondition.Parse(values[3]);
+
+                    return new InjectionValue(bridge is IApiConditionalFollowBridge follow
+
+                        ? follow.Follow(GetObject(values[0]), NumberConversions.ToInt(values[1]), ToBoolean(values[2]), conditions) : 0);
+
+                }
+```
+
+<a name="uo-follow-uofollowx-y-z-distance-running--uofollowanyanyanyanyany"></a>
+#### `UO.Follow(x, y, z, distance, running)` — `UO.Follow(Any,Any,Any,Any,Any)`
+
+**Parameter:** `x` (Any), `y` (Any), `z` (Any), `distance` (Any), `running` (Any)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](DE-Runtime-Helpers-E#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](DE-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](DE-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        FollowStopCondition[] conditions = count == 6
+
+                            ? FollowStopCondition.Parse(values[5], coordinateGoal: true) : Array.Empty<FollowStopCondition>();
+
+                        return new InjectionValue(bridge is IApiCoordinateFollowBridge follow
+
+                            ? follow.FollowPoint(NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]),
+
+                                NumberConversions.ToInt(values[2]), NumberConversions.ToInt(values[3]), ToBoolean(values[4]), conditions) : 0);
+
+                    }
+```
+
+<a name="uo-follow-uofollowx-y-z-distance-running-stopconditions--uofollowanyanyanyanyanyany"></a>
+#### `UO.Follow(x, y, z, distance, running, stopConditions)` — `UO.Follow(Any,Any,Any,Any,Any,Any)`
+
+**Parameter:** `x` (Any), `y` (Any), `z` (Any), `distance` (Any), `running` (Any), `stopConditions` (Any)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](DE-Runtime-Helpers-E#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](DE-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](DE-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        FollowStopCondition[] conditions = count == 6
+
+                            ? FollowStopCondition.Parse(values[5], coordinateGoal: true) : Array.Empty<FollowStopCondition>();
+
+                        return new InjectionValue(bridge is IApiCoordinateFollowBridge follow
+
+                            ? follow.FollowPoint(NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]),
+
+                                NumberConversions.ToInt(values[2]), NumberConversions.ToInt(values[3]), ToBoolean(values[4]), conditions) : 0);
+
+                    }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getdir"></a>
@@ -1612,7 +2090,7 @@ dynamic StopWhen(dynamic field, dynamic comparison, dynamic threshold)
 
 ```csharp
 int UO.GetDir();
-int UO.GetDir(object? arg0);
+int UO.GetDir(object? id);
 ```
 
 Liest die Zeichenrichtung aus dem Clientmodell.
@@ -1631,7 +2109,7 @@ int — Richtung mobile ohne Laufbit: 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=SW, 6=W, 7=NW
 ### Verhalten
 
 - Bereits empfangene lokale Daten werden gelesen. Die Anfrage öffnet den Status nicht und zwingt den Server nicht, ein Update zu senden. Nach einem Tod, einem Kartenübergang oder einer Objektlöschung können sich die Werte zwischen zwei Aufrufen ändern.
-- Dabei handelt es sich um Lesefunktionen: Durch Zuweisen des Ergebnisses zu einer Variablen wird der Snapshot gespeichert. Die Eigenschaften des Charakters werden dadurch nicht verändert. Bei Namen wird die Groß-/Kleinschreibung nicht beachtet. Verwenden Sie genau die angezeigte Form mit der erforderlichen Anzahl von Argumenten.
+- C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
 
 <a name="uo-getdir-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -1672,8 +2150,8 @@ UO.Print("GetDir: " + Convert.ToString(value));
 - Numerische Schwellenwerte sind Beispiele für Skriptbedingungen und keine neuen Client-Grenzwerte. Das Feld speichert die oben beschriebenen Servereinheiten und Einschränkungen.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.GetDir();
     if (Truth(value == 2))
@@ -1696,7 +2174,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Die Daten eines anderen Objekts können auch bei positiven Exists unbekannt sein. Für die Koordinaten eines Gegenstands in einer Tasche wird die Position des Behälters ermittelt, nicht der Weltpunkt.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1713,7 +2191,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Exists("lasttarget")))
         {
@@ -1732,6 +2210,66 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getdir-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-getdir-uogetdir--uogetdir"></a>
+#### `UO.GetDir()` — `UO.GetDir()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](DE-Runtime-Helpers-F#helper-f980607d06f5862f).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](DE-Runtime-Helpers-F#helper-fd1142a34d004147): `GetDir("self")`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetDir() => GetDir("self");
+```
+
+<a name="uo-getdir-uogetdirid--uogetdirinteger"></a>
+#### `UO.GetDir(id)` — `UO.GetDir(Integer)`
+
+**Parameter:** `id` (Integer/String)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](DE-Runtime-Helpers-5#helper-524e6476c4489f1e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](DE-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(id)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetDir(int id) => bridge.GetDir(id);
+```
+
+<a name="uo-getdir-uogetdirid--uogetdirstring"></a>
+#### `UO.GetDir(id)` — `UO.GetDir(String)`
+
+**Parameter:** `id` (Integer/String)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](DE-Runtime-Helpers-F#helper-fd1142a34d004147).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](DE-Runtime-Helpers-5#helper-524e6476c4489f1e): `GetDir(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetDir(string id) => GetDir(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getdirection"></a>
@@ -1744,7 +2282,7 @@ class ScriptScenario
 
 ```csharp
 int UO.GetDirection();
-dynamic UO.GetDirection(object? arg0);
+dynamic UO.GetDirection(object? objID);
 ```
 
 Liest die Zeichenrichtung aus dem Clientmodell.
@@ -1752,7 +2290,7 @@ Liest die Zeichenrichtung aus dem Clientmodell.
 <a name="uo-getdirection-parameter"></a>
 ### Parameter
 
-- `ObjID` – Optionales Objekt nur in den angegebenen Einzelparameterformen: serial Zahl/Hex-Zeichenfolge, „self“, „lasttarget“ oder Name AddObject. Dies ist nicht graphic/type. Ohne Argumente wird der eigene Charakter gelesen. Bevor Sie ein anderes Objekt lesen, überprüfen Sie UO.Exists; Ein unbekannter Name öffnet den Bereich nicht.
+- `objID` – Optionales Objekt nur in den angegebenen Einzelparameterformen: serial Zahl/Hex-Zeichenfolge, „self“, „lasttarget“ oder Name AddObject. Dies ist nicht graphic/type. Ohne Argumente wird der eigene Charakter gelesen. Bevor Sie ein anderes Objekt lesen, überprüfen Sie UO.Exists; Ein unbekannter Name öffnet den Bereich nicht.
 
 <a name="uo-getdirection-rückgabewert"></a>
 ### Rückgabewert
@@ -1763,7 +2301,7 @@ int — Richtung mobile ohne Laufbit: 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=SW, 6=W, 7=NW
 ### Verhalten
 
 - Bereits empfangene lokale Daten werden gelesen. Die Anfrage öffnet den Status nicht und zwingt den Server nicht, ein Update zu senden. Nach einem Tod, einem Kartenübergang oder einer Objektlöschung können sich die Werte zwischen zwei Aufrufen ändern.
-- Dabei handelt es sich um Lesefunktionen: Durch Zuweisen des Ergebnisses zu einer Variablen wird der Snapshot gespeichert. Die Eigenschaften des Charakters werden dadurch nicht verändert. Bei Namen wird die Groß-/Kleinschreibung nicht beachtet. Verwenden Sie genau die angezeigte Form mit der erforderlichen Anzahl von Argumenten.
+- C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
 
 <a name="uo-getdirection-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -1804,8 +2342,8 @@ UO.Print("GetDirection: " + Convert.ToString(value));
 - Numerische Schwellenwerte sind Beispiele für Skriptbedingungen und keine neuen Client-Grenzwerte. Das Feld speichert die oben beschriebenen Servereinheiten und Einschränkungen.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.GetDirection();
     if (Truth(value == 2))
@@ -1828,7 +2366,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Die Daten eines anderen Objekts können auch bei positiven Exists unbekannt sein. Für die Koordinaten eines Gegenstands in einer Tasche wird die Position des Behälters ermittelt, nicht der Weltpunkt.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1845,7 +2383,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Exists("lasttarget")))
         {
@@ -1864,6 +2402,55 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getdirection-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-getdirection-uogetdirection--uogetdirection"></a>
+#### `UO.GetDirection()` — `UO.GetDirection()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](DE-Runtime-Helpers-E#helper-e83f04da6df95964).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](DE-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](DE-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.GetDir(bridge.Self)
+```
+
+**API-Erstellung:** Diese Funktionen registrieren die API. Sie werden nicht bei jedem Befehlsaufruf erneut ausgeführt.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](DE-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<a name="uo-getdirection-uogetdirectionobjid--uogetdirectionany"></a>
+#### `UO.GetDirection(objID)` — `UO.GetDirection(Any)`
+
+**Parameter:** `objID` (Any)
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-D#helper-d349da02eec52ab6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](DE-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "getdirection": return new InjectionValue(bridge.GetDir(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getpatharray"></a>
@@ -1875,7 +2462,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-dynamic UO.GetPathArray(object? arg0, object? arg1, object? arg2, object? arg3);
+dynamic UO.GetPathArray(object? xdst, object? ydst, object? optimized, object? accuracy);
 ```
 
 Gibt den Pfad von der aktuellen Position des Charakters zu X/Y zurück, ohne eine Bewegung auszuführen.
@@ -1883,12 +2470,10 @@ Gibt den Pfad von der aktuellen Position des Charakters zu X/Y zurück, ohne ein
 <a name="uo-getpatharray-parameter"></a>
 ### Parameter
 
-- `Xdst` – Weltkoordinate X des Ziels, 0..65535. Dies ist nicht serial oder eine Position innerhalb eines Gumps.
-- `x` – Weltkoordinate X des Ziels, 0..65535. Dies ist nicht serial oder eine Position innerhalb eines Gumps.
-- `Ydst` – Welt-Y-Koordinate des Ziels, 0..65535.
-- `y` – Welt-Y-Koordinate des Ziels, 0..65535.
-- `Optimized` - true ermöglicht diagonale Übergänge; false hinterlässt in dieser kompatiblen Form vier gerade Richtungen. Dies unterscheidet sich von der optimierten Bedeutung von MoveXY.
-- `Accuracy` – Toleranz für X und Y in Zellen: Beide Abweichungen müssen hineinpassen. Der Wert ist auf den Bereich 0..20 begrenzt; 0 erfordert präzises X/Y.
+- `xdst` – Weltkoordinate X des Ziels, 0..65535. Dies ist nicht serial oder eine Position innerhalb eines Gumps.
+- `ydst` – Welt-Y-Koordinate des Ziels, 0..65535.
+- `optimized` - true ermöglicht diagonale Übergänge; false hinterlässt in dieser kompatiblen Form vier gerade Richtungen. Dies unterscheidet sich von der optimierten Bedeutung von MoveXY.
+- `accuracy` – Toleranz für X und Y in Zellen: Beide Abweichungen müssen hineinpassen. Der Wert ist auf den Bereich 0..20 begrenzt; 0 erfordert präzises X/Y.
 
 <a name="uo-getpatharray-rückgabewert"></a>
 ### Rückgabewert
@@ -1956,8 +2541,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Punkt[0]/[1]/[2] - X/Y/Z. Es handelt sich nicht um graphic, serial oder Oberflächentyp.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var path = UO.GetPathArray(1445, 1690, false, 1);
     var i = 0;
@@ -1984,7 +2569,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Wenn Sie einfach gehen müssen, ist das vorläufige GetPathArray optional und erhöht die Arbeit.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2001,7 +2586,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var x = UO.GetX() + 3;
         var y = UO.GetY();
@@ -2020,6 +2605,41 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getpatharray-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-getpatharray-uogetpatharrayxdst-ydst-optimized-accuracy--uogetpatharrayanyanyanyany"></a>
+#### `UO.GetPathArray(xdst, ydst, optimized, accuracy)` — `UO.GetPathArray(Any,Any,Any,Any)`
+
+**Parameter:** `xdst` (Any), `ydst` (Any), `optimized` (Any), `accuracy` (Any)
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-0#helper-084436625bc54921).
+- [`InjectionScript.Runtime.InjectionApiUO.BuildPortablePath`](DE-Runtime-Helpers-B#helper-be0df3cfc7b5aefb): `BuildPortablePath(bridge.GetX(bridge.Self), bridge.GetY(bridge.Self), bridge.GetZ(bridge.Self), Arg(0), Arg(1), bridge.GetZ(bridge.Self), bridge.WorldNumber, Arg(3), 255, Arg(2) != 0, false)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](DE-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](DE-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](DE-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](DE-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](DE-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "getpatharray":
+
+                    return BuildPortablePath(bridge.GetX(bridge.Self), bridge.GetY(bridge.Self), bridge.GetZ(bridge.Self),
+
+                        Arg(0), Arg(1), bridge.GetZ(bridge.Self), bridge.WorldNumber, Arg(3), 255, Arg(2) != 0, false);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getpatharray3d"></a>
@@ -2031,13 +2651,13 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14);
-dynamic UO.GetPathArray3D(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors, object? allowDiagonal);
 ```
 
 Berechnet ein Array des vollständigen Pfads zwischen zwei Punkten auf der Welt mit Höhenkontrolle und zusätzlichen Filtern.
@@ -2126,8 +2746,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Der Türabstand ist eine Planungsannahme; Es gibt keine Garantie für Öffnung und Durchgang.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var path = UO.GetPathArray3D(UO.GetX(), UO.GetY(), UO.GetZ(), 1445, 1690, 20, UO.WorldNum(), 1, 2, true, 80, 30, true, false, true, false);
     UO.Print("Points: " + Convert.ToString(ArrayLength(path)));
@@ -2146,7 +2766,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - last ist der letzte Eintrag im Plan, nicht die aktuelle Position des Charakters. Das Team bewegt ihn nicht.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2163,7 +2783,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var path = UO.GetPathArray3D(UO.GetX(), UO.GetY(), UO.GetZ(), 1445, 1690, 0, UO.WorldNum(), 2, 5, false, 100);
         var count = ArrayLength(path);
@@ -2181,6 +2801,147 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getpatharray3d-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run--uogetpatharray3danyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameter:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any)
+
+**Ergebnis:** `dynamic` / `Array`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](DE-Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](DE-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps--uogetpatharray3danyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameter:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any)
+
+**Ergebnis:** `dynamic` / `Array`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](DE-Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](DE-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps-maxdistance--uogetpatharray3danyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameter:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any)
+
+**Ergebnis:** `dynamic` / `Array`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](DE-Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](DE-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps-maxdistance-avoidmobiles--uogetpatharray3danyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameter:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any)
+
+**Ergebnis:** `dynamic` / `Array`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](DE-Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](DE-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps-maxdistance-avoidmobiles-avoidstatics--uogetpatharray3danyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameter:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any)
+
+**Ergebnis:** `dynamic` / `Array`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](DE-Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](DE-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps-maxdistance-avoidmobiles-avoidstatics-allowdoors--uogetpatharray3danyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameter:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any)
+
+**Ergebnis:** `dynamic` / `Array`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](DE-Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](DE-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<a name="uo-getpatharray3d-uogetpatharray3dstartx-starty-startz-finishx-finishy-finishz-map-accuracyxy-accuracyz-run-maxsteps-maxdistance-avoidmobiles-avoidstatics-allowdoors-allowdiagonal--uogetpatharray3danyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameter:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any)
+
+**Ergebnis:** `dynamic` / `Array`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](DE-Runtime-Helpers-3#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](DE-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getrun"></a>
@@ -2193,7 +2954,7 @@ class ScriptScenario
 
 ```csharp
 int UO.GetRun();
-int UO.GetRun(object? arg0);
+int UO.GetRun(object? id);
 ```
 
 Überprüft die Laufflagge in der letzten bekannten Richtung mobile.
@@ -2202,8 +2963,6 @@ int UO.GetRun(object? arg0);
 ### Parameter
 
 - `id` – Obligatorisches serial/ID eines bestimmten Objekts: int, Hex-String oder Alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse oder die Name AddObject. Dies ist nicht graphic/type. Nicht angegebener Name wird zu 0 aufgelöst; Der Befehl öffnet kein neues Ziel. GetRun hat auch die Form GetRun() für self.
-- `ObjID` – Obligatorisches serial/ID eines bestimmten Objekts: int, Hex-String oder Alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse oder die Name AddObject. Dies ist nicht graphic/type. Nicht angegebener Name wird zu 0 aufgelöst; Der Befehl öffnet kein neues Ziel. GetRun hat auch die Form GetRun() für self.
-- `MobID` – Obligatorisches serial/ID eines bestimmten Objekts: int, Hex-String oder Alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse oder die Name AddObject. Dies ist nicht graphic/type. Nicht angegebener Name wird zu 0 aufgelöst; Der Befehl öffnet kein neues Ziel. GetRun hat auch die Form GetRun() für self.
 
 <a name="uo-getrun-rückgabewert"></a>
 ### Rückgabewert
@@ -2260,8 +3019,8 @@ UO.Print("Self movement active: " + Convert.ToString(moving));
 - Das Ergebnis bezieht sich auf das Feld Direction.Running. Die Daten werden erst aktualisiert, nachdem der Client den entsprechenden Status erhält.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.IsNPC(target)))
@@ -2335,6 +3094,50 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getrun-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-getrun-uogetrun--uogetrun"></a>
+#### `UO.GetRun()` — `UO.GetRun()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](DE-Runtime-Helpers-7#helper-7a1dc780695f5b7f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](DE-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](DE-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetRun() => bridge.GetRun(bridge.Self);
+```
+
+<a name="uo-getrun-uogetrunid--uogetrunany"></a>
+#### `UO.GetRun(id)` — `UO.GetRun(Any)`
+
+**Parameter:** `id` (Any)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](DE-Runtime-Helpers-B#helper-b08929da7711b8ca).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](DE-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetRun(InjectionValue id) => bridge.GetRun(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getrunmounttimer"></a>
@@ -2407,8 +3210,8 @@ UO.Print("Movement delay, ms: " + Convert.ToString(delayMs));
 - steps=5 ist die Anzahl der auszuwertenden Schritte, kein Befehlsparameter. Die Multiplikation ergibt nur den Beitrag der konfigurierten Verzögerungen; Es handelt sich nicht um eine Zusage der Ankunftszeit oder eine Zeitüberschreitung der Route.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var steps = 5;
     var delayMs = UO.GetRunMountTimer();
@@ -2426,7 +3229,7 @@ async Task<object?> RunScenarioAsync()
 - vorherige wird mit 100 ms verglichen. Das Standardintervall ist eingestellt, die anderen drei Modi sind gespeichert. Der Charakter weicht der Herausforderung selbst nicht aus.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2443,7 +3246,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.GetRunMountTimer();
         if (Truth(previous > 100))
@@ -2457,6 +3260,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getrunmounttimer-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-getrunmounttimer-uogetrunmounttimer--uogetrunmounttimer"></a>
+#### `UO.GetRunMountTimer()` — `UO.GetRunMountTimer()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-3#helper-30b91a6684eafd46).
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "getrunmounttimer": return new InjectionValue(state.RunMountTimer);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2530,8 +3357,8 @@ UO.Print("Movement delay, ms: " + Convert.ToString(delayMs));
 - steps=5 ist die Anzahl der auszuwertenden Schritte, kein Befehlsparameter. Die Multiplikation ergibt nur den Beitrag der konfigurierten Verzögerungen; Es handelt sich nicht um eine Zusage der Ankunftszeit oder eine Zeitüberschreitung der Route.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var steps = 5;
     var delayMs = UO.GetRunUnMountTimer();
@@ -2549,7 +3376,7 @@ async Task<object?> RunScenarioAsync()
 - vorherige wird mit 200 ms verglichen. Das Standardintervall ist eingestellt, die anderen drei Modi sind gespeichert. Der Charakter weicht der Herausforderung selbst nicht aus.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2566,7 +3393,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.GetRunUnMountTimer();
         if (Truth(previous > 200))
@@ -2580,6 +3407,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getrununmounttimer-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-getrununmounttimer-uogetrununmounttimer--uogetrununmounttimer"></a>
+#### `UO.GetRunUnMountTimer()` — `UO.GetRunUnMountTimer()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-D#helper-d1ff5c2d53324701).
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "getrununmounttimer": return new InjectionValue(state.RunUnmountTimer);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2654,8 +3505,8 @@ UO.Print("Movement delay, ms: " + Convert.ToString(delayMs));
 - steps=5 ist die Anzahl der auszuwertenden Schritte, kein Befehlsparameter. Die Multiplikation ergibt nur den Beitrag der konfigurierten Verzögerungen; Es handelt sich nicht um eine Zusage der Ankunftszeit oder eine Zeitüberschreitung der Route.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var steps = 5;
     var delayMs = UO.GetWalkMountTimer();
@@ -2673,7 +3524,7 @@ async Task<object?> RunScenarioAsync()
 - vorherige wird mit 200 ms verglichen. Das Standardintervall ist eingestellt, die anderen drei Modi sind gespeichert. Der Charakter weicht der Herausforderung selbst nicht aus.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2690,7 +3541,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.GetWalkMountTimer();
         if (Truth(previous > 200))
@@ -2704,6 +3555,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getwalkmounttimer-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-getwalkmounttimer-uogetwalkmounttimer--uogetwalkmounttimer"></a>
+#### `UO.GetWalkMountTimer()` — `UO.GetWalkMountTimer()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-9#helper-94b3a30973f11448).
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "getwalkmounttimer": return new InjectionValue(state.WalkMountTimer);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2778,8 +3653,8 @@ UO.Print("Movement delay, ms: " + Convert.ToString(delayMs));
 - steps=5 ist die Anzahl der auszuwertenden Schritte, kein Befehlsparameter. Die Multiplikation ergibt nur den Beitrag der konfigurierten Verzögerungen; Es handelt sich nicht um eine Zusage der Ankunftszeit oder eine Zeitüberschreitung der Route.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var steps = 5;
     var delayMs = UO.GetWalkUnmountTimer();
@@ -2797,7 +3672,7 @@ async Task<object?> RunScenarioAsync()
 - vorherige wird mit 400 ms verglichen. Das Standardintervall ist eingestellt, die anderen drei Modi sind gespeichert. Der Charakter weicht der Herausforderung selbst nicht aus.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2814,7 +3689,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.GetWalkUnmountTimer();
         if (Truth(previous > 400))
@@ -2828,6 +3703,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getwalkunmounttimer-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-getwalkunmounttimer-uogetwalkunmounttimer--uogetwalkunmounttimer"></a>
+#### `UO.GetWalkUnmountTimer()` — `UO.GetWalkUnmountTimer()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-8#helper-8a6f53c3b388b9ba).
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "getwalkunmounttimer": return new InjectionValue(state.WalkUnmountTimer);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2861,7 +3760,7 @@ Das Ergebnis des Befehls ist ein numerisches Flag: 1 bedeutet eine erfüllte Bed
 ### Verhalten
 
 - Bereits empfangene lokale Daten werden gelesen. Die Anfrage öffnet den Status nicht und zwingt den Server nicht, ein Update zu senden. Nach einem Tod, einem Kartenübergang oder einer Objektlöschung können sich die Werte zwischen zwei Aufrufen ändern.
-- Dabei handelt es sich um Lesefunktionen: Durch Zuweisen des Ergebnisses zu einer Variablen wird der Snapshot gespeichert. Die Eigenschaften des Charakters werden dadurch nicht verändert. Bei Namen wird die Groß-/Kleinschreibung nicht beachtet. Verwenden Sie genau die angezeigte Form mit der erforderlichen Anzahl von Argumenten.
+- C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
 
 <a name="uo-ismoving-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -2911,8 +3810,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Exists(self) prüft die Auslastung des Spielers getrennt von der angeforderten Flagge. Zwischen den Schecks kann sich die Welt verändern.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("self")))
     {
@@ -2970,6 +3869,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ismoving-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-ismoving-uoismoving--uoismoving"></a>
+#### `UO.IsMoving()` — `UO.IsMoving()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.IsMoving`](DE-Runtime-Helpers-3#helper-3926f7f50155d8c9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](DE-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int IsMoving() => bridge.IsMoving();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isrunning"></a>
@@ -2981,7 +3905,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-int UO.IsRunning(object? arg0);
+int UO.IsRunning(object? objID);
 ```
 
 Überprüft die Laufflagge in der letzten bekannten Richtung mobile.
@@ -2989,9 +3913,7 @@ int UO.IsRunning(object? arg0);
 <a name="uo-isrunning-parameter"></a>
 ### Parameter
 
-- `id` – Obligatorisches serial/ID eines bestimmten Objekts: int, Hex-String oder Alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse oder Name AddObject. Dies ist nicht graphic/type. Nicht angegebener Name wird zu 0 aufgelöst; Der Befehl öffnet kein neues Ziel. Das Argument ist erforderlich; Bestehen Sie für sich selbst self.
-- `ObjID` – Obligatorisches serial/ID eines bestimmten Objekts: int, Hex-String oder Alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse oder Name AddObject. Dies ist nicht graphic/type. Nicht angegebener Name wird zu 0 aufgelöst; Der Befehl öffnet kein neues Ziel. Das Argument ist erforderlich; Bestehen Sie für sich selbst self.
-- `MobID` – Obligatorisches serial/ID eines bestimmten Objekts: int, Hex-String oder Alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse oder Name AddObject. Dies ist nicht graphic/type. Nicht angegebener Name wird zu 0 aufgelöst; Der Befehl öffnet kein neues Ziel. Das Argument ist erforderlich; Bestehen Sie für sich selbst self.
+- `objID` – Obligatorisches serial/ID eines bestimmten Objekts: int, Hex-String oder Alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse oder Name AddObject. Dies ist nicht graphic/type. Nicht angegebener Name wird zu 0 aufgelöst; Der Befehl öffnet kein neues Ziel. Das Argument ist erforderlich; Bestehen Sie für sich selbst self.
 
 <a name="uo-isrunning-rückgabewert"></a>
 ### Rückgabewert
@@ -3048,8 +3970,8 @@ UO.Print("Self movement active: " + Convert.ToString(moving));
 - Das Ergebnis bezieht sich auf das Feld Direction.Running. Die Daten werden erst aktualisiert, nachdem der Client den entsprechenden Status erhält.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.IsNPC(target)))
@@ -3123,6 +4045,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isrunning-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-isrunning-uoisrunningobjid--uoisrunningany"></a>
+#### `UO.IsRunning(objID)` — `UO.IsRunning(Any)`
+
+**Parameter:** `objID` (Any)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-5#helper-5e617299a76d225d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](DE-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](DE-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "isrunning": return new InjectionValue(bridge.GetRun(Arg(0, bridge.Self)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-laststepquseddoor"></a>
@@ -3135,7 +4084,7 @@ class ScriptScenario
 
 ```csharp
 dynamic UO.LastStepQUsedDoor();
-dynamic UO.LastStepQUsedDoor(object? arg0);
+dynamic UO.LastStepQUsedDoor(object? value);
 ```
 
 Liest oder ändert manuell das Flag für den Türöffnungsversuch des letzten StepQ-Befehls.
@@ -3195,8 +4144,8 @@ UO.Print(Convert.ToString(UO.LastStepQUsedDoor()));
 - Das StepQ-Ergebnis und die Türmarke haben unterschiedliche Bedeutungen.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.LastStepQUsedDoor(0);
     var status = UO.StepQ(2, false);
@@ -3214,7 +4163,7 @@ async Task<object?> RunScenarioAsync()
 - Bei der manuellen Wiederherstellung wird keine Aktion an der Tür ausgeführt.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3231,7 +4180,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.LastStepQUsedDoor();
         UO.LastStepQUsedDoor(0);
@@ -3241,6 +4190,56 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-laststepquseddoor-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-laststepquseddoor-uolaststepquseddoor--uolaststepquseddoor"></a>
+#### `UO.LastStepQUsedDoor()` — `UO.LastStepQUsedDoor()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-F#helper-f6f5f16c273c671c).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "laststepquseddoor":
+
+                    if (arguments.Length > 0) state.LastStepUsedDoor = Arg(0);
+
+                    return new InjectionValue(state.LastStepUsedDoor);
+```
+
+<a name="uo-laststepquseddoor-uolaststepquseddoorvalue--uolaststepquseddoorany"></a>
+#### `UO.LastStepQUsedDoor(value)` — `UO.LastStepQUsedDoor(Any)`
+
+**Parameter:** `value` (Any)
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-F#helper-f6f5f16c273c671c).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "laststepquseddoor":
+
+                    if (arguments.Length > 0) state.LastStepUsedDoor = Arg(0);
+
+                    return new InjectionValue(state.LastStepUsedDoor);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3341,7 +4340,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bereits gesendete Pakete können weiterhin vom Server bestätigt werden.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3358,7 +4357,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Move()))
         {
@@ -3371,6 +4370,44 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-move-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-move-uomove--uomove"></a>
+#### `UO.Move()` — `UO.Move()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Move`](DE-Runtime-Helpers-1#helper-154b50b709d95991).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](DE-Runtime-Helpers-5#helper-51e2f2df2f86bdb0): `bridge.Move()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](DE-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int Move()
+
+        {
+
+            int result = bridge.Move();
+
+            if (result != 0)
+
+                ticksAnim = Timer();
+
+            return result;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3443,8 +4480,8 @@ UO.MoveOff();
 - Dies sind sequentielle Befehle; Eine deaktivierte Flagge bedeutet nicht für alle Verfahren einen Notstopp.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.MoveOn();
     UO.PMove(UO.GetX() + 1, UO.GetY());
@@ -3462,7 +4499,7 @@ async Task<object?> RunScenarioAsync()
 - Move() liest die automatische Route; Betrachten Sie es nicht als Test von MoveEnabled.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3479,7 +4516,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.MoveOff();
         UO.MoverStop();
@@ -3488,6 +4525,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-moveoff-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-moveoff-uomoveoff--uomoveoff"></a>
+#### `UO.MoveOff()` — `UO.MoveOff()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](DE-Runtime-Helpers-E#helper-ea8c1cf03da978bf).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](DE-Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(false)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void MoveOff() => bridge.EnableMove(false);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3560,8 +4622,8 @@ UO.MoveOn();
 - Dies sind sequentielle Befehle; Eine deaktivierte Flagge bedeutet nicht für alle Verfahren einen Notstopp.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.MoveOn();
     UO.PMove(UO.GetX() + 1, UO.GetY());
@@ -3578,7 +4640,7 @@ async Task<object?> RunScenarioAsync()
 - MoveOn aktiviert kompatible PMove-Schlüsselschritte und gibt keinen Wert zurück. Das Ergebnis der Bewegung wird anhand der Koordinaten überprüft; MoveOn steuert nicht alle Bewegungsmodi.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3595,7 +4657,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.MoveOn();
         int destinationX = UO.GetX() + 1;
@@ -3606,6 +4668,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-moveon-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-moveon-uomoveon--uomoveon"></a>
+#### `UO.MoveOn()` — `UO.MoveOn()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOn`](DE-Runtime-Helpers-3#helper-390b4557b5fb67a5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](DE-Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(true)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void MoveOn() => bridge.EnableMove(true);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3618,7 +4705,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-dynamic UO.MoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+dynamic UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running);
 ```
 
 Verschiebt das Zeichen mit fünf erforderlichen Parametern nach X/Y und wartet auf das Ergebnis.
@@ -3626,13 +4713,11 @@ Verschiebt das Zeichen mit fünf erforderlichen Parametern nach X/Y und wartet a
 <a name="uo-movexy-parameter"></a>
 ### Parameter
 
-- `Xdst` – Weltkoordinate X des Ziels, 0..65535. Dies ist nicht serial oder eine Position innerhalb eines Gumps.
-- `x` – Weltkoordinate X des Ziels, 0..65535. Dies ist nicht serial oder eine Position innerhalb eines Gumps.
-- `Ydst` – Welt-Y-Koordinate des Ziels, 0..65535.
-- `y` – Welt-Y-Koordinate des Ziels, 0..65535.
-- `Optimized` - true – normaler Such- und Überprüfungsmodus für den Weg vorwärts; false – reduzierte Heuristik und Überprüfung des nächsten Schritts. false deaktiviert die Hindernisvermeidung nicht.
-- `Accuracy` – Toleranz für X und Y in Zellen: Beide Abweichungen müssen hineinpassen. Der Wert ist auf den Bereich 0..20 begrenzt; 0 erfordert präzises X/Y.
-- `Running` – true/1 – Anforderung ausführen, false/0 – Schritt. Es bestehen weiterhin Verzögerungen bei der Serverbewegung. Es ist kein Geschwindigkeitsmultiplikator.
+- `xdst` – Weltkoordinate X des Ziels, 0..65535. Dies ist nicht serial oder eine Position innerhalb eines Gumps.
+- `ydst` – Welt-Y-Koordinate des Ziels, 0..65535.
+- `optimized` - true – normaler Such- und Überprüfungsmodus für den Weg vorwärts; false – reduzierte Heuristik und Überprüfung des nächsten Schritts. false deaktiviert die Hindernisvermeidung nicht.
+- `accuracy` – Toleranz für X und Y in Zellen: Beide Abweichungen müssen hineinpassen. Der Wert ist auf den Bereich 0..20 begrenzt; 0 erfordert präzises X/Y.
+- `running` – true/1 – Anforderung ausführen, false/0 – Schritt. Es bestehen weiterhin Verzögerungen bei der Serverbewegung. Es ist kein Geschwindigkeitsmultiplikator.
 
 <a name="uo-movexy-rückgabewert"></a>
 ### Rückgabewert
@@ -3696,8 +4781,8 @@ UO.Print(Convert.ToString(ok));
 - Genauigkeit=1 ermöglicht es Ihnen, näher heranzukommen; Laufen=true. Höhen sind nicht auf diese Herausforderung beschränkt.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("lasttarget")))
     {
@@ -3729,7 +4814,7 @@ Hierbei handelt es sich um Standard-Client-Limits und nicht um automatisch defin
 Schritte, Routen, Follow, Maus-/Tastensteuerung und Karte nutzen die gemeinsame Warteschlange des Charakters. Durch das Ersetzen der Route, das Abbiegen oder das Anpassen der Position durch den Server wird die verbleibende Pause nach der Schrittanforderung nicht aufgehoben. Nach der Verzögerung gibt es keinen schnellen Burst, um die verlorenen Frames auszugleichen. Das Warten auf eine Bestätigung, Hindernisse und schlechte Kommunikation können die Bewegung verlangsamen.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3746,7 +4831,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.moveCheckStamina();
         UO.moveCheckStamina(15);
@@ -3757,6 +4842,36 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-movexy-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-movexy-uomovexyxdst-ydst-optimized-accuracy-running--uomovexyanyanyanyanyany"></a>
+#### `UO.MoveXY(xdst, ydst, optimized, accuracy, running)` — `UO.MoveXY(Any,Any,Any,Any,Any)`
+
+**Parameter:** `xdst` (Any), `ydst` (Any), `optimized` (Any), `accuracy` (Any), `running` (Any)
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-1#helper-1d551c3e6f81d380).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::MoveTo`](DE-Runtime-Helpers-1#helper-199391bf84b8bf39): `MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](DE-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](DE-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "movexy":
+
+                    return new InjectionValue(MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3769,11 +4884,11 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-int UO.MoveXYZ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-int UO.MoveXYZ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
-int UO.MoveXYZ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
-int UO.MoveXYZ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8);
-int UO.MoveXYZ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9);
+int UO.MoveXYZ(object? x, object? y, object? z, object? accuracyXY, object? accuracyZ, object? running);
+int UO.MoveXYZ(object? x, object? y, object? z, object? accuracyXY, object? accuracyZ, object? running, object? timeout);
+int UO.MoveXYZ(object? x, object? y, object? z, object? accuracyXY, object? accuracyZ, object? running, object? timeout, object? maxSteps);
+int UO.MoveXYZ(object? x, object? y, object? z, object? accuracyXY, object? accuracyZ, object? running, object? timeout, object? maxSteps, object? avoidMobiles);
+int UO.MoveXYZ(object? x, object? y, object? z, object? accuracyXY, object? accuracyZ, object? running, object? timeout, object? maxSteps, object? avoidMobiles, object? openDoors);
 ```
 
 Verschiebt den Charakter an einen Punkt in der Welt mit separaten horizontalen und vertikalen Toleranzen.
@@ -3869,8 +4984,8 @@ UO.Print(Convert.ToString(ok));
 - In der letzten Zeile werden die aktuellen X/Y/Z-Werte zur Überprüfung ausgedruckt. Wenn die Prozedur abbricht, werden keine weiteren Zeilen, einschließlich dieser Ausgabe, ausgeführt.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var destinationX = 1279;
     var destinationY = 540;
@@ -3908,7 +5023,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Timeout=5000, maxSteps=60 der beobachteten Bewegungen, avoidMobiles=true und openDoors=false.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3925,7 +5040,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var ok = UO.MoveXYZ(1445, 1690, 0, 1, 3, true, 5000, 60, true, false);
         UO.Print("Result: " + Convert.ToString(ok));
@@ -3976,6 +5091,109 @@ dynamic GoToPoint(dynamic x, dynamic y, dynamic z, dynamic accuracyXY, dynamic a
 
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-movexyz-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-movexyz-uomovexyzx-y-z-accuracyxy-accuracyz-running--uomovexyzanyanyanyanyanyany"></a>
+#### `UO.MoveXYZ(x, y, z, accuracyXY, accuracyZ, running)` — `UO.MoveXYZ(Any,Any,Any,Any,Any,Any)`
+
+**Parameter:** `x` (Any), `y` (Any), `z` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `running` (Any)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](DE-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](DE-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactMoveXYZ(values))
+```
+
+<a name="uo-movexyz-uomovexyzx-y-z-accuracyxy-accuracyz-running-timeout--uomovexyzanyanyanyanyanyanyany"></a>
+#### `UO.MoveXYZ(x, y, z, accuracyXY, accuracyZ, running, timeout)` — `UO.MoveXYZ(Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameter:** `x` (Any), `y` (Any), `z` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `running` (Any), `timeout` (Any)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](DE-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](DE-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactMoveXYZ(values))
+```
+
+<a name="uo-movexyz-uomovexyzx-y-z-accuracyxy-accuracyz-running-timeout-maxsteps--uomovexyzanyanyanyanyanyanyanyany"></a>
+#### `UO.MoveXYZ(x, y, z, accuracyXY, accuracyZ, running, timeout, maxSteps)` — `UO.MoveXYZ(Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameter:** `x` (Any), `y` (Any), `z` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `running` (Any), `timeout` (Any), `maxSteps` (Any)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](DE-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](DE-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactMoveXYZ(values))
+```
+
+<a name="uo-movexyz-uomovexyzx-y-z-accuracyxy-accuracyz-running-timeout-maxsteps-avoidmobiles--uomovexyzanyanyanyanyanyanyanyanyany"></a>
+#### `UO.MoveXYZ(x, y, z, accuracyXY, accuracyZ, running, timeout, maxSteps, avoidMobiles)` — `UO.MoveXYZ(Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameter:** `x` (Any), `y` (Any), `z` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `running` (Any), `timeout` (Any), `maxSteps` (Any), `avoidMobiles` (Any)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](DE-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](DE-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactMoveXYZ(values))
+```
+
+<a name="uo-movexyz-uomovexyzx-y-z-accuracyxy-accuracyz-running-timeout-maxsteps-avoidmobiles-opendoors--uomovexyzanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.MoveXYZ(x, y, z, accuracyXY, accuracyZ, running, timeout, maxSteps, avoidMobiles, openDoors)` — `UO.MoveXYZ(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameter:** `x` (Any), `y` (Any), `z` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `running` (Any), `timeout` (Any), `maxSteps` (Any), `avoidMobiles` (Any), `openDoors` (Any)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](DE-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](DE-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactMoveXYZ(values))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4047,8 +5265,8 @@ UO.MoverStop();
 - Print – lokale Skriptnachricht; Es handelt sich nicht um eine Serverbestätigung.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Move()))
     {
@@ -4100,6 +5318,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-moverstop-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-moverstop-uomoverstop--uomoverstop"></a>
+#### `UO.MoverStop()` — `UO.MoverStop()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-C#helper-cb77bbb81037f93d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopMoving`](DE-Runtime-Helpers-F#helper-f8d64fb3c413a3c5): `bridge.StopMoving()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "moverstop": bridge.StopMoving(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-moving"></a>
@@ -4132,7 +5375,7 @@ Das Ergebnis des Befehls ist ein numerisches Flag: 1 bedeutet eine erfüllte Bed
 ### Verhalten
 
 - Bereits empfangene lokale Daten werden gelesen. Die Anfrage öffnet den Status nicht und zwingt den Server nicht, ein Update zu senden. Nach einem Tod, einem Kartenübergang oder einer Objektlöschung können sich die Werte zwischen zwei Aufrufen ändern.
-- Dabei handelt es sich um Lesefunktionen: Durch Zuweisen des Ergebnisses zu einer Variablen wird der Snapshot gespeichert. Die Eigenschaften des Charakters werden dadurch nicht verändert. Bei Namen wird die Groß-/Kleinschreibung nicht beachtet. Verwenden Sie genau die angezeigte Form mit der erforderlichen Anzahl von Argumenten.
+- C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
 
 <a name="uo-moving-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -4182,8 +5425,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Exists(self) prüft die Auslastung des Spielers getrennt von der angeforderten Flagge. Zwischen den Schecks kann sich die Welt verändern.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("self")))
     {
@@ -4241,1048 +5484,32 @@ class ScriptScenario
 }
 ```
 
----
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-moving-implementierung-des-befehls"></a>
+### Implementierung des Befehls
 
-<a name="uo-newmovexy"></a>
-## UO.NewMoveXY
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
 
-[Українська](UO-Topic-movement#uo-newmovexy) · [Русский](RU-UO-Topic-movement#uo-newmovexy) · [English](EN-UO-Topic-movement#uo-newmovexy) · [Deutsch](DE-UO-Topic-movement#uo-newmovexy) · [Français](FR-UO-Topic-movement#uo-newmovexy) · [Italiano](IT-UO-Topic-movement#uo-newmovexy) · [Español](ES-UO-Topic-movement#uo-newmovexy) · [繁體中文](ZH-TW-UO-Topic-movement#uo-newmovexy) · [日本語](JA-UO-Topic-movement#uo-newmovexy) · [한국어](KO-UO-Topic-movement#uo-newmovexy)
+<a name="uo-moving-uomoving--uomoving"></a>
+#### `UO.Moving()` — `UO.Moving()`
 
-<a name="uo-newmovexy-c-signaturen"></a>
-### C#-Signaturen
+**Parameter:** Keine Parameter.
 
-```csharp
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11);
-int UO.NewMoveXY(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12);
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](DE-Runtime-Helpers-F#helper-f340681abf4115e4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](DE-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.IsMoving()
 ```
 
-Bewegt die Figur nach X/Y, wartet auf das Ende und prüft die Zielerreichung; unterstützt zusätzliche Einschränkungen und Rückrufe.
+**API-Erstellung:** Diese Funktionen registrieren die API. Sie werden nicht bei jedem Befehlsaufruf erneut ausgeführt.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](DE-Runtime-Helpers-1#helper-1127a889e367028d).
 
-<a name="uo-newmovexy-parameter"></a>
-### Parameter
-
-- `Xdst` – Weltkoordinate X des Ziels, 0..65535. Dies ist nicht serial oder eine Position innerhalb eines Gumps.
-- `x` – Weltkoordinate X des Ziels, 0..65535. Dies ist nicht serial oder eine Position innerhalb eines Gumps.
-- `Ydst` – Welt-Y-Koordinate des Ziels, 0..65535.
-- `y` – Welt-Y-Koordinate des Ziels, 0..65535.
-- `Optimized` - true – normaler Such- und Überprüfungsmodus für den Weg vorwärts; false – reduzierte Heuristik und Überprüfung des nächsten Schritts. false deaktiviert die Hindernisvermeidung nicht.
-- `Accuracy` – Toleranz für X und Y in Zellen: Beide Abweichungen müssen hineinpassen. Der Wert ist auf den Bereich 0..20 begrenzt; 0 erfordert präzises X/Y.
-- `Running` – true/1 – Anforderung ausführen, false/0 – Schritt. Es bestehen weiterhin Verzögerungen bei der Serverbewegung. Es ist kein Geschwindigkeitsmultiplikator.
-- `timeout` – Optionales Wartelimit in Millisekunden; ein fehlendes Argument, 0 und ein negativer Wert weisen auf das Fehlen dieser zusätzlichen Grenze hin.
-- `maxSteps` – Optionaler Grenzwert der beobachteten Positionsänderungen, nicht der Netzwerkpakete. 0/negativ/abwesend – ohne diese Begrenzung. Zwischen den Umfragen können mehrere Schritte liegen, daher handelt es sich hierbei nicht um einen genauen Zellenzähler.
-- `maxDistance` – Optionale Begrenzung der anfänglichen Entfernung max(abs(dx),abs(dy)) zum Ziel. 0/Abwesenheit deaktiviert es. Dies ist nicht die erlaubte Abweichung während der Durchquerung und nicht die Länge des gefundenen Pfades.
-- `AccuracyZ` – Höhentoleranz: abs (tatsächliches Z – erforderliches Z), begrenzt durch 0..255. Null erfordert eine genaue Höhe; 255 deaktiviert im Wesentlichen die Z-Grenze. Für NewMoveXY ist das Ziel-Z gleich dem Z des Charakters, wenn es beschworen wird; Die Standardtoleranz ist 255.
-- `avoidMobiles` – Optionales Flag: true verhindert die Weitergabe der berücksichtigten Zeichen; false erlaubt den Versuch. Ohne Argument wird moveThroughNPC verwendet. Der Server verweigert möglicherweise weiterhin den Zugriff.
-- `openDoors` – Optionale Flagge zum Öffnen von Türen unterwegs. Ohne Argument wird moveOpenDoor verwendet; true bietet keinen Zugang zu verschlossenen Türen.
-- `stopOnStuck` - true schließt die Bewegung mit 0 ab, wenn sich nach der Planung ca. 1000 ms X/Y/Z nicht geändert haben. Aktive Such- und Neuberechnungsabschnitte setzen diesen Timer zurück; das separate Timeout läuft weiter. Der Standardwert ist false.
-
-<a name="uo-newmovexy-rückgabewert"></a>
-### Rückgabewert
-
-int 1 – am Ende der Prüfung befindet sich der Charakter in der vorgegebenen Toleranz X/Y/Z, auch wenn er bereits vor der Herausforderung dort war. int 0 – ungültige Koordinaten, Startfehler, nicht erreichter Punkt oder ausgelöste Stoppbedingung. Es kommt nicht auf die Anzahl der Schritte oder serial an; Im Falle einer Notfallstornierung wird der Vorgang abgebrochen, anstatt normal zurückzukehren 0.
-
-Das Ergebnis des Befehls ist ein numerisches Flag: 1 bedeutet eine erfüllte Bedingung, 0 bedeutet eine nicht erfüllte Bedingung. Nach var result = command(...) prüfen, ob (result != 0) oder if (result == 0). Speichern Sie das Ergebnis eines Aufrufs: Ein wiederholter Aufruf kann die Aktion erneut ausführen oder den Status lesen, der sich bereits geändert hat.
-
-<a name="uo-newmovexy-verhalten"></a>
-### Verhalten
-
-- Die vollständige A*-Route wird vor dem ersten Schritt in kurzen Abschnitten zwischen Client-Updates erstellt. Bei Optimized=true werden die nächsten 4 Zellen des Pfades überprüft; wenn false der nächste Schritt ist. Hierbei handelt es sich um eine Überprüfung des bereits berechneten Pfades und nicht der Entfernung der gesamten Route und nicht der Umleitungsregler beim Bewegen der Maus.
-- Serverausfall DenyWalk oder ein neues Hindernis erfordert eine Neuberechnung von der aktuellen Position nach Abschluss der Schrittwarteschlange. Die Anzahl der Wiederholungen und die Häufigkeit der Neuberechnung sind begrenzt; Kein Weg darf die Bewegung mit 0 beenden.
-- Die Route gehört zu der Prozedur, die sie gestartet hat: Ihr Notstopp bricht den verbleibenden automatischen Pfad ab. Wenn die Route bereits durch einen anderen Lauf oder Benutzer ersetzt wurde, hat die Stornierung des vorherigen Eigentümers keine Auswirkungen auf die neue Route. Bereits gesendete Schritte werden nicht zurückgerufen.
-- SetBadLocation und SetBadObject werden beim Start der Route als Momentaufnahme der Verbote der aktuellen Laufzeit verwendet. Sie werden bei der internen Neuberechnung gespeichert. Das Ändern oder Löschen von Listen wirkt sich auf die nächste Route aus, anstatt eine bereits laufende Route zu überschreiben.
-- Nach Annahme der Anfrage wartet der Aufruf auf den Skript-Thread. Die anfängliche Suche und Neuberechnung werden für den Spielstream in Blöcken durchgeführt: maximal 32 Knotenerweiterung und ein weiches Budget von etwa 1 ms pro Block. Eine aufwändige Zellenkontrolle oder Kartenlesung kann dieses Budget sprengen. Zwischen den einzelnen Abschnitten führt der Client weiterhin Aktualisierungen durch. Das Gesamtsuchlimit beträgt weiterhin 10000 Knoten.
-- Die Zeitüberschreitung wird gezählt, nachdem die Anfrage angenommen wurde, und umfasst nachfolgende Teile der Suche und Neuberechnung. stopOnStuck betrachtet eine laufende Suche nicht als steckengebliebenes Zeichen; Nach Abschluss der Planung werden keine Positionsänderungen mehr berücksichtigt. Das abschließende 1/0 überprüft die tatsächlichen Koordinaten, nicht nur die Bereitschaft des Pfades.
-- Das Ergebnis berücksichtigt die lokale Position des Kunden; Eine nachträgliche Serverkorrektur ist weiterhin möglich. Das Ausführen konkurrierender Bewegungsbefehle aus verschiedenen Routinen verändert die Gesamtroute des Charakters.
-- Die Einstellungen moveCheckStamina, moveExitOnDisconnect, moveOpenDoor, moveThroughCorner, moveThroughNPC, moveHeuristicMult, moveTurnCost und moveBetweenTwoCorners wirken sich auf die Leistung aus. Explizites avoidMobiles/openDoors überschreibt die entsprechenden Werte für diesen Aufruf.
-- Das Ergebnis 0 gibt keinen Aufschluss über die genaue Ursache. Überprüfen Sie Koordinaten, Verbindung, Ausdauer und Protokoll. Wiederholen Sie die Bewegung nicht endlos ohne UO.Wait und eine Begrenzung der Versuche.
-- Die Hauptbrücke zeichnet die Anfragenummer, Spieler-/Pathfinder-/Karteninstanzen und den Kartenindex auf. Eine neue Anfrage, Kontextänderung oder endgültige Ablehnung ergibt 0; Die Prüfung wird nach dem Auslesen der Koordinaten und dem letzten Rückruf wiederholt. Timeout, maxSteps und Callback=0 stoppen nur die gespeicherte Anfrage, keine neue fremde Route. Vorübergehend gesperrt, während die Wiederherstellung noch aktiv ist, der Ballbesitz nicht verloren geht: Das Warten geht weiter. Für externe Legacy-Bridges ohne IApiMovementOwnershipBridge bleibt der bisherige kompatible Mechanismus erhalten.
-- Der allgemeine Pathfinder speichert bis zu 8 temporäre X/Y/Z-Richtungsverbote für 2000 ms, nur bei abgelehnter Bewegung der entsprechenden aktiven Anfrage. Rotation, unbekannte Reihenfolge, Resynchronisation und Alt-/Fremdanfrage begründen kein solches Verbot. Durch eine neue externe Anfrage und den Verlust des Karten-/Spielerkontexts werden sie gelöscht. Die Suche nach geladener Geometrie versucht, den Übergang zu umgehen; Es geht darum, nicht alle Serverhindernisse zu kennen. Ohne die X/Y/Z des Spielers zu ändern, sind bis zu 8 interne Neuberechnungen mit einer Pause von mindestens 40 ms zulässig. Es gibt keinen vollständigen Weg oder dieses Budget ist erschöpft – die Route endet. Die Koordinatenaufgabe wird dann abgeschlossen, nachdem die übermittelten Schritte verarbeitet wurden. mobile-Follow versucht es aufgrund der Verzögerung möglicherweise erneut.
-
-Der Schritt-Callback in C# wird explizit über RegisterStepCallback(Name, Func<int,int,int,bool>) oder Func<int,int,int,int> registriert. Die x/y/z-Koordinaten werden als int übertragen; false/0 stoppt die Route, true/Zahl ungleich Null fährt fort. Die Registrierung ist in der aktuellen Ausführung gültig und wird damit freigegeben.
-
-<a name="uo-newmovexy-eigenständige-c-skripte"></a>
-### Eigenständige C#-Skripte
-
-Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
-
-<a name="uo-newmovexy-einfaches-beispiel"></a>
-#### Einfaches Beispiel
-
-Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
-
-Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
-
-```csharp
-var result = UO.NewMoveXY((UO.GetX() + 3), UO.GetY(), true, 0, false);
-UO.Print("NewMoveXY: " + Convert.ToString(result));
-```
-
-<a name="uo-newmovexy-1-erreichen-sie-den-nächsten-punkt-und-überprüfen-sie-das-ergebnis--direktes-skript"></a>
-#### 1. Erreichen Sie den nächsten Punkt und überprüfen Sie das Ergebnis – direktes Skript
-
-**Parameter und Ablauf:**
-
-- x/y – Weltziel; Optimized=true, Accuracy=0 erfordern präzises X/Y, Running=false spezifiziert Gehen.
-- ok – int 1 oder 0, nicht die Anzahl der übergebenen Zellen. Das Ziel muss auf der aktuellen Karte verfügbar sein.
-
-```csharp
-var x = UO.GetX() + 3;
-var y = UO.GetY();
-var ok = UO.NewMoveXY(x, y, true, 0, false);
-if (Truth(ok))
-{
-    UO.Print("Destination reached");
-}
-else
-{
-    UO.Print("Destination not reached");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-newmovexy-2-laufen-mit-zeit--und-distanzlimit--skriptfunktion"></a>
-#### 2. Laufen mit Zeit- und Distanzlimit – Skriptfunktion
-
-**Parameter und Ablauf:**
-
-- 1445/1690 – Beispiel eines Ziels; Genauigkeit=1 ermöglicht das Parken in der Nähe. Laufen=true. StepCallback=0 deaktiviert den Rückruf.
-- timeout=5000 ms; maxSteps=100 beobachtete Bewegungen; maxDistance=30 wird vom Ursprung aus überprüft.
-- AccuracyZ=255 erfordert keinen Boden; avoidMobiles=true, openDoors=true, stopOnStuck=true umfassen diese Bedingungen.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var ok = UO.NewMoveXY(1445, 1690, true, 1, true, 0, 5000, 100, 30, 255, true, true, true);
-    UO.Print("Move result: " + Convert.ToString(ok));
-    return null;
-}
-```
-
-<a name="uo-newmovexy-3-testen-sie-die-ausdauer-im-rückruf--skriptklasse"></a>
-#### 3. Testen Sie die Ausdauer im Rückruf – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- StepCallback="AfterStep" erhält drei Koordinaten. Die RegisterStepCallback-Registrierung ordnet den Namen dem bool-Delegierten zu. Wenn Stamina <= 10, kehrt es zu false zurück und stoppt die Bewegung; true setzt die Route fort.
-- timeout=5000 ms begrenzt die Wartezeit. Der Rückruf wird aufgerufen, nachdem eine Änderung festgestellt wurde, und ist nicht für jeden Netzwerkschritt garantiert. Machen Sie keine lange Wartezeit oder eine neue Route.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var stepRegistration = RegisterStepCallback("AfterStep", AfterStep);
-        var ok = UO.NewMoveXY(UO.GetX() + 5, UO.GetY(), true, 0, false, "AfterStep", 5000);
-        UO.Print("Move result: " + Convert.ToString(ok));
-        return null;
-    }
-
-    bool AfterStep(int x, int y, int z)
-    {
-        UO.Print("Position: " + Convert.ToString(x) + "," + Convert.ToString(y) + "," + Convert.ToString(z));
-        return UO.Stamina() > 10;
-    }
-
-    private IDisposable RegisterStepCallback(string name, Func<int, int, int, bool> handler) => global::ClassicUO.CSharp.CSharpScriptContext.Current.RegisterStepCallback(name, handler);
-    private IDisposable RegisterStepCallback(string name, Func<int, int, int, int> handler) => global::ClassicUO.CSharp.CSharpScriptContext.Current.RegisterStepCallback(name, handler);
-}
-```
-
-<a name="uo-newmovexy-4-gotopoint-vollständiger-hilfsfunktionscode-und-haupt-direktskript"></a>
-#### 4. GoToPoint: vollständiger Hilfsfunktionscode und Haupt-Direktskript
-
-**Parameter und Ablauf:**
-
-- GoToPoint ist nur für dieses Beispiel eine Hilfsfunktion. Seine vier Parameter x/y/accuracy/running werden oberhalb der Funktionsdeklaration beschrieben; Der gesamte Funktionskörper befindet sich im selben kopierten Block.
-- Main wertet das Ziel aus und ruft GoToPoint auf. Es fügt Optimized=true, Callback=0, Timeout=8000 und maxSteps=100 hinzu, ruft NewMoveXY einmal auf und übergibt das zurückgegebene int zurück an Main.
-- NewMoveXY ist ein integrierter Client-Befehl. Seine A*-Suche, die Durchgängigkeitsprüfung und die Verarbeitung von Serverschritten werden im Client implementiert und nicht in zusätzlichen versteckten Prozeduren dieses Skripts.
-- In diesem Beispiel ist der Rückruf deaktiviert. Wenn ein anderes Beispiel einen Callback-Namen angibt oder eine zusätzliche Skriptfunktion aufruft, muss auch deren Definition vollständig angegeben werden.
-- In C# prüfen, ob (erreicht != 0); Ein numerisches Ergebnis von 0 weist auf einen Fehler hin. Ein direkter Vergleich von int mit bool ist nicht akzeptabel. Bei einem Notfallabbruch wird die Ausführung unterbrochen und es ist nicht erforderlich, false zurückzugeben.
-
-```csharp
-var x = UO.GetX() + 3;
-var y = UO.GetY();
-var reached = GoToPoint(x, y, 0, true);
-if (Truth(Truth(reached) == true))
-{
-    UO.Print("Destination reached");
-}
-else
-{
-    UO.Print("Destination not reached");
-}
-
-dynamic GoToPoint(dynamic x, dynamic y, dynamic accuracy, dynamic running)
-{
-    dynamic optimized = true;
-    var callback = 0;
-    var timeout = 8000;
-    var maxSteps = 100;
-    var reached = UO.NewMoveXY(x, y, optimized, accuracy, running, callback, timeout, maxSteps);
-    return reached;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
----
-
-<a name="uo-opendoor"></a>
-## UO.OpenDoor
-
-[Українська](UO-Topic-movement#uo-opendoor) · [Русский](RU-UO-Topic-movement#uo-opendoor) · [English](EN-UO-Topic-movement#uo-opendoor) · [Deutsch](DE-UO-Topic-movement#uo-opendoor) · [Français](FR-UO-Topic-movement#uo-opendoor) · [Italiano](IT-UO-Topic-movement#uo-opendoor) · [Español](ES-UO-Topic-movement#uo-opendoor) · [繁體中文](ZH-TW-UO-Topic-movement#uo-opendoor) · [日本語](JA-UO-Topic-movement#uo-opendoor) · [한국어](KO-UO-Topic-movement#uo-opendoor)
-
-<a name="uo-opendoor-c-signaturen"></a>
-### C#-Signaturen
-
-```csharp
-void UO.OpenDoor();
-```
-
-Fordert an, dass die Tür für den Charakter geöffnet wird.
-
-<a name="uo-opendoor-parameter"></a>
-### Parameter
-
-Es gibt keine Parameter.
-
-<a name="uo-opendoor-rückgabewert"></a>
-### Rückgabewert
-
-void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt nicht die Aktion des Servers.
-
-<a name="uo-opendoor-verhalten"></a>
-### Verhalten
-
-- OpenDoor ruft GameActions.OpenDoor über Invoke auf. Serientüren werden nicht akzeptiert; Die Such- und Erkennungsregeln gehören zu GameActions/server.
-- In den Beispielen gibt UO.Wait nur eine Skriptpause an; Das Ende der Pause beweist nicht, dass der Server die Anfrage abgeschlossen hat.
-
-<a name="uo-opendoor-eigenständige-c-skripte"></a>
-### Eigenständige C#-Skripte
-
-Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
-
-<a name="uo-opendoor-einfaches-beispiel"></a>
-#### Einfaches Beispiel
-
-Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
-
-Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
-
-```csharp
-UO.Print("Calling UO.OpenDoor");
-UO.OpenDoor();
-```
-
-<a name="uo-opendoor-1-direkter-aufruf--direktes-skript"></a>
-#### 1. Direkter Aufruf – direktes Skript
-
-**Parameter und Ablauf:**
-
-- Fordert an, dass die Tür für den Charakter geöffnet wird.
-
-```csharp
-UO.OpenDoor();
-```
-
-<a name="uo-opendoor-2-explizite-option--skriptfunktion"></a>
-#### 2. Explizite Option – Skriptfunktion
-
-**Parameter und Ablauf:**
-
-- OpenDoor ruft GameActions.OpenDoor über Invoke auf. Serientüren werden nicht akzeptiert; Die Such- und Erkennungsregeln gehören zu GameActions/server.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.IsOnline()))
-    {
-        UO.OpenDoor();
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-opendoor-3-vollständige-hilfsfunktion--skriptklasse"></a>
-#### 3. Vollständige Hilfsfunktion – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- In den Beispielen gibt UO.Wait nur eine Skriptpause an; Das Ende der Pause beweist nicht, dass der Server die Anfrage abgeschlossen hat.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        UO.OpenDoor();
-        UO.Wait(250);
-        UO.Print("Door request sent");
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-pmove"></a>
-## UO.PMove
-
-[Українська](UO-Topic-movement#uo-pmove) · [Русский](RU-UO-Topic-movement#uo-pmove) · [English](EN-UO-Topic-movement#uo-pmove) · [Deutsch](DE-UO-Topic-movement#uo-pmove) · [Français](FR-UO-Topic-movement#uo-pmove) · [Italiano](IT-UO-Topic-movement#uo-pmove) · [Español](ES-UO-Topic-movement#uo-pmove) · [繁體中文](ZH-TW-UO-Topic-movement#uo-pmove) · [日本語](JA-UO-Topic-movement#uo-pmove) · [한국어](KO-UO-Topic-movement#uo-pmove)
-
-<a name="uo-pmove-c-signaturen"></a>
-### C#-Signaturen
-
-```csharp
-void UO.PMove(object? arg0, object? arg1);
-void UO.PMove(object? arg0, object? arg1, object? arg2);
-```
-
-Kompatibler Bewegungsbefehl nach X/Y über separate Tastenschritte mit einer Begrenzung von 30 Sekunden.
-
-<a name="uo-pmove-parameter"></a>
-### Parameter
-
-- `targetX` – Zielwelt X.
-- `x` – Zielwelt X.
-- `targetY` – Zielwelt Y.
-- `y` – Zielwelt Y.
-- `z` – Das dritte kompatible Argument wird akzeptiert, aber ignoriert. Um die Höhe zu steuern, verwenden Sie MoveXYZ.
-
-<a name="uo-pmove-rückgabewert"></a>
-### Rückgabewert
-
-void – kein Rückgabewert. Rufen Sie eine separate Leitung an; es ist nicht true/false oder die Anzahl der Schritte.
-
-<a name="uo-pmove-verhalten"></a>
-### Verhalten
-
-- Dies ist eine einfache Bewegung in Richtung des Ziels mit einer Pause von 75 ms zwischen den Versuchen, ohne eine vollständige Suche nach einem Umweg. Für neue Szenarien mit Hindernissen verwenden Sie NewMoveXY.
-- Wenn die genauen X/Y nicht innerhalb von 30 Sekunden erreicht werden, wird eine Meldung angezeigt. Mit dem Ergebnis void können Sie keinen Erfolg erzielen; Koordinaten vergleichen.
-- MoveOff deaktiviert die wichtigsten Schritte dieses Befehls, MoveOn aktiviert ihn wieder. PMove mit ausgeschalteter Bewegung kann immer noch bis zum Limit warten.
-
-<a name="uo-pmove-eigenständige-c-skripte"></a>
-### Eigenständige C#-Skripte
-
-Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
-
-<a name="uo-pmove-einfaches-beispiel"></a>
-#### Einfaches Beispiel
-
-Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
-
-Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
-
-```csharp
-UO.Print("Calling UO.PMove");
-UO.PMove((UO.GetX() + 1), UO.GetY());
-```
-
-<a name="uo-pmove-1-übergeben-sie-die-nächste-zelle--direktes-skript"></a>
-#### 1. Übergeben Sie die nächste Zelle – direktes Skript
-
-**Parameter und Ablauf:**
-
-- x/y gibt das Ziel an. MoveOn aktiviert wichtige Schritte.
-- PMove gibt keine Zahl zurück: Die Position wird separat gelesen.
-
-```csharp
-var x = UO.GetX() + 1;
-var y = UO.GetY();
-UO.MoveOn();
-UO.PMove(x, y);
-UO.Print("X=" + Convert.ToString(UO.GetX()));
-```
-
-<a name="uo-pmove-2-ergebnis-anhand-der-koordinaten-prüfen--skriptfunktion"></a>
-#### 2. Ergebnis anhand der Koordinaten prüfen – Skriptfunktion
-
-**Parameter und Ablauf:**
-
-- Ersetzen Sie 1445/1690 durch Ihren erreichbaren Punkt.
-- Die Prüfung vergleicht beide Koordinaten; Gerät ist nicht geeignet, wenn UO.PMove(...).
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var x = 1445;
-    var y = 1690;
-    UO.PMove(x, y);
-    if (Truth(UO.GetX() == x) && Truth(UO.GetY() == y))
-    {
-        UO.Print("Exact XY reached");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-pmove-3-kompatible-form-mit-dem-dritten-argument-ist-die-skriptklasse"></a>
-#### 3. Kompatible Form mit dem dritten Argument ist die Skriptklasse
-
-**Parameter und Ablauf:**
-
-- X/Y stimmt mit den aktuellen überein, es besteht also keine Notwendigkeit, dorthin zu gehen.
-- z=20 wird ignoriert und nicht in die oberste Etage gehoben. Dazu benötigen Sie MoveXYZ mit einem echten Treppenpunkt.
-
-<a name="uo-pmove-standardfahrgeschwindigkeit"></a>
-### Standardfahrgeschwindigkeit
-
-Mindestschrittintervall: Gehen – Gehen 400 ms, Laufen 200 ms; Reiten - Gehen 200 ms, Laufen 100 ms.
-
-Hierbei handelt es sich um Standard-Client-Limits und nicht um automatisch definierte Einstellungen für Ihren Shard. Servergeschwindigkeit und Flugmodi werden separat gezählt. Skript-Timer können die Bewegung verlangsamen, verringern diese Grenzwerte jedoch nicht.
-
-Schritte, Routen, Follow, Maus-/Tastensteuerung und Karte nutzen die gemeinsame Warteschlange des Charakters. Durch das Ersetzen der Route, das Abbiegen oder das Anpassen der Position durch den Server wird die verbleibende Pause nach der Schrittanforderung nicht aufgehoben. Nach der Verzögerung gibt es keinen schnellen Burst, um die verlorenen Frames auszugleichen. Das Warten auf eine Bestätigung, Hindernisse und schlechte Kommunikation können die Bewegung verlangsamen.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        UO.PMove(UO.GetX(), UO.GetY(), 20);
-        UO.Print("Actual Z=" + Convert.ToString(UO.GetZ()));
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-predicteddirection"></a>
-## UO.PredictedDirection
-
-[Українська](UO-Topic-movement#uo-predicteddirection) · [Русский](RU-UO-Topic-movement#uo-predicteddirection) · [English](EN-UO-Topic-movement#uo-predicteddirection) · [Deutsch](DE-UO-Topic-movement#uo-predicteddirection) · [Français](FR-UO-Topic-movement#uo-predicteddirection) · [Italiano](IT-UO-Topic-movement#uo-predicteddirection) · [Español](ES-UO-Topic-movement#uo-predicteddirection) · [繁體中文](ZH-TW-UO-Topic-movement#uo-predicteddirection) · [日本語](JA-UO-Topic-movement#uo-predicteddirection) · [한국어](KO-UO-Topic-movement#uo-predicteddirection)
-
-<a name="uo-predicteddirection-c-signaturen"></a>
-### C#-Signaturen
-
-```csharp
-int UO.PredictedDirection();
-```
-
-Liest die vorhergesagte Richtungsseite nach den bereits in der Warteschlange befindlichen Schritten des Charakters.
-
-<a name="uo-predicteddirection-parameter"></a>
-### Parameter
-
-Es gibt keine Parameter.
-
-<a name="uo-predicteddirection-rückgabewert"></a>
-### Rückgabewert
-
-int Richtung 0..7, ohne Laufbit. 0 – Norden oder Fehlen von Zeichen.
-
-<a name="uo-predicteddirection-verhalten"></a>
-### Verhalten
-
-- Nur die in der Syntax dargestellte Funktion ist UO ohne Argumente. Es gibt keine Ziel-, serial-, type-, Ziel-, Distanz- oder Timeout-Parameter. Die Zahl nicht bool, ID oder die Kachelnotation: 1 bedeutet nicht das Erreichen des Ziels.
-- GetEndPosition liest die X/Y/Z/Richtung des letzten bereits hinzugefügten Mobile.Step. Wenn die Warteschlange leer ist, wird die aktuelle Position/Richtung des Charakters gelesen. Dies ist ein O(1)-Lesevorgang: Der Schritt wird nicht abgerufen, die Bewegung und das Paket werden nicht gesendet, die Route wird nicht berechnet, der Befehl wartet nicht auf einen Erfolg.
-- Weltrichtungen: 0 Norden, 1 Nordosten, 2 Osten, 3 Südosten, 4 Süden, 5 Südwesten, 6 Westen, 7 Nordwesten. Der Bildschirm ist isometrisch. Direction.Mask entfernt die Laufflagge; Geschwindigkeit kehrt nicht zurück.
-- Dies ist eine lokale Vorhersage, keine bestätigte Ankunft. Neue/abgeschlossene Schritte, Serverausfall, Löschen der Warteschlange oder Teleport können es ändern. Einzelne Komponentenaufrufe sind nicht atomar; Eine X-Übereinstimmung ist kein Beweis für eine Y/Z-Übereinstimmung oder Serverbestätigung.
-- Invoke führt einen Lesevorgang im Spielthread durch; Der Arbeitsthread wartet darauf, dass der Manager die Anfrage verarbeitet. Durch Abbrechen des Skripts wird die Wartezeit unterbrochen. Pausen und zusätzliche Netzwerkanfragen werden nicht hinzugefügt.
-- Externe Implementierungen von IApiBridge ohne IPredictedMovementBridge behalten einen Fallback-Wert der aktuellen Koordinaten/Richtung bei. Classic UO implementiert eine warteschlangenfähige Schnittstelle.
-
-<a name="uo-predicteddirection-eigenständige-c-skripte"></a>
-### Eigenständige C#-Skripte
-
-Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
-
-<a name="uo-predicteddirection-einfaches-beispiel"></a>
-#### Einfaches Beispiel
-
-Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
-
-Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
-
-```csharp
-var result = UO.PredictedDirection();
-UO.Print("PredictedDirection: " + Convert.ToString(result));
-```
-
-<a name="uo-predicteddirection-1-lesen-sie-eine-komponente--das-direkte-skript"></a>
-#### 1. Lesen Sie eine Komponente – das direkte Skript
-
-**Parameter und Ablauf:**
-
-- vorhergesagt speichert einen Aufruf ohne Argumente; Convert.ToString formatiert die Zahl für das Protokoll.
-
-```csharp
-var predicted = UO.PredictedDirection();
-UO.Print("Predicted: " + Convert.ToString(predicted));
-```
-
-<a name="uo-predicteddirection-2-prognoseänderung-beobachten--skriptfunktion"></a>
-#### 2. Prognoseänderung beobachten – Skriptfunktion
-
-**Parameter und Ablauf:**
-
-- UO.Wait(100) pausiert das Beispiel für 100 ms. Vorher und Nachher können sogar mit einer Zwischenbewegung zusammenfallen; Diese Lesungen lösen keine Bewegung aus.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.PredictedDirection();
-    await Delay(100);
-    var after = UO.PredictedDirection();
-    if (Truth(before != after))
-    {
-        UO.Print("Prediction changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-    }
-
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-predicteddirection-3-vollständige-vergleichsfunktion--skriptklasse"></a>
-#### 3. Vollständige Vergleichsfunktion – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- erwartet – ein Beispiel für Koordinaten/Höhe/Richtung, kein Argument für den nativen Befehl. PredictionEquals prüft UO.Self(), liest den Wert einmal und gibt bei Gleichheit 1 (Bedingung erfüllt) zurück, andernfalls 0 (Bedingung nicht erfüllt). Der gesamte Funktionscode wird unter „Main“ angezeigt. Das Zusammentreffen einer Komponente bedeutet nicht das Eintreffen.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(PredictionEquals(4)) == true))
-        {
-            UO.Print("Queued endpoint matches this component");
-        }
-        else
-        {
-            UO.Print("Different component or no player");
-        }
-
-        return null;
-    }
-
-    dynamic PredictionEquals(dynamic expected)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var predicted = UO.PredictedDirection();
-        return Truth(predicted == expected);
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-predictedx"></a>
-## UO.PredictedX
-
-[Українська](UO-Topic-movement#uo-predictedx) · [Русский](RU-UO-Topic-movement#uo-predictedx) · [English](EN-UO-Topic-movement#uo-predictedx) · [Deutsch](DE-UO-Topic-movement#uo-predictedx) · [Français](FR-UO-Topic-movement#uo-predictedx) · [Italiano](IT-UO-Topic-movement#uo-predictedx) · [Español](ES-UO-Topic-movement#uo-predictedx) · [繁體中文](ZH-TW-UO-Topic-movement#uo-predictedx) · [日本語](JA-UO-Topic-movement#uo-predictedx) · [한국어](KO-UO-Topic-movement#uo-predictedx)
-
-<a name="uo-predictedx-c-signaturen"></a>
-### C#-Signaturen
-
-```csharp
-int UO.PredictedX();
-```
-
-Liest die vorhergesagte X-Koordinate nach den bereits in der Warteschlange befindlichen Schritten des Charakters.
-
-<a name="uo-predictedx-parameter"></a>
-### Parameter
-
-Es gibt keine Parameter.
-
-<a name="uo-predictedx-rückgabewert"></a>
-### Rückgabewert
-
-int X in Kartenzellen. 0 – gültige Koordinate oder Fehlen eines Zeichens.
-
-<a name="uo-predictedx-verhalten"></a>
-### Verhalten
-
-- Nur die in der Syntax dargestellte Funktion ist UO ohne Argumente. Es gibt keine Ziel-, serial-, type-, Ziel-, Distanz- oder Timeout-Parameter. Die Zahl nicht bool, ID oder die Kachelnotation: 1 bedeutet nicht das Erreichen des Ziels.
-- GetEndPosition liest die X/Y/Z/Richtung des letzten bereits hinzugefügten Mobile.Step. Wenn die Warteschlange leer ist, wird die aktuelle Position/Richtung des Charakters gelesen. Dies ist ein O(1)-Lesevorgang: Der Schritt wird nicht abgerufen, die Bewegung und das Paket werden nicht gesendet, die Route wird nicht berechnet, der Befehl wartet nicht auf einen Erfolg.
-- X und Y sind Welt-/Kartenkoordinaten, keine Container-Gump-Pixel. Z ist die Höhe, nicht die Stockwerksnummer. Es wird eine einzelne Komponente zurückgegeben, kein Array oder das endgültige Ziel der gesamten Route.
-- Dies ist eine lokale Vorhersage, keine bestätigte Ankunft. Neue/abgeschlossene Schritte, Serverausfall, Löschen der Warteschlange oder Teleport können es ändern. Einzelne Komponentenaufrufe sind nicht atomar; Eine X-Übereinstimmung ist kein Beweis für eine Y/Z-Übereinstimmung oder Serverbestätigung.
-- Invoke führt einen Lesevorgang im Spielthread durch; Der Arbeitsthread wartet darauf, dass der Manager die Anfrage verarbeitet. Durch Abbrechen des Skripts wird die Wartezeit unterbrochen. Pausen und zusätzliche Netzwerkanfragen werden nicht hinzugefügt.
-- Externe Implementierungen von IApiBridge ohne IPredictedMovementBridge behalten einen Fallback-Wert der aktuellen Koordinaten/Richtung bei. Classic UO implementiert eine warteschlangenfähige Schnittstelle.
-
-<a name="uo-predictedx-eigenständige-c-skripte"></a>
-### Eigenständige C#-Skripte
-
-Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
-
-<a name="uo-predictedx-einfaches-beispiel"></a>
-#### Einfaches Beispiel
-
-Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
-
-Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
-
-```csharp
-var result = UO.PredictedX();
-UO.Print("PredictedX: " + Convert.ToString(result));
-```
-
-<a name="uo-predictedx-1-lesen-sie-eine-komponente--das-direkte-skript"></a>
-#### 1. Lesen Sie eine Komponente – das direkte Skript
-
-**Parameter und Ablauf:**
-
-- vorhergesagt speichert einen Aufruf ohne Argumente; Convert.ToString formatiert die Zahl für das Protokoll.
-
-```csharp
-var predicted = UO.PredictedX();
-UO.Print("Predicted: " + Convert.ToString(predicted));
-```
-
-<a name="uo-predictedx-2-prognoseänderung-beobachten--skriptfunktion"></a>
-#### 2. Prognoseänderung beobachten – Skriptfunktion
-
-**Parameter und Ablauf:**
-
-- UO.Wait(100) pausiert das Beispiel für 100 ms. Vorher und Nachher können sogar mit einer Zwischenbewegung zusammenfallen; Diese Lesungen lösen keine Bewegung aus.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.PredictedX();
-    await Delay(100);
-    var after = UO.PredictedX();
-    if (Truth(before != after))
-    {
-        UO.Print("Prediction changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-    }
-
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-predictedx-3-vollständige-vergleichsfunktion--skriptklasse"></a>
-#### 3. Vollständige Vergleichsfunktion – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- erwartet – ein Beispiel für Koordinaten/Höhe/Richtung, kein Argument für den nativen Befehl. PredictionEquals prüft UO.Self(), liest den Wert einmal und gibt bei Gleichheit 1 (Bedingung erfüllt) zurück, andernfalls 0 (Bedingung nicht erfüllt). Der gesamte Funktionscode wird unter „Main“ angezeigt. Das Zusammentreffen einer Komponente bedeutet nicht das Eintreffen.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(PredictionEquals(1445)) == true))
-        {
-            UO.Print("Queued endpoint matches this component");
-        }
-        else
-        {
-            UO.Print("Different component or no player");
-        }
-
-        return null;
-    }
-
-    dynamic PredictionEquals(dynamic expected)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var predicted = UO.PredictedX();
-        return Truth(predicted == expected);
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-predictedy"></a>
-## UO.PredictedY
-
-[Українська](UO-Topic-movement#uo-predictedy) · [Русский](RU-UO-Topic-movement#uo-predictedy) · [English](EN-UO-Topic-movement#uo-predictedy) · [Deutsch](DE-UO-Topic-movement#uo-predictedy) · [Français](FR-UO-Topic-movement#uo-predictedy) · [Italiano](IT-UO-Topic-movement#uo-predictedy) · [Español](ES-UO-Topic-movement#uo-predictedy) · [繁體中文](ZH-TW-UO-Topic-movement#uo-predictedy) · [日本語](JA-UO-Topic-movement#uo-predictedy) · [한국어](KO-UO-Topic-movement#uo-predictedy)
-
-<a name="uo-predictedy-c-signaturen"></a>
-### C#-Signaturen
-
-```csharp
-int UO.PredictedY();
-```
-
-Liest die vorhergesagte Y-Koordinate nach den bereits in der Warteschlange befindlichen Schritten des Charakters.
-
-<a name="uo-predictedy-parameter"></a>
-### Parameter
-
-Es gibt keine Parameter.
-
-<a name="uo-predictedy-rückgabewert"></a>
-### Rückgabewert
-
-int Y in Kartenzellen. 0 – gültige Koordinate oder Fehlen eines Zeichens.
-
-<a name="uo-predictedy-verhalten"></a>
-### Verhalten
-
-- Nur die in der Syntax dargestellte Funktion ist UO ohne Argumente. Es gibt keine Ziel-, serial-, type-, Ziel-, Distanz- oder Timeout-Parameter. Die Zahl nicht bool, ID oder die Kachelnotation: 1 bedeutet nicht das Erreichen des Ziels.
-- GetEndPosition liest die X/Y/Z/Richtung des letzten bereits hinzugefügten Mobile.Step. Wenn die Warteschlange leer ist, wird die aktuelle Position/Richtung des Charakters gelesen. Dies ist ein O(1)-Lesevorgang: Der Schritt wird nicht abgerufen, die Bewegung und das Paket werden nicht gesendet, die Route wird nicht berechnet, der Befehl wartet nicht auf einen Erfolg.
-- X und Y sind Welt-/Kartenkoordinaten, keine Container-Gump-Pixel. Z ist die Höhe, nicht die Stockwerksnummer. Es wird eine einzelne Komponente zurückgegeben, kein Array oder das endgültige Ziel der gesamten Route.
-- Dies ist eine lokale Vorhersage, keine bestätigte Ankunft. Neue/abgeschlossene Schritte, Serverausfall, Löschen der Warteschlange oder Teleport können es ändern. Einzelne Komponentenaufrufe sind nicht atomar; Eine X-Übereinstimmung ist kein Beweis für eine Y/Z-Übereinstimmung oder Serverbestätigung.
-- Invoke führt einen Lesevorgang im Spielthread durch; Der Arbeitsthread wartet darauf, dass der Manager die Anfrage verarbeitet. Durch Abbrechen des Skripts wird die Wartezeit unterbrochen. Pausen und zusätzliche Netzwerkanfragen werden nicht hinzugefügt.
-- Externe Implementierungen von IApiBridge ohne IPredictedMovementBridge behalten einen Fallback-Wert der aktuellen Koordinaten/Richtung bei. Classic UO implementiert eine warteschlangenfähige Schnittstelle.
-
-<a name="uo-predictedy-eigenständige-c-skripte"></a>
-### Eigenständige C#-Skripte
-
-Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
-
-<a name="uo-predictedy-einfaches-beispiel"></a>
-#### Einfaches Beispiel
-
-Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
-
-Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
-
-```csharp
-var result = UO.PredictedY();
-UO.Print("PredictedY: " + Convert.ToString(result));
-```
-
-<a name="uo-predictedy-1-lesen-sie-eine-komponente--das-direkte-skript"></a>
-#### 1. Lesen Sie eine Komponente – das direkte Skript
-
-**Parameter und Ablauf:**
-
-- vorhergesagt speichert einen Aufruf ohne Argumente; Convert.ToString formatiert die Zahl für das Protokoll.
-
-```csharp
-var predicted = UO.PredictedY();
-UO.Print("Predicted: " + Convert.ToString(predicted));
-```
-
-<a name="uo-predictedy-2-prognoseänderung-beobachten--skriptfunktion"></a>
-#### 2. Prognoseänderung beobachten – Skriptfunktion
-
-**Parameter und Ablauf:**
-
-- UO.Wait(100) pausiert das Beispiel für 100 ms. Vorher und Nachher können sogar mit einer Zwischenbewegung zusammenfallen; Diese Lesungen lösen keine Bewegung aus.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.PredictedY();
-    await Delay(100);
-    var after = UO.PredictedY();
-    if (Truth(before != after))
-    {
-        UO.Print("Prediction changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-    }
-
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-predictedy-3-vollständige-vergleichsfunktion--skriptklasse"></a>
-#### 3. Vollständige Vergleichsfunktion – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- erwartet – ein Beispiel für Koordinaten/Höhe/Richtung, kein Argument für den nativen Befehl. PredictionEquals prüft UO.Self(), liest den Wert einmal und gibt bei Gleichheit 1 (Bedingung erfüllt) zurück, andernfalls 0 (Bedingung nicht erfüllt). Der gesamte Funktionscode wird unter „Main“ angezeigt. Das Zusammentreffen einer Komponente bedeutet nicht das Eintreffen.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(PredictionEquals(1690)) == true))
-        {
-            UO.Print("Queued endpoint matches this component");
-        }
-        else
-        {
-            UO.Print("Different component or no player");
-        }
-
-        return null;
-    }
-
-    dynamic PredictionEquals(dynamic expected)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var predicted = UO.PredictedY();
-        return Truth(predicted == expected);
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-predictedz"></a>
-## UO.PredictedZ
-
-[Українська](UO-Topic-movement#uo-predictedz) · [Русский](RU-UO-Topic-movement#uo-predictedz) · [English](EN-UO-Topic-movement#uo-predictedz) · [Deutsch](DE-UO-Topic-movement#uo-predictedz) · [Français](FR-UO-Topic-movement#uo-predictedz) · [Italiano](IT-UO-Topic-movement#uo-predictedz) · [Español](ES-UO-Topic-movement#uo-predictedz) · [繁體中文](ZH-TW-UO-Topic-movement#uo-predictedz) · [日本語](JA-UO-Topic-movement#uo-predictedz) · [한국어](KO-UO-Topic-movement#uo-predictedz)
-
-<a name="uo-predictedz-c-signaturen"></a>
-### C#-Signaturen
-
-```csharp
-int UO.PredictedZ();
-```
-
-Liest die vorhergesagte Z-Höhe nach den bereits in der Warteschlange befindlichen Schritten des Charakters.
-
-<a name="uo-predictedz-parameter"></a>
-### Parameter
-
-Es gibt keine Parameter.
-
-<a name="uo-predictedz-rückgabewert"></a>
-### Rückgabewert
-
-int Z, vorzeichenbehaftete Höhe -128..127; ein negativer Wert bleibt erhalten. 0 – akzeptable Größe oder Fehlen des Zeichens.
-
-<a name="uo-predictedz-verhalten"></a>
-### Verhalten
-
-- Nur die in der Syntax dargestellte Funktion ist UO ohne Argumente. Es gibt keine Ziel-, serial-, type-, Ziel-, Distanz- oder Timeout-Parameter. Die Zahl nicht bool, ID oder die Kachelnotation: 1 bedeutet nicht das Erreichen des Ziels.
-- GetEndPosition liest die X/Y/Z/Richtung des letzten bereits hinzugefügten Mobile.Step. Wenn die Warteschlange leer ist, wird die aktuelle Position/Richtung des Charakters gelesen. Dies ist ein O(1)-Lesevorgang: Der Schritt wird nicht abgerufen, die Bewegung und das Paket werden nicht gesendet, die Route wird nicht berechnet, der Befehl wartet nicht auf einen Erfolg.
-- X und Y sind Welt-/Kartenkoordinaten, keine Container-Gump-Pixel. Z ist die Höhe, nicht die Stockwerksnummer. Es wird eine einzelne Komponente zurückgegeben, kein Array oder das endgültige Ziel der gesamten Route.
-- Dies ist eine lokale Vorhersage, keine bestätigte Ankunft. Neue/abgeschlossene Schritte, Serverausfall, Löschen der Warteschlange oder Teleport können es ändern. Einzelne Komponentenaufrufe sind nicht atomar; Eine X-Übereinstimmung ist kein Beweis für eine Y/Z-Übereinstimmung oder Serverbestätigung.
-- Invoke führt einen Lesevorgang im Spielthread durch; Der Arbeitsthread wartet darauf, dass der Manager die Anfrage verarbeitet. Durch Abbrechen des Skripts wird die Wartezeit unterbrochen. Pausen und zusätzliche Netzwerkanfragen werden nicht hinzugefügt.
-- Externe Implementierungen von IApiBridge ohne IPredictedMovementBridge behalten einen Fallback-Wert der aktuellen Koordinaten/Richtung bei. Classic UO implementiert eine warteschlangenfähige Schnittstelle.
-
-<a name="uo-predictedz-eigenständige-c-skripte"></a>
-### Eigenständige C#-Skripte
-
-Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
-
-<a name="uo-predictedz-einfaches-beispiel"></a>
-#### Einfaches Beispiel
-
-Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
-
-Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
-
-```csharp
-var result = UO.PredictedZ();
-UO.Print("PredictedZ: " + Convert.ToString(result));
-```
-
-<a name="uo-predictedz-1-lesen-sie-eine-komponente--das-direkte-skript"></a>
-#### 1. Lesen Sie eine Komponente – das direkte Skript
-
-**Parameter und Ablauf:**
-
-- vorhergesagt speichert einen Aufruf ohne Argumente; Convert.ToString formatiert die Zahl für das Protokoll.
-
-```csharp
-var predicted = UO.PredictedZ();
-UO.Print("Predicted: " + Convert.ToString(predicted));
-```
-
-<a name="uo-predictedz-2-prognoseänderung-beobachten--skriptfunktion"></a>
-#### 2. Prognoseänderung beobachten – Skriptfunktion
-
-**Parameter und Ablauf:**
-
-- UO.Wait(100) pausiert das Beispiel für 100 ms. Vorher und Nachher können sogar mit einer Zwischenbewegung zusammenfallen; Diese Lesungen lösen keine Bewegung aus.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.PredictedZ();
-    await Delay(100);
-    var after = UO.PredictedZ();
-    if (Truth(before != after))
-    {
-        UO.Print("Prediction changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-    }
-
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-predictedz-3-vollständige-vergleichsfunktion--skriptklasse"></a>
-#### 3. Vollständige Vergleichsfunktion – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- erwartet – ein Beispiel für Koordinaten/Höhe/Richtung, kein Argument für den nativen Befehl. PredictionEquals prüft UO.Self(), liest den Wert einmal und gibt bei Gleichheit 1 (Bedingung erfüllt) zurück, andernfalls 0 (Bedingung nicht erfüllt). Der gesamte Funktionscode wird unter „Main“ angezeigt. Das Zusammentreffen einer Komponente bedeutet nicht das Eintreffen.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(PredictionEquals(-4)) == true))
-        {
-            UO.Print("Queued endpoint matches this component");
-        }
-        else
-        {
-            UO.Print("Different component or no player");
-        }
-
-        return null;
-    }
-
-    dynamic PredictionEquals(dynamic expected)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var predicted = UO.PredictedZ();
-        return Truth(predicted == expected);
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

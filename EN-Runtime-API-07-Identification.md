@@ -35,7 +35,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-getsex"></a>
-### [UO.GetSex](EN-UO-Topic-character-Part-2#uo-getsex)
+### [UO.GetSex](EN-UO-Topic-character-Part-3#uo-getsex)
 
 [Character](EN-UO-Topic-character)
 
@@ -56,7 +56,7 @@ Without an argument, enables local targeting to select a loaded item or characte
 Logs the object's color in hexadecimal 0xHHHH. Without an argument, lasttarget is used; there is no return value.
 
 <a id="api-uo-race"></a>
-### [UO.Race](EN-UO-Topic-character-Part-3#uo-race)
+### [UO.Race](EN-UO-Topic-character-Part-4#uo-race)
 
 [Character](EN-UO-Topic-character)
 

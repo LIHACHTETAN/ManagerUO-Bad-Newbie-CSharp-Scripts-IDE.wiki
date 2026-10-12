@@ -10,12 +10,12 @@
 
 | Тема | Команди та пояснення |
 | --- | --- |
-| Властивості предметів | [UO.GetSerial](UO-Topic-items#uo-getserial) · [UO.GetType](UO-Topic-items#uo-gettype) · [UO.GetGraphic](UO-Topic-items#uo-getgraphic) · [UO.GetColor](UO-Topic-items#uo-getcolor) · [UO.GetQuantity](UO-Topic-items#uo-getquantity) · [UO.GetName](UO-Topic-items#uo-getname) · [UO.GetTooltip](UO-Topic-items#uo-gettooltip) · [UO.ContainerOf](UO-Topic-containers#uo-containerof) · [UO.GetParent](UO-Topic-containers#uo-getparent) · [UO.GetLayer](UO-Topic-items#uo-getlayer) · [UO.IsMovable](UO-Topic-items#uo-ismovable) · [UO.GetX](UO-Topic-world-geometry#uo-getx) · [UO.GetY](UO-Topic-world-geometry#uo-gety) · [UO.GetZ](UO-Topic-world-geometry#uo-getz) |
-| Пошук предметів | [UO.FindType](UO-Topic-search#uo-findtype) · [UO.FindTypeEx](UO-Topic-search#uo-findtypeex) · [UO.FindTypesArrayEx](UO-Topic-search#uo-findtypesarrayex) · [UO.FindItem](UO-Topic-search#uo-finditem) · [UO.FindAnyType](UO-Topic-search#uo-findanytype) · [UO.FindAtCoord](UO-Topic-search#uo-findatcoord) · [UO.FindList](UO-Topic-search#uo-findlist) · [UO.FindDistance](UO-Topic-search#uo-finddistance) · [UO.FindVertical](UO-Topic-search#uo-findvertical) |
-| Використання предметів | [UO.UseObject](UO-Topic-items-Part-2#uo-useobject) · [UO.UseType](UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](UO-Topic-items-Part-2#uo-useitemonmobile) |
-| Перенесення предметів | [UO.Grab](UO-Topic-items#uo-grab) · [UO.Drag](UO-Topic-items#uo-drag) · [UO.Drop](UO-Topic-items#uo-drop) · [UO.MoveItem](UO-Topic-items#uo-moveitem) · [UO.MoveItems](UO-Topic-items#uo-moveitems) · [UO.MassMove](UO-Topic-items#uo-massmove) · [UO.EmptyContainer](UO-Topic-items#uo-emptycontainer) |
-| Предмети на землі | [UO.GetWorldItems](UO-Topic-search#uo-getworlditems) · [UO.FindType](UO-Topic-search#uo-findtype) · [UO.CountGround](UO-Topic-search#uo-countground) · [UO.MoveItem](UO-Topic-items#uo-moveitem) |
-| Предмети в контейнері | [UO.GetContent](UO-Topic-containers#uo-getcontent) · [UO.FindTypeEx](UO-Topic-search#uo-findtypeex) · [UO.OpenContainer](UO-Topic-containers#uo-opencontainer) |
+| Властивості предметів | [UO.GetSerial](UO-Topic-items#uo-getserial) · [UO.GetType](UO-Topic-items#uo-gettype) · [UO.GetGraphic](UO-Topic-items#uo-getgraphic) · [UO.GetColor](UO-Topic-items#uo-getcolor) · [UO.GetQuantity](UO-Topic-items#uo-getquantity) · [UO.GetName](UO-Topic-items#uo-getname) · [UO.GetTooltip](UO-Topic-items#uo-gettooltip) · [UO.ContainerOf](UO-Topic-containers#uo-containerof) · [UO.GetParent](UO-Topic-containers#uo-getparent) · [UO.GetLayer](UO-Topic-items#uo-getlayer) · [UO.IsMovable](UO-Topic-items#uo-ismovable) · [UO.GetX](UO-Topic-world-geometry#uo-getx) · [UO.GetY](UO-Topic-world-geometry#uo-gety) · [UO.GetZ](UO-Topic-world-geometry-Part-2#uo-getz) |
+| Пошук предметів | [UO.FindType](UO-Topic-search-Part-2#uo-findtype) · [UO.FindTypeEx](UO-Topic-search-Part-2#uo-findtypeex) · [UO.FindTypesArrayEx](UO-Topic-search-Part-2#uo-findtypesarrayex) · [UO.FindItem](UO-Topic-search#uo-finditem) · [UO.FindAnyType](UO-Topic-search#uo-findanytype) · [UO.FindAtCoord](UO-Topic-search#uo-findatcoord) · [UO.FindList](UO-Topic-search#uo-findlist) · [UO.FindDistance](UO-Topic-search#uo-finddistance) · [UO.FindVertical](UO-Topic-search-Part-2#uo-findvertical) |
+| Використання предметів | [UO.UseObject](UO-Topic-items-Part-2#uo-useobject) · [UO.UseType](UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](UO-Topic-items-Part-2#uo-usefromground) · [UO.UseWorldObject](UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](UO-Topic-items-Part-2#uo-useitemonmobile) |
+| Перенесення предметів | [UO.Grab](UO-Topic-items#uo-grab) · [UO.Drag](UO-Topic-items#uo-drag) · [UO.Drop](UO-Topic-items#uo-drop) · [UO.MoveItem](UO-Topic-items-Part-2#uo-moveitem) · [UO.MoveItems](UO-Topic-items-Part-2#uo-moveitems) · [UO.MassMove](UO-Topic-items#uo-massmove) · [UO.EmptyContainer](UO-Topic-items#uo-emptycontainer) |
+| Предмети на землі | [UO.GetWorldItems](UO-Topic-search-Part-2#uo-getworlditems) · [UO.FindType](UO-Topic-search-Part-2#uo-findtype) · [UO.CountGround](UO-Topic-search#uo-countground) · [UO.MoveItem](UO-Topic-items-Part-2#uo-moveitem) |
+| Предмети в контейнері | [UO.GetContent](UO-Topic-containers#uo-getcontent) · [UO.FindTypeEx](UO-Topic-search-Part-2#uo-findtypeex) · [UO.OpenContainer](UO-Topic-containers#uo-opencontainer) |
 | Предмети, створені лише в клієнті | [UO.MakeFakeItem](UO-Topic-items#uo-makefakeitem) · [UO.DeleteObject](UO-Topic-items#uo-deleteobject) |
 | Фарбування | [UO.Dye](UO-Topic-items#uo-dye) |
 
@@ -24,15 +24,15 @@
 
 ### Властивості предметів
 
-[UO.Exists](UO-Topic-items#uo-exists) · [UO.IsObjectExists](UO-Topic-items#uo-isobjectexists) · [UO.GetSerial](UO-Topic-items#uo-getserial) · [UO.GetType](UO-Topic-items#uo-gettype) · [UO.GetGraphic](UO-Topic-items#uo-getgraphic) · [UO.GetColor](UO-Topic-items#uo-getcolor) · [UO.GetQuantity](UO-Topic-items#uo-getquantity) · [UO.Name](UO-Topic-items#uo-name) · [UO.GetName](UO-Topic-items#uo-getname) · [UO.GetAltName](UO-Topic-items#uo-getaltname) · [UO.GetTooltip](UO-Topic-items#uo-gettooltip) · [UO.GetTooltipRec](UO-Topic-items#uo-gettooltiprec) · [UO.GetLayer](UO-Topic-items#uo-getlayer) · [UO.GetLocked](UO-Topic-items#uo-getlocked) · [UO.IsMovable](UO-Topic-items#uo-ismovable) · [UO.GetFlags](UO-Topic-items#uo-getflags) · [UO.ReceiveObjectName](UO-Topic-items#uo-receiveobjectname) · [UO.UpdateObject](UO-Topic-items#uo-updateobject)
+[UO.Exists](UO-Topic-items#uo-exists) · [UO.IsObjectExists](UO-Topic-items#uo-isobjectexists) · [UO.GetSerial](UO-Topic-items#uo-getserial) · [UO.GetType](UO-Topic-items#uo-gettype) · [UO.GetGraphic](UO-Topic-items#uo-getgraphic) · [UO.GetColor](UO-Topic-items#uo-getcolor) · [UO.GetQuantity](UO-Topic-items#uo-getquantity) · [UO.Name](UO-Topic-items-Part-2#uo-name) · [UO.GetName](UO-Topic-items#uo-getname) · [UO.GetAltName](UO-Topic-items#uo-getaltname) · [UO.GetTooltip](UO-Topic-items#uo-gettooltip) · [UO.GetTooltipRec](UO-Topic-items#uo-gettooltiprec) · [UO.GetLayer](UO-Topic-items#uo-getlayer) · [UO.GetLocked](UO-Topic-items#uo-getlocked) · [UO.IsMovable](UO-Topic-items#uo-ismovable) · [UO.GetFlags](UO-Topic-items#uo-getflags) · [UO.ReceiveObjectName](UO-Topic-items-Part-2#uo-receiveobjectname) · [UO.UpdateObject](UO-Topic-items-Part-2#uo-updateobject)
 
 ### Використання предметів
 
-[UO.UseObject](UO-Topic-items-Part-2#uo-useobject) · [UO.UseType](UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](UO-Topic-items-Part-2#uo-useitemonmobile) · [UO.ClickOnObject](UO-Topic-items#uo-clickonobject) · [UO.TicksUse](UO-Topic-items#uo-ticksuse)
+[UO.UseObject](UO-Topic-items-Part-2#uo-useobject) · [UO.UseType](UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](UO-Topic-items-Part-2#uo-usefromground) · [UO.UseWorldObject](UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](UO-Topic-items-Part-2#uo-useitemonmobile) · [UO.ClickOnObject](UO-Topic-items#uo-clickonobject) · [UO.TicksUse](UO-Topic-items-Part-2#uo-ticksuse)
 
 ### Перенесення предметів
 
-[UO.Grab](UO-Topic-items#uo-grab) · [UO.Drag](UO-Topic-items#uo-drag) · [UO.DragItem](UO-Topic-items#uo-dragitem) · [UO.Drop](UO-Topic-items#uo-drop) · [UO.DropHere](UO-Topic-items#uo-drophere) · [UO.DropItem](UO-Topic-items#uo-dropitem) · [UO.MoveItem](UO-Topic-items#uo-moveitem) · [UO.MoveItems](UO-Topic-items#uo-moveitems) · [UO.MassMove](UO-Topic-items#uo-massmove) · [UO.EmptyContainer](UO-Topic-items#uo-emptycontainer) · [UO.DropDelay](UO-Topic-items#uo-dropdelay) · [UO.DropCheckCoord](UO-Topic-items#uo-dropcheckcoord) · [UO.Picking](UO-Topic-items#uo-picking)
+[UO.Grab](UO-Topic-items#uo-grab) · [UO.Drag](UO-Topic-items#uo-drag) · [UO.DragItem](UO-Topic-items#uo-dragitem) · [UO.Drop](UO-Topic-items#uo-drop) · [UO.DropHere](UO-Topic-items#uo-drophere) · [UO.DropItem](UO-Topic-items#uo-dropitem) · [UO.MoveItem](UO-Topic-items-Part-2#uo-moveitem) · [UO.MoveItems](UO-Topic-items-Part-2#uo-moveitems) · [UO.MassMove](UO-Topic-items#uo-massmove) · [UO.EmptyContainer](UO-Topic-items#uo-emptycontainer) · [UO.DropDelay](UO-Topic-items#uo-dropdelay) · [UO.DropCheckCoord](UO-Topic-items#uo-dropcheckcoord) · [UO.Picking](UO-Topic-items-Part-2#uo-picking)
 
 ### Предмети, створені лише в клієнті
 
@@ -52,7 +52,7 @@
 
 ### UO.MoveItem
 
-[Параметри, результат та всі сценарії](UO-Topic-items#uo-moveitem)
+[Параметри, результат та всі сценарії](UO-Topic-items-Part-2#uo-moveitem)
 
 ```csharp
 var ok = UO.MoveItem("loot");
@@ -85,8 +85,8 @@ UO.Print("Drag one sample item to the destination container");
 ### C#-сигнатури
 
 ```csharp
-void UO.AddObject(object? arg0);
-void UO.AddObject(object? arg0, object? arg1);
+void UO.AddObject(object? name);
+void UO.AddObject(object? name, object? objectRawId);
 ```
 
 Зберігає названий serial об'єкта для подальшого використання скриптами. Двоххаргументна форма ставить об'єкт відразу; одноаргументна запускає вибір об'єкта курсором.
@@ -143,8 +143,8 @@ UO.AddObject("supplyBox", "0x40012345");
 - Запросити вибір предмета або mobile курсором та назвати його target.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddObject("target");
     return null;
@@ -159,7 +159,7 @@ async Task<object?> RunScenarioAsync()
 - Повторне збереження імені замінює прив'язку на новий serial.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -176,7 +176,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var selectedSerial = "0x40012345";
         UO.AddObject("supplyBox", selectedSerial);
@@ -184,6 +184,60 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addobject-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-addobject-uoaddobjectname--uoaddobjectstring"></a>
+#### `UO.AddObject(name)` — `UO.AddObject(String)`
+
+**Параметри:** `name` (String)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.AddObject`](Runtime-Helpers-8#helper-812cbe9bfc200785).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"What is {name}")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddObject`](Runtime-Helpers-B#helper-bae4387b6e5cc548): `bridge.AddObject(name)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void AddObject(string name)
+
+        {
+
+            SystemMessage($"What is {name}");
+
+            bridge.AddObject(name);
+
+        }
+```
+
+<a name="uo-addobject-uoaddobjectname-objectrawid--uoaddobjectanyany"></a>
+#### `UO.AddObject(name, objectRawId)` — `UO.AddObject(Any,Any)`
+
+**Параметри:** `name` (Any), `objectRawId` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.AddObject`](Runtime-Helpers-C#helper-c27bb2a862356f8d).
+- [`InjectionScript.Runtime.InjectionApiUO.ObjectChecked`](Runtime-Helpers-E#helper-e3fd377b33eb7902): `ObjectChecked(objectRawId, id => AddObject((string)name, id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.AddObject`](Runtime-Helpers-9#helper-9d48ce1df5038f82): `AddObject((string)name, id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void AddObject(InjectionValue name, InjectionValue objectRawId) 
+
+            => ObjectChecked(objectRawId, id => AddObject((string)name, id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -196,8 +250,8 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.AddType(object? arg0);
-void UO.AddType(object? arg0, object? arg1);
+void UO.AddType(object? name);
+void UO.AddType(object? name, object? @type);
 ```
 
 Зберігає зрозуміле ім'я для графічного типу предмета або mobile тіла. Наприклад, після UO.AddType("bandage", 0x0E21) можна шукати або використовувати бинти через ім'я "bandage", не повторюючи числовий type у кожному рядку. Це налаштування відповідності ім'я → Graphic, а не створення предмета та не запам'ятовування одного конкретного ID.
@@ -272,8 +326,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - self - мета застосування, bandage після FindType - змінна з serial. Черга націлення готується до використання предмета. Скрипт відправляє використання та не стверджує, що лікування вже завершилося; Таймер/правила лікування залежить від сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddType("bandage", "0x0E21");
     if (Truth(UO.Life() >= UO.MaxHP()))
@@ -305,7 +359,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - UseType шукає екземпляр збереженого типу будь-якого кольору в рюкзаку та використовує його; повертає int serial або 0 за відсутності. Якщо ім'я ніколи не було визначено, це помилка аргументу, а не результат 0. Після скасування призначення Main не викликає UseSavedTool.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -322,7 +376,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddType("my_tool");
         return null;
@@ -341,6 +395,56 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addtype-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-addtype-uoaddtypename--uoaddtypeany"></a>
+#### `UO.AddType(name)` — `UO.AddType(Any)`
+
+**Параметри:** `name` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-8#helper-8cca1ac7e21731cf).
+- [`InjectionScript.Runtime.InjectionApiUO.AddType`](Runtime-Helpers-F#helper-f2ebe165524baff7): `AddType(arguments)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "addtype":
+
+                    AddType(arguments);
+
+                    break;
+```
+
+<a name="uo-addtype-uoaddtypename-type--uoaddtypeanyany"></a>
+#### `UO.AddType(name, type)` — `UO.AddType(Any,Any)`
+
+**Параметри:** `name` (Any), `type` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-8#helper-8cca1ac7e21731cf).
+- [`InjectionScript.Runtime.InjectionApiUO.AddType`](Runtime-Helpers-F#helper-f2ebe165524baff7): `AddType(arguments)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "addtype":
+
+                    AddType(arguments);
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-clickonobject"></a>
@@ -352,7 +456,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.ClickOnObject(object? arg0);
+void UO.ClickOnObject(object? objID);
 ```
 
 Відправляє одиночне клацання по об'єкту через GameActions.SingleClick.
@@ -360,7 +464,7 @@ void UO.ClickOnObject(object? arg0);
 <a name="uo-clickonobject-параметри"></a>
 ### Параметри
 
-- `ObjID` — Serial об'єкта або підтримуване ім'я self/backpack/lasttarget/збереженого об'єкта; числові рядки та 0x-рядки дозволяються runtime.
+- `objID` — Serial об'єкта або підтримуване ім'я self/backpack/lasttarget/збереженого об'єкта; числові рядки та 0x-рядки дозволяються runtime.
 
 <a name="uo-clickonobject-повернене-значення"></a>
 ### Повернене значення
@@ -408,8 +512,8 @@ UO.ClickOnObject("self");
 - Перед відправкою перевіряється локальне існування цілі.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.LastTarget();
     if (Truth(UO.Exists(target)))
@@ -431,7 +535,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Одиночне клацання по рюкзаку не відкриває його як подвійне клацання.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -448,7 +552,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var bag = UO.Backpack();
         if (Truth(bag != 0))
@@ -463,6 +567,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clickonobject-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-clickonobject-uoclickonobjectobjid--uoclickonobjectany"></a>
+#### `UO.ClickOnObject(objID)` — `UO.ClickOnObject(Any)`
+
+**Параметри:** `objID` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-E#helper-e06e1aab57c89ed6).
+- [`InjectionScript.Runtime.InjectionApiUO.Click`](Runtime-Helpers-C#helper-c3c0e744ec0ddecc): `Click(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "clickonobject": Click(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-deleteobject"></a>
@@ -474,7 +604,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.DeleteObject(object? arg0);
+void UO.DeleteObject(object? name);
 ```
 
 Видаляє збережене ім'я об'єкта з таблиці runtime.
@@ -531,8 +661,8 @@ UO.DeleteObject("temporary");
 - Відсутнє ім'я викликає діагностичне повідомлення.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.DeleteObject("missing-example-name");
     return null;
@@ -547,7 +677,7 @@ async Task<object?> RunScenarioAsync()
 - string-змінна визначає точну запис, що видаляється.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -564,7 +694,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var name = "temporary";
         UO.AddObject(name, UO.Self());
@@ -573,6 +703,51 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-deleteobject-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-deleteobject-uodeleteobjectname--uodeleteobjectstring"></a>
+#### `UO.DeleteObject(name)` — `UO.DeleteObject(String)`
+
+**Параметри:** `name` (String)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.DeleteObject`](Runtime-Helpers-6#helper-685209be526cb232).
+- [`InjectionScript.Runtime.State.RuntimeDictionary.TryGet`](Runtime-Helpers-1#helper-13a639ed21dbbdd3): `objects.TryGet(name, out int value)`.
+- [`InjectionScript.Runtime.State.RuntimeDictionary.Remove`](Runtime-Helpers-C#helper-c398e54996674988): `objects.Remove(name)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"Object {name} has been deleted")`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void DeleteObject(string name)
+
+        {
+
+            if (objects.TryGet(name, out int value))
+
+            {
+
+                objects.Remove(name);
+
+                SystemMessage($"Object {name} has been deleted");
+
+            }
+
+            else
+
+                SystemMessage($"Object {name} not found");
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -585,10 +760,10 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.Drag(object? arg0);
-int UO.Drag(object? arg0, object? arg1);
-int UO.Drag(object? arg0, object? arg1, object? arg2);
-void UO.Drag(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.Drag(object? id);
+int UO.Drag(object? id, object? amount);
+int UO.Drag(object? id, object? amount, object? timeout);
+void UO.Drag(object? fromX, object? fromY, object? toX, object? toY);
 ```
 
 Піднімає конкретний предмет курсор; окрема чотирихаргументна форма перетягує мишу у вікні Windows.
@@ -660,8 +835,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 44/55 - координати всередині рюкзака, не карти. Якщо предмет взяти не можна, DropItem не викликається.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Drag("loot", 10, 500)))
     {
@@ -683,7 +858,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Picking перевіряє загальний курсор клієнта. Не запускайте два незалежні перенесення одночасно.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -700,7 +875,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Picking() == 0))
         {
@@ -729,6 +904,135 @@ class ScriptScenario
 UO.Drag(100, 120, 260, 180);
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-drag-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-drag-uodragid--uodragany"></a>
+#### `UO.Drag(id)` — `UO.Drag(Any)`
+
+**Параметри:** `id` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Drag`](Runtime-Helpers-0#helper-0022a330bcac4c5c).
+- [`InjectionScript.Runtime.InjectionApiUO.Drag`](Runtime-Helpers-F#helper-f319dd5066d7e4f9): `Drag(id, InjectionValue.Zero, InjectionValue.Zero)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Drag(InjectionValue id) => Drag(id, InjectionValue.Zero, InjectionValue.Zero);
+```
+
+<a name="uo-drag-uodragid-amount--uodraganyany"></a>
+#### `UO.Drag(id, amount)` — `UO.Drag(Any,Any)`
+
+**Параметри:** `id` (Any), `amount` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Drag`](Runtime-Helpers-5#helper-550a8aec63d29d04).
+- [`InjectionScript.Runtime.InjectionApiUO.Drag`](Runtime-Helpers-F#helper-f319dd5066d7e4f9): `Drag(id, amount, InjectionValue.Zero)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Drag(InjectionValue id, InjectionValue amount) => Drag(id, amount, InjectionValue.Zero);
+```
+
+<a name="uo-drag-uodragid-amount-timeout--uodraganyanyany"></a>
+#### `UO.Drag(id, amount, timeout)` — `UO.Drag(Any,Any,Any)`
+
+**Параметри:** `id` (Any), `amount` (Any), `timeout` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Drag`](Runtime-Helpers-F#helper-f319dd5066d7e4f9).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(amount)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DragItem`](Runtime-Helpers-A#helper-a70cca2f6104a730): `bridge.DragItem(serial, requestedAmount)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Picking`](Runtime-Helpers-A#helper-a3ba5525b22895dd): `bridge.Picking()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(10)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"UO.Drag: item pickup was not observable within {timeoutMs} ms.")`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Drag(InjectionValue id, InjectionValue amount, InjectionValue timeout)
+
+        {
+
+            int serial = GetObject(id);
+
+            if (serial == 0)
+
+                return 0;
+
+            int requestedAmount = NumberConversions.ToInt(amount);
+
+            int timeoutMs = Math.Max(0, NumberConversions.ToInt(timeout));
+
+            int result = bridge.DragItem(serial, requestedAmount);
+
+            if (result == 0 || timeoutMs <= 0)
+
+                return result;
+
+
+
+            DateTime deadline = DateTime.UtcNow.AddMilliseconds(timeoutMs);
+
+            do
+
+            {
+
+                if (bridge.Picking() != 0)
+
+                    return 1;
+
+                if (DateTime.UtcNow >= deadline)
+
+                    break;
+
+                bridge.Wait(10);
+
+            }
+
+            while (true);
+
+
+
+            SystemMessage($"UO.Drag: item pickup was not observable within {timeoutMs} ms.");
+
+            return 0;
+
+        }
+```
+
+<a name="uo-drag-uodragfromx-fromy-tox-toy--uodragintegerintegerintegerinteger"></a>
+#### `UO.Drag(fromX, fromY, toX, toY)` — `UO.Drag(Integer,Integer,Integer,Integer)`
+
+**Параметри:** `fromX` (Integer), `fromY` (Integer), `toX` (Integer), `toY` (Integer)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Drag`](Runtime-Helpers-1#helper-17fa6cdb215a19e2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Drag`](Runtime-Helpers-A#helper-ae6f7f3f0ae62883): `bridge.Drag(fromX, fromY, toX, toY)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void Drag(int fromX, int fromY, int toX, int toY) => bridge.Drag(fromX, fromY, toX, toY);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-dragitem"></a>
@@ -740,7 +1044,7 @@ UO.Drag(100, 120, 260, 180);
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.DragItem(object? arg0, object? arg1);
+dynamic UO.DragItem(object? objID, object? count);
 ```
 
 Піднімає конкретну річ та запам'ятовує її для DropItem цього runtime.
@@ -748,8 +1052,8 @@ dynamic UO.DragItem(object? arg0, object? arg1);
 <a name="uo-dragitem-параметри"></a>
 ### Параметри
 
-- `ObjID` — Serial конкретного предмета/персонажу: число, hex/десятковий рядок, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus або збережене ім'я AddObject. Це не type. Об'єкт має бути завантажений; перед дією перевіряйте Exists.
-- `Count` — Кількість одиниць усередині одного стека. 0 або негативне значення означає весь стек; позитивне обмежується доступною кількістю. Це НЕ число стопок, яке обмежує MassMove.
+- `objID` — Serial конкретного предмета/персонажу: число, hex/десятковий рядок, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus або збережене ім'я AddObject. Це не type. Об'єкт має бути завантажений; перед дією перевіряйте Exists.
+- `count` — Кількість одиниць усередині одного стека. 0 або негативне значення означає весь стек; позитивне обмежується доступною кількістю. Це НЕ число стопок, яке обмежує MassMove.
 
 <a name="uo-dragitem-повернене-значення"></a>
 ### Повернене значення
@@ -807,8 +1111,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Місце 44/55 знаходиться всередині гампа рюкзака.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.DragItem(0x40001234, 5)))
     {
@@ -830,7 +1134,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Не спричиняйте DropItem після невдалого захоплення: курсор може належати іншій дії.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -847,7 +1151,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var picked = UO.DragItem("loot", 0);
         if (Truth(picked == 0))
@@ -866,6 +1170,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dragitem-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-dragitem-uodragitemobjid-count--uodragitemanyany"></a>
+#### `UO.DragItem(objID, count)` — `UO.DragItem(Any,Any)`
+
+**Параметри:** `objID` (Any), `count` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-3#helper-302da9162eb9d8ad).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DragItem`](Runtime-Helpers-A#helper-a70cca2f6104a730): `bridge.DragItem(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "dragitem": return new InjectionValue(bridge.DragItem(Arg(0), Arg(1)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-drop"></a>
@@ -877,10 +1207,10 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.Drop(object? arg0);
-int UO.Drop(object? arg0, object? arg1);
-int UO.Drop(object? arg0, object? arg1, object? arg2);
-dynamic UO.Drop(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+int UO.Drop(object? @object);
+int UO.Drop(object? @object, object? count);
+int UO.Drop(object? @object, object? count, object? destination);
+dynamic UO.Drop(object? objID, object? count, object? x, object? y, object? z);
 ```
 
 Виконує повне перенесення зазначеного предмета за умовчанням на землю під персонажем.
@@ -889,13 +1219,12 @@ dynamic UO.Drop(object? arg0, object? arg1, object? arg2, object? arg3, object? 
 ### Параметри
 
 - `object` — Serial конкретного предмета/персонажу: число, hex/десятковий рядок, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus або збережене ім'я AddObject. Це не type. Об'єкт має бути завантажений; перед дією перевіряйте Exists.
-- `ObjID` — Serial конкретного предмета/персонажу: число, hex/десятковий рядок, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus або збережене ім'я AddObject. Це не type. Об'єкт має бути завантажений; перед дією перевіряйте Exists.
+- `objID` — Serial конкретного предмета/персонажу: число, hex/десятковий рядок, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus або збережене ім'я AddObject. Це не type. Об'єкт має бути завантажений; перед дією перевіряйте Exists.
 - `count` — Кількість одиниць усередині одного стека. 0 або негативне значення означає весь стек; позитивне обмежується доступною кількістю. Це НЕ число стопок, яке обмежує MassMove. У короткій формі без count дорівнює 0.
-- `Count` — Кількість одиниць усередині одного стека. 0 або негативне значення означає весь стек; позитивне обмежується доступною кількістю. Це НЕ число стопок, яке обмежує MassMove. У короткій формі без count дорівнює 0.
 - `destination` — Тільки у формі з трьома аргументами: Serial контейнера або встановлене ім'я AddObject; backpack/self/my вибирають рюкзак, receiving/catchbag - SetCatchBag, а без нього рюкзак. lastcontainer/lastobject/lasttarget/lastcorpse/finditem/laststatus допустимі, коли дозволяються в потрібний контейнер. ground або 0 явно вибирає землю; -1 - колишній селектор рюкзака. Невідоме чи невстановлене ім'я викликає помилку до захоплення предмета. Без аргументу призначення використовується рюкзак.
-- `X` — Тільки у формі із п'ятьма аргументами: світова X призначення на землі.
-- `Y` - Світова Y для п'ятиаргументної форми.
-- `Z` - Світова висота для п'ятиаргументної форми.
+- `x` — Тільки у формі із п'ятьма аргументами: світова X призначення на землі.
+- `y` - Світова Y для п'ятиаргументної форми.
+- `z` - Світова висота для п'ятиаргументної форми.
 
 <a name="uo-drop-повернене-значення"></a>
 ### Повернене значення
@@ -950,8 +1279,8 @@ var ok = UO.Drop("loot");
 - Третій аргумент тут є контейнер, не X.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ok = UO.Drop("loot", 5, "backpack");
     return null;
@@ -967,7 +1296,7 @@ async Task<object?> RunScenarioAsync()
 - Для цієї форми третє значення – X. Попередній Drag не потрібен.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -984,13 +1313,108 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var ok = UO.Drop(0x40001234, 0, 1445, 1690, 0);
         return null;
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-drop-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-drop-uodropobject--uodropany"></a>
+#### `UO.Drop(object)` — `UO.Drop(Any)`
+
+**Параметри:** `object` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-A#helper-a6261e0cd4f823c2).
+- [`InjectionScript.Runtime.InjectionApiUO.MoveItem`](Runtime-Helpers-8#helper-8a3ec2864d6ecb61): `MoveItem(arguments[0], arguments.Length > 1 ? arguments[1] : InjectionValue.Zero, arguments.Length > 2 ? arguments[2] : new InjectionValue("ground"))`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "drop":
+
+                    if (arguments.Length > 0)
+
+                        return new InjectionValue(MoveItem(arguments[0], arguments.Length > 1 ? arguments[1] : InjectionValue.Zero, arguments.Length > 2 ? arguments[2] : new InjectionValue("ground")));
+
+                    return InjectionValue.False;
+```
+
+<a name="uo-drop-uodropobject-count--uodropanyany"></a>
+#### `UO.Drop(object, count)` — `UO.Drop(Any,Any)`
+
+**Параметри:** `object` (Any), `count` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-A#helper-a6261e0cd4f823c2).
+- [`InjectionScript.Runtime.InjectionApiUO.MoveItem`](Runtime-Helpers-8#helper-8a3ec2864d6ecb61): `MoveItem(arguments[0], arguments.Length > 1 ? arguments[1] : InjectionValue.Zero, arguments.Length > 2 ? arguments[2] : new InjectionValue("ground"))`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "drop":
+
+                    if (arguments.Length > 0)
+
+                        return new InjectionValue(MoveItem(arguments[0], arguments.Length > 1 ? arguments[1] : InjectionValue.Zero, arguments.Length > 2 ? arguments[2] : new InjectionValue("ground")));
+
+                    return InjectionValue.False;
+```
+
+<a name="uo-drop-uodropobject-count-destination--uodropanyanyany"></a>
+#### `UO.Drop(object, count, destination)` — `UO.Drop(Any,Any,Any)`
+
+**Параметри:** `object` (Any), `count` (Any), `destination` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-A#helper-a6261e0cd4f823c2).
+- [`InjectionScript.Runtime.InjectionApiUO.MoveItem`](Runtime-Helpers-8#helper-8a3ec2864d6ecb61): `MoveItem(arguments[0], arguments.Length > 1 ? arguments[1] : InjectionValue.Zero, arguments.Length > 2 ? arguments[2] : new InjectionValue("ground"))`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "drop":
+
+                    if (arguments.Length > 0)
+
+                        return new InjectionValue(MoveItem(arguments[0], arguments.Length > 1 ? arguments[1] : InjectionValue.Zero, arguments.Length > 2 ? arguments[2] : new InjectionValue("ground")));
+
+                    return InjectionValue.False;
+```
+
+<a name="uo-drop-uodropobjid-count-x-y-z--uodropanyanyanyanyany"></a>
+#### `UO.Drop(objID, count, x, y, z)` — `UO.Drop(Any,Any,Any,Any,Any)`
+
+**Параметри:** `objID` (Any), `count` (Any), `x` (Any), `y` (Any), `z` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-A#helper-ab2cb9723154b58e).
+- [`InjectionScript.Runtime.InjectionApiUO.MoveItemChecked`](Runtime-Helpers-6#helper-657b552e86f9f9cf): `MoveItemChecked(Arg(0), Arg(1), 0, Arg(2), Arg(3), Arg(4))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "drop": return new InjectionValue(MoveItemChecked(Arg(0), Arg(1), 0, Arg(2), Arg(3), Arg(4)) ? 1 : 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1004,7 +1428,7 @@ class ScriptScenario
 
 ```csharp
 dynamic UO.DropCheckCoord();
-dynamic UO.DropCheckCoord(object? arg0);
+dynamic UO.DropCheckCoord(object? value);
 ```
 
 Читає або змінює перевірку дальності координат під час скидання предметів на землю.
@@ -1061,8 +1485,8 @@ UO.Print(Convert.ToString(enabled));
 - Наземні передачі через MoveItemChecked тепер обмежені двома квадратами.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var enabled = UO.DropCheckCoord(1);
     UO.Print(Convert.ToString(enabled));
@@ -1078,7 +1502,7 @@ async Task<object?> RunScenarioAsync()
 - Зберігається вихідне значення та відновлюється явно.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1095,7 +1519,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var old = UO.DropCheckCoord();
         var temporary = UO.DropCheckCoord(0);
@@ -1104,6 +1528,56 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dropcheckcoord-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-dropcheckcoord-uodropcheckcoord--uodropcheckcoord"></a>
+#### `UO.DropCheckCoord()` — `UO.DropCheckCoord()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-9#helper-960c8b7162dd468f).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "dropcheckcoord":
+
+                    if (arguments.Length > 0) state.DropCheckCoord = Arg(0) != 0 ? 1 : 0;
+
+                    return new InjectionValue(state.DropCheckCoord);
+```
+
+<a name="uo-dropcheckcoord-uodropcheckcoordvalue--uodropcheckcoordany"></a>
+#### `UO.DropCheckCoord(value)` — `UO.DropCheckCoord(Any)`
+
+**Параметри:** `value` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-9#helper-960c8b7162dd468f).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "dropcheckcoord":
+
+                    if (arguments.Length > 0) state.DropCheckCoord = Arg(0) != 0 ? 1 : 0;
+
+                    return new InjectionValue(state.DropCheckCoord);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1117,7 +1591,7 @@ class ScriptScenario
 
 ```csharp
 dynamic UO.DropDelay();
-dynamic UO.DropDelay(object? arg0);
+dynamic UO.DropDelay(object? value);
 ```
 
 Читає або змінює затримку GrabDelay runtime, яку використовують переноси предметів.
@@ -1174,8 +1648,8 @@ UO.Print(Convert.ToString(ms));
 - Запис встановлює 250 мс.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.DropDelay(250);
     return null;
@@ -1190,7 +1664,7 @@ async Task<object?> RunScenarioAsync()
 - Нуль обмежується до 50 мс, після чого відновлюється колишнє значення.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1207,7 +1681,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.DropDelay();
         UO.DropDelay(0);
@@ -1217,6 +1691,60 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dropdelay-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-dropdelay-uodropdelay--uodropdelay"></a>
+#### `UO.DropDelay()` — `UO.DropDelay()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-D#helper-df1c1690ada1d527).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetDropDelay`](Runtime-Helpers-A#helper-accff4580fc00941): `bridge.SetDropDelay(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDropDelay`](Runtime-Helpers-6#helper-6cb9ba66923a2017): `bridge.GetDropDelay()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "dropdelay":
+
+                    if (arguments.Length > 0) { bridge.SetDropDelay(Arg(0)); return InjectionValue.Unit; }
+
+                    return new InjectionValue(bridge.GetDropDelay());
+```
+
+<a name="uo-dropdelay-uodropdelayvalue--uodropdelayany"></a>
+#### `UO.DropDelay(value)` — `UO.DropDelay(Any)`
+
+**Параметри:** `value` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-D#helper-df1c1690ada1d527).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetDropDelay`](Runtime-Helpers-A#helper-accff4580fc00941): `bridge.SetDropDelay(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDropDelay`](Runtime-Helpers-6#helper-6cb9ba66923a2017): `bridge.GetDropDelay()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "dropdelay":
+
+                    if (arguments.Length > 0) { bridge.SetDropDelay(Arg(0)); return InjectionValue.Unit; }
+
+                    return new InjectionValue(bridge.GetDropDelay());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1229,7 +1757,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.DropHere(object? arg0);
+int UO.DropHere(object? @object);
 ```
 
 Переносить весь вказаний предмет/стек на землю у поточну точку персонажа.
@@ -1290,8 +1818,8 @@ var ok = UO.DropHere(0x40001234);
 - Exists перевіряє доступність, а не дозвіл сервера на перенесення.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("loot")))
     {
@@ -1313,7 +1841,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Для підтвердження серверного результату окремо перевіряйте положення та контейнер предмета.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1330,7 +1858,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var ok = UO.DropHere("loot");
         if (Truth(ok == 0))
@@ -1345,6 +1873,40 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-drophere-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-drophere-uodrophereobject--uodrophereany"></a>
+#### `UO.DropHere(object)` — `UO.DropHere(Any)`
+
+**Параметри:** `object` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-9#helper-9209528cf2afebe5).
+- [`InjectionScript.Runtime.InjectionApiUO.MoveItem`](Runtime-Helpers-C#helper-c6ff602978ef5c0f): `MoveItem(arguments[0], arguments.Length > 1 ? arguments[1] : InjectionValue.Zero, new InjectionValue("ground"), new InjectionValue(GetX()), new InjectionValue(GetY()), new InjectionValue(GetZ()))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetX`](Runtime-Helpers-3#helper-387ce7e60dc28bc5): `GetX()`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetY`](Runtime-Helpers-2#helper-20df63e0a5a77e91): `GetY()`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](Runtime-Helpers-7#helper-7c2c437d03dd3523): `GetZ()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "drophere":
+
+                    if (arguments.Length > 0)
+
+                        return new InjectionValue(MoveItem(arguments[0], arguments.Length > 1 ? arguments[1] : InjectionValue.Zero, new InjectionValue("ground"), new InjectionValue(GetX()), new InjectionValue(GetY()), new InjectionValue(GetZ())));
+
+                    return InjectionValue.False;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-dropitem"></a>
@@ -1356,7 +1918,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.DropItem(object? arg0, object? arg1, object? arg2, object? arg3);
+dynamic UO.DropItem(object? moveIntoID, object? x, object? y, object? z);
 ```
 
 Скидає предмет, раніше успішно взятий Drag/DragItem у тому же runtime.
@@ -1364,10 +1926,10 @@ dynamic UO.DropItem(object? arg0, object? arg1, object? arg2, object? arg3);
 <a name="uo-dropitem-параметри"></a>
 ### Параметри
 
-- `MoveIntoID` - Serial призначення, backpack або встановлене ім'я AddObject. Число 0 означає землю. Використовуйте backpack, а не self: цей низькорівневий аргумент дозволяє self у serial персонажа.
-- `X` - Для контейнера - місце всередині гампа (-1/65535 автоматично); для землі – світова X.
-- `Y` - Для контейнера - місце всередині гампа (-1/65535 автоматично); для землі – світова Y.
-- `Z` - Висота скидання; у контейнері зазвичай 0, на землі фактична Z точки.
+- `moveIntoID` - Serial призначення, backpack або встановлене ім'я AddObject. Число 0 означає землю. Використовуйте backpack, а не self: цей низькорівневий аргумент дозволяє self у serial персонажа.
+- `x` - Для контейнера - місце всередині гампа (-1/65535 автоматично); для землі – світова X.
+- `y` - Для контейнера - місце всередині гампа (-1/65535 автоматично); для землі – світова Y.
+- `z` - Висота скидання; у контейнері зазвичай 0, на землі фактична Z точки.
 
 <a name="uo-dropitem-повернене-значення"></a>
 ### Повернене значення
@@ -1426,8 +1988,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - amount=10 відноситься до Drag, у DropItem власної кількості немає.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Drag("loot", 10)))
     {
@@ -1449,7 +2011,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - X/Y/Z – точка світу, а не координати контейнера.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1466,7 +2028,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var x = UO.GetX();
         var y = UO.GetY();
@@ -1483,6 +2045,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dropitem-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-dropitem-uodropitemmoveintoid-x-y-z--uodropitemanyanyanyany"></a>
+#### `UO.DropItem(moveIntoID, x, y, z)` — `UO.DropItem(Any,Any,Any,Any)`
+
+**Параметри:** `moveIntoID` (Any), `x` (Any), `y` (Any), `z` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-3#helper-37f9ac3837ce0734).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DropDraggedItem`](Runtime-Helpers-C#helper-c21f36c9e1bc73f4): `bridge.DropDraggedItem(Arg(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "dropitem": return new InjectionValue(bridge.DropDraggedItem(Arg(0), Arg(1), Arg(2), Arg(3)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-dye"></a>
@@ -1494,8 +2082,8 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.Dye(object? arg0);
-void UO.Dye(object? arg0, object? arg1);
+void UO.Dye(object? dyeObject);
+void UO.Dye(object? dyeObject, object? target);
 ```
 
 Використовує переданий предмет фарбування; при другому аргументі заздалегідь ставить об'єктну UO.Wait-target.
@@ -1558,8 +2146,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Target ставиться перед подвійним клацанням по dye.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var dye = UO.LastObject();
     var target = UO.LastTarget();
@@ -1582,7 +2170,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Приклад використовує попередньо збережені імена dye та cloth.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1599,7 +2187,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Exists("dye")) && Truth(UO.Exists("cloth")))
         {
@@ -1613,6 +2201,66 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dye-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-dye-uodyedyeobject--uodyeany"></a>
+#### `UO.Dye(dyeObject)` — `UO.Dye(Any)`
+
+**Параметри:** `dyeObject` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-2#helper-2425c091fcb37c46).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitTargetObject`](Runtime-Helpers-8#helper-8632242dbf20d835): `bridge.WaitTargetObject(Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0, bridge.GetLastObject()))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastObject`](Runtime-Helpers-9#helper-90260f15826fa88b): `bridge.GetLastObject()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "dye":
+
+                    if (arguments.Length > 1) bridge.WaitTargetObject(Arg(1));
+
+                    bridge.UseObject(Arg(0, bridge.GetLastObject()));
+
+                    break;
+```
+
+<a name="uo-dye-uodyedyeobject-target--uodyeanyany"></a>
+#### `UO.Dye(dyeObject, target)` — `UO.Dye(Any,Any)`
+
+**Параметри:** `dyeObject` (Any), `target` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-2#helper-2425c091fcb37c46).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitTargetObject`](Runtime-Helpers-8#helper-8632242dbf20d835): `bridge.WaitTargetObject(Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0, bridge.GetLastObject()))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastObject`](Runtime-Helpers-9#helper-90260f15826fa88b): `bridge.GetLastObject()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "dye":
+
+                    if (arguments.Length > 1) bridge.WaitTargetObject(Arg(1));
+
+                    bridge.UseObject(Arg(0, bridge.GetLastObject()));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-easyobject"></a>
@@ -1624,8 +2272,8 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.EasyObject(object? arg0);
-void UO.EasyObject(object? arg0, object? arg1);
+void UO.EasyObject(object? name);
+void UO.EasyObject(object? name, object? @object);
 ```
 
 Зберігає ім'я об'єкта без інтерактивного запиту target.
@@ -1682,8 +2330,8 @@ UO.EasyObject("last-used");
 - Двоххаргументна форма зберігає переданий serial.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.EasyObject("me", UO.Self());
     return null;
@@ -1698,7 +2346,7 @@ async Task<object?> RunScenarioAsync()
 - Forget видаляє лише збережений зв'язок імені.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1715,7 +2363,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.EasyObject("temporary", UO.Self());
         UO.Forget("temporary");
@@ -1723,6 +2371,66 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-easyobject-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-easyobject-uoeasyobjectname--uoeasyobjectany"></a>
+#### `UO.EasyObject(name)` — `UO.EasyObject(Any)`
+
+**Параметри:** `name` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-D#helper-dd4b65ede3d144f8).
+- [`InjectionScript.Runtime.State.RuntimeDictionary.Set`](Runtime-Helpers-7#helper-7a1287893d4f497e): `state.Objects.Set(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastObject`](Runtime-Helpers-9#helper-90260f15826fa88b): `bridge.GetLastObject()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "easyobject":
+
+                    if (arguments.Length > 1) state.Objects.Set(Text(0), Arg(1));
+
+                    else if (arguments.Length > 0) state.Objects.Set(Text(0), bridge.GetLastObject());
+
+                    break;
+```
+
+<a name="uo-easyobject-uoeasyobjectname-object--uoeasyobjectanyany"></a>
+#### `UO.EasyObject(name, object)` — `UO.EasyObject(Any,Any)`
+
+**Параметри:** `name` (Any), `object` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-D#helper-dd4b65ede3d144f8).
+- [`InjectionScript.Runtime.State.RuntimeDictionary.Set`](Runtime-Helpers-7#helper-7a1287893d4f497e): `state.Objects.Set(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastObject`](Runtime-Helpers-9#helper-90260f15826fa88b): `bridge.GetLastObject()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "easyobject":
+
+                    if (arguments.Length > 1) state.Objects.Set(Text(0), Arg(1));
+
+                    else if (arguments.Length > 0) state.Objects.Set(Text(0), bridge.GetLastObject());
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1735,9 +2443,9 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.EmptyContainer(object? arg0);
-int UO.EmptyContainer(object? arg0, object? arg1);
-int UO.EmptyContainer(object? arg0, object? arg1, object? arg2);
+int UO.EmptyContainer(object? delay);
+int UO.EmptyContainer(object? delay, object? source);
+int UO.EmptyContainer(object? delay, object? source, object? destination);
 ```
 
 Переносить весь прямий вміст скрині, сумки або трупа у заданий контейнер. Перший параметр завжди затримка у мілісекундах. Якщо джерело не вказано, з'являється локальний приціл: виберіть вихідний контейнер. За замовчуванням — рюкзак поточного персонажа.
@@ -1812,8 +2520,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Print виводить клієнтський результат надсилання, не кількість предметів і не підтвердження сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var source = "0x40001234";
     var sent = UO.EmptyContainer(350, source);
@@ -1832,7 +2540,7 @@ async Task<object?> RunScenarioAsync()
 - Імена повинні вказувати на різні контейнери. Скасований AddObject видаляє колишнє значення свого імені, тому стара сумка не використовується випадково.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1849,7 +2557,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print("Select source");
         UO.AddObject("source_bag");
@@ -1886,14 +2594,73 @@ UO.EmptyContainer(500, "lastcontainer", destination);
 - Esc повертає sent=0 без перенесення. Якщо storage невідомий або немає, інший контейнер автоматично не вибирається.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddObject("storage", "0x40005678");
     var sent = UO.EmptyContainer(350, 0, "storage");
     return null;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-emptycontainer-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-emptycontainer-uoemptycontainerdelay--uoemptycontainerany"></a>
+#### `UO.EmptyContainer(delay)` — `UO.EmptyContainer(Any)`
+
+**Параметри:** `delay` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-E#helper-e1e7ce7533942a32).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteEmptyContainer`](Runtime-Helpers-2#helper-2dc73ae83515b4f2): `ExecuteEmptyContainer(arguments)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "emptycontainer": return ExecuteEmptyContainer(arguments);
+```
+
+<a name="uo-emptycontainer-uoemptycontainerdelay-source--uoemptycontaineranyany"></a>
+#### `UO.EmptyContainer(delay, source)` — `UO.EmptyContainer(Any,Any)`
+
+**Параметри:** `delay` (Any), `source` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-E#helper-e1e7ce7533942a32).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteEmptyContainer`](Runtime-Helpers-2#helper-2dc73ae83515b4f2): `ExecuteEmptyContainer(arguments)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "emptycontainer": return ExecuteEmptyContainer(arguments);
+```
+
+<a name="uo-emptycontainer-uoemptycontainerdelay-source-destination--uoemptycontaineranyanyany"></a>
+#### `UO.EmptyContainer(delay, source, destination)` — `UO.EmptyContainer(Any,Any,Any)`
+
+**Параметри:** `delay` (Any), `source` (Any), `destination` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-E#helper-e1e7ce7533942a32).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteEmptyContainer`](Runtime-Helpers-2#helper-2dc73ae83515b4f2): `ExecuteEmptyContainer(arguments)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "emptycontainer": return ExecuteEmptyContainer(arguments);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1906,7 +2673,7 @@ async Task<object?> RunScenarioAsync()
 ### C#-сигнатури
 
 ```csharp
-int UO.Exists(object? arg0);
+int UO.Exists(object? id);
 ```
 
 Перевіряє наявність невидаленого об’єкта в локальному світі клієнта.
@@ -1915,7 +2682,6 @@ int UO.Exists(object? arg0);
 ### Параметри
 
 - `id` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває.
-- `ObjID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває.
 
 <a name="uo-exists-повернене-значення"></a>
 ### Повернене значення
@@ -2008,7 +2774,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Тільки наступна перевірка повідомляє про наявність цього serial у поточному локальному світі.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2025,7 +2791,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var serial = UO.GetSerial("1073746484");
         UO.Print("Serial: " + serial);
@@ -2035,6 +2801,49 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-exists-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-exists-uoexistsid--uoexistsinteger"></a>
+#### `UO.Exists(id)` — `UO.Exists(Integer)`
+
+**Параметри:** `id` (Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Exists`](Runtime-Helpers-6#helper-6fc26f41fe0801c4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](Runtime-Helpers-5#helper-55a39ddd7420e4b6): `bridge.Exists(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Exists(int id) => bridge.Exists(id);
+```
+
+<a name="uo-exists-uoexistsid--uoexistsstring"></a>
+#### `UO.Exists(id)` — `UO.Exists(String)`
+
+**Параметри:** `id` (Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Exists`](Runtime-Helpers-9#helper-9b01f9bd1963d6a2).
+- [`InjectionScript.Runtime.InjectionApiUO.Exists`](Runtime-Helpers-6#helper-6fc26f41fe0801c4): `Exists(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Exists(string id) => Exists(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2047,7 +2856,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.Forget(object? arg0);
+void UO.Forget(object? name);
 ```
 
 Без повідомлення видаляє збережене ім'я Runtime Objects.
@@ -2104,8 +2913,8 @@ UO.Forget("temporary");
 - Відсутнє ім'я не допускається.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Forget("missing-example-name");
     return null;
@@ -2120,7 +2929,7 @@ async Task<object?> RunScenarioAsync()
 - Видалення відноситься до точного рядка name.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2137,7 +2946,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var name = "temporary";
         UO.EasyObject(name, UO.Self());
@@ -2146,6 +2955,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-forget-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-forget-uoforgetname--uoforgetany"></a>
+#### `UO.Forget(name)` — `UO.Forget(Any)`
+
+**Параметри:** `name` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-D#helper-d3a33f11dfa9fd9d).
+- [`InjectionScript.Runtime.State.RuntimeDictionary.Remove`](Runtime-Helpers-C#helper-c398e54996674988): `state.Objects.Remove(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "forget": if (arguments.Length > 0) state.Objects.Remove(Text(0)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2158,7 +2993,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetAltName(object? arg0);
+dynamic UO.GetAltName(object? objID);
 ```
 
 Читає відомий клієнту титул персонажа: наприклад, професію чи підпис після імені.
@@ -2166,7 +3001,7 @@ dynamic UO.GetAltName(object? arg0);
 <a name="uo-getaltname-параметри"></a>
 ### Параметри
 
-- `ObjID` — Обов'язковий serial/ID об'єкта, не type і не cliloc. Допускається int, десятковий/hex-рядок, self, backpack, lasttarget, finditem або ім'я AddObject. 0 означає відсутність об'єкта.
+- `objID` — Обов'язковий serial/ID об'єкта, не type і не cliloc. Допускається int, десятковий/hex-рядок, self, backpack, lasttarget, finditem або ім'я AddObject. 0 означає відсутність об'єкта.
 
 <a name="uo-getaltname-повернене-значення"></a>
 ### Повернене значення
@@ -2219,8 +3054,8 @@ UO.Print(title);
 - Ціль-предмет не має поля Title і дасть порожній рядок.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("lasttarget");
     if (Truth(UO.Exists(id)))
@@ -2247,7 +3082,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Сервер може відповісти пізніше або не передати титул. Зберігайте обробку порожнього рядка.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2264,7 +3099,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.GetSerial("lasttarget");
         if (Truth(UO.Exists(id)))
@@ -2281,6 +3116,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getaltname-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getaltname-uogetaltnameobjid--uogetaltnameany"></a>
+#### `UO.GetAltName(objID)` — `UO.GetAltName(Any)`
+
+**Параметри:** `objID` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-0#helper-05c7e88d15fedf6b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetAltName`](Runtime-Helpers-2#helper-2fc6d2aa3b88d988): `bridge.GetAltName(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getaltname": return new InjectionValue(bridge.GetAltName(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getcolor"></a>
@@ -2293,7 +3154,7 @@ class ScriptScenario
 
 ```csharp
 string UO.GetColor();
-string UO.GetColor(object? arg0);
+string UO.GetColor(object? id);
 ```
 
 Читає hue об'єкта і форматує його як шістнадцятковий рядок.
@@ -2353,8 +3214,8 @@ UO.Print(hue);
 - match - знайдений serial або порожній рядок. Колір не замінює type.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var sample = UO.GetSerial("lastobject");
     if (Truth(UO.Exists(sample)))
@@ -2380,7 +3241,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Нульовий hue сам по собі не повідомляє, чи є персонаж у світі.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2397,7 +3258,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var hue = UO.Hex2Int(UO.GetColor("self"));
         if (Truth(hue == 0))
@@ -2412,6 +3273,51 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getcolor-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getcolor-uogetcolor--uogetcolor"></a>
+#### `UO.GetColor()` — `UO.GetColor()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetColor`](Runtime-Helpers-A#helper-a117d7a67f05eab0).
+- [`InjectionScript.Runtime.InjectionApiUO.GetColor`](Runtime-Helpers-4#helper-49b7f200a40f5edb): `GetColor(new InjectionValue(bridge.Self))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetColor() => GetColor(new InjectionValue(bridge.Self));
+```
+
+<a name="uo-getcolor-uogetcolorid--uogetcolorany"></a>
+#### `UO.GetColor(id)` — `UO.GetColor(Any)`
+
+**Параметри:** `id` (Any)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetColor`](Runtime-Helpers-4#helper-49b7f200a40f5edb).
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](Runtime-Helpers-6#helper-622a4c7af2221548): `NumberConversions.ToHex((short)bridge.GetColor(GetObject(id)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetColor`](Runtime-Helpers-1#helper-1ed7aa08d9d714bb): `bridge.GetColor(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetColor(InjectionValue id) => NumberConversions.ToHex((short)bridge.GetColor(GetObject(id)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getflags"></a>
@@ -2423,7 +3329,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.GetFlags(object? arg0);
+int UO.GetFlags(object? id);
 ```
 
 Читає бітову маску Entity.Flags з відомого локального об'єкта.
@@ -2480,8 +3386,8 @@ UO.Print(Convert.ToString(flags));
 - Перевірка Exists вирізняє відсутню модель.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.LastTarget();
     if (Truth(UO.Exists(id)))
@@ -2504,7 +3410,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Нульовий serial зазвичай не відповідає Entity і повертає 0.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2521,7 +3427,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var flags = UO.GetFlags(0);
         UO.Print(Convert.ToString(flags));
@@ -2529,6 +3435,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getflags-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getflags-uogetflagsid--uogetflagsany"></a>
+#### `UO.GetFlags(id)` — `UO.GetFlags(Any)`
+
+**Параметри:** `id` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFlags`](Runtime-Helpers-3#helper-3927ec42cdd5cad2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFlags`](Runtime-Helpers-6#helper-6bd5b8fe6baef9ce): `bridge.GetFlags(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetFlags(InjectionValue id) => bridge.GetFlags(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2542,7 +3474,7 @@ class ScriptScenario
 
 ```csharp
 string UO.GetGraphic();
-string UO.GetGraphic(object? arg0);
+string UO.GetGraphic(object? id);
 ```
 
 Читає graphic предмет або body персонаж і повертає його в шістнадцятковому тексті.
@@ -2608,8 +3540,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - body — код зовнішнього вигляду персонажа, а чи не його serial.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var body = UO.GetGraphic();
     UO.Print("Body graphic: " + body);
@@ -2626,7 +3558,7 @@ async Task<object?> RunScenarioAsync()
 - -1 допускає будь-який колір, backpack задає область пошуку. sameType знову є serial.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2643,7 +3575,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var graphic = UO.GetGraphic("lastobject");
         var sameType = UO.FindType(graphic, -1, "backpack");
@@ -2659,6 +3591,67 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgraphic-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getgraphic-uogetgraphic--uogetgraphic"></a>
+#### `UO.GetGraphic()` — `UO.GetGraphic()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetGraphics`](Runtime-Helpers-F#helper-f963441b411eda08).
+- [`InjectionScript.Runtime.InjectionApiUO.GetGraphics`](Runtime-Helpers-3#helper-3a7f7a6a10f3a52f): `GetGraphics(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetGraphics() => GetGraphics(bridge.Self);
+```
+
+<a name="uo-getgraphic-uogetgraphicid--uogetgraphicinteger"></a>
+#### `UO.GetGraphic(id)` — `UO.GetGraphic(Integer)`
+
+**Параметри:** `id` (Integer/String)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetGraphics`](Runtime-Helpers-3#helper-3a7f7a6a10f3a52f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGraphics`](Runtime-Helpers-2#helper-25bd7917ecaf6417): `bridge.GetGraphics(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetGraphics(int id) => $"0x{bridge.GetGraphics(id):X4}";
+```
+
+<a name="uo-getgraphic-uogetgraphicid--uogetgraphicstring"></a>
+#### `UO.GetGraphic(id)` — `UO.GetGraphic(String)`
+
+**Параметри:** `id` (Integer/String)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetGraphics`](Runtime-Helpers-7#helper-721b1565cbfbcc77).
+- [`InjectionScript.Runtime.InjectionApiUO.GetGraphics`](Runtime-Helpers-3#helper-3a7f7a6a10f3a52f): `GetGraphics(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetGraphics(string id) => GetGraphics(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getlayer"></a>
@@ -2671,7 +3664,7 @@ class ScriptScenario
 
 ```csharp
 string UO.GetLayer();
-string UO.GetLayer(object? arg0);
+string UO.GetLayer(object? id);
 ```
 
 <a name="uo-getlayer-параметри"></a>
@@ -2735,8 +3728,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Перевіряється канонічне ім'я Bpack, а чи не аліас Backpack.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var layer = UO.GetLayer("backpack");
     if (Truth(layer == "Bpack"))
@@ -2763,7 +3756,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Invalid означає нульовий шар. Саме собою це не доводить відсутність предмета: предмет у сумці теж не екіпірований.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2780,7 +3773,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var layer = UO.GetLayer("lastobject");
         if (Truth(layer == "Invalid"))
@@ -2799,6 +3792,51 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getlayer-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getlayer-uogetlayer--uogetlayer"></a>
+#### `UO.GetLayer()` — `UO.GetLayer()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetLayer`](Runtime-Helpers-5#helper-5a8ffc9d0e17bfde).
+- [`InjectionScript.Runtime.InjectionApiUO.GetLayer`](Runtime-Helpers-7#helper-731645e8f7334e3c): `GetLayer(new InjectionValue(bridge.Self))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetLayer() => GetLayer(new InjectionValue(bridge.Self));
+```
+
+<a name="uo-getlayer-uogetlayerid--uogetlayerany"></a>
+#### `UO.GetLayer(id)` — `UO.GetLayer(Any)`
+
+**Параметри:** `id` (Any)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetLayer`](Runtime-Helpers-7#helper-731645e8f7334e3c).
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertLayer`](Runtime-Helpers-F#helper-f2f5e82fcd56a770): `ConvertLayer(bridge.GetLayer(GetObject(id)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLayer`](Runtime-Helpers-A#helper-a622243a4c42b56c): `bridge.GetLayer(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetLayer(InjectionValue id) => ConvertLayer(bridge.GetLayer(GetObject(id)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getlocked"></a>
@@ -2810,7 +3848,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.GetLocked(object? arg0);
+int UO.GetLocked(object? id);
 ```
 
 Перевіряє параліч mobile.
@@ -2819,8 +3857,6 @@ int UO.GetLocked(object? arg0);
 ### Параметри
 
 - `id` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Аргумент обов'язковий; для себе передайте self.
-- `ObjID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Аргумент обов'язковий; для себе передайте self.
-- `MobID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Аргумент обов'язковий; для себе передайте self.
 
 <a name="uo-getlocked-повернене-значення"></a>
 ### Повернене значення
@@ -2877,8 +3913,8 @@ UO.Print("Paralyzed: " + Convert.ToString(paralyzed));
 - Результат відноситься до поля IsParalyzed. Дані оновлюються лише після отримання відповідного стану клієнтом.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.IsNPC(target)))
@@ -2952,6 +3988,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getlocked-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getlocked-uogetlockedid--uogetlockedany"></a>
+#### `UO.GetLocked(id)` — `UO.GetLocked(Any)`
+
+**Параметри:** `id` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetLocked`](Runtime-Helpers-4#helper-44f0788249c91f56).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetLocked(InjectionValue id) => bridge.GetLocked(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getname"></a>
@@ -2964,7 +4026,7 @@ class ScriptScenario
 
 ```csharp
 string UO.GetName();
-string UO.GetName(object? arg0);
+string UO.GetName(object? id);
 ```
 
 Читає відоме клієнту ім'я предмета чи персонажа.
@@ -2973,7 +4035,6 @@ string UO.GetName(object? arg0);
 ### Параметри
 
 - `id` — Serial/ID об'єкта, а не graphic/type. Число, hex-рядок, стандартне ім'я self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse або ім'я AddObject. Аліас має бути встановлений; існування перевіряється Exists. У зареєстрованій формі без аргументів використається self.
-- `ObjID` — Serial/ID об'єкта, а не graphic/type. Число, hex-рядок, стандартне ім'я self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse або ім'я AddObject. Аліас має бути встановлений; існування перевіряється Exists. У зареєстрованій формі без аргументів використається self.
 
 <a name="uo-getname-повернене-значення"></a>
 ### Повернене значення
@@ -3025,8 +4086,8 @@ UO.Print(name);
 - Порожнє ім'я не доводить відсутність об'єкта: спочатку могла прийти інформація про serial без імені.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var name = UO.GetName("lasttarget");
     if (Truth(name == ""))
@@ -3053,7 +4114,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Ім'я задає сервер і може бути локалізовано. Для відбору за графічним типом використовуйте FindType/GetGraphic.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3070,7 +4131,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var name = UO.GetName("lastobject");
         if (Truth(Convert.ToString(name) == "gold"))
@@ -3085,6 +4146,87 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getname-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getname-uogetname--uogetname"></a>
+#### `UO.GetName()` — `UO.GetName()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetName`](Runtime-Helpers-9#helper-9170ed8d05c0fee2).
+- [`InjectionScript.Runtime.InjectionApiUO.GetName`](Runtime-Helpers-B#helper-b0effe3373382b8d): `GetName("self")`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetName() => GetName("self");
+```
+
+<a name="uo-getname-uogetnameid--uogetnameany"></a>
+#### `UO.GetName(id)` — `UO.GetName(Any)`
+
+**Параметри:** `id` (Any/Integer/String)
+
+**Результат:** `string` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-9#helper-91dd5170c7dc3a97).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getname":
+
+                case "charname": return new InjectionValue(bridge.GetName(Arg(0, bridge.Self)));
+```
+
+<a name="uo-getname-uogetnameid--uogetnameinteger"></a>
+#### `UO.GetName(id)` — `UO.GetName(Integer)`
+
+**Параметри:** `id` (Any/Integer/String)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetName`](Runtime-Helpers-C#helper-c7c70e739cf45b1d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetName(int id) => bridge.GetName(id);
+```
+
+<a name="uo-getname-uogetnameid--uogetnamestring"></a>
+#### `UO.GetName(id)` — `UO.GetName(String)`
+
+**Параметри:** `id` (Any/Integer/String)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetName`](Runtime-Helpers-B#helper-b0effe3373382b8d).
+- [`InjectionScript.Runtime.InjectionApiUO.GetName`](Runtime-Helpers-C#helper-c7c70e739cf45b1d): `GetName(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetName(string id) => GetName(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getquantity"></a>
@@ -3096,7 +4238,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.GetQuantity(object? arg0);
+int UO.GetQuantity(object? id);
 ```
 
 Читає кількість одиниць у одному стеку предмета.
@@ -3105,7 +4247,6 @@ int UO.GetQuantity(object? arg0);
 ### Параметри
 
 - `id` — Serial/ID об'єкта, а не graphic/type. Число, hex-рядок, стандартне ім'я self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse або ім'я AddObject. Аліас має бути встановлений; існування перевіряється Exists. У зареєстрованій формі без аргументів використається self. Для цієї команди id обов'язковий.
-- `ObjID` — Serial/ID об'єкта, а не graphic/type. Число, hex-рядок, стандартне ім'я self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse або ім'я AddObject. Аліас має бути встановлений; існування перевіряється Exists. У зареєстрованій формі без аргументів використається self. Для цієї команди id обов'язковий.
 
 <a name="uo-getquantity-повернене-значення"></a>
 ### Повернене значення
@@ -3163,8 +4304,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 50 означає одиниці в даному стеку. Тут не підраховуються 50 окремих items.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var sample = UO.GetSerial("lastobject");
     if (Truth(UO.Exists(sample)))
@@ -3190,7 +4331,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Числа можуть відрізнятися. MassMove quantity обмежує цілі items, включаючи стоси.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3207,7 +4348,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var item = UO.FindType(0x0EED, -1, "backpack");
         var stacks = UO.FindCount();
@@ -3225,6 +4366,67 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getquantity-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getquantity-uogetquantityid--uogetquantityany"></a>
+#### `UO.GetQuantity(id)` — `UO.GetQuantity(Any)`
+
+**Параметри:** `id` (Any/Integer/String)
+
+**Результат:** `int` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-5#helper-58cc05a6e2682fcf).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetQuantity`](Runtime-Helpers-0#helper-0d54b184a9e6f7a0): `bridge.GetQuantity(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getquantity": return new InjectionValue(bridge.GetQuantity(Arg(0)));
+```
+
+<a name="uo-getquantity-uogetquantityid--uogetquantityinteger"></a>
+#### `UO.GetQuantity(id)` — `UO.GetQuantity(Integer)`
+
+**Параметри:** `id` (Any/Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetQuantity`](Runtime-Helpers-D#helper-db36dc7962fed657).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetQuantity`](Runtime-Helpers-0#helper-0d54b184a9e6f7a0): `bridge.GetQuantity(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetQuantity(int id) => bridge.GetQuantity(id);
+```
+
+<a name="uo-getquantity-uogetquantityid--uogetquantitystring"></a>
+#### `UO.GetQuantity(id)` — `UO.GetQuantity(String)`
+
+**Параметри:** `id` (Any/Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetQuantity`](Runtime-Helpers-0#helper-0218717cf47a5805).
+- [`InjectionScript.Runtime.InjectionApiUO.GetQuantity`](Runtime-Helpers-D#helper-db36dc7962fed657): `GetQuantity(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetQuantity(string id) => GetQuantity(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getserial"></a>
@@ -3237,7 +4439,7 @@ class ScriptScenario
 
 ```csharp
 string UO.GetSerial();
-string UO.GetSerial(object? arg0);
+string UO.GetSerial(object? id);
 ```
 
 Дозволяє ім'я об'єкта в його serial і форматує serial як hex-рядок.
@@ -3296,8 +4498,8 @@ UO.Print(serial);
 - Exists перевіряє наявність об'єкта, GetName читає його відоме ім'я клієнта.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var serial = UO.GetSerial("lasttarget");
     if (Truth(UO.Exists(serial)))
@@ -3324,7 +4526,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Результат 0x40001234 показує форматування. Це приклад числа; він не створює об’єкт і не гарантує його наявність.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3341,7 +4543,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var serial = UO.GetSerial("1073746484");
         UO.Print(serial);
@@ -3349,6 +4551,50 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getserial-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getserial-uogetserial--uogetserial"></a>
+#### `UO.GetSerial()` — `UO.GetSerial()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetSerial`](Runtime-Helpers-0#helper-07f22fdbc32123e6).
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetSerial() => NumberConversions.ToHex(bridge.Self);
+```
+
+<a name="uo-getserial-uogetserialid--uogetserialstring"></a>
+#### `UO.GetSerial(id)` — `UO.GetSerial(String)`
+
+**Параметри:** `id` (String)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetSerial`](Runtime-Helpers-F#helper-f6aaa9b12f9ebb7d).
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetSerial(string id) => NumberConversions.ToHex(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3361,7 +4607,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetTooltip(object? arg0);
+dynamic UO.GetTooltip(object? objID);
 ```
 
 Читає готовий текст властивостей об'єкта з OPL. GetTooltip та GetCliloc є синонімами.
@@ -3369,7 +4615,7 @@ dynamic UO.GetTooltip(object? arg0);
 <a name="uo-gettooltip-параметри"></a>
 ### Параметри
 
-- `ObjID` — Обов'язковий serial/ID об'єкта, не type і не cliloc. Допускається int, десятковий/hex-рядок, self, backpack, lasttarget, finditem або ім'я AddObject. 0 означає відсутність об'єкта.
+- `objID` — Обов'язковий serial/ID об'єкта, не type і не cliloc. Допускається int, десятковий/hex-рядок, self, backpack, lasttarget, finditem або ім'я AddObject. 0 означає відсутність об'єкта.
 
 <a name="uo-gettooltip-повернене-значення"></a>
 ### Повернене значення
@@ -3427,8 +4673,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Порожній рядок обробляється окремо; автоматично повторювати запит у нескінченному циклі не потрібно.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.GetTooltip("lasttarget");
     if (Truth(text == ""))
@@ -3455,7 +4701,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - saved не зміниться автоматично, якщо властивості на сервері пізніше зміняться.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3472,7 +4718,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.GetSerial("lasttarget");
         var saved = UO.GetTooltip(id);
@@ -3485,6 +4731,36 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gettooltip-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-gettooltip-uogettooltipobjid--uogettooltipany"></a>
+#### `UO.GetTooltip(objID)` — `UO.GetTooltip(Any)`
+
+**Параметри:** `objID` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-F#helper-fcebda33d6606690).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTooltip`](Runtime-Helpers-A#helper-a6274cedb9841759): `bridge.GetTooltip(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getcliloc":
+
+                case "gettooltip":
+
+                    return new InjectionValue(bridge.GetTooltip(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gettooltiprec"></a>
@@ -3496,7 +4772,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetTooltipRec(object? arg0);
+dynamic UO.GetTooltipRec(object? objID);
 ```
 
 Читає структуровані властивості: cliloc ID та параметри кожного запису OPL.
@@ -3504,7 +4780,7 @@ dynamic UO.GetTooltipRec(object? arg0);
 <a name="uo-gettooltiprec-параметри"></a>
 ### Параметри
 
-- `ObjID` — Обов'язковий serial/ID об'єкта, не type і не cliloc. Допускається int, десятковий/hex-рядок, self, backpack, lasttarget, finditem або ім'я AddObject. 0 означає відсутність об'єкта.
+- `objID` — Обов'язковий serial/ID об'єкта, не type і не cliloc. Допускається int, десятковий/hex-рядок, self, backpack, lasttarget, finditem або ім'я AddObject. 0 означає відсутність об'єкта.
 
 <a name="uo-gettooltiprec-повернене-значення"></a>
 ### Повернене значення
@@ -3566,8 +4842,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Параметри зберігають порядок. Не передавайте весь ряд замість масиву параметрів.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var rows = UO.GetTooltipRec("lasttarget");
     var i = 0;
@@ -3595,7 +4871,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Перед Val перевіряються число параметрів та числовий формат. Параметр може бути текстом або посиланням #cliloc.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3612,7 +4888,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var rows = UO.GetTooltipRec("lasttarget");
         var wanted = 1060401;
@@ -3642,6 +4918,44 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gettooltiprec-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-gettooltiprec-uogettooltiprecobjid--uogettooltiprecany"></a>
+#### `UO.GetTooltipRec(objID)` — `UO.GetTooltipRec(Any)`
+
+**Параметри:** `objID` (Any)
+
+**Результат:** `dynamic` / `Array`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-4#helper-4d5a2ca7814a1250).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTooltipRecords`](Runtime-Helpers-F#helper-f1fa2dac15e6c48d): `bridge.GetTooltipRecords(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "gettooltiprec":
+
+                    return new InjectionValue(bridge.GetTooltipRecords(Arg(0)).Select(entry =>
+
+                        new InjectionValue(new[]
+
+                        {
+
+                            new InjectionValue(entry.ClilocID),
+
+                            new InjectionValue(entry.Parameters.Select(value => new InjectionValue(value)).ToArray())
+
+                        })).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gettype"></a>
@@ -3653,7 +4967,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetType(object? arg0);
+dynamic UO.GetType(object? objID);
 ```
 
 Читає числові graphic предмет або body персонажа.
@@ -3716,8 +5030,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Convert.ToString форматує повернене число для виведення.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var graphic = UO.GetType("backpack");
     UO.Print("Backpack type: " + Convert.ToString(graphic));
@@ -3734,7 +5048,7 @@ async Task<object?> RunScenarioAsync()
 - Exists повертає логічне 1/0; GetType повертає номер graphic.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3751,7 +5065,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var item = UO.FindType(0x0EED, -1, "backpack");
         if (Truth(item != ""))
@@ -3769,6 +5083,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gettype-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-gettype-uogettypeobjid--uogettypeany"></a>
+#### `UO.GetType(objID)` — `UO.GetType(Any)`
+
+**Параметри:** `objID` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-5#helper-5515e7422f2a4933).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGraphics`](Runtime-Helpers-2#helper-25bd7917ecaf6417): `bridge.GetGraphics(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "gettype": return new InjectionValue(bridge.GetGraphics(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-grab"></a>
@@ -3781,10 +5121,10 @@ class ScriptScenario
 
 ```csharp
 int UO.Grab();
-int UO.Grab(object? arg0);
-int UO.Grab(object? arg0, object? arg1);
-int UO.Grab(object? arg0, object? arg1, object? arg2);
-int UO.Grab(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.Grab(object? id);
+int UO.Grab(object? amount, object? id);
+int UO.Grab(object? amount, object? item, object? container);
+int UO.Grab(object? amount, object? item, object? container, object? timeout);
 ```
 
 Переносить предмет у заданий/приймальний контейнер або відкриває вибір предмета.
@@ -3794,9 +5134,8 @@ int UO.Grab(object? arg0, object? arg1, object? arg2, object? arg3);
 
 - `id` — Serial/аліас предмета. Без аргументів розпочинається інтерактивний вибір; з одним аргументом береться рівно 1 одиниця цього предмета.
 - `item` — Serial/аліас предмета. Без аргументів розпочинається інтерактивний вибір; з одним аргументом береться рівно 1 одиниця цього предмета.
-- `ObjID` — Serial/аліас предмета. Без аргументів розпочинається інтерактивний вибір; з одним аргументом береться рівно 1 одиниця цього предмета.
+- `id / item` — Serial/аліас предмета. Без аргументів розпочинається інтерактивний вибір; з одним аргументом береться рівно 1 одиниця цього предмета.
 - `amount` - У формах 2..4 - кількість першим аргументом, потім item. 0 означає весь стек за правилами MoveItem; не змінюйте порядок із формою Grab(item).
-- `Count` - У формах 2..4 - кількість першим аргументом, потім item. 0 означає весь стек за правилами MoveItem; не змінюйте порядок із формою Grab(item).
 - `container` — Тільки форми 3/4: явне призначення. Без нього — state. ReceivingContainer, якщо > 0, інакше backpack. Рядки self/my/backpack у призначенні означають рюкзак; ground - Землю.
 - `timeout` — Тільки форма 4, мілісекунди. Передається в CompactMoveItem з очікуванням на підтвердження; координати ground беруться з self, контейнера - 0xFFFF/0xFFFF/0.
 
@@ -3849,8 +5188,8 @@ UO.Print(accepted);
 - CompactGrab зберігає історичну форму Grab(item)=1 одиниця. Форми без timeout використовують CompactMoveItem без примусового очікування підтвердження; форма з timeout задає UO.Wait=true.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("lastobject")))
     {
@@ -3871,7 +5210,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Serial 0 відразу дає 0. Недозволені/невідповідні об'єкти перевіряються далі шляхом MoveItem. Серверні правила, stack amount та поточний контейнер впливають на результат. Три/чотири аргументи не є координатами drop.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3888,7 +5227,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Exists("lastobject")))
         {
@@ -3902,6 +5241,154 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-grab-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-grab-uograb--uograb"></a>
+#### `UO.Grab()` — `UO.Grab()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Grab`](Runtime-Helpers-1#helper-1f5633265a73bcf9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveGrabTarget`](Runtime-Helpers-9#helper-94efdc1846dbdcf6): `bridge.RequestInteractiveGrabTarget()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Grab() => bridge.RequestInteractiveGrabTarget();
+```
+
+<a name="uo-grab-uograbid--uograbany"></a>
+#### `UO.Grab(id)` — `UO.Grab(Any)`
+
+**Параметри:** `id` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Grab`](Runtime-Helpers-7#helper-788f5e1f7de35554).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGrab`](Runtime-Helpers-9#helper-9a437a5b5760ecd5): `CompactGrab(new[] { id })`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Grab(InjectionValue id) => CompactGrab(new[] { id });
+```
+
+<a name="uo-grab-uograbamount-id--uograbanyany"></a>
+#### `UO.Grab(amount, id)` — `UO.Grab(Any,Any)`
+
+**Параметри:** `amount` (Any/Integer/String), `id` (Any/Integer/String)
+
+**Результат:** `int` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-1#helper-122342286e4d804c).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGrab`](Runtime-Helpers-9#helper-9a437a5b5760ecd5): `CompactGrab(arguments)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "grab": return new InjectionValue(CompactGrab(arguments));
+```
+
+<a name="uo-grab-uograbamount-id--uograbintegerinteger"></a>
+#### `UO.Grab(amount, id)` — `UO.Grab(Integer,Integer)`
+
+**Параметри:** `amount` (Any/Integer/String), `id` (Any/Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Grab`](Runtime-Helpers-9#helper-9de25da214ad407a).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGrab`](Runtime-Helpers-9#helper-9a437a5b5760ecd5): `CompactGrab(new[] { new InjectionValue(amount), new InjectionValue(id) })`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Grab(int amount, int id) => CompactGrab(new[] { new InjectionValue(amount), new InjectionValue(id) });
+```
+
+<a name="uo-grab-uograbamount-id--uograbintegerstring"></a>
+#### `UO.Grab(amount, id)` — `UO.Grab(Integer,String)`
+
+**Параметри:** `amount` (Any/Integer/String), `id` (Any/Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Grab`](Runtime-Helpers-2#helper-2a5f4d88b41ec552).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGrab`](Runtime-Helpers-9#helper-9a437a5b5760ecd5): `CompactGrab(new[] { new InjectionValue(amount), new InjectionValue(id) })`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Grab(int amount, string id) => CompactGrab(new[] { new InjectionValue(amount), new InjectionValue(id) });
+```
+
+<a name="uo-grab-uograbamount-id--uograbstringstring"></a>
+#### `UO.Grab(amount, id)` — `UO.Grab(String,String)`
+
+**Параметри:** `amount` (Any/Integer/String), `id` (Any/Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Grab`](Runtime-Helpers-C#helper-cb7addcb2c79b773).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGrab`](Runtime-Helpers-9#helper-9a437a5b5760ecd5): `CompactGrab(new[] { new InjectionValue(amount), new InjectionValue(id) })`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Grab(string amount, string id) => CompactGrab(new[] { new InjectionValue(amount), new InjectionValue(id) });
+```
+
+<a name="uo-grab-uograbamount-item-container--uograbanyanyany"></a>
+#### `UO.Grab(amount, item, container)` — `UO.Grab(Any,Any,Any)`
+
+**Параметри:** `amount` (Any), `item` (Any), `container` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](Runtime-Helpers-A#helper-aecfe80af7fdacd9).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGrab`](Runtime-Helpers-9#helper-9a437a5b5760ecd5): `CompactGrab(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactGrab(values))
+```
+
+<a name="uo-grab-uograbamount-item-container-timeout--uograbanyanyanyany"></a>
+#### `UO.Grab(amount, item, container, timeout)` — `UO.Grab(Any,Any,Any,Any)`
+
+**Параметри:** `amount` (Any), `item` (Any), `container` (Any), `timeout` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](Runtime-Helpers-A#helper-aecfe80af7fdacd9).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGrab`](Runtime-Helpers-9#helper-9a437a5b5760ecd5): `CompactGrab(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactGrab(values))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-ismovable"></a>
@@ -3913,7 +5400,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.IsMovable(object? arg0);
+int UO.IsMovable(object? objID);
 ```
 
 Перевіряє локальні ознаки переносимості відомого предмета за правилами підбору Classic UO.
@@ -3921,7 +5408,7 @@ int UO.IsMovable(object? arg0);
 <a name="uo-ismovable-параметри"></a>
 ### Параметри
 
-- `ObjID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває.
+- `objID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває.
 
 <a name="uo-ismovable-повернене-значення"></a>
 ### Повернене значення
@@ -3979,8 +5466,8 @@ UO.Print("Locally movable 1/0: " + Convert.ToString(movable));
 - Навіть у разі movable=1 предмет може бути надто далеко. Позитивний результат не є роздільною здатністю сервера на перенесення.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var item = UO.GetSerial("lasttarget");
     if (Truth(UO.Exists(item)))
@@ -4006,7 +5493,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - IsMovable перевіряє предмет повністю. GetQuantity окремо читає число одиниць; результат IsMovable не замінює цей лічильник.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4023,7 +5510,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var item = UO.FindType(0x0EED, -1, "backpack");
         if (Truth(item != ""))
@@ -4042,6 +5529,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ismovable-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-ismovable-uoismovableobjid--uoismovableany"></a>
+#### `UO.IsMovable(objID)` — `UO.IsMovable(Any)`
+
+**Параметри:** `objID` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-0#helper-002b01986a2e192e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMovable`](Runtime-Helpers-A#helper-afe81d0015a0c741): `bridge.IsMovable(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "ismovable": return new InjectionValue(bridge.IsMovable(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isobjectexists"></a>
@@ -4053,7 +5566,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.IsObjectExists(object? arg0);
+int UO.IsObjectExists(object? objID);
 ```
 
 Перевіряє наявність невидаленого об’єкта в локальному світі клієнта.
@@ -4061,8 +5574,7 @@ int UO.IsObjectExists(object? arg0);
 <a name="uo-isobjectexists-параметри"></a>
 ### Параметри
 
-- `id` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває.
-- `ObjID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває.
+- `objID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває.
 
 <a name="uo-isobjectexists-повернене-значення"></a>
 ### Повернене значення
@@ -4155,7 +5667,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Тільки наступна перевірка повідомляє про наявність цього serial у поточному локальному світі.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4172,7 +5684,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var serial = UO.GetSerial("1073746484");
         UO.Print("Serial: " + serial);
@@ -4182,6 +5694,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isobjectexists-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-isobjectexists-uoisobjectexistsobjid--uoisobjectexistsany"></a>
+#### `UO.IsObjectExists(objID)` — `UO.IsObjectExists(Any)`
+
+**Параметри:** `objID` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-7#helper-77c6b6b10f4b9960).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](Runtime-Helpers-5#helper-55a39ddd7420e4b6): `bridge.Exists(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "isobjectexists": return new InjectionValue(bridge.Exists(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4254,8 +5792,8 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - Джерело поля: _world. LastObject. Команда не вибирає, не використовує та не атакує об'єкт.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.LastObject();
     if (Truth(id != 0) && Truth(UO.Exists(id)))
@@ -4277,7 +5815,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Читає поточний локальний стан. Пакету, target та автоматичного оновлення немає; окремі читання можуть бачити різні стани.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4294,7 +5832,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.LastObject();
         UO.Wait(500);
@@ -4304,6 +5842,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lastobject-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-lastobject-uolastobject--uolastobject"></a>
+#### `UO.LastObject()` — `UO.LastObject()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-E#helper-e28fdf8994b49265).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastObject`](Runtime-Helpers-9#helper-90260f15826fa88b): `bridge.GetLastObject()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "lastobject": return new InjectionValue(bridge.GetLastObject());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4316,12 +5879,12 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.MakeFakeItem(object? arg0);
-void UO.MakeFakeItem(object? arg0, object? arg1);
-void UO.MakeFakeItem(object? arg0, object? arg1, object? arg2);
-void UO.MakeFakeItem(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.MakeFakeItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-void UO.MakeFakeItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+void UO.MakeFakeItem(object? @type);
+void UO.MakeFakeItem(object? @type, object? serial);
+void UO.MakeFakeItem(object? @type, object? serial, object? count);
+void UO.MakeFakeItem(object? @type, object? serial, object? count, object? color);
+void UO.MakeFakeItem(object? @type, object? serial, object? count, object? color, object? x);
+void UO.MakeFakeItem(object? @type, object? serial, object? count, object? color, object? x, object? y);
 ```
 
 Створює чи змінює лише локальний предмет клієнта.
@@ -4383,8 +5946,8 @@ UO.MakeFakeItem(0x0E21);
 - CreateFakeItem вимагає Player та допустимий graphic/item serial. GetOrCreateItem повертає локальну модель; якщо вона у контейнері, видаляє зв'язок. Призначає ground container 0xFFFFFFFF, graphic/amount/hue/X/Y/Z, Layer.Invalid, AllowedToDraw=true, IsDamageable=false та IsMulti=false.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.MakeFakeItem(0x0E21, 0, 5, 0);
     return null;
@@ -4399,7 +5962,7 @@ async Task<object?> RunScenarioAsync()
 - Legacy-команда відкидає повернутий serial. При 0 виводить повідомлення про помилку. Сервер предмет не створює: дія не дає реального предмета, видобутку чи права перенесення. Для прикладу, залишайте serial=0.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4416,13 +5979,297 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.MakeFakeItem(0x0E21, 0, 1, 0, UO.GetX(), UO.GetY());
         return null;
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-makefakeitem-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-makefakeitem-uomakefakeitemtype--uomakefakeitemany"></a>
+#### `UO.MakeFakeItem(type)` — `UO.MakeFakeItem(Any)`
+
+**Параметри:** `type` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-0#helper-06f9a7d81282d353).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CreateFakeItem`](Runtime-Helpers-E#helper-eb0d0dbf66ecd61d): `bridge.CreateFakeItem(graphic, serial, amount, hue, x, y)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("MakeFakeItem: invalid graphic/serial or no active player.")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "makefakeitem":
+
+                {
+
+                    int graphic = Arg(0);
+
+                    int serial = Arg(1, 0);
+
+                    int amount = Arg(2, 1);
+
+                    int hue = Arg(3, 0);
+
+                    int x = Arg(4, bridge.GetX(bridge.Self));
+
+                    int y = Arg(5, bridge.GetY(bridge.Self));
+
+                    int createdSerial = bridge.CreateFakeItem(graphic, serial, amount, hue, x, y);
+
+                    if (createdSerial == 0)
+
+                        SystemMessage("MakeFakeItem: invalid graphic/serial or no active player.");
+
+                    break;
+
+                }
+```
+
+<a name="uo-makefakeitem-uomakefakeitemtype-serial--uomakefakeitemanyany"></a>
+#### `UO.MakeFakeItem(type, serial)` — `UO.MakeFakeItem(Any,Any)`
+
+**Параметри:** `type` (Any), `serial` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-0#helper-06f9a7d81282d353).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CreateFakeItem`](Runtime-Helpers-E#helper-eb0d0dbf66ecd61d): `bridge.CreateFakeItem(graphic, serial, amount, hue, x, y)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("MakeFakeItem: invalid graphic/serial or no active player.")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "makefakeitem":
+
+                {
+
+                    int graphic = Arg(0);
+
+                    int serial = Arg(1, 0);
+
+                    int amount = Arg(2, 1);
+
+                    int hue = Arg(3, 0);
+
+                    int x = Arg(4, bridge.GetX(bridge.Self));
+
+                    int y = Arg(5, bridge.GetY(bridge.Self));
+
+                    int createdSerial = bridge.CreateFakeItem(graphic, serial, amount, hue, x, y);
+
+                    if (createdSerial == 0)
+
+                        SystemMessage("MakeFakeItem: invalid graphic/serial or no active player.");
+
+                    break;
+
+                }
+```
+
+<a name="uo-makefakeitem-uomakefakeitemtype-serial-count--uomakefakeitemanyanyany"></a>
+#### `UO.MakeFakeItem(type, serial, count)` — `UO.MakeFakeItem(Any,Any,Any)`
+
+**Параметри:** `type` (Any), `serial` (Any), `count` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-0#helper-06f9a7d81282d353).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CreateFakeItem`](Runtime-Helpers-E#helper-eb0d0dbf66ecd61d): `bridge.CreateFakeItem(graphic, serial, amount, hue, x, y)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("MakeFakeItem: invalid graphic/serial or no active player.")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "makefakeitem":
+
+                {
+
+                    int graphic = Arg(0);
+
+                    int serial = Arg(1, 0);
+
+                    int amount = Arg(2, 1);
+
+                    int hue = Arg(3, 0);
+
+                    int x = Arg(4, bridge.GetX(bridge.Self));
+
+                    int y = Arg(5, bridge.GetY(bridge.Self));
+
+                    int createdSerial = bridge.CreateFakeItem(graphic, serial, amount, hue, x, y);
+
+                    if (createdSerial == 0)
+
+                        SystemMessage("MakeFakeItem: invalid graphic/serial or no active player.");
+
+                    break;
+
+                }
+```
+
+<a name="uo-makefakeitem-uomakefakeitemtype-serial-count-color--uomakefakeitemanyanyanyany"></a>
+#### `UO.MakeFakeItem(type, serial, count, color)` — `UO.MakeFakeItem(Any,Any,Any,Any)`
+
+**Параметри:** `type` (Any), `serial` (Any), `count` (Any), `color` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-0#helper-06f9a7d81282d353).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CreateFakeItem`](Runtime-Helpers-E#helper-eb0d0dbf66ecd61d): `bridge.CreateFakeItem(graphic, serial, amount, hue, x, y)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("MakeFakeItem: invalid graphic/serial or no active player.")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "makefakeitem":
+
+                {
+
+                    int graphic = Arg(0);
+
+                    int serial = Arg(1, 0);
+
+                    int amount = Arg(2, 1);
+
+                    int hue = Arg(3, 0);
+
+                    int x = Arg(4, bridge.GetX(bridge.Self));
+
+                    int y = Arg(5, bridge.GetY(bridge.Self));
+
+                    int createdSerial = bridge.CreateFakeItem(graphic, serial, amount, hue, x, y);
+
+                    if (createdSerial == 0)
+
+                        SystemMessage("MakeFakeItem: invalid graphic/serial or no active player.");
+
+                    break;
+
+                }
+```
+
+<a name="uo-makefakeitem-uomakefakeitemtype-serial-count-color-x--uomakefakeitemanyanyanyanyany"></a>
+#### `UO.MakeFakeItem(type, serial, count, color, x)` — `UO.MakeFakeItem(Any,Any,Any,Any,Any)`
+
+**Параметри:** `type` (Any), `serial` (Any), `count` (Any), `color` (Any), `x` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-0#helper-06f9a7d81282d353).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CreateFakeItem`](Runtime-Helpers-E#helper-eb0d0dbf66ecd61d): `bridge.CreateFakeItem(graphic, serial, amount, hue, x, y)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("MakeFakeItem: invalid graphic/serial or no active player.")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "makefakeitem":
+
+                {
+
+                    int graphic = Arg(0);
+
+                    int serial = Arg(1, 0);
+
+                    int amount = Arg(2, 1);
+
+                    int hue = Arg(3, 0);
+
+                    int x = Arg(4, bridge.GetX(bridge.Self));
+
+                    int y = Arg(5, bridge.GetY(bridge.Self));
+
+                    int createdSerial = bridge.CreateFakeItem(graphic, serial, amount, hue, x, y);
+
+                    if (createdSerial == 0)
+
+                        SystemMessage("MakeFakeItem: invalid graphic/serial or no active player.");
+
+                    break;
+
+                }
+```
+
+<a name="uo-makefakeitem-uomakefakeitemtype-serial-count-color-x-y--uomakefakeitemanyanyanyanyanyany"></a>
+#### `UO.MakeFakeItem(type, serial, count, color, x, y)` — `UO.MakeFakeItem(Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `type` (Any), `serial` (Any), `count` (Any), `color` (Any), `x` (Any), `y` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-0#helper-06f9a7d81282d353).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CreateFakeItem`](Runtime-Helpers-E#helper-eb0d0dbf66ecd61d): `bridge.CreateFakeItem(graphic, serial, amount, hue, x, y)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("MakeFakeItem: invalid graphic/serial or no active player.")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "makefakeitem":
+
+                {
+
+                    int graphic = Arg(0);
+
+                    int serial = Arg(1, 0);
+
+                    int amount = Arg(2, 1);
+
+                    int hue = Arg(3, 0);
+
+                    int x = Arg(4, bridge.GetX(bridge.Self));
+
+                    int y = Arg(5, bridge.GetY(bridge.Self));
+
+                    int createdSerial = bridge.CreateFakeItem(graphic, serial, amount, hue, x, y);
+
+                    if (createdSerial == 0)
+
+                        SystemMessage("MakeFakeItem: invalid graphic/serial or no active player.");
+
+                    break;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4436,11 +6283,11 @@ class ScriptScenario
 
 ```csharp
 void UO.MassMove();
-void UO.MassMove(object? arg0);
-void UO.MassMove(object? arg0, object? arg1);
-void UO.MassMove(object? arg0, object? arg1, object? arg2);
-void UO.MassMove(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.MassMove(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+void UO.MassMove(object? delay);
+void UO.MassMove(object? delay, object? quantity);
+void UO.MassMove(object? delay, object? quantity, object? @type);
+void UO.MassMove(object? delay, object? quantity, object? @type, object? destination);
+void UO.MassMove(object? delay, object? quantity, object? @type, object? destination, object? x, object? y, object? z);
 ```
 
 Включає одноразове масове перенесення предметів обраного типу. Після Activate MassMove перетягніть один потрібний предмет мишею: з нього визначається вихідний контейнер. Інші предмети цього з того самого джерела слідують автоматично. Третій параметр - TYPE/Graphic, не ID предмета. Усі форми включають очікування першого ручного перенесення; явне призначення ставить, куди він піде.
@@ -4514,8 +6361,8 @@ UO.Print("Drag one sample item to the destination container");
 - Інші параметри відсутні: перше захоплення та призначення вибираються мишею після виклику.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var delay = 350;
     var total = 50;
@@ -4535,7 +6382,7 @@ async Task<object?> RunScenarioAsync()
 - Черга почнеться після ручного перетягування золота. Його вихідна сумка стане джерелом. Явний chest замінює місце скидання миші; предмет іншого типу черга не запускає.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4552,7 +6399,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var goldType = "0x0EED";
         UO.AddObject("chest", "0x40005678");
@@ -4590,8 +6437,8 @@ UO.MassMove(350, 0, 0, 0, x, y, z);
 - Першим ручним перенесенням відповідного предмета вибирається джерело. Якщо джерело вже рюкзак, виберіть іншу вихідну сумку для корисного перенесення.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.MassMove(500, 10, "0x0F7A", "backpack");
     UO.Print("Drag one matching item from the source chest");
@@ -4611,7 +6458,7 @@ async Task<object?> RunScenarioAsync()
 - Для рюкзака замініть chest на backpack або self. Для землі використовуйте ground та координати карти, наприклад UO.GetX(), UO.GetY(), UO.GetZ() без аргументів для поточної позиції персонажа.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4628,7 +6475,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print("Select the destination chest");
         UO.AddObject("chest");
@@ -4658,1167 +6505,238 @@ UO.MassMove(350, 50);
 UO.Print("Drag one item from the chest onto the ground");
 ```
 
----
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-massmove-реалізація-команди"></a>
+### Реалізація команди
 
-<a name="uo-moveitem"></a>
-## UO.MoveItem
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 
-[Українська](UO-Topic-items#uo-moveitem) · [Русский](RU-UO-Topic-items#uo-moveitem) · [English](EN-UO-Topic-items#uo-moveitem) · [Deutsch](DE-UO-Topic-items#uo-moveitem) · [Français](FR-UO-Topic-items#uo-moveitem) · [Italiano](IT-UO-Topic-items#uo-moveitem) · [Español](ES-UO-Topic-items#uo-moveitem) · [繁體中文](ZH-TW-UO-Topic-items#uo-moveitem) · [日本語](JA-UO-Topic-items#uo-moveitem) · [한국어](KO-UO-Topic-items#uo-moveitem)
+<a name="uo-massmove-uomassmove--uomassmove"></a>
+#### `UO.MassMove()` — `UO.MassMove()`
 
-<a name="uo-moveitem-c-сигнатури"></a>
-### C#-сигнатури
+**Параметри:** Немає параметрів.
 
-```csharp
-int UO.MoveItem(object? arg0);
-int UO.MoveItem(object? arg0, object? arg1);
-int UO.MoveItem(object? arg0, object? arg1, object? arg2);
-int UO.MoveItem(object? arg0, object? arg1, object? arg2, object? arg3);
-int UO.MoveItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-int UO.MoveItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-int UO.MoveItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
-int UO.MoveItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-6#helper-68756486f54a4026).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassMove`](Runtime-Helpers-1#helper-10ed48eeedc92b9e): `bridge.MassMove(-1, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[3], true)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "massmove":
+
+                    if (arguments.Length == 0) bridge.MassMove(-1, 0, 0, -1, -1, -1, 0);
+
+                    else bridge.MassMove(NumberConversions.ToInt(arguments[0]),
+
+                        arguments.Length > 1 ? NumberConversions.ToInt(arguments[1]) : 0,
+
+                        arguments.Length > 2 ? ResolveType(arguments[2]) : 0,
+
+                        arguments.Length > 3 ? ResolveTransferDestination(arguments[3], true) : -1,
+
+                        arguments.Length > 4 ? NumberConversions.ToInt(arguments[4]) : -1,
+
+                        arguments.Length > 5 ? NumberConversions.ToInt(arguments[5]) : -1,
+
+                        arguments.Length > 6 ? NumberConversions.ToInt(arguments[6]) : 0);
+
+                    break;
 ```
 
-Переносить один конкретний предмет/стек по serial: захоплення і скидання у контейнер чи землю.
+<a name="uo-massmove-uomassmovedelay--uomassmoveany"></a>
+#### `UO.MassMove(delay)` — `UO.MassMove(Any)`
 
-<a name="uo-moveitem-параметри"></a>
-### Параметри
+**Параметри:** `delay` (Any)
 
-- `id` — Serial конкретного предмета/персонажу: число, hex/десятковий рядок, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus або збережене ім'я AddObject. Це не type. Об'єкт має бути завантажений; перед дією перевіряйте Exists.
-- `item` — Serial конкретного предмета/персонажу: число, hex/десятковий рядок, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus або збережене ім'я AddObject. Це не type. Об'єкт має бути завантажений; перед дією перевіряйте Exists.
-- `amount` — Кількість одиниць усередині одного стека. 0 або негативне значення означає весь стек; позитивне обмежується доступною кількістю. Це НЕ число стопок, яке обмежує MassMove. За замовчуванням 0.
-- `targetContainer` — Serial контейнера або встановлене ім'я AddObject; backpack/self/my вибирають рюкзак, receiving/catchbag - SetCatchBag, а без нього рюкзак. lastcontainer/lastobject/lasttarget/lastcorpse/finditem/laststatus допустимі, коли дозволяються в потрібний контейнер. ground або 0 явно вибирає землю; -1 - колишній селектор рюкзака. Невідоме чи невстановлене ім'я викликає помилку до захоплення предмета. Без аргументу призначення використовується рюкзак.
-- `container` — Serial контейнера або встановлене ім'я AddObject; backpack/self/my вибирають рюкзак, receiving/catchbag - SetCatchBag, а без нього рюкзак. lastcontainer/lastobject/lasttarget/lastcorpse/finditem/laststatus допустимі, коли дозволяються в потрібний контейнер. ground або 0 явно вибирає землю; -1 - колишній селектор рюкзака. Невідоме чи невстановлене ім'я викликає помилку до захоплення предмета. Без аргументу призначення використовується рюкзак.
-- `x` — При контейнері — X у гампі, за замовчуванням 65535 (автоматично). При землі світова X, за умовчанням X персонажа.
-- `y` - Y в гампі або світова Y; за промовчанням 65535 для контейнера або Y персонажа для землі.
-- `z` — Висота, за умовчанням 0 у контейнері чи Z персонажа землі.
-- `timeout` - Сьомий аргумент: максимум очікування в мс, за умовчанням 1000; негативне значення прирівнюється до 0. Використовується лише з восьмим waitConfirmation=true.
-- `waitConfirmation` — Восьмий аргумент: true/1 включає очікування зміни світу, що спостерігається; false/0 (за промовчанням) повертає результат відправки запиту.
+**Результат:** `void` / `Unit`.
 
-<a name="uo-moveitem-повернене-значення"></a>
-### Повернене значення
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-6#helper-68756486f54a4026).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassMove`](Runtime-Helpers-1#helper-10ed48eeedc92b9e): `bridge.MassMove(-1, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[3], true)`.
 
-int 1 - клієнт прийняв запит захоплення та скидання; 0 — Виконати запит не вдалося. При waitConfirmation=true одиниця додатково вимагає зміни контейнера/координат або зменшення вихідного стека. Це не serial нового стека і не число перенесених елементів. Сервер може відмовити у дії.
+Внутрішній код реалізації, не самостійний скрипт.
 
-Результат команди — числовий прапор: 1 означає виконану умову, 0 — невиконану. Після var result = команда (...) перевіряйте if (result != 0) або if (result == 0). Збережіть результат одного виклику: повторний виклик може виконати дію знову або прочитати стан, що вже змінився.
+```csharp INTERNALIMPLEMENTATION
+case "massmove":
 
-<a name="uo-moveitem-поведінка"></a>
-### Поведінка
+                    if (arguments.Length == 0) bridge.MassMove(-1, 0, 0, -1, -1, -1, 0);
 
-- Підтримуються всі довжини від 1 до 8 аргументів. При заданому x можна опустити y/z: для них застосовуються описані стандартні значення.
-- Відоме ім'я призначення дозволяється до захоплення. Для землі використовуйте явно ground/0; друкарська помилка в імені не повинна скидати предмет на підлогу.
-- Предмет може бути в скрині, сумці або рюкзаку: ground задає призначення на землі незалежно від вихідного контейнера. У першому аргументі вказується serial самого предмета, а не скрині і не type. Команда сама виконує захоплення; Попередньо брати предмет мишею не потрібно.
-- При включеному DropCheckCoord скидання на землю далі двох клітин відхиляється. Сервер додатково перевіряє доступність місця. X/Y - клітини карти, а не пікселі гампа; Z — висота вибраної поверхні, зокрема негативна. Для контейнера X/Y, як і раніше, означають місце всередині його гампа.
-- Очікування підтвердження використовує стан світу клієнта: для часткового стека — зменшення кількості, цілого — контейнер, землі ще X/Y/Z. Всередині контейнера точне місце гампа цим очікуванням не підтверджується; зникнення/злиття стека може ускладнити перевірку.
-- Це не є підтвердженням окремого transaction ID. Якщо предмет вже був у тому самому контейнері, збіг контейнера не доводить нове переміщення всередині гампа.
+                    else bridge.MassMove(NumberConversions.ToInt(arguments[0]),
 
-<a name="uo-moveitem-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
+                        arguments.Length > 1 ? NumberConversions.ToInt(arguments[1]) : 0,
 
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+                        arguments.Length > 2 ? ResolveType(arguments[2]) : 0,
 
-<a name="uo-moveitem-простий-приклад"></a>
-#### Простий приклад
+                        arguments.Length > 3 ? ResolveTransferDestination(arguments[3], true) : -1,
 
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+                        arguments.Length > 4 ? NumberConversions.ToInt(arguments[4]) : -1,
 
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
+                        arguments.Length > 5 ? NumberConversions.ToInt(arguments[5]) : -1,
 
-```csharp
-var result = UO.MoveItem("lasttarget");
-UO.Print("MoveItem: " + Convert.ToString(result));
+                        arguments.Length > 6 ? NumberConversions.ToInt(arguments[6]) : 0);
+
+                    break;
 ```
 
-<a name="uo-moveitem-1-весь-предмет-у-рюкзак--прямий-скрипт"></a>
-#### 1. Весь предмет у рюкзак – прямий скрипт
+<a name="uo-massmove-uomassmovedelay-quantity--uomassmoveanyany"></a>
+#### `UO.MassMove(delay, quantity)` — `UO.MassMove(Any,Any)`
 
-**Параметри та порядок виконання:**
+**Параметри:** `delay` (Any), `quantity` (Any)
 
-- loot - ім'я AddObject; amount відсутня і дорівнює 0, призначення рюкзак.
-- Передається один предмет/стос, а не всі предмети певного типу.
+**Результат:** `void` / `Unit`.
 
-```csharp
-var ok = UO.MoveItem("loot");
-UO.Print("Move request: " + Convert.ToString(ok));
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-6#helper-68756486f54a4026).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassMove`](Runtime-Helpers-1#helper-10ed48eeedc92b9e): `bridge.MassMove(-1, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[3], true)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "massmove":
+
+                    if (arguments.Length == 0) bridge.MassMove(-1, 0, 0, -1, -1, -1, 0);
+
+                    else bridge.MassMove(NumberConversions.ToInt(arguments[0]),
+
+                        arguments.Length > 1 ? NumberConversions.ToInt(arguments[1]) : 0,
+
+                        arguments.Length > 2 ? ResolveType(arguments[2]) : 0,
+
+                        arguments.Length > 3 ? ResolveTransferDestination(arguments[3], true) : -1,
+
+                        arguments.Length > 4 ? NumberConversions.ToInt(arguments[4]) : -1,
+
+                        arguments.Length > 5 ? NumberConversions.ToInt(arguments[5]) : -1,
+
+                        arguments.Length > 6 ? NumberConversions.ToInt(arguments[6]) : 0);
+
+                    break;
 ```
 
-<a name="uo-moveitem-2-частина-стека-в-конкретне-місце-скрині---функція-сценарію"></a>
-#### 2. Частина стека в конкретне місце скрині - функція сценарію
+<a name="uo-massmove-uomassmovedelay-quantity-type--uomassmoveanyanyany"></a>
+#### `UO.MassMove(delay, quantity, type)` — `UO.MassMove(Any,Any,Any)`
 
-**Параметри та порядок виконання:**
+**Параметри:** `delay` (Any), `quantity` (Any), `type` (Any)
 
-- amount=10 одиниць одного стоси, chest - ім'я контейнера, x/y=60/70 усередині гампа, z=0.
-- Кількість не має значення «десять стопок», прийнятого у MassMove.
+**Результат:** `void` / `Unit`.
 
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var ok = UO.MoveItem("loot", 10, "chest", 60, 70, 0);
-    return null;
-}
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-6#helper-68756486f54a4026).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassMove`](Runtime-Helpers-1#helper-10ed48eeedc92b9e): `bridge.MassMove(-1, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[3], true)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "massmove":
+
+                    if (arguments.Length == 0) bridge.MassMove(-1, 0, 0, -1, -1, -1, 0);
+
+                    else bridge.MassMove(NumberConversions.ToInt(arguments[0]),
+
+                        arguments.Length > 1 ? NumberConversions.ToInt(arguments[1]) : 0,
+
+                        arguments.Length > 2 ? ResolveType(arguments[2]) : 0,
+
+                        arguments.Length > 3 ? ResolveTransferDestination(arguments[3], true) : -1,
+
+                        arguments.Length > 4 ? NumberConversions.ToInt(arguments[4]) : -1,
+
+                        arguments.Length > 5 ? NumberConversions.ToInt(arguments[5]) : -1,
+
+                        arguments.Length > 6 ? NumberConversions.ToInt(arguments[6]) : 0);
+
+                    break;
 ```
 
-<a name="uo-moveitem-3-земля-під-персонажем--клас-сценарію"></a>
-#### 3. Земля під персонажем – клас сценарію
+<a name="uo-massmove-uomassmovedelay-quantity-type-destination--uomassmoveanyanyanyany"></a>
+#### `UO.MassMove(delay, quantity, type, destination)` — `UO.MassMove(Any,Any,Any,Any)`
 
-**Параметри та порядок виконання:**
+**Параметри:** `delay` (Any), `quantity` (Any), `type` (Any), `destination` (Any)
 
-- ground явно вибирає землю; відсутні X/Y/Z беруться у персонажа.
-- Для іншої точки передайте її світові координати з огляду на дальність і DropCheckCoord.
+**Результат:** `void` / `Unit`.
 
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-6#helper-68756486f54a4026).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassMove`](Runtime-Helpers-1#helper-10ed48eeedc92b9e): `bridge.MassMove(-1, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[3], true)`.
 
-    async public Task<object?> RunScenarioAsync()
-    {
-        var ok = UO.MoveItem("loot", 0, "ground");
-        return null;
-    }
-}
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "massmove":
+
+                    if (arguments.Length == 0) bridge.MassMove(-1, 0, 0, -1, -1, -1, 0);
+
+                    else bridge.MassMove(NumberConversions.ToInt(arguments[0]),
+
+                        arguments.Length > 1 ? NumberConversions.ToInt(arguments[1]) : 0,
+
+                        arguments.Length > 2 ? ResolveType(arguments[2]) : 0,
+
+                        arguments.Length > 3 ? ResolveTransferDestination(arguments[3], true) : -1,
+
+                        arguments.Length > 4 ? NumberConversions.ToInt(arguments[4]) : -1,
+
+                        arguments.Length > 5 ? NumberConversions.ToInt(arguments[5]) : -1,
+
+                        arguments.Length > 6 ? NumberConversions.ToInt(arguments[6]) : 0);
+
+                    break;
 ```
 
-<a name="uo-moveitem-4-від-скрині-до-землі-поруч-з-персонажем---прямий-сценарій"></a>
-#### 4. Від скрині до землі поруч з персонажем - прямий сценарій
+<a name="uo-massmove-uomassmovedelay-quantity-type-destination-x-y-z--uomassmoveanyanyanyanyanyanyany"></a>
+#### `UO.MassMove(delay, quantity, type, destination, x, y, z)` — `UO.MassMove(Any,Any,Any,Any,Any,Any,Any)`
 
-**Параметри та порядок виконання:**
+**Параметри:** `delay` (Any), `quantity` (Any), `type` (Any), `destination` (Any), `x` (Any), `y` (Any), `z` (Any)
 
-- ground_item - збережений serial вибраного предмета у відкритій скрині. Вихідна скриня окремим параметром не передається. amount=0 бере весь стек; наприклад, 10 візьме до десяти одиниць цього стека.
-- ground явно вибирає землю. x/y - абсолютні координати клітини на одну клітину по X від персонажа; z береться у персонажа і підходить, якщо сусідня поверхня на тій самій висоті. На сходах, столі або іншому поверсі задайте фактичну Z потрібної поверхні.
-- sent=1 означає надсилання запиту клієнтом; без восьмого параметра підтвердження сервера не очікується. Значення 0 означає, що виконати запит не вдалося. Це числовий прапор int 1/0: перевіряйте sent != 0 або sent == 0; порівняння з bool неприпустимо.
-- Для скидання безпосередньо під ноги достатньо UO.MoveItem('ground_item', 0, 'ground'): всі три координати будуть взяті у персонажа. Для приміщення всередину скрині замість ground вкажіть serial/ім'я скрині та координати її гампа.
+**Результат:** `void` / `Unit`.
 
-```csharp
-UO.AddObject("ground_item");
-var x = UO.GetX() + 1;
-var y = UO.GetY();
-var z = UO.GetZ();
-var sent = UO.MoveItem("ground_item", 0, "ground", x, y, z);
-if (Truth(sent == 1))
-{
-    UO.Print("Ground move request sent");
-}
-else
-{
-    UO.Print("Ground move request was not sent");
-}
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-6#helper-68756486f54a4026).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassMove`](Runtime-Helpers-1#helper-10ed48eeedc92b9e): `bridge.MassMove(-1, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[3], true)`.
 
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "massmove":
+
+                    if (arguments.Length == 0) bridge.MassMove(-1, 0, 0, -1, -1, -1, 0);
+
+                    else bridge.MassMove(NumberConversions.ToInt(arguments[0]),
+
+                        arguments.Length > 1 ? NumberConversions.ToInt(arguments[1]) : 0,
+
+                        arguments.Length > 2 ? ResolveType(arguments[2]) : 0,
+
+                        arguments.Length > 3 ? ResolveTransferDestination(arguments[3], true) : -1,
+
+                        arguments.Length > 4 ? NumberConversions.ToInt(arguments[4]) : -1,
+
+                        arguments.Length > 5 ? NumberConversions.ToInt(arguments[5]) : -1,
+
+                        arguments.Length > 6 ? NumberConversions.ToInt(arguments[6]) : 0);
+
+                    break;
 ```
 
-<a name="uo-moveitem-5-запросити-підтвердження-що-спостерігається--функція-сценарію"></a>
-#### 5. Запросити підтвердження, що спостерігається — функція сценарію
-
-**Параметри та порядок виконання:**
-
-- timeout=1500 мс використовується, тому що waitConfirmation=true. x/y=-1 - автоматичне місце.
-- 0 може означати тайм-аут вже надісланого запиту. Не повторюйте перенесення наосліп; Перевірте поточний стан предмета.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var ok = UO.MoveItem("loot", 0, "backpack", -1, -1, 0, 1500, true);
-    if (Truth(ok == 0))
-    {
-        UO.Print("Move was rejected or not confirmed");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
----
-
-<a name="uo-moveitems"></a>
-## UO.MoveItems
-
-[Українська](UO-Topic-items#uo-moveitems) · [Русский](RU-UO-Topic-items#uo-moveitems) · [English](EN-UO-Topic-items#uo-moveitems) · [Deutsch](DE-UO-Topic-items#uo-moveitems) · [Français](FR-UO-Topic-items#uo-moveitems) · [Italiano](IT-UO-Topic-items#uo-moveitems) · [Español](ES-UO-Topic-items#uo-moveitems) · [繁體中文](ZH-TW-UO-Topic-items#uo-moveitems) · [日本語](JA-UO-Topic-items#uo-moveitems) · [한국어](KO-UO-Topic-items#uo-moveitems)
-
-<a name="uo-moveitems-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-dynamic UO.MoveItems(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
-```
-
-Перекладає всі відповідні предмети безпосередньо з одного контейнера в інший або землю. Предмети вибираються за graphic та hue; кожен стос переноситься цілком. Це перенесення речей, а чи не ходьба персонажа і інтерактивне включення MassMove.
-
-<a name="uo-moveitems-параметри"></a>
-### Параметри
-
-- `Container` — Serial вихідного контейнера, наприклад backpack, "backpack", ім'я AddObject або hex-ID. Вміст має бути вже завантажений. 0 не є допустимим джерелом; ground не вибирає речі навколо персонажа. Для рюкзака вказуйте backpack, а не self.
-- `ItemsType` — Graphic предмета, наприклад 0x0EED — золото. Чи не ID речі та не тіло mobile. Негативне число або 0xFFFF - всі типи. Масив/маска типів не приймається.
-- `ItemsColor` - Hue речі. -1 (або інше від'ємне число) і 0xFFFF - будь-який; 0 — лише hue 0. Чи не serial і не notoriety.
-- `MoveIntoID` — Serial контейнер призначення або об'єктний аліас. Для свого рюкзака – backpack. Для землі – число 0 (також ground/"ground"/UO.Ground()). Джерело та призначення повинні відрізнятися. -1 не є скороченням backpack у цій команді. Self - serial mobile, а не автоматичне встановлення його рюкзака.
-- `X` — При ненульовому контейнері — позиція ВСЕРЕДИНІ його гампа; -1,-1 залишають розміщення серверу. При землі - світові координати 0..65535, обидві обов'язкові та невід'ємні. Чи не екранні пікселі ігрового світу і не кінцева точка маршруту.
-- `Y` — При ненульовому контейнері — позиція ВСЕРЕДИНІ його гампа; -1,-1 залишають розміщення серверу. При землі - світові координати 0..65535, обидві обов'язкові та невід'ємні. Чи не екранні пікселі ігрового світу і не кінцева точка маршруту.
-- `Z` - Висота світу при викладанні на землю; використовуйте реальну висоту місця (протокольний діапазон -128..127). У контейнерному прикладі вказують 0. Це не індекс шару екіпірування.
-- `DelayMS` — Затримка між прийнятими запитами в мілісекундах. Реально застосовується max(?GrabDelay?, max(?0?, DelayMS)); очікування є також після останнього відправленого перенесення. 350 не означає 350 предметів і не гарантує підтвердження за 350 мс.
-
-<a name="uo-moveitems-повернене-значення"></a>
-### Повернене значення
-
-Зареєструватись object? фактично повертає int 1/true, якщо прийнято хоча б один запит перенесення, інакше 0/false. Це не кількість предметів і не гарантія перенесення всіх збігів. Перевірте вміст після відповіді сервера. Аварійне скасування перериває процедуру і має повертати false.
-
-<a name="uo-moveitems-поведінка"></a>
-### Поведінка
-
-- Усі вісім аргументів обов'язкові. Одноразово створюється перелік прямих дочірніх предметів вихідного контейнера; рекурсивного обходу немає. Вкладений мішок, що потрапив до списку, переміщається як один предмет разом із вмістом, а не розпаковується.
-- Бере весь поточний стос кожного збігу. Межа кількості предметів чи одиниць цією командою не задається; для таких сценаріїв дивіться [UO.MassMove](UO-Topic-items#uo-massmove). Ignore не використовується як додатковий фільтр для цієї вибірки.
-- Перед кожною дією повторно перевіряє, що предмет у вихідному контейнері. Заборона вкласти контейнер у себе/нащадок та недоступність предмета можуть призвести до пропуску. Черга не є транзакцією: вже надіслані дії не відкочуються.
-- При source=0, однакових source/destination або землі з негативними X/Y повертає 0 і повідомляє помилку. Сервер визначає дозвіл, дальність, місткість та остаточний результат. Не виконуйте одночасно інші операції з піднятими речами.
-
-<a name="uo-moveitems-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-moveitems-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
-
-```csharp
-object? result = UO.MoveItems("lasttarget", 0x0EED, -1, "backpack", -1, -1, 0, 350);
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
-
-<a name="uo-moveitems-1-зібрати-золото-з-вибраної-скрині-в-рюкзак---прямий-скрипт"></a>
-#### 1. Зібрати золото з вибраної скрині в рюкзак - прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- 0x0EED - type золота; -1 в ItemsColor - будь-який hue. -1,-1 після backpack - автоматичне положення в гампі, а не земля. 350 мс - мінімальна бажана затримка, з урахуванням GrabDelay. Усі прямі стоси золота беруться цілком.
-
-```csharp
-var source = Asc(UO.GetSerial("lasttarget"), 0);
-if (Truth(source == 0) || Truth(source == UO.Backpack()) || !(Truth(UO.Exists(source))))
-{
-    return null;
-}
-var sent = UO.MoveItems(source, 0x0EED, -1, "backpack", -1, -1, 0, 350);
-if (Truth(Truth(sent) == false))
-{
-    UO.Print("No gold transfer request was accepted");
-}
-
-int Asc(object? value, int fallback = 0) { string text = Convert.ToString(value) ?? ""; if (text.StartsWith("0x", StringComparison.OrdinalIgnoreCase)) return int.TryParse(text[2..], System.Globalization.NumberStyles.HexNumber, System.Globalization.CultureInfo.InvariantCulture, out int hex) ? hex : fallback; return int.TryParse(text, out int number) ? number : fallback; }
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-moveitems-2-покласти-бинти-в-задане-місце-гампа-скрині---функція-сценарію"></a>
-#### 2. Покласти бинти в задане місце гампа скрині - функція сценарію
-
-**Параметри та порядок виконання:**
-
-- 0x0E21 - бинти, не тіло людини. backpack - джерело, destination - serial скрині. Усі збіги прямують в одну точку 30,40; сервер може об'єднати стоси або скоригувати положення.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var destination = Asc(UO.GetSerial("lasttarget"), 0);
-    if (Truth(destination == 0) || Truth(destination == UO.Backpack()) || !(Truth(UO.Exists(destination))))
-    {
-        return null;
-    }
-
-    var sent = UO.MoveItems("backpack", 0x0E21, -1, destination, 30, 40, 0, 350);
-    if (Truth(sent != 0))
-    {
-        UO.Print("Transfer requested; verify the destination contents");
-    }
-
-    return null;
-}
-
-int Asc(object? value, int fallback = 0)
-{
-    string text = Convert.ToString(value) ?? "";
-    if (text.StartsWith("0x", StringComparison.OrdinalIgnoreCase))
-        return int.TryParse(text[2..], System.Globalization.NumberStyles.HexNumber, System.Globalization.CultureInfo.InvariantCulture, out int hex) ? hex : fallback;
-    return int.TryParse(text, out int number) ? number : fallback;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-moveitems-3-викласти-всі-прямі-стоси-вибраного-type-поряд-на-землю---клас-сценарію"></a>
-#### 3. Викласти всі прямі стоси вибраного type поряд на землю - клас сценарію
-
-**Параметри та порядок виконання:**
-
-- itemType задає тип, не кількість; переносяться всі його прямі стоси в рюкзаку. X+1/Y/Z — приклад сусідньої точки на одній висоті: при схилі/стіні оберіть правильну координату. 0 призначення є обов'язковим для світового режиму. true говорить лише про прийнятий запит, не про звільнений рюкзак.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (!(Truth(DropTypeBesideMe(0x0EED))))
-        {
-            UO.Print("No ground drop request was accepted");
-        }
-
-        return null;
-    }
-
-    dynamic DropTypeBesideMe(dynamic itemType)
-    {
-        if (!(Truth(UO.Connected())) || Truth(UO.Dead()))
-        {
-            return false;
-        }
-
-        var x = UO.GetX() + 1;
-        var y = UO.GetY();
-        var z = UO.GetZ();
-        return UO.MoveItems("backpack", itemType, -1, 0, x, y, z, 350);
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-name"></a>
-## UO.Name
-
-[Українська](UO-Topic-items#uo-name) · [Русский](RU-UO-Topic-items#uo-name) · [English](EN-UO-Topic-items#uo-name) · [Deutsch](DE-UO-Topic-items#uo-name) · [Français](FR-UO-Topic-items#uo-name) · [Italiano](IT-UO-Topic-items#uo-name) · [Español](ES-UO-Topic-items#uo-name) · [繁體中文](ZH-TW-UO-Topic-items#uo-name) · [日本語](JA-UO-Topic-items#uo-name) · [한국어](KO-UO-Topic-items#uo-name)
-
-<a name="uo-name-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-string UO.Name();
-```
-
-Читає ім'я персонажа.
-
-<a name="uo-name-параметри"></a>
-### Параметри
-
-Параметрів немає.
-
-<a name="uo-name-повернене-значення"></a>
-### Повернене значення
-
-string – відоме клієнту ім'я. Порожній рядок означає порожнє/невідоме значення або відсутність об'єкта. Це не serial та не шлях профілю. Ігрове ім'я/титул не перекладається мовою IDE.
-
-<a name="uo-name-поведінка"></a>
-### Поведінка
-
-- Читаються вже отримані локальні дані. Запит не відкриває статус і не змушує сервер надіслати оновлення. Після смерті, переходу на карту або видалення об'єкта значення можуть змінитися між двома викликами.
-- Це функції читання: надання результату змінної зберігає знімок. Воно не змінює характеристику персонажа. Імена нечутливі до регістру; використовуйте саме показану форму з необхідною кількістю аргументів.
-
-<a name="uo-name-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-name-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
-
-```csharp
-var result = UO.Name();
-UO.Print("Name: " + Convert.ToString(result));
-```
-
-<a name="uo-name-1-показати-текст-після-входу--прямий-скрипт"></a>
-#### 1. Показати текст після входу – прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- Параметрів немає: читається self.
-- Порожній рядок опрацьовується явно; це не текст "0".
-
-```csharp
-var text = UO.Name();
-if (Truth(text != ""))
-{
-    UO.Print(text);
-}
-else
-{
-    UO.Print("Text is unavailable");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-name-2-додати-текст-до-повідомлення-журналу--функція-сценарію"></a>
-#### 2. Додати текст до повідомлення журналу — функція сценарію
-
-**Параметри та порядок виконання:**
-
-- Читається свій персонаж, значення зберігається рядком.
-- Оператор + з'єднує рядки; Convert.ToString для цього результату не потрібний.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var text = UO.Name();
-    UO.Print("Player имя: " + text);
-    return null;
-}
-```
-
-<a name="uo-name-3-порівняти-два-знімки--клас-сценарію"></a>
-#### 3. Порівняти два знімки – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- Обидва виклики відносяться до self; UO.Wait задає паузу 1000 мс.
-- Різниця може означати оновлення даних або вихід зі світу. Приклад не змінює ім'я чи титул.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var previous = UO.Name();
-        await Delay(1000);
-        var current = UO.Name();
-        if (Truth(previous != current))
-        {
-            UO.Print("Updated text: " + current);
-        }
-
-        return null;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-picking"></a>
-## UO.Picking
-
-[Українська](UO-Topic-items#uo-picking) · [Русский](RU-UO-Topic-items#uo-picking) · [English](EN-UO-Topic-items#uo-picking) · [Deutsch](DE-UO-Topic-items#uo-picking) · [Français](FR-UO-Topic-items#uo-picking) · [Italiano](IT-UO-Topic-items#uo-picking) · [Español](ES-UO-Topic-items#uo-picking) · [繁體中文](ZH-TW-UO-Topic-items#uo-picking) · [日本語](JA-UO-Topic-items#uo-picking) · [한국어](KO-UO-Topic-items#uo-picking)
-
-<a name="uo-picking-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-int UO.Picking();
-```
-
-Перевіряє, чи курсор клієнта зайнятий піднятим предметом.
-
-<a name="uo-picking-параметри"></a>
-### Параметри
-
-Параметрів немає.
-
-<a name="uo-picking-повернене-значення"></a>
-### Повернене значення
-
-int 1 - ItemHold.Enabled встановлений; 0 — не встановлено. Це стан клієнта, що не ID і не підтвердження серверної доставки. Враховується предмет, піднятий мишею чи іншим скриптом.
-
-Результат команди — числовий прапор: 1 означає виконану умову, 0 — невиконану. Після var result = команда (...) перевіряйте if (result != 0) або if (result == 0). Збережіть результат одного виклику: повторний виклик може виконати дію знову або прочитати стан, що вже змінився.
-
-<a name="uo-picking-поведінка"></a>
-### Поведінка
-
-- Читання не піднімає та не скидає предмет.
-- Для власного перенесення перевіряйте також результат Drag/DragItem; чужий зайнятий курсор не означає, що потрібний предмет успішно взято.
-
-<a name="uo-picking-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-picking-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
-
-```csharp
-var result = UO.Picking();
-UO.Print("Picking: " + Convert.ToString(result));
-```
-
-<a name="uo-picking-1-показати-стан---прямий-скрипт"></a>
-#### 1. Показати стан - прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- Аргументів немає.
-- Виводиться 1 або 0.
-
-```csharp
-UO.Print(Convert.ToString(UO.Picking()));
-```
-
-<a name="uo-picking-2-перевірити-зайняті-руки-до-захоплення--функція-сценарію"></a>
-#### 2. Перевірити зайняті руки до захоплення – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- Один аргумент Drag означає весь стек і timeout = 0.
-- Picking перевіряє загальний курсор клієнта. Не запускайте два незалежні перенесення одночасно.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.Picking() == 0))
-    {
-        if (Truth(UO.Drag("loot")))
-        {
-            var dropped = UO.DropItem("backpack", -1, -1, 0);
-        }
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-picking-3-дочекайтеся-вільного-курсору-з-обмеженням---клас-сценарію"></a>
-#### 3. Дочекайтеся вільного курсору з обмеженням - клас сценарію
-
-**Параметри та порядок виконання:**
-
-- Перевірка повторюється до двадцяти разів з паузами по 50 мс.
-- Команда не звільняє курсор і не скасовує чуже перенесення.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var tries = 0;
-        while (Truth(UO.Picking()) && Truth(tries < 20))
-        {
-            await Delay(50);
-            tries = tries + 1;
-        }
-
-        if (Truth(UO.Picking()))
-        {
-            UO.Print("Cursor is still occupied");
-        }
-
-        return null;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-receiveobjectname"></a>
-## UO.ReceiveObjectName
-
-[Українська](UO-Topic-items#uo-receiveobjectname) · [Русский](RU-UO-Topic-items#uo-receiveobjectname) · [English](EN-UO-Topic-items#uo-receiveobjectname) · [Deutsch](DE-UO-Topic-items#uo-receiveobjectname) · [Français](FR-UO-Topic-items#uo-receiveobjectname) · [Italiano](IT-UO-Topic-items#uo-receiveobjectname) · [Español](ES-UO-Topic-items#uo-receiveobjectname) · [繁體中文](ZH-TW-UO-Topic-items#uo-receiveobjectname) · [日本語](JA-UO-Topic-items#uo-receiveobjectname) · [한국어](KO-UO-Topic-items#uo-receiveobjectname)
-
-<a name="uo-receiveobjectname-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-void UO.ReceiveObjectName(object? arg0);
-void UO.ReceiveObjectName(object? arg0, object? arg1);
-```
-
-Запитує ім'я single-click запитом.
-
-<a name="uo-receiveobjectname-параметри"></a>
-### Параметри
-
-- `id` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
-- `timeout` - Необов'язковий int, мілісекунди; за замовчуванням 0. Негативне значення не додає очікування.
-
-<a name="uo-receiveobjectname-повернене-значення"></a>
-### Повернене значення
-
-void - значення немає. Викликайте окремим рядком; завершення не підтверджує дію сервера.
-
-<a name="uo-receiveobjectname-поведінка"></a>
-### Поведінка
-
-- Bridge.ReceiveObjectName викликає Click(id), потім чекає до max(0,timeout), поки GetName(id) порожньо; паузи не більше 25 ms. Вже відоме ім'я завершує очікування одразу.
-- Без timeout виконується лише Click. Ім'я, що повертається, немає: прочитайте GetName окремо; Закінчення очікування може означати timeout.
-
-<a name="uo-receiveobjectname-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-receiveobjectname-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
-
-```csharp
-UO.Print("Calling UO.ReceiveObjectName");
-UO.ReceiveObjectName("lasttarget");
-```
-
-<a name="uo-receiveobjectname-1-прямий-виклик--прямий-скрипт"></a>
-#### 1. Прямий виклик – прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- Запитує ім'я single-click запитом.
-
-```csharp
-UO.ReceiveObjectName("lasttarget");
-```
-
-<a name="uo-receiveobjectname-2-явний-варіант--функція-сценарію"></a>
-#### 2. Явний варіант – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- Bridge.ReceiveObjectName викликає Click(id), потім чекає до max(0,timeout), поки GetName(id) порожньо; паузи не більше 25 ms. Вже відоме ім'я завершує очікування одразу.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.Exists("lasttarget")))
-    {
-        UO.ReceiveObjectName("lasttarget", 1000);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-receiveobjectname-3-повна-допоміжна-функція--клас-сценарію"></a>
-#### 3. Повна допоміжна функція – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- Без timeout виконується лише Click. Ім'я, що повертається, немає: прочитайте GetName окремо; Закінчення очікування може означати timeout.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var id = UO.GetSerial("lasttarget");
-        if (Truth(UO.Exists(id)))
-        {
-            UO.ReceiveObjectName(id, 1000);
-            UO.Print(UO.GetName(id));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-ticksuse"></a>
-## UO.TicksUse
-
-[Українська](UO-Topic-items#uo-ticksuse) · [Русский](RU-UO-Topic-items#uo-ticksuse) · [English](EN-UO-Topic-items#uo-ticksuse) · [Deutsch](DE-UO-Topic-items#uo-ticksuse) · [Français](FR-UO-Topic-items#uo-ticksuse) · [Italiano](IT-UO-Topic-items#uo-ticksuse) · [Español](ES-UO-Topic-items#uo-ticksuse) · [繁體中文](ZH-TW-UO-Topic-items#uo-ticksuse) · [日本語](JA-UO-Topic-items#uo-ticksuse) · [한국어](KO-UO-Topic-items#uo-ticksuse)
-
-<a name="uo-ticksuse-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-int UO.TicksUse();
-```
-
-Читає збережену позначку TicksUse.
-
-<a name="uo-ticksuse-параметри"></a>
-### Параметри
-
-Параметрів немає.
-
-<a name="uo-ticksuse-повернене-значення"></a>
-### Повернене значення
-
-int - позначка UO.Timer в десятих частках секунди від старту runtime. 0 - позначка ще не встановлена ​​або подія була в першу десяту секунди; це не мілісекунди та не календарний час.
-
-<a name="uo-ticksuse-поведінка"></a>
-### Поведінка
-
-- Повертає поле ticksUse. Його оновлює UseObject; це не автоматичне відстеження всіх ручних/серверних дій. Сама команда позначку не змінює.
-- UO.Timer() - позначка обчислює вік десятих секунди. Між різними runtime позначки не порівнюються.
-
-<a name="uo-ticksuse-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-ticksuse-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
-
-```csharp
-var result = UO.TicksUse();
-UO.Print("TicksUse: " + Convert.ToString(result));
-```
-
-<a name="uo-ticksuse-1-прямий-виклик--прямий-скрипт"></a>
-#### 1. Прямий виклик – прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- Читає збережену позначку TicksUse.
-
-```csharp
-var stamp = UO.TicksUse();
-UO.Print(stamp);
-```
-
-<a name="uo-ticksuse-2-явний-варіант--функція-сценарію"></a>
-#### 2. Явний варіант – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- Повертає поле ticksUse. Його оновлює UseObject; це не автоматичне відстеження всіх ручних/серверних дій. Сама команда позначку не змінює.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var stamp = UO.TicksUse();
-    var ageTenths = UO.Timer() - stamp;
-    UO.Print(ageTenths);
-    return null;
-}
-```
-
-<a name="uo-ticksuse-3-повна-допоміжна-функція--клас-сценарію"></a>
-#### 3. Повна допоміжна функція – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- UO.Timer() - позначка обчислює вік десятих секунди. Між різними runtime позначки не порівнюються.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var before = UO.TicksUse();
-        UO.Wait(250);
-        var after = UO.TicksUse();
-        UO.Print(before = after);
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-updateobject"></a>
-## UO.UpdateObject
-
-[Українська](UO-Topic-items#uo-updateobject) · [Русский](RU-UO-Topic-items#uo-updateobject) · [English](EN-UO-Topic-items#uo-updateobject) · [Deutsch](DE-UO-Topic-items#uo-updateobject) · [Français](FR-UO-Topic-items#uo-updateobject) · [Italiano](IT-UO-Topic-items#uo-updateobject) · [Español](ES-UO-Topic-items#uo-updateobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-updateobject) · [日本語](JA-UO-Topic-items#uo-updateobject) · [한국어](KO-UO-Topic-items#uo-updateobject)
-
-<a name="uo-updateobject-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-void UO.UpdateObject(object? arg0);
-```
-
-Вимагає оновлення вже завантаженого об'єкта.
-
-<a name="uo-updateobject-параметри"></a>
-### Параметри
-
-- `id` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
-- `ObjID` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
-- `serialOrName` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
-
-<a name="uo-updateobject-повернене-значення"></a>
-### Повернене значення
-
-void - значення немає. Викликайте окремим рядком; завершення не підтверджує дію сервера.
-
-<a name="uo-updateobject-поведінка"></a>
-### Поведінка
-
-- Для Mobile викликається RequestMobileStatus(..., true), для Item - SingleClick. Якщо serial немає в обох локальних таблицях, дії немає. Це не завантаження невідомого об'єкта та не підтвердження оновлення.
-- Bridge надсилає запит на ігровому потоці. Діють правила сервера; вбудованого очікування підтвердження немає.
-
-<a name="uo-updateobject-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-updateobject-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
-
-```csharp
-UO.Print("Calling UO.UpdateObject");
-UO.UpdateObject(UO.GetSerial("lasttarget"));
-```
-
-<a name="uo-updateobject-1-прямий-виклик--прямий-скрипт"></a>
-#### 1. Прямий виклик – прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- Вимагає оновлення вже завантаженого об'єкта.
-
-```csharp
-var id = UO.GetSerial("lasttarget");
-if (Truth(UO.Exists(id)))
-{
-    UO.UpdateObject(id);
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-updateobject-2-явний-варіант--функція-сценарію"></a>
-#### 2. Явний варіант – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- Для Mobile викликається RequestMobileStatus(..., true), для Item - SingleClick. Якщо serial немає в обох локальних таблицях, дії немає. Це не завантаження невідомого об'єкта та не підтвердження оновлення.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var id = UO.GetSerial("self");
-    if (Truth(UO.Exists(id)))
-    {
-        UO.UpdateObject(id);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-updateobject-3-повна-допоміжна-функція--клас-сценарію"></a>
-#### 3. Повна допоміжна функція – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- Bridge надсилає запит на ігровому потоці. Діють правила сервера; вбудованого очікування підтвердження немає.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        ApplyToLoaded(UO.GetSerial("lasttarget"));
-        return null;
-    }
-
-    void ApplyToLoaded(dynamic id)
-    {
-        if (Truth(UO.Exists(id)))
-        {
-            UO.UpdateObject(id);
-        }
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-usefromground"></a>
-## UO.UseFromGround
-
-[Українська](UO-Topic-items#uo-usefromground) · [Русский](RU-UO-Topic-items#uo-usefromground) · [English](EN-UO-Topic-items#uo-usefromground) · [Deutsch](DE-UO-Topic-items#uo-usefromground) · [Français](FR-UO-Topic-items#uo-usefromground) · [Italiano](IT-UO-Topic-items#uo-usefromground) · [Español](ES-UO-Topic-items#uo-usefromground) · [繁體中文](ZH-TW-UO-Topic-items#uo-usefromground) · [日本語](JA-UO-Topic-items#uo-usefromground) · [한국어](KO-UO-Topic-items#uo-usefromground)
-
-<a name="uo-usefromground-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-int UO.UseFromGround(object? arg0);
-int UO.UseFromGround(object? arg0, object? arg1);
-```
-
-Шукає об'єкт заданого graphic на землі/у світі та відразу викликає його застосування. Зазвичай використовується для предметів, що лежать поруч, наприклад для відкриття рюкзака. Важлива особливість цього runtime: пошук заснований на FindType та може знайти також mobile з таким body; це не суворо item-only вибірка. Для предметів із явним радіусом та вибором найближчого використовуйте UseType(..., ground, ...).
-
-<a name="uo-usefromground-параметри"></a>
-### Параметри
-
-- `type` — Обов'язковий graphic. Наприклад 0x0E75 - рюкзак. Число або числове hex-рядок; від'ємне число/0xFFFF — будь-який graphic. Значення тіла, наприклад 0x0190 (чоловік) та 0x0191 (жінка), можуть вибрати mobile; не підставляйте їх замість type предмета. Одночасно два типи цією формою не передаються.
-- `color` — Необов'язковий hue, за замовчуванням -1 (будь-який). Негативне число / 0xFFFF - будь-який, 0 - тільки hue 0. Інших параметрів немає: container, distance, nearest та maxZ у цю команду не додають.
-
-<a name="uo-usefromground-повернене-значення"></a>
-### Повернене значення
-
-int — serial першого знайденого об'єкта, переданого UseObject, або 0. Це не кількість об'єктів, не graphic і не true/false. Об'єкт можна знайти, але сервер може заборонити застосування. Перевіряйте id != 0 та окремо очікуваний ігровий ефект.
-
-<a name="uo-usefromground-поведінка"></a>
-### Поведінка
-
-- Використовує поточні FindDistance та FindVertical, враховує Ignore. Контейнер пошуку фіксований як ground, вкладений вміст не обходиться. Mobiles виключають self; по життю/видимості/notoriety окремого обмеження немає.
-- Оновлює FindItem/FindCount/GetFoundItems всіма збігами пошуку, але застосовує лише перший результат. Найближчий не гарантований; світові предмети перевіряються раніше mobiles.
-- Не підбирає предмет у рюкзак, не переміщає персонажа, не чекає на відповідь сервера або закінчення target. За відсутності збігу друкує повідомлення. Для пошуку без дії використовуйте [UO.FindType](UO-Topic-search#uo-findtype).
-
-<a name="uo-usefromground-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-usefromground-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
-
-```csharp
-var result = UO.UseFromGround(0x0E75);
-UO.Print("UseFromGround: " + Convert.ToString(result));
-```
-
-<a name="uo-usefromground-1-відкрити-лежачий-рюкзак-стандартного-типу---прямий-скрипт"></a>
-#### 1. Відкрити лежачий рюкзак стандартного типу - прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- Тільки type; будь-який hue. Використовуються поточні FindDistance/FindVertical. bag - ID першого результату, а не обов'язково найближчого. Вміст відкриється, лише якщо сервер дозволить.
-
-```csharp
-var bag = UO.UseFromGround(0x0E75);
-if (Truth(bag != 0))
-{
-    UO.AddObject("ground_bag", bag);
-}
-else
-{
-    UO.Print("No loaded ground backpack matches the search settings");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-usefromground-2-застосувати-рюкзак-потрібного-фарбування-поряд-на-тій-самій-висоті--функція-сценарію"></a>
-#### 2. Застосувати рюкзак потрібного фарбування поряд на тій самій висоті – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- Пошук обмежений двома клітинами та однаковою Z. Колір 0x0044 дано для прикладу: замініть на hue своєї речі. Параметри відновлюються навіть при помилці.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var oldDistance = UO.FindDistance();
-    var oldZ = UO.FindVertical();
-    try
-    {
-        UO.FindDistance(2);
-        UO.FindVertical(0);
-        var bag = UO.UseFromGround(0x0E75, 0x0044);
-        if (Truth(bag != 0))
-        {
-            UO.AddObject("colored_ground_bag", bag);
-        }
-    }
-    finally
-    {
-        UO.FindDistance(oldDistance);
-        UO.FindVertical(oldZ);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-usefromground-3-повна-функція-з-явним-радіусом-пошуку--клас-сценарію"></a>
-#### 3. Повна функція з явним радіусом пошуку – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- radius задає FindDistance, а не третій аргумент UseFromGround. 3000 мс - час перегляду прикладу, не підтвердження відкриття; тип вікна 3 - контейнер. У Find* залишаються результати цього пошуку.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var selected = OpenGroundBagWithin(2);
-        if (Truth(selected != 0))
-        {
-            await Delay(3000);
-            UO.CloseClientUIWindow(3, selected);
-        }
-
-        return null;
-    }
-
-    dynamic OpenGroundBagWithin(dynamic radius)
-    {
-        var previous = UO.FindDistance();
-        try
-        {
-            UO.FindDistance(radius);
-            return UO.UseFromGround(0x0E75, -1);
-        }
-        finally
-        {
-            UO.FindDistance(previous);
-        }
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-mount"></a>
-### [UO.Mount](RU-UO-Topic-character-Part-3#uo-mount)
+### [UO.Mount](RU-UO-Topic-character-Part-4#uo-mount)
 
 [Персонаж](RU-UO-Topic-character)
 

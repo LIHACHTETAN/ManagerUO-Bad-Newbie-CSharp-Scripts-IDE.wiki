@@ -118,8 +118,8 @@ UO.Light(15);
 - ExecuteLegacyManualAlias 清除狀態。 RecordedAction 並設定 recordNextLegacyAction=true。下次呼叫同一個遺留排程器（SetRec/UseRec 除外）時，會在執行指令之前先序列化名稱和參數，然後清除標誌。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetRec();
     UO.Sound(0x0040);
@@ -136,7 +136,7 @@ async Task<object?> RunScenarioAsync()
 - 這不會記錄所有滑鼠操作、任何 UO getter 或伺服器事件。僅重複來自支援的舊版調度程序的一個命令。舊的保存會立即被刪除。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -153,7 +153,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SetRec();
         UO.TextPrint("This is not a legacy recording route");
@@ -163,6 +163,36 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setrec-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-setrec-uosetrec--uosetrec"></a>
+#### `UO.SetRec()` — `UO.SetRec()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-3#helper-3990a714d447d5bb).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "setrec":
+
+                    state.RecordedAction = string.Empty;
+
+                    recordNextLegacyAction = true;
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -237,8 +267,8 @@ UO.UseRec();
 - TryDeserializeRecordedLegacyAction 檢查 YOKOREC1 前綴和鍵入的參數。無/無效條目 - 本機訊息，無操作。有效的條目使用已儲存的名稱和參數呼叫ExecuteLegacyManualAlias。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetRec();
     UO.Sound(0x0040);
@@ -256,7 +286,7 @@ async Task<object?> RunScenarioAsync()
 - replayingLegacyAction 標誌可保護重播不被寫入自身，並被清除 `finally`，即使出現錯誤也是如此。重複後條目不被刪除：UseRec可以再次呼叫。名稱/serial根據保存的類型和當前世界解析。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -273,7 +303,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SetRec();
         UO.Light(15);
@@ -284,3 +314,60 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-userec-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-userec-uouserec--uouserec"></a>
+#### `UO.UseRec()` — `UO.UseRec()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-A#helper-a8f7074a0b563cc9).
+- [`InjectionScript.Runtime.InjectionApiUO.TryDeserializeRecordedLegacyAction`](ZH-TW-Runtime-Helpers-7#helper-7815ddb7b91c6fe1): `TryDeserializeRecordedLegacyAction(state.RecordedAction, out string recordedName, out InjectionValue[] recordedArguments)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("UseRec: no recorded UO action is available. Call UO.SetRec() before the action to record.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-E#helper-e61e45c2b595e6b9): `ExecuteLegacyManualAlias(recordedName, recordedArguments)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "userec":
+
+                    if (!TryDeserializeRecordedLegacyAction(state.RecordedAction, out string recordedName, out InjectionValue[] recordedArguments))
+
+                    {
+
+                        if (bridge != null) SystemMessage("UseRec: no recorded UO action is available. Call UO.SetRec() before the action to record.");
+
+                        break;
+
+                    }
+
+                    replayingLegacyAction = true;
+
+                    try
+
+                    {
+
+                        ExecuteLegacyManualAlias(recordedName, recordedArguments);
+
+                    }
+
+                    finally
+
+                    {
+
+                        replayingLegacyAction = false;
+
+                    }
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

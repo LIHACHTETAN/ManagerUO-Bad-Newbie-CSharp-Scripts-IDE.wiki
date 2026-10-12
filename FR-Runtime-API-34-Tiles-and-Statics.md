@@ -119,21 +119,21 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Sans arguments, permet la sélection d'une tuile terrestre ou statique et révèle des informations sur la tuile sélectionnée. Un objet ou un personnage n’est pas considéré comme une telle tuile. Le formulaire avec les coordonnées affiche des informations sur la cellule de la carte actuelle dans le journal ; sans sélection interactive, les coordonnées du personnage sont utilisées.
 
 <a id="api-uo-isminetile"></a>
-### [UO.IsMineTile](FR-UO-Topic-world-geometry#uo-isminetile)
+### [UO.IsMineTile](FR-UO-Topic-world-geometry-Part-2#uo-isminetile)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-istreetile"></a>
-### [UO.IsTreeTile](FR-UO-Topic-world-geometry#uo-istreetile)
+### [UO.IsTreeTile](FR-UO-Topic-world-geometry-Part-2#uo-istreetile)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-iswatertile"></a>
-### [UO.IsWaterTile](FR-UO-Topic-world-geometry#uo-iswatertile)
+### [UO.IsWaterTile](FR-UO-Topic-world-geometry-Part-2#uo-iswatertile)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
@@ -147,14 +147,14 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-privategettile"></a>
-### [UO.PrivateGetTile](FR-UO-Topic-world-geometry#uo-privategettile)
+### [UO.PrivateGetTile](FR-UO-Topic-world-geometry-Part-2#uo-privategettile)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-readstaticsxy"></a>
-### [UO.ReadStaticsXY](FR-UO-Topic-world-geometry#uo-readstaticsxy)
+### [UO.ReadStaticsXY](FR-UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 

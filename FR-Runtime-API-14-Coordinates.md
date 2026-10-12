@@ -21,14 +21,14 @@ Renvoie la coordonnée X d'un objet ou d'un mobile avec l'ObjID spécifié.
 Renvoie la coordonnée Y d'un objet ou d'un mobile avec l'ObjID spécifié.
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](FR-UO-Topic-character-Part-2#uo-getyellowbar)
+### [UO.GetYellowBar](FR-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [Personnage](FR-UO-Topic-character)
 
 Renvoie 1 si le personnage chargé a un indicateur de barre de santé jaune défini (IsYellowHits), 0 sinon. Il s'agit d'un indicateur client et non d'une preuve indépendante de l'invulnérabilité du serveur.
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](FR-UO-Topic-world-geometry#uo-getz)
+### [UO.GetZ](FR-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 

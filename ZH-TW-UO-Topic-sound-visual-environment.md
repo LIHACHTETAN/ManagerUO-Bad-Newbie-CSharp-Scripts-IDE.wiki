@@ -113,8 +113,8 @@ UO.Alarm();
 - Alarm沒有文字選項。 Life 回傳數字HP； Print加入了清晰的原因描述。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Life() < 30))
     {
@@ -136,7 +136,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 0x0EED - 金色型，-1 - 任何顏色，backpack - 背包。僅當找到serial時才呼叫Alarm；不要立即將此類呼叫放入循環中。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -153,7 +153,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var item = UO.FindType(0x0EED, -1, "backpack");
         if (Truth(item != ""))
@@ -173,6 +173,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-alarm-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-alarm-uoalarm--uoalarm"></a>
+#### `UO.Alarm()` — `UO.Alarm()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#helper-e93ee3951357252b).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(arguments.Length > 0 ? Text(0) : "Alarm")`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "alarm":
+
+                    SystemMessage(arguments.Length > 0 ? Text(0) : "Alarm"); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-filterweather"></a>
@@ -185,7 +213,7 @@ class ScriptScenario
 
 ```csharp
 void UO.FilterWeather();
-void UO.FilterWeather(object? arg0);
+void UO.FilterWeather(object? enabled);
 ```
 
 啟用或停用客戶端天氣過濾器。
@@ -241,8 +269,8 @@ UO.FilterWeather();
 - 顯式的 0 會關閉客戶端過濾器。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.FilterWeather(0);
     return null;
@@ -257,7 +285,7 @@ async Task<object?> RunScenarioAsync()
 - 過濾器開啟並明顯返回到關閉狀態。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -274,7 +302,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.FilterWeather(1);
         UO.FilterWeather(0);
@@ -282,6 +310,50 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-filterweather-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-filterweather-uofilterweather--uofilterweather"></a>
+#### `UO.FilterWeather()` — `UO.FilterWeather()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-D#helper-d3563e5a8bb96ad2).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetWeatherFilter`](ZH-TW-Runtime-Helpers-5#helper-5b46c764fe89922a): `bridge.SetWeatherFilter(state.WeatherFilter)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "filterweather": state.WeatherFilter = arguments.Length == 0 || Arg(0) != 0 ? 1 : 0; bridge.SetWeatherFilter(state.WeatherFilter); break;
+```
+
+<a name="uo-filterweather-uofilterweatherenabled--uofilterweatherany"></a>
+#### `UO.FilterWeather(enabled)` — `UO.FilterWeather(Any)`
+
+**參數:** `enabled` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-D#helper-d3563e5a8bb96ad2).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetWeatherFilter`](ZH-TW-Runtime-Helpers-5#helper-5b46c764fe89922a): `bridge.SetWeatherFilter(state.WeatherFilter)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "filterweather": state.WeatherFilter = arguments.Length == 0 || Arg(0) != 0 ? 1 : 0; bridge.SetWeatherFilter(state.WeatherFilter); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -295,7 +367,7 @@ class ScriptScenario
 
 ```csharp
 void UO.Light();
-void UO.Light(object? arg0);
+void UO.Light(object? value);
 ```
 
 局部設定客戶端的整體照明。
@@ -352,8 +424,8 @@ UO.Light();
 - ExecuteLegacyManualAlias 傳遞 Arg(0)，其中缺少的參數是 0。 SetLight 分配Light.Overall 和Light.RealOverall byte 的限定值。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Light(15);
     return null;
@@ -368,7 +440,7 @@ async Task<object?> RunScenarioAsync()
 - 不會改變其他玩家的光照，也不會向伺服器請求。以下照明伺服器包可以替代該值。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -385,7 +457,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Light(99);
         UO.Print("Light clamped to 30");
@@ -393,6 +465,50 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-light-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-light-uolight--uolight"></a>
+#### `UO.Light()` — `UO.Light()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-F#helper-f39840976ee8ced2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetLight`](ZH-TW-Runtime-Helpers-1#helper-152c5cffc72a9404): `bridge.SetLight(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "light": bridge.SetLight(Arg(0)); break;
+```
+
+<a name="uo-light-uolightvalue--uolightany"></a>
+#### `UO.Light(value)` — `UO.Light(Any)`
+
+**參數:** `value` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-F#helper-f39840976ee8ced2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetLight`](ZH-TW-Runtime-Helpers-1#helper-152c5cffc72a9404): `bridge.SetLight(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "light": bridge.SetLight(Arg(0)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -405,7 +521,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.PlayWav(object? arg0);
+int UO.PlayWav(object? file);
 ```
 
 播放本地音訊檔案。
@@ -414,7 +530,6 @@ int UO.PlayWav(object? arg0);
 ### 參數
 
 - `file` — 音訊檔案的路徑。絕對路徑被保留，相對路徑從CUOEnviroment.ExecutablePath解析。副檔名本身不被檢查：檔案讀取SoundEffect.FromStream。
-- `FileName` — 音訊檔案的路徑。絕對路徑被保留，相對路徑從CUOEnviroment.ExecutablePath解析。副檔名本身不被檢查：檔案讀取SoundEffect.FromStream。
 
 <a name="uo-playwav-傳回值"></a>
 ### 傳回值
@@ -463,8 +578,8 @@ UO.Print(UO.PlayWav("alert.wav"));
 - Bridge 開啟檔案進行讀取，解碼SoundEffect.FromStream，將接收到的聲音儲存在有限的 _sounds 清單中，並在達到限制時刪除/處置舊的聲音。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.PlayWav("C:\\UO Sounds\\alert.wav"));
     return null;
@@ -479,7 +594,7 @@ async Task<object?> RunScenarioAsync()
 - 如果檔案/錯誤不存在，則會顯示一則訊息，結果為0。該命令不會等待聲音結束，也不會將檔案傳輸到伺服器。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -496,7 +611,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var accepted = UO.PlayWav("alert.wav");
         if (Truth(accepted == 0))
@@ -511,6 +626,49 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-playwav-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-playwav-uoplaywavfile--uoplaywavany"></a>
+#### `UO.PlayWav(file)` — `UO.PlayWav(Any)`
+
+**參數:** `file` (Any/String)
+
+**結果:** `int` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-8#helper-8747d5e23e05a90a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PlayWav`](ZH-TW-Runtime-Helpers-C#helper-c05195e3122cc807): `bridge.PlayWav(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "playwav": return new InjectionValue(bridge.PlayWav(Text(0)));
+```
+
+<a name="uo-playwav-uoplaywavfile--uoplaywavstring"></a>
+#### `UO.PlayWav(file)` — `UO.PlayWav(String)`
+
+**參數:** `file` (Any/String)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.PlayWav`](ZH-TW-Runtime-Helpers-0#helper-0c56c2e0e2c64b21).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PlayWav`](ZH-TW-Runtime-Helpers-C#helper-c05195e3122cc807): `bridge.PlayWav(file)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int PlayWav(string file) => bridge.PlayWav(file);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setseason"></a>
@@ -522,7 +680,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.SetSeason(object? arg0);
+void UO.SetSeason(object? season);
 ```
 
 局部更改顯示的季節。
@@ -579,8 +737,8 @@ UO.SetSeason(0);
 - Bridge.SetSeason 呼叫 _world.ChangeSeason((Season)clamp(season,0,4), -1)。這是客戶端世界的展示，而不是更改伺服器季節的請求。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetSeason(4);
     return null;
@@ -595,7 +753,7 @@ async Task<object?> RunScenarioAsync()
 - 伺服器資料稍後可能會再次改變季節。該命令不會更改地圖、伺服器天氣或日曆日期。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -612,7 +770,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SetSeason(99);
         UO.Print("Season clamped to 4");
@@ -620,6 +778,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setseason-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-setseason-uosetseasonseason--uosetseasonany"></a>
+#### `UO.SetSeason(season)` — `UO.SetSeason(Any)`
+
+**參數:** `season` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-5#helper-58f150932377d959).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSeason`](ZH-TW-Runtime-Helpers-1#helper-1a8ab3f50f01fd2c): `bridge.SetSeason(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "setseason": bridge.SetSeason(Arg(0)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -632,7 +816,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.Sound(object? arg0);
+void UO.Sound(object? soundId);
 ```
 
 從客戶端資源在 ID 上播放聲音。
@@ -689,8 +873,8 @@ UO.Sound(0x0040);
 - ExecuteLegacyManualAlias 呼叫bridge.PlaySound，其中RequireGameView("PlaySound").Audio.PlaySound(sound) 在遊戲執行緒上執行。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var soundId = 0x0040;
     UO.Sound(soundId);
@@ -706,7 +890,7 @@ async Task<object?> RunScenarioAsync()
 - 需要一個有音訊的開啟圖形視窗。遺失錯誤GUI可能會終止呼叫；該Unit指令不回傳播放結果。對於本機文件，請使用PlayWav。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -723,7 +907,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Sound(0x0040);
         UO.Wait(250);
@@ -732,6 +916,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-sound-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-sound-uosoundsoundid--uosoundany"></a>
+#### `UO.Sound(soundId)` — `UO.Sound(Any)`
+
+**參數:** `soundId` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-3#helper-37309b211b6d5c48).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PlaySound`](ZH-TW-Runtime-Helpers-A#helper-abbca7b8e344f051): `bridge.PlaySound(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "sound": bridge.PlaySound(Arg(0)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -802,8 +1012,8 @@ UO.Print(stamp);
 - 返回字段ticksAnim。它由 Morph 或非零 Move 結果更新；它不是自動觀察所有手動/伺服器活動。命令本身不會更改標記。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var stamp = UO.TicksAnim();
     var ageTenths = UO.Timer() - stamp;
@@ -820,7 +1030,7 @@ async Task<object?> RunScenarioAsync()
 - UO.Timer() - 此標記以十分之一秒為單位計算年齡。不比較不同運行時間之間的分數。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -837,7 +1047,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.TicksAnim();
         UO.Wait(250);
@@ -847,3 +1057,27 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ticksanim-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-ticksanim-uoticksanim--uoticksanim"></a>
+#### `UO.TicksAnim()` — `UO.TicksAnim()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.TicksAnim`](ZH-TW-Runtime-Helpers-9#helper-957d579448ef70b2).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int TicksAnim() => ticksAnim;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

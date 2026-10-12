@@ -75,7 +75,7 @@ UO.Print(Convert.ToString(accepted));
 ### C# 簽章
 
 ```csharp
-void UO.AddGate(object? arg0);
+void UO.AddGate(object? bookSerial);
 ```
 
 <a name="uo-addgate-參數"></a>
@@ -129,8 +129,8 @@ UO.AddGate("0x40012345");
 - 使用傳遞給相容腳本的字串中的值。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var bookSerial = "0x40012345";
     UO.AddGate(bookSerial);
@@ -147,7 +147,7 @@ async Task<object?> RunScenarioAsync()
 - 呼叫儲存相容性資料；他在世界上不使用這本書。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -164,7 +164,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         RememberGateBook("0x40012345");
         return null;
@@ -177,6 +177,44 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addgate-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-addgate-uoaddgatebookserial--uoaddgateany"></a>
+#### `UO.AddGate(bookSerial)` — `UO.AddGate(Any)`
+
+**參數:** `bookSerial` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-1#helper-1114d0aca126fde8).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](ZH-TW-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "adddir":
+
+                case "addfindlist":
+
+                case "addgate":
+
+                case "addrecall":
+
+                case "addstep":
+
+                    LegacyList(name).Add(string.Join("|", arguments.Select(value => value.ToString())));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-addrecall"></a>
@@ -188,7 +226,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.AddRecall(object? arg0);
+void UO.AddRecall(object? bookSerial);
 ```
 
 <a name="uo-addrecall-參數"></a>
@@ -242,8 +280,8 @@ UO.AddRecall("0x40012345");
 - 透過字串變數傳遞標識符。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var bookSerial = "0x40012345";
     UO.AddRecall(bookSerial);
@@ -259,7 +297,7 @@ async Task<object?> RunScenarioAsync()
 - 每個呼叫都會在目前運行時的AddRecall新增一個單獨的條目。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -276,7 +314,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddRecall("0x40012345");
         UO.AddRecall("0x40012346");
@@ -284,6 +322,44 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addrecall-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-addrecall-uoaddrecallbookserial--uoaddrecallany"></a>
+#### `UO.AddRecall(bookSerial)` — `UO.AddRecall(Any)`
+
+**參數:** `bookSerial` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-B#helper-b5b1904f13e472a5).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](ZH-TW-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "adddir":
+
+                case "addfindlist":
+
+                case "addgate":
+
+                case "addrecall":
+
+                case "addstep":
+
+                    LegacyList(name).Add(string.Join("|", arguments.Select(value => value.ToString())));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -296,7 +372,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.Cast(object? arg0);
+int UO.Cast(object? spellName);
 ```
 
 請求使用名字咒語。恰好一個參數：spellName，例如UO.Cast("Heal")。單獨選擇目標：使用滑鼠使用出現的十字線或經過WaitTargetObject之前的Cast。接受請求並不確認效果成功。
@@ -471,6 +547,49 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cast-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-cast-uocastspellname--uocaststring"></a>
+#### `UO.Cast(spellName)` — `UO.Cast(String)`
+
+**參數:** `spellName` (String)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Cast`](ZH-TW-Runtime-Helpers-F#helper-fc74e9e407031700).
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](ZH-TW-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int((spellName ?? string.Empty).Trim(), out _)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("UO.Cast: use one spell name, for example UO.Cast(\"Heal\").")`.
+- [`InjectionScript.Runtime.InjectionApiUO.CastCore`](ZH-TW-Runtime-Helpers-0#helper-03658929093ca8af): `CastCore(spellName)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int Cast(string spellName)
+
+        {
+
+            if (NumberConversions.TryStr2Int((spellName ?? string.Empty).Trim(), out _))
+
+            {
+
+                SystemMessage("UO.Cast: use one spell name, for example UO.Cast(\"Heal\").");
+
+                return 0;
+
+            }
+
+            return CastCore(spellName) ? 1 : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-castability"></a>
@@ -482,7 +601,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.CastAbility(object? arg0);
+int UO.CastAbility(object? abilityId);
 ```
 
 透過切換當前武器的選定能力 UseAbility：再次呼叫已選擇的能力會刪除選擇。
@@ -490,8 +609,7 @@ int UO.CastAbility(object? arg0);
 <a name="uo-castability-參數"></a>
 ### 參數
 
-- `abilityName` — 由ResolveClassicUOAbilityId解析的技能名稱或數字字串；未知值給出0。
-- `abilityId` - int 從 1 到目錄長度 AbilityData。能力；該能力必須與當前角色的主要或次要能力相符。
+- `abilityId` — 由ResolveClassicUOAbilityId解析的技能名稱或數字字串；未知值給出0。
 
 <a name="uo-castability-傳回值"></a>
 ### 傳回值
@@ -547,8 +665,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 該名稱解析為 ID 並根據當前武器進行檢查。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var accepted = UO.CastAbility("Armor Ignore");
     UO.Print(Convert.ToString(accepted));
@@ -569,7 +687,7 @@ async Task<object?> RunScenarioAsync()
 [法術/法術](ZH-TW-Spell-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -586,7 +704,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var accepted = UO.CastAbility(0);
         UO.Print(Convert.ToString(accepted));
@@ -594,6 +712,57 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-castability-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-castability-uocastabilityabilityid--uocastabilityinteger"></a>
+#### `UO.CastAbility(abilityId)` — `UO.CastAbility(Integer)`
+
+**參數:** `abilityId` (Integer/String)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](ZH-TW-Runtime-Helpers-4#helper-44a32e59a82edc3f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](ZH-TW-Runtime-Helpers-6#helper-64cbbf3b72112897): `bridge.UseAbility(abilityId)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int UseAbility(int abilityId) => bridge.UseAbility(abilityId);
+```
+
+<a name="uo-castability-uocastabilityabilityid--uocastabilitystring"></a>
+#### `UO.CastAbility(abilityId)` — `UO.CastAbility(String)`
+
+**參數:** `abilityId` (Integer/String)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](ZH-TW-Runtime-Helpers-1#helper-1fe1ff4b641f859e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveAbility`](ZH-TW-Runtime-Helpers-3#helper-3d375a1f8be97ca8): `bridge.ResolveAbility(abilityName)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](ZH-TW-Runtime-Helpers-6#helper-64cbbf3b72112897): `bridge.UseAbility(abilityId)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int UseAbility(string abilityName)
+
+        {
+
+            int abilityId = bridge.ResolveAbility(abilityName);
+
+            return abilityId > 0 ? bridge.UseAbility(abilityId) : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -606,7 +775,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-dynamic UO.CastToObject(object? arg0, object? arg1);
+dynamic UO.CastToObject(object? spellName, object? objID);
 ```
 
 放置一個等待的物體目標並按名稱或數字ID發送咒語。
@@ -614,8 +783,8 @@ dynamic UO.CastToObject(object? arg0, object? arg1);
 <a name="uo-casttoobject-參數"></a>
 ### 參數
 
-- `SpellName` - string 帶有咒語名稱，包括下劃線而不是空格，或數字 ID 表示橋接。 Cast。
-- `ObjID` — 物件的序號或支援的 self/backpack/lasttarget/saved 物件名稱；數字字串和 0x 字串由執行時間解析。
+- `spellName` - string 帶有咒語名稱，包括下劃線而不是空格，或數字 ID 表示橋接。 Cast。
+- `objID` — 物件的序號或支援的 self/backpack/lasttarget/saved 物件名稱；數字字串和 0x 字串由執行時間解析。
 
 <a name="uo-casttoobject-傳回值"></a>
 ### 傳回值
@@ -665,8 +834,8 @@ UO.Print(Convert.ToString(accepted));
 - 數位形式將 ID 4傳遞給客戶端；1表示發送請求。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var accepted = UO.CastToObject(4, UO.Self());
     UO.Print(Convert.ToString(accepted));
@@ -687,7 +856,7 @@ async Task<object?> RunScenarioAsync()
 [法術/法術](ZH-TW-Spell-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -704,7 +873,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var target = UO.LastTarget();
         if (Truth(UO.Exists(target)))
@@ -720,6 +889,62 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-casttoobject-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-casttoobject-uocasttoobjectspellname-objid--uocasttoobjectanyany"></a>
+#### `UO.CastToObject(spellName, objID)` — `UO.CastToObject(Any,Any)`
+
+**參數:** `spellName` (Any), `objID` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-D#helper-dead15661a0b61b8).
+- [`InjectionScript.Runtime.InjectionApiUO.CastAtTarget`](ZH-TW-Runtime-Helpers-3#helper-3355be612a124ba3): `CastAtTarget(arguments[0], arguments[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](ZH-TW-Runtime-Helpers-0#helper-07761552562c6d2e): `WaitTargetObject(Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Cast`](ZH-TW-Runtime-Helpers-3#helper-3ca1db594292222e): `bridge.Cast(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](ZH-TW-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelTarget`](ZH-TW-Runtime-Helpers-9#helper-9022a5fcc749b807): `bridge.CancelTarget()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "casttoobject":
+
+                    if (arguments[0].Kind == InjectionValueKind.String)
+
+                        return CastAtTarget(arguments[0], arguments[1]) != 0 ? InjectionValue.True : InjectionValue.False;
+
+
+
+                    WaitTargetObject(Arg(1));
+
+                    int castAccepted = bridge.Cast(Arg(0));
+
+                    if (castAccepted != 0)
+
+                    {
+
+                        ticksSpell = Timer();
+
+                        return InjectionValue.True;
+
+                    }
+
+
+
+                    bridge.CancelTarget();
+
+                    return InjectionValue.False;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isactivespellability"></a>
@@ -731,7 +956,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-dynamic UO.IsActiveSpellAbility(object? arg0);
+dynamic UO.IsActiveSpellAbility(object? spellName);
 ```
 
 检查服务器是否已报告所选能力/法术的活动状态。在重新激活引導能力之前很有用。它不会打开任何东西，不会施放或选择目标。
@@ -739,7 +964,7 @@ dynamic UO.IsActiveSpellAbility(object? arg0);
 <a name="uo-isactivespellability-參數"></a>
 ### 參數
 
-- `SpellName` - 唯一必要的參數：法術目錄中的英文名稱或整個ID。例如，「Confidence」和402代表同一個武士道咒語。大小寫並不重要；名稱中的底線替換為空格。數軸也被識別。不要傳遞ID角色、type物品或技能編號。
+- `spellName` - 唯一必要的參數：法術目錄中的英文名稱或整個ID。例如，「Confidence」和402代表同一個武士道咒語。大小寫並不重要；名稱中的底線替換為空格。數軸也被識別。不要傳遞ID角色、type物品或技能編號。
 
 <a name="uo-isactivespellability-傳回值"></a>
 ### 傳回值
@@ -797,8 +1022,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 「信心」－同樣的ID402。 Cast 僅接受名稱。如果沒有active狀態則發送一次請求；它不保證在伺服器上成功。不要在快速循環中運行此程式碼片段；伺服器回應可能會延遲。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsActiveSpellAbility("Confidence") == 0))
     {
@@ -824,7 +1049,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 [法術/法術](ZH-TW-Spell-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -841,7 +1066,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(WaitAbilityState("Confidence", true, 500)))
         {
@@ -875,6 +1100,46 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isactivespellability-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-isactivespellability-uoisactivespellabilityspellname--uoisactivespellabilityany"></a>
+#### `UO.IsActiveSpellAbility(spellName)` — `UO.IsActiveSpellAbility(Any)`
+
+**參數:** `spellName` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-A#helper-a0ef094f08888bdb).
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertSpellName`](ZH-TW-Runtime-Helpers-7#helper-7443d91d56d78e93): `ConvertSpellName(Text(0).Replace('_', ' '))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsActiveSpell`](ZH-TW-Runtime-Helpers-4#helper-44f3cc04fa63cc80): `bridge.IsActiveSpell(spellId.Value)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "isactivespellability":
+
+                {
+
+                    int? spellId = arguments[0].Kind == InjectionValueKind.String
+
+                        ? ConvertSpellName(Text(0).Replace('_', ' '))
+
+                        : (int?)Arg(0);
+
+                    return new InjectionValue(spellId.HasValue ? bridge.IsActiveSpell(spellId.Value) : 0);
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -945,8 +1210,8 @@ UO.Print(stamp);
 - 返回字段ticksSpell。由成功受理的Cast/CastAtTarget更新；它不是自動觀察所有手動/伺服器活動。命令本身不會更改標記。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var stamp = UO.TicksSpell();
     var ageTenths = UO.Timer() - stamp;
@@ -968,7 +1233,7 @@ async Task<object?> RunScenarioAsync()
 [法術/法術](ZH-TW-Spell-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -985,7 +1250,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.TicksSpell();
         UO.Wait(250);
@@ -995,3 +1260,27 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ticksspell-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-ticksspell-uoticksspell--uoticksspell"></a>
+#### `UO.TicksSpell()` — `UO.TicksSpell()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.TicksSpell`](ZH-TW-Runtime-Helpers-0#helper-0f7ee75cbf4705e0).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int TicksSpell() => ticksSpell;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

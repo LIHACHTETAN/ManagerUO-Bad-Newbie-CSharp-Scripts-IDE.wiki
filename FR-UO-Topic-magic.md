@@ -75,7 +75,7 @@ UO.Print(Convert.ToString(accepted));
 ### Signatures C#
 
 ```csharp
-void UO.AddGate(object? arg0);
+void UO.AddGate(object? bookSerial);
 ```
 
 <a name="uo-addgate-paramètres"></a>
@@ -129,8 +129,8 @@ UO.AddGate("0x40012345");
 - Utilisez la valeur de la chaîne transmise à un script compatible.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var bookSerial = "0x40012345";
     UO.AddGate(bookSerial);
@@ -147,7 +147,7 @@ async Task<object?> RunScenarioAsync()
 - L'appel stocke les données de compatibilité ; il n'utilise pas le livre dans le monde.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -164,7 +164,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         RememberGateBook("0x40012345");
         return null;
@@ -177,6 +177,44 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addgate-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-addgate-uoaddgatebookserial--uoaddgateany"></a>
+#### `UO.AddGate(bookSerial)` — `UO.AddGate(Any)`
+
+**Paramètres:** `bookSerial` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-1#helper-1114d0aca126fde8).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](FR-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](FR-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "adddir":
+
+                case "addfindlist":
+
+                case "addgate":
+
+                case "addrecall":
+
+                case "addstep":
+
+                    LegacyList(name).Add(string.Join("|", arguments.Select(value => value.ToString())));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-addrecall"></a>
@@ -188,7 +226,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.AddRecall(object? arg0);
+void UO.AddRecall(object? bookSerial);
 ```
 
 <a name="uo-addrecall-paramètres"></a>
@@ -242,8 +280,8 @@ UO.AddRecall("0x40012345");
 - Passez l'identifiant via une variable chaîne.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var bookSerial = "0x40012345";
     UO.AddRecall(bookSerial);
@@ -259,7 +297,7 @@ async Task<object?> RunScenarioAsync()
 - Chaque appel ajoute une entrée distincte à AddRecall du runtime actuel.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -276,7 +314,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddRecall("0x40012345");
         UO.AddRecall("0x40012346");
@@ -284,6 +322,44 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addrecall-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-addrecall-uoaddrecallbookserial--uoaddrecallany"></a>
+#### `UO.AddRecall(bookSerial)` — `UO.AddRecall(Any)`
+
+**Paramètres:** `bookSerial` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-B#helper-b5b1904f13e472a5).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](FR-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](FR-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "adddir":
+
+                case "addfindlist":
+
+                case "addgate":
+
+                case "addrecall":
+
+                case "addstep":
+
+                    LegacyList(name).Add(string.Join("|", arguments.Select(value => value.ToString())));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -296,7 +372,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-int UO.Cast(object? arg0);
+int UO.Cast(object? spellName);
 ```
 
 Demande l'utilisation d'un sort par nom. Exactement un paramètre : spellName, par exemple UO.Cast("Heal"). La cible est sélectionnée séparément : avec la souris en utilisant le réticule apparu ou via WaitTargetObject avant Cast. Accepter une demande ne confirme pas un effet réussi.
@@ -471,6 +547,49 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cast-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-cast-uocastspellname--uocaststring"></a>
+#### `UO.Cast(spellName)` — `UO.Cast(String)`
+
+**Paramètres:** `spellName` (String)
+
+**Résultat:** `int` / `Integer`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Cast`](FR-Runtime-Helpers-F#helper-fc74e9e407031700).
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](FR-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int((spellName ?? string.Empty).Trim(), out _)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](FR-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("UO.Cast: use one spell name, for example UO.Cast(\"Heal\").")`.
+- [`InjectionScript.Runtime.InjectionApiUO.CastCore`](FR-Runtime-Helpers-0#helper-03658929093ca8af): `CastCore(spellName)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public int Cast(string spellName)
+
+        {
+
+            if (NumberConversions.TryStr2Int((spellName ?? string.Empty).Trim(), out _))
+
+            {
+
+                SystemMessage("UO.Cast: use one spell name, for example UO.Cast(\"Heal\").");
+
+                return 0;
+
+            }
+
+            return CastCore(spellName) ? 1 : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-castability"></a>
@@ -482,7 +601,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-int UO.CastAbility(object? arg0);
+int UO.CastAbility(object? abilityId);
 ```
 
 Bascule la capacité actuellement sélectionnée de l'arme actuelle via UseAbility : appeler à nouveau une capacité déjà sélectionnée la désélectionne.
@@ -490,8 +609,7 @@ Bascule la capacité actuellement sélectionnée de l'arme actuelle via UseAbili
 <a name="uo-castability-paramètres"></a>
 ### Paramètres
 
-- `abilityName` — Nom de la capacité ou chaîne numérique résolue par ResolveClassicUOAbilityId ; la valeur inconnue donne 0.
-- `abilityId` - int de 1 à la longueur du répertoire AbilityData.Abilities ; la capacité doit correspondre au personnage principal ou secondaire actuel.
+- `abilityId` — Nom de la capacité ou chaîne numérique résolue par ResolveClassicUOAbilityId ; la valeur inconnue donne 0.
 
 <a name="uo-castability-valeur-de-retour"></a>
 ### Valeur de retour
@@ -547,8 +665,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Le nom se résout en ID et est comparé à l'arme actuelle.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var accepted = UO.CastAbility("Armor Ignore");
     UO.Print(Convert.ToString(accepted));
@@ -569,7 +687,7 @@ async Task<object?> RunScenarioAsync()
 [Sorts/Sorts](FR-Spell-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -586,7 +704,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var accepted = UO.CastAbility(0);
         UO.Print(Convert.ToString(accepted));
@@ -594,6 +712,57 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-castability-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-castability-uocastabilityabilityid--uocastabilityinteger"></a>
+#### `UO.CastAbility(abilityId)` — `UO.CastAbility(Integer)`
+
+**Paramètres:** `abilityId` (Integer/String)
+
+**Résultat:** `int` / `Integer`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](FR-Runtime-Helpers-4#helper-44a32e59a82edc3f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](FR-Runtime-Helpers-6#helper-64cbbf3b72112897): `bridge.UseAbility(abilityId)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public int UseAbility(int abilityId) => bridge.UseAbility(abilityId);
+```
+
+<a name="uo-castability-uocastabilityabilityid--uocastabilitystring"></a>
+#### `UO.CastAbility(abilityId)` — `UO.CastAbility(String)`
+
+**Paramètres:** `abilityId` (Integer/String)
+
+**Résultat:** `int` / `Integer`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](FR-Runtime-Helpers-1#helper-1fe1ff4b641f859e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveAbility`](FR-Runtime-Helpers-3#helper-3d375a1f8be97ca8): `bridge.ResolveAbility(abilityName)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](FR-Runtime-Helpers-6#helper-64cbbf3b72112897): `bridge.UseAbility(abilityId)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public int UseAbility(string abilityName)
+
+        {
+
+            int abilityId = bridge.ResolveAbility(abilityName);
+
+            return abilityId > 0 ? bridge.UseAbility(abilityId) : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -606,7 +775,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-dynamic UO.CastToObject(object? arg0, object? arg1);
+dynamic UO.CastToObject(object? spellName, object? objID);
 ```
 
 Place une cible d'objet en attente et envoie un sort par nom ou numérique ID.
@@ -614,8 +783,8 @@ Place une cible d'objet en attente et envoie un sort par nom ou numérique ID.
 <a name="uo-casttoobject-paramètres"></a>
 ### Paramètres
 
-- `SpellName` - string avec le nom du sort, y compris un trait de soulignement au lieu d'un espace, ou un numérique ID pour bridge.Cast.
-- `ObjID` — Numéro de série de l'objet ou nom pris en charge de l'objet self/backpack/lasttarget/saved ; les chaînes numériques et les chaînes 0x sont résolues par l'exécution.
+- `spellName` - string avec le nom du sort, y compris un trait de soulignement au lieu d'un espace, ou un numérique ID pour bridge.Cast.
+- `objID` — Numéro de série de l'objet ou nom pris en charge de l'objet self/backpack/lasttarget/saved ; les chaînes numériques et les chaînes 0x sont résolues par l'exécution.
 
 <a name="uo-casttoobject-valeur-de-retour"></a>
 ### Valeur de retour
@@ -665,8 +834,8 @@ UO.Print(Convert.ToString(accepted));
 - La forme numérique transmet ID 4 au client ; 1 signifie envoyer une demande.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var accepted = UO.CastToObject(4, UO.Self());
     UO.Print(Convert.ToString(accepted));
@@ -687,7 +856,7 @@ async Task<object?> RunScenarioAsync()
 [Sorts/Sorts](FR-Spell-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -704,7 +873,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var target = UO.LastTarget();
         if (Truth(UO.Exists(target)))
@@ -720,6 +889,62 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-casttoobject-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-casttoobject-uocasttoobjectspellname-objid--uocasttoobjectanyany"></a>
+#### `UO.CastToObject(spellName, objID)` — `UO.CastToObject(Any,Any)`
+
+**Paramètres:** `spellName` (Any), `objID` (Any)
+
+**Résultat:** `dynamic` / `Any`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-D#helper-dead15661a0b61b8).
+- [`InjectionScript.Runtime.InjectionApiUO.CastAtTarget`](FR-Runtime-Helpers-3#helper-3355be612a124ba3): `CastAtTarget(arguments[0], arguments[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](FR-Runtime-Helpers-0#helper-07761552562c6d2e): `WaitTargetObject(Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Cast`](FR-Runtime-Helpers-3#helper-3ca1db594292222e): `bridge.Cast(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](FR-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelTarget`](FR-Runtime-Helpers-9#helper-9022a5fcc749b807): `bridge.CancelTarget()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "casttoobject":
+
+                    if (arguments[0].Kind == InjectionValueKind.String)
+
+                        return CastAtTarget(arguments[0], arguments[1]) != 0 ? InjectionValue.True : InjectionValue.False;
+
+
+
+                    WaitTargetObject(Arg(1));
+
+                    int castAccepted = bridge.Cast(Arg(0));
+
+                    if (castAccepted != 0)
+
+                    {
+
+                        ticksSpell = Timer();
+
+                        return InjectionValue.True;
+
+                    }
+
+
+
+                    bridge.CancelTarget();
+
+                    return InjectionValue.False;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isactivespellability"></a>
@@ -731,7 +956,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-dynamic UO.IsActiveSpellAbility(object? arg0);
+dynamic UO.IsActiveSpellAbility(object? spellName);
 ```
 
 Vérifie si le serveur a signalé l'état actif de la capacité/du sort sélectionné. Utile avant de réactiver une capacité canalisée. Il n'allume rien, ne lance ni ne sélectionne de cible.
@@ -739,7 +964,7 @@ Vérifie si le serveur a signalé l'état actif de la capacité/du sort sélecti
 <a name="uo-isactivespellability-paramètres"></a>
 ### Paramètres
 
-- `SpellName` - Le seul paramètre obligatoire : un nom anglais du catalogue de sorts ou l'intégralité du ID. Par exemple, « Confiance » et 402 représentent le même sort Bushido. Le cas n’est pas important ; les traits de soulignement dans le nom sont remplacés par des espaces. La droite numérique est également reconnue. Ne transmettez pas le caractère ID, le type d'objet ou le numéro de compétence.
+- `spellName` - Le seul paramètre obligatoire : un nom anglais du catalogue de sorts ou l'intégralité du ID. Par exemple, « Confiance » et 402 représentent le même sort Bushido. Le cas n’est pas important ; les traits de soulignement dans le nom sont remplacés par des espaces. La droite numérique est également reconnue. Ne transmettez pas le caractère ID, le type d'objet ou le numéro de compétence.
 
 <a name="uo-isactivespellability-valeur-de-retour"></a>
 ### Valeur de retour
@@ -797,8 +1022,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - "Confiance" - le même ID 402. Cast n'accepte que le nom. La demande est envoyée une fois s'il n'y a pas de statut actif ; cela ne garantit pas le succès sur le serveur. N'exécutez pas cet extrait dans une boucle rapide ; la réponse du serveur peut être retardée.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsActiveSpellAbility("Confidence") == 0))
     {
@@ -824,7 +1049,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 [Sorts/Sorts](FR-Spell-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -841,7 +1066,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(WaitAbilityState("Confidence", true, 500)))
         {
@@ -875,6 +1100,46 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isactivespellability-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-isactivespellability-uoisactivespellabilityspellname--uoisactivespellabilityany"></a>
+#### `UO.IsActiveSpellAbility(spellName)` — `UO.IsActiveSpellAbility(Any)`
+
+**Paramètres:** `spellName` (Any)
+
+**Résultat:** `dynamic` / `Any`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-A#helper-a0ef094f08888bdb).
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertSpellName`](FR-Runtime-Helpers-7#helper-7443d91d56d78e93): `ConvertSpellName(Text(0).Replace('_', ' '))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsActiveSpell`](FR-Runtime-Helpers-4#helper-44f3cc04fa63cc80): `bridge.IsActiveSpell(spellId.Value)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "isactivespellability":
+
+                {
+
+                    int? spellId = arguments[0].Kind == InjectionValueKind.String
+
+                        ? ConvertSpellName(Text(0).Replace('_', ' '))
+
+                        : (int?)Arg(0);
+
+                    return new InjectionValue(spellId.HasValue ? bridge.IsActiveSpell(spellId.Value) : 0);
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -945,8 +1210,8 @@ UO.Print(stamp);
 - Renvoie le champ ticksSpell. Il est mis à jour par le Cast/CastAtTarget accepté avec succès ; il ne s'agit pas d'une observation automatique de toutes les activités manuelles/serveurs. La commande elle-même ne modifie pas la marque.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var stamp = UO.TicksSpell();
     var ageTenths = UO.Timer() - stamp;
@@ -968,7 +1233,7 @@ async Task<object?> RunScenarioAsync()
 [Sorts/Sorts](FR-Spell-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -985,7 +1250,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.TicksSpell();
         UO.Wait(250);
@@ -995,3 +1260,27 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ticksspell-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-ticksspell-uoticksspell--uoticksspell"></a>
+#### `UO.TicksSpell()` — `UO.TicksSpell()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `int` / `Integer`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.TicksSpell`](FR-Runtime-Helpers-0#helper-0f7ee75cbf4705e0).
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public int TicksSpell() => ticksSpell;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

@@ -77,7 +77,7 @@ Löscht die Liste der ignorierten Protokollmeldungen, die über AddJournalIgnore
 Entfernt die angegebenen Eigenschaften aus dem angegebenen Ignoriersatz für die Suche.
 
 <a id="api-uo-getignorelist"></a>
-### [UO.GetIgnoreList](DE-UO-Topic-search#uo-getignorelist)
+### [UO.GetIgnoreList](DE-UO-Topic-search-Part-2#uo-getignorelist)
 
 [Suchen](DE-UO-Topic-search)
 

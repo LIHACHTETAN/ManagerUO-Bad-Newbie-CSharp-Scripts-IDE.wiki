@@ -121,8 +121,8 @@ UO.BookClearText();
 - 모든 예에서는 필요한 책이 이미 열려 있고, 필요한 페이지가 수신되었으며, 녹음을 위해 책이 편집되고 있다고 가정합니다. 숫자 1, 2 및 3는 페이지 번호입니다. 그들이 존재하는지 확인하십시오. 텍스트/이름은 데모용입니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.BookClearText();
     UO.BookSetHeader("New expedition", "Alice");
@@ -139,7 +139,7 @@ async Task<object?> RunScenarioAsync()
 - 모든 예에서는 필요한 책이 이미 열려 있고, 필요한 페이지가 수신되었으며, 녹음을 위해 책이 편집되고 있다고 가정합니다. 숫자 1, 2 및 3는 페이지 번호입니다. 그들이 존재하는지 확인하십시오. 텍스트/이름은 데모용입니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -156,7 +156,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ResetNotebook("Supply list", "Alice", "Bandages" + Chr(10) + "Food");
         return null;
@@ -173,6 +173,37 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-bookcleartext-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-bookcleartext-uobookcleartext--uobookcleartext"></a>
+#### `UO.BookClearText()` — `UO.BookClearText()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-E#helper-e3eab5e7c1bde597).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookClearText`](KO-Runtime-Helpers-4#helper-4db928076a593dac): `bridge.BookClearText()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "bookcleartext":
+
+                    state.BookPages.Clear();
+
+                    bridge.BookClearText();
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-bookgetpagetext"></a>
@@ -184,7 +215,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-dynamic UO.BookGetPageText(object? arg0);
+dynamic UO.BookGetPageText(object? page);
 ```
 
 마지막으로 펼쳤던 책의 한 페이지 내용을 읽습니다.
@@ -192,7 +223,7 @@ dynamic UO.BookGetPageText(object? arg0);
 <a name="uo-bookgetpagetext-매개변수"></a>
 ### 매개변수
 
-- `Page` — serial 책이 아닌 1의 페이지 번호입니다. 상한은 서버에서 보고하는 페이지 수입니다.
+- `page` — serial 책이 아닌 1의 페이지 번호입니다. 상한은 서버에서 보고하는 페이지 수입니다.
 
 <a name="uo-bookgetpagetext-반환값"></a>
 ### 반환값
@@ -248,8 +279,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 모든 예에서는 필요한 책이 이미 열려 있고, 필요한 페이지가 수신되었으며, 녹음을 위해 책이 편집되고 있다고 가정합니다. 숫자 1, 2 및 3는 페이지 번호입니다. 그들이 존재하는지 확인하십시오. 텍스트/이름은 데모용입니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var firstPage = UO.BookGetPageText(1);
     if (Truth(firstPage != ""))
@@ -271,7 +302,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 모든 예에서는 필요한 책이 이미 열려 있고, 필요한 페이지가 수신되었으며, 녹음을 위해 책이 편집되고 있다고 가정합니다. 숫자 1, 2 및 3는 페이지 번호입니다. 그들이 존재하는지 확인하십시오. 텍스트/이름은 데모용입니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -288,7 +319,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ReplaceCampNote(2);
         return null;
@@ -307,6 +338,48 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-bookgetpagetext-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-bookgetpagetext-uobookgetpagetextpage--uobookgetpagetextany"></a>
+#### `UO.BookGetPageText(page)` — `UO.BookGetPageText(Any)`
+
+**매개변수:** `page` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-4#helper-465000504b0a8abf).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookGetPageText`](KO-Runtime-Helpers-B#helper-b3e14f363e684ee9): `bridge.BookGetPageText(pageNumber)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "bookgetpagetext":
+
+                {
+
+                    int pageNumber = Math.Max(1, Arg(0));
+
+                    string liveText = bridge.BookGetPageText(pageNumber);
+
+                    if (!string.IsNullOrEmpty(liveText))
+
+                        return new InjectionValue(liveText);
+
+                    int page = pageNumber - 1;
+
+                    return new InjectionValue(page < state.BookPages.Count ? state.BookPages[page] : string.Empty);
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-booksetheader"></a>
@@ -318,7 +391,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.BookSetHeader(object? arg0, object? arg1);
+void UO.BookSetHeader(object? title, object? author);
 ```
 
 열려 있는 편집 가능한 책의 제목과 저자를 지정합니다.
@@ -326,8 +399,8 @@ void UO.BookSetHeader(object? arg0, object? arg1);
 <a name="uo-booksetheader-매개변수"></a>
 ### 매개변수
 
-- `Title` — 제목; 그래픽 편집기와 명령은 첫 번째 47 문자를 저장합니다.
-- `Author` — 작성자; 처음 29 문자가 저장됩니다.
+- `title` — 제목; 그래픽 편집기와 명령은 첫 번째 47 문자를 저장합니다.
+- `author` — 작성자; 처음 29 문자가 저장됩니다.
 
 <a name="uo-booksetheader-반환값"></a>
 ### 반환값
@@ -377,8 +450,8 @@ UO.BookSetHeader("Mining route", "Alice");
 - 모든 예에서는 필요한 책이 이미 열려 있고, 필요한 페이지가 수신되었으며, 녹음을 위해 책이 편집되고 있다고 가정합니다. 숫자 1, 2 및 3는 페이지 번호입니다. 그들이 존재하는지 확인하십시오. 텍스트/이름은 데모용입니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var route = "Northern mine";
     var author = "Alice";
@@ -396,7 +469,7 @@ async Task<object?> RunScenarioAsync()
 - 보조 기능은 전체적으로 제공됩니다. true는 로컬 확인 및 호출만 수행함을 의미합니다. 서버의 녹음 확인을 반환하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -413,7 +486,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var requested = SetNotebookHeader("Supply list", "Alice");
         return null;
@@ -435,6 +508,40 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-booksetheader-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-booksetheader-uobooksetheadertitle-author--uobooksetheaderanyany"></a>
+#### `UO.BookSetHeader(title, author)` — `UO.BookSetHeader(Any,Any)`
+
+**매개변수:** `title` (Any), `author` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-5#helper-579aec939d22a9b8).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookSetHeader`](KO-Runtime-Helpers-4#helper-49eba810446d32e3): `bridge.BookSetHeader(state.BookTitle, state.BookAuthor)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "booksetheader":
+
+                    state.BookTitle = Text(0);
+
+                    state.BookAuthor = Text(1);
+
+                    bridge.BookSetHeader(state.BookTitle, state.BookAuthor);
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-booksetpagetext"></a>
@@ -446,7 +553,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.BookSetPageText(object? arg0, object? arg1);
+void UO.BookSetPageText(object? page, object? text);
 ```
 
 열려 있는 편집 가능한 책의 한 페이지 텍스트를 바꿉니다.
@@ -454,8 +561,8 @@ void UO.BookSetPageText(object? arg0, object? arg1);
 <a name="uo-booksetpagetext-매개변수"></a>
 ### 매개변수
 
-- `Page` — serial 책이 아닌 1의 페이지 번호입니다. 상한은 서버에서 보고하는 페이지 수입니다.
-- `Text` — 텍스트. 줄은 Chr(10)로 구분됩니다. Chr(13)이 제거되었습니다. 페이지당 최대 10 줄, 줄당 최대 53 문자. 널 문자는 금지됩니다.
+- `page` — serial 책이 아닌 1의 페이지 번호입니다. 상한은 서버에서 보고하는 페이지 수입니다.
+- `text` — 텍스트. 줄은 Chr(10)로 구분됩니다. Chr(13)이 제거되었습니다. 페이지당 최대 10 줄, 줄당 최대 53 문자. 널 문자는 금지됩니다.
 
 <a name="uo-booksetpagetext-반환값"></a>
 ### 반환값
@@ -505,8 +612,8 @@ UO.BookSetPageText(2, "Camp A");
 - 모든 예에서는 필요한 책이 이미 열려 있고, 필요한 페이지가 수신되었으며, 녹음을 위해 책이 편집되고 있다고 가정합니다. 숫자 1, 2 및 3는 페이지 번호입니다. 그들이 존재하는지 확인하십시오. 텍스트/이름은 데모용입니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.BookSetPageText(1, "Supplies" + Chr(10) + "Bandages" + Chr(10) + "Food");
     return null;
@@ -524,7 +631,7 @@ string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 - 보조 기능은 전체적으로 제공됩니다. true는 로컬 확인 및 호출만 수행함을 의미합니다. 서버의 녹음 확인을 반환하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -541,7 +648,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var requested = AppendNote(1, "Return before night");
         return null;
@@ -592,6 +699,47 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-booksetpagetext-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-booksetpagetext-uobooksetpagetextpage-text--uobooksetpagetextanyany"></a>
+#### `UO.BookSetPageText(page, text)` — `UO.BookSetPageText(Any,Any)`
+
+**매개변수:** `page` (Any), `text` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-1#helper-1e19e43953f9ca87).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookSetPageText`](KO-Runtime-Helpers-7#helper-73460fb3f74c0e45): `bridge.BookSetPageText(page + 1, state.BookPages[page])`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "booksetpagetext":
+
+                {
+
+                    int page = Math.Max(0, Arg(0) - 1);
+
+                    while (state.BookPages.Count <= page) state.BookPages.Add(string.Empty);
+
+                    state.BookPages[page] = Text(1);
+
+                    bridge.BookSetPageText(page + 1, state.BookPages[page]);
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-booksettext"></a>
@@ -603,7 +751,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.BookSetText(object? arg0);
+void UO.BookSetText(object? text);
 ```
 
 열려 있는 편집 가능한 책의 첫 번째 페이지에서 텍스트를 씁니다.
@@ -611,7 +759,7 @@ void UO.BookSetText(object? arg0);
 <a name="uo-booksettext-매개변수"></a>
 ### 매개변수
 
-- `Text` — 텍스트. 줄은 Chr(10)로 구분됩니다. Chr(13)이 제거되었습니다. 페이지당 최대 10 줄, 줄당 최대 53 문자. 널 문자는 금지됩니다.
+- `text` — 텍스트. 줄은 Chr(10)로 구분됩니다. Chr(13)이 제거되었습니다. 페이지당 최대 10 줄, 줄당 최대 53 문자. 널 문자는 금지됩니다.
 
 <a name="uo-booksettext-반환값"></a>
 ### 반환값
@@ -664,8 +812,8 @@ string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 - 모든 예에서는 필요한 책이 이미 열려 있고, 필요한 페이지가 수신되었으며, 녹음을 위해 책이 편집되고 있다고 가정합니다. 숫자 1, 2 및 3는 페이지 번호입니다. 그들이 존재하는지 확인하십시오. 텍스트/이름은 데모용입니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.BookSetText("Camp A" + Chr(12) + "Camp B" + Chr(12) + "Return home");
     return null;
@@ -682,7 +830,7 @@ string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 - 모든 예에서는 필요한 책이 이미 열려 있고, 필요한 페이지가 수신되었으며, 녹음을 위해 책이 편집되고 있다고 가정합니다. 숫자 1, 2 및 3는 페이지 번호입니다. 그들이 존재하는지 확인하십시오. 텍스트/이름은 데모용입니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -699,7 +847,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         WriteRoute("Northern mine", "Bring bandages");
         return null;
@@ -715,3 +863,43 @@ class ScriptScenario
     string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-booksettext-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-booksettext-uobooksettexttext--uobooksettextany"></a>
+#### `UO.BookSetText(text)` — `UO.BookSetText(Any)`
+
+**매개변수:** `text` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-B#helper-b2e2c2aba8883238).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookSetText`](KO-Runtime-Helpers-0#helper-0c15188c1ae2b350): `bridge.BookSetText(bookText)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "booksettext":
+
+                {
+
+                    string bookText = Text(0) ?? string.Empty;
+
+                    state.BookPages.Clear();
+
+                    state.BookPages.AddRange(bookText.Split(new[] { '\f' }, StringSplitOptions.None));
+
+                    bridge.BookSetText(bookText);
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

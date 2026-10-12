@@ -10,16 +10,16 @@
 
 | Тема | Команди та пояснення |
 | --- | --- |
-| Гравці | [UO.GetMobiles](UO-Topic-mobiles#uo-getmobiles) · [UO.FindMobile](UO-Topic-search#uo-findmobile) |
-| Неігрові персонажі (NPC) | [UO.IsNpc](UO-Topic-mobiles#uo-isnpc) · [UO.FindMobile](UO-Topic-search#uo-findmobile) |
-| Монстри | [UO.FindType](UO-Topic-search#uo-findtype) · [UO.FindMobile](UO-Topic-search#uo-findmobile) |
+| Гравці | [UO.GetMobiles](UO-Topic-mobiles#uo-getmobiles) · [UO.FindMobile](UO-Topic-search-Part-2#uo-findmobile) |
+| Неігрові персонажі (NPC) | [UO.IsNpc](UO-Topic-mobiles#uo-isnpc) · [UO.FindMobile](UO-Topic-search-Part-2#uo-findmobile) |
+| Монстри | [UO.FindType](UO-Topic-search-Part-2#uo-findtype) · [UO.FindMobile](UO-Topic-search-Part-2#uo-findmobile) |
 | Приручені істоти | [UO.GetPetsCurrent](UO-Topic-mobiles#uo-getpetscurrent) · [UO.GetPetsMax](UO-Topic-mobiles#uo-getpetsmax) |
 | Підконтрольні істоти | [UO.GetFollowers](UO-Topic-mobiles#uo-getfollowers) · [UO.GetFollowersMax](UO-Topic-mobiles#uo-getfollowersmax) |
 | Ім’я, ідентифікатор і графічний тип | [UO.GetName](UO-Topic-items#uo-getname) · [UO.GetSerial](UO-Topic-items#uo-getserial) · [UO.GetType](UO-Topic-items#uo-gettype) |
-| Координати | [UO.GetX](UO-Topic-world-geometry#uo-getx) · [UO.GetY](UO-Topic-world-geometry#uo-gety) · [UO.GetZ](UO-Topic-world-geometry#uo-getz) |
+| Координати | [UO.GetX](UO-Topic-world-geometry#uo-getx) · [UO.GetY](UO-Topic-world-geometry#uo-gety) · [UO.GetZ](UO-Topic-world-geometry-Part-2#uo-getz) |
 | Відстань | [UO.GetDistance](UO-Topic-world-geometry#uo-getdistance) |
 | Репутація та статус щодо гравця | [UO.Notoriety](UO-Topic-mobiles#uo-notoriety) |
-| Стан | [UO.GetStatus](UO-Topic-character-Part-2#uo-getstatus) · [UO.Alive](UO-Topic-character#uo-alive) · [UO.Dead](UO-Topic-character#uo-dead) · [UO.Hidden](UO-Topic-character-Part-2#uo-hidden) · [UO.Poisoned](UO-Topic-character-Part-3#uo-poisoned) · [UO.Paralyzed](UO-Topic-character-Part-3#uo-paralyzed) |
+| Стан | [UO.GetStatus](UO-Topic-character-Part-3#uo-getstatus) · [UO.Alive](UO-Topic-character#uo-alive) · [UO.Dead](UO-Topic-character#uo-dead) · [UO.Hidden](UO-Topic-character-Part-3#uo-hidden) · [UO.Poisoned](UO-Topic-character-Part-4#uo-poisoned) · [UO.Paralyzed](UO-Topic-character-Part-4#uo-paralyzed) |
 | Зміна імені | [UO.Rename](UO-Topic-mobiles#uo-rename) |
 
 <a id="все-команды-темы"></a>
@@ -92,7 +92,7 @@ UO.Print("GetNotoriety: " + Convert.ToString(value));
 ### C#-сигнатури
 
 ```csharp
-int UO.CanChangeName(object? arg0);
+int UO.CanChangeName(object? id);
 ```
 
 Перевіряє відомий клієнту ознака можливості перейменувати mobile.
@@ -101,8 +101,6 @@ int UO.CanChangeName(object? arg0);
 ### Параметри
 
 - `id` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Аргумент обов'язковий; для себе передайте self.
-- `ObjID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Аргумент обов'язковий; для себе передайте self.
-- `MobID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Аргумент обов'язковий; для себе передайте self.
 
 <a name="uo-canchangename-повернене-значення"></a>
 ### Повернене значення
@@ -166,8 +164,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Результат відноситься до поля IsRenamable. Дані оновлюються лише після отримання відповідного стану клієнтом.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.IsNPC(target)))
@@ -241,6 +239,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-canchangename-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-canchangename-uocanchangenameid--uocanchangenameany"></a>
+#### `UO.CanChangeName(id)` — `UO.CanChangeName(Any)`
+
+**Параметри:** `id` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.CanChangeName`](Runtime-Helpers-E#helper-ef0b888b7853bffc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CanChangeName`](Runtime-Helpers-4#helper-44335a6fff696da5): `bridge.CanChangeName(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int CanChangeName(InjectionValue id) => bridge.CanChangeName(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-followers"></a>
@@ -277,7 +301,7 @@ int — зайняті слоти управління вихованцями, 0
 - Читання в ігровому потоці бере Player. Followers, якщо поточний Player існує і не знищений; інакше 0. Екіпірування не перебирається, бонуси не перераховуються, статус не запитується, очікування поновлення немає. Присутня примара не дорівнює знищеному Player.
 - PetsCurrent/Followers повідомляє зайняті слоти управління зі свого статусу type >= 3. Один вихованець може займати кілька слотів; правила для покликаних та приручених істот задає сервер. Це не число видимих ​​mobile, не список ID вихованців і не число тварин поряд.
 - CharacterStatus перевіряє обов'язкове тіло до оновлення. Weight є у своєму розширеному статусі, слоти - з type 3, Luck - з type 4, серверний WeightMax - з type 5. Компактний/старий пакет без необов'язкового лічильника залишає його попередній кеш. Новий Player починає з нулів; дзвінок не доводить отримання свіжого статусу.
-- RegisterCharacterGetterAliases додає відсутні функції без аргументів та вбудовані імена для поля. Існуючі гілки сумісності читають те ж поле bridge. Реєстр імені не має значення; intrinsic без дужок читається наново, якщо його не перекрила змінна.
+- Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди. C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 - Кожен дзвінок читає локальні дані заново. Змінна зберігає знімок; окремі читання можуть отримати різні оновлення сервера. Ненульовий результат не перевіряє підключення. Нуль може бути значенням чи відсутністю даних.
 
 <a name="uo-followers-самостійні-c-скрипти"></a>
@@ -327,8 +351,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Спочатку виберіть потрібну тварину, щоб її ID був у lasttarget. requiredSlots=2 — налаштування прикладу, замініть її реальною вартістю цієї істоти на вашому сервері. При нестачі місця не ставиться target і не викликається навички. Інакше черга мети готується до єдиного аргументу UseSkill("Animal Taming"). Початок спроби не гарантує успіху: важливі навички, дальність, приручення та відповідь сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var requiredSlots = 2;
     var current = UO.Followers();
@@ -362,7 +386,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CanAddFollower — повністю оголошений помічник користувача, не нова UO-команда. Він повертає 1/true за достатнього кешованого ліміту, інакше 0/false. Параметр extraSlots — вартість істоти, що додається, не її type/ID. 2 - приклад; функція не приручає та не закликає. Перевірку слід повторити безпосередньо перед дії.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -379,7 +403,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(CanAddFollower(2)))
         {
@@ -413,6 +437,36 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-followers-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-followers-uofollowers--uofollowers"></a>
+#### `UO.Followers()` — `UO.Followers()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Followers]`](Runtime-Helpers-F#helper-f2cd726d2294c454).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Followers`](Runtime-Helpers-E#helper-ed45f403e8e17b24): `bridge.Followers`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.Followers
+```
+
+**Створення API:** Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -450,7 +504,7 @@ int — максимум слотів управління вихованцям�
 - Читання в ігровому потоці бере Player. FollowersMax, якщо поточний Player існує і не знищений; інакше 0. Екіпірування не перебирається, бонуси не перераховуються, статус не запитується, очікування поновлення немає. Присутня примара не дорівнює знищеному Player.
 - PetsMax/FollowersMax повідомляє загальну дозволену сервером межу слотів зі статусу type >= 3, а не вільні слоти. Зайнятих слотів може бути більше межі. Вільну ємність рахуйте як maximum - current, замінюючи негативний результат на 0. Команда нічого не відпускає, не приручає та не закликає.
 - CharacterStatus перевіряє обов'язкове тіло до оновлення. Weight є у своєму розширеному статусі, слоти - з type 3, Luck - з type 4, серверний WeightMax - з type 5. Компактний/старий пакет без необов'язкового лічильника залишає його попередній кеш. Новий Player починає з нулів; дзвінок не доводить отримання свіжого статусу.
-- RegisterCharacterGetterAliases додає відсутні функції без аргументів та вбудовані імена для поля. Існуючі гілки сумісності читають те ж поле bridge. Реєстр імені не має значення; intrinsic без дужок читається наново, якщо його не перекрила змінна.
+- Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди. C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 - Кожен дзвінок читає локальні дані заново. Змінна зберігає знімок; окремі читання можуть отримати різні оновлення сервера. Ненульовий результат не перевіряє підключення. Нуль може бути значенням чи відсутністю даних.
 
 <a name="uo-followersmax-самостійні-c-скрипти"></a>
@@ -500,8 +554,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Спочатку виберіть потрібну тварину, щоб її ID був у lasttarget. requiredSlots=2 — налаштування прикладу, замініть її реальною вартістю цієї істоти на вашому сервері. При нестачі місця не ставиться target і не викликається навички. Інакше черга мети готується до єдиного аргументу UseSkill("Animal Taming"). Початок спроби не гарантує успіху: важливі навички, дальність, приручення та відповідь сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var requiredSlots = 2;
     var current = UO.Followers();
@@ -535,7 +589,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CanAddFollower — повністю оголошений помічник користувача, не нова UO-команда. Він повертає 1/true за достатнього кешованого ліміту, інакше 0/false. Параметр extraSlots — вартість істоти, що додається, не її type/ID. 2 - приклад; функція не приручає та не закликає. Перевірку слід повторити безпосередньо перед дії.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -552,7 +606,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(CanAddFollower(2)))
         {
@@ -586,6 +640,36 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-followersmax-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-followersmax-uofollowersmax--uofollowersmax"></a>
+#### `UO.FollowersMax()` — `UO.FollowersMax()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [FollowersMax]`](Runtime-Helpers-0#helper-0105e30390d979e5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FollowersMax`](Runtime-Helpers-1#helper-1c8085a541f4961e): `bridge.FollowersMax`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.FollowersMax
+```
+
+**Створення API:** Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -623,7 +707,7 @@ int — зайняті слоти управління вихованцями, 0
 - Читання в ігровому потоці бере Player. Followers, якщо поточний Player існує і не знищений; інакше 0. Екіпірування не перебирається, бонуси не перераховуються, статус не запитується, очікування поновлення немає. Присутня примара не дорівнює знищеному Player.
 - PetsCurrent/Followers повідомляє зайняті слоти управління зі свого статусу type >= 3. Один вихованець може займати кілька слотів; правила для покликаних та приручених істот задає сервер. Це не число видимих ​​mobile, не список ID вихованців і не число тварин поряд.
 - CharacterStatus перевіряє обов'язкове тіло до оновлення. Weight є у своєму розширеному статусі, слоти - з type 3, Luck - з type 4, серверний WeightMax - з type 5. Компактний/старий пакет без необов'язкового лічильника залишає його попередній кеш. Новий Player починає з нулів; дзвінок не доводить отримання свіжого статусу.
-- RegisterCharacterGetterAliases додає відсутні функції без аргументів та вбудовані імена для поля. Існуючі гілки сумісності читають те ж поле bridge. Реєстр імені не має значення; intrinsic без дужок читається наново, якщо його не перекрила змінна.
+- Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди. C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 - Кожен дзвінок читає локальні дані заново. Змінна зберігає знімок; окремі читання можуть отримати різні оновлення сервера. Ненульовий результат не перевіряє підключення. Нуль може бути значенням чи відсутністю даних.
 
 <a name="uo-getfollowers-самостійні-c-скрипти"></a>
@@ -673,8 +757,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Спочатку виберіть потрібну тварину, щоб її ID був у lasttarget. requiredSlots=2 — налаштування прикладу, замініть її реальною вартістю цієї істоти на вашому сервері. При нестачі місця не ставиться target і не викликається навички. Інакше черга мети готується до єдиного аргументу UseSkill("Animal Taming"). Початок спроби не гарантує успіху: важливі навички, дальність, приручення та відповідь сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var requiredSlots = 2;
     var current = UO.GetFollowers();
@@ -708,7 +792,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CanAddFollower — повністю оголошений помічник користувача, не нова UO-команда. Він повертає 1/true за достатнього кешованого ліміту, інакше 0/false. Параметр extraSlots — вартість істоти, що додається, не її type/ID. 2 - приклад; функція не приручає та не закликає. Перевірку слід повторити безпосередньо перед дії.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -725,7 +809,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(CanAddFollower(2)))
         {
@@ -759,6 +843,36 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfollowers-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getfollowers-uogetfollowers--uogetfollowers"></a>
+#### `UO.GetFollowers()` — `UO.GetFollowers()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFollowers]`](Runtime-Helpers-8#helper-80b49df5e3c4b298).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Followers`](Runtime-Helpers-E#helper-ed45f403e8e17b24): `bridge.Followers`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.Followers
+```
+
+**Створення API:** Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -796,7 +910,7 @@ int — максимум слотів управління вихованцям�
 - Читання в ігровому потоці бере Player. FollowersMax, якщо поточний Player існує і не знищений; інакше 0. Екіпірування не перебирається, бонуси не перераховуються, статус не запитується, очікування поновлення немає. Присутня примара не дорівнює знищеному Player.
 - PetsMax/FollowersMax повідомляє загальну дозволену сервером межу слотів зі статусу type >= 3, а не вільні слоти. Зайнятих слотів може бути більше межі. Вільну ємність рахуйте як maximum - current, замінюючи негативний результат на 0. Команда нічого не відпускає, не приручає та не закликає.
 - CharacterStatus перевіряє обов'язкове тіло до оновлення. Weight є у своєму розширеному статусі, слоти - з type 3, Luck - з type 4, серверний WeightMax - з type 5. Компактний/старий пакет без необов'язкового лічильника залишає його попередній кеш. Новий Player починає з нулів; дзвінок не доводить отримання свіжого статусу.
-- RegisterCharacterGetterAliases додає відсутні функції без аргументів та вбудовані імена для поля. Існуючі гілки сумісності читають те ж поле bridge. Реєстр імені не має значення; intrinsic без дужок читається наново, якщо його не перекрила змінна.
+- Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди. C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 - Кожен дзвінок читає локальні дані заново. Змінна зберігає знімок; окремі читання можуть отримати різні оновлення сервера. Ненульовий результат не перевіряє підключення. Нуль може бути значенням чи відсутністю даних.
 
 <a name="uo-getfollowersmax-самостійні-c-скрипти"></a>
@@ -846,8 +960,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Спочатку виберіть потрібну тварину, щоб її ID був у lasttarget. requiredSlots=2 — налаштування прикладу, замініть її реальною вартістю цієї істоти на вашому сервері. При нестачі місця не ставиться target і не викликається навички. Інакше черга мети готується до єдиного аргументу UseSkill("Animal Taming"). Початок спроби не гарантує успіху: важливі навички, дальність, приручення та відповідь сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var requiredSlots = 2;
     var current = UO.Followers();
@@ -881,7 +995,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CanAddFollower — повністю оголошений помічник користувача, не нова UO-команда. Він повертає 1/true за достатнього кешованого ліміту, інакше 0/false. Параметр extraSlots — вартість істоти, що додається, не її type/ID. 2 - приклад; функція не приручає та не закликає. Перевірку слід повторити безпосередньо перед дії.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -898,7 +1012,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(CanAddFollower(2)))
         {
@@ -933,6 +1047,36 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfollowersmax-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getfollowersmax-uogetfollowersmax--uogetfollowersmax"></a>
+#### `UO.GetFollowersMax()` — `UO.GetFollowersMax()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFollowersMax]`](Runtime-Helpers-6#helper-65f249dc3519389d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FollowersMax`](Runtime-Helpers-1#helper-1c8085a541f4961e): `bridge.FollowersMax`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.FollowersMax
+```
+
+**Створення API:** Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getmobile"></a>
@@ -944,7 +1088,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetMobile(object? arg0);
+dynamic UO.GetMobile(object? id);
 ```
 
 Збирає компактний запис властивостей по одному ID.
@@ -952,7 +1096,7 @@ dynamic UO.GetMobile(object? arg0);
 <a name="uo-getmobile-параметри"></a>
 ### Параметри
 
-- `ID` — Serial/ID конкретного об'єкта: int, десятковий/hex-рядок або встановлений аліас self, backpack, lasttarget, lastobject або ім'я AddObject. Це не graphic/type.
+- `id` — Serial/ID конкретного об'єкта: int, десятковий/hex-рядок або встановлений аліас self, backpack, lasttarget, lastobject або ім'я AddObject. Це не graphic/type.
 
 <a name="uo-getmobile-повернене-значення"></a>
 ### Повернене значення
@@ -1006,8 +1150,8 @@ UO.Print(mobile[1] + ": " + Convert.ToString(mobile[5]) + "/" + Convert.ToString
 - Спочатку перевіряється наявність об'єкта. Якщо target – предмет у сумці, координати відносяться до його гампа.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.Exists(target)))
@@ -1031,7 +1175,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Команда читає відомі дані, не спрямовує персонажа і не перемикає бойовий режим.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1048,7 +1192,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var target = UO.GetSerial("lasttarget");
         if (Truth(UO.Exists(target)))
@@ -1065,6 +1209,57 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmobile-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getmobile-uogetmobileid--uogetmobileany"></a>
+#### `UO.GetMobile(id)` — `UO.GetMobile(Any)`
+
+**Параметри:** `id` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-A#helper-af1b3c5f8d25a804).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetHP`](Runtime-Helpers-7#helper-7b13f416bc6d88d7): `bridge.GetHP(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMaxHP`](Runtime-Helpers-D#helper-d074ec26f30ffa73): `bridge.GetMaxHP(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetNotoriety`](Runtime-Helpers-2#helper-21db4f1b9aa0cfa5): `bridge.GetNotoriety(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getmobile":
+
+                {
+
+                    int id = Arg(0);
+
+                    return new InjectionValue(new[]
+
+                    {
+
+                        new InjectionValue(id), new InjectionValue(bridge.GetName(id)), new InjectionValue(bridge.GetX(id)),
+
+                        new InjectionValue(bridge.GetY(id)), new InjectionValue(bridge.GetZ(id)), new InjectionValue(bridge.GetHP(id)),
+
+                        new InjectionValue(bridge.GetMaxHP(id)), new InjectionValue(bridge.GetNotoriety(id)), new InjectionValue(bridge.GetDir(id))
+
+                    });
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getmobiles"></a>
@@ -1077,14 +1272,14 @@ class ScriptScenario
 
 ```csharp
 dynamic UO.GetMobiles();
-dynamic UO.GetMobiles(object? arg0);
-dynamic UO.GetMobiles(object? arg0, object? arg1);
-dynamic UO.GetMobiles(object? arg0, object? arg1, object? arg2);
-dynamic UO.GetMobiles(object? arg0, object? arg1, object? arg2, object? arg3);
-dynamic UO.GetMobiles(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-dynamic UO.GetMobiles(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-dynamic UO.GetMobiles(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
-dynamic UO.GetMobiles(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
+dynamic UO.GetMobiles(object? distance);
+dynamic UO.GetMobiles(object? distance, object? notoriety);
+dynamic UO.GetMobiles(object? distance, object? notoriety, object? body);
+dynamic UO.GetMobiles(object? distance, object? notoriety, object? body, object? maxZ);
+dynamic UO.GetMobiles(object? distance, object? notoriety, object? body, object? maxZ, object? nearest);
+dynamic UO.GetMobiles(object? distance, object? notoriety, object? body, object? maxZ, object? nearest, object? includeSelf);
+dynamic UO.GetMobiles(object? distance, object? notoriety, object? body, object? maxZ, object? nearest, object? includeSelf, object? aliveOnly);
+dynamic UO.GetMobiles(object? distance, object? notoriety, object? body, object? maxZ, object? nearest, object? includeSelf, object? aliveOnly, object? visibleOnly);
 ```
 
 Отримує масив ID відповідних завантажених персонажів/NPC. Потрібний, коли скрипту треба перевірити кілька цілей, вибрати свою, порахувати оточення чи додати власну умову перед дією.
@@ -1170,8 +1365,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Тут nearest=false доречний: важливий лічильник. ArrayLength - число mobiles, не кількість предметів у стосі. Alarm друкує повідомлення у журнал.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var enemies = UO.GetMobiles(5, "5|6", -1, 4, false, false, true, true);
     var count = ArrayLength(enemies);
@@ -1199,7 +1394,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - distance = 0 - однакові X / Y, maxZ - = 0 - однаковий Z. body обмежений двома graphic. includeSelf=true дозволяє self, але він, як і раніше, повинен підходити по body і aliveOnly. Приклад повідомляє про інших персонажів на тій самій клітині.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1216,7 +1411,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var sameCell = UO.GetMobiles(0, -1, "0x0190|0x0191", 0, false, true, true, false);
         var i = 0;
@@ -1244,6 +1439,185 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmobiles-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getmobiles-uogetmobiles--uogetmobiles"></a>
+#### `UO.GetMobiles()` — `UO.GetMobiles()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetMobiles(values)
+```
+
+<a name="uo-getmobiles-uogetmobilesdistance--uogetmobilesany"></a>
+#### `UO.GetMobiles(distance)` — `UO.GetMobiles(Any)`
+
+**Параметри:** `distance` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetMobiles(values)
+```
+
+<a name="uo-getmobiles-uogetmobilesdistance-notoriety--uogetmobilesanyany"></a>
+#### `UO.GetMobiles(distance, notoriety)` — `UO.GetMobiles(Any,Any)`
+
+**Параметри:** `distance` (Any), `notoriety` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetMobiles(values)
+```
+
+<a name="uo-getmobiles-uogetmobilesdistance-notoriety-body--uogetmobilesanyanyany"></a>
+#### `UO.GetMobiles(distance, notoriety, body)` — `UO.GetMobiles(Any,Any,Any)`
+
+**Параметри:** `distance` (Any), `notoriety` (Any), `body` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetMobiles(values)
+```
+
+<a name="uo-getmobiles-uogetmobilesdistance-notoriety-body-maxz--uogetmobilesanyanyanyany"></a>
+#### `UO.GetMobiles(distance, notoriety, body, maxZ)` — `UO.GetMobiles(Any,Any,Any,Any)`
+
+**Параметри:** `distance` (Any), `notoriety` (Any), `body` (Any), `maxZ` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetMobiles(values)
+```
+
+<a name="uo-getmobiles-uogetmobilesdistance-notoriety-body-maxz-nearest--uogetmobilesanyanyanyanyany"></a>
+#### `UO.GetMobiles(distance, notoriety, body, maxZ, nearest)` — `UO.GetMobiles(Any,Any,Any,Any,Any)`
+
+**Параметри:** `distance` (Any), `notoriety` (Any), `body` (Any), `maxZ` (Any), `nearest` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetMobiles(values)
+```
+
+<a name="uo-getmobiles-uogetmobilesdistance-notoriety-body-maxz-nearest-includeself--uogetmobilesanyanyanyanyanyany"></a>
+#### `UO.GetMobiles(distance, notoriety, body, maxZ, nearest, includeSelf)` — `UO.GetMobiles(Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `distance` (Any), `notoriety` (Any), `body` (Any), `maxZ` (Any), `nearest` (Any), `includeSelf` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetMobiles(values)
+```
+
+<a name="uo-getmobiles-uogetmobilesdistance-notoriety-body-maxz-nearest-includeself-aliveonly--uogetmobilesanyanyanyanyanyanyany"></a>
+#### `UO.GetMobiles(distance, notoriety, body, maxZ, nearest, includeSelf, aliveOnly)` — `UO.GetMobiles(Any,Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `distance` (Any), `notoriety` (Any), `body` (Any), `maxZ` (Any), `nearest` (Any), `includeSelf` (Any), `aliveOnly` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetMobiles(values)
+```
+
+<a name="uo-getmobiles-uogetmobilesdistance-notoriety-body-maxz-nearest-includeself-aliveonly-visibleonly--uogetmobilesanyanyanyanyanyanyanyany"></a>
+#### `UO.GetMobiles(distance, notoriety, body, maxZ, nearest, includeSelf, aliveOnly, visibleOnly)` — `UO.GetMobiles(Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `distance` (Any), `notoriety` (Any), `body` (Any), `maxZ` (Any), `nearest` (Any), `includeSelf` (Any), `aliveOnly` (Any), `visibleOnly` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetMobiles(values)
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getnotoriety"></a>
@@ -1256,7 +1630,7 @@ class ScriptScenario
 
 ```csharp
 int UO.GetNotoriety();
-int UO.GetNotoriety(object? arg0);
+int UO.GetNotoriety(object? id);
 ```
 
 Читає репутацію персонажа з моделі клієнта.
@@ -1265,7 +1639,6 @@ int UO.GetNotoriety(object? arg0);
 ### Параметри
 
 - `id` — Необов'язковий об'єкт тільки у зазначених однопараметричних формах: serial числом/hex-рядком, "self", "lasttarget" або ім'я AddObject. Це не graphic/type. Без аргументу читається свій персонаж. Перед читанням іншого об'єкта перевіряйте UO.Exists; невідоме ім'я не відкриває прицілу.
-- `ObjID` — Необов'язковий об'єкт тільки у зазначених однопараметричних формах: serial числом/hex-рядком, "self", "lasttarget" або ім'я AddObject. Це не graphic/type. Без аргументу читається свій персонаж. Перед читанням іншого об'єкта перевіряйте UO.Exists; невідоме ім'я не відкриває прицілу.
 
 <a name="uo-getnotoriety-повернене-значення"></a>
 ### Повернене значення
@@ -1276,7 +1649,7 @@ int — 0=unknown, 1=innocent, 2=ally, 3=gray, 4=criminal, 5=enemy, 6=murderer, 
 ### Поведінка
 
 - Читаються вже отримані локальні дані. Запит не відкриває статус і не змушує сервер надіслати оновлення. Після смерті, переходу на карту або видалення об'єкта значення можуть змінитися між двома викликами.
-- Це функції читання: надання результату змінної зберігає знімок. Воно не змінює характеристику персонажа. Імена нечутливі до регістру; використовуйте саме показану форму з необхідною кількістю аргументів.
+- C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 
 <a name="uo-getnotoriety-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -1317,8 +1690,8 @@ UO.Print("GetNotoriety: " + Convert.ToString(value));
 - Числові пороги — приклад умов скрипту, а чи не нові межі клієнта. Поле зберігає серверні одиниці та обмеження, описані вище.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.GetNotoriety();
     if (Truth(value == 3) || Truth(value == 4))
@@ -1341,7 +1714,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Дані іншого об'єкта можуть бути невідомі навіть за позитивного Exists. Для координат предмета у сумці виходить позиція контейнера, а чи не точка світу.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1358,7 +1731,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Exists("lasttarget")))
         {
@@ -1376,6 +1749,90 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getnotoriety-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getnotoriety-uogetnotoriety--uogetnotoriety"></a>
+#### `UO.GetNotoriety()` — `UO.GetNotoriety()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetNotoriety]`](Runtime-Helpers-4#helper-417c2f66cdb83cef).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetNotoriety`](Runtime-Helpers-2#helper-21db4f1b9aa0cfa5): `bridge.GetNotoriety(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.GetNotoriety(bridge.Self)
+```
+
+**Створення API:** Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](Runtime-Helpers-1#helper-1127a889e367028d).
+
+<a name="uo-getnotoriety-uogetnotorietyid--uogetnotorietyany"></a>
+#### `UO.GetNotoriety(id)` — `UO.GetNotoriety(Any)`
+
+**Параметри:** `id` (Any/Integer/String)
+
+**Результат:** `int` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-E#helper-e3a4bb53caaf97e5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetNotoriety`](Runtime-Helpers-2#helper-21db4f1b9aa0cfa5): `bridge.GetNotoriety(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getnotoriety": return new InjectionValue(bridge.GetNotoriety(Arg(0)));
+```
+
+<a name="uo-getnotoriety-uogetnotorietyid--uogetnotorietyinteger"></a>
+#### `UO.GetNotoriety(id)` — `UO.GetNotoriety(Integer)`
+
+**Параметри:** `id` (Any/Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetNotoriety`](Runtime-Helpers-2#helper-233922806957f2b4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetNotoriety`](Runtime-Helpers-2#helper-21db4f1b9aa0cfa5): `bridge.GetNotoriety(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetNotoriety(int id) => bridge.GetNotoriety(id);
+```
+
+<a name="uo-getnotoriety-uogetnotorietyid--uogetnotorietystring"></a>
+#### `UO.GetNotoriety(id)` — `UO.GetNotoriety(String)`
+
+**Параметри:** `id` (Any/Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetNotoriety`](Runtime-Helpers-3#helper-3d1ad995edb94a90).
+- [`InjectionScript.Runtime.InjectionApiUO.GetNotoriety`](Runtime-Helpers-2#helper-233922806957f2b4): `GetNotoriety(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetNotoriety(string id) => GetNotoriety(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1413,7 +1870,7 @@ int — зайняті слоти управління вихованцями, 0
 - Читання в ігровому потоці бере Player. Followers, якщо поточний Player існує і не знищений; інакше 0. Екіпірування не перебирається, бонуси не перераховуються, статус не запитується, очікування поновлення немає. Присутня примара не дорівнює знищеному Player.
 - PetsCurrent/Followers повідомляє зайняті слоти управління зі свого статусу type >= 3. Один вихованець може займати кілька слотів; правила для покликаних та приручених істот задає сервер. Це не число видимих ​​mobile, не список ID вихованців і не число тварин поряд.
 - CharacterStatus перевіряє обов'язкове тіло до оновлення. Weight є у своєму розширеному статусі, слоти - з type 3, Luck - з type 4, серверний WeightMax - з type 5. Компактний/старий пакет без необов'язкового лічильника залишає його попередній кеш. Новий Player починає з нулів; дзвінок не доводить отримання свіжого статусу.
-- RegisterCharacterGetterAliases додає відсутні функції без аргументів та вбудовані імена для поля. Існуючі гілки сумісності читають те ж поле bridge. Реєстр імені не має значення; intrinsic без дужок читається наново, якщо його не перекрила змінна.
+- Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди. C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 - Кожен дзвінок читає локальні дані заново. Змінна зберігає знімок; окремі читання можуть отримати різні оновлення сервера. Ненульовий результат не перевіряє підключення. Нуль може бути значенням чи відсутністю даних.
 
 <a name="uo-getpetscurrent-самостійні-c-скрипти"></a>
@@ -1463,8 +1920,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Спочатку виберіть потрібну тварину, щоб її ID був у lasttarget. requiredSlots=2 — налаштування прикладу, замініть її реальною вартістю цієї істоти на вашому сервері. При нестачі місця не ставиться target і не викликається навички. Інакше черга мети готується до єдиного аргументу UseSkill("Animal Taming"). Початок спроби не гарантує успіху: важливі навички, дальність, приручення та відповідь сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var requiredSlots = 2;
     var current = UO.GetPetsCurrent();
@@ -1498,7 +1955,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CanAddFollower — повністю оголошений помічник користувача, не нова UO-команда. Він повертає 1/true за достатнього кешованого ліміту, інакше 0/false. Параметр extraSlots — вартість істоти, що додається, не її type/ID. 2 - приклад; функція не приручає та не закликає. Перевірку слід повторити безпосередньо перед дії.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1515,7 +1972,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(CanAddFollower(2)))
         {
@@ -1549,6 +2006,36 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getpetscurrent-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getpetscurrent-uogetpetscurrent--uogetpetscurrent"></a>
+#### `UO.GetPetsCurrent()` — `UO.GetPetsCurrent()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPetsCurrent]`](Runtime-Helpers-D#helper-de42215e00170610).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Followers`](Runtime-Helpers-E#helper-ed45f403e8e17b24): `bridge.Followers`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.Followers
+```
+
+**Створення API:** Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1586,7 +2073,7 @@ int — максимум слотів управління вихованцям�
 - Читання в ігровому потоці бере Player. FollowersMax, якщо поточний Player існує і не знищений; інакше 0. Екіпірування не перебирається, бонуси не перераховуються, статус не запитується, очікування поновлення немає. Присутня примара не дорівнює знищеному Player.
 - PetsMax/FollowersMax повідомляє загальну дозволену сервером межу слотів зі статусу type >= 3, а не вільні слоти. Зайнятих слотів може бути більше межі. Вільну ємність рахуйте як maximum - current, замінюючи негативний результат на 0. Команда нічого не відпускає, не приручає та не закликає.
 - CharacterStatus перевіряє обов'язкове тіло до оновлення. Weight є у своєму розширеному статусі, слоти - з type 3, Luck - з type 4, серверний WeightMax - з type 5. Компактний/старий пакет без необов'язкового лічильника залишає його попередній кеш. Новий Player починає з нулів; дзвінок не доводить отримання свіжого статусу.
-- RegisterCharacterGetterAliases додає відсутні функції без аргументів та вбудовані імена для поля. Існуючі гілки сумісності читають те ж поле bridge. Реєстр імені не має значення; intrinsic без дужок читається наново, якщо його не перекрила змінна.
+- Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди. C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 - Кожен дзвінок читає локальні дані заново. Змінна зберігає знімок; окремі читання можуть отримати різні оновлення сервера. Ненульовий результат не перевіряє підключення. Нуль може бути значенням чи відсутністю даних.
 
 <a name="uo-getpetsmax-самостійні-c-скрипти"></a>
@@ -1636,8 +2123,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Спочатку виберіть потрібну тварину, щоб її ID був у lasttarget. requiredSlots=2 — налаштування прикладу, замініть її реальною вартістю цієї істоти на вашому сервері. При нестачі місця не ставиться target і не викликається навички. Інакше черга мети готується до єдиного аргументу UseSkill("Animal Taming"). Початок спроби не гарантує успіху: важливі навички, дальність, приручення та відповідь сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var requiredSlots = 2;
     var current = UO.Followers();
@@ -1671,7 +2158,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CanAddFollower — повністю оголошений помічник користувача, не нова UO-команда. Він повертає 1/true за достатнього кешованого ліміту, інакше 0/false. Параметр extraSlots — вартість істоти, що додається, не її type/ID. 2 - приклад; функція не приручає та не закликає. Перевірку слід повторити безпосередньо перед дії.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1688,7 +2175,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(CanAddFollower(2)))
         {
@@ -1723,6 +2210,36 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getpetsmax-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getpetsmax-uogetpetsmax--uogetpetsmax"></a>
+#### `UO.GetPetsMax()` — `UO.GetPetsMax()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPetsMax]`](Runtime-Helpers-2#helper-285bed8c2820be8d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FollowersMax`](Runtime-Helpers-1#helper-1c8085a541f4961e): `bridge.FollowersMax`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.FollowersMax
+```
+
+**Створення API:** Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isnpc-explicit"></a>
@@ -1734,7 +2251,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.IsNPC(object? arg0);
+int UO.IsNPC(object? objID);
 ```
 
 Перевіряє завантажений mobile явно переданий serial.
@@ -1742,8 +2259,7 @@ int UO.IsNPC(object? arg0);
 <a name="uo-isnpc-explicit-параметри"></a>
 ### Параметри
 
-- `id` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Тільки у IsNpc також зареєстровано форму без аргументів: використовується self.
-- `ObjID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Тільки у IsNpc також зареєстровано форму без аргументів: використовується self.
+- `objID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Тільки у IsNpc також зареєстровано форму без аргументів: використовується self.
 
 <a name="uo-isnpc-explicit-повернене-значення"></a>
 ### Повернене значення
@@ -1798,8 +2314,8 @@ UO.Print($"Self is a loaded mobile: {mobile != 0}");
 - Serial береться з lasttarget. Координати читаються лише за наявності відомого клієнта mobile.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     string target = UO.GetSerial("lasttarget");
     if (UO.IsNPC(target) == 0)
@@ -1818,7 +2334,7 @@ async Task<object?> RunScenarioAsync()
 - Персонал, що увійшов у світ, є mobile, а рюкзак — предметом. Результат належить моменту локального читання.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1835,7 +2351,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int character = UO.IsNPC(UO.Self());
         int bag = UO.IsNPC(UO.Backpack());
@@ -1844,6 +2360,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isnpc-explicit-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-isnpc-explicit-uoisnpcobjid--uoisnpcany"></a>
+#### `UO.IsNPC(objID)` — `UO.IsNPC(Any)`
+
+**Параметри:** `objID` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-4#helper-4f9734a5644faf2e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsNpc`](Runtime-Helpers-0#helper-00a76c3e63d68c20): `bridge.IsNpc(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "isnpc": return new InjectionValue(bridge.IsNpc(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1857,14 +2399,13 @@ class ScriptScenario
 
 ```csharp
 int UO.IsNpc();
-int UO.IsNpc(object? arg0);
+int UO.IsNpc(object? id);
 ```
 
 <a name="uo-isnpc-параметри"></a>
 ### Параметри
 
 - `id` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Тільки у IsNpc також зареєстровано форму без аргументів: використовується self.
-- `ObjID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Тільки у IsNpc також зареєстровано форму без аргументів: використовується self.
 
 <a name="uo-isnpc-повернене-значення"></a>
 ### Повернене значення
@@ -1917,8 +2458,8 @@ if (mobile != 0) UO.Print("Self is a loaded mobile");
 - Попередньо виберіть lasttarget. Спочатку перевіряється завантаження об'єкта; Класифікація mobile не визначає його ворожість.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     string target = UO.GetSerial("lasttarget");
     if (UO.Exists(target) == 0)
@@ -1937,7 +2478,7 @@ async Task<object?> RunScenarioAsync()
 - Чужі хіти можуть бути нормалізовані сервером. Перевірка не вимагає повного статусу.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1954,7 +2495,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         string target = UO.GetSerial("lasttarget");
         if (UO.IsNpc(target) != 0)
@@ -1963,6 +2504,67 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isnpc-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-isnpc-uoisnpc--uoisnpc"></a>
+#### `UO.IsNpc()` — `UO.IsNpc()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.IsNpc`](Runtime-Helpers-C#helper-cced734cec54aba1).
+- [`InjectionScript.Runtime.InjectionApiUO.IsNpc`](Runtime-Helpers-1#helper-1c54dea33128cbd9): `IsNpc(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int IsNpc() => IsNpc(bridge.Self);
+```
+
+<a name="uo-isnpc-uoisnpcid--uoisnpcinteger"></a>
+#### `UO.IsNpc(id)` — `UO.IsNpc(Integer)`
+
+**Параметри:** `id` (Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.IsNpc`](Runtime-Helpers-1#helper-1c54dea33128cbd9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsNpc`](Runtime-Helpers-0#helper-00a76c3e63d68c20): `bridge.IsNpc(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int IsNpc(int id) => bridge.IsNpc(id);
+```
+
+<a name="uo-isnpc-uoisnpcid--uoisnpcstring"></a>
+#### `UO.IsNpc(id)` — `UO.IsNpc(String)`
+
+**Параметри:** `id` (Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.IsNpc`](Runtime-Helpers-9#helper-98435102d41d37e9).
+- [`InjectionScript.Runtime.InjectionApiUO.IsNpc`](Runtime-Helpers-1#helper-1c54dea33128cbd9): `IsNpc(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int IsNpc(string id) => IsNpc(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1975,7 +2577,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.MobileCanBeRenamed(object? arg0);
+int UO.MobileCanBeRenamed(object? mobID);
 ```
 
 Перевіряє відомий клієнту ознака можливості перейменувати mobile.
@@ -1983,9 +2585,7 @@ int UO.MobileCanBeRenamed(object? arg0);
 <a name="uo-mobilecanberenamed-параметри"></a>
 ### Параметри
 
-- `id` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Аргумент обов'язковий; для себе передайте self.
-- `ObjID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Аргумент обов'язковий; для себе передайте self.
-- `MobID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Аргумент обов'язковий; для себе передайте self.
+- `mobID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває. Аргумент обов'язковий; для себе передайте self.
 
 <a name="uo-mobilecanberenamed-повернене-значення"></a>
 ### Повернене значення
@@ -2049,8 +2649,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Результат відноситься до поля IsRenamable. Дані оновлюються лише після отримання відповідного стану клієнтом.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.IsNPC(target)))
@@ -2124,6 +2724,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-mobilecanberenamed-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-mobilecanberenamed-uomobilecanberenamedmobid--uomobilecanberenamedany"></a>
+#### `UO.MobileCanBeRenamed(mobID)` — `UO.MobileCanBeRenamed(Any)`
+
+**Параметри:** `mobID` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-4#helper-4af8e6f6754d7046).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CanChangeName`](Runtime-Helpers-4#helper-44335a6fff696da5): `bridge.CanChangeName(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "mobilecanberenamed": return new InjectionValue(bridge.CanChangeName(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-notoriety"></a>
@@ -2154,7 +2780,7 @@ int — 0=unknown, 1=innocent, 2=ally, 3=gray, 4=criminal, 5=enemy, 6=murderer, 
 ### Поведінка
 
 - Читаються вже отримані локальні дані. Запит не відкриває статус і не змушує сервер надіслати оновлення. Після смерті, переходу на карту або видалення об'єкта значення можуть змінитися між двома викликами.
-- Це функції читання: надання результату змінної зберігає знімок. Воно не змінює характеристику персонажа. Імена нечутливі до регістру; використовуйте саме показану форму з необхідною кількістю аргументів.
+- C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 
 <a name="uo-notoriety-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -2195,8 +2821,8 @@ UO.Print("Notoriety: " + Convert.ToString(value));
 - Числові пороги — приклад умов скрипту, а чи не нові межі клієнта. Поле зберігає серверні одиниці та обмеження, описані вище.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.Notoriety();
     if (Truth(value == 3) || Truth(value == 4))
@@ -2254,6 +2880,37 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-notoriety-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-notoriety-uonotoriety--uonotoriety"></a>
+#### `UO.Notoriety()` — `UO.Notoriety()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Notoriety]`](Runtime-Helpers-3#helper-3f96de6c201325eb).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetNotoriety`](Runtime-Helpers-2#helper-21db4f1b9aa0cfa5): `bridge.GetNotoriety(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.GetNotoriety(bridge.Self)
+```
+
+**Створення API:** Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-petscurrent"></a>
@@ -2290,7 +2947,7 @@ int — зайняті слоти управління вихованцями, 0
 - Читання в ігровому потоці бере Player. Followers, якщо поточний Player існує і не знищений; інакше 0. Екіпірування не перебирається, бонуси не перераховуються, статус не запитується, очікування поновлення немає. Присутня примара не дорівнює знищеному Player.
 - PetsCurrent/Followers повідомляє зайняті слоти управління зі свого статусу type >= 3. Один вихованець може займати кілька слотів; правила для покликаних та приручених істот задає сервер. Це не число видимих ​​mobile, не список ID вихованців і не число тварин поряд.
 - CharacterStatus перевіряє обов'язкове тіло до оновлення. Weight є у своєму розширеному статусі, слоти - з type 3, Luck - з type 4, серверний WeightMax - з type 5. Компактний/старий пакет без необов'язкового лічильника залишає його попередній кеш. Новий Player починає з нулів; дзвінок не доводить отримання свіжого статусу.
-- RegisterCharacterGetterAliases додає відсутні функції без аргументів та вбудовані імена для поля. Існуючі гілки сумісності читають те ж поле bridge. Реєстр імені не має значення; intrinsic без дужок читається наново, якщо його не перекрила змінна.
+- Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди. C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 - Кожен дзвінок читає локальні дані заново. Змінна зберігає знімок; окремі читання можуть отримати різні оновлення сервера. Ненульовий результат не перевіряє підключення. Нуль може бути значенням чи відсутністю даних.
 
 <a name="uo-petscurrent-самостійні-c-скрипти"></a>
@@ -2340,8 +2997,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Спочатку виберіть потрібну тварину, щоб її ID був у lasttarget. requiredSlots=2 — налаштування прикладу, замініть її реальною вартістю цієї істоти на вашому сервері. При нестачі місця не ставиться target і не викликається навички. Інакше черга мети готується до єдиного аргументу UseSkill("Animal Taming"). Початок спроби не гарантує успіху: важливі навички, дальність, приручення та відповідь сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var requiredSlots = 2;
     var current = UO.PetsCurrent();
@@ -2375,7 +3032,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CanAddFollower — повністю оголошений помічник користувача, не нова UO-команда. Він повертає 1/true за достатнього кешованого ліміту, інакше 0/false. Параметр extraSlots — вартість істоти, що додається, не її type/ID. 2 - приклад; функція не приручає та не закликає. Перевірку слід повторити безпосередньо перед дії.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2392,7 +3049,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(CanAddFollower(2)))
         {
@@ -2426,6 +3083,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-petscurrent-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-petscurrent-uopetscurrent--uopetscurrent"></a>
+#### `UO.PetsCurrent()` — `UO.PetsCurrent()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-E#helper-eca220c08b7a2a78).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Followers`](Runtime-Helpers-E#helper-ed45f403e8e17b24): `bridge.Followers`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "petscurrent": return new InjectionValue(bridge.Followers);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2463,7 +3145,7 @@ int — максимум слотів управління вихованцям�
 - Читання в ігровому потоці бере Player. FollowersMax, якщо поточний Player існує і не знищений; інакше 0. Екіпірування не перебирається, бонуси не перераховуються, статус не запитується, очікування поновлення немає. Присутня примара не дорівнює знищеному Player.
 - PetsMax/FollowersMax повідомляє загальну дозволену сервером межу слотів зі статусу type >= 3, а не вільні слоти. Зайнятих слотів може бути більше межі. Вільну ємність рахуйте як maximum - current, замінюючи негативний результат на 0. Команда нічого не відпускає, не приручає та не закликає.
 - CharacterStatus перевіряє обов'язкове тіло до оновлення. Weight є у своєму розширеному статусі, слоти - з type 3, Luck - з type 4, серверний WeightMax - з type 5. Компактний/старий пакет без необов'язкового лічильника залишає його попередній кеш. Новий Player починає з нулів; дзвінок не доводить отримання свіжого статусу.
-- RegisterCharacterGetterAliases додає відсутні функції без аргументів та вбудовані імена для поля. Існуючі гілки сумісності читають те ж поле bridge. Реєстр імені не має значення; intrinsic без дужок читається наново, якщо його не перекрила змінна.
+- Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди. C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 - Кожен дзвінок читає локальні дані заново. Змінна зберігає знімок; окремі читання можуть отримати різні оновлення сервера. Ненульовий результат не перевіряє підключення. Нуль може бути значенням чи відсутністю даних.
 
 <a name="uo-petsmax-самостійні-c-скрипти"></a>
@@ -2513,8 +3195,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Спочатку виберіть потрібну тварину, щоб її ID був у lasttarget. requiredSlots=2 — налаштування прикладу, замініть її реальною вартістю цієї істоти на вашому сервері. При нестачі місця не ставиться target і не викликається навички. Інакше черга мети готується до єдиного аргументу UseSkill("Animal Taming"). Початок спроби не гарантує успіху: важливі навички, дальність, приручення та відповідь сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var requiredSlots = 2;
     var current = UO.Followers();
@@ -2548,7 +3230,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CanAddFollower — повністю оголошений помічник користувача, не нова UO-команда. Він повертає 1/true за достатнього кешованого ліміту, інакше 0/false. Параметр extraSlots — вартість істоти, що додається, не її type/ID. 2 - приклад; функція не приручає та не закликає. Перевірку слід повторити безпосередньо перед дії.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2565,7 +3247,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(CanAddFollower(2)))
         {
@@ -2600,6 +3282,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-petsmax-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-petsmax-uopetsmax--uopetsmax"></a>
+#### `UO.PetsMax()` — `UO.PetsMax()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-F#helper-f40b6fb3331204e4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FollowersMax`](Runtime-Helpers-1#helper-1c8085a541f4961e): `bridge.FollowersMax`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "petsmax": return new InjectionValue(bridge.FollowersMax);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-rename"></a>
@@ -2611,7 +3318,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.Rename(object? arg0, object? arg1);
+void UO.Rename(object? mobile, object? newName);
 ```
 
 Запитує зміну імені персонажа/вихованця.
@@ -2620,9 +3327,7 @@ void UO.Rename(object? arg0, object? arg1);
 ### Параметри
 
 - `mobile` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
-- `MobID` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
 - `newName` — Текст через ToString; зберігається як переданий.
-- `NewName` — Текст через ToString; зберігається як переданий.
 
 <a name="uo-rename-повернене-значення"></a>
 ### Повернене значення
@@ -2677,8 +3382,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Порядок – serial, потім нове ім'я. Bridge.RenameMobile викликає GameActions.Rename(serial, name). API не перевіряє CanChangeName і не змінює локальне Name сам.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("lasttarget");
     if (Truth(UO.Exists(id)) && Truth(UO.MobileCanBeRenamed(id)))
@@ -2700,7 +3405,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Сервер перевіряє право на перейменування. Для вихованця спочатку перевірте MobileCanBeRenamed; запит не гарантує ухвалення імені.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2717,7 +3422,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         RenamePet(UO.GetSerial("lasttarget"), "Companion");
         return null;
@@ -2736,6 +3441,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-rename-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-rename-uorenamemobile-newname--uorenameanyany"></a>
+#### `UO.Rename(mobile, newName)` — `UO.Rename(Any,Any)`
+
+**Параметри:** `mobile` (Any), `newName` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-1#helper-1387a61308ce822c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RenameMobile`](Runtime-Helpers-8#helper-86693446ce07994f): `bridge.RenameMobile(Arg(0, bridge.LastTarget), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "rename": bridge.RenameMobile(Arg(0, bridge.LastTarget), Text(1)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-renamemobile"></a>
@@ -2747,7 +3480,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.RenameMobile(object? arg0, object? arg1);
+void UO.RenameMobile(object? mobID, object? newName);
 ```
 
 Запитує зміну імені персонажа/вихованця.
@@ -2755,10 +3488,8 @@ void UO.RenameMobile(object? arg0, object? arg1);
 <a name="uo-renamemobile-параметри"></a>
 ### Параметри
 
-- `mobile` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
-- `MobID` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
+- `mobID` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
 - `newName` — Текст через ToString; зберігається як переданий.
-- `NewName` — Текст через ToString; зберігається як переданий.
 
 <a name="uo-renamemobile-повернене-значення"></a>
 ### Повернене значення
@@ -2813,8 +3544,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Порядок – serial, потім нове ім'я. Bridge.RenameMobile викликає GameActions.Rename(serial, name). API не перевіряє CanChangeName і не змінює локальне Name сам.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("lasttarget");
     if (Truth(UO.Exists(id)) && Truth(UO.MobileCanBeRenamed(id)))
@@ -2836,7 +3567,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Сервер перевіряє право на перейменування. Для вихованця спочатку перевірте MobileCanBeRenamed; запит не гарантує ухвалення імені.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2853,7 +3584,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         RenamePet(UO.GetSerial("lasttarget"), "Companion");
         return null;
@@ -2871,3 +3602,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-renamemobile-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-renamemobile-uorenamemobilemobid-newname--uorenamemobileanyany"></a>
+#### `UO.RenameMobile(mobID, newName)` — `UO.RenameMobile(Any,Any)`
+
+**Параметри:** `mobID` (Any), `newName` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-0#helper-06692ce79f3865ba).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RenameMobile`](Runtime-Helpers-8#helper-86693446ce07994f): `bridge.RenameMobile(Arg(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "renamemobile": bridge.RenameMobile(Arg(0), Text(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

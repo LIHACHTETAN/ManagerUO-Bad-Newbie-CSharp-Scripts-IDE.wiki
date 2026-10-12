@@ -130,8 +130,8 @@ UO.ActivateHandle();
 - Ne demandez pas le focus de la fenêtre avant de vous connecter au jeu.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Connected()))
     {
@@ -153,7 +153,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Exécutez la demande via une procédure auxiliaire.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -170,7 +170,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         RunAction();
         return null;
@@ -183,6 +183,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-activatehandle-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-activatehandle-uoactivatehandle--uoactivatehandle"></a>
+#### `UO.ActivateHandle()` — `UO.ActivateHandle()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ActivateHandle`](FR-Runtime-Helpers-2#helper-29cd54cec880ce23).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ActivateHandle`](FR-Runtime-Helpers-6#helper-6051ff22f14bcce9): `bridge.ActivateHandle()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void ActivateHandle() => bridge.ActivateHandle();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-addfigure"></a>
@@ -194,7 +219,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-dynamic UO.AddFigure(object? arg0);
+dynamic UO.AddFigure(object? figure);
 ```
 
 Ajoute une figure locale à la carte du monde ClassicUO et renvoie son identifiant. Le chiffre est stocké côté client, le serveur de jeu n'est pas averti.
@@ -266,8 +291,8 @@ var figureId = UO.AddFigure(fig);
 - Avec les coordonnées world et x2=0,y2=0 l'origine de la flèche est prise à partir de la position du personnage lorsqu'il est dessiné. le texte avec la valeur Est pour kind=3 n'est pas affiché.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] dirFig = new dynamic[checked((int)(11) + 1)];
     dirFig[0] = 3;
@@ -294,7 +319,7 @@ async Task<object?> RunScenarioAsync()
 - Créez une ligne bleue entre deux points de la facette actuelle.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -311,7 +336,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         dynamic[] lineFig = new dynamic[checked((int)(11) + 1)];
         lineFig[0] = 0;
@@ -331,6 +356,51 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addfigure-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-addfigure-uoaddfigurefigure--uoaddfigureany"></a>
+#### `UO.AddFigure(figure)` — `UO.AddFigure(Any)`
+
+**Paramètres:** `figure` (Any)
+
+**Résultat:** `dynamic` / `Any`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-9#helper-94fcaa9dd57afb0a).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](FR-Runtime-Helpers-3#helper-35cf24539e81de11): `TryMapFigureArg(0, out int[] figure, out string figureText)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](FR-Runtime-Helpers-7#helper-75867d3798246055): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](FR-Runtime-Helpers-8#helper-82885928c6e118ce): `SerializeMapFigure(figure, figureText)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "addfigure":
+
+                {
+
+                    if (!TryMapFigureArg(0, out int[] figure, out string figureText))
+
+                        return InjectionValue.Zero;
+
+                    int id = state.NextMapFigureId++;
+
+                    if (bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText) == 0)
+
+                        return InjectionValue.Zero;
+
+                    state.MapFigures[id] = SerializeMapFigure(figure, figureText);
+
+                    return new InjectionValue(id);
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-charprint"></a>
@@ -342,8 +412,8 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.CharPrint(object? arg0, object? arg1);
-void UO.CharPrint(object? arg0, object? arg1, object? arg2);
+void UO.CharPrint(object? color, object? msg);
+void UO.CharPrint(object? id, object? color, object? msg);
 ```
 
 Crée une inscription visible uniquement par vous au-dessus de l'objet chargé : par exemple, une marque de la cible sélectionnée ou un avertissement au-dessus de votre personnage. Il ne s'agit pas du discours du personnage ni du message en bas de la fenêtre de jeu.
@@ -406,8 +476,8 @@ UO.CharPrint(0x0044, "Ready");
 - GetSerial renvoie une chaîne hexadécimale. Hex2Int le transforme en int avant de le comparer avec le nombre 0 ; la chaîne "0x00000000" ne peut pas être vérifiée comme le nombre 0.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.Hex2Int(UO.GetSerial("lasttarget"));
     if (Truth(target != 0))
@@ -430,7 +500,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - GetSerial renvoie une chaîne hexadécimale. Hex2Int le transforme en int avant de le comparer avec le nombre 0 ; la chaîne "0x00000000" ne peut pas être vérifiée comme le nombre 0.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -447,7 +517,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ShowWeightWarning(UO.Weight(), UO.MaxWeight());
         return null;
@@ -465,6 +535,89 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-charprint-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-charprint-uocharprintcolor-msg--uocharprintintegerstring"></a>
+#### `UO.CharPrint(color, msg)` — `UO.CharPrint(Integer,String)`
+
+**Paramètres:** `color` (Integer/String), `msg` (String)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](FR-Runtime-Helpers-4#helper-4166d51365284e2d).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](FR-Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(bridge.Self, color, msg)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](FR-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void CharPrint(int color, string msg) => CharPrint(bridge.Self, color, msg);
+```
+
+<a name="uo-charprint-uocharprintcolor-msg--uocharprintstringstring"></a>
+#### `UO.CharPrint(color, msg)` — `UO.CharPrint(String,String)`
+
+**Paramètres:** `color` (Integer/String), `msg` (String)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](FR-Runtime-Helpers-E#helper-e6466a2cd818449b).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](FR-Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(bridge.Self, NumberConversions.ToInt(color), msg)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-9#helper-9b3e2faa64b683f5): `NumberConversions.ToInt(color)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](FR-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void CharPrint(string color, string msg) => CharPrint(bridge.Self, NumberConversions.ToInt(color), msg);
+```
+
+<a name="uo-charprint-uocharprintid-color-msg--uocharprintanyanyany"></a>
+#### `UO.CharPrint(id, color, msg)` — `UO.CharPrint(Any,Any,Any)`
+
+**Paramètres:** `id` (Any/Integer), `color` (Any/Integer), `msg` (Any/String)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](FR-Runtime-Helpers-2#helper-23b284b581d4eff4).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](FR-Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(GetObject(id), NumberConversions.ToInt(color), (string)msg)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](FR-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void CharPrint(InjectionValue id, InjectionValue color, InjectionValue msg) 
+
+            => CharPrint(GetObject(id), NumberConversions.ToInt(color), (string)msg);
+```
+
+<a name="uo-charprint-uocharprintid-color-msg--uocharprintintegerintegerstring"></a>
+#### `UO.CharPrint(id, color, msg)` — `UO.CharPrint(Integer,Integer,String)`
+
+**Paramètres:** `id` (Any/Integer), `color` (Any/Integer), `msg` (Any/String)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](FR-Runtime-Helpers-C#helper-c6b2d2eeab816add).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrint`](FR-Runtime-Helpers-C#helper-cc35463a1ff678fd): `bridge.CharPrint(id, color, msg)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void CharPrint(int id, int color, string msg) => bridge.CharPrint(id, color, msg);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-circletrans"></a>
@@ -477,7 +630,7 @@ class ScriptScenario
 
 ```csharp
 int UO.CircleTrans();
-void UO.CircleTrans(object? arg0);
+void UO.CircleTrans(object? enabled);
 ```
 
 Lit ou modifie le paramètre de cercle de transparence du profil actif.
@@ -534,8 +687,8 @@ UO.Print(Convert.ToString(enabled));
 - L'enregistrement maintient le cercle de transparence activé.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.CircleTrans(1);
     return null;
@@ -550,7 +703,7 @@ async Task<object?> RunScenarioAsync()
 - Le drapeau enregistré est restauré après un changement temporaire de réglage.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -567,7 +720,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.CircleTrans();
         UO.CircleTrans(0);
@@ -576,6 +729,48 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-circletrans-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-circletrans-uocircletrans--uocircletrans"></a>
+#### `UO.CircleTrans()` — `UO.CircleTrans()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `int` / `Integer`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](FR-Runtime-Helpers-E#helper-e00f11bc787f52de).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](FR-Runtime-Helpers-F#helper-f82f7b8c0202ae8a): `bridge.CircleTrans()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public int CircleTrans() => bridge.CircleTrans();
+```
+
+<a name="uo-circletrans-uocircletransenabled--uocircletransinteger"></a>
+#### `UO.CircleTrans(enabled)` — `UO.CircleTrans(Integer)`
+
+**Paramètres:** `enabled` (Integer)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](FR-Runtime-Helpers-D#helper-d60653e1e790917d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](FR-Runtime-Helpers-5#helper-5f9c3819d88f5ee7): `bridge.CircleTrans(enabled)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void CircleTrans(int enabled) => bridge.CircleTrans(enabled);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -646,8 +841,8 @@ UO.ClearFigures();
 - Créez une forme locale pour la carte actuelle, puis supprimez toutes les formes personnalisées.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] figure = new dynamic[checked((int)(9) + 1)];
     figure[0] = 0;
@@ -674,7 +869,7 @@ async Task<object?> RunScenarioAsync()
 - Effacer un ensemble vide est acceptable et ne crée pas de nouveau paramètre.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -691,7 +886,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearFigures();
         UO.ClearFigures();
@@ -699,6 +894,37 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearfigures-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-clearfigures-uoclearfigures--uoclearfigures"></a>
+#### `UO.ClearFigures()` — `UO.ClearFigures()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-C#helper-c03cec55412ccfa2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMapFigures`](FR-Runtime-Helpers-D#helper-d8671edf399a1709): `bridge.ClearMapFigures()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearfigures":
+
+                    bridge.ClearMapFigures();
+
+                    state.MapFigures.Clear();
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -767,8 +993,8 @@ UO.ClearInfoWindow();
 - Effacez une ligne de fenêtre de texte précédemment ajoutée.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.FillInfoWindow("status");
     UO.ClearInfoWindow();
@@ -784,7 +1010,7 @@ async Task<object?> RunScenarioAsync()
 - Effacer un ensemble vide est acceptable et ne crée pas de nouveau paramètre.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -801,7 +1027,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearInfoWindow();
         UO.ClearInfoWindow();
@@ -809,6 +1035,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearinfowindow-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-clearinfowindow-uoclearinfowindow--uoclearinfowindow"></a>
+#### `UO.ClearInfoWindow()` — `UO.ClearInfoWindow()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-7#helper-7b60ca5d159440b4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](FR-Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearinfowindow": bridge.TextClear(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -821,7 +1072,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-dynamic UO.ClientHide(object? arg0);
+dynamic UO.ClientHide(object? objID);
 ```
 
 Masque serial un objet chargé ou un autre personnage dans l'affichage ClassicUO uniquement, y compris les conteneurs, les poupées en papier et les objets équipés.
@@ -829,7 +1080,7 @@ Masque serial un objet chargé ou un autre personnage dans l'affichage ClassicUO
 <a name="uo-clienthide-paramètres"></a>
 ### Paramètres
 
-- `ObjID` — Série de l'objet chargé spécifique : int ou chaîne hexadécimale/décimale. Ce n'est pas graphic/type. Pour un nom enregistré, utilisez GetSerial(nom). Le paramètre est obligatoire ; la vue n'apparaît pas.
+- `objID` — Série de l'objet chargé spécifique : int ou chaîne hexadécimale/décimale. Ce n'est pas graphic/type. Pour un nom enregistré, utilisez GetSerial(nom). Le paramètre est obligatoire ; la vue n'apparaît pas.
 
 <a name="uo-clienthide-valeur-de-retour"></a>
 ### Valeur de retour
@@ -889,8 +1140,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - FindType recherche graphic 0x0EED de n'importe quelle couleur dans backpack. Le serial renvoyé est transmis à ClientHide ; la pile entière est entièrement masquée.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var item = UO.FindType(0x0EED, -1, "backpack");
     if (Truth(item != ""))
@@ -913,7 +1164,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - GetSerial résout le nom de décoration précédemment enregistré. L'article doit d'abord être chargé, par exemple en ouvrant son conteneur.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -930,7 +1181,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var item = UO.GetSerial("decoration");
         if (Truth(UO.Exists(item)) && Truth(item != UO.GetSerial("self")))
@@ -945,6 +1196,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clienthide-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-clienthide-uoclienthideobjid--uoclienthideany"></a>
+#### `UO.ClientHide(objID)` — `UO.ClientHide(Any)`
+
+**Paramètres:** `objID` (Any)
+
+**Résultat:** `dynamic` / `Any`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-7#helper-7c38c5d10758ead5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientHide`](FR-Runtime-Helpers-2#helper-207c56325672a43e): `bridge.ClientHide(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "clienthide": bridge.ClientHide(Arg(0)); return InjectionValue.True;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-clientmarkchar"></a>
@@ -956,7 +1233,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.ClientMarkChar(object? arg0, object? arg1);
+void UO.ClientMarkChar(object? actionIndex, object? id);
 ```
 
 Met à jour les étiquettes client LastTarget et/ou LastAttack.
@@ -1013,8 +1290,8 @@ UO.ClientMarkChar(1,"self");
 - Cette dernière cible est utilisée pour les deux balises client.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.LastTarget();
     if (Truth(UO.Exists(target)))
@@ -1036,7 +1313,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Zéro ne fait pas partie de l'ensemble d'actions et génère un message d'erreur.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1053,13 +1330,42 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClientMarkChar(0, "self");
         return null;
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clientmarkchar-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-clientmarkchar-uoclientmarkcharactionindex-id--uoclientmarkcharanyany"></a>
+#### `UO.ClientMarkChar(actionIndex, id)` — `UO.ClientMarkChar(Any,Any)`
+
+**Paramètres:** `actionIndex` (Any), `id` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ClientMarkChar`](FR-Runtime-Helpers-C#helper-c93867236dc9ea37).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientMarkChar`](FR-Runtime-Helpers-3#helper-385eb9360b147d46): `bridge.ClientMarkChar(NumberConversions.ToInt(actionIndex), GetObject(id))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(actionIndex)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](FR-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void ClientMarkChar(InjectionValue actionIndex, InjectionValue id)
+
+            => bridge.ClientMarkChar(NumberConversions.ToInt(actionIndex), GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1072,7 +1378,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.ClientPrint(object? arg0);
+void UO.ClientPrint(object? text);
 ```
 
 Affiche un message local sur la progression du script ou la condition d'arrêt. Vous le voyez, pas les autres joueurs.
@@ -1129,8 +1435,8 @@ UO.ClientPrint("Processed item entries: " + Convert.ToString(processed));
 - Le poids et le maximum du personnage sont lus. Un maximum nul/inconnu n’est pas considéré comme une surcharge. Si poids >= maximum, une ligne est imprimée et Main se termine ; les objets ne sont pas jetés.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -1154,7 +1460,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main se souvient du poids, attend 1000 millisecondes et appelle le ReportWeight entièrement déclaré. L'assistant n'imprime que si le poids a changé et renvoie le nouveau poids pour le prochain contrôle. Il ne crée pas lui-même une boucle infinie.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1171,7 +1477,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -1193,6 +1499,38 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clientprint-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-clientprint-uoclientprinttext--uoclientprintany"></a>
+#### `UO.ClientPrint(text)` — `UO.ClientPrint(Any)`
+
+**Paramètres:** `text` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-F#helper-fb3378221a657d3f).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](FR-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "addtojournal":
+
+                case "addtosystemjournal":
+
+                case "clientprint":
+
+                    SystemMessage(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-clientprintex"></a>
@@ -1204,7 +1542,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.ClientPrintEx(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.ClientPrintEx(object? senderID, object? color, object? font, object? text);
 ```
 
 Crée une inscription visible uniquement par vous au-dessus de l'objet chargé : par exemple, une marque de la cible sélectionnée ou un avertissement au-dessus de votre personnage. Il ne s'agit pas du discours du personnage ni du message en bas de la fenêtre de jeu.
@@ -1212,9 +1550,9 @@ Crée une inscription visible uniquement par vous au-dessus de l'objet chargé :
 <a name="uo-clientprintex-paramètres"></a>
 ### Paramètres
 
-- `SenderID` est la série de l'objet, pas graphic/type ou une coordonnée. UO.CharPrint sous forme de trois arguments comprend également self, lasttarget et les noms d'objets stockés. Pour SenderID dans UO.ClientPrintEx, utilisez un numéro, tel que UO.Hex2Int(UO.GetSerial("self")); les alias de chaîne n'y sont pas résolus en tant qu'objets.
-- `Color` est UO hue, pas RGB. Les bits 16 de poids faible du nombre sont pris ; 0x0044 en est un exemple. -1 devient 0xFFFF plutôt que de signifier "n'importe quelle couleur". La couleur ConColor n'est pas utilisée ici.
-- `Font` — Numéro de police UO, pas la taille en points ou le nom de la police Windows. Le nombre est limité à la plage 0..255 ; La disponibilité d'une police spécifique dépend des fichiers du jeu. Dans l'exemple, 3 est le numéro de police normal.
+- `senderID` est la série de l'objet, pas graphic/type ou une coordonnée. UO.CharPrint sous forme de trois arguments comprend également self, lasttarget et les noms d'objets stockés. Pour SenderID dans UO.ClientPrintEx, utilisez un numéro, tel que UO.Hex2Int(UO.GetSerial("self")); les alias de chaîne n'y sont pas résolus en tant qu'objets.
+- `color` est UO hue, pas RGB. Les bits 16 de poids faible du nombre sont pris ; 0x0044 en est un exemple. -1 devient 0xFFFF plutôt que de signifier "n'importe quelle couleur". La couleur ConColor n'est pas utilisée ici.
+- `font` — Numéro de police UO, pas la taille en points ou le nom de la police Windows. Le nombre est limité à la plage 0..255 ; La disponibilité d'une police spécifique dépend des fichiers du jeu. Dans l'exemple, 3 est le numéro de police normal.
 
 <a name="uo-clientprintex-valeur-de-retour"></a>
 ### Valeur de retour
@@ -1268,8 +1606,8 @@ UO.ClientPrintEx(UO.Hex2Int(UO.GetSerial("self")), 0x0044, 3, "Ready");
 - GetSerial renvoie une chaîne hexadécimale. Hex2Int le transforme en int avant de le comparer avec le nombre 0 ; la chaîne "0x00000000" ne peut pas être vérifiée comme le nombre 0.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.Hex2Int(UO.GetSerial("lasttarget"));
     if (Truth(target != 0))
@@ -1292,7 +1630,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - GetSerial renvoie une chaîne hexadécimale. Hex2Int le transforme en int avant de le comparer avec le nombre 0 ; la chaîne "0x00000000" ne peut pas être vérifiée comme le nombre 0.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1309,7 +1647,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ShowWeightWarning(UO.Weight(), UO.MaxWeight());
         return null;
@@ -1327,6 +1665,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clientprintex-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-clientprintex-uoclientprintexsenderid-color-font-text--uoclientprintexanyanyanyany"></a>
+#### `UO.ClientPrintEx(senderID, color, font, text)` — `UO.ClientPrintEx(Any,Any,Any,Any)`
+
+**Paramètres:** `senderID` (Any), `color` (Any), `font` (Any), `text` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-7#helper-70cefee220f133ae).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrintEx`](FR-Runtime-Helpers-B#helper-bbd923faacaec229): `bridge.CharPrintEx(Arg(0), Arg(1), Arg(2), Text(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(3)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "clientprintex":
+
+                    bridge.CharPrintEx(Arg(0), Arg(1), Arg(2), Text(3)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-closeclientuiwindow"></a>
@@ -1338,7 +1705,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.CloseClientUIWindow(object? arg0, object? arg1);
+void UO.CloseClientUIWindow(object? uiWindowType, object? id);
 ```
 
 Ferme la fenêtre client locale du type spécifié pour un objet spécifique. Par exemple, vous pouvez supprimer la poupée de papier du personnage, son statut ou la fenêtre du sac à dos. La commande ne ferme pas le client du jeu et ne répond pas aux boutons Gump du serveur.
@@ -1346,8 +1713,8 @@ Ferme la fenêtre client locale du type spécifié pour un objet spécifique. Pa
 <a name="uo-closeclientuiwindow-paramètres"></a>
 ### Paramètres
 
-- `UIWindowType` — Code de fenêtre numérique obligatoire : 0 — paperdoll (équipement), 1 — statut du personnage, 2 — profil, 3 — conteneur. Il s'agit d'une liste distincte de quatre codes, pas du corps graphic/type ni du gump du serveur ID. Les autres numéros ne trouvent pas la fenêtre.
-- `ID` — Série de l'objet auquel appartient la fenêtre : caractère self/serial pour les types 0..2, conteneur backpack/serial pour le type 3. Accepte un nombre, une chaîne hexadécimale ou un alias d'objet résoluble. Ce n'est pas le numéro de fenêtre dans la liste InfoGumps. Un alias d'objet inconnu est converti en 0.
+- `uiWindowType` — Code de fenêtre numérique obligatoire : 0 — paperdoll (équipement), 1 — statut du personnage, 2 — profil, 3 — conteneur. Il s'agit d'une liste distincte de quatre codes, pas du corps graphic/type ni du gump du serveur ID. Les autres numéros ne trouvent pas la fenêtre.
+- `id` — Série de l'objet auquel appartient la fenêtre : caractère self/serial pour les types 0..2, conteneur backpack/serial pour le type 3. Accepte un nombre, une chaîne hexadécimale ou un alias d'objet résoluble. Ce n'est pas le numéro de fenêtre dans la liste InfoGumps. Un alias d'objet inconnu est converti en 0.
 
 <a name="uo-closeclientuiwindow-valeur-de-retour"></a>
 ### Valeur de retour
@@ -1398,8 +1765,8 @@ UO.CloseClientUIWindow(0, "self");
 - Si le sac à dos n’a pas été ouvert, l’action ne changera rien. Cette commande ne déplace pas les éléments et ne renvoie aucun résultat.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Connected()) && Truth(UO.Exists("backpack")))
     {
@@ -1420,7 +1787,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 1 - statut, 2 - profil. L'identifiant est serial du mobile sélectionné. ASC(text,0) analyse ici la chaîne serial en un nombre avec un 0 de rechange. La procédure utilisateur ne promet rien sur la présence d'une fenêtre ; les deux appels ont Unit.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1437,7 +1804,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var selected = Asc(UO.GetSerial("lasttarget"), 0);
         CloseMobilePanels(selected);
@@ -1466,6 +1833,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-closeclientuiwindow-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-closeclientuiwindow-uocloseclientuiwindowuiwindowtype-id--uocloseclientuiwindowanyany"></a>
+#### `UO.CloseClientUIWindow(uiWindowType, id)` — `UO.CloseClientUIWindow(Any,Any)`
+
+**Paramètres:** `uiWindowType` (Any), `id` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-9#helper-90ee0776a55f40f1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseClientWindow`](FR-Runtime-Helpers-6#helper-6b064fd7a70d83c1): `bridge.CloseClientWindow(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "closeclientuiwindow": bridge.CloseClientWindow(Arg(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1534,8 +1927,8 @@ UO.CloseHandle();
 - L'exemple montre une condition contrôlée ; la valeur 0 maintient le client ouvert.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var finishClient = 0;
     if (Truth(finishClient))
@@ -1557,7 +1950,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Un assistant entièrement déclaré permet une activation explicite de la sortie.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1574,7 +1967,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         FinishClient(0);
         return null;
@@ -1592,6 +1985,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-closehandle-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-closehandle-uoclosehandle--uoclosehandle"></a>
+#### `UO.CloseHandle()` — `UO.CloseHandle()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.CloseHandle`](FR-Runtime-Helpers-C#helper-cd31cbfe4370e6c4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseHandle`](FR-Runtime-Helpers-E#helper-ec566364e3fede18): `bridge.CloseHandle()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void CloseHandle() => bridge.CloseHandle();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-closesimplegump"></a>
@@ -1603,7 +2021,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.CloseSimpleGump(object? arg0);
+void UO.CloseSimpleGump(object? gumpIndex);
 ```
 
 Ferme localement un serveur Gump qui peut être fermé par un index strict.
@@ -1611,7 +2029,7 @@ Ferme localement un serveur Gump qui peut être fermé par un index strict.
 <a name="uo-closesimplegump-paramètres"></a>
 ### Paramètres
 
-- `GumpIndex` — Obligatoire int — index du serveur Gump actif, de 0 à GetGumpsCount()-1. This is not GumpID/serial. Les nombres négatifs et les index en dehors de la liste ne sont pas valides. L'ouverture, la fermeture et la réorganisation des fenêtres peuvent modifier l'index ; check GetGumpID/GetGumpSerial before acting.
+- `gumpIndex` — Obligatoire int — index du serveur Gump actif, de 0 à GetGumpsCount()-1. This is not GumpID/serial. Les nombres négatifs et les index en dehors de la liste ne sont pas valides. L'ouverture, la fermeture et la réorganisation des fenêtres peuvent modifier l'index ; check GetGumpID/GetGumpSerial before acting.
 
 <a name="uo-closesimplegump-valeur-de-retour"></a>
 ### Valeur de retour
@@ -1661,8 +2079,8 @@ UO.CloseSimpleGump(0);
 - Le parcours inversé réduit l’impact des changements d’index après la clôture. Lorsque vous ouvrez de nouvelles fenêtres en parallèle, vérifiez à nouveau la liste.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var i = UO.GetGumpsCount() - 1;
     while (Truth(i >= 0))
@@ -1685,7 +2103,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - info[1] - GumpID enregistré. L'action ne renvoie rien, le résultat n'est donc pas affecté à la variable.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1702,7 +2120,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var info = UO.GetGumpInfo(0);
         if (Truth(ArrayLength(info) == 5))
@@ -1720,6 +2138,38 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-closesimplegump-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-closesimplegump-uoclosesimplegumpgumpindex--uoclosesimplegumpany"></a>
+#### `UO.CloseSimpleGump(gumpIndex)` — `UO.CloseSimpleGump(Any)`
+
+**Paramètres:** `gumpIndex` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-3#helper-306d12871cfc2393).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseSimpleGump`](FR-Runtime-Helpers-5#helper-54e26b70a29761a4): `bridge.CloseSimpleGump(Arg(0))`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "closesimplegump":
+
+                    if (bridge is IApiGumpAccess gumpAccess) gumpAccess.CloseGumpAtIndex(Arg(0));
+
+                    else bridge.CloseSimpleGump(Arg(0));
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-colorprint"></a>
@@ -1731,7 +2181,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.ColorPrint(object? arg0, object? arg1);
+void UO.ColorPrint(object? color, object? msg);
 ```
 
 Affiche un message local sur la progression du script ou la condition d'arrêt. Vous le voyez, pas les autres joueurs.
@@ -1790,8 +2240,8 @@ UO.ColorPrint(0x0044, "Processed item entries: " + Convert.ToString(processed));
 - Le poids et le maximum du personnage sont lus. Un maximum nul/inconnu n’est pas considéré comme une surcharge. Si poids >= maximum, une ligne est imprimée et Main se termine ; les objets ne sont pas jetés.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -1815,7 +2265,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main se souvient du poids, attend 1000 millisecondes et appelle le ReportWeight entièrement déclaré. L'assistant n'imprime que si le poids a changé et renvoie le nouveau poids pour le prochain contrôle. Il ne crée pas lui-même une boucle infinie.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1832,7 +2282,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -1854,6 +2304,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-colorprint-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-colorprint-uocolorprintcolor-msg--uocolorprintanyany"></a>
+#### `UO.ColorPrint(color, msg)` — `UO.ColorPrint(Any,Any)`
+
+**Paramètres:** `color` (Any), `msg` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ColorPrint`](FR-Runtime-Helpers-5#helper-5728cbe63315896a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](FR-Runtime-Helpers-C#helper-c717484eee38f833): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](FR-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void ColorPrint(InjectionValue color, InjectionValue msg) => bridge.Print(NumberConversions.ToInt(color), msg.ToString());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-concolor"></a>
@@ -1865,7 +2342,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.ConColor(object? arg0);
+void UO.ConColor(object? color);
 ```
 
 Définit UO hue pour les messages système ultérieurs de ce runtime de script.
@@ -1923,8 +2400,8 @@ UO.AddToSystemJournal("Notice");
 - Le Print normal conserve sa couleur 0x03B2 et AddToJournal utilise le 0x0044 spécifié. Les deux messages sont locaux.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ConColor(0x0044);
     UO.Print("Normal Print color");
@@ -1941,7 +2418,7 @@ async Task<object?> RunScenarioAsync()
 - usualHue=0x0440 est clairement la couleur normale sélectionnée, pas l'ancienne valeur lue. Le try utilise le 0x0035 temporaire ; `finally` renvoie usualHue, puis la ligne suivante est à nouveau imprimée en couleur normale.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1958,7 +2435,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var usualHue = 0x0440;
         UO.ConColor(usualHue);
@@ -1978,6 +2455,37 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-concolor-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-concolor-uoconcolorcolor--uoconcolorany"></a>
+#### `UO.ConColor(color)` — `UO.ConColor(Any)`
+
+**Paramètres:** `color` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ConColor`](FR-Runtime-Helpers-8#helper-893dcbb12d3c5ddf).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void ConColor(InjectionValue color)
+
+        {
+
+            systemMessageColor = NumberConversions.ToInt(color);
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-consoleprint"></a>
@@ -1989,7 +2497,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.ConsolePrint(object? arg0);
+void UO.ConsolePrint(object? msg);
 ```
 
 Affiche un message local sur la progression du script ou la condition d'arrêt. Vous le voyez, pas les autres joueurs.
@@ -2047,8 +2555,8 @@ UO.ConsolePrint("Processed item entries: " + Convert.ToString(processed));
 - Le poids et le maximum du personnage sont lus. Un maximum nul/inconnu n’est pas considéré comme une surcharge. Si poids >= maximum, une ligne est imprimée et Main se termine ; les objets ne sont pas jetés.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -2072,7 +2580,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main se souvient du poids, attend 1000 millisecondes et appelle le ReportWeight entièrement déclaré. L'assistant n'imprime que si le poids a changé et renvoie le nouveau poids pour le prochain contrôle. Il ne crée pas lui-même une boucle infinie.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2089,7 +2597,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -2111,6 +2619,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-consoleprint-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-consoleprint-uoconsoleprintmsg--uoconsoleprintany"></a>
+#### `UO.ConsolePrint(msg)` — `UO.ConsolePrint(Any)`
+
+**Paramètres:** `msg` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ConsolePrint`](FR-Runtime-Helpers-2#helper-22d94c2148dcd0f6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](FR-Runtime-Helpers-4#helper-41a6467268a37a5e): `bridge.Print(msg.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](FR-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void ConsolePrint(InjectionValue msg) => bridge.Print(msg.ToString());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-fillinfowindow"></a>
@@ -2122,7 +2656,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.FillInfoWindow(object? arg0);
+void UO.FillInfoWindow(object? s);
 ```
 
 Ajoute une ligne à une fenêtre de texte et l'affiche.
@@ -2130,7 +2664,7 @@ Ajoute une ligne à une fenêtre de texte et l'affiche.
 <a name="uo-fillinfowindow-paramètres"></a>
 ### Paramètres
 
-- `S` — Texte de ligne ; la valeur est convertie en string.
+- `s` — Texte de ligne ; la valeur est convertie en string.
 
 <a name="uo-fillinfowindow-valeur-de-retour"></a>
 ### Valeur de retour
@@ -2179,8 +2713,8 @@ UO.FillInfoWindow("Status ready");
 - La chaîne est formée à partir du courant local HP.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var status = "HP: " + Convert.ToString(UO.GetHP());
     UO.FillInfoWindow(status);
@@ -2196,7 +2730,7 @@ async Task<object?> RunScenarioAsync()
 - La deuxième commande ajoute la seconde après la première.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2213,7 +2747,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.FillInfoWindow("first");
         UO.FillInfoWindow("second");
@@ -2221,6 +2755,39 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-fillinfowindow-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-fillinfowindow-uofillinfowindows--uofillinfowindowany"></a>
+#### `UO.FillInfoWindow(s)` — `UO.FillInfoWindow(Any)`
+
+**Paramètres:** `s` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-8#helper-80c5f9c3300a8c95).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](FR-Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](FR-Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "fillinfowindow":
+
+                    bridge.TextPrint(Text(0));
+
+                    bridge.TextOpen();
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2233,7 +2800,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.FillNewWindow(object? arg0);
+void UO.FillNewWindow(object? s);
 ```
 
 Efface la fenêtre de texte, ajoute une ligne et l'affiche.
@@ -2241,7 +2808,7 @@ Efface la fenêtre de texte, ajoute une ligne et l'affiche.
 <a name="uo-fillnewwindow-paramètres"></a>
 ### Paramètres
 
-- `S` — Texte de ligne ; la valeur est convertie en string.
+- `s` — Texte de ligne ; la valeur est convertie en string.
 
 <a name="uo-fillnewwindow-valeur-de-retour"></a>
 ### Valeur de retour
@@ -2290,8 +2857,8 @@ UO.FillNewWindow("Status ready");
 - La chaîne est formée à partir du courant local HP.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var status = "HP: " + Convert.ToString(UO.GetHP());
     UO.FillNewWindow(status);
@@ -2307,7 +2874,7 @@ async Task<object?> RunScenarioAsync()
 - La deuxième commande remplace le contenu : ce qui reste est le deuxième.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2324,7 +2891,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.FillNewWindow("first");
         UO.FillNewWindow("second");
@@ -2332,6 +2899,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-fillnewwindow-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-fillnewwindow-uofillnewwindows--uofillnewwindowany"></a>
+#### `UO.FillNewWindow(s)` — `UO.FillNewWindow(Any)`
+
+**Paramètres:** `s` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-A#helper-a1d9f645af88ef54).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](FR-Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](FR-Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](FR-Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "fillnewwindow": bridge.TextClear(); bridge.TextPrint(Text(0)); bridge.TextOpen(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2344,7 +2939,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.FontColor(object? arg0);
+void UO.FontColor(object? color);
 ```
 
 Définit hue au UO.UOAMessage local suivant de ce script. Ne change pas la couleur de la parole du personnage, ni le thème normal UO.Print, InfoFindList ou IDE.
@@ -2412,8 +3007,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - L'avis complet accepte le texte et hue. Le dernier hue installé reste pour le prochain UOAMessage de ce runtime. Il n'y a pas de FontColor() intégré à lire ici.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     Notice("Supplies checked", 0x0044);
     Notice("Restock needed", 0x0021);
@@ -2435,7 +3030,7 @@ void Notice(dynamic text, dynamic hue)
 - 0x03B2 — valeur initiale FontColor du nouveau runtime. Enfin, renvoie exactement la base sélectionnée lors de la gestion normale de l'achèvement/des erreurs ; il ne restaure pas la valeur précédente inconnue.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2452,7 +3047,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var baseHue = 0x03B2;
         try
@@ -2471,6 +3066,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-fontcolor-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-fontcolor-uofontcolorcolor--uofontcolorany"></a>
+#### `UO.FontColor(color)` — `UO.FontColor(Any)`
+
+**Paramètres:** `color` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-8#helper-89671fd2258300b2).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](FR-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, state.FontColor)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "fontcolor": state.FontColor = Arg(0, state.FontColor); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2540,8 +3160,8 @@ UO.HelpRequest();
 - ExecuteClientApiCompatibility appelle HelpRequest, qui envoie GameActions.RequestHelp via Invoke. Le contenu du menu est déterminé par le serveur.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsOnline()))
     {
@@ -2562,7 +3182,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Dans les exemples, UO.Wait spécifie uniquement une pause de script ; la fin de la pause ne prouve pas que le serveur a complété la requête.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2579,7 +3199,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.IsOnline()))
         {
@@ -2594,6 +3214,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-helprequest-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-helprequest-uohelprequest--uohelprequest"></a>
+#### `UO.HelpRequest()` — `UO.HelpRequest()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-4#helper-4f826a5e374c9f15).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HelpRequest`](FR-Runtime-Helpers-F#helper-fd3c134a852fbffb): `bridge.HelpRequest()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "helprequest": bridge.HelpRequest(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-hide"></a>
@@ -2606,7 +3251,7 @@ class ScriptScenario
 
 ```csharp
 void UO.Hide();
-void UO.Hide(object? arg0);
+void UO.Hide(object? serial);
 ```
 
 Supprime un élément chargé ou un autre personnage de l'écran ClassicUO. Aide à supprimer les objets interférents ; fonctionne avec des objets à l'intérieur des conteneurs et des échanges, des objets équipés sur la poupée de papier et dans ses petits emplacements d'équipement.
@@ -2669,8 +3314,8 @@ UO.Print("Select an item to hide locally");
 - Hide reçoit ID du résultat de la recherche, pas 0x0EED. S'il n'y a aucun résultat, l'appel n'est pas exécuté. L'unité de Hide ne peut pas être comparée à true/false.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var item = UO.FindType(0x0EED, -1, "backpack");
     if (Truth(item == ""))
@@ -2695,7 +3340,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - L'objet nommé est d'abord résolu via GetSerial. Cocher Exists signifie une présence en mémoire, un masquage non réussi ou une disponibilité pour le transfert.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2712,7 +3357,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var item = UO.GetSerial("decoration");
         if (Truth(UO.Exists(item)) && Truth(item != UO.GetSerial("self")))
@@ -2750,6 +3395,65 @@ UO.Hide(robe);
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-hide-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-hide-uohide--uohide"></a>
+#### `UO.Hide()` — `UO.Hide()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Hide`](FR-Runtime-Helpers-1#helper-1f4b2be49b03433e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveHideTarget`](FR-Runtime-Helpers-B#helper-bfd98aef92996327): `bridge.RequestInteractiveHideTarget()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void Hide()
+
+        {
+
+            // Action command: the bridge owns UI/error reporting. A missing/non-interactive
+
+            // target surface must not turn a void compatibility command into a script failure.
+
+            bridge.RequestInteractiveHideTarget();
+
+        }
+```
+
+<a name="uo-hide-uohideserial--uohideany"></a>
+#### `UO.Hide(serial)` — `UO.Hide(Any)`
+
+**Paramètres:** `serial` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Hide`](FR-Runtime-Helpers-1#helper-1e0b78a06ab57ff9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientHide`](FR-Runtime-Helpers-2#helper-207c56325672a43e): `bridge.ClientHide(NumberConversions.ToInt(serial))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(serial)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void Hide(InjectionValue serial)
+
+        {
+
+            bridge.ClientHide(NumberConversions.ToInt(serial));
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-morph"></a>
@@ -2761,7 +3465,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### Signatures C#
 
 ```csharp
-void UO.Morph(object? arg0);
+void UO.Morph(object? @type);
 ```
 
 Modifie localement le graphic du personnage actuel.
@@ -2818,8 +3522,8 @@ UO.Morph("0x0190");
 - Bridge.Morph sans Player ne change rien. La première fois qu'il est appelé, il enregistre _originalGraphic, puis l'attribue à Player.Graphic. Mises à jour du runtime ticksAnim=Timer même si le lecteur est manquant.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Morph(0);
     return null;
@@ -2834,7 +3538,7 @@ async Task<object?> RunScenarioAsync()
 - Il s'agit d'une apparition locale, pas d'une transformation de serveur ou d'un changement de race/compétences disponibles. Les valeurs en dehors de ushort ne sont pas vérifiées par cette fonction de pont et sont réduites à 16 bits.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2851,7 +3555,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Morph("0x0190");
         UO.Wait(500);
@@ -2860,6 +3564,58 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-morph-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-morph-uomorphtype--uomorphinteger"></a>
+#### `UO.Morph(type)` — `UO.Morph(Integer)`
+
+**Paramètres:** `type` (Integer/String)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](FR-Runtime-Helpers-6#helper-602327d3972ac4dc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Morph`](FR-Runtime-Helpers-1#helper-1cd0af3bc01b64c1): `bridge.Morph(type)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](FR-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void Morph(int type)
+
+        {
+
+            bridge.Morph(type);
+
+            ticksAnim = Timer();
+
+        }
+```
+
+<a name="uo-morph-uomorphtype--uomorphstring"></a>
+#### `UO.Morph(type)` — `UO.Morph(String)`
+
+**Paramètres:** `type` (Integer/String)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](FR-Runtime-Helpers-5#helper-5a9beab88b0c9f6f).
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](FR-Runtime-Helpers-6#helper-602327d3972ac4dc): `Morph(ResolveType(type))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](FR-Runtime-Helpers-B#helper-b7d1434bbe1d3ee1): `ResolveType(type)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void Morph(string type) => Morph(ResolveType(type));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2873,7 +3629,7 @@ class ScriptScenario
 
 ```csharp
 void UO.OpenIDE();
-void UO.OpenIDE(object? arg0);
+void UO.OpenIDE(object? filePath);
 ```
 
 <a name="uo-openide-paramètres"></a>
@@ -2928,8 +3684,8 @@ UO.OpenIDE();
 - Bridge.OpenIDE prépare le chemin demandé, puis Invoke appelle YokoScriptEditorGump.Open(_world,requested). Le script du fichier n'est pas exécuté par la commande OpenIDE.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.OpenIDE("Example.csx");
     return null;
@@ -2944,7 +3700,7 @@ async Task<object?> RunScenarioAsync()
 - L'éditeur est une fenêtre graphique, pas une application externe Launch. La lecture/affichage du fichier dépend de l'existence du chemin et de la logique de l'éditeur.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2961,7 +3717,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var path = "C:\\UO Scripts\\Example.csx";
         UO.OpenIDE(path);
@@ -2969,6 +3725,49 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-openide-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-openide-uoopenide--uoopenide"></a>
+#### `UO.OpenIDE()` — `UO.OpenIDE()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](FR-Runtime-Helpers-B#helper-b5e0620052939f11).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](FR-Runtime-Helpers-3#helper-36856a299c9b6306): `bridge.OpenIDE(string.Empty)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void OpenIDE() => bridge.OpenIDE(string.Empty);
+```
+
+<a name="uo-openide-uoopenidefilepath--uoopenideany"></a>
+#### `UO.OpenIDE(filePath)` — `UO.OpenIDE(Any)`
+
+**Paramètres:** `filePath` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](FR-Runtime-Helpers-5#helper-5cf2a477abae6eea).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](FR-Runtime-Helpers-3#helper-36856a299c9b6306): `bridge.OpenIDE(filePath.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](FR-Runtime-Helpers-6#helper-62aab63838058ca3): `filePath.ToString()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void OpenIDE(InjectionValue filePath) => bridge.OpenIDE(filePath.ToString());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2981,8 +3780,8 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.Print(object? arg0);
-void UO.Print(object? arg0, object? arg1);
+void UO.Print(object? msg);
+void UO.Print(object? msg, object? color);
 ```
 
 Affiche un message local sur la progression du script ou la condition d'arrêt. Vous le voyez, pas les autres joueurs.
@@ -3049,8 +3848,8 @@ UO.Print("Processed item entries: " + Convert.ToString(processed), 0x0044);
 - Le poids et le maximum du personnage sont lus. Un maximum nul/inconnu n’est pas considéré comme une surcharge. Si poids >= maximum, une ligne est imprimée et Main se termine ; les objets ne sont pas jetés.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -3074,7 +3873,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main se souvient du poids, attend 1000 millisecondes et appelle le ReportWeight entièrement déclaré. L'assistant n'imprime que si le poids a changé et renvoie le nouveau poids pour le prochain contrôle. Il ne crée pas lui-même une boucle infinie.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3091,7 +3890,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -3113,6 +3912,63 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-print-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-print-uoprintmsg--uoprintany"></a>
+#### `UO.Print(msg)` — `UO.Print(Any)`
+
+**Paramètres:** `msg` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Print`](FR-Runtime-Helpers-4#helper-4c2c34ebac4ab5a7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](FR-Runtime-Helpers-4#helper-41a6467268a37a5e): `bridge.Print(msg.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](FR-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void Print(InjectionValue msg)
+
+        {
+
+            bridge.Print(msg.ToString());
+
+        }
+```
+
+<a name="uo-print-uoprintmsg-color--uoprintanyany"></a>
+#### `UO.Print(msg, color)` — `UO.Print(Any,Any)`
+
+**Paramètres:** `msg` (Any), `color` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Print`](FR-Runtime-Helpers-5#helper-53434bcf4a88ec2d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](FR-Runtime-Helpers-C#helper-c717484eee38f833): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](FR-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void Print(InjectionValue msg, InjectionValue color)
+
+        {
+
+            bridge.Print(NumberConversions.ToInt(color), msg.ToString());
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-removefigure"></a>
@@ -3124,7 +3980,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-dynamic UO.RemoveFigure(object? arg0);
+dynamic UO.RemoveFigure(object? figureID);
 ```
 
 Supprime une figure de carte locale par son ID.
@@ -3132,7 +3988,7 @@ Supprime une figure de carte locale par son ID.
 <a name="uo-removefigure-paramètres"></a>
 ### Paramètres
 
-- `FigureID` - int ID, renvoyé AddFigure. Ce n'est pas un article serial ni un idiot ID.
+- `figureID` - int ID, renvoyé AddFigure. Ce n'est pas un article serial ni un idiot ID.
 
 <a name="uo-removefigure-valeur-de-retour"></a>
 ### Valeur de retour
@@ -3180,8 +4036,8 @@ UO.Print(UO.RemoveFigure(1));
 - Appelle d'abord bridge.RemoveMapFigure, puis state.MapFigures.Remove(id), puis renvoie le résultat du pont. Inconnu ID ne crée pas de forme et ne déclenche pas d'action du serveur.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] figure = new dynamic[checked((int)(10) + 1)];
     figure[0] = 0;
@@ -3215,7 +4071,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - La figure locale de la carte n'est pas un objet du monde. Les autres formes et géométries du serveur ne changent pas.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3232,7 +4088,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = 1;
         var first = UO.RemoveFigure(id);
@@ -3242,6 +4098,44 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-removefigure-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-removefigure-uoremovefigurefigureid--uoremovefigureany"></a>
+#### `UO.RemoveFigure(figureID)` — `UO.RemoveFigure(Any)`
+
+**Paramètres:** `figureID` (Any)
+
+**Résultat:** `dynamic` / `Any`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-3#helper-375a2e2749cb27c5).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveMapFigure`](FR-Runtime-Helpers-9#helper-9ea2278d07741555): `bridge.RemoveMapFigure(id)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "removefigure":
+
+                {
+
+                    int id = Arg(0);
+
+                    int removed = bridge.RemoveMapFigure(id);
+
+                    state.MapFigures.Remove(id);
+
+                    return new InjectionValue(removed);
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3254,7 +4148,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.ServerPrint(object? arg0);
+void UO.ServerPrint(object? message);
 ```
 
 Affiche un message local sur la progression du script ou la condition d'arrêt. Vous le voyez, pas les autres joueurs.
@@ -3312,8 +4206,8 @@ UO.ServerPrint("Processed item entries: " + Convert.ToString(processed));
 - Le poids et le maximum du personnage sont lus. Un maximum nul/inconnu n’est pas considéré comme une surcharge. Si poids >= maximum, une ligne est imprimée et Main se termine ; les objets ne sont pas jetés.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -3337,7 +4231,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main se souvient du poids, attend 1000 millisecondes et appelle le ReportWeight entièrement déclaré. L'assistant n'imprime que si le poids a changé et renvoie le nouveau poids pour le prochain contrôle. Il ne crée pas lui-même une boucle infinie.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3354,7 +4248,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -3376,6 +4270,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-serverprint-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-serverprint-uoserverprintmessage--uoserverprintstring"></a>
+#### `UO.ServerPrint(message)` — `UO.ServerPrint(String)`
+
+**Paramètres:** `message` (String)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ServerPrint`](FR-Runtime-Helpers-4#helper-4c8b1074e87c7147).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`](FR-Runtime-Helpers-A#helper-a346bde8beea23df): `bridge.ServerPrint(message)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void ServerPrint(string message) => bridge.ServerPrint(message);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setshowz"></a>
@@ -3387,7 +4306,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.SetShowZ(object? arg0);
+void UO.SetShowZ(object? stateValue);
 ```
 
 Modifie le runtime du drapeau local showZ.
@@ -3444,8 +4363,8 @@ UO.SetShowZ(1);
 - Attribue à showZ la valeur de 0 ou 1 après NumberConversions.ToInt. Cette fonction elle-même ne modifie pas les coordonnées et n'envoie pas le paquet.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetShowZ(0);
     return null;
@@ -3460,7 +4379,7 @@ async Task<object?> RunScenarioAsync()
 - Il s'agit du stockage de compatibilité du runtime actuel. Il n'y a aucun consommateur dans le projet privé mulPath/showZ ; le changement ne recharge pas les ressources et ne modifie pas l'affichage de la hauteur.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3477,7 +4396,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyValue(1);
         return null;
@@ -3490,6 +4409,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setshowz-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-setshowz-uosetshowzstatevalue--uosetshowzany"></a>
+#### `UO.SetShowZ(stateValue)` — `UO.SetShowZ(Any)`
+
+**Paramètres:** `stateValue` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetShowZ`](FR-Runtime-Helpers-0#helper-0001c359ff180853).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(stateValue)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetShowZ(InjectionValue stateValue) => showZ = NumberConversions.ToInt(stateValue) != 0 ? 1 : 0;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setsilentmode"></a>
@@ -3501,7 +4445,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.SetSilentMode(object? arg0);
+void UO.SetSilentMode(object? value);
 ```
 
 Modifie le runtime du drapeau local SilentMode.
@@ -3509,7 +4453,7 @@ Modifie le runtime du drapeau local SilentMode.
 <a name="uo-setsilentmode-paramètres"></a>
 ### Paramètres
 
-- `Value` - 0 s'éteint ; tout entier non nul inclut.
+- `value` - 0 s'éteint ; tout entier non nul inclut.
 
 <a name="uo-setsilentmode-valeur-de-retour"></a>
 ### Valeur de retour
@@ -3558,8 +4502,8 @@ UO.SetSilentMode(1);
 - Stocke SilentMode sous 0/1. GumpLinesResult lit le drapeau : avec 0 les résultats non vides GetGumpShortLines/GetGumpFullLines/GetGumpButtonsDescription sont en plus imprimés dans une fenêtre de texte et l'ouvrent ; avec 1 cet affichage supplémentaire est supprimé. Le tableau renvoyé ne change pas. Les autres sons Print et les messages du serveur ne sont pas supprimés.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetSilentMode(0);
     return null;
@@ -3574,7 +4518,7 @@ async Task<object?> RunScenarioAsync()
 - Stocke SilentMode sous 0/1. GumpLinesResult lit le drapeau : avec 0 les résultats non vides GetGumpShortLines/GetGumpFullLines/GetGumpButtonsDescription sont en plus imprimés dans une fenêtre de texte et l'ouvrent ; avec 1 cet affichage supplémentaire est supprimé. Le tableau renvoyé ne change pas. Les autres sons Print et les messages du serveur ne sont pas supprimés.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3591,7 +4535,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyValue(1);
         return null;
@@ -3603,6 +4547,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setsilentmode-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-setsilentmode-uosetsilentmodevalue--uosetsilentmodeany"></a>
+#### `UO.SetSilentMode(value)` — `UO.SetSilentMode(Any)`
+
+**Paramètres:** `value` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-6#helper-647432a633a9e16d).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "setsilentmode": state.SilentMode = Arg(0) != 0 ? 1 : 0; return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3672,8 +4641,8 @@ UO.ShowJournal();
 - ShowJournal appelle GameActions.OpenJournal(_world). Les enregistrements ne sont pas effacés et le texte n'est pas envoyé au serveur.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print("Journal example");
     UO.ShowJournal();
@@ -3689,7 +4658,7 @@ async Task<object?> RunScenarioAsync()
 - Modifie ou affiche uniquement les données locales spécifiées. Cette commande n'a pas de confirmation du serveur.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3706,7 +4675,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ShowJournal();
         UO.Print(UO.LineCount());
@@ -3714,6 +4683,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-showjournal-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-showjournal-uoshowjournal--uoshowjournal"></a>
+#### `UO.ShowJournal()` — `UO.ShowJournal()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-1#helper-1eba0520ab4ebf71).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowJournal`](FR-Runtime-Helpers-B#helper-b1efd5ddca8003bd): `bridge.ShowJournal()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "showjournal": bridge.ShowJournal(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3727,9 +4721,9 @@ class ScriptScenario
 
 ```csharp
 int UO.Snap();
-int UO.Snap(object? arg0);
-int UO.Snap(object? arg0, object? arg1);
-int UO.Snap(object? arg0, object? arg1, object? arg2);
+int UO.Snap(object? name);
+int UO.Snap(object? name, object? quality);
+int UO.Snap(object? file, object? quality, object? includeUI);
 ```
 
 Enregistre un instantané de la fenêtre graphique du client.
@@ -3789,8 +4783,8 @@ UO.Print(UO.Snap());
 - TakeScreenshot écrit dans ExecutablePath/Data/Client/Screenshots, efface les caractères de nom invalides, sélectionne automatiquement le nom par date s'il est vide, ajoute _2/_3 s'il existe un fichier existant. Un chemin absolu arbitraire n’est pas utilisé.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.Snap("manual-example.jpg", 85));
     return null;
@@ -3805,7 +4799,7 @@ async Task<object?> RunScenarioAsync()
 - Avec UI lit le backbuffer ; sans UI crée RenderTarget2D et restitue le monde. JPEG active temporairement FNA_GRAPHICS_JPEG_SAVE_QUALITY avec restauration ; PNG SaveAsPng. Les erreurs à l'intérieur de TakeScreenshot sont enregistrées et indiquées sous la forme 0.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3822,13 +4816,94 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print(UO.Snap("manual-world.png", 100, false));
         return null;
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-snap-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-snap-uosnap--uosnap"></a>
+#### `UO.Snap()` — `UO.Snap()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `int` / `Integer`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](FR-Runtime-Helpers-D#helper-dc807891033dd955).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](FR-Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(null, 100, true)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public int Snap() => bridge.Snap(null, 100, true);
+```
+
+<a name="uo-snap-uosnapname--uosnapstring"></a>
+#### `UO.Snap(name)` — `UO.Snap(String)`
+
+**Paramètres:** `name` (String)
+
+**Résultat:** `int` / `Integer`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](FR-Runtime-Helpers-D#helper-df92ca5d6a13eed2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](FR-Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(name, 100, true)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public int Snap(string name) => bridge.Snap(name, 100, true);
+```
+
+<a name="uo-snap-uosnapname-quality--uosnapstringinteger"></a>
+#### `UO.Snap(name, quality)` — `UO.Snap(String,Integer)`
+
+**Paramètres:** `name` (String), `quality` (Integer)
+
+**Résultat:** `int` / `Integer`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](FR-Runtime-Helpers-7#helper-73e809a5f83cd494).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](FR-Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(name, Math.Max(1, Math.Min(100, quality)), true)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public int Snap(string name, int quality) => bridge.Snap(name, Math.Max(1, Math.Min(100, quality)), true);
+```
+
+<a name="uo-snap-uosnapfile-quality-includeui--uosnapanyanyany"></a>
+#### `UO.Snap(file, quality, includeUI)` — `UO.Snap(Any,Any,Any)`
+
+**Paramètres:** `file` (Any), `quality` (Any), `includeUI` (Any)
+
+**Résultat:** `int` / `Integer`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Snap]`](FR-Runtime-Helpers-B#helper-bd5c7087ebd39f47).
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](FR-Runtime-Helpers-7#helper-7a14a2c9e3eca7f4): `Snap(values[0].ToString(), NumberConversions.ToInt(values[1]), ToBoolean(values[2]))`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](FR-Runtime-Helpers-6#helper-62aab63838058ca3): `values[0].ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](FR-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[2])`.
+
+L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(Snap(values[0].ToString(), NumberConversions.ToInt(values[1]), ToBoolean(values[2])))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3898,8 +4973,8 @@ UO.TextClear();
 - Efface _textWindow ; si la fenêtre était ouverte, la réaffiche avec une liste vide. Une fenêtre fermée reste fermée. Le journal client n'est pas effacé.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.TextPrint("Old line");
     UO.TextClear();
@@ -3915,7 +4990,7 @@ async Task<object?> RunScenarioAsync()
 - L'action est une interface/tampon local ; Il n'y a aucun message réseau ni confirmation du serveur.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3932,7 +5007,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.TextClose();
         UO.TextClear();
@@ -3941,6 +5016,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-textclear-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-textclear-uotextclear--uotextclear"></a>
+#### `UO.TextClear()` — `UO.TextClear()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.TextClear`](FR-Runtime-Helpers-0#helper-009cc8c5e186a5b0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](FR-Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void TextClear() => bridge.TextClear();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4010,8 +5110,8 @@ UO.TextClose();
 - Définit _textWindowOpen=false et supprime le YokoTextWindowGump existant. La liste _textWindow n'est pas effacée ; TextOpen affichera à nouveau ses lignes.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.TextPrint("Retained line");
     UO.TextClose();
@@ -4027,7 +5127,7 @@ async Task<object?> RunScenarioAsync()
 - L'action est une interface/tampon local ; Il n'y a aucun message réseau ni confirmation du serveur.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4044,7 +5144,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.TextPrint("Retained line");
         UO.TextClose();
@@ -4054,6 +5154,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-textclose-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-textclose-uotextclose--uotextclose"></a>
+#### `UO.TextClose()` — `UO.TextClose()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.TextClose`](FR-Runtime-Helpers-9#helper-943f68a281f99c3d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClose`](FR-Runtime-Helpers-C#helper-ca59d5df4fb0f279): `bridge.TextClose()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void TextClose() => bridge.TextClose();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4123,8 +5248,8 @@ UO.TextOpen();
 - Stocke _textWindowOpen=true et appelle YokoTextWindowGump.Show avec le _textWindow actuel. Le tampon n'est pas effacé ; la réouverture affiche les lignes accumulées.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.TextPrint("Example");
     UO.TextOpen();
@@ -4140,7 +5265,7 @@ async Task<object?> RunScenarioAsync()
 - L'action est une interface/tampon local ; Il n'y a aucun message réseau ni confirmation du serveur.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4157,7 +5282,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.TextOpen();
         UO.Wait(500);
@@ -4166,6 +5291,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-textopen-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-textopen-uotextopen--uotextopen"></a>
+#### `UO.TextOpen()` — `UO.TextOpen()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.TextOpen`](FR-Runtime-Helpers-6#helper-68926b02930238ec).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](FR-Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void TextOpen() => bridge.TextOpen();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4178,7 +5328,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.TextPrint(object? arg0);
+void UO.TextPrint(object? text);
 ```
 
 Ajoute une ligne à une fenêtre de texte locale et l'ouvre.
@@ -4235,8 +5385,8 @@ UO.TextPrint("Example");
 - A la limite, MaxTextWindowLines=2000 supprime les anciennes lignes, puis ajoute du texte ou une ligne vide, définit _textWindowOpen=true et affiche la fenêtre. Ce n'est pas UO.Print dans le log et ce n'est pas un discours au serveur.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var message = "Line 1";
     UO.TextPrint(message);
@@ -4253,7 +5403,7 @@ async Task<object?> RunScenarioAsync()
 - L'action est une interface/tampon local ; Il n'y a aucun message réseau ni confirmation du serveur.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4270,7 +5420,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.TextClear();
         UO.TextPrint("Fresh report");
@@ -4279,6 +5429,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-textprint-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-textprint-uotextprinttext--uotextprintstring"></a>
+#### `UO.TextPrint(text)` — `UO.TextPrint(String)`
+
+**Paramètres:** `text` (String)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.TextPrint`](FR-Runtime-Helpers-C#helper-c869807c1683b0ea).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](FR-Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(text)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public void TextPrint(string text) => bridge.TextPrint(text);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4291,7 +5466,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-dynamic UO.UpdateFigure(object? arg0, object? arg1);
+dynamic UO.UpdateFigure(object? figureID, object? figure);
 ```
 
 Remplace la description d'une figure de carte locale existante.
@@ -4299,7 +5474,7 @@ Remplace la description d'une figure de carte locale existante.
 <a name="uo-updatefigure-paramètres"></a>
 ### Paramètres
 
-- `FigureID` - int ID dans l'état. MapFigures reçu par AddFigure. Inconnu ID donne 0.
+- `figureID` - int ID dans l'état. MapFigures reçu par AddFigure. Inconnu ID donne 0.
 - `figure` — Tableau ou chaîne avec | : [kind,coord,x1,y1,x2,y2,brushColor,brushStyle,color,worldNum,text]. Premiers champs numériques 9 minimum ; worldNum est la carte actuelle par défaut, le texte est vide par défaut.
 - `figure[0] (kind)` - le type doit être 0..4, coord - 0..1, FigureID - positif. WorldMapGump.SetYokoMapFigure renvoie 0 lorsque ces limites sont violées.
 - `figure[1] (coord)` - le type doit être 0..4, coord - 0..1, FigureID - positif. WorldMapGump.SetYokoMapFigure renvoie 0 lorsque ces limites sont violées.
@@ -4363,8 +5538,8 @@ UO.Print(UO.UpdateFigure(1, figure));
 - TryMapFigureArg accepte Array ou |string. Les premiers champs 9 sont convertis ; le texte numérique est vérifié par TryStr2Int. Vue/notation courte non prise en charge - 0, d'autres erreurs de conversion de vue peuvent interrompre le script.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] figure = new dynamic[checked((int)(10) + 1)];
     figure[0] = 0;
@@ -4399,7 +5574,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Si le pont échoue, l'entrée d'exécution existante n'est pas remplacée. En cas de succès, enregistre SerializeMapFigure avec les champs numériques et le texte 10. La figure est locale uniquement et ne constitue pas un élément de serveur.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4416,7 +5591,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var figure = "0|0|100|100|101|101|0|0|0";
         UO.Print(UO.UpdateFigure(1, figure));
@@ -4424,3 +5599,49 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-updatefigure-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-updatefigure-uoupdatefigurefigureid-figure--uoupdatefigureanyany"></a>
+#### `UO.UpdateFigure(figureID, figure)` — `UO.UpdateFigure(Any,Any)`
+
+**Paramètres:** `figureID` (Any), `figure` (Any)
+
+**Résultat:** `dynamic` / `Any`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-8#helper-8bc5c88d4cb43eac).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](FR-Runtime-Helpers-3#helper-35cf24539e81de11): `TryMapFigureArg(1, out int[] figure, out string figureText)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](FR-Runtime-Helpers-7#helper-75867d3798246055): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](FR-Runtime-Helpers-8#helper-82885928c6e118ce): `SerializeMapFigure(figure, figureText)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "updatefigure":
+
+                {
+
+                    int id = Arg(0);
+
+                    if (!state.MapFigures.ContainsKey(id) || !TryMapFigureArg(1, out int[] figure, out string figureText))
+
+                        return InjectionValue.False;
+
+                    if (bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText) == 0)
+
+                        return InjectionValue.False;
+
+                    state.MapFigures[id] = SerializeMapFigure(figure, figureText);
+
+                    return InjectionValue.True;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

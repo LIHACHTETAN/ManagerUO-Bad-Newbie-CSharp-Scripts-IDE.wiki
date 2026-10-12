@@ -42,14 +42,14 @@ Reads the actual loaded ClassicUO multi/house component collection. Each returne
 傳回儲存格 x,y 處的陸地、靜態和載入的世界項目的記錄陣列。如果沒有地圖，則使用目前地圖。每個條目描述了圖層類型、serial、graphic、座標、顏色和tiledata屬性；它是一個記錄數組，而不是一個字串serial。
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](ZH-TW-UO-Topic-search#uo-getworlditems)
+### [UO.GetWorldItems](ZH-TW-UO-Topic-search-Part-2#uo-getworlditems)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
 Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](ZH-TW-UO-Topic-world-geometry#uo-isworldcellpassable)
+### [UO.IsWorldCellPassable](ZH-TW-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 

@@ -72,7 +72,7 @@ UO.GlobalChatSendMsg("Hello");
 ### C#-Signaturen
 
 ```csharp
-void UO.AddChatUserIgnore(object? arg0);
+void UO.AddChatUserIgnore(object? userName);
 ```
 
 Fügt den Namen des Absenders zur Filterliste für lokale Protokollnachrichten hinzu. Der Filter arbeitet auf diesem Client und sendet keine Anfrage an den Server.
@@ -80,7 +80,7 @@ Fügt den Namen des Absenders zur Filterliste für lokale Protokollnachrichten h
 <a name="uo-addchatuserignore-parameter"></a>
 ### Parameter
 
-- `UserName` ist der Name des Protokollabsenders. Ein Wert, der leer ist oder Leerzeichen enthält, wird ignoriert; Randräume werden entfernt.
+- `userName` ist der Name des Protokollabsenders. Ein Wert, der leer ist oder Leerzeichen enthält, wird ignoriert; Randräume werden entfernt.
 
 <a name="uo-addchatuserignore-rückgabewert"></a>
 ### Rückgabewert
@@ -128,8 +128,8 @@ UO.AddChatUserIgnore("ExampleVendor");
 - Übergeben Sie den Namen über eine String-Variable.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var sender = "ExampleVendor";
     UO.AddChatUserIgnore(sender);
@@ -145,7 +145,7 @@ async Task<object?> RunScenarioAsync()
 - Fügen Sie dem lokalen Filter zwei Namen hinzu; Der Anruf blockiert sie nicht auf dem Server.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -162,7 +162,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddChatUserIgnore("ExampleVendor");
         UO.AddChatUserIgnore("ExamplePlayer");
@@ -170,6 +170,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addchatuserignore-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-addchatuserignore-uoaddchatuserignoreusername--uoaddchatuserignoreany"></a>
+#### `UO.AddChatUserIgnore(userName)` — `UO.AddChatUserIgnore(Any)`
+
+**Parameter:** `userName` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-0#helper-09563d39850bb9de).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddChatUserIgnore`](DE-Runtime-Helpers-6#helper-6aed3108867cf0c8): `bridge.AddChatUserIgnore(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "addchatuserignore": bridge.AddChatUserIgnore(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -238,8 +264,8 @@ UO.Bow();
 - Vor dem Absenden der Aktion wird die Verbindung überprüft.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Connected()))
     {
@@ -260,7 +286,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Die vollständig deklarierte Prozedur löst dieselbe Aktion aus.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -277,7 +303,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         Greet();
         return null;
@@ -289,6 +315,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-bow-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-bow-uobow--uobow"></a>
+#### `UO.Bow()` — `UO.Bow()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-B#helper-b5c49ece93be294e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Bow`](DE-Runtime-Helpers-7#helper-7e1c42317e683b25): `bridge.Bow()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "bow": bridge.Bow(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -357,8 +408,8 @@ UO.ClearChatUserIgnore();
 - Aktivieren Sie die Anzeige von Nachrichten im Namen des Anbieters erneut.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddChatUserIgnore("Vendor");
     UO.ClearChatUserIgnore();
@@ -374,7 +425,7 @@ async Task<object?> RunScenarioAsync()
 - Das Löschen eines leeren Satzes ist akzeptabel und erstellt keine neue Einstellung.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -391,7 +442,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearChatUserIgnore();
         UO.ClearChatUserIgnore();
@@ -399,6 +450,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearchatuserignore-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-clearchatuserignore-uoclearchatuserignore--uoclearchatuserignore"></a>
+#### `UO.ClearChatUserIgnore()` — `UO.ClearChatUserIgnore()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-5#helper-55c3395fc29a09fc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearChatUserIgnore`](DE-Runtime-Helpers-D#helper-df67821e71bcc138): `bridge.ClearChatUserIgnore()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearchatuserignore": bridge.ClearChatUserIgnore(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -411,7 +487,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.EmoteAction(object? arg0);
+void UO.EmoteAction(object? action);
 ```
 
 Sendet den Namen der Zeichenaktion/Animationszeichenfolge an GameActions.EmoteAction.
@@ -467,8 +543,8 @@ UO.EmoteAction("bow");
 - Der Aktionsname salute wird übergeben.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.EmoteAction("salute");
     return null;
@@ -483,7 +559,7 @@ async Task<object?> RunScenarioAsync()
 - Die Aktionszeichenfolge wird ohne Zuweisung eines Objektziels übergeben.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -500,7 +576,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var action = "bow";
         UO.EmoteAction(action);
@@ -508,6 +584,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-emoteaction-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-emoteaction-uoemoteactionaction--uoemoteactionany"></a>
+#### `UO.EmoteAction(action)` — `UO.EmoteAction(Any)`
+
+**Parameter:** `action` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-B#helper-b444e90bbe174b77).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EmoteAction`](DE-Runtime-Helpers-5#helper-51064afdc3c824fd): `bridge.EmoteAction(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](DE-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "emoteaction": bridge.EmoteAction(Text(0)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -521,7 +623,7 @@ class ScriptScenario
 
 ```csharp
 void UO.FilterSpeech();
-void UO.FilterSpeech(object? arg0);
+void UO.FilterSpeech(object? enabled);
 ```
 
 Aktiviert oder deaktiviert den Client-Sprachfilter.
@@ -577,8 +679,8 @@ UO.FilterSpeech();
 - Ein explizites 0 schaltet den Client-Filter aus.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.FilterSpeech(0);
     return null;
@@ -593,7 +695,7 @@ async Task<object?> RunScenarioAsync()
 - Der Filter schaltet sich ein und kehrt deutlich in den Aus-Zustand zurück.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -610,7 +712,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.FilterSpeech(1);
         UO.FilterSpeech(0);
@@ -618,6 +720,50 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-filterspeech-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-filterspeech-uofilterspeech--uofilterspeech"></a>
+#### `UO.FilterSpeech()` — `UO.FilterSpeech()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-E#helper-e816ec42616b9761).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](DE-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSpeechFilter`](DE-Runtime-Helpers-8#helper-86f8746f23acdc2f): `bridge.SetSpeechFilter(state.SpeechFilter)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "filterspeech": state.SpeechFilter = arguments.Length == 0 || Arg(0) != 0 ? 1 : 0; bridge.SetSpeechFilter(state.SpeechFilter); break;
+```
+
+<a name="uo-filterspeech-uofilterspeechenabled--uofilterspeechany"></a>
+#### `UO.FilterSpeech(enabled)` — `UO.FilterSpeech(Any)`
+
+**Parameter:** `enabled` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-E#helper-e816ec42616b9761).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](DE-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSpeechFilter`](DE-Runtime-Helpers-8#helper-86f8746f23acdc2f): `bridge.SetSpeechFilter(state.SpeechFilter)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "filterspeech": state.SpeechFilter = arguments.Length == 0 || Arg(0) != 0 ? 1 : 0; bridge.SetSpeechFilter(state.SpeechFilter); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -686,8 +832,8 @@ UO.FixTalk();
 - Das Kompatibilitätsverfahren verändert die Spielwelt nicht.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     CompatibilityNotice();
     return null;
@@ -707,7 +853,7 @@ void CompatibilityNotice()
 - Nach der Diagnosemeldung wird die Ausführung fortgesetzt.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -724,7 +870,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.FixTalk();
         UO.Print("continued");
@@ -732,6 +878,39 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-fixtalk-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-fixtalk-uofixtalk--uofixtalk"></a>
+#### `UO.FixTalk()` — `UO.FixTalk()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-0#helper-0801ea8753b9905a).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](DE-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "boxhack":
+
+                case "fixtalk":
+
+                case "fixwalk":
+
+                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -801,8 +980,8 @@ UO.Print(UO.GlobalChatActiveChannel());
 - Liest ChatManager.CurrentChannelName. Leere Zeile – kein Name, kein Fehlercode; der Kanal selbst ist nicht eingetragen.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var channel = UO.GlobalChatActiveChannel();
     if (Truth(Len(channel) > 0))
@@ -825,7 +1004,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Liest den aktuellen lokalen Status. Es gibt kein Paket, Ziel oder automatische Aktualisierung; Einzelne Lesevorgänge können unterschiedliche Zustände aufweisen.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -842,7 +1021,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.GlobalChatActiveChannel();
         UO.Wait(500);
@@ -853,6 +1032,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-globalchatactivechannel-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-globalchatactivechannel-uoglobalchatactivechannel--uoglobalchatactivechannel"></a>
+#### `UO.GlobalChatActiveChannel()` — `UO.GlobalChatActiveChannel()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-F#helper-f699f03db152709c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatActiveChannel`](DE-Runtime-Helpers-1#helper-1d3bf3541ea9ea75): `bridge.GlobalChatActiveChannel()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "globalchatactivechannel": return new InjectionValue(bridge.GlobalChatActiveChannel());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -923,8 +1127,8 @@ UO.Print(UO.GetArrayLength(channels));
 - Bridge gibt ChatManager.Channels.Keys.OrderBy(name => name) zurück. Die Liste ist dem Client bekannt und möglicherweise nicht vollständig, bis der Server aktualisiert wird.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var channels = UO.GlobalChatChannelsList();
     if (Truth(UO.GetArrayLength(channels) > 0))
@@ -946,7 +1150,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Liest den aktuellen lokalen Status. Es gibt kein Paket, Ziel oder automatische Aktualisierung; Einzelne Lesevorgänge können unterschiedliche Zustände aufweisen.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -963,7 +1167,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.GlobalChatChannelsList();
         UO.Wait(500);
@@ -974,6 +1178,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-globalchatchannelslist-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-globalchatchannelslist-uoglobalchatchannelslist--uoglobalchatchannelslist"></a>
+#### `UO.GlobalChatChannelsList()` — `UO.GlobalChatChannelsList()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-A#helper-ab8887dbb9e34da5).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](DE-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GlobalChatChannels())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatChannels`](DE-Runtime-Helpers-1#helper-118ee599099eb245): `bridge.GlobalChatChannels()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "globalchatchannelslist": return StringArray(bridge.GlobalChatChannels());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -986,7 +1216,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.GlobalChatJoinChannel(object? arg0);
+void UO.GlobalChatJoinChannel(object? chName);
 ```
 
 Fordert den Zugang zum globalen Chat-Kanal an.
@@ -994,7 +1224,7 @@ Fordert den Zugang zum globalen Chat-Kanal an.
 <a name="uo-globalchatjoinchannel-parameter"></a>
 ### Parameter
 
-- `ChName` – Text bis ToString; als übermittelt gespeichert.
+- `chName` – Text bis ToString; als übermittelt gespeichert.
 
 <a name="uo-globalchatjoinchannel-rückgabewert"></a>
 ### Rückgabewert
@@ -1043,8 +1273,8 @@ UO.GlobalChatJoinChannel("General");
 - Sendet einen Send_ChatJoinCommand mit dem angegebenen Kanalnamen. Das Vorhandensein eines Kanals und die Zugangsberechtigung werden vom Server bestimmt. Der Name des lokal aktiven Kanals wird separat gelesen.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var message = "General";
     if (Truth(UO.IsOnline()))
@@ -1066,7 +1296,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge sendet die Anfrage im Game-Stream. Es gelten die Serverregeln; Es gibt kein eingebautes Warten auf Bestätigung.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1083,7 +1313,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         SendText("General");
         return null;
@@ -1101,6 +1331,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-globalchatjoinchannel-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-globalchatjoinchannel-uoglobalchatjoinchannelchname--uoglobalchatjoinchannelany"></a>
+#### `UO.GlobalChatJoinChannel(chName)` — `UO.GlobalChatJoinChannel(Any)`
+
+**Parameter:** `chName` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-2#helper-22e59a9eced3b948).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatJoin`](DE-Runtime-Helpers-8#helper-8dde0acad3ce0eab): `bridge.GlobalChatJoin(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "globalchatjoinchannel": bridge.GlobalChatJoin(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1170,8 +1426,8 @@ UO.GlobalChatLeaveChannel();
 - GlobalChatLeave sendet Send_ChatLeaveChannelCommand. Der Name des lokalen Kanals ändert sich, nachdem die Chat-Daten verarbeitet wurden.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.GlobalChatActiveChannel());
     UO.GlobalChatLeaveChannel();
@@ -1187,7 +1443,7 @@ async Task<object?> RunScenarioAsync()
 - In den Beispielen gibt UO.Wait nur eine Skriptpause an; Das Ende der Pause beweist nicht, dass der Server die Anfrage abgeschlossen hat.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1204,7 +1460,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GlobalChatLeaveChannel();
         UO.Wait(500);
@@ -1213,6 +1469,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-globalchatleavechannel-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-globalchatleavechannel-uoglobalchatleavechannel--uoglobalchatleavechannel"></a>
+#### `UO.GlobalChatLeaveChannel()` — `UO.GlobalChatLeaveChannel()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-F#helper-f22f86662f5910e3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatLeave`](DE-Runtime-Helpers-A#helper-a07dd956e0152d3b): `bridge.GlobalChatLeave()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "globalchatleavechannel": bridge.GlobalChatLeave(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1225,7 +1506,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.GlobalChatSendMsg(object? arg0);
+void UO.GlobalChatSendMsg(object? msgText);
 ```
 
 Sendet eine Nachricht an den globalen Chat.
@@ -1233,7 +1514,7 @@ Sendet eine Nachricht an den globalen Chat.
 <a name="uo-globalchatsendmsg-parameter"></a>
 ### Parameter
 
-- `MsgText` – Text bis ToString; als übermittelt gespeichert.
+- `msgText` – Text bis ToString; als übermittelt gespeichert.
 
 <a name="uo-globalchatsendmsg-rückgabewert"></a>
 ### Rückgabewert
@@ -1282,8 +1563,8 @@ UO.GlobalChatSendMsg("Hello");
 - Sendet einen Send_ChatMessageCommand mit dem übertragenen Text. Der Kanal verwendet den Client/Server-Chatstatus; Das Team wählt den Kanal nicht selbst aus.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var message = "Hello";
     if (Truth(UO.IsOnline()))
@@ -1305,7 +1586,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge sendet die Anfrage im Game-Stream. Es gelten die Serverregeln; Es gibt kein eingebautes Warten auf Bestätigung.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1322,7 +1603,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         SendText("Hello");
         return null;
@@ -1341,6 +1622,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-globalchatsendmsg-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-globalchatsendmsg-uoglobalchatsendmsgmsgtext--uoglobalchatsendmsgany"></a>
+#### `UO.GlobalChatSendMsg(msgText)` — `UO.GlobalChatSendMsg(Any)`
+
+**Parameter:** `msgText` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-6#helper-6a1f49a0b42e2c49).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatSend`](DE-Runtime-Helpers-F#helper-f754b355dd89436c): `bridge.GlobalChatSend(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "globalchatsendmsg": bridge.GlobalChatSend(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-msg"></a>
@@ -1352,7 +1659,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.Msg(object? arg0);
+void UO.Msg(object? message);
 ```
 
 Zeigt eine lokale Meldung über den Skriptfortschritt oder die Stoppbedingung an. Du siehst es, nicht andere Spieler.
@@ -1410,8 +1717,8 @@ UO.Msg("Processed item entries: " + Convert.ToString(processed));
 - Das Gewicht und das Maximum des Zeichens werden gelesen. Ein Null-/unbekanntes Maximum gilt nicht als Überlastung. Wenn Gewicht >= Maximum, wird eine Zeile gedruckt und Main endet; Gegenstände werden nicht weggeworfen.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -1435,7 +1742,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main merkt sich das Gewicht, wartet 1000 Millisekunden und ruft das vollständig deklarierte ReportWeight auf. Der Assistent druckt nur, wenn sich das Gewicht geändert hat, und gibt das neue Gewicht für die nächste Überprüfung zurück. Es erzeugt selbst keine Endlosschleife.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1452,7 +1759,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -1473,6 +1780,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-msg-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-msg-uomsgmessage--uomsgstring"></a>
+#### `UO.Msg(message)` — `UO.Msg(String)`
+
+**Parameter:** `message` (String)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Msg`](DE-Runtime-Helpers-0#helper-0153fb60b97570b9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`](DE-Runtime-Helpers-A#helper-a346bde8beea23df): `bridge.ServerPrint(message)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void Msg(string message) => bridge.ServerPrint(message);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1542,8 +1874,8 @@ UO.Salute();
 - Salute ruft GameActions.EmoteAction("salute") über Invoke auf. Dies ist eine Zeichenaktion, kein UO.Say-Text.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsOnline()))
     {
@@ -1564,7 +1896,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - In den Beispielen gibt UO.Wait nur eine Skriptpause an; Das Ende der Pause beweist nicht, dass der Server die Anfrage abgeschlossen hat.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1581,7 +1913,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Salute();
         UO.Wait(1000);
@@ -1590,6 +1922,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-salute-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-salute-uosalute--uosalute"></a>
+#### `UO.Salute()` — `UO.Salute()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-B#helper-b3399a6a704b1b77).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Salute`](DE-Runtime-Helpers-8#helper-8bbd2de8d27cc8d9): `bridge.Salute()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "salute": bridge.Salute(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1602,7 +1959,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.Say(object? arg0);
+void UO.Say(object? message);
 ```
 
 Sendet die normale Sprache des Charakters an den Server: zum Beispiel eine Adresse an einen Bankier oder einen Befehl an ein Haustier.
@@ -1662,8 +2019,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - petName ist der Name deines Haustiers, hier Shadow. Es ergibt eine Zeile: Shadow folgt mir. Dies ist ein Befehl an Ihr Haustier, Ihnen zu folgen, und nicht UO.Follow, das Ihren Charakter bewegt.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var petName = "Shadow";
     if (Truth(UO.Connected()))
@@ -1685,7 +2042,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequestBankIfHeavy prüft die Verbindung und das zuverlässig positive Maximalgewicht. Nur wenn es überlastet ist, sendet es Bank und gibt 1 als Zeichen einer gesendeten Anfrage zurück. 0 – Anfrage nicht gesendet. Dieses Ergebnis gehört dem Assistenten, nicht dem Sprachbefehl.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1702,7 +2059,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequestBankIfHeavy();
         return null;
@@ -1729,6 +2086,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-say-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-say-uosaymessage--uosaystring"></a>
+#### `UO.Say(message)` — `UO.Say(String)`
+
+**Parameter:** `message` (String)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Say`](DE-Runtime-Helpers-7#helper-768e8e197d391cd4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Say`](DE-Runtime-Helpers-8#helper-8bd8b705484ddc52): `bridge.Say(message)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void Say(string message) => bridge.Say(message);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-sayu"></a>
@@ -1740,7 +2122,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.SayU(object? arg0);
+void UO.SayU(object? text);
 ```
 
 Sendet die normale Sprache des Charakters an den Server: zum Beispiel eine Adresse an einen Bankier oder einen Befehl an ein Haustier.
@@ -1800,8 +2182,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - petName ist der Name deines Haustiers, hier Shadow. Es ergibt eine Zeile: Shadow folgt mir. Dies ist ein Befehl an Ihr Haustier, Ihnen zu folgen, und nicht UO.Follow, das Ihren Charakter bewegt.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var petName = "Shadow";
     if (Truth(UO.Connected()))
@@ -1823,7 +2205,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequestBankIfHeavy prüft die Verbindung und das zuverlässig positive Maximalgewicht. Nur wenn es überlastet ist, sendet es Bank und gibt 1 als Zeichen einer gesendeten Anfrage zurück. 0 – Anfrage nicht gesendet. Dieses Ergebnis gehört dem Assistenten, nicht dem Sprachbefehl.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1840,7 +2222,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequestBankIfHeavy();
         return null;
@@ -1867,6 +2249,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-sayu-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-sayu-uosayutext--uosayuany"></a>
+#### `UO.SayU(text)` — `UO.SayU(Any)`
+
+**Parameter:** `text` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-4#helper-42b888ecdbe82df7).
+- [`InjectionScript.Runtime.InjectionApiUO.Say`](DE-Runtime-Helpers-7#helper-768e8e197d391cd4): `Say(arguments.Length > 0 ? arguments[0].ToString() : string.Empty)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "sayu": Say(arguments.Length > 0 ? arguments[0].ToString() : string.Empty); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-uoamessage"></a>
@@ -1878,7 +2286,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.UOAMessage(object? arg0);
+void UO.UOAMessage(object? text);
 ```
 
 Druckt eine lokale Nachricht bei ClassicUO, wobei hue auf UO.FontColor gesetzt ist. Geeignet für Skriptbenachrichtigungen über Inventar, Routenstatus oder Etappenabschluss.
@@ -1944,8 +2352,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Vollständige Mitteilung akzeptiert Text und hue. Der zuletzt installierte hue bleibt für den nächsten UOAMessage dieser Laufzeit erhalten. Es gibt hier kein eingebautes FontColor() zum Lesen.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     Notice("Supplies checked", 0x0044);
     Notice("Restock needed", 0x0021);
@@ -1967,7 +2375,7 @@ void Notice(dynamic text, dynamic hue)
 - 0x03B2 – Anfangswert FontColor der neuen Laufzeit. Gibt bei normaler Abschluss-/Fehlerbehandlung schließlich genau die ausgewählte Basis zurück; Der unbekannte vorherige Wert wird nicht wiederhergestellt.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1984,7 +2392,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var baseHue = 0x03B2;
         try
@@ -2004,6 +2412,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-uoamessage-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-uoamessage-uouoamessagetext--uouoamessageany"></a>
+#### `UO.UOAMessage(text)` — `UO.UOAMessage(Any)`
+
+**Parameter:** `text` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-9#helper-9d04d05271e2912b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](DE-Runtime-Helpers-C#helper-c717484eee38f833): `bridge.Print(state.FontColor, Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](DE-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "uoamessage": bridge.Print(state.FontColor, Text(0)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-uosay"></a>
@@ -2015,7 +2449,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.UOSay(object? arg0);
+void UO.UOSay(object? text);
 ```
 
 Sendet die normale Sprache des Charakters an den Server: zum Beispiel eine Adresse an einen Bankier oder einen Befehl an ein Haustier.
@@ -2075,8 +2509,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - petName ist der Name deines Haustiers, hier Shadow. Es ergibt eine Zeile: Shadow folgt mir. Dies ist ein Befehl an Ihr Haustier, Ihnen zu folgen, und nicht UO.Follow, das Ihren Charakter bewegt.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var petName = "Shadow";
     if (Truth(UO.Connected()))
@@ -2098,7 +2532,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequestBankIfHeavy prüft die Verbindung und das zuverlässig positive Maximalgewicht. Nur wenn es überlastet ist, sendet es Bank und gibt 1 als Zeichen einer gesendeten Anfrage zurück. 0 – Anfrage nicht gesendet. Dieses Ergebnis gehört dem Assistenten, nicht dem Sprachbefehl.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2115,7 +2549,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequestBankIfHeavy();
         return null;
@@ -2142,6 +2576,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-uosay-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-uosay-uouosaytext--uouosayany"></a>
+#### `UO.UOSay(text)` — `UO.UOSay(Any)`
+
+**Parameter:** `text` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-5#helper-582011eed19aca09).
+- [`InjectionScript.Runtime.InjectionApiUO.Say`](DE-Runtime-Helpers-7#helper-768e8e197d391cd4): `Say(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "uosay": Say(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-uosaycolor"></a>
@@ -2153,7 +2613,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.UOSayColor(object? arg0, object? arg1);
+void UO.UOSayColor(object? text, object? color);
 ```
 
 Sendet die normale Sprache des Charakters an den Server: zum Beispiel eine Adresse an einen Bankier oder einen Befehl an ein Haustier.
@@ -2161,7 +2621,7 @@ Sendet die normale Sprache des Charakters an den Server: zum Beispiel eine Adres
 <a name="uo-uosaycolor-parameter"></a>
 ### Parameter
 
-- `Color` - UO hue, nicht RGB. Zahl oder Hexadezimalzeichenfolge; Die Brücke verwendet die niedrigen 16-Bits. Nicht zu verwechseln mit graphic/type. 0x0044 ist im Beispiel das ausgewählte hue. Für die Protokollversion 2.0.0 und höher sendet der Client Unicode-Sprache; für den Älteren - ASCII Rede. Der Name SayU zwingt das alte Protokoll nicht zu Unicode. Ohne eine offensichtliche Farbe wird SpeechHue des Profils genommen; 0xFFFF in UO.UOSayColor wählt ebenfalls diese Farbe aus. Der Text wird an den Server gesendet, das Skript führt ihn jedoch nicht als Code aus.
+- `color` - UO hue, nicht RGB. Zahl oder Hexadezimalzeichenfolge; Die Brücke verwendet die niedrigen 16-Bits. Nicht zu verwechseln mit graphic/type. 0x0044 ist im Beispiel das ausgewählte hue. Für die Protokollversion 2.0.0 und höher sendet der Client Unicode-Sprache; für den Älteren - ASCII Rede. Der Name SayU zwingt das alte Protokoll nicht zu Unicode. Ohne eine offensichtliche Farbe wird SpeechHue des Profils genommen; 0xFFFF in UO.UOSayColor wählt ebenfalls diese Farbe aus. Der Text wird an den Server gesendet, das Skript führt ihn jedoch nicht als Code aus.
 
 <a name="uo-uosaycolor-rückgabewert"></a>
 ### Rückgabewert
@@ -2215,8 +2675,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - petName ist der Name deines Haustiers, hier Shadow. Es ergibt eine Zeile: Shadow folgt mir. Dies ist ein Befehl an Ihr Haustier, Ihnen zu folgen, und nicht UO.Follow, das Ihren Charakter bewegt.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var petName = "Shadow";
     if (Truth(UO.Connected()))
@@ -2238,7 +2698,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequestBankIfHeavy prüft die Verbindung und das zuverlässig positive Maximalgewicht. Nur wenn es überlastet ist, sendet es Bank und gibt 1 als Zeichen einer gesendeten Anfrage zurück. 0 – Anfrage nicht gesendet. Dieses Ergebnis gehört dem Assistenten, nicht dem Sprachbefehl.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2255,7 +2715,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequestBankIfHeavy();
         return null;
@@ -2281,3 +2741,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-uosaycolor-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-uosaycolor-uouosaycolortext-color--uouosaycoloranyany"></a>
+#### `UO.UOSayColor(text, color)` — `UO.UOSayColor(Any,Any)`
+
+**Parameter:** `text` (Any), `color` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-B#helper-b6f1a0b6298c4afc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Say`](DE-Runtime-Helpers-F#helper-f3521d4999bb4b41): `bridge.Say(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "uosaycolor": bridge.Say(Text(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

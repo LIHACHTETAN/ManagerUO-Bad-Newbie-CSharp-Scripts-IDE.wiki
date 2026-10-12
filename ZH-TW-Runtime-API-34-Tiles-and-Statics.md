@@ -119,21 +119,21 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 如果沒有參數，則可以選擇土地或靜態圖塊並顯示有關所選圖塊的資訊。物品或角色不被視為此類圖塊。帶有座標的表單在日誌中顯示目前地圖的儲存格資訊；如果沒有互動式選擇，則使用角色的座標。
 
 <a id="api-uo-isminetile"></a>
-### [UO.IsMineTile](ZH-TW-UO-Topic-world-geometry#uo-isminetile)
+### [UO.IsMineTile](ZH-TW-UO-Topic-world-geometry-Part-2#uo-isminetile)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-istreetile"></a>
-### [UO.IsTreeTile](ZH-TW-UO-Topic-world-geometry#uo-istreetile)
+### [UO.IsTreeTile](ZH-TW-UO-Topic-world-geometry-Part-2#uo-istreetile)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-iswatertile"></a>
-### [UO.IsWaterTile](ZH-TW-UO-Topic-world-geometry#uo-iswatertile)
+### [UO.IsWaterTile](ZH-TW-UO-Topic-world-geometry-Part-2#uo-iswatertile)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -147,14 +147,14 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-privategettile"></a>
-### [UO.PrivateGetTile](ZH-TW-UO-Topic-world-geometry#uo-privategettile)
+### [UO.PrivateGetTile](ZH-TW-UO-Topic-world-geometry-Part-2#uo-privategettile)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-readstaticsxy"></a>
-### [UO.ReadStaticsXY](ZH-TW-UO-Topic-world-geometry#uo-readstaticsxy)
+### [UO.ReadStaticsXY](ZH-TW-UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 

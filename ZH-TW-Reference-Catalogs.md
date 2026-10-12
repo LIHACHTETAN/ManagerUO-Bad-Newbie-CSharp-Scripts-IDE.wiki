@@ -21,7 +21,7 @@
 - **我想將技能導向到一個角色：** [UseSkill](ZH-TW-UO-Topic-skills#uo-useskill) 採用一個名稱；目標單獨準備WaitTargetObject。
 - **我想使用移動咒語：** [Cast](ZH-TW-UO-Topic-magic#uo-cast) 取名自 [法術目錄](ZH-TW-Spell-Catalog);對於符文，單獨設置 [目標](ZH-TW-UO-Topic-targeting#uo-waittargetobject).
 - **我想查一下航班：** [Flying](ZH-TW-UO-Topic-character#uo-flying) 讀取狀態； [ToggleFly](ZH-TW-UO-Topic-character-Part-4#uo-togglefly) 請求切換。
-- **我同時想要幾個惡名：** [FindNotoriety](ZH-TW-UO-Topic-search#uo-findnotoriety)解釋了面具5|6; Cast 不接受這類過濾器。
+- **我同時想要幾個惡名：** [FindNotoriety](ZH-TW-UO-Topic-search-Part-2#uo-findnotoriety)解釋了面具5|6; Cast 不接受這類過濾器。
 
 
 [家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [API](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes)

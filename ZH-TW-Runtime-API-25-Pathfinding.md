@@ -14,7 +14,7 @@
 傳回索引為 ScriptIndex 的腳本檔案的完整路徑。
 
 <a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](ZH-TW-UO-Topic-movement#uo-newmovexy)
+### [UO.NewMoveXY](ZH-TW-UO-Topic-movement-Part-2#uo-newmovexy)
 
 [運動](ZH-TW-UO-Topic-movement)
 

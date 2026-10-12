@@ -14,7 +14,7 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 Gibt den vollständigen Pfad zur Skriptdatei mit dem Index ScriptIndex zurück.
 
 <a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](DE-UO-Topic-movement#uo-newmovexy)
+### [UO.NewMoveXY](DE-UO-Topic-movement-Part-2#uo-newmovexy)
 
 [Bewegung](DE-UO-Topic-movement)
 

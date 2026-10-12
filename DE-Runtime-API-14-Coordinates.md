@@ -21,14 +21,14 @@ Gibt die X-Koordinate eines Objekts oder Mobilgeräts mit der angegebenen ObjID 
 Gibt die Y-Koordinate eines Objekts oder Mobilgeräts mit der angegebenen ObjID zurück.
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](DE-UO-Topic-character-Part-2#uo-getyellowbar)
+### [UO.GetYellowBar](DE-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [Charakter](DE-UO-Topic-character)
 
 Gibt 1 zurück, wenn für das geladene Zeichen ein gelbes Gesundheitsbalken-Flag gesetzt ist (IsYellowHits), andernfalls 0. Dies ist ein Client-Flag und kein unabhängiger Beweis für die Unverwundbarkeit des Servers.
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](DE-UO-Topic-world-geometry#uo-getz)
+### [UO.GetZ](DE-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [Welt & Geometrie](DE-UO-Topic-world-geometry)
 

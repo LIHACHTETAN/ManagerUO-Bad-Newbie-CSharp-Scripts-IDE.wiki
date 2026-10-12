@@ -42,7 +42,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getfireresist"></a>
-### [UO.GetFireResist](DE-UO-Topic-character#uo-getfireresist)
+### [UO.GetFireResist](DE-UO-Topic-character-Part-2#uo-getfireresist)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -98,42 +98,42 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-physicalresist"></a>
-### [UO.PhysicalResist](DE-UO-Topic-character-Part-3#uo-physicalresist)
+### [UO.PhysicalResist](DE-UO-Topic-character-Part-4#uo-physicalresist)
 
 [Charakter](DE-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-poisonresist"></a>
-### [UO.PoisonResist](DE-UO-Topic-character-Part-3#uo-poisonresist)
+### [UO.PoisonResist](DE-UO-Topic-character-Part-4#uo-poisonresist)
 
 [Charakter](DE-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-resistcold"></a>
-### [UO.ResistCold](DE-UO-Topic-character-Part-3#uo-resistcold)
+### [UO.ResistCold](DE-UO-Topic-character-Part-4#uo-resistcold)
 
 [Charakter](DE-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-resistenergy"></a>
-### [UO.ResistEnergy](DE-UO-Topic-character-Part-3#uo-resistenergy)
+### [UO.ResistEnergy](DE-UO-Topic-character-Part-4#uo-resistenergy)
 
 [Charakter](DE-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-resistfire"></a>
-### [UO.ResistFire](DE-UO-Topic-character-Part-3#uo-resistfire)
+### [UO.ResistFire](DE-UO-Topic-character-Part-4#uo-resistfire)
 
 [Charakter](DE-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-resistphysical"></a>
-### [UO.ResistPhysical](DE-UO-Topic-character-Part-3#uo-resistphysical)
+### [UO.ResistPhysical](DE-UO-Topic-character-Part-4#uo-resistphysical)
 
 [Charakter](DE-UO-Topic-character)
 

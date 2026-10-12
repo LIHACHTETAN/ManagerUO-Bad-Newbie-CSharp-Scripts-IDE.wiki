@@ -82,7 +82,7 @@ UO.UseObject("0x40001234");
 ### C# 簽章
 
 ```csharp
-void UO.AddGumpIgnoreByID(object? arg0);
+void UO.AddGumpIgnoreByID(object? id);
 ```
 
 將數字 ID gigp 加入 `UO.GetGumpInfo` 使用的本地異常清單。
@@ -90,7 +90,7 @@ void UO.AddGumpIgnoreByID(object? arg0);
 <a name="uo-addgumpignorebyid-參數"></a>
 ### 參數
 
-- `ID` 是一個回傳 `UO.GetGumpInfo` 的數字 ID 口令。
+- `id` 是一個回傳 `UO.GetGumpInfo` 的數字 ID 口令。
 
 <a name="uo-addgumpignorebyid-傳回值"></a>
 ### 傳回值
@@ -136,8 +136,8 @@ UO.AddGumpIgnoreByID(123);
 - 在拋出異常之前將 ID 儲存在變數中。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ignoredId = 123;
     UO.AddGumpIgnoreByID(ignoredId);
@@ -153,7 +153,7 @@ async Task<object?> RunScenarioAsync()
 - 添加一些ID；每個異常都會影響GetGumpInfo。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -170,7 +170,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddGumpIgnoreByID(123);
         UO.AddGumpIgnoreByID(456);
@@ -178,6 +178,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addgumpignorebyid-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-addgumpignorebyid-uoaddgumpignorebyidid--uoaddgumpignorebyidany"></a>
+#### `UO.AddGumpIgnoreByID(id)` — `UO.AddGumpIgnoreByID(Any)`
+
+**參數:** `id` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-2#helper-2a3188f0d83c8372).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "addgumpignorebyid": state.IgnoredGumpIds.Add(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -190,7 +215,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.AddGumpIgnoreBySerial(object? arg0);
+void UO.AddGumpIgnoreBySerial(object? serial);
 ```
 
 將 serial gutp 加入 `UO.GetGumpInfo` 使用的本地異常清單中。
@@ -198,7 +223,7 @@ void UO.AddGumpIgnoreBySerial(object? arg0);
 <a name="uo-addgumpignorebyserial-參數"></a>
 ### 參數
 
-- `Serial` 是一個回傳 `UO.GetGumpInfo` 的數字 serial 口令。
+- `serial` 是一個回傳 `UO.GetGumpInfo` 的數字 serial 口令。
 
 <a name="uo-addgumpignorebyserial-傳回值"></a>
 ### 傳回值
@@ -244,8 +269,8 @@ UO.AddGumpIgnoreBySerial(1073741824);
 - 從變數傳遞serial。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ignoredSerial = 1073741824;
     UO.AddGumpIgnoreBySerial(ignoredSerial);
@@ -261,7 +286,7 @@ async Task<object?> RunScenarioAsync()
 - 從 GetGumpInfo 的輸出中消除兩個 serial 阿膠。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -278,7 +303,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddGumpIgnoreBySerial(1073741824);
         UO.AddGumpIgnoreBySerial(1073741825);
@@ -286,6 +311,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addgumpignorebyserial-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-addgumpignorebyserial-uoaddgumpignorebyserialserial--uoaddgumpignorebyserialany"></a>
+#### `UO.AddGumpIgnoreBySerial(serial)` — `UO.AddGumpIgnoreBySerial(Any)`
+
+**參數:** `serial` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-7#helper-7f1675c567b2c112).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "addgumpignorebyserial": state.IgnoredGumpSerials.Add(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -299,7 +349,7 @@ class ScriptScenario
 
 ```csharp
 void UO.CancelGump();
-void UO.CancelGump(object? arg0);
+void UO.CancelGump(object? gumpId);
 ```
 
 透過相容的解析器CloseSimpleGump關閉選定的伺服器口令。
@@ -355,8 +405,8 @@ UO.CancelGump();
 - 使用第一個gump的實際ID；該列表可能會在呼叫之間發生變化。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetGumpID(0);
     if (Truth(id != 0))
@@ -378,7 +428,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 值 -1 明確選擇解析器中的最後一個口令。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -395,13 +445,57 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.CancelGump(-1);
         return null;
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cancelgump-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-cancelgump-uocancelgump--uocancelgump"></a>
+#### `UO.CancelGump()` — `UO.CancelGump()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-9#helper-90d06d1767bfe638).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseSimpleGump`](ZH-TW-Runtime-Helpers-5#helper-54e26b70a29761a4): `bridge.CloseSimpleGump(arguments.Length > 0 ? Arg(0) : -1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "cancelgump": bridge.CloseSimpleGump(arguments.Length > 0 ? Arg(0) : -1); break;
+```
+
+<a name="uo-cancelgump-uocancelgumpgumpid--uocancelgumpany"></a>
+#### `UO.CancelGump(gumpId)` — `UO.CancelGump(Any)`
+
+**參數:** `gumpId` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-9#helper-90d06d1767bfe638).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseSimpleGump`](ZH-TW-Runtime-Helpers-5#helper-54e26b70a29761a4): `bridge.CloseSimpleGump(arguments.Length > 0 ? Arg(0) : -1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "cancelgump": bridge.CloseSimpleGump(arguments.Length > 0 ? Arg(0) : -1); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -470,8 +564,8 @@ UO.ClearGumpsIgnore();
 - 刪除已新增的忽略規則。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddGumpIgnoreByID(0x1234);
     UO.ClearGumpsIgnore();
@@ -487,7 +581,7 @@ async Task<object?> RunScenarioAsync()
 - 清除空集是可以接受的，並且不會建立新設定。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -504,7 +598,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearGumpsIgnore();
         UO.ClearGumpsIgnore();
@@ -512,6 +606,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cleargumpsignore-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-cleargumpsignore-uocleargumpsignore--uocleargumpsignore"></a>
+#### `UO.ClearGumpsIgnore()` — `UO.ClearGumpsIgnore()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#helper-cf53488cc8e74306).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "cleargumpsignore":
+
+                    state.IgnoredGumpIds.Clear(); state.IgnoredGumpSerials.Clear(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -524,7 +644,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.CloseClientGump(object? arg0);
+void UO.CloseClientGump(object? id);
 ```
 
 刪除 ServerSerial 與傳遞的 ID 相符的本機伺服器口令。
@@ -532,7 +652,7 @@ void UO.CloseClientGump(object? arg0);
 <a name="uo-closeclientgump-參數"></a>
 ### 參數
 
-- `ID` - int/數字 ID 與 ServerSerial 比較。这不是列表索引，也不是本地serial。
+- `id` - int/數字 ID 與 ServerSerial 比較。这不是列表索引，也不是本地serial。
 
 <a name="uo-closeclientgump-傳回值"></a>
 ### 傳回值
@@ -586,8 +706,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 指定所需伺服器口令的ID；不接受任何符合。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = 0x12345678;
     UO.CloseClientGump(id);
@@ -603,7 +723,7 @@ async Task<object?> RunScenarioAsync()
 - 第一次Dispose後，第二次close通常不再找到視窗。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -620,7 +740,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.GetGumpID(0);
         if (Truth(id != 0))
@@ -636,6 +756,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-closeclientgump-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-closeclientgump-uocloseclientgumpid--uocloseclientgumpany"></a>
+#### `UO.CloseClientGump(id)` — `UO.CloseClientGump(Any)`
+
+**參數:** `id` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-8#helper-85822abf6387f354).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseClientGump`](ZH-TW-Runtime-Helpers-F#helper-fe5fbb7fdda432f9): `bridge.CloseClientGump(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "closeclientgump": bridge.CloseClientGump(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getgump"></a>
@@ -647,9 +793,9 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-dynamic UO.GetGump(object? arg0);
-dynamic UO.GetGump(object? arg0, object? arg1);
-dynamic UO.GetGump(object? arg0, object? arg1, object? arg2);
+dynamic UO.GetGump(object? identifier);
+dynamic UO.GetGump(object? gumpId, object? identifier);
+dynamic UO.GetGump(object? gumpId, object? identifier, object? key);
 ```
 
 讀取所選伺服器口令的一個欄位。允許您明確設定視窗選擇器。
@@ -712,8 +858,8 @@ UO.Print(id + " / " + serial);
 - Buttonlen — 按鈕數量； i 是從 0 到 count-1 的行索引。按鈕 - ID 用於答案，而不是圖形或索引。更換視窗時，請重新閱讀清單。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var count = UO.GetGump("buttonlen");
     var i = 0;
@@ -739,7 +885,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - SelectGump 報告指定視窗不存在，但不阻塞後續讀取：如有必要，單獨檢查傳回的gumpid。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -756,7 +902,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SelectGump(0x12345678);
         if (Truth(UO.GetGump("inclient")))
@@ -775,6 +921,85 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgump-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getgump-uogetgumpidentifier--uogetgumpstring"></a>
+#### `UO.GetGump(identifier)` — `UO.GetGump(String)`
+
+**參數:** `identifier` (String)
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetGump`](ZH-TW-Runtime-Helpers-8#helper-8899db8da108f8f7).
+- [`InjectionScript.Runtime.InjectionApiUO.LastGump`](ZH-TW-Runtime-Helpers-7#helper-7961ca739090ec56): `LastGump(identifier, -1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetGump(string identifier) => LastGump(identifier, -1);
+```
+
+<a name="uo-getgump-uogetgumpgumpid-identifier--uogetgumpintegerstring"></a>
+#### `UO.GetGump(gumpId, identifier)` — `UO.GetGump(Integer,String)`
+
+**參數:** `gumpId` (Integer/String), `identifier` (String/Integer)
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetGump`](ZH-TW-Runtime-Helpers-4#helper-40b8dec6b6ee1ad5).
+- [`InjectionScript.Runtime.InjectionApiUO.GetGump`](ZH-TW-Runtime-Helpers-9#helper-99db0597cb789c7d): `GetGump(gumpId, identifier, -1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetGump(int gumpId, string identifier) => GetGump(gumpId, identifier, -1);
+```
+
+<a name="uo-getgump-uogetgumpgumpid-identifier--uogetgumpstringinteger"></a>
+#### `UO.GetGump(gumpId, identifier)` — `UO.GetGump(String,Integer)`
+
+**參數:** `gumpId` (Integer/String), `identifier` (String/Integer)
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetGump`](ZH-TW-Runtime-Helpers-7#helper-7472c7736b7b8a35).
+- [`InjectionScript.Runtime.InjectionApiUO.LastGump`](ZH-TW-Runtime-Helpers-7#helper-7961ca739090ec56): `LastGump(identifier, key)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetGump(string identifier, int key) => LastGump(identifier, key);
+```
+
+<a name="uo-getgump-uogetgumpgumpid-identifier-key--uogetgumpintegerstringinteger"></a>
+#### `UO.GetGump(gumpId, identifier, key)` — `UO.GetGump(Integer,String,Integer)`
+
+**參數:** `gumpId` (Integer), `identifier` (String), `key` (Integer)
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetGump`](ZH-TW-Runtime-Helpers-9#helper-99db0597cb789c7d).
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertGumpValue`](ZH-TW-Runtime-Helpers-B#helper-b45c2c620d345f06): `ConvertGumpValue(identifier, bridge.GetGumpValue(gumpId, identifier, key))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpValue`](ZH-TW-Runtime-Helpers-1#helper-194482a749b7eca4): `bridge.GetGumpValue(gumpId, identifier, key)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetGump(int gumpId, string identifier, int key)
+
+            => ConvertGumpValue(identifier, bridge.GetGumpValue(gumpId, identifier, key));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getgumpbuttonsdescription"></a>
@@ -786,7 +1011,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-dynamic UO.GetGumpButtonsDescription(object? arg0);
+dynamic UO.GetGumpButtonsDescription(object? gumpIndex);
 ```
 
 傳回常規伺服器 Gump 按鈕的描述。
@@ -794,7 +1019,7 @@ dynamic UO.GetGumpButtonsDescription(object? arg0);
 <a name="uo-getgumpbuttonsdescription-參數"></a>
 ### 參數
 
-- `GumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
+- `gumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
 
 <a name="uo-getgumpbuttonsdescription-傳回值"></a>
 ### 傳回值
@@ -852,8 +1077,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - i 是陣列索引；從對應的描述中取得所需按鈕/開關的ID。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetSilentMode(1);
     var lines = UO.GetGumpButtonsDescription(0);
@@ -879,7 +1104,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 計數被轉換為最後一個視窗的索引。從載入的伺服器gump讀取資料；這裡不包括本機視窗。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -896,7 +1121,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int count = UO.GetGumpsCount();
         if (count == 0)
@@ -909,6 +1134,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumpbuttonsdescription-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getgumpbuttonsdescription-uogetgumpbuttonsdescriptiongumpindex--uogetgumpbuttonsdescriptionany"></a>
+#### `UO.GetGumpButtonsDescription(gumpIndex)` — `UO.GetGumpButtonsDescription(Any)`
+
+**參數:** `gumpIndex` (Any)
+
+**結果:** `dynamic` / `Array`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#helper-efc928b1f1a7bcd8).
+- [`InjectionScript.Runtime.InjectionApiUO.GumpLinesResult`](ZH-TW-Runtime-Helpers-0#helper-0ffacfc2b4f045e4): `GumpLinesResult(bridge.GetGumpButtonsDescription(Arg(0)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpButtonsDescription`](ZH-TW-Runtime-Helpers-3#helper-352001114b04db6b): `bridge.GetGumpButtonsDescription(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getgumpbuttonsdescription": return GumpLinesResult(bridge.GetGumpButtonsDescription(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -978,8 +1230,8 @@ UO.Print($"Active server gumps: {count}");
 - 索引從零開始。此列表可能會在呼叫之間發生變化，因此在讀取之前會檢查當前數量。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     int count = UO.GetGumpCount();
     for (int index = 0; index < count; index++)
@@ -1040,6 +1292,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumpcount-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getgumpcount-uogetgumpcount--uogetgumpcount"></a>
+#### `UO.GetGumpCount()` — `UO.GetGumpCount()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetGumpCount`](ZH-TW-Runtime-Helpers-A#helper-a606847703f4d62d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpCount`](ZH-TW-Runtime-Helpers-6#helper-64621b9650b3e924): `bridge.GetGumpCount()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int GetGumpCount() => bridge.GetGumpCount();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getgumpfulllines"></a>
@@ -1051,7 +1328,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-dynamic UO.GetGumpFullLines(object? arg0);
+dynamic UO.GetGumpFullLines(object? gumpIndex);
 ```
 
 傳回所有活動元素的描述，包括嵌套的伺服器口令。
@@ -1059,7 +1336,7 @@ dynamic UO.GetGumpFullLines(object? arg0);
 <a name="uo-getgumpfulllines-參數"></a>
 ### 參數
 
-- `GumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
+- `gumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
 
 <a name="uo-getgumpfulllines-傳回值"></a>
 ### 傳回值
@@ -1117,8 +1394,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - i 是陣列索引；從對應的描述中取得所需按鈕/開關的ID。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetSilentMode(1);
     var lines = UO.GetGumpFullLines(0);
@@ -1144,7 +1421,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 計數被轉換為最後一個視窗的索引。從載入的伺服器gump讀取資料；這裡不包括本機視窗。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1161,7 +1438,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int count = UO.GetGumpsCount();
         if (count == 0)
@@ -1175,6 +1452,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumpfulllines-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getgumpfulllines-uogetgumpfulllinesgumpindex--uogetgumpfulllinesany"></a>
+#### `UO.GetGumpFullLines(gumpIndex)` — `UO.GetGumpFullLines(Any)`
+
+**參數:** `gumpIndex` (Any)
+
+**結果:** `dynamic` / `Array`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#helper-98563d7c34c76b81).
+- [`InjectionScript.Runtime.InjectionApiUO.GumpLinesResult`](ZH-TW-Runtime-Helpers-0#helper-0ffacfc2b4f045e4): `GumpLinesResult(bridge.GetGumpFullLines(Arg(0)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpFullLines`](ZH-TW-Runtime-Helpers-B#helper-b325a22fb70e6175): `bridge.GetGumpFullLines(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getgumpfulllines": return GumpLinesResult(bridge.GetGumpFullLines(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getgumpid"></a>
@@ -1186,7 +1490,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.GetGumpID(object? arg0);
+int UO.GetGumpID(object? gumpIndex);
 ```
 
 從伺服器 Gump 索引中讀取 GumpID 視窗類型 ID。
@@ -1194,7 +1498,7 @@ int UO.GetGumpID(object? arg0);
 <a name="uo-getgumpid-參數"></a>
 ### 參數
 
-- `GumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
+- `gumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
 
 <a name="uo-getgumpid-傳回值"></a>
 ### 傳回值
@@ -1246,8 +1550,8 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - 對於不可變列表，計數位於最後一個索引之後，因此缺少=0。最後一個有效索引是 count-1。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var count = UO.GetGumpsCount();
     var missing = UO.GetGumpID(count);
@@ -1266,7 +1570,7 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - 0x999是ID的一個例子；將其替換為所需視窗的實際ID。索引、ID和serial所有者是不同的值。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1283,7 +1587,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int wantedId = 0x00000999;
         int count = UO.GetGumpsCount();
@@ -1304,6 +1608,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumpid-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getgumpid-uogetgumpidgumpindex--uogetgumpidany"></a>
+#### `UO.GetGumpID(gumpIndex)` — `UO.GetGumpID(Any)`
+
+**參數:** `gumpIndex` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#helper-928dbd5956640094).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpId`](ZH-TW-Runtime-Helpers-F#helper-f0d69cebbaf39a63): `bridge.GetGumpId(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getgumpid": return new InjectionValue(bridge.GetGumpId(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getgumpinfo"></a>
@@ -1315,7 +1645,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-dynamic UO.GetGumpInfo(object? arg0);
+dynamic UO.GetGumpInfo(object? gumpIndex);
 ```
 
 傳回單一伺服器口令的識別碼和元素的一致快照。
@@ -1323,7 +1653,7 @@ dynamic UO.GetGumpInfo(object? arg0);
 <a name="uo-getgumpinfo-參數"></a>
 ### 參數
 
-- `GumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
+- `gumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
 
 <a name="uo-getgumpinfo-傳回值"></a>
 ### 傳回值
@@ -1385,8 +1715,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 單選按鈕是單選按鈕，出現在 info[4] 中，而不是出現在常規按鈕清單中。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var info = UO.GetGumpInfo(0);
     if (Truth(ArrayLength(info) == 5))
@@ -1416,7 +1746,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 關閉不會清除已儲存的文字；對於現有視窗來說，空白文字陣列也是可以接受的。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1433,7 +1763,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var info = UO.GetGumpInfo(0);
         if (Truth(ArrayLength(info) == 5))
@@ -1454,6 +1784,77 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumpinfo-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getgumpinfo-uogetgumpinfogumpindex--uogetgumpinfoany"></a>
+#### `UO.GetGumpInfo(gumpIndex)` — `UO.GetGumpInfo(Any)`
+
+**參數:** `gumpIndex` (Any)
+
+**結果:** `dynamic` / `Array`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-8#helper-8eba7024948fb4b2).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpId`](ZH-TW-Runtime-Helpers-F#helper-f0d69cebbaf39a63): `bridge.GetGumpId(index)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpSerial`](ZH-TW-Runtime-Helpers-6#helper-6fdb3556f671bdc9): `bridge.GetGumpSerial(index)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpTextLines`](ZH-TW-Runtime-Helpers-B#helper-be77d177108fe6c2): `bridge.GetGumpTextLines(index)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpButtonsDescription`](ZH-TW-Runtime-Helpers-3#helper-352001114b04db6b): `bridge.GetGumpButtonsDescription(index)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpFullLines`](ZH-TW-Runtime-Helpers-B#helper-b325a22fb70e6175): `bridge.GetGumpFullLines(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](ZH-TW-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(snapshot.Text)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getgumpinfo":
+
+                {
+
+                    int index = Arg(0);
+
+                    GumpSnapshot snapshot;
+
+                    if (bridge is IApiGumpAccess reader)
+
+                        snapshot = reader.ReadGump(index);
+
+                    else
+
+                    {
+
+                        int id = bridge.GetGumpId(index);
+
+                        snapshot = id == 0 ? null : new GumpSnapshot(bridge.GetGumpSerial(index), id,
+
+                            bridge.GetGumpTextLines(index), bridge.GetGumpButtonsDescription(index), bridge.GetGumpFullLines(index));
+
+                    }
+
+                    if (snapshot == null || state.IgnoredGumpIds.Contains(snapshot.Id)
+
+                        || state.IgnoredGumpSerials.Contains(snapshot.Serial))
+
+                        return new InjectionValue(Array.Empty<InjectionValue>());
+
+                    return new InjectionValue(new[]
+
+                    {
+
+                        new InjectionValue(snapshot.Serial), new InjectionValue(snapshot.Id), StringArray(snapshot.Text),
+
+                        StringArray(snapshot.Buttons), StringArray(snapshot.Controls)
+
+                    });
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getgumpserial"></a>
@@ -1465,7 +1866,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.GetGumpSerial(object? arg0);
+int UO.GetGumpSerial(object? gumpIndex);
 ```
 
 透過伺服器 Gump 索引讀取 serial 實例/視窗擁有者。
@@ -1473,7 +1874,7 @@ int UO.GetGumpSerial(object? arg0);
 <a name="uo-getgumpserial-參數"></a>
 ### 參數
 
-- `GumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
+- `gumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
 
 <a name="uo-getgumpserial-傳回值"></a>
 ### 傳回值
@@ -1525,8 +1926,8 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - 對於不可變列表，計數位於最後一個索引之後，因此缺少=0。最後一個有效索引是 count-1。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var count = UO.GetGumpsCount();
     var missing = UO.GetGumpSerial(count);
@@ -1545,7 +1946,7 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - 串行由伺服器視窗或其所有者根據命令合約擁有。它不能用來代替 Gump 索引。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1562,7 +1963,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int count = UO.GetGumpsCount();
         for (int index = 0; index < count; index++)
@@ -1578,6 +1979,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumpserial-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getgumpserial-uogetgumpserialgumpindex--uogetgumpserialany"></a>
+#### `UO.GetGumpSerial(gumpIndex)` — `UO.GetGumpSerial(Any)`
+
+**參數:** `gumpIndex` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-2#helper-28cf92173b32bd1e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpSerial`](ZH-TW-Runtime-Helpers-6#helper-6fdb3556f671bdc9): `bridge.GetGumpSerial(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getgumpserial": return new InjectionValue(bridge.GetGumpSerial(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getgumpshortlines"></a>
@@ -1589,7 +2016,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-dynamic UO.GetGumpShortLines(object? arg0);
+dynamic UO.GetGumpShortLines(object? gumpIndex);
 ```
 
 傳回伺服器命令的文字元素和按鈕的描述。
@@ -1597,7 +2024,7 @@ dynamic UO.GetGumpShortLines(object? arg0);
 <a name="uo-getgumpshortlines-參數"></a>
 ### 參數
 
-- `GumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
+- `gumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
 
 <a name="uo-getgumpshortlines-傳回值"></a>
 ### 傳回值
@@ -1655,8 +2082,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - i 是陣列索引；從對應的描述中取得所需按鈕/開關的ID。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetSilentMode(1);
     var lines = UO.GetGumpShortLines(0);
@@ -1682,7 +2109,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 計數被轉換為最後一個視窗的索引。從載入的伺服器gump讀取資料；這裡不包括本機視窗。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1699,7 +2126,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int count = UO.GetGumpsCount();
         if (count == 0)
@@ -1713,6 +2140,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumpshortlines-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getgumpshortlines-uogetgumpshortlinesgumpindex--uogetgumpshortlinesany"></a>
+#### `UO.GetGumpShortLines(gumpIndex)` — `UO.GetGumpShortLines(Any)`
+
+**參數:** `gumpIndex` (Any)
+
+**結果:** `dynamic` / `Array`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#helper-e6c24ae8d103f910).
+- [`InjectionScript.Runtime.InjectionApiUO.GumpLinesResult`](ZH-TW-Runtime-Helpers-0#helper-0ffacfc2b4f045e4): `GumpLinesResult(bridge.GetGumpShortLines(Arg(0)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpShortLines`](ZH-TW-Runtime-Helpers-C#helper-c945c64a1da5990f): `bridge.GetGumpShortLines(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getgumpshortlines": return GumpLinesResult(bridge.GetGumpShortLines(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getgumptextlines"></a>
@@ -1724,7 +2178,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-dynamic UO.GetGumpTextLines(object? arg0);
+dynamic UO.GetGumpTextLines(object? gumpIndex);
 ```
 
 傳回標籤、HTML、輸入欄位和伺服器口訣開關標籤的非空文字。
@@ -1732,7 +2186,7 @@ dynamic UO.GetGumpTextLines(object? arg0);
 <a name="uo-getgumptextlines-參數"></a>
 ### 參數
 
-- `GumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
+- `gumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
 
 <a name="uo-getgumptextlines-傳回值"></a>
 ### 傳回值
@@ -1790,8 +2244,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - i 是陣列索引；從對應的描述中取得所需按鈕/開關的ID。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetSilentMode(1);
     var lines = UO.GetGumpTextLines(0);
@@ -1817,7 +2271,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 計數被轉換為最後一個視窗的索引。從載入的伺服器gump讀取資料；這裡不包括本機視窗。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1834,7 +2288,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int count = UO.GetGumpsCount();
         if (count == 0)
@@ -1847,6 +2301,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumptextlines-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getgumptextlines-uogetgumptextlinesgumpindex--uogetgumptextlinesany"></a>
+#### `UO.GetGumpTextLines(gumpIndex)` — `UO.GetGumpTextLines(Any)`
+
+**參數:** `gumpIndex` (Any)
+
+**結果:** `dynamic` / `Array`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#helper-e929db72c8b3576f).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](ZH-TW-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetGumpTextLines(Arg(0)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpTextLines`](ZH-TW-Runtime-Helpers-B#helper-be77d177108fe6c2): `bridge.GetGumpTextLines(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getgumptextlines": return StringArray(bridge.GetGumpTextLines(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1922,8 +2403,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 如果在行走過程中視窗發生變化，則需要重新讀取清單； count 不會阻塞介面。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var count = UO.GetGumpsCount();
     var i = 0;
@@ -1948,7 +2429,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - count-1是目前清單的最後一個索引，不保證是最新的視窗。如果視窗在閱讀之前消失，則訊息為空。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1965,7 +2446,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var count = UO.GetGumpsCount();
         if (Truth(count > 0))
@@ -1982,6 +2463,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumpscount-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getgumpscount-uogetgumpscount--uogetgumpscount"></a>
+#### `UO.GetGumpsCount()` — `UO.GetGumpsCount()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-3#helper-3787d50e993604b3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpCount`](ZH-TW-Runtime-Helpers-6#helper-64621b9650b3e924): `bridge.GetGumpCount()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getgumpscount": return new InjectionValue(bridge.GetGumpCount());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gumpautocheckbox"></a>
@@ -1993,7 +2499,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.GumpAutoCheckBox(object? arg0, object? arg1);
+void UO.GumpAutoCheckBox(object? checkBoxID, object? value);
 ```
 
 在第一個合適的伺服器群組中設定元素的值一次；如果該元素尚不存在，則節省等待。
@@ -2001,8 +2507,8 @@ void UO.GumpAutoCheckBox(object? arg0, object? arg1);
 <a name="uo-gumpautocheckbox-參數"></a>
 ### 參數
 
-- `CheckBoxID` - int - 對應型別元素的確切ID。這不是索引，不是 GumpID，也不是 serial 視窗； 0 是通常的ID，沒有替換第一個元素。
-- `Value` - int - 1 打开，0 关闭。非零数值还包括；推荐0/1。選擇一個單選按鈕將取消選擇其群組中相鄰的單選按鈕。
+- `checkBoxID` - int - 對應型別元素的確切ID。這不是索引，不是 GumpID，也不是 serial 視窗； 0 是通常的ID，沒有替換第一個元素。
+- `value` - int - 1 打开，0 关闭。非零数值还包括；推荐0/1。選擇一個單選按鈕將取消選擇其群組中相鄰的單選按鈕。
 
 <a name="uo-gumpautocheckbox-傳回值"></a>
 ### 傳回值
@@ -2052,8 +2558,8 @@ UO.GumpAutoCheckBox(33, 1);
 - 33是元素的ID，100是確認ButtonID的範例，0x40001234是開啟表單的物件的serial。將所有三個值替換為您自己的值。即使視窗稍後到達，該欄位也會在答案之前填寫。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GumpAutoCheckBox(33, 1);
     UO.WaitGump(100);
@@ -2070,7 +2576,7 @@ async Task<object?> RunScenarioAsync()
 - 兩個呼叫都使用ID33。如果該元素尚未出現，則套用最後一個值。如果視窗已打開，則這兩項變更都會立即按順序執行。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2087,7 +2593,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GumpAutoCheckBox(33, 1);
         UO.GumpAutoCheckBox(33, 0);
@@ -2095,6 +2601,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gumpautocheckbox-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-gumpautocheckbox-uogumpautocheckboxcheckboxid-value--uogumpautocheckboxanyany"></a>
+#### `UO.GumpAutoCheckBox(checkBoxID, value)` — `UO.GumpAutoCheckBox(Any,Any)`
+
+**參數:** `checkBoxID` (Any), `value` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-2#helper-28cfda0722e95f0b).
+- [`InjectionScript.Runtime.InjectionApiUO.QueueGumpControl`](ZH-TW-Runtime-Helpers-D#helper-dd5498a9e1de6347): `QueueGumpControl("checkbox", Arg(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "gumpautocheckbox": QueueGumpControl("checkbox", Arg(0), Text(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2107,7 +2640,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.GumpAutoRadiobutton(object? arg0, object? arg1);
+void UO.GumpAutoRadiobutton(object? radiobuttonID, object? value);
 ```
 
 在第一個合適的伺服器群組中設定元素的值一次；如果該元素尚不存在，則節省等待。
@@ -2115,8 +2648,8 @@ void UO.GumpAutoRadiobutton(object? arg0, object? arg1);
 <a name="uo-gumpautoradiobutton-參數"></a>
 ### 參數
 
-- `RadiobuttonID` - int - 對應型別元素的確切ID。這不是索引，不是 GumpID，也不是 serial 視窗； 0 是通常的ID，沒有替換第一個元素。
-- `Value` - int - 1 打开，0 关闭。非零数值还包括；推荐0/1。選擇一個單選按鈕將取消選擇其群組中相鄰的單選按鈕。
+- `radiobuttonID` - int - 對應型別元素的確切ID。這不是索引，不是 GumpID，也不是 serial 視窗； 0 是通常的ID，沒有替換第一個元素。
+- `value` - int - 1 打开，0 关闭。非零数值还包括；推荐0/1。選擇一個單選按鈕將取消選擇其群組中相鄰的單選按鈕。
 
 <a name="uo-gumpautoradiobutton-傳回值"></a>
 ### 傳回值
@@ -2166,8 +2699,8 @@ UO.GumpAutoRadiobutton(33, 1);
 - 33是元素的ID，100是確認ButtonID的範例，0x40001234是開啟表單的物件的serial。將所有三個值替換為您自己的值。即使視窗稍後到達，該欄位也會在答案之前填寫。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GumpAutoRadiobutton(33, 1);
     UO.WaitGump(100);
@@ -2184,7 +2717,7 @@ async Task<object?> RunScenarioAsync()
 - 兩個呼叫都使用ID33。如果該元素尚未出現，則套用最後一個值。如果視窗已打開，則這兩項變更都會立即按順序執行。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2201,7 +2734,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GumpAutoRadiobutton(33, 1);
         UO.GumpAutoRadiobutton(33, 0);
@@ -2209,6 +2742,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gumpautoradiobutton-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-gumpautoradiobutton-uogumpautoradiobuttonradiobuttonid-value--uogumpautoradiobuttonanyany"></a>
+#### `UO.GumpAutoRadiobutton(radiobuttonID, value)` — `UO.GumpAutoRadiobutton(Any,Any)`
+
+**參數:** `radiobuttonID` (Any), `value` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#helper-fd308f0d26dad287).
+- [`InjectionScript.Runtime.InjectionApiUO.QueueGumpControl`](ZH-TW-Runtime-Helpers-D#helper-dd5498a9e1de6347): `QueueGumpControl("radio", Arg(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "gumpautoradiobutton": QueueGumpControl("radio", Arg(0), Text(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2221,7 +2781,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.GumpAutoTextEntry(object? arg0, object? arg1);
+void UO.GumpAutoTextEntry(object? textEntryID, object? value);
 ```
 
 在第一個合適的伺服器群組中設定元素的值一次；如果該元素尚不存在，則節省等待。
@@ -2229,8 +2789,8 @@ void UO.GumpAutoTextEntry(object? arg0, object? arg1);
 <a name="uo-gumpautotextentry-參數"></a>
 ### 參數
 
-- `TextEntryID` - int - 對應型別元素的確切ID。這不是索引，不是 GumpID，也不是 serial 視窗； 0 是通常的ID，沒有替換第一個元素。
-- `Value` - string - 欄位文本，包括用於清除的空白行。保留對欄位本身的長度和允許的字元的限制。
+- `textEntryID` - int - 對應型別元素的確切ID。這不是索引，不是 GumpID，也不是 serial 視窗； 0 是通常的ID，沒有替換第一個元素。
+- `value` - string - 欄位文本，包括用於清除的空白行。保留對欄位本身的長度和允許的字元的限制。
 
 <a name="uo-gumpautotextentry-傳回值"></a>
 ### 傳回值
@@ -2281,8 +2841,8 @@ UO.GumpAutoTextEntry(33, "500");
 - 33是元素的ID，100是確認ButtonID的範例，0x40001234是開啟表單的物件的serial。將所有三個值替換為您自己的值。即使視窗稍後到達，該欄位也會在答案之前填寫。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GumpAutoTextEntry(33, "500");
     UO.WaitGump(100);
@@ -2299,7 +2859,7 @@ async Task<object?> RunScenarioAsync()
 - 兩個呼叫都使用ID33。如果該元素尚未出現，則套用最後一個值。如果視窗已打開，則這兩項變更都會立即按順序執行。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2316,7 +2876,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GumpAutoTextEntry(33, "500");
         UO.GumpAutoTextEntry(33, "");
@@ -2324,6 +2884,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gumpautotextentry-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-gumpautotextentry-uogumpautotextentrytextentryid-value--uogumpautotextentryanyany"></a>
+#### `UO.GumpAutoTextEntry(textEntryID, value)` — `UO.GumpAutoTextEntry(Any,Any)`
+
+**參數:** `textEntryID` (Any), `value` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-B#helper-b811916c34614a7a).
+- [`InjectionScript.Runtime.InjectionApiUO.QueueGumpControl`](ZH-TW-Runtime-Helpers-D#helper-dd5498a9e1de6347): `QueueGumpControl("textentry", Arg(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "gumpautotextentry": QueueGumpControl("textentry", Arg(0), Text(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2336,8 +2923,8 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.GumpExists(object? arg0);
-int UO.GumpExists(object? arg0, object? arg1);
+int UO.GumpExists(object? id);
+int UO.GumpExists(object? firstId, object? secondId);
 ```
 
 使用一個選擇器或精確的一對 serial/GumpID 檢查伺服器 Gump 是否存在。
@@ -2397,8 +2984,8 @@ UO.Print(Convert.ToString(exists));
 - 第一個數字是serial，第二個數字是GumpID。有符號的 int 中兩者都是負數，但比較保留了所有 32 位。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var exists = UO.GumpExists(0x87654321, 0x98765432);
     if (Truth(exists))
@@ -2420,7 +3007,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - info[0]/info[1]屬於同一圖像。存在=1表示該對現在存在；重新開啟具有相同對的視窗與先前的視窗沒有什麼不同。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2437,7 +3024,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var info = UO.GetGumpInfo(0);
         if (Truth(ArrayLength(info) == 5))
@@ -2454,6 +3041,52 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gumpexists-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-gumpexists-uogumpexistsid--uogumpexistsany"></a>
+#### `UO.GumpExists(id)` — `UO.GumpExists(Any)`
+
+**參數:** `id` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.GumpExists`](ZH-TW-Runtime-Helpers-D#helper-d270ddca2ddf12db).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GumpExists`](ZH-TW-Runtime-Helpers-E#helper-e77a925469838189): `bridge.GumpExists(NumberConversions.ToInt(id), -1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(id)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int GumpExists(InjectionValue id) => bridge.GumpExists(NumberConversions.ToInt(id), -1);
+```
+
+<a name="uo-gumpexists-uogumpexistsfirstid-secondid--uogumpexistsanyany"></a>
+#### `UO.GumpExists(firstId, secondId)` — `UO.GumpExists(Any,Any)`
+
+**參數:** `firstId` (Any), `secondId` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.GumpExists`](ZH-TW-Runtime-Helpers-7#helper-77759895f17add8d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GumpExists`](ZH-TW-Runtime-Helpers-E#helper-e77a925469838189): `bridge.GumpExists(NumberConversions.ToInt(firstId), NumberConversions.ToInt(secondId))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(firstId)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int GumpExists(InjectionValue firstId, InjectionValue secondId)
+
+            => bridge.GumpExists(NumberConversions.ToInt(firstId), NumberConversions.ToInt(secondId));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gumpobject"></a>
@@ -2465,7 +3098,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.GumpObject(object? arg0);
+void UO.GumpObject(object? gumpId);
 ```
 
 選擇現有的伺服器口令以供後續呼叫。
@@ -2473,7 +3106,6 @@ void UO.GumpObject(object? arg0);
 <a name="uo-gumpobject-參數"></a>
 ### 參數
 
-- `id` - int：先符合LocalSerial或ServerSerial，然後在目前的gumps列表中索引零。這些不是 ID 按鈕。
 - `gumpId` - int：先符合LocalSerial或ServerSerial，然後在目前的gumps列表中索引零。這些不是 ID 按鈕。
 
 <a name="uo-gumpobject-傳回值"></a>
@@ -2528,8 +3160,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge.SelectGump 儲存 _selectedServerGump。若 serial 不匹配，則採用索引 0..count-1。未找到 - 選定的 Gump 變為 null 並顯示一則訊息。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetGumpsCount() > 0))
     {
@@ -2551,7 +3183,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Gump 無法打開，也沒有回應傳送到伺服器。開啟/關閉視窗時索引會發生變化；為了穩定選擇，請使用目前的serial/id。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2568,7 +3200,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.GetGumpsCount() > 0))
         {
@@ -2582,6 +3214,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gumpobject-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-gumpobject-uogumpobjectgumpid--uogumpobjectany"></a>
+#### `UO.GumpObject(gumpId)` — `UO.GumpObject(Any)`
+
+**參數:** `gumpId` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-7#helper-7332653f8ee70df2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SelectGump`](ZH-TW-Runtime-Helpers-7#helper-75060c8b443810f6): `bridge.SelectGump(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "gumpobject": bridge.SelectGump(Arg(0)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2657,8 +3315,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 存在三個穩定視窗=1，計數=3。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var present = UO.IsGump();
     var count = UO.GetGumpsCount();
@@ -2710,6 +3368,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isgump-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-isgump-uoisgump--uoisgump"></a>
+#### `UO.IsGump()` — `UO.IsGump()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-1#helper-1cbb65a27becb975).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpCount`](ZH-TW-Runtime-Helpers-6#helper-64621b9650b3e924): `bridge.GetGumpCount()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "isgump": return new InjectionValue(bridge.GetGumpCount() > 0 ? 1 : 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isgumpcanbeclosed"></a>
@@ -2721,7 +3404,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.IsGumpCanBeClosed(object? arg0);
+int UO.IsGumpCanBeClosed(object? gumpIndex);
 ```
 
 檢查是否允許本機右鍵關閉伺服器gump。
@@ -2729,7 +3412,7 @@ int UO.IsGumpCanBeClosed(object? arg0);
 <a name="uo-isgumpcanbeclosed-參數"></a>
 ### 參數
 
-- `GumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
+- `gumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
 
 <a name="uo-isgumpcanbeclosed-傳回值"></a>
 ### 傳回值
@@ -2783,8 +3466,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - closeable=0 在現有視窗上表示該視窗無法關閉，而不是視窗不存在。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetGumpsCount() > 0))
     {
@@ -2806,7 +3489,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - -1 對於該索引命令無效並給出0；這不是最後一個視窗選擇。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2823,7 +3506,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var result = UO.IsGumpCanBeClosed(-1);
         UO.Print(Convert.ToString(result));
@@ -2831,6 +3514,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isgumpcanbeclosed-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-isgumpcanbeclosed-uoisgumpcanbeclosedgumpindex--uoisgumpcanbeclosedany"></a>
+#### `UO.IsGumpCanBeClosed(gumpIndex)` — `UO.IsGumpCanBeClosed(Any)`
+
+**參數:** `gumpIndex` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-0852acc1d32907ac).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsGumpCanBeClosed`](ZH-TW-Runtime-Helpers-0#helper-0593190361cf805b): `bridge.IsGumpCanBeClosed(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "isgumpcanbeclosed": return new InjectionValue(bridge.IsGumpCanBeClosed(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2843,8 +3552,8 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-dynamic UO.LastGump(object? arg0);
-dynamic UO.LastGump(object? arg0, object? arg1);
+dynamic UO.LastGump(object? identifier);
+dynamic UO.LastGump(object? identifier, object? key);
 ```
 
 讀取所選伺服器口令的一個欄位。使用此腳本選擇的視窗或目前清單的最後一個元素。
@@ -2906,8 +3615,8 @@ UO.Print(id + " / " + serial);
 - Buttonlen — 按鈕數量； i 是從 0 到 count-1 的行索引。按鈕 - ID 用於答案，而不是圖形或索引。更換視窗時，請重新閱讀清單。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var count = UO.LastGump("buttonlen");
     var i = 0;
@@ -2933,7 +3642,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - SelectGump 報告指定視窗不存在，但不阻塞後續讀取：如有必要，單獨檢查傳回的gumpid。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2950,7 +3659,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SelectGump(0x12345678);
         if (Truth(UO.LastGump("inclient")))
@@ -2969,6 +3678,49 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lastgump-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-lastgump-uolastgumpidentifier--uolastgumpstring"></a>
+#### `UO.LastGump(identifier)` — `UO.LastGump(String)`
+
+**參數:** `identifier` (String)
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.LastGump`](ZH-TW-Runtime-Helpers-4#helper-401e20bd202fb9a7).
+- [`InjectionScript.Runtime.InjectionApiUO.LastGump`](ZH-TW-Runtime-Helpers-7#helper-7961ca739090ec56): `LastGump(identifier, -1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue LastGump(string identifier) => LastGump(identifier, -1);
+```
+
+<a name="uo-lastgump-uolastgumpidentifier-key--uolastgumpstringinteger"></a>
+#### `UO.LastGump(identifier, key)` — `UO.LastGump(String,Integer)`
+
+**參數:** `identifier` (String), `key` (Integer)
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.LastGump`](ZH-TW-Runtime-Helpers-7#helper-7961ca739090ec56).
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertGumpValue`](ZH-TW-Runtime-Helpers-B#helper-b45c2c620d345f06): `ConvertGumpValue(identifier, bridge.GetGumpValue(-1, identifier, key))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpValue`](ZH-TW-Runtime-Helpers-1#helper-194482a749b7eca4): `bridge.GetGumpValue(-1, identifier, key)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue LastGump(string identifier, int key) => ConvertGumpValue(identifier, bridge.GetGumpValue(-1, identifier, key));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-numgumpbutton"></a>
@@ -2980,7 +3732,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.NumGumpButton(object? arg0, object? arg1);
+int UO.NumGumpButton(object? gumpIndex, object? value);
 ```
 
 根據嚴格的視窗索引和確切的 ButtonID 啟動現有的伺服器 Gump 按鈕。
@@ -2988,8 +3740,8 @@ int UO.NumGumpButton(object? arg0, object? arg1);
 <a name="uo-numgumpbutton-參數"></a>
 ### 參數
 
-- `GumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
-- `Value` - int - 來自常規按鈕描述的 ButtonID。不是行號，不是 graphic 按鈕，也不是 GumpID。
+- `gumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
+- `value` - int - 來自常規按鈕描述的 ButtonID。不是行號，不是 graphic 按鈕，也不是 GumpID。
 
 <a name="uo-numgumpbutton-傳回值"></a>
 ### 傳回值
@@ -3046,8 +3798,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 0x12345678 是預期的 GumpID，100 是 ButtonID。這兩個數字屬於不同的空間ID。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetGumpID(0) == 0x12345678))
     {
@@ -3068,7 +3820,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 33 - ID 複選框，1 - 啟用，100 - ID 按鈕。複選框狀態將包含在僅啟動按鈕的回應中。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3085,7 +3837,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.NumGumpCheckBox(0, 33, 1)))
         {
@@ -3099,6 +3851,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-numgumpbutton-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-numgumpbutton-uonumgumpbuttongumpindex-value--uonumgumpbuttonanyany"></a>
+#### `UO.NumGumpButton(gumpIndex, value)` — `UO.NumGumpButton(Any,Any)`
+
+**參數:** `gumpIndex` (Any), `value` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-3#helper-3eee58472c3d56a3).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ActivateGumpButton`](ZH-TW-Runtime-Helpers-B#helper-b514c45414447071): `bridge.ActivateGumpButton(Arg(0), Arg(1))`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "numgumpbutton": return (bridge is IApiGumpAccess buttons
+
+                    ? buttons.ActivateGumpButtonAtIndex(Arg(0), Arg(1)) : bridge.ActivateGumpButton(Arg(0), Arg(1))) != 0 ? InjectionValue.True : InjectionValue.False;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-numgumpcheckbox"></a>
@@ -3110,7 +3890,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.NumGumpCheckBox(object? arg0, object? arg1, object? arg2);
+int UO.NumGumpCheckBox(object? gumpIndex, object? cbid, object? value);
 ```
 
 依索引設定伺服器 Gump 中標誌的狀態。
@@ -3118,9 +3898,9 @@ int UO.NumGumpCheckBox(object? arg0, object? arg1, object? arg2);
 <a name="uo-numgumpcheckbox-參數"></a>
 ### 參數
 
-- `GumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
-- `CBID` - int - Gump 描述中的確切 ID 元素。這不是元件的序號；而是元件的序號。缺失的 ID 不會被索引取代。
-- `Value` — int — 1 啟用/選擇，0 停用。非零數字值、true 和checked 也被識別。推薦0和1。
+- `gumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
+- `cbid` - int - Gump 描述中的確切 ID 元素。這不是元件的序號；而是元件的序號。缺失的 ID 不會被索引取代。
+- `value` — int — 1 啟用/選擇，0 停用。非零數字值、true 和checked 也被識別。推薦0和1。
 
 <a name="uo-numgumpcheckbox-傳回值"></a>
 ### 傳回值
@@ -3178,8 +3958,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 0 清除欄位或取消選取它。傳回更改成功，而不是欄位的新值。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ok = UO.NumGumpCheckBox(0, 33, 0);
     UO.Print(Convert.ToString(ok));
@@ -3196,7 +3976,7 @@ async Task<object?> RunScenarioAsync()
 - 答案可以關閉阿甘並改變索引。 send表示本地發送，是未經伺服器確認的操作結果。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3213,7 +3993,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.NumGumpCheckBox(0, 33, 1)))
         {
@@ -3228,6 +4008,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-numgumpcheckbox-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-numgumpcheckbox-uonumgumpcheckboxgumpindex-cbid-value--uonumgumpcheckboxanyanyany"></a>
+#### `UO.NumGumpCheckBox(gumpIndex, cbid, value)` — `UO.NumGumpCheckBox(Any,Any,Any)`
+
+**參數:** `gumpIndex` (Any), `cbid` (Any), `value` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-7#helper-7784e001c8ba1ba0).
+- [`InjectionScript.Runtime.InjectionApiUO.SetIndexedGumpValue`](ZH-TW-Runtime-Helpers-4#helper-4a1554e8782dbe71): `SetIndexedGumpValue(Arg(0), "checkbox", Arg(1), Text(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(2)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "numgumpcheckbox": return SetIndexedGumpValue(Arg(0), "checkbox", Arg(1), Text(2));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-numgumpradiobutton"></a>
@@ -3239,7 +4046,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.NumGumpRadiobutton(object? arg0, object? arg1, object? arg2);
+int UO.NumGumpRadiobutton(object? gumpIndex, object? radiobuttonID, object? value);
 ```
 
 依索引設定伺服器 Gump 中單選按鈕的狀態。
@@ -3247,9 +4054,9 @@ int UO.NumGumpRadiobutton(object? arg0, object? arg1, object? arg2);
 <a name="uo-numgumpradiobutton-參數"></a>
 ### 參數
 
-- `GumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
-- `RadiobuttonID` - int - Gump 描述中的確切 ID 元素。這不是元件的序號；而是元件的序號。缺失的 ID 不會被索引取代。
-- `Value` — int — 1 啟用/選擇，0 停用。非零數字值、true 和checked 也被識別。推薦0和1。
+- `gumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
+- `radiobuttonID` - int - Gump 描述中的確切 ID 元素。這不是元件的序號；而是元件的序號。缺失的 ID 不會被索引取代。
+- `value` — int — 1 啟用/選擇，0 停用。非零數字值、true 和checked 也被識別。推薦0和1。
 
 <a name="uo-numgumpradiobutton-傳回值"></a>
 ### 傳回值
@@ -3307,8 +4114,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 0 清除欄位或取消選取它。傳回更改成功，而不是欄位的新值。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ok = UO.NumGumpRadiobutton(0, 33, 0);
     UO.Print(Convert.ToString(ok));
@@ -3325,7 +4132,7 @@ async Task<object?> RunScenarioAsync()
 - 答案可以關閉阿甘並改變索引。 send表示本地發送，是未經伺服器確認的操作結果。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3342,7 +4149,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.NumGumpRadiobutton(0, 33, 1)))
         {
@@ -3357,6 +4164,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-numgumpradiobutton-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-numgumpradiobutton-uonumgumpradiobuttongumpindex-radiobuttonid-value--uonumgumpradiobuttonanyanyany"></a>
+#### `UO.NumGumpRadiobutton(gumpIndex, radiobuttonID, value)` — `UO.NumGumpRadiobutton(Any,Any,Any)`
+
+**參數:** `gumpIndex` (Any), `radiobuttonID` (Any), `value` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#helper-f7b8d2ff632f4086).
+- [`InjectionScript.Runtime.InjectionApiUO.SetIndexedGumpValue`](ZH-TW-Runtime-Helpers-4#helper-4a1554e8782dbe71): `SetIndexedGumpValue(Arg(0), "radio", Arg(1), Text(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(2)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "numgumpradiobutton": return SetIndexedGumpValue(Arg(0), "radio", Arg(1), Text(2));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-numgumptextentry"></a>
@@ -3368,7 +4202,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.NumGumpTextEntry(object? arg0, object? arg1, object? arg2);
+int UO.NumGumpTextEntry(object? gumpIndex, object? textEntryID, object? value);
 ```
 
 依索引設定伺服器 Gump 中輸入欄位的文字。
@@ -3376,9 +4210,9 @@ int UO.NumGumpTextEntry(object? arg0, object? arg1, object? arg2);
 <a name="uo-numgumptextentry-參數"></a>
 ### 參數
 
-- `GumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
-- `TextEntryID` - int - Gump 描述中的確切 ID 元素。這不是元件的序號；而是元件的序號。缺失的 ID 不會被索引取代。
-- `Value` - string - 新文本。空字串會清除該欄位；保留欄位本身的長度/字元限制。
+- `gumpIndex` — 強制 int — 活動伺服器口令的索引，從 0 到 GetGumpsCount()-1。這不是 GumpID/serial。負數和列表外的索引無效。開啟、關閉和重新排序視窗可以更改索引；行動前檢查GetGumpID/GetGumpSerial。
+- `textEntryID` - int - Gump 描述中的確切 ID 元素。這不是元件的序號；而是元件的序號。缺失的 ID 不會被索引取代。
+- `value` - string - 新文本。空字串會清除該欄位；保留欄位本身的長度/字元限制。
 
 <a name="uo-numgumptextentry-傳回值"></a>
 ### 傳回值
@@ -3436,8 +4270,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - '' 清除該欄位或取消選取它。傳回更改成功，而不是欄位的新值。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ok = UO.NumGumpTextEntry(0, 33, "");
     UO.Print(Convert.ToString(ok));
@@ -3454,7 +4288,7 @@ async Task<object?> RunScenarioAsync()
 - 答案可以關閉阿甘並改變索引。 send表示本地發送，是未經伺服器確認的操作結果。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3471,7 +4305,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.NumGumpTextEntry(0, 33, "500")))
         {
@@ -3486,6 +4320,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-numgumptextentry-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-numgumptextentry-uonumgumptextentrygumpindex-textentryid-value--uonumgumptextentryanyanyany"></a>
+#### `UO.NumGumpTextEntry(gumpIndex, textEntryID, value)` — `UO.NumGumpTextEntry(Any,Any,Any)`
+
+**參數:** `gumpIndex` (Any), `textEntryID` (Any), `value` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-5#helper-52edb019b57501d2).
+- [`InjectionScript.Runtime.InjectionApiUO.SetIndexedGumpValue`](ZH-TW-Runtime-Helpers-4#helper-4a1554e8782dbe71): `SetIndexedGumpValue(Arg(0), "textentry", Arg(1), Text(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(2)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "numgumptextentry": return SetIndexedGumpValue(Arg(0), "textentry", Arg(1), Text(2));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-selectgump"></a>
@@ -3497,7 +4358,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.SelectGump(object? arg0);
+void UO.SelectGump(object? id);
 ```
 
 選擇現有的伺服器口令以供後續呼叫。
@@ -3506,7 +4367,6 @@ void UO.SelectGump(object? arg0);
 ### 參數
 
 - `id` - int：先符合LocalSerial或ServerSerial，然後在目前的gumps列表中索引零。這些不是 ID 按鈕。
-- `gumpId` - int：先符合LocalSerial或ServerSerial，然後在目前的gumps列表中索引零。這些不是 ID 按鈕。
 
 <a name="uo-selectgump-傳回值"></a>
 ### 傳回值
@@ -3560,8 +4420,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge.SelectGump 儲存 _selectedServerGump。若 serial 不匹配，則採用索引 0..count-1。未找到 - 選定的 Gump 變為 null 並顯示一則訊息。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetGumpsCount() > 0))
     {
@@ -3583,7 +4443,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Gump 無法打開，也沒有回應傳送到伺服器。開啟/關閉視窗時索引會發生變化；為了穩定選擇，請使用目前的serial/id。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3600,7 +4460,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.GetGumpsCount() > 0))
         {
@@ -3615,6 +4475,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-selectgump-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-selectgump-uoselectgumpid--uoselectgumpany"></a>
+#### `UO.SelectGump(id)` — `UO.SelectGump(Any)`
+
+**參數:** `id` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.SelectGump`](ZH-TW-Runtime-Helpers-0#helper-00f440995d134e92).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SelectGump`](ZH-TW-Runtime-Helpers-7#helper-75060c8b443810f6): `bridge.SelectGump(NumberConversions.ToInt(id))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(id)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void SelectGump(InjectionValue id) => bridge.SelectGump(NumberConversions.ToInt(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-sendgumpselect"></a>
@@ -3626,10 +4512,10 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.SendGumpSelect(object? arg0);
-int UO.SendGumpSelect(object? arg0, object? arg1);
-int UO.SendGumpSelect(object? arg0, object? arg1, object? arg2);
-int UO.SendGumpSelect(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.SendGumpSelect(object? triggerId);
+int UO.SendGumpSelect(object? gumpIndex, object? triggerId);
+int UO.SendGumpSelect(object? serial, object? gumpId, object? triggerId);
+int UO.SendGumpSelect(object? serial, object? gumpId, object? triggerId, object? timeout);
 ```
 
 發送所選伺服器口令的 ButtonID。
@@ -3694,8 +4580,8 @@ UO.Print(Convert.ToString(sent));
 - 0是索引，100是ButtonID。它不是serial=0，也不是GumpID=100。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var sent = UO.SendGumpSelect(0, 100);
     if (Truth(sent == 0))
@@ -3718,7 +4604,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Serial/GumpID值0/-1是無約束過濾器；相同的對不能區分重新打開的實例。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3735,7 +4621,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var info = UO.GetGumpInfo(0);
         if (Truth(ArrayLength(info) == 5))
@@ -3763,6 +4649,111 @@ var sent = UO.SendGumpSelect(0, 0x87654321, 100, 2000);
 UO.Print(Convert.ToString(sent));
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-sendgumpselect-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-sendgumpselect-uosendgumpselecttriggerid--uosendgumpselectinteger"></a>
+#### `UO.SendGumpSelect(triggerId)` — `UO.SendGumpSelect(Integer)`
+
+**參數:** `triggerId` (Integer/String)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.SendGumpSelect`](ZH-TW-Runtime-Helpers-9#helper-9c12b0ec9806a1ed).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SendGumpSelect`](ZH-TW-Runtime-Helpers-8#helper-8489c61cbb8d66e4): `bridge.SendGumpSelect(triggerId)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int SendGumpSelect(int triggerId) => bridge.SendGumpSelect(triggerId);
+```
+
+<a name="uo-sendgumpselect-uosendgumpselecttriggerid--uosendgumpselectstring"></a>
+#### `UO.SendGumpSelect(triggerId)` — `UO.SendGumpSelect(String)`
+
+**參數:** `triggerId` (Integer/String)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.SendGumpSelect`](ZH-TW-Runtime-Helpers-E#helper-ec27a642e69c34a0).
+- [`InjectionScript.Runtime.InjectionApiUO.SendGumpSelect`](ZH-TW-Runtime-Helpers-9#helper-9c12b0ec9806a1ed): `SendGumpSelect(NumberConversions.ToInt(triggerId))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-9#helper-9b3e2faa64b683f5): `NumberConversions.ToInt(triggerId)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int SendGumpSelect(string triggerId) => SendGumpSelect(NumberConversions.ToInt(triggerId));
+```
+
+<a name="uo-sendgumpselect-uosendgumpselectgumpindex-triggerid--uosendgumpselectanyany"></a>
+#### `UO.SendGumpSelect(gumpIndex, triggerId)` — `UO.SendGumpSelect(Any,Any)`
+
+**參數:** `gumpIndex` (Any), `triggerId` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.SendGumpSelect`](ZH-TW-Runtime-Helpers-8#helper-8f96978554de3410).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SendGumpSelect`](ZH-TW-Runtime-Helpers-7#helper-7f6262f238ee69ed): `bridge.SendGumpSelect(NumberConversions.ToInt(gumpIndex), NumberConversions.ToInt(triggerId))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(gumpIndex)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int SendGumpSelect(InjectionValue gumpIndex, InjectionValue triggerId)
+
+            => bridge.SendGumpSelect(NumberConversions.ToInt(gumpIndex), NumberConversions.ToInt(triggerId));
+```
+
+<a name="uo-sendgumpselect-uosendgumpselectserial-gumpid-triggerid--uosendgumpselectanyanyany"></a>
+#### `UO.SendGumpSelect(serial, gumpId, triggerId)` — `UO.SendGumpSelect(Any,Any,Any)`
+
+**參數:** `serial` (Any), `gumpId` (Any), `triggerId` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.SendGumpSelect`](ZH-TW-Runtime-Helpers-0#helper-0a794b39fdce483e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SendGumpSelect`](ZH-TW-Runtime-Helpers-1#helper-1e8f154c5b817182): `bridge.SendGumpSelect(NumberConversions.ToInt(serial), NumberConversions.ToInt(gumpId), NumberConversions.ToInt(triggerId))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(serial)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int SendGumpSelect(InjectionValue serial, InjectionValue gumpId, InjectionValue triggerId)
+
+            => bridge.SendGumpSelect(NumberConversions.ToInt(serial), NumberConversions.ToInt(gumpId), NumberConversions.ToInt(triggerId));
+```
+
+<a name="uo-sendgumpselect-uosendgumpselectserial-gumpid-triggerid-timeout--uosendgumpselectanyanyanyany"></a>
+#### `UO.SendGumpSelect(serial, gumpId, triggerId, timeout)` — `UO.SendGumpSelect(Any,Any,Any,Any)`
+
+**參數:** `serial` (Any), `gumpId` (Any), `triggerId` (Any), `timeout` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.SendGumpSelect`](ZH-TW-Runtime-Helpers-3#helper-31e45ff9f13dd58b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SendGumpSelect`](ZH-TW-Runtime-Helpers-9#helper-9cd4f4dd5e0d5de4): `bridge.SendGumpSelect(NumberConversions.ToInt(serial), NumberConversions.ToInt(gumpId), NumberConversions.ToInt(triggerId), Math.Max(0, NumberConversions.ToInt(timeout)))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(serial)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int SendGumpSelect(InjectionValue serial, InjectionValue gumpId, InjectionValue triggerId, InjectionValue timeout)
+
+            => bridge.SendGumpSelect(NumberConversions.ToInt(serial), NumberConversions.ToInt(gumpId),
+
+                NumberConversions.ToInt(triggerId), Math.Max(0, NumberConversions.ToInt(timeout)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setgump"></a>
@@ -3774,8 +4765,8 @@ UO.Print(Convert.ToString(sent));
 ### C# 簽章
 
 ```csharp
-void UO.SetGump(object? arg0, object? arg1, object? arg2);
-void UO.SetGump(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.SetGump(object? identifier, object? key, object? stateValue);
+void UO.SetGump(object? gumpId, object? identifier, object? key, object? stateValue);
 ```
 
 更改現有伺服器口令的欄位。
@@ -3840,8 +4831,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - SetGumpValue 呼叫TrySetGumpValue；使用 0 顯示一則訊息。更改已存在的 Gump 的本機字段，並且不註冊等待新視窗的掛鉤。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetGumpsCount() > 0))
     {
@@ -3862,7 +4853,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 更改複選框/文字條目本身不會向伺服器發送回應。要接聽，請透過SendGumpSelect/WaitGump選擇按鈕；單選按鈕在單獨的視圖中處理。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3879,7 +4870,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.GetGumpsCount() > 0))
         {
@@ -3894,6 +4885,56 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setgump-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-setgump-uosetgumpidentifier-key-statevalue--uosetgumpanyanyany"></a>
+#### `UO.SetGump(identifier, key, stateValue)` — `UO.SetGump(Any,Any,Any)`
+
+**參數:** `identifier` (Any), `key` (Any), `stateValue` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetGump`](ZH-TW-Runtime-Helpers-F#helper-f593fce9237202cf).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](ZH-TW-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, identifier.ToString(), NumberConversions.ToInt(key), stateValue.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `identifier.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(key)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void SetGump(InjectionValue identifier, InjectionValue key, InjectionValue stateValue)
+
+            => bridge.SetGumpValue(-1, identifier.ToString(), NumberConversions.ToInt(key), stateValue.ToString());
+```
+
+<a name="uo-setgump-uosetgumpgumpid-identifier-key-statevalue--uosetgumpanyanyanyany"></a>
+#### `UO.SetGump(gumpId, identifier, key, stateValue)` — `UO.SetGump(Any,Any,Any,Any)`
+
+**參數:** `gumpId` (Any), `identifier` (Any), `key` (Any), `stateValue` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetGump`](ZH-TW-Runtime-Helpers-A#helper-ac989b0985111711).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](ZH-TW-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(NumberConversions.ToInt(gumpId), identifier.ToString(), NumberConversions.ToInt(key), stateValue.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(gumpId)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `identifier.ToString()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void SetGump(InjectionValue gumpId, InjectionValue identifier, InjectionValue key, InjectionValue stateValue)
+
+            => bridge.SetGumpValue(NumberConversions.ToInt(gumpId), identifier.ToString(), NumberConversions.ToInt(key), stateValue.ToString());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-waitgump"></a>
@@ -3905,22 +4946,22 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.WaitGump(object? arg0);
-void UO.WaitGump(object? arg0, object? arg1);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15);
+void UO.WaitGump(object? value);
+void UO.WaitGump(object? trigger1, object? trigger2);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8, object? trigger9);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8, object? trigger9, object? trigger10);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8, object? trigger9, object? trigger10, object? trigger11);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8, object? trigger9, object? trigger10, object? trigger11, object? trigger12);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8, object? trigger9, object? trigger10, object? trigger11, object? trigger12, object? trigger13);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8, object? trigger9, object? trigger10, object? trigger11, object? trigger12, object? trigger13, object? trigger14);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8, object? trigger9, object? trigger10, object? trigger11, object? trigger12, object? trigger13, object? trigger14, object? trigger15);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8, object? trigger9, object? trigger10, object? trigger11, object? trigger12, object? trigger13, object? trigger14, object? trigger15, object? trigger16);
 ```
 
 註冊對按鈕的一系列一次性回應。腳本立即繼續運作；沒有視窗不會導致 30 秒延遲。
@@ -3928,8 +4969,7 @@ void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object?
 <a name="uo-waitgump-參數"></a>
 ### 參數
 
-- `triggerId` - int 按鈕 ID 或數字 string。一行可以包含通過 | 的序列或逗號。帶有 2..16 參數的表單採用一個序列；它們也允許數組和嵌套序列。所有ID均在報名前整理好。空序列、超過 256 的待處理客戶端按鈕或嵌套超過 32 等級將導致錯誤，而無需部分註冊。
-- `Value` — 序列元素：int ButtonID、數字 string、帶有 |/逗號的字串或此類元素的陣列。順序是從左到右。一般邊界和規則triggerId適用。 Value 是 object? 形式的唯一參數的名稱，它也接受一個陣列。
+- `value` — 序列元素：int ButtonID、數字 string、帶有 |/逗號的字串或此類元素的陣列。順序是從左到右。一般邊界和規則triggerId適用。 Value 是 object? 形式的唯一參數的名稱，它也接受一個陣列。
 - `trigger1` — 序列元素：int ButtonID、數字 string、帶有 |/逗號的字串或此類元素的陣列。順序是從左到右。一般邊界和規則triggerId適用。 Value 是 object? 形式的唯一參數的名稱，它也接受一個陣列。
 - `trigger2` — 序列元素：int ButtonID、數字 string、帶有 |/逗號的字串或此類元素的陣列。順序是從左到右。一般邊界和規則triggerId適用。 Value 是 object? 形式的唯一參數的名稱，它也接受一個陣列。
 - `trigger3` — 序列元素：int ButtonID、數字 string、帶有 |/逗號的字串或此類元素的陣列。順序是從左到右。一般邊界和規則triggerId適用。 Value 是 object? 形式的唯一參數的名稱，它也接受一個陣列。
@@ -3996,8 +5036,8 @@ UO.UseObject("0x40001234");
 - 7、22和1是順序表單的ButtonID。這些ID是按順序檢查的。參數數量不指定延遲；呼叫記錄整個序列。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.WaitGump(7, 22, 1);
     UO.UseObject("0x40001234");
@@ -4013,7 +5053,7 @@ async Task<object?> RunScenarioAsync()
 - 7|22|1 行指定了相同的序列。 TerminateAll然後清除所有待處理的gump並停止所有程序；這是一項全球行動。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4030,7 +5070,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitGump("7|22|1");
         UO.TerminateAll();
@@ -4038,6 +5078,502 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitgump-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-waitgump-uowaitgumpvalue--uowaitgumpany"></a>
+#### `UO.WaitGump(value)` — `UO.WaitGump(Any)`
+
+**參數:** `value` (Any/Integer/String)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-8#helper-867410bb7b937c11).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ZH-TW-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(arguments)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "waitgump": CompactWaitGump(arguments); return InjectionValue.Unit;
+```
+
+<a name="uo-waitgump-uowaitgumpvalue--uowaitgumpinteger"></a>
+#### `UO.WaitGump(value)` — `UO.WaitGump(Integer)`
+
+**參數:** `value` (Any/Integer/String)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitGump`](ZH-TW-Runtime-Helpers-2#helper-2405752653d8f98a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitGumpSelect`](ZH-TW-Runtime-Helpers-D#helper-d350bc2bf683581e): `bridge.WaitGumpSelect(triggerId, 30_000)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitGump(int triggerId)
+
+        {
+
+            if (bridge is IApiGumpAutomation automation) automation.QueueGumpButtons(new[] { triggerId });
+
+            else bridge.WaitGumpSelect(triggerId, 30_000);
+
+        }
+```
+
+<a name="uo-waitgump-uowaitgumpvalue--uowaitgumpstring"></a>
+#### `UO.WaitGump(value)` — `UO.WaitGump(String)`
+
+**參數:** `value` (Any/Integer/String)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitGump`](ZH-TW-Runtime-Helpers-D#helper-df4f6aff12c81042).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ZH-TW-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(chain)`.
+- [`InjectionScript.Runtime.InjectionApiUO.WaitGump`](ZH-TW-Runtime-Helpers-2#helper-2405752653d8f98a): `WaitGump(NumberConversions.ToInt(triggerId))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-9#helper-9b3e2faa64b683f5): `NumberConversions.ToInt(triggerId)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitGump(string triggerId)
+
+        {
+
+            string text = (triggerId ?? string.Empty).Trim();
+
+            if (text.Contains('|') || text.Contains(','))
+
+            {
+
+                InjectionValue[] chain = text.Split(new[] { '|', ',' }, StringSplitOptions.RemoveEmptyEntries)
+
+                    .Select(value => new InjectionValue(value.Trim())).ToArray();
+
+                CompactWaitGump(chain);
+
+                return;
+
+            }
+
+            WaitGump(NumberConversions.ToInt(triggerId));
+
+        }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2--uowaitgumpanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2)` — `UO.WaitGump(Any,Any)`
+
+**參數:** `trigger1` (Any), `trigger2` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ZH-TW-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ZH-TW-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3--uowaitgumpanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3)` — `UO.WaitGump(Any,Any,Any)`
+
+**參數:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ZH-TW-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ZH-TW-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4--uowaitgumpanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4)` — `UO.WaitGump(Any,Any,Any,Any)`
+
+**參數:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ZH-TW-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ZH-TW-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5--uowaitgumpanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5)` — `UO.WaitGump(Any,Any,Any,Any,Any)`
+
+**參數:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ZH-TW-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ZH-TW-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6--uowaitgumpanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any)`
+
+**參數:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ZH-TW-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ZH-TW-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7--uowaitgumpanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any)`
+
+**參數:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ZH-TW-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ZH-TW-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8--uowaitgumpanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**參數:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ZH-TW-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ZH-TW-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8-trigger9--uowaitgumpanyanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8, trigger9)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**參數:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any), `trigger9` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ZH-TW-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ZH-TW-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8-trigger9-trigger10--uowaitgumpanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8, trigger9, trigger10)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**參數:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any), `trigger9` (Any), `trigger10` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ZH-TW-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ZH-TW-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8-trigger9-trigger10-trigger11--uowaitgumpanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8, trigger9, trigger10, trigger11)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**參數:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any), `trigger9` (Any), `trigger10` (Any), `trigger11` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ZH-TW-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ZH-TW-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8-trigger9-trigger10-trigger11-trigger12--uowaitgumpanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8, trigger9, trigger10, trigger11, trigger12)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**參數:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any), `trigger9` (Any), `trigger10` (Any), `trigger11` (Any), `trigger12` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ZH-TW-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ZH-TW-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8-trigger9-trigger10-trigger11-trigger12-trigger13--uowaitgumpanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8, trigger9, trigger10, trigger11, trigger12, trigger13)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**參數:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any), `trigger9` (Any), `trigger10` (Any), `trigger11` (Any), `trigger12` (Any), `trigger13` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ZH-TW-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ZH-TW-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8-trigger9-trigger10-trigger11-trigger12-trigger13-trigger14--uowaitgumpanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8, trigger9, trigger10, trigger11, trigger12, trigger13, trigger14)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**參數:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any), `trigger9` (Any), `trigger10` (Any), `trigger11` (Any), `trigger12` (Any), `trigger13` (Any), `trigger14` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ZH-TW-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ZH-TW-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8-trigger9-trigger10-trigger11-trigger12-trigger13-trigger14-trigger15--uowaitgumpanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8, trigger9, trigger10, trigger11, trigger12, trigger13, trigger14, trigger15)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**參數:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any), `trigger9` (Any), `trigger10` (Any), `trigger11` (Any), `trigger12` (Any), `trigger13` (Any), `trigger14` (Any), `trigger15` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ZH-TW-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ZH-TW-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8-trigger9-trigger10-trigger11-trigger12-trigger13-trigger14-trigger15-trigger16--uowaitgumpanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8, trigger9, trigger10, trigger11, trigger12, trigger13, trigger14, trigger15, trigger16)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**參數:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any), `trigger9` (Any), `trigger10` (Any), `trigger11` (Any), `trigger12` (Any), `trigger13` (Any), `trigger14` (Any), `trigger15` (Any), `trigger16` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ZH-TW-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ZH-TW-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4050,9 +5586,9 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.WaitGumpCheck(object? arg0, object? arg1);
-void UO.WaitGumpCheck(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.WaitGumpCheck(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+void UO.WaitGumpCheck(object? index, object? state);
+void UO.WaitGumpCheck(object? index, object? state, object? index2, object? state2);
+void UO.WaitGumpCheck(object? index, object? state, object? index2, object? state2, object? index3, object? state3);
 ```
 
 更改目前命令的最多三個複選框字段。
@@ -4064,11 +5600,8 @@ void UO.WaitGumpCheck(object? arg0, object? arg1, object? arg2, object? arg3, ob
 - `index2` — int ID 元素或零索引，如 SetGump。參數成對出現：選擇器、值。
 - `index3` — int ID 元素或零索引，如 SetGump。參數成對出現：選擇器、值。
 - `state` — 通過 ToString 的字段值。 Checkbox包含“checked”/“true”/非零數字； textentry 接受文字。
-- `text` — 通過 ToString 的字段值。 Checkbox包含“checked”/“true”/非零數字； textentry 接受文字。
 - `state2` — 通過 ToString 的字段值。 Checkbox包含“checked”/“true”/非零數字； textentry 接受文字。
-- `text2` — 通過 ToString 的字段值。 Checkbox包含“checked”/“true”/非零數字； textentry 接受文字。
 - `state3` — 通過 ToString 的字段值。 Checkbox包含“checked”/“true”/非零數字； textentry 接受文字。
-- `text3` — 通過 ToString 的字段值。 Checkbox包含“checked”/“true”/非零數字； textentry 接受文字。
 
 <a name="uo-waitgumpcheck-傳回值"></a>
 ### 傳回值
@@ -4122,8 +5655,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ExecuteLegacyManualAlias 成對地遍歷參數並為每個參數呼叫 SetGumpValue(-1, "checkbox", 選擇器, value)。所有註冊表格都是2、4或6參數。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetGumpsCount() > 0))
     {
@@ -4144,7 +5677,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - UO.Wait 這個名字並不意味著等待：沒有阻塞，也沒有等待未來的隊列。如果缺少该字段，则会显示错误。不發送按鈕響應。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4161,7 +5694,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.GetGumpsCount() > 0))
         {
@@ -4175,6 +5708,89 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitgumpcheck-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-waitgumpcheck-uowaitgumpcheckindex-state--uowaitgumpcheckanyany"></a>
+#### `UO.WaitGumpCheck(index, state)` — `UO.WaitGumpCheck(Any,Any)`
+
+**參數:** `index` (Any), `state` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-B#helper-b7ec0a930ff0afa7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](ZH-TW-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "checkbox", Arg(index), Text(index + 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(index + 1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "waitgumpcheck":
+
+                    for (int index = 0; index + 1 < arguments.Length; index += 2)
+
+                        bridge.SetGumpValue(-1, "checkbox", Arg(index), Text(index + 1));
+
+                    break;
+```
+
+<a name="uo-waitgumpcheck-uowaitgumpcheckindex-state-index2-state2--uowaitgumpcheckanyanyanyany"></a>
+#### `UO.WaitGumpCheck(index, state, index2, state2)` — `UO.WaitGumpCheck(Any,Any,Any,Any)`
+
+**參數:** `index` (Any), `state` (Any), `index2` (Any), `state2` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-B#helper-b7ec0a930ff0afa7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](ZH-TW-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "checkbox", Arg(index), Text(index + 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(index + 1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "waitgumpcheck":
+
+                    for (int index = 0; index + 1 < arguments.Length; index += 2)
+
+                        bridge.SetGumpValue(-1, "checkbox", Arg(index), Text(index + 1));
+
+                    break;
+```
+
+<a name="uo-waitgumpcheck-uowaitgumpcheckindex-state-index2-state2-index3-state3--uowaitgumpcheckanyanyanyanyanyany"></a>
+#### `UO.WaitGumpCheck(index, state, index2, state2, index3, state3)` — `UO.WaitGumpCheck(Any,Any,Any,Any,Any,Any)`
+
+**參數:** `index` (Any), `state` (Any), `index2` (Any), `state2` (Any), `index3` (Any), `state3` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-B#helper-b7ec0a930ff0afa7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](ZH-TW-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "checkbox", Arg(index), Text(index + 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(index + 1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "waitgumpcheck":
+
+                    for (int index = 0; index + 1 < arguments.Length; index += 2)
+
+                        bridge.SetGumpValue(-1, "checkbox", Arg(index), Text(index + 1));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-waitgumpentry"></a>
@@ -4186,9 +5802,9 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.WaitGumpEntry(object? arg0, object? arg1);
-void UO.WaitGumpEntry(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.WaitGumpEntry(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+void UO.WaitGumpEntry(object? index, object? text);
+void UO.WaitGumpEntry(object? index, object? text, object? index2, object? text2);
+void UO.WaitGumpEntry(object? index, object? text, object? index2, object? text2, object? index3, object? text3);
 ```
 
 更改目前命令的最多三個文字輸入欄位。
@@ -4199,11 +5815,8 @@ void UO.WaitGumpEntry(object? arg0, object? arg1, object? arg2, object? arg3, ob
 - `index` — int ID 元素或零索引，如 SetGump。參數成對出現：選擇器、值。
 - `index2` — int ID 元素或零索引，如 SetGump。參數成對出現：選擇器、值。
 - `index3` — int ID 元素或零索引，如 SetGump。參數成對出現：選擇器、值。
-- `state` — 通過 ToString 的字段值。 Checkbox包含“checked”/“true”/非零數字； textentry 接受文字。
 - `text` — 通過 ToString 的字段值。 Checkbox包含“checked”/“true”/非零數字； textentry 接受文字。
-- `state2` — 通過 ToString 的字段值。 Checkbox包含“checked”/“true”/非零數字； textentry 接受文字。
 - `text2` — 通過 ToString 的字段值。 Checkbox包含“checked”/“true”/非零數字； textentry 接受文字。
-- `state3` — 通過 ToString 的字段值。 Checkbox包含“checked”/“true”/非零數字； textentry 接受文字。
 - `text3` — 通過 ToString 的字段值。 Checkbox包含“checked”/“true”/非零數字； textentry 接受文字。
 
 <a name="uo-waitgumpentry-傳回值"></a>
@@ -4258,8 +5871,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ExecuteLegacyManualAlias 成對地遍歷參數並為每個參數呼叫 SetGumpValue(-1, "textentry", 選擇器, value)。所有註冊表格都是2、4或6參數。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetGumpsCount() > 0))
     {
@@ -4280,7 +5893,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - UO.Wait 這個名字並不意味著等待：沒有阻塞，也沒有等待未來的隊列。如果缺少该字段，则会显示错误。不發送按鈕響應。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4297,7 +5910,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.GetGumpsCount() > 0))
         {
@@ -4310,3 +5923,86 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitgumpentry-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-waitgumpentry-uowaitgumpentryindex-text--uowaitgumpentryanyany"></a>
+#### `UO.WaitGumpEntry(index, text)` — `UO.WaitGumpEntry(Any,Any)`
+
+**參數:** `index` (Any), `text` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-1#helper-13f003c9fc271734).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](ZH-TW-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "textentry", Arg(index), Text(index + 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(index + 1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "waitgumpentry":
+
+                    for (int index = 0; index + 1 < arguments.Length; index += 2)
+
+                        bridge.SetGumpValue(-1, "textentry", Arg(index), Text(index + 1));
+
+                    break;
+```
+
+<a name="uo-waitgumpentry-uowaitgumpentryindex-text-index2-text2--uowaitgumpentryanyanyanyany"></a>
+#### `UO.WaitGumpEntry(index, text, index2, text2)` — `UO.WaitGumpEntry(Any,Any,Any,Any)`
+
+**參數:** `index` (Any), `text` (Any), `index2` (Any), `text2` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-1#helper-13f003c9fc271734).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](ZH-TW-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "textentry", Arg(index), Text(index + 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(index + 1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "waitgumpentry":
+
+                    for (int index = 0; index + 1 < arguments.Length; index += 2)
+
+                        bridge.SetGumpValue(-1, "textentry", Arg(index), Text(index + 1));
+
+                    break;
+```
+
+<a name="uo-waitgumpentry-uowaitgumpentryindex-text-index2-text2-index3-text3--uowaitgumpentryanyanyanyanyanyany"></a>
+#### `UO.WaitGumpEntry(index, text, index2, text2, index3, text3)` — `UO.WaitGumpEntry(Any,Any,Any,Any,Any,Any)`
+
+**參數:** `index` (Any), `text` (Any), `index2` (Any), `text2` (Any), `index3` (Any), `text3` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-1#helper-13f003c9fc271734).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](ZH-TW-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "textentry", Arg(index), Text(index + 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(index + 1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "waitgumpentry":
+
+                    for (int index = 0; index + 1 < arguments.Length; index += 2)
+
+                        bridge.SetGumpValue(-1, "textentry", Arg(index), Text(index + 1));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

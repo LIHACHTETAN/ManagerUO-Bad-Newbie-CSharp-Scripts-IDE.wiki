@@ -10,12 +10,12 @@
 
 | Тема | Команди та пояснення |
 | --- | --- |
-| Координати X, Y і Z | [UO.GetX](UO-Topic-world-geometry#uo-getx) · [UO.GetY](UO-Topic-world-geometry#uo-gety) · [UO.GetZ](UO-Topic-world-geometry#uo-getz) |
+| Координати X, Y і Z | [UO.GetX](UO-Topic-world-geometry#uo-getx) · [UO.GetY](UO-Topic-world-geometry#uo-gety) · [UO.GetZ](UO-Topic-world-geometry-Part-2#uo-getz) |
 | Відстань | [UO.GetDistance](UO-Topic-world-geometry#uo-getdistance) · [UO.Dist](UO-Topic-world-geometry#uo-dist) |
-| Лінія видимості | [UO.CheckLOS](UO-Topic-world-geometry#uo-checklos) · [UO.LOSOptions](UO-Topic-world-geometry#uo-losoptions) |
+| Лінія видимості | [UO.CheckLOS](UO-Topic-world-geometry#uo-checklos) · [UO.LOSOptions](UO-Topic-world-geometry-Part-2#uo-losoptions) |
 | Номер світу | [UO.WorldNum](UO-Topic-world-geometry-Part-2#uo-worldnum) |
 | Клітини світу | [UO.GetWorldCell](UO-Topic-world-geometry#uo-getworldcell) · [UO.GetWorldTilesArray](UO-Topic-world-geometry#uo-getworldtilesarray) |
-| Прохідність | [UO.IsWorldCellPassable](UO-Topic-world-geometry#uo-isworldcellpassable) · [UO.GetNextStepZ](UO-Topic-world-geometry#uo-getnextstepz) |
+| Прохідність | [UO.IsWorldCellPassable](UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.GetNextStepZ](UO-Topic-world-geometry#uo-getnextstepz) |
 | Висота поверхні | [UO.GetSurfaceZ](UO-Topic-world-geometry#uo-getsurfacez) |
 | Клітини карти | [UO.GetMapCell](UO-Topic-world-geometry#uo-getmapcell) |
 | Клітини поверхні | [UO.GetLandTileAt](UO-Topic-world-geometry#uo-getlandtileat) · [UO.GetLandTileData](UO-Topic-world-geometry#uo-getlandtiledata) · [UO.GetLandTilesArray](UO-Topic-world-geometry#uo-getlandtilesarray) · [UO.GetLandTilesArrayEx](UO-Topic-world-geometry#uo-getlandtilesarrayex) |
@@ -24,16 +24,16 @@
 | Висота клітини | [UO.GetTileHeight](UO-Topic-world-geometry#uo-gettileheight) |
 | Шар об’єкта | [UO.GetTileLayer](UO-Topic-world-geometry#uo-gettilelayer) |
 | Назва клітини | [UO.GetTileName](UO-Topic-world-geometry#uo-gettilename) |
-| Водні клітини | [UO.IsWaterTile](UO-Topic-world-geometry#uo-iswatertile) |
-| Дерева | [UO.IsTreeTile](UO-Topic-world-geometry#uo-istreetile) |
-| Клітини для видобутку | [UO.IsMineTile](UO-Topic-world-geometry#uo-isminetile) |
+| Водні клітини | [UO.IsWaterTile](UO-Topic-world-geometry-Part-2#uo-iswatertile) |
+| Дерева | [UO.IsTreeTile](UO-Topic-world-geometry-Part-2#uo-istreetile) |
+| Клітини для видобутку | [UO.IsMineTile](UO-Topic-world-geometry-Part-2#uo-isminetile) |
 
 <a id="все-команды-темы"></a>
 ## Усі команди теми
 
 ### Координати X, Y і Z
 
-[UO.X](UO-Topic-world-geometry-Part-2#uo-x) · [UO.Y](UO-Topic-world-geometry-Part-2#uo-y) · [UO.Z](UO-Topic-world-geometry-Part-2#uo-z) · [UO.GetX](UO-Topic-world-geometry#uo-getx) · [UO.GetY](UO-Topic-world-geometry#uo-gety) · [UO.GetZ](UO-Topic-world-geometry#uo-getz)
+[UO.X](UO-Topic-world-geometry-Part-2#uo-x) · [UO.Y](UO-Topic-world-geometry-Part-2#uo-y) · [UO.Z](UO-Topic-world-geometry-Part-2#uo-z) · [UO.GetX](UO-Topic-world-geometry#uo-getx) · [UO.GetY](UO-Topic-world-geometry#uo-gety) · [UO.GetZ](UO-Topic-world-geometry-Part-2#uo-getz)
 
 ### Відстань
 
@@ -41,7 +41,7 @@
 
 ### Лінія видимості
 
-[UO.CheckLOS](UO-Topic-world-geometry#uo-checklos) · [UO.LOSOptions](UO-Topic-world-geometry#uo-losoptions)
+[UO.CheckLOS](UO-Topic-world-geometry#uo-checklos) · [UO.LOSOptions](UO-Topic-world-geometry-Part-2#uo-losoptions)
 
 ### Номер світу
 
@@ -49,7 +49,7 @@
 
 ### Клітини світу та прохідність
 
-[UO.GetWorldCell](UO-Topic-world-geometry#uo-getworldcell) · [UO.GetMapCell](UO-Topic-world-geometry#uo-getmapcell) · [UO.IsWorldCellPassable](UO-Topic-world-geometry#uo-isworldcellpassable) · [UO.GetSurfaceZ](UO-Topic-world-geometry#uo-getsurfacez) · [UO.GetNextStepZ](UO-Topic-world-geometry#uo-getnextstepz) · [UO.GetWorldTilesArray](UO-Topic-world-geometry#uo-getworldtilesarray)
+[UO.GetWorldCell](UO-Topic-world-geometry#uo-getworldcell) · [UO.GetMapCell](UO-Topic-world-geometry#uo-getmapcell) · [UO.IsWorldCellPassable](UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.GetSurfaceZ](UO-Topic-world-geometry#uo-getsurfacez) · [UO.GetNextStepZ](UO-Topic-world-geometry#uo-getnextstepz) · [UO.GetWorldTilesArray](UO-Topic-world-geometry#uo-getworldtilesarray)
 
 ### Клітини поверхні
 
@@ -57,11 +57,11 @@
 
 ### Статичні об’єкти карти
 
-[UO.GetStaticArt](UO-Topic-world-geometry#uo-getstaticart) · [UO.GetStaticTileAt](UO-Topic-world-geometry#uo-getstatictileat) · [UO.GetStaticTileData](UO-Topic-world-geometry#uo-getstatictiledata) · [UO.GetStaticTiles](UO-Topic-world-geometry#uo-getstatictiles) · [UO.GetStaticTilesArray](UO-Topic-world-geometry#uo-getstatictilesarray) · [UO.GetStaticTilesArrayEx](UO-Topic-world-geometry#uo-getstatictilesarrayex) · [UO.ReadStaticsXY](UO-Topic-world-geometry#uo-readstaticsxy) · [UO.PrivateGetTile](UO-Topic-world-geometry#uo-privategettile) · [UO.GetTileXYM](UO-Topic-world-geometry#uo-gettilexym) · [UO.GetLayerCount](UO-Topic-world-geometry#uo-getlayercount)
+[UO.GetStaticArt](UO-Topic-world-geometry#uo-getstaticart) · [UO.GetStaticTileAt](UO-Topic-world-geometry#uo-getstatictileat) · [UO.GetStaticTileData](UO-Topic-world-geometry#uo-getstatictiledata) · [UO.GetStaticTiles](UO-Topic-world-geometry#uo-getstatictiles) · [UO.GetStaticTilesArray](UO-Topic-world-geometry#uo-getstatictilesarray) · [UO.GetStaticTilesArrayEx](UO-Topic-world-geometry#uo-getstatictilesarrayex) · [UO.ReadStaticsXY](UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [UO.PrivateGetTile](UO-Topic-world-geometry-Part-2#uo-privategettile) · [UO.GetTileXYM](UO-Topic-world-geometry#uo-gettilexym) · [UO.GetLayerCount](UO-Topic-world-geometry#uo-getlayercount)
 
 ### Властивості клітини
 
-[UO.GetTileFlags](UO-Topic-world-geometry#uo-gettileflags) · [UO.GetTileHeight](UO-Topic-world-geometry#uo-gettileheight) · [UO.GetTileLayer](UO-Topic-world-geometry#uo-gettilelayer) · [UO.GetTileName](UO-Topic-world-geometry#uo-gettilename) · [UO.IsWaterTile](UO-Topic-world-geometry#uo-iswatertile) · [UO.IsTreeTile](UO-Topic-world-geometry#uo-istreetile) · [UO.IsMineTile](UO-Topic-world-geometry#uo-isminetile) · [UO.ConvertIntegerToFlags](UO-Topic-world-geometry#uo-convertintegertoflags)
+[UO.GetTileFlags](UO-Topic-world-geometry#uo-gettileflags) · [UO.GetTileHeight](UO-Topic-world-geometry#uo-gettileheight) · [UO.GetTileLayer](UO-Topic-world-geometry#uo-gettilelayer) · [UO.GetTileName](UO-Topic-world-geometry#uo-gettilename) · [UO.IsWaterTile](UO-Topic-world-geometry-Part-2#uo-iswatertile) · [UO.IsTreeTile](UO-Topic-world-geometry-Part-2#uo-istreetile) · [UO.IsMineTile](UO-Topic-world-geometry-Part-2#uo-isminetile) · [UO.ConvertIntegerToFlags](UO-Topic-world-geometry#uo-convertintegertoflags)
 
 ### Статичні об’єкти клієнта
 
@@ -91,7 +91,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.IsWorldCellPassable
 
-[Параметри, результат та всі сценарії](UO-Topic-world-geometry#uo-isworldcellpassable)
+[Параметри, результат та всі сценарії](UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 ```csharp
 var x = UO.GetX();
@@ -127,8 +127,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.AddUserStatic(object? arg0, object? arg1);
-int UO.AddUserStatic(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+dynamic UO.AddUserStatic(object? staticItem, object? worldNum);
+int UO.AddUserStatic(object? graphic, object? x, object? y, object? z, object? hue, object? map);
 ```
 
 Додає запис користувача статика в локальний стан скриптів. Числовий graphic використовується для локальної перевірки перешкод pathfinder'ом; об'єкт на сервері не створюється. Двоххаргументний виклик з ненумерованим текстом зберігає legacy-значення і не додає статик у pathfinder.
@@ -136,8 +136,8 @@ int UO.AddUserStatic(object? arg0, object? arg1, object? arg2, object? arg3, obj
 <a name="uo-adduserstatic-параметри"></a>
 ### Параметри
 
-- `StaticItem` - числовий graphic або legacy-текстове значення.
-- `WorldNum` - індекс картки для запису або локального статика.
+- `staticItem` - числовий graphic або legacy-текстове значення.
+- `worldNum` - індекс картки для запису або локального статика.
 - `graphic` — ID статичний від `0` до `65535`.
 - `z` - висота. При додаванні pathfinder значення обмежується діапазоном signed byte.
 - `hue` - hue; при додаванні обмежується діапазоном від `0` до `65535`.
@@ -196,8 +196,8 @@ UO.Print(Convert.ToString(legacyId));
 - Числовий graphic додається до позиції персонажа на поточній карті.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var staticId = UO.AddUserStatic(0x0CCA, UO.GetWorldNum());
     UO.Print(Convert.ToString(staticId));
@@ -213,7 +213,7 @@ async Task<object?> RunScenarioAsync()
 - Явно додати локальний static graphic у вказану позицію та на вказану карту.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -230,7 +230,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var staticId = UO.AddUserStatic(0x0CCA, UO.GetX(), UO.GetY(), UO.GetZ(), 0, UO.GetWorldNum());
         UO.Print(Convert.ToString(staticId));
@@ -238,6 +238,114 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-adduserstatic-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-adduserstatic-uoadduserstaticstaticitem-worldnum--uoadduserstaticanyany"></a>
+#### `UO.AddUserStatic(staticItem, worldNum)` — `UO.AddUserStatic(Any,Any)`
+
+**Параметри:** `staticItem` (Any), `worldNum` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-F#helper-fe538a1750e9b41d).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1, bridge.WorldNumber)`.
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(arguments[0].String, out graphic)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.AddUserStatic`](Runtime-Helpers-2#helper-2a732a826c4f3400): `AddUserStatic(graphic, bridge.GetX(bridge.Self), bridge.GetY(bridge.Self), bridge.GetZ(bridge.Self), 0, map)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "adduserstatic":
+
+                {
+
+                    int map = Arg(1, bridge.WorldNumber);
+
+                    if (arguments[0].Kind != InjectionValueKind.Array)
+
+                    {
+
+                        int graphic = 0;
+
+                        if (arguments[0].Kind == InjectionValueKind.String &&
+
+                            !NumberConversions.TryStr2Int(arguments[0].String, out graphic))
+
+                        {
+
+                            int legacyId = state.NextUserStaticId++;
+
+                            state.UserStatics[legacyId] = Text(0) + "|" + Text(1);
+
+                            return new InjectionValue(legacyId);
+
+                        }
+
+                        graphic = arguments[0].Kind == InjectionValueKind.String
+
+                            ? graphic
+
+                            : NumberConversions.ToInt(arguments[0]);
+
+                        return new InjectionValue(AddUserStatic(graphic, bridge.GetX(bridge.Self), bridge.GetY(bridge.Self),
+
+                            bridge.GetZ(bridge.Self), 0, map));
+
+                    }
+
+                    if (arguments[0].Array.Length < 4)
+
+                        throw new NativeSubrutineException("AddUserStatic expects [graphic,x,y,z,color] and world number, or graphic,x,y,z,color,world.");
+
+                    InjectionValue[] item = arguments[0].Array;
+
+                    return new InjectionValue(AddUserStatic(
+
+                        NumberConversions.ToInt(item[0]), NumberConversions.ToInt(item[1]), NumberConversions.ToInt(item[2]),
+
+                        NumberConversions.ToInt(item[3]), item.Length > 4 ? NumberConversions.ToInt(item[4]) : 0, map));
+
+                }
+```
+
+<a name="uo-adduserstatic-uoadduserstaticgraphic-x-y-z-hue-map--uoadduserstaticanyanyanyanyanyany"></a>
+#### `UO.AddUserStatic(graphic, x, y, z, hue, map)` — `UO.AddUserStatic(Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `graphic` (Any), `x` (Any), `y` (Any), `z` (Any), `hue` (Any), `map` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [AddUserStatic]`](Runtime-Helpers-4#helper-4dcc541a5551130a).
+- [`InjectionScript.Runtime.InjectionApiUO.AddUserStatic`](Runtime-Helpers-2#helper-2a732a826c4f3400): `AddUserStatic( NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]), NumberConversions.ToInt(values[2]), NumberConversions.ToInt(values[3]), NumberConversions.ToInt(values[4]), NumberConversions.ToInt(values[5]))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(AddUserStatic(
+
+                    NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]), NumberConversions.ToInt(values[2]),
+
+                    NumberConversions.ToInt(values[3]), NumberConversions.ToInt(values[4]), NumberConversions.ToInt(values[5])))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -250,7 +358,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.CheckLOS(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+dynamic UO.CheckLOS(object? xfrom, object? yfrom, object? zfrom, object? xto, object? yto, object? zto, object? worldNum);
 ```
 
 Перевіряє локальну прохідність лінії між двома точками карти через CheckPortableLineOfSight.
@@ -258,13 +366,13 @@ dynamic UO.CheckLOS(object? arg0, object? arg1, object? arg2, object? arg3, obje
 <a name="uo-checklos-параметри"></a>
 ### Параметри
 
-- `Xfrom` — Вихідний X: 0..65535.
-- `Yfrom` — Вихідний Y: 0..65535.
-- `Zfrom` - Вихідна Z, int.
-- `Xto` — Кінцевий X: 0..65535.
-- `Yto` — Кінцевий Y: 0..65535.
-- `Zto` - Кінцева Z, int.
-- `WorldNum` — 0..255. Промінь ненульової довжини читає тільки поточну завантажену _world.Map/World.Map: через CheckWorldStep потрібні WorldNum == _world.MapIndex та живий Player.Pathfinder. Інший facet не завантажується та не запитується; немає карти/персонажу/pathfinder або крок недоступний - 0. Виняток однакових X/Y пропускає весь цикл клітин: при X/Y 0..65535, WorldNum в 0..255 і abs(Zfrom-Zto)<=20 повертає 1 навіть без завантаженої картки або з іншим номером картки. Це не доказ геометрії чи досяжності. Результат локальний, не розв'язання LOS сервера.
+- `xfrom` — Вихідний X: 0..65535.
+- `yfrom` — Вихідний Y: 0..65535.
+- `zfrom` - Вихідна Z, int.
+- `xto` — Кінцевий X: 0..65535.
+- `yto` — Кінцевий Y: 0..65535.
+- `zto` - Кінцева Z, int.
+- `worldNum` — 0..255. Промінь ненульової довжини читає тільки поточну завантажену _world.Map/World.Map: через CheckWorldStep потрібні WorldNum == _world.MapIndex та живий Player.Pathfinder. Інший facet не завантажується та не запитується; немає карти/персонажу/pathfinder або крок недоступний - 0. Виняток однакових X/Y пропускає весь цикл клітин: при X/Y 0..65535, WorldNum в 0..255 і abs(Zfrom-Zto)<=20 повертає 1 навіть без завантаженої картки або з іншим номером картки. Це не доказ геометрії чи досяжності. Результат локальний, не розв'язання LOS сервера.
 
 <a name="uo-checklos-повернене-значення"></a>
 ### Повернене значення
@@ -320,8 +428,8 @@ UO.Print(Convert.ToString(visible));
 - Висота та прохідність сусідньої клітини читаються з локальної карти.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = UO.GetX();
     var y = UO.GetY();
@@ -340,7 +448,7 @@ async Task<object?> RunScenarioAsync()
 - Негативний X відхиляється з результатом 0 без проходу картою.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -357,7 +465,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var clear = UO.CheckLOS(-1, 0, 0, 0, 0, 0, 0);
         UO.Print(Convert.ToString(clear));
@@ -365,6 +473,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-checklos-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-checklos-uochecklosxfrom-yfrom-zfrom-xto-yto-zto-worldnum--uochecklosanyanyanyanyanyanyany"></a>
+#### `UO.CheckLOS(xfrom, yfrom, zfrom, xto, yto, zto, worldNum)` — `UO.CheckLOS(Any,Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `xfrom` (Any), `yfrom` (Any), `zfrom` (Any), `xto` (Any), `yto` (Any), `zto` (Any), `worldNum` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-3#helper-3cd9c5950d82e4d6).
+- [`InjectionScript.Runtime.InjectionApiUO.CheckPortableLineOfSight`](Runtime-Helpers-3#helper-37be45f6071c39dd): `CheckPortableLineOfSight(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), Arg(5), Arg(6))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "checklos": return new InjectionValue(CheckPortableLineOfSight(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), Arg(5), Arg(6)) ? 1 : 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -433,8 +567,8 @@ UO.ClearUserStatics();
 - Додати локальний статик на поточній клітці, потім видалити всі користувацькі статики.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var localStatic = UO.AddUserStatic(0x0CCA, UO.GetX(), UO.GetY(), UO.GetZ(), 0, UO.WorldNum());
     UO.ClearUserStatics();
@@ -450,7 +584,7 @@ async Task<object?> RunScenarioAsync()
 - Очищення порожнього набору є прийнятним і не створює нового параметра.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -467,7 +601,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearUserStatics();
         UO.ClearUserStatics();
@@ -475,6 +609,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearuserstatics-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-clearuserstatics-uoclearuserstatics--uoclearuserstatics"></a>
+#### `UO.ClearUserStatics()` — `UO.ClearUserStatics()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-5#helper-5cd902a7b12af474).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearUserStatics`](Runtime-Helpers-2#helper-2d31e6881aa2ee90): `bridge.ClearUserStatics()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearuserstatics": state.UserStatics.Clear(); bridge.ClearUserStatics(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -487,7 +646,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.ConvertIntegerToFlags(object? arg0, object? arg1);
+dynamic UO.ConvertIntegerToFlags(object? group, object? value);
 ```
 
 Розбирає числову маску tile flags масив імен перерахування TileFlag.
@@ -495,8 +654,8 @@ dynamic UO.ConvertIntegerToFlags(object? arg0, object? arg1);
 <a name="uo-convertintegertoflags-параметри"></a>
 ### Параметри
 
-- `Group` — int: тільки 1 або 2 включають перетворення; будь-яке інше значення дає порожній масив.
-- `Value` — Маска, яку Arg перетворює на знаковий 32-бітний int, потім bridge призводить до ulong. Для високих 64-бітних прапорів ця форма не зберігає повну маску.
+- `group` — int: тільки 1 або 2 включають перетворення; будь-яке інше значення дає порожній масив.
+- `value` — Маска, яку Arg перетворює на знаковий 32-бітний int, потім bridge призводить до ulong. Для високих 64-бітних прапорів ця форма не зберігає повну маску.
 
 <a name="uo-convertintegertoflags-повернене-значення"></a>
 ### Повернене значення
@@ -548,8 +707,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - Масив містить реальні імена TileFlag вибраної маски.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var flags = UO.ConvertIntegerToFlags(2, 1);
     for (int i = (int)(0); i <= ArrayLength(flags) - 1; i += (int)(1))
@@ -571,7 +730,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - Група 0 не прийнята цією командою та повертає порожній масив.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -588,7 +747,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var flags = UO.ConvertIntegerToFlags(0, 1);
         UO.Print(Convert.ToString(ArrayLength(flags)));
@@ -598,6 +757,36 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-convertintegertoflags-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-convertintegertoflags-uoconvertintegertoflagsgroup-value--uoconvertintegertoflagsanyany"></a>
+#### `UO.ConvertIntegerToFlags(group, value)` — `UO.ConvertIntegerToFlags(Any,Any)`
+
+**Параметри:** `group` (Any), `value` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-0#helper-065d99dba11b5a67).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ConvertTileFlags`](Runtime-Helpers-4#helper-4f3ffd1ca16b0ca3): `bridge.ConvertTileFlags(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "convertintegertoflags":
+
+                    return new InjectionValue(bridge.ConvertTileFlags(Arg(0), Arg(1))
+
+                        .Select(flag => new InjectionValue(flag)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -610,7 +799,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.Dist(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.Dist(object? xfrom, object? yfrom, object? xto, object? yto);
 ```
 
 Обчислює відстань у клітинах між двома світовими точками: найбільшу з абсолютних різниць X та Y.
@@ -618,10 +807,10 @@ int UO.Dist(object? arg0, object? arg1, object? arg2, object? arg3);
 <a name="uo-dist-параметри"></a>
 ### Параметри
 
-- `Xfrom` - Координата X вихідної точки.
-- `Yfrom` - Координата Y вихідної точки.
-- `Xto` - Координата X призначення.
-- `Yto` - Координата Y призначення.
+- `xfrom` - Координата X вихідної точки.
+- `yfrom` - Координата Y вихідної точки.
+- `xto` - Координата X призначення.
+- `yto` - Координата Y призначення.
 
 <a name="uo-dist-повернене-значення"></a>
 ### Повернене значення
@@ -675,8 +864,8 @@ return UO.Dist(100,100,103,104);
 - Формула: Max(Abs(Xto-Xfrom), Abs(Yto-Yfrom)). Якщо поміняти точки місцями, результат буде той самий. Це не евклідова відстань, не сума різниць і не кількість кроків під час обходу перешкоди.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var distance = UO.Dist(100, 100, 101, 99);
     var close = distance <= 2;
@@ -695,7 +884,7 @@ async Task<object?> RunScenarioAsync()
 - Формула: Max(Abs(Xto-Xfrom), Abs(Yto-Yfrom)). Якщо поміняти точки місцями, результат буде той самий. Це не евклідова відстань, не сума різниць і не кількість кроків під час обходу перешкоди.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -712,7 +901,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var actual = UO.Dist(100, 100, 103, 104);
         var rebuilt = RebuildTileDistance(100, 100, 103, 104);
@@ -736,6 +925,37 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dist-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-dist-uodistxfrom-yfrom-xto-yto--uodistanyanyanyany"></a>
+#### `UO.Dist(xfrom, yfrom, xto, yto)` — `UO.Dist(Any,Any,Any,Any)`
+
+**Параметри:** `xfrom` (Any), `yfrom` (Any), `xto` (Any), `yto` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-6#helper-65b6dee44d64cb21).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDistance`](Runtime-Helpers-8#helper-8ed60f2ac11541bb): `GetDistance(Arg(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDistance`](Runtime-Helpers-4#helper-49a0c99032e6375c): `bridge.GetDistance(Arg(0))`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "dist": return new InjectionValue(arguments.Length >= 4
+
+                    ? GetDistance(Arg(0), Arg(1), Arg(2), Arg(3))
+
+                    : bridge.GetDistance(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getdistance"></a>
@@ -747,10 +967,10 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.GetDistance(object? arg0);
-int UO.GetDistance(object? arg0, object? arg1);
-int UO.GetDistance(object? arg0, object? arg1, object? arg2);
-int UO.GetDistance(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.GetDistance(object? id);
+int UO.GetDistance(object? x, object? y);
+int UO.GetDistance(object? id1, object? x2, object? y2);
+int UO.GetDistance(object? x1, object? y1, object? x2, object? y2);
 ```
 
 Вимірює відстань у клітинах по максимуму різниць X/Y. Це геометрична оцінка без пошуку шляху.
@@ -759,7 +979,6 @@ int UO.GetDistance(object? arg0, object? arg1, object? arg2, object? arg3);
 ### Параметри
 
 - `id` — Один аргумент: serial або аліас завантаженого об'єкта, відстань до якого потрібно отримати.
-- `ObjID` — Один аргумент: serial або аліас завантаженого об'єкта, відстань до якого потрібно отримати.
 - `x` — Два аргументи: світова точка призначення. Початком служать GetX(self), GetY(self).
 - `y` — Два аргументи: світова точка призначення. Початком служать GetX(self), GetY(self).
 - `id1` — У формі з трьома аргументами — serial/аліас об'єкта, координати якого є початком.
@@ -828,8 +1047,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Результат дорівнює 4, а не 7 і не евклідовим 5.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var distance = UO.GetDistance(100, 200, 103, 204);
     UO.Print(Convert.ToString(distance));
@@ -846,7 +1065,7 @@ async Task<object?> RunScenarioAsync()
 - При незмінній позиції обидві величини дорівнюють 3. Координати повинні залишатися в межах картки.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -863,7 +1082,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var x = UO.GetX() + 3;
         var y = UO.GetY() + 1;
@@ -874,6 +1093,150 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getdistance-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getdistance-uogetdistanceid--uogetdistanceany"></a>
+#### `UO.GetDistance(id)` — `UO.GetDistance(Any)`
+
+**Параметри:** `id` (Any/Integer/String)
+
+**Результат:** `int` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-5#helper-56dd19f7eb9ad0df).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDistance`](Runtime-Helpers-4#helper-49a0c99032e6375c): `bridge.GetDistance(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getdistance": return new InjectionValue(bridge.GetDistance(Arg(0)));
+```
+
+<a name="uo-getdistance-uogetdistanceid--uogetdistanceinteger"></a>
+#### `UO.GetDistance(id)` — `UO.GetDistance(Integer)`
+
+**Параметри:** `id` (Any/Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetDistance`](Runtime-Helpers-2#helper-2a64e54479f50ccb).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDistance`](Runtime-Helpers-4#helper-49a0c99032e6375c): `bridge.GetDistance(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetDistance(int id) => bridge.GetDistance(id);
+```
+
+<a name="uo-getdistance-uogetdistanceid--uogetdistancestring"></a>
+#### `UO.GetDistance(id)` — `UO.GetDistance(String)`
+
+**Параметри:** `id` (Any/Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetDistance`](Runtime-Helpers-A#helper-a277787ed3cf56a0).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDistance`](Runtime-Helpers-2#helper-2a64e54479f50ccb): `GetDistance(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetDistance(string id) => GetDistance(GetObject(id));
+```
+
+<a name="uo-getdistance-uogetdistancex-y--uogetdistanceintegerinteger"></a>
+#### `UO.GetDistance(x, y)` — `UO.GetDistance(Integer,Integer)`
+
+**Параметри:** `x` (Integer), `y` (Integer)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetDistance`](Runtime-Helpers-0#helper-04a2b27154ce40ba).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDistance`](Runtime-Helpers-8#helper-8ed60f2ac11541bb): `GetDistance(bridge.GetX(bridge.Self), bridge.GetY(bridge.Self), x, y)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetDistance(int x, int y) => GetDistance(bridge.GetX(bridge.Self), bridge.GetY(bridge.Self), x, y);
+```
+
+<a name="uo-getdistance-uogetdistanceid1-x2-y2--uogetdistanceanyanyany"></a>
+#### `UO.GetDistance(id1, x2, y2)` — `UO.GetDistance(Any,Any,Any)`
+
+**Параметри:** `id1` (Any), `x2` (Any), `y2` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetDistance`](Runtime-Helpers-4#helper-46bac35298d35e8b).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(obj1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(obj1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDistance`](Runtime-Helpers-8#helper-8ed60f2ac11541bb): `GetDistance(x1, y1, NumberConversions.ToInt(x2), NumberConversions.ToInt(y2))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x2)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetDistance(InjectionValue id1, InjectionValue x2, InjectionValue y2)
+
+        {
+
+            var obj1 = GetObject(id1);
+
+            int x1 = bridge.GetX(obj1);
+
+            int y1 = bridge.GetY(obj1);
+
+
+
+            return GetDistance(x1, y1, NumberConversions.ToInt(x2), NumberConversions.ToInt(y2));
+
+        }
+```
+
+<a name="uo-getdistance-uogetdistancex1-y1-x2-y2--uogetdistanceintegerintegerintegerinteger"></a>
+#### `UO.GetDistance(x1, y1, x2, y2)` — `UO.GetDistance(Integer,Integer,Integer,Integer)`
+
+**Параметри:** `x1` (Integer), `y1` (Integer), `x2` (Integer), `y2` (Integer)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetDistance`](Runtime-Helpers-8#helper-8ed60f2ac11541bb).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetDistance(int x1, int y1, int x2, int y2)
+
+        {
+
+            int dx = Math.Abs(x1 - x2);
+
+            int dy = Math.Abs(y1 - y2);
+
+
+
+            return Math.Max(dx, dy);
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -886,8 +1249,8 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetLandTileAt(object? arg0, object? arg1);
-dynamic UO.GetLandTileAt(object? arg0, object? arg1, object? arg2);
+dynamic UO.GetLandTileAt(object? x, object? y);
+dynamic UO.GetLandTileAt(object? x, object? y, object? map);
 ```
 
 Повертає розширений запис землі обраної клітини.
@@ -974,8 +1337,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - tile[8] - рядок назви, tile[10] - розмір за висотою з tiledata, а не Z основи.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var tile = UO.GetLandTileAt(UO.GetX(), UO.GetY());
     if (Truth(ArrayLength(tile) == 11))
@@ -1000,7 +1363,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Це тільки підготовка наступного target. Приклад не запускає застосування інструменту або заклинання. serial=0 для статики не слід передавати як ID предмета.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1017,7 +1380,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var tile = UO.GetLandTileAt(UO.GetX(), UO.GetY());
         if (Truth(ArrayLength(tile) == 11))
@@ -1033,6 +1396,71 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getlandtileat-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getlandtileat-uogetlandtileatx-y--uogetlandtileatanyany"></a>
+#### `UO.GetLandTileAt(x, y)` — `UO.GetLandTileAt(Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetLandTileAt`](Runtime-Helpers-6#helper-64a8627a832abeb4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetLandTileAt`](Runtime-Helpers-A#helper-aacb1df14a10e80c): `GetLandTileAt(x, y, new InjectionValue(bridge.WorldNumber))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetLandTileAt(InjectionValue x, InjectionValue y)
+
+            => GetLandTileAt(x, y, new InjectionValue(bridge.WorldNumber));
+```
+
+<a name="uo-getlandtileat-uogetlandtileatx-y-map--uogetlandtileatanyanyany"></a>
+#### `UO.GetLandTileAt(x, y, map)` — `UO.GetLandTileAt(Any,Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any), `map` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetLandTileAt`](Runtime-Helpers-A#helper-aacb1df14a10e80c).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLandscapeTile`](Runtime-Helpers-C#helper-cf7e778e683274b1): `bridge.GetLandscapeTile(cellX, cellY, world)`.
+- [`InjectionScript.Runtime.InjectionApiUO.BuildWorldTileRecord`](Runtime-Helpers-3#helper-326cd9f5f9963fb3): `BuildWorldTileRecord("land", 0, land[0], cellX, cellY, land[1], 0, 0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetLandTileAt(InjectionValue x, InjectionValue y, InjectionValue map)
+
+        {
+
+            int cellX = NumberConversions.ToInt(x);
+
+            int cellY = NumberConversions.ToInt(y);
+
+            int world = NumberConversions.ToInt(map);
+
+            int[] land = bridge.GetLandscapeTile(cellX, cellY, world) ?? Array.Empty<int>();
+
+            return land.Length >= 2
+
+                ? BuildWorldTileRecord("land", 0, land[0], cellX, cellY, land[1], 0, 0)
+
+                : new InjectionValue(Array.Empty<InjectionValue>());
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getlandtiledata"></a>
@@ -1044,7 +1472,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetLandTileData(object? arg0);
+dynamic UO.GetLandTileData(object? tile);
 ```
 
 Читає розширений довідковий запис землі з tiledata.
@@ -1052,7 +1480,7 @@ dynamic UO.GetLandTileData(object? arg0);
 <a name="uo-getlandtiledata-параметри"></a>
 ### Параметри
 
-- `Tile` — graphic/type запису, не serial і не індекс усередині клітинки. Таблицю землі визначає сама назва команди.
+- `tile` — graphic/type запису, не serial і не індекс усередині клітинки. Таблицю землі визначає сама назва команди.
 
 <a name="uo-getlandtiledata-повернене-значення"></a>
 ### Повернене значення
@@ -1123,8 +1551,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Ця перевірка не враховує інші об'єкти у клітині чи здібності персонажа.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var data = UO.GetLandTileData(0x0003);
     if (Truth(ArrayLength(data) == 7))
@@ -1155,7 +1583,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Маска може одночасно містити кілька бітів; її числове значення не є serial.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1172,7 +1600,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var data = UO.GetLandTileData(0x0003);
         if (Truth(ArrayLength(data) == 7))
@@ -1189,6 +1617,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getlandtiledata-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getlandtiledata-uogetlandtiledatatile--uogetlandtiledataany"></a>
+#### `UO.GetLandTileData(tile)` — `UO.GetLandTileData(Any)`
+
+**Параметри:** `tile` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-5#helper-5f176945d5e54cda).
+- [`InjectionScript.Runtime.InjectionApiUO.BuildTileData`](Runtime-Helpers-A#helper-aead358980b7fa11): `BuildTileData(0, Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getlandtiledata":
+
+                    return BuildTileData(0, Arg(0));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getlandtilesarray"></a>
@@ -1200,7 +1656,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetLandTilesArray(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+dynamic UO.GetLandTilesArray(object? xmin, object? ymin, object? xmax, object? ymax, object? worldNum, object? tileType);
 ```
 
 Шукає тайли землі по graphic/type у прямокутнику.
@@ -1208,12 +1664,12 @@ dynamic UO.GetLandTilesArray(object? arg0, object? arg1, object? arg2, object? a
 <a name="uo-getlandtilesarray-параметри"></a>
 ### Параметри
 
-- `Xmin` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
-- `Ymin` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
-- `Xmax` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
-- `Ymax` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
-- `WorldNum` — Карта/фасет 0..255; використовуйте UO.WorldNum(). Інша карта дає порожній Array. Якщо картка змінюється між порціями, частковий результат відкидається.
-- `TileType` — Один graphic/type тайла, зазвичай 0..65535; це не serial. 0 — точний graphic 0, -1 не означає будь-який type. Несупадний type дає порожній результат.
+- `xmin` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
+- `ymin` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
+- `xmax` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
+- `ymax` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
+- `worldNum` — Карта/фасет 0..255; використовуйте UO.WorldNum(). Інша карта дає порожній Array. Якщо картка змінюється між порціями, частковий результат відкидається.
+- `tileType` — Один graphic/type тайла, зазвичай 0..65535; це не serial. 0 — точний graphic 0, -1 не означає будь-який type. Несупадний type дає порожній результат.
 
 <a name="uo-getlandtilesarray-повернене-значення"></a>
 ### Повернене значення
@@ -1269,8 +1725,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - Область 2×2 передана від більшого кута до меншого. Алгоритм сам нормалізує межі. row - один запис; PrintTile оголошена повністю і лише форматує числа, нічого не переміщуючи. graphic - type, x / y - координати, z - висота, hue - колір. Для землі переданий умовний hue=0: у записі землі немає поля кольору.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = UO.GetX();
     var y = UO.GetY();
@@ -1345,6 +1801,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getlandtilesarray-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getlandtilesarray-uogetlandtilesarrayxmin-ymin-xmax-ymax-worldnum-tiletype--uogetlandtilesarrayanyanyanyanyanyany"></a>
+#### `UO.GetLandTilesArray(xmin, ymin, xmax, ymax, worldNum, tileType)` — `UO.GetLandTilesArray(Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `xmin` (Any), `ymin` (Any), `xmax` (Any), `ymax` (Any), `worldNum` (Any), `tileType` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-0#helper-06d02ec5b669d141).
+- [`InjectionScript.Runtime.InjectionApiUO.FindPortableTiles`](Runtime-Helpers-F#helper-fdd414f5fdb81c43): `FindPortableTiles(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), new[] { Arg(5) }, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getlandtilesarray":
+
+                    return FindPortableTiles(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), new[] { Arg(5) }, false);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getlandtilesarrayex"></a>
@@ -1356,7 +1840,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetLandTilesArrayEx(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+dynamic UO.GetLandTilesArrayEx(object? xmin, object? ymin, object? xmax, object? ymax, object? worldNum, object? tileTypes);
 ```
 
 Шукає тайли землі по graphic/type у прямокутнику.
@@ -1364,12 +1848,12 @@ dynamic UO.GetLandTilesArrayEx(object? arg0, object? arg1, object? arg2, object?
 <a name="uo-getlandtilesarrayex-параметри"></a>
 ### Параметри
 
-- `Xmin` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
-- `Ymin` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
-- `Xmax` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
-- `Ymax` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
-- `WorldNum` — Карта/фасет 0..255; використовуйте UO.WorldNum(). Інша карта дає порожній Array. Якщо картка змінюється між порціями, частковий результат відкидається.
-- `TileTypes` — Array числових graphic/type; кожен збігається type включається. Повторення type не дублює запис. Скаляр також приймається як один type. Порожній Array означає все type; масив з одного 0 шукає тільки 0.
+- `xmin` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
+- `ymin` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
+- `xmax` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
+- `ymax` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
+- `worldNum` — Карта/фасет 0..255; використовуйте UO.WorldNum(). Інша карта дає порожній Array. Якщо картка змінюється між порціями, частковий результат відкидається.
+- `tileTypes` — Array числових graphic/type; кожен збігається type включається. Повторення type не дублює запис. Скаляр також приймається як один type. Порожній Array означає все type; масив з одного 0 шукає тільки 0.
 
 <a name="uo-getlandtilesarrayex-повернене-значення"></a>
 ### Повернене значення
@@ -1428,8 +1912,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - Область 2×2 передана від більшого кута до меншого. Алгоритм сам нормалізує межі. row - один запис; PrintTile оголошена повністю і лише форматує числа, нічого не переміщуючи. graphic - type, x / y - координати, z - висота, hue - колір. Для землі переданий умовний hue=0: у записі землі немає поля кольору.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] types = new dynamic[checked((int)(1) + 1)];
     types[0] = 0x0003;
@@ -1510,6 +1994,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getlandtilesarrayex-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getlandtilesarrayex-uogetlandtilesarrayexxmin-ymin-xmax-ymax-worldnum-tiletypes--uogetlandtilesarrayexanyanyanyanyanyany"></a>
+#### `UO.GetLandTilesArrayEx(xmin, ymin, xmax, ymax, worldNum, tileTypes)` — `UO.GetLandTilesArrayEx(Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `xmin` (Any), `ymin` (Any), `xmax` (Any), `ymax` (Any), `worldNum` (Any), `tileTypes` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-E#helper-e7fa1105e25b6d7c).
+- [`InjectionScript.Runtime.InjectionApiUO.FindPortableTiles`](Runtime-Helpers-F#helper-fdd414f5fdb81c43): `FindPortableTiles(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), ArrayArg(5), false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::ArrayArg`](Runtime-Helpers-E#helper-e16b7932322fcc42): `ArrayArg(5)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getlandtilesarrayex":
+
+                    return FindPortableTiles(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), ArrayArg(5), false);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getlandscapetile"></a>
@@ -1521,7 +2034,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetLandscapeTile(object? arg0, object? arg1, object? arg2);
+dynamic UO.GetLandscapeTile(object? x, object? y, object? map);
 ```
 
 Читає землю однієї клітки поточної картки.
@@ -1594,8 +2107,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - deltaZ порівнює землю та персонажа. Це не перевірка прохідності: мости та статики враховуються окремо.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var land = UO.GetLandscapeTile(UO.GetX() + 1, UO.GetY(), UO.WorldNum());
     if (Truth(ArrayLength(land) >= 3))
@@ -1620,7 +2133,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - GetTileName повертає текст, тоді як GetLandscapeTile повертає масив.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1637,7 +2150,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum());
         if (Truth(ArrayLength(land) >= 3))
@@ -1654,6 +2167,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getlandscapetile-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getlandscapetile-uogetlandscapetilex-y-map--uogetlandscapetileanyanyany"></a>
+#### `UO.GetLandscapeTile(x, y, map)` — `UO.GetLandscapeTile(Any,Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any), `map` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetLandscapeTile`](Runtime-Helpers-3#helper-3483b7adf5b7a959).
+- [`InjectionScript.Runtime.InjectionApiUO.ToArray`](Runtime-Helpers-C#helper-c195d1df47f93812): `ToArray(bridge.GetLandscapeTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(map)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLandscapeTile`](Runtime-Helpers-C#helper-cf7e778e683274b1): `bridge.GetLandscapeTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(map))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetLandscapeTile(InjectionValue x, InjectionValue y, InjectionValue map)
+
+            => ToArray(bridge.GetLandscapeTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(map)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getlayercount"></a>
@@ -1665,7 +2207,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetLayerCount(object? arg0, object? arg1, object? arg2);
+dynamic UO.GetLayerCount(object? x, object? y, object? worldNum);
 ```
 
 Вважає записи неземельної геометрії лише у клітині.
@@ -1673,9 +2215,9 @@ dynamic UO.GetLayerCount(object? arg0, object? arg1, object? arg2);
 <a name="uo-getlayercount-параметри"></a>
 ### Параметри
 
-- `X` — Світова координата X клітинки поточної карти, не встановлена ​​в гампі.
-- `Y` — Світова координата Y клітини поточної картки.
-- `WorldNum` - Номер карти/фасета; використовуйте UO.WorldNum(). Читається лише поточна завантажена картка.
+- `x` — Світова координата X клітинки поточної карти, не встановлена ​​в гампі.
+- `y` — Світова координата Y клітини поточної картки.
+- `worldNum` - Номер карти/фасета; використовуйте UO.WorldNum(). Читається лише поточна завантажена картка.
 
 <a name="uo-getlayercount-повернене-значення"></a>
 ### Повернене значення
@@ -1726,8 +2268,8 @@ UO.Print("Tile records: " + Convert.ToString(count));
 - Відсутність записів не доводить прохідність землі. Наявність запису теж не доводить, що він є стіною.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = UO.GetX() + 1;
     var y = UO.GetY();
@@ -1755,7 +2297,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Перевіряються поточна та сусідня клітини у тому ж світі. Кількість шарів не є їхньою висотою або graphic.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1772,7 +2314,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int x = UO.GetX();
         int y = UO.GetY();
@@ -1785,6 +2327,40 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getlayercount-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getlayercount-uogetlayercountx-y-worldnum--uogetlayercountanyanyany"></a>
+#### `UO.GetLayerCount(x, y, worldNum)` — `UO.GetLayerCount(Any,Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any), `worldNum` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-5#helper-58ffa8c0595d94bd).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticTiles`](Runtime-Helpers-D#helper-dd71c8c75041b3cd): `bridge.GetStaticTiles(Arg(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getlayercount":
+
+                    // Stealth's deprecated GetLayerCount(X,Y,WorldNum) is the
+
+                    // number of static records at a map cell.  The portable
+
+                    // bridge returns each record as Graphic/Z/Hue triples.
+
+                    return new InjectionValue(bridge.GetStaticTiles(Arg(0), Arg(1), Arg(2)).Length / 3);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getmapcell"></a>
@@ -1796,7 +2372,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetMapCell(object? arg0, object? arg1, object? arg2);
+dynamic UO.GetMapCell(object? x, object? y, object? worldNum);
 ```
 
 Читає graphic, висоту та прапори землі в одній клітці карти.
@@ -1804,9 +2380,9 @@ dynamic UO.GetMapCell(object? arg0, object? arg1, object? arg2);
 <a name="uo-getmapcell-параметри"></a>
 ### Параметри
 
-- `X` — Світова координата X клітинки поточної карти, не встановлена ​​в гампі.
-- `Y` — Світова координата Y клітини поточної картки.
-- `WorldNum` - Номер карти/фасета; використовуйте UO.WorldNum(). Читається лише поточна завантажена картка.
+- `x` — Світова координата X клітинки поточної карти, не встановлена ​​в гампі.
+- `y` — Світова координата Y клітини поточної картки.
+- `worldNum` - Номер карти/фасета; використовуйте UO.WorldNum(). Читається лише поточна завантажена картка.
 
 <a name="uo-getmapcell-повернене-значення"></a>
 ### Повернене значення
@@ -1870,8 +2446,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Різниця висот землі не доводить прохідність: стіни, статики та інші об'єкти перевіряються окремо.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = UO.GetX();
     var y = UO.GetY();
@@ -1899,7 +2475,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Обидва значення є заввишки. На похилій землі можуть відрізнятися; це не висота статі будинку.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1916,7 +2492,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var x = UO.GetX();
         var y = UO.GetY();
@@ -1936,6 +2512,36 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmapcell-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getmapcell-uogetmapcellx-y-worldnum--uogetmapcellanyanyany"></a>
+#### `UO.GetMapCell(x, y, worldNum)` — `UO.GetMapCell(Any,Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any), `worldNum` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-3#helper-3dea6746a82d7400).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLandscapeTile`](Runtime-Helpers-C#helper-cf7e778e683274b1): `bridge.GetLandscapeTile(Arg(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getmapcell":
+
+                    return new InjectionValue(bridge.GetLandscapeTile(Arg(0), Arg(1), Arg(2))
+
+                        .Select(value => new InjectionValue(value)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getnextstepz"></a>
@@ -1947,7 +2553,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.GetNextStepZ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+int UO.GetNextStepZ(object? currX, object? currY, object? destX, object? destY, object? worldNum, object? currZ);
 ```
 
 Обчислює передбачувану висоту наступного кроку у вказаному напрямку.
@@ -1955,12 +2561,12 @@ int UO.GetNextStepZ(object? arg0, object? arg1, object? arg2, object? arg3, obje
 <a name="uo-getnextstepz-параметри"></a>
 ### Параметри
 
-- `CurrX` — Вихідна світова X, зазвичай UO.GetX().
-- `CurrY` — Вихідна світова Y, зазвичай UO.GetY().
-- `DestX` - X призначення. Для перевірки одного кроку передавайте сусідню клітину.
-- `DestY` - Y призначення; разом з DestX задає напрямок одного кроку, а не повний маршрут.
-- `WorldNum` - Номер карти/фасета; використовуйте UO.WorldNum(). Читається лише поточна завантажена картка.
-- `CurrZ` - Вихідна висота Z, зазвичай UO.GetZ(); геометричний розрахунок використовує діапазон -128..127.
+- `currX` — Вихідна світова X, зазвичай UO.GetX().
+- `currY` — Вихідна світова Y, зазвичай UO.GetY().
+- `destX` - X призначення. Для перевірки одного кроку передавайте сусідню клітину.
+- `destY` - Y призначення; разом з DestX задає напрямок одного кроку, а не повний маршрут.
+- `worldNum` - Номер карти/фасета; використовуйте UO.WorldNum(). Читається лише поточна завантажена картка.
+- `currZ` - Вихідна висота Z, зазвичай UO.GetZ(); геометричний розрахунок використовує діапазон -128..127.
 
 <a name="uo-getnextstepz-повернене-значення"></a>
 ### Повернене значення
@@ -2014,8 +2620,8 @@ UO.Print("Candidate Z: " + Convert.ToString(nextZ));
 - Виклик здійснюється лише за відомого підключення. Між перевіркою та читанням з'єднання може зникнути; Z=0 все одно не є кодом успіху.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(Truth(UO.Connected()) == true))
     {
@@ -2043,7 +2649,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Координати вихідної та цільової клітин передаються окремо. Результат - передбачувана висота, навіть за непрохідності; прапор проходу окремо дає IsWorldCellPassable.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2060,7 +2666,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int x = UO.GetX();
         int y = UO.GetY();
@@ -2071,6 +2677,46 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getnextstepz-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getnextstepz-uogetnextstepzcurrx-curry-destx-desty-worldnum-currz--uogetnextstepzanyanyanyanyanyany"></a>
+#### `UO.GetNextStepZ(currX, currY, destX, destY, worldNum, currZ)` — `UO.GetNextStepZ(Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `currX` (Any), `currY` (Any), `destX` (Any), `destY` (Any), `worldNum` (Any), `currZ` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-0#helper-036932991082b973).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsOnline`](Runtime-Helpers-C#helper-c5014b34d35385e7): `bridge.IsOnline()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(4)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CheckWorldStep`](Runtime-Helpers-3#helper-3c55a22e7586f433): `bridge.CheckWorldStep(Arg(0), Arg(1), Arg(5), Arg(2), Arg(3), Arg(4))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getnextstepz":
+
+                {
+
+                    if (bridge.IsOnline() == 0 || Arg(4) != bridge.WorldNumber)
+
+                        return new InjectionValue(0);
+
+                    int[] step = bridge.CheckWorldStep(Arg(0), Arg(1), Arg(5), Arg(2), Arg(3), Arg(4));
+
+                    return new InjectionValue(step.Length > 1 ? step[1] : Arg(5));
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2083,7 +2729,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetStaticArt(object? arg0, object? arg1);
+dynamic UO.GetStaticArt(object? objType, object? hue);
 ```
 
 Отримує зображення одного Graphic із встановлених файлів графіки Ultima Online та повертає його у пам'яті у форматі BMP. Стане в нагоді для перевірки своїх ігрових ресурсів, розмірів іконки, читання кольору пікселя та порівняння пофарбованих варіантів предмета. Команда сама не відкриває вікно, не зберігає файл та не шукає предметів у світі.
@@ -2091,8 +2737,8 @@ dynamic UO.GetStaticArt(object? arg0, object? arg1);
 <a name="uo-getstaticart-параметри"></a>
 ### Параметри
 
-- `ObjType` — Обов'язковий Graphic/type з розділу static art: ціле 0..65535, рядок з таким числом або збережене ім'я AddType. Наприклад 0x0EED - арт стопки золота. Це не serial предмет, не map/tile координата та не номер анімації тіла. Щоб отримати арт завантаженого предмета, передайте UO.GetType(item), де item – його serial. При числовому type поза діапазоном виходить порожній масив; невідоме рядкове ім'я викликає помилку перетворення.
-- `Hue` - Обов'язкове ціле значення забарвлення: 0 - вихідні кольори арту; позитивне значення - hue з файлів клієнта. Числові рядки допустимі, зокрема результат UO.GetColor(item). Значення обмежується діапазоном 0..65535: негативне перетворюється на 0, занадто велике — на 65535. Тут -1 НЕ означає будь-який колір. Для арту з прапором PartialHue використовується часткове фарбування; для інших – повне. Результат конкретного hue залежить від завантаженої таблиці кольорів.
+- `objType` — Обов'язковий Graphic/type з розділу static art: ціле 0..65535, рядок з таким числом або збережене ім'я AddType. Наприклад 0x0EED - арт стопки золота. Це не serial предмет, не map/tile координата та не номер анімації тіла. Щоб отримати арт завантаженого предмета, передайте UO.GetType(item), де item – його serial. При числовому type поза діапазоном виходить порожній масив; невідоме рядкове ім'я викликає помилку перетворення.
+- `hue` - Обов'язкове ціле значення забарвлення: 0 - вихідні кольори арту; позитивне значення - hue з файлів клієнта. Числові рядки допустимі, зокрема результат UO.GetColor(item). Значення обмежується діапазоном 0..65535: негативне перетворюється на 0, занадто велике — на 65535. Тут -1 НЕ означає будь-який колір. Для арту з прапором PartialHue використовується часткове фарбування; для інших – повне. Результат конкретного hue залежить від завантаженої таблиці кольорів.
 
 <a name="uo-getstaticart-повернене-значення"></a>
 ### Повернене значення
@@ -2168,8 +2814,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Функція повертає RGB int 0..16777215, а -1 використовує лише як свою ознаку відсутності пікселя. Чорний 0 — дійсний колір, не false і не помилка. Тому перевірка if rgb < 0 відокремлена від if rgb = 0.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var bmp = UO.GetStaticArt(0x0EED, 0);
     var rgb = ArtPixelRGB(bmp, 0, 0);
@@ -2224,7 +2870,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - changed вважає байти кольорових каналів, а не предмети і не число пікселів. Один піксель може змінити до трьох байтів. PartialHue, таблиця кольорів та вихідні кольори можуть залишити частину або все зображення колишнім; це не є доказом помилки команди.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2241,7 +2887,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var original = UO.GetStaticArt(0x1F03, 0);
         var colored = UO.GetStaticArt(0x1F03, 0x0044);
@@ -2278,6 +2924,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getstaticart-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getstaticart-uogetstaticartobjtype-hue--uogetstaticartanyany"></a>
+#### `UO.GetStaticArt(objType, hue)` — `UO.GetStaticArt(Any,Any)`
+
+**Параметри:** `objType` (Any), `hue` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-B#helper-bcd5ce84ba1f03d7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticArt`](Runtime-Helpers-9#helper-92a5b4644f4a3adb): `bridge.GetStaticArt(ResolveType(arguments[0]), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getstaticart":
+
+                    return new InjectionValue(bridge.GetStaticArt(ResolveType(arguments[0]), Arg(1)).Select(value => new InjectionValue(value)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getstatictileat"></a>
@@ -2289,8 +2964,8 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetStaticTileAt(object? arg0, object? arg1, object? arg2);
-dynamic UO.GetStaticTileAt(object? arg0, object? arg1, object? arg2, object? arg3);
+dynamic UO.GetStaticTileAt(object? x, object? y, object? index);
+dynamic UO.GetStaticTileAt(object? x, object? y, object? map, object? index);
 ```
 
 Повертає розширений запис одного запису над землею вибраної клітини.
@@ -2378,8 +3053,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - tile[8] - рядок назви, tile[10] - розмір за висотою з tiledata, а не Z основи.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var tile = UO.GetStaticTileAt(UO.GetX(), UO.GetY(), 0);
     if (Truth(ArrayLength(tile) == 11))
@@ -2404,7 +3079,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Це тільки підготовка наступного target. Приклад не запускає застосування інструменту або заклинання. serial=0 для статики не слід передавати як ID предмета.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2421,7 +3096,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var tile = UO.GetStaticTileAt(UO.GetX(), UO.GetY(), 0);
         if (Truth(ArrayLength(tile) == 11))
@@ -2437,6 +3112,77 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getstatictileat-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getstatictileat-uogetstatictileatx-y-index--uogetstatictileatanyanyany"></a>
+#### `UO.GetStaticTileAt(x, y, index)` — `UO.GetStaticTileAt(Any,Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any), `index` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetStaticTileAt`](Runtime-Helpers-1#helper-152c28cc9470f65f).
+- [`InjectionScript.Runtime.InjectionApiUO.GetStaticTileAt`](Runtime-Helpers-4#helper-46d993294172dfa2): `GetStaticTileAt(x, y, new InjectionValue(bridge.WorldNumber), index)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetStaticTileAt(InjectionValue x, InjectionValue y, InjectionValue index)
+
+            => GetStaticTileAt(x, y, new InjectionValue(bridge.WorldNumber), index);
+```
+
+<a name="uo-getstatictileat-uogetstatictileatx-y-map-index--uogetstatictileatanyanyanyany"></a>
+#### `UO.GetStaticTileAt(x, y, map, index)` — `UO.GetStaticTileAt(Any,Any,Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any), `map` (Any), `index` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetStaticTileAt`](Runtime-Helpers-4#helper-46d993294172dfa2).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticTiles`](Runtime-Helpers-D#helper-dd71c8c75041b3cd): `bridge.GetStaticTiles(cellX, cellY, NumberConversions.ToInt(map))`.
+- [`InjectionScript.Runtime.InjectionApiUO.BuildWorldTileRecord`](Runtime-Helpers-3#helper-326cd9f5f9963fb3): `BuildWorldTileRecord("static", 0, statics[offset], cellX, cellY, statics[offset + 1], statics[offset + 2], 1)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetStaticTileAt(InjectionValue x, InjectionValue y, InjectionValue map, InjectionValue index)
+
+        {
+
+            int cellX = NumberConversions.ToInt(x);
+
+            int cellY = NumberConversions.ToInt(y);
+
+            int[] statics = bridge.GetStaticTiles(cellX, cellY, NumberConversions.ToInt(map)) ?? Array.Empty<int>();
+
+            int tileIndex = NumberConversions.ToInt(index);
+
+            if (tileIndex < 0 || tileIndex >= statics.Length / 3)
+
+                return new InjectionValue(Array.Empty<InjectionValue>());
+
+            int offset = tileIndex * 3;
+
+            return offset + 2 < statics.Length
+
+                ? BuildWorldTileRecord("static", 0, statics[offset], cellX, cellY, statics[offset + 1], statics[offset + 2], 1)
+
+                : new InjectionValue(Array.Empty<InjectionValue>());
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getstatictiledata"></a>
@@ -2448,7 +3194,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetStaticTileData(object? arg0);
+dynamic UO.GetStaticTileData(object? tile);
 ```
 
 Читає розширений довідковий запис static graphic з tiledata.
@@ -2456,7 +3202,7 @@ dynamic UO.GetStaticTileData(object? arg0);
 <a name="uo-getstatictiledata-параметри"></a>
 ### Параметри
 
-- `Tile` — graphic/type запису, не serial і не індекс усередині клітинки. Таблицю статики визначає сама назва команди.
+- `tile` — graphic/type запису, не serial і не індекс усередині клітинки. Таблицю статики визначає сама назва команди.
 
 <a name="uo-getstatictiledata-повернене-значення"></a>
 ### Повернене значення
@@ -2537,8 +3283,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Ця перевірка не враховує інші об'єкти у клітині чи здібності персонажа.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var data = UO.GetStaticTileData(0x0CCA);
     if (Truth(ArrayLength(data) == 17))
@@ -2569,7 +3315,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Маска може одночасно містити кілька бітів; її числове значення не є serial.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2586,7 +3332,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var data = UO.GetStaticTileData(0x0CCA);
         if (Truth(ArrayLength(data) == 17))
@@ -2603,6 +3349,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getstatictiledata-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getstatictiledata-uogetstatictiledatatile--uogetstatictiledataany"></a>
+#### `UO.GetStaticTileData(tile)` — `UO.GetStaticTileData(Any)`
+
+**Параметри:** `tile` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-A#helper-ab74fdfd527bab1a).
+- [`InjectionScript.Runtime.InjectionApiUO.BuildTileData`](Runtime-Helpers-A#helper-aead358980b7fa11): `BuildTileData(1, Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getstatictiledata":
+
+                    return BuildTileData(1, Arg(0));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getstatictiles"></a>
@@ -2614,7 +3388,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetStaticTiles(object? arg0, object? arg1, object? arg2);
+dynamic UO.GetStaticTiles(object? x, object? y, object? map);
 ```
 
 Читає записи над землею в одній клітці карти.
@@ -2680,8 +3454,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - Перевірка offset+2 захищає читання всього запису.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var tiles = UO.GetStaticTiles(UO.GetX(), UO.GetY(), UO.WorldNum());
     var offset = 0;
@@ -2707,7 +3481,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - tiles[2] — колір першого запису; це не третій тайл.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2724,7 +3498,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var tiles = UO.GetStaticTiles(UO.GetX() + 1, UO.GetY(), UO.WorldNum());
         if (Truth(ArrayLength(tiles) >= 3))
@@ -2745,6 +3519,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getstatictiles-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getstatictiles-uogetstatictilesx-y-map--uogetstatictilesanyanyany"></a>
+#### `UO.GetStaticTiles(x, y, map)` — `UO.GetStaticTiles(Any,Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any), `map` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetStaticTiles`](Runtime-Helpers-0#helper-0c0c22656f1f763f).
+- [`InjectionScript.Runtime.InjectionApiUO.ToArray`](Runtime-Helpers-C#helper-c195d1df47f93812): `ToArray(bridge.GetStaticTiles(NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(map)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticTiles`](Runtime-Helpers-D#helper-dd71c8c75041b3cd): `bridge.GetStaticTiles(NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(map))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetStaticTiles(InjectionValue x, InjectionValue y, InjectionValue map)
+
+            => ToArray(bridge.GetStaticTiles(NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(map)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getstatictilesarray"></a>
@@ -2756,7 +3559,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetStaticTilesArray(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+dynamic UO.GetStaticTilesArray(object? xmin, object? ymin, object? xmax, object? ymax, object? worldNum, object? tileType);
 ```
 
 Шукає запис Static/Multi/Item по graphic/type у прямокутнику.
@@ -2764,12 +3567,12 @@ dynamic UO.GetStaticTilesArray(object? arg0, object? arg1, object? arg2, object?
 <a name="uo-getstatictilesarray-параметри"></a>
 ### Параметри
 
-- `Xmin` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
-- `Ymin` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
-- `Xmax` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
-- `Ymax` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
-- `WorldNum` — Карта/фасет 0..255; використовуйте UO.WorldNum(). Інша карта дає порожній Array. Якщо картка змінюється між порціями, частковий результат відкидається.
-- `TileType` — Один graphic/type тайла, зазвичай 0..65535; це не serial. 0 — точний graphic 0, -1 не означає будь-який type. Несупадний type дає порожній результат.
+- `xmin` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
+- `ymin` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
+- `xmax` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
+- `ymax` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
+- `worldNum` — Карта/фасет 0..255; використовуйте UO.WorldNum(). Інша карта дає порожній Array. Якщо картка змінюється між порціями, частковий результат відкидається.
+- `tileType` — Один graphic/type тайла, зазвичай 0..65535; це не serial. 0 — точний graphic 0, -1 не означає будь-який type. Несупадний type дає порожній результат.
 
 <a name="uo-getstatictilesarray-повернене-значення"></a>
 ### Повернене значення
@@ -2826,8 +3629,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - Область 2×2 передана від більшого кута до меншого. Алгоритм сам нормалізує межі. row - один запис; PrintTile оголошена повністю і лише форматує числа, нічого не переміщуючи. graphic - type, x / y - координати, z - висота, hue - колір. Для землі переданий умовний hue=0: у записі землі немає поля кольору.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = UO.GetX();
     var y = UO.GetY();
@@ -2902,6 +3705,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getstatictilesarray-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getstatictilesarray-uogetstatictilesarrayxmin-ymin-xmax-ymax-worldnum-tiletype--uogetstatictilesarrayanyanyanyanyanyany"></a>
+#### `UO.GetStaticTilesArray(xmin, ymin, xmax, ymax, worldNum, tileType)` — `UO.GetStaticTilesArray(Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `xmin` (Any), `ymin` (Any), `xmax` (Any), `ymax` (Any), `worldNum` (Any), `tileType` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-E#helper-e29857bed1c7116f).
+- [`InjectionScript.Runtime.InjectionApiUO.FindPortableTiles`](Runtime-Helpers-F#helper-fdd414f5fdb81c43): `FindPortableTiles(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), new[] { Arg(5) }, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getstatictilesarray":
+
+                    return FindPortableTiles(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), new[] { Arg(5) }, true);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getstatictilesarrayex"></a>
@@ -2913,7 +3744,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetStaticTilesArrayEx(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+dynamic UO.GetStaticTilesArrayEx(object? xmin, object? ymin, object? xmax, object? ymax, object? worldNum, object? tileTypes);
 ```
 
 Шукає запис Static/Multi/Item по graphic/type у прямокутнику.
@@ -2921,12 +3752,12 @@ dynamic UO.GetStaticTilesArrayEx(object? arg0, object? arg1, object? arg2, objec
 <a name="uo-getstatictilesarrayex-параметри"></a>
 ### Параметри
 
-- `Xmin` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
-- `Ymin` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
-- `Xmax` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
-- `Ymax` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
-- `WorldNum` — Карта/фасет 0..255; використовуйте UO.WorldNum(). Інша карта дає порожній Array. Якщо картка змінюється між порціями, частковий результат відкидається.
-- `TileTypes` — Array числових graphic/type; кожен збігається type включається. Повторення type не дублює запис. Скаляр також приймається як один type. Порожній Array означає все type; масив з одного 0 шукає тільки 0.
+- `xmin` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
+- `ymin` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
+- `xmax` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
+- `ymax` - Світові координати двох кутів, включно; 0..65535. Переставлені кути нормалізуються. Область не більше 1 000 000 клітин; неприпустимі межі викликають помилку скрипта до читання карти.
+- `worldNum` — Карта/фасет 0..255; використовуйте UO.WorldNum(). Інша карта дає порожній Array. Якщо картка змінюється між порціями, частковий результат відкидається.
+- `tileTypes` — Array числових graphic/type; кожен збігається type включається. Повторення type не дублює запис. Скаляр також приймається як один type. Порожній Array означає все type; масив з одного 0 шукає тільки 0.
 
 <a name="uo-getstatictilesarrayex-повернене-значення"></a>
 ### Повернене значення
@@ -2986,8 +3817,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - Область 2×2 передана від більшого кута до меншого. Алгоритм сам нормалізує межі. row - один запис; PrintTile оголошена повністю і лише форматує числа, нічого не переміщуючи. graphic - type, x / y - координати, z - висота, hue - колір. Для землі переданий умовний hue=0: у записі землі немає поля кольору.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] types = new dynamic[checked((int)(1) + 1)];
     types[0] = 0x0CCA;
@@ -3068,6 +3899,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getstatictilesarrayex-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getstatictilesarrayex-uogetstatictilesarrayexxmin-ymin-xmax-ymax-worldnum-tiletypes--uogetstatictilesarrayexanyanyanyanyanyany"></a>
+#### `UO.GetStaticTilesArrayEx(xmin, ymin, xmax, ymax, worldNum, tileTypes)` — `UO.GetStaticTilesArrayEx(Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `xmin` (Any), `ymin` (Any), `xmax` (Any), `ymax` (Any), `worldNum` (Any), `tileTypes` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-A#helper-a65e60c1ddd251d1).
+- [`InjectionScript.Runtime.InjectionApiUO.FindPortableTiles`](Runtime-Helpers-F#helper-fdd414f5fdb81c43): `FindPortableTiles(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), ArrayArg(5), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::ArrayArg`](Runtime-Helpers-E#helper-e16b7932322fcc42): `ArrayArg(5)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getstatictilesarrayex":
+
+                    return FindPortableTiles(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), ArrayArg(5), true);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getsurfacez"></a>
@@ -3079,7 +3939,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetSurfaceZ(object? arg0, object? arg1, object? arg2);
+dynamic UO.GetSurfaceZ(object? x, object? y, object? worldNum);
 ```
 
 Читає середню висоту поверхні землі у клітці.
@@ -3087,9 +3947,9 @@ dynamic UO.GetSurfaceZ(object? arg0, object? arg1, object? arg2);
 <a name="uo-getsurfacez-параметри"></a>
 ### Параметри
 
-- `X` — Світова координата X клітинки поточної карти, не встановлена ​​в гампі.
-- `Y` — Світова координата Y клітини поточної картки.
-- `WorldNum` - Номер карти/фасета; використовуйте UO.WorldNum(). Читається лише поточна завантажена картка.
+- `x` — Світова координата X клітинки поточної карти, не встановлена ​​в гампі.
+- `y` — Світова координата Y клітини поточної картки.
+- `worldNum` - Номер карти/фасета; використовуйте UO.WorldNum(). Читається лише поточна завантажена картка.
 
 <a name="uo-getsurfacez-повернене-значення"></a>
 ### Повернене значення
@@ -3142,8 +4002,8 @@ UO.Print("Average land Z: " + Convert.ToString(z));
 - GetMapCell потрібен, щоб відрізнити відсутні дані від висоти 0. Між двома викликами картка все одно може змінитися.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = UO.GetX() + 1;
     var y = UO.GetY();
@@ -3173,7 +4033,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Різниця показує нахил землі. Цей приклад нічого не переміщає і не рахує маршрут.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3190,7 +4050,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var x = UO.GetX();
         var y = UO.GetY();
@@ -3211,6 +4071,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getsurfacez-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getsurfacez-uogetsurfacezx-y-worldnum--uogetsurfacezanyanyany"></a>
+#### `UO.GetSurfaceZ(x, y, worldNum)` — `UO.GetSurfaceZ(Any,Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any), `worldNum` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-D#helper-dd8d0b18b0a64089).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetSurfaceZ`](Runtime-Helpers-3#helper-3063d097ac255001): `bridge.GetSurfaceZ(Arg(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getsurfacez":
+
+                    return new InjectionValue(bridge.GetSurfaceZ(Arg(0), Arg(1), Arg(2)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gettileflags"></a>
@@ -3222,7 +4110,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetTileFlags(object? arg0, object? arg1);
+dynamic UO.GetTileFlags(object? group, object? tileId);
 ```
 
 Читає бітову маску властивостей graphic із запису tiledata.
@@ -3288,8 +4176,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - group=1 використовується для предметів; у tileId передається graphic, не item.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var item = UO.FindType(0x0EED, -1, "backpack");
     if (Truth(item != ""))
@@ -3314,7 +4202,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - land[0] містить graphic землі. group=0 вибирає land tiledata. Для GetTileLayer/GetTileHeight земля дає 0.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3331,7 +4219,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum());
         if (Truth(ArrayLength(land) >= 3))
@@ -3349,6 +4237,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gettileflags-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-gettileflags-uogettileflagsgroup-tileid--uogettileflagsanyany"></a>
+#### `UO.GetTileFlags(group, tileId)` — `UO.GetTileFlags(Any,Any)`
+
+**Параметри:** `group` (Any), `tileId` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetTileFlags`](Runtime-Helpers-5#helper-5d7a996621ce497d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileFlags`](Runtime-Helpers-E#helper-ee188dc314ab1eb5): `bridge.GetTileFlags(NumberConversions.ToInt(group), NumberConversions.ToInt(tileId))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(group)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetTileFlags(InjectionValue group, InjectionValue tileId)
+
+            => new InjectionValue(unchecked((int)bridge.GetTileFlags(NumberConversions.ToInt(group), NumberConversions.ToInt(tileId))));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gettileheight"></a>
@@ -3360,7 +4276,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.GetTileHeight(object? arg0, object? arg1);
+int UO.GetTileHeight(object? group, object? tileId);
 ```
 
 Читає висоту graphic із запису tiledata.
@@ -3421,8 +4337,8 @@ UO.Print("Tiledata height: " + Convert.ToString(value));
 - group=1 використовується для предметів; у tileId передається graphic, не item.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var item = UO.FindType(0x0EED, -1, "backpack");
     if (Truth(item != ""))
@@ -3447,7 +4363,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - land[0] містить graphic землі. group=0 вибирає land tiledata. Для GetTileLayer/GetTileHeight земля дає 0.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3464,7 +4380,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum());
         if (Truth(ArrayLength(land) >= 3))
@@ -3482,6 +4398,42 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gettileheight-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-gettileheight-uogettileheightgroup-tileid--uogettileheightanyany"></a>
+#### `UO.GetTileHeight(group, tileId)` — `UO.GetTileHeight(Any,Any)`
+
+**Параметри:** `group` (Any), `tileId` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetTileHeight`](Runtime-Helpers-9#helper-9984bfa7393e8b91).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(group)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileDataProperties`](Runtime-Helpers-D#helper-dd27d1460f41acd4): `bridge.GetTileDataProperties(tileGroup, NumberConversions.ToInt(tileId))`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetTileHeight(InjectionValue group, InjectionValue tileId)
+
+        {
+
+            int tileGroup = NumberConversions.ToInt(group);
+
+            int[] properties = bridge.GetTileDataProperties(tileGroup, NumberConversions.ToInt(tileId)) ?? Array.Empty<int>();
+
+            return tileGroup == 0 || properties.Length < 7 ? 0 : properties[6];
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gettilelayer"></a>
@@ -3493,7 +4445,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.GetTileLayer(object? arg0, object? arg1);
+int UO.GetTileLayer(object? group, object? tileId);
 ```
 
 Читає номер шару екіпірування з запису tiledata.
@@ -3559,8 +4511,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - group=1 використовується для предметів; у tileId передається graphic, не item.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var item = UO.FindType(0x0EED, -1, "backpack");
     if (Truth(item != ""))
@@ -3585,7 +4537,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - land[0] містить graphic землі. group=0 вибирає land tiledata. Для GetTileLayer/GetTileHeight земля дає 0.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3602,7 +4554,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum());
         if (Truth(ArrayLength(land) >= 3))
@@ -3620,6 +4572,42 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gettilelayer-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-gettilelayer-uogettilelayergroup-tileid--uogettilelayeranyany"></a>
+#### `UO.GetTileLayer(group, tileId)` — `UO.GetTileLayer(Any,Any)`
+
+**Параметри:** `group` (Any), `tileId` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetTileLayer`](Runtime-Helpers-E#helper-e8ae529f01cd0d22).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(group)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileDataProperties`](Runtime-Helpers-D#helper-dd27d1460f41acd4): `bridge.GetTileDataProperties(tileGroup, NumberConversions.ToInt(tileId))`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetTileLayer(InjectionValue group, InjectionValue tileId)
+
+        {
+
+            int tileGroup = NumberConversions.ToInt(group);
+
+            int[] properties = bridge.GetTileDataProperties(tileGroup, NumberConversions.ToInt(tileId)) ?? Array.Empty<int>();
+
+            return tileGroup == 0 || properties.Length < 2 ? 0 : properties[1];
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gettilename"></a>
@@ -3631,7 +4619,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-string UO.GetTileName(object? arg0, object? arg1);
+string UO.GetTileName(object? group, object? tileId);
 ```
 
 Читає назву graphic із запису tiledata.
@@ -3701,8 +4689,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - group=1 використовується для предметів; у tileId передається graphic, не item.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var item = UO.FindType(0x0EED, -1, "backpack");
     if (Truth(item != ""))
@@ -3727,7 +4715,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - land[0] містить graphic землі. group=0 вибирає land tiledata. Для GetTileLayer/GetTileHeight земля дає 0.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3744,7 +4732,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum());
         if (Truth(ArrayLength(land) >= 3))
@@ -3762,6 +4750,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gettilename-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-gettilename-uogettilenamegroup-tileid--uogettilenameanyany"></a>
+#### `UO.GetTileName(group, tileId)` — `UO.GetTileName(Any,Any)`
+
+**Параметри:** `group` (Any), `tileId` (Any)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetTileName`](Runtime-Helpers-6#helper-63c78b4a32419299).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileDataName`](Runtime-Helpers-3#helper-3b3a2e4bb1083701): `bridge.GetTileDataName(NumberConversions.ToInt(group), NumberConversions.ToInt(tileId))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(group)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetTileName(InjectionValue group, InjectionValue tileId)
+
+            => bridge.GetTileDataName(NumberConversions.ToInt(group), NumberConversions.ToInt(tileId));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gettilexym"></a>
@@ -3773,7 +4789,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetTileXYM(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+dynamic UO.GetTileXYM(object? x, object? y, object? map, object? tileStart, object? tileEnd, object? uoPath);
 ```
 
 Читає graphic ID з ланцюжка об'єктів клітини поточної завантаженої ігрової карти.
@@ -3838,8 +4854,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - Індекси i та i+3 відповідають graphic та z одного запису.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var tiles = UO.GetTileXYM(UO.GetX(), UO.GetY(), UO.WorldNum(), 0, 65535, "");
     for (int i = (int)(0); i <= ArrayLength(tiles) - 1; i += (int)(4))
@@ -3861,7 +4877,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - Діапазон 100..99 не містить жодного graphic і дає порожній масив.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3878,7 +4894,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var tiles = UO.GetTileXYM(UO.GetX(), UO.GetY(), UO.WorldNum(), 100, 99, "");
         UO.Print(Convert.ToString(ArrayLength(tiles)));
@@ -3888,6 +4904,36 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gettilexym-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-gettilexym-uogettilexymx-y-map-tilestart-tileend-uopath--uogettilexymanyanyanyanyanyany"></a>
+#### `UO.GetTileXYM(x, y, map, tileStart, tileEnd, uoPath)` — `UO.GetTileXYM(Any,Any,Any,Any,Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any), `map` (Any), `tileStart` (Any), `tileEnd` (Any), `uoPath` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetTileXYM`](Runtime-Helpers-E#helper-e5ba7598b36efea2).
+- [`InjectionScript.Runtime.InjectionApiUO.ToArray`](Runtime-Helpers-C#helper-c195d1df47f93812): `ToArray(bridge.GetTileXYM(NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(map), NumberConversions.ToInt(tileStart), NumberConversions.ToInt(tileEnd), uoPath.ToString()))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileXYM`](Runtime-Helpers-3#helper-3381bc5a5da7d9bf): `bridge.GetTileXYM(NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(map), NumberConversions.ToInt(tileStart), NumberConversions.ToInt(tileEnd), uoPath.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `uoPath.ToString()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetTileXYM(InjectionValue x, InjectionValue y, InjectionValue map, InjectionValue tileStart, InjectionValue tileEnd, InjectionValue uoPath)
+
+            => ToArray(bridge.GetTileXYM(NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(map), NumberConversions.ToInt(tileStart), NumberConversions.ToInt(tileEnd), uoPath.ToString()));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3900,7 +4946,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-string UO.GetUserStatic(object? arg0);
+string UO.GetUserStatic(object? id);
 ```
 
 Читає збережений користувача static-запис.
@@ -3958,8 +5004,8 @@ UO.Print(UO.GetUserStatic(1));
 - state.UserStatics.TryGetValue повертає рядок без його розбору. Геометричний запис - "graphic|x|y|z|hue|map"; старі текстові записи можуть бути іншим текстом.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.UserStaticExists(1)))
     {
@@ -3980,7 +5026,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Читає поточний локальний стан. Пакету, target та автоматичного оновлення немає; окремі читання можуть бачити різні стани.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3997,7 +5043,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var records = UO.GetUserStatics();
         if (Truth(UO.GetArrayLength(records) > 0))
@@ -4011,6 +5057,33 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getuserstatic-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getuserstatic-uogetuserstaticid--uogetuserstaticany"></a>
+#### `UO.GetUserStatic(id)` — `UO.GetUserStatic(Any)`
+
+**Параметри:** `id` (Any)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetUserStatic`](Runtime-Helpers-6#helper-6ca2648abc52b697).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetUserStatic(InjectionValue id)
+
+            => state.UserStatics.TryGetValue(NumberConversions.ToInt(id), out string value) ? value : string.Empty;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4082,8 +5155,8 @@ UO.Print(UO.GetArrayLength(records));
 - Читає state. UserStatics. Геометрична запис зберігається як "graphic|x|y|z|hue|map"; старі текстові записи AddUserStatic можуть мати інший формат. Це локальні записи користувача, не всі статики карти.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var records = UO.GetUserStatics();
     if (Truth(UO.GetArrayLength(records) > 0))
@@ -4106,7 +5179,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Читає поточний локальний стан. Пакету, target та автоматичного оновлення немає; окремі читання можуть бачити різні стани.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4123,7 +5196,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.GetUserStatics();
         UO.Wait(500);
@@ -4134,6 +5207,36 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getuserstatics-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getuserstatics-uogetuserstatics--uogetuserstatics"></a>
+#### `UO.GetUserStatics()` — `UO.GetUserStatics()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetUserStatics`](Runtime-Helpers-A#helper-a0bf85e9c2a4a7d5).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetUserStatics()
+
+            => new InjectionValue(state.UserStatics.OrderBy(pair => pair.Key)
+
+                .Select(pair => new InjectionValue(new[] { new InjectionValue(pair.Key), new InjectionValue(pair.Value) }))
+
+                .ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4146,8 +5249,8 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetWorldCell(object? arg0, object? arg1);
-dynamic UO.GetWorldCell(object? arg0, object? arg1, object? arg2);
+dynamic UO.GetWorldCell(object? x, object? y);
+dynamic UO.GetWorldCell(object? x, object? y, object? map);
 ```
 
 Читає розширені записи землі, записів над землею та завантажених світових предметів у вибраній галузі.
@@ -4235,8 +5338,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Перевірка kind="object" відокремлює серійні предмети від землі/статики; [1] містить serial.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var cells = UO.GetWorldCell(UO.GetX(), UO.GetY());
     var i = 0;
@@ -4267,7 +5370,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Рівність Z фільтрує основу, але не означає прохідність або збіг поверху цілком.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4284,7 +5387,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var cells = UO.GetWorldCell(UO.GetX(), UO.GetY());
         var i = 0;
@@ -4306,6 +5409,54 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getworldcell-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getworldcell-uogetworldcellx-y--uogetworldcellanyany"></a>
+#### `UO.GetWorldCell(x, y)` — `UO.GetWorldCell(Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetWorldCell`](Runtime-Helpers-4#helper-4c708c8122e53c45).
+- [`InjectionScript.Runtime.InjectionApiUO.GetWorldCell`](Runtime-Helpers-9#helper-978e46889e86680e): `GetWorldCell(x, y, new InjectionValue(bridge.WorldNumber))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetWorldCell(InjectionValue x, InjectionValue y)
+
+            => GetWorldCell(x, y, new InjectionValue(bridge.WorldNumber));
+```
+
+<a name="uo-getworldcell-uogetworldcellx-y-map--uogetworldcellanyanyany"></a>
+#### `UO.GetWorldCell(x, y, map)` — `UO.GetWorldCell(Any,Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any), `map` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetWorldCell`](Runtime-Helpers-9#helper-978e46889e86680e).
+- [`InjectionScript.Runtime.InjectionApiUO.BuildWorldCell`](Runtime-Helpers-9#helper-91dd49cbf390ebea): `BuildWorldCell(NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(map), true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetWorldCell(InjectionValue x, InjectionValue y, InjectionValue map)
+
+            => BuildWorldCell(NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(map), true);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4337,7 +5488,7 @@ int — індекс поточної картки клієнта, зазвич�
 ### Поведінка
 
 - Читаються вже отримані локальні дані. Запит не відкриває статус і не змушує сервер надіслати оновлення. Після смерті, переходу на карту або видалення об'єкта значення можуть змінитися між двома викликами.
-- Це функції читання: надання результату змінної зберігає знімок. Воно не змінює характеристику персонажа. Імена нечутливі до регістру; використовуйте саме показану форму з необхідною кількістю аргументів.
+- C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 
 <a name="uo-getworldnum-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -4378,8 +5529,8 @@ UO.Print("GetWorldNum: " + Convert.ToString(value));
 - Числові пороги — приклад умов скрипту, а чи не нові межі клієнта. Поле зберігає серверні одиниці та обмеження, описані вище.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.GetWorldNum();
     var land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), value);
@@ -4434,6 +5585,36 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getworldnum-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getworldnum-uogetworldnum--uogetworldnum"></a>
+#### `UO.GetWorldNum()` — `UO.GetWorldNum()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetWorldNum]`](Runtime-Helpers-3#helper-3e83ff8d4824923d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+
+Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.WorldNumber
+```
+
+**Створення API:** Ці функції створюють реєстрацію API; вони не виконуються заново під час кожного виклику команди.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getworldtilesarray"></a>
@@ -4445,7 +5626,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetWorldTilesArray(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+dynamic UO.GetWorldTilesArray(object? minX, object? minY, object? maxX, object? maxY, object? map);
 ```
 
 Читає розширені записи землі, записів над землею та завантажених світових предметів у вибраній галузі.
@@ -4535,8 +5716,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Перевірка kind="object" відокремлює серійні предмети від землі/статики; [1] містить serial.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var cells = UO.GetWorldTilesArray(UO.GetX() - 1, UO.GetY() - 1, UO.GetX() + 1, UO.GetY() + 1, UO.WorldNum());
     var i = 0;
@@ -4567,7 +5748,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Рівність Z фільтрує основу, але не означає прохідність або збіг поверху цілком.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4584,7 +5765,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var cells = UO.GetWorldTilesArray(UO.GetX() - 1, UO.GetY() - 1, UO.GetX() + 1, UO.GetY() + 1, UO.WorldNum());
         var i = 0;
@@ -4607,6 +5788,112 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getworldtilesarray-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getworldtilesarray-uogetworldtilesarrayminx-miny-maxx-maxy-map--uogetworldtilesarrayanyanyanyanyany"></a>
+#### `UO.GetWorldTilesArray(minX, minY, maxX, maxY, map)` — `UO.GetWorldTilesArray(Any,Any,Any,Any,Any)`
+
+**Параметри:** `minX` (Any), `minY` (Any), `maxX` (Any), `maxY` (Any), `map` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetWorldTilesArray`](Runtime-Helpers-5#helper-57e10f21715db6b6).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(minX)`.
+- [`InjectionScript.Runtime.InjectionApiUO.BuildWorldCell`](Runtime-Helpers-9#helper-91dd49cbf390ebea): `BuildWorldCell(cellX, cellY, world, false)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWorldItems`](Runtime-Helpers-2#helper-23d42981a758d0ff): `bridge.GetWorldItems()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.BuildWorldTileRecord`](Runtime-Helpers-3#helper-326cd9f5f9963fb3): `BuildWorldTileRecord("object", serial, bridge.GetGraphics(serial), objectX, objectY, bridge.GetZ(serial), bridge.GetColor(serial), 1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGraphics`](Runtime-Helpers-2#helper-25bd7917ecaf6417): `bridge.GetGraphics(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetColor`](Runtime-Helpers-1#helper-1ed7aa08d9d714bb): `bridge.GetColor(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetWorldTilesArray(InjectionValue minX, InjectionValue minY, InjectionValue maxX, InjectionValue maxY, InjectionValue map)
+
+        {
+
+            int firstX = Math.Min(NumberConversions.ToInt(minX), NumberConversions.ToInt(maxX));
+
+            int lastX = Math.Max(NumberConversions.ToInt(minX), NumberConversions.ToInt(maxX));
+
+            int firstY = Math.Min(NumberConversions.ToInt(minY), NumberConversions.ToInt(maxY));
+
+            int lastY = Math.Max(NumberConversions.ToInt(minY), NumberConversions.ToInt(maxY));
+
+            int world = NumberConversions.ToInt(map);
+
+            if (firstX < 0 || firstY < 0 || lastX > ushort.MaxValue || lastY > ushort.MaxValue
+
+                || world < 0 || world > byte.MaxValue)
+
+                throw new NativeSubrutineException("World tile coordinates must be 0..65535 and the map must be 0..255.");
+
+            if (((long)lastX - firstX + 1) * ((long)lastY - firstY + 1) > 1_000_000L)
+
+                throw new NativeSubrutineException("World tile array is limited to 1,000,000 cells per call.");
+
+            // Live world items have no per-result map field. Never combine the
+
+            // current world's items with a request for a different map, or scan
+
+            // every cell only to report the same unloaded-map failure repeatedly.
+
+            if (world != bridge.WorldNumber)
+
+                return new InjectionValue(Array.Empty<InjectionValue>());
+
+
+
+            var result = new List<InjectionValue>();
+
+            for (int cellX = firstX; cellX <= lastX; cellX++)
+
+            for (int cellY = firstY; cellY <= lastY; cellY++)
+
+            {
+
+                InjectionValue cell = BuildWorldCell(cellX, cellY, world, false);
+
+                if (cell.Kind == InjectionValueKind.Array)
+
+                    result.AddRange(cell.Array);
+
+            }
+
+
+
+            foreach (int serial in bridge.GetWorldItems() ?? Array.Empty<int>())
+
+            {
+
+                int objectX = bridge.GetX(serial);
+
+                int objectY = bridge.GetY(serial);
+
+                if (objectX >= firstX && objectX <= lastX && objectY >= firstY && objectY <= lastY)
+
+                    result.Add(BuildWorldTileRecord("object", serial, bridge.GetGraphics(serial), objectX, objectY,
+
+                        bridge.GetZ(serial), bridge.GetColor(serial), 1));
+
+            }
+
+            return new InjectionValue(result.ToArray());
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getx"></a>
@@ -4619,7 +5906,7 @@ class ScriptScenario
 
 ```csharp
 int UO.GetX();
-int UO.GetX(object? arg0);
+int UO.GetX(object? id);
 ```
 
 Читає поле X завантаженого об'єкта чи поточного персонажа.
@@ -4628,7 +5915,6 @@ int UO.GetX(object? arg0);
 ### Параметри
 
 - `id` — Serial/ID об'єкта, а не graphic/type. Число, hex-рядок, стандартне ім'я self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse або ім'я AddObject. Аліас має бути встановлений; існування перевіряється Exists. У зареєстрованій формі без аргументів використається self.
-- `ObjID` — Serial/ID об'єкта, а не graphic/type. Число, hex-рядок, стандартне ім'я self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse або ім'я AddObject. Аліас має бути встановлений; існування перевіряється Exists. У зареєстрованій формі без аргументів використається self.
 
 <a name="uo-getx-повернене-значення"></a>
 ### Повернене значення
@@ -4690,8 +5976,8 @@ UO.Print("X: " + Convert.ToString(position));
 - delta - Різниця по одній осі. Вона не є довжиною маршруту; Значення може бути негативним.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var other = UO.GetSerial("lasttarget");
     if (Truth(UO.Exists(other)))
@@ -4750,6 +6036,85 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getx-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getx-uogetx--uogetx"></a>
+#### `UO.GetX()` — `UO.GetX()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetX`](Runtime-Helpers-3#helper-387ce7e60dc28bc5).
+- [`InjectionScript.Runtime.InjectionApiUO.GetX`](Runtime-Helpers-2#helper-27cc446e7a443f4f): `GetX("self")`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetX() => GetX("self");
+```
+
+<a name="uo-getx-uogetxid--uogetxany"></a>
+#### `UO.GetX(id)` — `UO.GetX(Any)`
+
+**Параметри:** `id` (Any/Integer/String)
+
+**Результат:** `int` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-A#helper-a1c6fff6233af7f7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getx": return new InjectionValue(bridge.GetX(Arg(0, bridge.Self)));
+```
+
+<a name="uo-getx-uogetxid--uogetxinteger"></a>
+#### `UO.GetX(id)` — `UO.GetX(Integer)`
+
+**Параметри:** `id` (Any/Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetX`](Runtime-Helpers-D#helper-d2824ca78fc824ed).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetX(int id) => bridge.GetX(id);
+```
+
+<a name="uo-getx-uogetxid--uogetxstring"></a>
+#### `UO.GetX(id)` — `UO.GetX(String)`
+
+**Параметри:** `id` (Any/Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetX`](Runtime-Helpers-2#helper-27cc446e7a443f4f).
+- [`InjectionScript.Runtime.InjectionApiUO.GetX`](Runtime-Helpers-D#helper-d2824ca78fc824ed): `GetX(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetX(string id) => GetX(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gety"></a>
@@ -4762,7 +6127,7 @@ class ScriptScenario
 
 ```csharp
 int UO.GetY();
-int UO.GetY(object? arg0);
+int UO.GetY(object? id);
 ```
 
 Читає поле Y завантаженого об'єкта чи поточного персонажа.
@@ -4771,7 +6136,6 @@ int UO.GetY(object? arg0);
 ### Параметри
 
 - `id` — Serial/ID об'єкта, а не graphic/type. Число, hex-рядок, стандартне ім'я self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse або ім'я AddObject. Аліас має бути встановлений; існування перевіряється Exists. У зареєстрованій формі без аргументів використається self.
-- `ObjID` — Serial/ID об'єкта, а не graphic/type. Число, hex-рядок, стандартне ім'я self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse або ім'я AddObject. Аліас має бути встановлений; існування перевіряється Exists. У зареєстрованій формі без аргументів використається self.
 
 <a name="uo-gety-повернене-значення"></a>
 ### Повернене значення
@@ -4833,8 +6197,8 @@ UO.Print("Y: " + Convert.ToString(position));
 - delta - Різниця по одній осі. Вона не є довжиною маршруту; Значення може бути негативним.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var other = UO.GetSerial("lasttarget");
     if (Truth(UO.Exists(other)))
@@ -4893,1042 +6257,81 @@ class ScriptScenario
 }
 ```
 
----
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gety-реалізація-команди"></a>
+### Реалізація команди
 
-<a name="uo-getz"></a>
-## UO.GetZ
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
 
-[Українська](UO-Topic-world-geometry#uo-getz) · [Русский](RU-UO-Topic-world-geometry#uo-getz) · [English](EN-UO-Topic-world-geometry#uo-getz) · [Deutsch](DE-UO-Topic-world-geometry#uo-getz) · [Français](FR-UO-Topic-world-geometry#uo-getz) · [Italiano](IT-UO-Topic-world-geometry#uo-getz) · [Español](ES-UO-Topic-world-geometry#uo-getz) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getz) · [日本語](JA-UO-Topic-world-geometry#uo-getz) · [한국어](KO-UO-Topic-world-geometry#uo-getz)
+<a name="uo-gety-uogety--uogety"></a>
+#### `UO.GetY()` — `UO.GetY()`
 
-<a name="uo-getz-c-сигнатури"></a>
-### C#-сигнатури
+**Параметри:** Немає параметрів.
 
-```csharp
-int UO.GetZ();
-int UO.GetZ(object? arg0);
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetY`](Runtime-Helpers-2#helper-20df63e0a5a77e91).
+- [`InjectionScript.Runtime.InjectionApiUO.GetY`](Runtime-Helpers-6#helper-69f7ecfa59f9715b): `GetY("self")`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetY() => GetY("self");
 ```
 
-Читає поле Z завантаженого об'єкта чи поточного персонажа.
+<a name="uo-gety-uogetyid--uogetyany"></a>
+#### `UO.GetY(id)` — `UO.GetY(Any)`
 
-<a name="uo-getz-параметри"></a>
-### Параметри
+**Параметри:** `id` (Any/Integer/String)
 
-- `id` — Serial/ID об'єкта, а не graphic/type. Число, hex-рядок, стандартне ім'я self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse або ім'я AddObject. Аліас має бути встановлений; існування перевіряється Exists. У зареєстрованій формі без аргументів використається self.
-- `ObjID` — Serial/ID об'єкта, а не graphic/type. Число, hex-рядок, стандартне ім'я self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse або ім'я AddObject. Аліас має бути встановлений; існування перевіряється Exists. У зареєстрованій формі без аргументів використається self.
+**Результат:** `int` / `Any`.
 
-<a name="uo-getz-повернене-значення"></a>
-### Повернене значення
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-B#helper-b926ee20c50367db).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
-int — висота Z. Для невідомого об’єкта повертається 0. Нуль також є допустимою координатою. Висота може бути від’ємною; це не шар екіпірування й не індекс статики.
+Внутрішній код реалізації, не самостійний скрипт.
 
-<a name="uo-getz-поведінка"></a>
-### Поведінка
-
-- Читаються останні дані, які вже відомі клієнту; запит на оновлення серверу не надсилається.
-- Невідомий об'єкт та ще не отримана властивість можуть мати нульове/порожнє значення. Перевіряйте Exists та умови конкретної дії.
-- Для персонажа чи предмета землі це координата світу. У предмета всередині контейнера X/Y задають положення всередині гампа; команда не переводить їх у світові координати власника.
-- Читається поточна координата об'єкта. Очікуючі підтвердження кроки не перетворюються цією командою на розрахунок маршруту.
-
-<a name="uo-getz-приклад-csx"></a>
-### Приклад .csx
-
-```csharp
-int z = UO.GetZ();
-UO.Print($"Z = {z}");
+```csharp INTERNALIMPLEMENTATION
+case "gety": return new InjectionValue(bridge.GetY(Arg(0, bridge.Self)));
 ```
 
-<a name="uo-getz-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
+<a name="uo-gety-uogetyid--uogetyinteger"></a>
+#### `UO.GetY(id)` — `UO.GetY(Integer)`
 
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+**Параметри:** `id` (Any/Integer/String)
 
-<a name="uo-getz-простий-приклад"></a>
-#### Простий приклад
+**Результат:** `int` / `Integer`.
 
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetY`](Runtime-Helpers-E#helper-ec5432aa9ed31e8a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(id)`.
 
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
+Внутрішній код реалізації, не самостійний скрипт.
 
-```csharp
-var result = UO.GetZ();
-UO.Print("GetZ: " + Convert.ToString(result));
+```csharp INTERNALIMPLEMENTATION
+public int GetY(int id) => bridge.GetY(id);
 ```
 
-<a name="uo-getz-1-прочитати-свою-координату--прямий-скрипт"></a>
-#### 1. Прочитати свою координату — прямий скрипт
+<a name="uo-gety-uogetyid--uogetystring"></a>
+#### `UO.GetY(id)` — `UO.GetY(String)`
 
-**Параметри та порядок виконання:**
+**Параметри:** `id` (Any/Integer/String)
 
-- Форма без аргументу вибирає self, поточного персонажа.
-- position містить висота Z, а не serial.
+**Результат:** `int` / `Integer`.
 
-```csharp
-var position = UO.GetZ();
-UO.Print("Z: " + Convert.ToString(position));
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetY`](Runtime-Helpers-6#helper-69f7ecfa59f9715b).
+- [`InjectionScript.Runtime.InjectionApiUO.GetY`](Runtime-Helpers-E#helper-ec5432aa9ed31e8a): `GetY(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetY(string id) => GetY(GetObject(id));
 ```
 
-<a name="uo-getz-2-порівняти-з-вибраним-персонажем--функція-сценарію"></a>
-#### 2. Порівняти з вибраним персонажем – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- lasttarget повинен вказувати на завантаженого персонажа чи предмет землі.
-- delta - Різниця по одній осі. Вона не є довжиною маршруту; Значення може бути негативним.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var other = UO.GetSerial("lasttarget");
-    if (Truth(UO.Exists(other)))
-    {
-        var delta = UO.GetZ(other) - UO.GetZ();
-        UO.Print("Difference: " + Convert.ToString(delta));
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-getz-3-запамятати-точку-та-порівняти-пізніше--клас-сценарію"></a>
-#### 3. Запам'ятати точку та порівняти пізніше – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- id="self" - явна форма вибору персонажа. UO.Wait=500 мілісекунд.
-- Порівняння показує зміну тільки осі Z. Зміна іншої осі або поворот тут не враховуються.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var before = UO.GetZ("self");
-        await Delay(500);
-        var after = UO.GetZ("self");
-        if (Truth(before != after))
-        {
-            UO.Print("Coordinate changed");
-        }
-
-        return null;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-isminetile"></a>
-## UO.IsMineTile
-
-[Українська](UO-Topic-world-geometry#uo-isminetile) · [Русский](RU-UO-Topic-world-geometry#uo-isminetile) · [English](EN-UO-Topic-world-geometry#uo-isminetile) · [Deutsch](DE-UO-Topic-world-geometry#uo-isminetile) · [Français](FR-UO-Topic-world-geometry#uo-isminetile) · [Italiano](IT-UO-Topic-world-geometry#uo-isminetile) · [Español](ES-UO-Topic-world-geometry#uo-isminetile) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-isminetile) · [日本語](JA-UO-Topic-world-geometry#uo-isminetile) · [한국어](KO-UO-Topic-world-geometry#uo-isminetile)
-
-<a name="uo-isminetile-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-int UO.IsMineTile(object? arg0, object? arg1);
-```
-
-Перевіряє ознаки клітини за локальними даними картки.
-
-<a name="uo-isminetile-параметри"></a>
-### Параметри
-
-- `x` - int X клітини поточної карти; світова координата, що не екранний піксель.
-- `y` - int Y клітини поточної карти; світова координата, що не екранний піксель.
-
-<a name="uo-isminetile-повернене-значення"></a>
-### Повернене значення
-
-Числовий прапор int: 1 - знайдений об'єкт, що відповідає умові; 0 — такого об'єкта немає або клітка/картка недоступна.
-
-<a name="uo-isminetile-поведінка"></a>
-### Поведінка
-
-- AnyTileAt обходить TNext-ланцюжок завантаженої клітини. Умова IsMineTile: Static/Multi з StaticFilters.IsRock або ім'ям, що містить cave, mountain або rock без урахування регістру.
-- Перевірка описує локальні tiledata/фільтри. Вона не обіцяє наявність ресурсу, що добувається, прохідність, дальність або дозвіл сервера на видобуток.
-
-<a name="uo-isminetile-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-isminetile-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
-
-```csharp
-var result = UO.IsMineTile(UO.GetX(), UO.GetY());
-UO.Print("IsMineTile: " + Convert.ToString(result));
-```
-
-<a name="uo-isminetile-1-прямий-виклик--прямий-скрипт"></a>
-#### 1. Прямий виклик – прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- Перевіряє ознаки клітини за локальними даними картки.
-
-```csharp
-UO.Print(UO.IsMineTile(UO.GetX(), UO.GetY()));
-```
-
-<a name="uo-isminetile-2-явний-варіант--функція-сценарію"></a>
-#### 2. Явний варіант – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- AnyTileAt обходить TNext-ланцюжок завантаженої клітини. Умова IsMineTile: Static/Multi з StaticFilters.IsRock або ім'ям, що містить cave, mountain або rock без урахування регістру.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var x = UO.GetX() + 1;
-    var y = UO.GetY();
-    if (Truth(UO.IsMineTile(x, y)))
-    {
-        UO.Print("Local tile predicate matched");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-isminetile-3-повна-допоміжна-функція--клас-сценарію"></a>
-#### 3. Повна допоміжна функція – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- Перевірка описує локальні tiledata/фільтри. Вона не обіцяє наявність ресурсу, що добувається, прохідність, дальність або дозвіл сервера на видобуток.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var x = UO.GetX();
-        var y = UO.GetY();
-        var before = UO.IsMineTile(x, y);
-        UO.Wait(500);
-        UO.Print(before = UO.IsMineTile(x, y));
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-istreetile"></a>
-## UO.IsTreeTile
-
-[Українська](UO-Topic-world-geometry#uo-istreetile) · [Русский](RU-UO-Topic-world-geometry#uo-istreetile) · [English](EN-UO-Topic-world-geometry#uo-istreetile) · [Deutsch](DE-UO-Topic-world-geometry#uo-istreetile) · [Français](FR-UO-Topic-world-geometry#uo-istreetile) · [Italiano](IT-UO-Topic-world-geometry#uo-istreetile) · [Español](ES-UO-Topic-world-geometry#uo-istreetile) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-istreetile) · [日本語](JA-UO-Topic-world-geometry#uo-istreetile) · [한국어](KO-UO-Topic-world-geometry#uo-istreetile)
-
-<a name="uo-istreetile-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-int UO.IsTreeTile(object? arg0, object? arg1);
-```
-
-Перевіряє ознаки клітини за локальними даними картки.
-
-<a name="uo-istreetile-параметри"></a>
-### Параметри
-
-- `x` - int X клітини поточної карти; світова координата, що не екранний піксель.
-- `y` - int Y клітини поточної карти; світова координата, що не екранний піксель.
-
-<a name="uo-istreetile-повернене-значення"></a>
-### Повернене значення
-
-Числовий прапор int: 1 - знайдений об'єкт, що відповідає умові; 0 — такого об'єкта немає або клітка/картка недоступна.
-
-<a name="uo-istreetile-поведінка"></a>
-### Поведінка
-
-- AnyTileAt обходить TNext-ланцюжок завантаженої клітини. Умова IsTreeTile: Static/Multi, розпізнаний StaticFilters.IsTree.
-- Перевірка описує локальні tiledata/фільтри. Вона не обіцяє наявність ресурсу, що добувається, прохідність, дальність або дозвіл сервера на видобуток.
-
-<a name="uo-istreetile-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-istreetile-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
-
-```csharp
-var result = UO.IsTreeTile(UO.GetX(), UO.GetY());
-UO.Print("IsTreeTile: " + Convert.ToString(result));
-```
-
-<a name="uo-istreetile-1-прямий-виклик--прямий-скрипт"></a>
-#### 1. Прямий виклик – прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- Перевіряє ознаки клітини за локальними даними картки.
-
-```csharp
-UO.Print(UO.IsTreeTile(UO.GetX(), UO.GetY()));
-```
-
-<a name="uo-istreetile-2-явний-варіант--функція-сценарію"></a>
-#### 2. Явний варіант – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- AnyTileAt обходить TNext-ланцюжок завантаженої клітини. Умова IsTreeTile: Static/Multi, розпізнаний StaticFilters.IsTree.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var x = UO.GetX() + 1;
-    var y = UO.GetY();
-    if (Truth(UO.IsTreeTile(x, y)))
-    {
-        UO.Print("Local tile predicate matched");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-istreetile-3-повна-допоміжна-функція--клас-сценарію"></a>
-#### 3. Повна допоміжна функція – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- Перевірка описує локальні tiledata/фільтри. Вона не обіцяє наявність ресурсу, що добувається, прохідність, дальність або дозвіл сервера на видобуток.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var x = UO.GetX();
-        var y = UO.GetY();
-        var before = UO.IsTreeTile(x, y);
-        UO.Wait(500);
-        UO.Print(before = UO.IsTreeTile(x, y));
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-iswatertile"></a>
-## UO.IsWaterTile
-
-[Українська](UO-Topic-world-geometry#uo-iswatertile) · [Русский](RU-UO-Topic-world-geometry#uo-iswatertile) · [English](EN-UO-Topic-world-geometry#uo-iswatertile) · [Deutsch](DE-UO-Topic-world-geometry#uo-iswatertile) · [Français](FR-UO-Topic-world-geometry#uo-iswatertile) · [Italiano](IT-UO-Topic-world-geometry#uo-iswatertile) · [Español](ES-UO-Topic-world-geometry#uo-iswatertile) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-iswatertile) · [日本語](JA-UO-Topic-world-geometry#uo-iswatertile) · [한국어](KO-UO-Topic-world-geometry#uo-iswatertile)
-
-<a name="uo-iswatertile-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-int UO.IsWaterTile(object? arg0, object? arg1);
-```
-
-Перевіряє ознаки клітини за локальними даними картки.
-
-<a name="uo-iswatertile-параметри"></a>
-### Параметри
-
-- `x` - int X клітини поточної карти; світова координата, що не екранний піксель.
-- `y` - int Y клітини поточної карти; світова координата, що не екранний піксель.
-
-<a name="uo-iswatertile-повернене-значення"></a>
-### Повернене значення
-
-Числовий прапор int: 1 - знайдений об'єкт, що відповідає умові; 0 — такого об'єкта немає або клітка/картка недоступна.
-
-<a name="uo-iswatertile-поведінка"></a>
-### Поведінка
-
-- AnyTileAt обходить TNext-ланцюжок завантаженої клітини. Умова IsWaterTile: Land з TileData.IsWet або об'єкт з допустимим static graphic і прапором IsWet.
-- Перевірка описує локальні tiledata/фільтри. Вона не обіцяє наявність ресурсу, що добувається, прохідність, дальність або дозвіл сервера на видобуток.
-
-<a name="uo-iswatertile-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-iswatertile-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
-
-```csharp
-var result = UO.IsWaterTile(UO.GetX(), UO.GetY());
-UO.Print("IsWaterTile: " + Convert.ToString(result));
-```
-
-<a name="uo-iswatertile-1-прямий-виклик--прямий-скрипт"></a>
-#### 1. Прямий виклик – прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- Перевіряє ознаки клітини за локальними даними картки.
-
-```csharp
-UO.Print(UO.IsWaterTile(UO.GetX(), UO.GetY()));
-```
-
-<a name="uo-iswatertile-2-явний-варіант--функція-сценарію"></a>
-#### 2. Явний варіант – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- AnyTileAt обходить TNext-ланцюжок завантаженої клітини. Умова IsWaterTile: Land з TileData.IsWet або об'єкт з допустимим static graphic і прапором IsWet.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var x = UO.GetX() + 1;
-    var y = UO.GetY();
-    if (Truth(UO.IsWaterTile(x, y)))
-    {
-        UO.Print("Local tile predicate matched");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-iswatertile-3-повна-допоміжна-функція--клас-сценарію"></a>
-#### 3. Повна допоміжна функція – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- Перевірка описує локальні tiledata/фільтри. Вона не обіцяє наявність ресурсу, що добувається, прохідність, дальність або дозвіл сервера на видобуток.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var x = UO.GetX();
-        var y = UO.GetY();
-        var before = UO.IsWaterTile(x, y);
-        UO.Wait(500);
-        UO.Print(before = UO.IsWaterTile(x, y));
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-isworldcellpassable"></a>
-## UO.IsWorldCellPassable
-
-[Українська](UO-Topic-world-geometry#uo-isworldcellpassable) · [Русский](RU-UO-Topic-world-geometry#uo-isworldcellpassable) · [English](EN-UO-Topic-world-geometry#uo-isworldcellpassable) · [Deutsch](DE-UO-Topic-world-geometry#uo-isworldcellpassable) · [Français](FR-UO-Topic-world-geometry#uo-isworldcellpassable) · [Italiano](IT-UO-Topic-world-geometry#uo-isworldcellpassable) · [Español](ES-UO-Topic-world-geometry#uo-isworldcellpassable) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-isworldcellpassable) · [日本語](JA-UO-Topic-world-geometry#uo-isworldcellpassable) · [한국어](KO-UO-Topic-world-geometry#uo-isworldcellpassable)
-
-<a name="uo-isworldcellpassable-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-dynamic UO.IsWorldCellPassable(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
-```
-
-Перевіряє один перехід у сусідню світову клітину та повертає прапор прохідності разом із висотою.
-
-<a name="uo-isworldcellpassable-параметри"></a>
-### Параметри
-
-- `CurrX` — обов’язкова світова координата X початкової клітинки. Ціле число 0..65535 у межах завантаженої карти; це не координата гампа.
-- `CurrY` — обов’язкова світова координата Y початкової клітинки. Ціле число 0..65535 у межах завантаженої карти; це не координата гампа.
-- `CurrZ` — Обов'язкова вихідна висота −128..127. Це висота світу, чи не номер поверху. Неприпустима висота відхиляється, не обрізається.
-- `DestX` — обов’язкова світова координата X цільової клітинки. Ціле число 0..65535 у межах завантаженої карти; це не координата гампа.
-- `DestY` — обов’язкова світова координата Y цільової клітинки. Ціле число 0..65535 у межах завантаженої карти; це не координата гампа.
-- `DestZ` — Обов'язковий вхідний запасний Z, зазвичай CurrZ. Це не var: змінна не змінюється і не ставить необхідний поверх. Розраховану висоту читайте із результату [1]. Цей Bridge завжди повертає свою висоту; аргумент необхідний сумісності з формою Pascal.
-- `WorldNum` — Обов'язковий номер картки: UO.WorldNum(). Перевіряється лише поточна картка з відомими розмірами; інша картка не завантажується.
-
-<a name="uo-isworldcellpassable-повернене-значення"></a>
-### Повернене значення
-
-Array з двох int: [0] - прохідність, 1 (умова виконано), 0 (умова не виконано); [1] - розрахована Z. Лише перший елемент логічний. Сам масив не можна порівнювати з true. Висота 0/негативна допустима; при [0]=0 висота не доводить досяжність. Відхилення аргументів повертає [0, CurrZ].
-
-<a name="uo-isworldcellpassable-поведінка"></a>
-### Поведінка
-
-- Немає руху, відкриття дверей, прицілу чи мережевих пакетів. Читається локальна геометрія; сервер може пізніше відхилити крок. Два запити можуть бачити різний стан.
-- Приймається сусідня клітина (різниця X/Y не більше 1). Більш далека мета, вихід за карту, відсутність персонажа/карти та IsDestroyed дають відмову до розрахунку. Для повноцінного маршруту використовуйте GetPathArray або NewMoveXY.
-- Однакові допустимі X/Y дають [1, CurrZ] без перевірки колізій: крок не потрібен. Це не перевірка можливості піти з клітки. Стан персонажа та чинні правила Pathfinder впливають на сусідній крок; без завантаженої геометрії може бути відхилений.
-
-<a name="uo-isworldcellpassable-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-isworldcellpassable-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
-
-```csharp
-object? result = UO.IsWorldCellPassable(UO.GetX(), UO.GetY(), UO.GetZ(), UO.GetX() + 1, UO.GetY(), UO.GetZ(), UO.WorldNum());
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
-
-<a name="uo-isworldcellpassable-1-перевірити-клітинку-на-схід---прямий-скрипт"></a>
-#### 1. Перевірити клітинку на схід - прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- x/y/z – вихідна позиція, x+1/y – сусідня клітина, шостий параметр z – запасний Z, останній – поточна карта. result[0] перевіряється до використання result[1].
-
-```csharp
-var x = UO.GetX();
-var y = UO.GetY();
-var z = UO.GetZ();
-var result = UO.IsWorldCellPassable(x,y,z,x+1,y,z,UO.WorldNum());
-if (Truth(Truth(result[0]) == true))
-{
-    UO.Print("Passable, Z=" + Convert.ToString(result[1]));
-}
-else
-{
-    UO.Print("Blocked");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-isworldcellpassable-2-прочитати-z-без-зміни-вхідного-аргументу--функція-сценарію"></a>
-#### 2. Прочитати Z без зміни вхідного аргументу – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- proposedZ залишається 0 після виклику. targetZ береться з result[1], а не з аргументу. У разі відмови приклад не робить висновків про висоту.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var x = UO.GetX();
-    var y = UO.GetY();
-    var z = UO.GetZ();
-    var proposedZ = 0;
-    var result = UO.IsWorldCellPassable(x, y, z, x, y + 1, proposedZ, UO.WorldNum());
-    if (Truth(result[0] == 1))
-    {
-        var targetZ = result[1];
-        UO.Print("Input=" + Convert.ToString(proposedZ) + "; result=" + Convert.ToString(targetZ));
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-isworldcellpassable-3-повна-функція-iscellopen---клас-сценарію"></a>
-#### 3. Повна функція IsCellOpen - клас сценарію
-
-**Параметри та порядок виконання:**
-
-- Повний помічник нижче Main приймає вихідні X/Y/Z, цільові X/Y та карту. Він додає обов'язковий шостий аргумент і повертає лише int 1/0, а не масив. Тому результат IsCellOpen можна порівнювати з true. Код не рухає персонажа.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var x = UO.GetX();
-        var y = UO.GetY();
-        var openCell = IsCellOpen(x, y, UO.GetZ(), x + 1, y + 1, UO.WorldNum());
-        if (Truth(Truth(openCell) == true))
-        {
-            UO.Print("Diagonal cell is locally passable");
-        }
-
-        return null;
-    }
-
-    dynamic IsCellOpen(dynamic x, dynamic y, dynamic z, dynamic toX, dynamic toY, dynamic map)
-    {
-        var cellResult = UO.IsWorldCellPassable(x, y, z, toX, toY, z, map);
-        if (Truth(ArrayLength(cellResult) != 2))
-        {
-            return 0;
-        }
-
-        return cellResult[0];
-    }
-
-    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-losoptions"></a>
-## UO.LOSOptions
-
-[Українська](UO-Topic-world-geometry#uo-losoptions) · [Русский](RU-UO-Topic-world-geometry#uo-losoptions) · [English](EN-UO-Topic-world-geometry#uo-losoptions) · [Deutsch](DE-UO-Topic-world-geometry#uo-losoptions) · [Français](FR-UO-Topic-world-geometry#uo-losoptions) · [Italiano](IT-UO-Topic-world-geometry#uo-losoptions) · [Español](ES-UO-Topic-world-geometry#uo-losoptions) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-losoptions) · [日本語](JA-UO-Topic-world-geometry#uo-losoptions) · [한국어](KO-UO-Topic-world-geometry#uo-losoptions)
-
-<a name="uo-losoptions-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-dynamic UO.LOSOptions();
-dynamic UO.LOSOptions(object? arg0);
-```
-
-Читає або зберігає локальну маску параметрів LOS runtime.
-
-<a name="uo-losoptions-параметри"></a>
-### Параметри
-
-- `value` - Необов'язковий int; без аргументу лише читання. У цій гілці діапазон та окремі біти не перевіряються. Молодший byte (value & 0xFF) вибирає алгоритм 1..4; інші значення молодшого byte в CheckLosCell використовують алгоритм 3. Алгоритми 1/2 блокують Wall та Impassable, 3 додатково NoShoot, а 4 включає NoShoot тільки з 0x200 і пропускає перешкоди Window тільки з 0x400. Сторінка 0x100 додатково перевіряє обидві бічні клітини кожного діагонального кроку променя за будь-якого обраного алгоритму. value=0 відключає додаткові CheckLosCell/діагональні перевірки, але BadLocations і CheckWorldStep залишаються. Наприклад 4+0x100+0x200+0x400 вибирає custom з трьома прапорами; setter зберігає вихідний int, не нормалізований алгоритм.
-
-<a name="uo-losoptions-повернене-значення"></a>
-### Повернене значення
-
-int — state.LosOptions після можливої зміни. Це код/маска параметрів, не bool і не результат перевірки видимості.
-
-<a name="uo-losoptions-поведінка"></a>
-### Поведінка
-
-- ExecuteClientApiCompatibility присвоює state.LosOptions за наявності аргументу і повертає це поле. Виклик не виконує CheckLOS та не перевіряє стіни.
-- Налаштування належить runtime. Вона не гарантує серверну видимість і не є способом переміщення через перешкоди.
-- У звичайному клієнтському host ці дані стану беруться з GetPersistentState менеджера та загальні для скриптів/чату/макросів одного світу/профілю, а не належать одному скрипту. Інший процес або явно окремий InjectionRuntimeState має інший стан. Завантаження/очищення профілю може його замінити; збережені serial все одно перевіряються по завантаженому світу.
-- Молодший byte (value & 0xFF) вибирає алгоритм 1..4; інші значення молодшого byte в CheckLosCell використовують алгоритм 3. Алгоритми 1/2 блокують Wall та Impassable, 3 додатково NoShoot, а 4 включає NoShoot тільки з 0x200 і пропускає перешкоди Window тільки з 0x400. Сторінка 0x100 додатково перевіряє обидві бічні клітини кожного діагонального кроку променя за будь-якого обраного алгоритму. value=0 відключає додаткові CheckLosCell/діагональні перевірки, але BadLocations і CheckWorldStep залишаються. Наприклад 4+0x100+0x200+0x400 вибирає custom з трьома прапорами; setter зберігає вихідний int, не нормалізований алгоритм.
-- Промінь ненульової довжини читає тільки поточну завантажену _world.Map/World.Map: через CheckWorldStep потрібні WorldNum == _world.MapIndex та живий Player.Pathfinder. Інший facet не завантажується та не запитується; немає карти/персонажу/pathfinder або крок недоступний - 0. Виняток однакових X/Y пропускає весь цикл клітин: при X/Y 0..65535, WorldNum в 0..255 і abs(Zfrom-Zto)<=20 повертає 1 навіть без завантаженої картки або з іншим номером картки. Це не доказ геометрії чи досяжності. Результат локальний, не розв'язання LOS сервера.
-- CheckLosCell обходить завантажені Land/Static/Multi/Item однієї клітини. Impassable Land блокує при abs(rayZ-land.Z)<=20. Прапори Static/Multi/Item діють лише в діапазоні tile.Z-2 .. tile.Z+max(1,Height)+2; дозволений custom Window пропускається до перевірки Wall/Impassable/NoShoot. Промінь X/Y використовує Bresenham, максимум 4096 кроків; Z береться з поверхонь CheckWorldStep, не інтерполюється до Zto, кінцевий допуск висоти - 20.
-
-<a name="uo-losoptions-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-losoptions-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
-
-```csharp
-object? result = UO.LOSOptions();
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
-
-<a name="uo-losoptions-1-прямий-виклик--прямий-скрипт"></a>
-#### 1. Прямий виклик – прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- Читає або зберігає локальну маску параметрів LOS runtime.
-
-```csharp
-UO.Print(UO.LOSOptions());
-```
-
-<a name="uo-losoptions-2-явний-варіант--функція-сценарію"></a>
-#### 2. Явний варіант – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- ExecuteClientApiCompatibility присвоює state.LosOptions за наявності аргументу і повертає це поле. Виклик не виконує CheckLOS та не перевіряє стіни.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.LOSOptions();
-    UO.Print(UO.LOSOptions(0));
-    UO.LOSOptions(before);
-    return null;
-}
-```
-
-<a name="uo-losoptions-3-повна-допоміжна-функція--клас-сценарію"></a>
-#### 3. Повна допоміжна функція – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- Налаштування належить runtime. Вона не гарантує серверну видимість і не є способом переміщення через перешкоди.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var original = UO.LOSOptions();
-        UO.LOSOptions(original);
-        UO.Print(Convert.ToString(UO.LOSOptions() == original));
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-privategettile"></a>
-## UO.PrivateGetTile
-
-[Українська](UO-Topic-world-geometry#uo-privategettile) · [Русский](RU-UO-Topic-world-geometry#uo-privategettile) · [English](EN-UO-Topic-world-geometry#uo-privategettile) · [Deutsch](DE-UO-Topic-world-geometry#uo-privategettile) · [Français](FR-UO-Topic-world-geometry#uo-privategettile) · [Italiano](IT-UO-Topic-world-geometry#uo-privategettile) · [Español](ES-UO-Topic-world-geometry#uo-privategettile) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-privategettile) · [日本語](JA-UO-Topic-world-geometry#uo-privategettile) · [한국어](KO-UO-Topic-world-geometry#uo-privategettile)
-
-<a name="uo-privategettile-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-string UO.PrivateGetTile(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-```
-
-Шукає перший graphic у заданому діапазоні у локальній клітині.
-
-<a name="uo-privategettile-параметри"></a>
-### Параметри
-
-- `x` - int світові координати поточної карти.
-- `y` - int світові координати поточної карти.
-- `unknown` — Legacy-параметр int зберігається в синтаксисі, але bridge його не використовує.
-- `minTile` - int включні межі graphic. Порядок не змінюється автоматично; minTile>maxTile не дає збігу.
-- `maxTile` - int включні межі graphic. Порядок не змінюється автоматично; minTile>maxTile не дає збігу.
-
-<a name="uo-privategettile-повернене-значення"></a>
-### Повернене значення
-
-string "0xXXXX" першого відповідного graphic; "0x0000" - немає збігу або карта не завантажена. Справжній graphic=0 також має цю виставу.
-
-<a name="uo-privategettile-поведінка"></a>
-### Поведінка
-
-- PrivateGetTile обходить TNext-ланцюжок всіх об'єктів клітини в порядку карти та порівнює graphic>=minTile && graphic<=maxTile. Не фільтрує лише Static і не враховує hue/висоти.
-- Немає Pathfinder/серверний запит. Для точної структурованої геометрії використовуйте GetWorldCell/ReadStaticsXY. Guard відсутньої карти повертає колишній no-match sentinel.
-
-<a name="uo-privategettile-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-privategettile-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
-
-```csharp
-var result = UO.PrivateGetTile(UO.GetX(), UO.GetY(), 0, 0, 65535);
-UO.Print("PrivateGetTile: " + Convert.ToString(result));
-```
-
-<a name="uo-privategettile-1-прямий-виклик--прямий-скрипт"></a>
-#### 1. Прямий виклик – прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- Шукає перший graphic у заданому діапазоні у локальній клітині.
-
-```csharp
-UO.Print(UO.PrivateGetTile(UO.GetX(), UO.GetY(), 0, 0, 65535));
-```
-
-<a name="uo-privategettile-2-явний-варіант--функція-сценарію"></a>
-#### 2. Явний варіант – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- PrivateGetTile обходить TNext-ланцюжок всіх об'єктів клітини в порядку карти та порівнює graphic>=minTile && graphic<=maxTile. Не фільтрує лише Static і не враховує hue/висоти.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    UO.Print(UO.PrivateGetTile(UO.GetX(), UO.GetY(), 0, 0x0E21, 0x0E21));
-    return null;
-}
-```
-
-<a name="uo-privategettile-3-повна-допоміжна-функція--клас-сценарію"></a>
-#### 3. Повна допоміжна функція – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- Немає Pathfinder/серверний запит. Для точної структурованої геометрії використовуйте GetWorldCell/ReadStaticsXY. Guard відсутньої карти повертає колишній no-match sentinel.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var tile = UO.PrivateGetTile(UO.GetX(), UO.GetY(), 0, 0, 65535);
-        if (Truth(tile != "0x0000"))
-        {
-            UO.Print(tile);
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-readstaticsxy"></a>
-## UO.ReadStaticsXY
-
-[Українська](UO-Topic-world-geometry#uo-readstaticsxy) · [Русский](RU-UO-Topic-world-geometry#uo-readstaticsxy) · [English](EN-UO-Topic-world-geometry#uo-readstaticsxy) · [Deutsch](DE-UO-Topic-world-geometry#uo-readstaticsxy) · [Français](FR-UO-Topic-world-geometry#uo-readstaticsxy) · [Italiano](IT-UO-Topic-world-geometry#uo-readstaticsxy) · [Español](ES-UO-Topic-world-geometry#uo-readstaticsxy) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-readstaticsxy) · [日本語](JA-UO-Topic-world-geometry#uo-readstaticsxy) · [한국어](KO-UO-Topic-world-geometry#uo-readstaticsxy)
-
-<a name="uo-readstaticsxy-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-dynamic UO.ReadStaticsXY(object? arg0, object? arg1, object? arg2);
-```
-
-Читає плоскі static запис поточної карти в клітці.
-
-<a name="uo-readstaticsxy-параметри"></a>
-### Параметри
-
-- `X` - int світові координати клітини.
-- `Y` - int світові координати клітини.
-- `WorldNum` - int номер поточної карти. Інша карта не підвантажується та дає порожній масив.
-
-<a name="uo-readstaticsxy-повернене-значення"></a>
-### Повернене значення
-
-Array int, трійки [graphic, Z, hue, graphic, Z, hue...]. Відсутність картки/незбігу WorldNum — порожній масив.
-
-<a name="uo-readstaticsxy-поведінка"></a>
-### Поведінка
-
-- Bridge.GetStaticTiles включає Static, Multi та Item з TNext-ланцюжка клітини; Land виключено. Це не Pascal-запис і не масив вкладених триелементних записів.
-- Кількість записів = ArrayLength(result)/3. Читаються лише завантажені дані; немає запитів невідомої геометрії серверу.
-
-<a name="uo-readstaticsxy-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-readstaticsxy-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Результат одного виклику виводиться в журнал. Число не перетворюється на `bool`; для масиву показано кількість елементів.
-
-```csharp
-object? result = UO.ReadStaticsXY(UO.GetX(), UO.GetY(), UO.WorldNum());
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
-
-<a name="uo-readstaticsxy-1-прямий-виклик--прямий-скрипт"></a>
-#### 1. Прямий виклик – прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- Читає плоскі static запис поточної карти в клітці.
-
-```csharp
-var records = UO.ReadStaticsXY(UO.GetX(), UO.GetY(), UO.WorldNum());
-UO.Print(UO.GetArrayLength(records) / 3);
-```
-
-<a name="uo-readstaticsxy-2-явний-варіант--функція-сценарію"></a>
-#### 2. Явний варіант – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- Bridge.GetStaticTiles включає Static, Multi та Item з TNext-ланцюжка клітини; Land виключено. Це не Pascal-запис і не масив вкладених триелементних записів.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var records = UO.ReadStaticsXY(UO.GetX(), UO.GetY(), UO.WorldNum());
-    if (Truth(UO.GetArrayLength(records) >= 3))
-    {
-        UO.Print(records[0]);
-        UO.Print(records[1]);
-        UO.Print(records[2]);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-readstaticsxy-3-повна-допоміжна-функція--клас-сценарію"></a>
-#### 3. Повна допоміжна функція – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- Кількість записів = ArrayLength(result)/3. Читаються лише завантажені дані; немає запитів невідомої геометрії серверу.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var map = UO.WorldNum();
-        var records = UO.ReadStaticsXY(UO.GetX(), UO.GetY(), map);
-        var i = 0;
-        while (Truth(i + 2 < UO.GetArrayLength(records)))
-        {
-            UO.Print(Convert.ToString(records[i]) + " " + Convert.ToString(records[i + 1]) + " " + Convert.ToString(records[i + 2]));
-            i = i + 3;
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

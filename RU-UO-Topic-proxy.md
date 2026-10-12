@@ -111,8 +111,8 @@ return UO.ProxyIP();
 - В массиве два разрешённых адреса с точным совпадением. Цикл сравнивает настроенное имя только при UseProxy == 1 и возвращает 1 при совпадении, иначе 0. Замените имена своими. Это проверка настройки, а не подлинности удалённого прокси.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] allowed = new dynamic[checked((int)(1) + 1)];
     allowed[0] = "proxy.example.invalid";
@@ -147,7 +147,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequireRoute получает address="proxy.example.invalid", port=1080. Проверяет все три настройки до UO.Connect. Несовпадение даёт 0 без подключения. Совпадение запрашивает подключение и даёт 1; это запрос, а не подтверждение входа в игру. Замените обе заглушки; UO.Connected проверяйте отдельно.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -164,7 +164,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequireRoute("proxy.example.invalid", 1080);
         return null;
@@ -189,6 +189,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-proxyip-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-proxyip-uoproxyip--uoproxyip"></a>
+#### `UO.ProxyIP()` — `UO.ProxyIP()`
+
+**Параметры:** Параметров нет.
+
+**Результат:** `dynamic` / `Any`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-5#helper-553e956dc1c03feb).
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "proxyip": return new InjectionValue((bridge as IProxyMetadataBridge)?.ProxyAddress ?? string.Empty);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -257,8 +281,8 @@ return UO.ProxyPort();
 - RouteLabel строит подпись настроенного маршрута: адрес:порт либо "direct" для прямого соединения. Логин и пароль не читаются.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     return RouteLabel();
     return null;
@@ -285,7 +309,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequireRoute получает address="proxy.example.invalid", port=1080. Проверяет все три настройки до UO.Connect. Несовпадение даёт 0 без подключения. Совпадение запрашивает подключение и даёт 1; это запрос, а не подтверждение входа в игру. Замените обе заглушки; UO.Connected проверяйте отдельно.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -302,7 +326,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequireRoute("proxy.example.invalid", 1080);
         return null;
@@ -327,6 +351,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-proxyport-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-proxyport-uoproxyport--uoproxyport"></a>
+#### `UO.ProxyPort()` — `UO.ProxyPort()`
+
+**Параметры:** Параметров нет.
+
+**Результат:** `dynamic` / `Any`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-9#helper-9bb9af5afb96e1a3).
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "proxyport": return new InjectionValue((bridge as IProxyMetadataBridge)?.ProxyPort ?? 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -395,8 +443,8 @@ return UO.UseProxy();
 - RouteLabel строит подпись настроенного маршрута: адрес:порт либо "direct" для прямого соединения. Логин и пароль не читаются.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     return RouteLabel();
     return null;
@@ -423,7 +471,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequireRoute получает address="proxy.example.invalid", port=1080. Проверяет все три настройки до UO.Connect. Несовпадение даёт 0 без подключения. Совпадение запрашивает подключение и даёт 1; это запрос, а не подтверждение входа в игру. Замените обе заглушки; UO.Connected проверяйте отдельно.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -440,7 +488,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequireRoute("proxy.example.invalid", 1080);
         return null;
@@ -465,3 +513,27 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-useproxy-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-useproxy-uouseproxy--uouseproxy"></a>
+#### `UO.UseProxy()` — `UO.UseProxy()`
+
+**Параметры:** Параметров нет.
+
+**Результат:** `dynamic` / `Any`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-D#helper-d6e629239f63f115).
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "useproxy": return new InjectionValue((bridge as IProxyMetadataBridge)?.UsesProxy == true ? 1 : 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

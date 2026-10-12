@@ -119,21 +119,21 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Without arguments, enables the selection of a land or static tile and reveals information about the selected tile. An item or character is not considered such a tile. The form with coordinates displays information about the cell of the current map in the log; without interactive selection, the character's coordinates are used.
 
 <a id="api-uo-isminetile"></a>
-### [UO.IsMineTile](EN-UO-Topic-world-geometry#uo-isminetile)
+### [UO.IsMineTile](EN-UO-Topic-world-geometry-Part-2#uo-isminetile)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-istreetile"></a>
-### [UO.IsTreeTile](EN-UO-Topic-world-geometry#uo-istreetile)
+### [UO.IsTreeTile](EN-UO-Topic-world-geometry-Part-2#uo-istreetile)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-iswatertile"></a>
-### [UO.IsWaterTile](EN-UO-Topic-world-geometry#uo-iswatertile)
+### [UO.IsWaterTile](EN-UO-Topic-world-geometry-Part-2#uo-iswatertile)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -147,14 +147,14 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-privategettile"></a>
-### [UO.PrivateGetTile](EN-UO-Topic-world-geometry#uo-privategettile)
+### [UO.PrivateGetTile](EN-UO-Topic-world-geometry-Part-2#uo-privategettile)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-readstaticsxy"></a>
-### [UO.ReadStaticsXY](EN-UO-Topic-world-geometry#uo-readstaticsxy)
+### [UO.ReadStaticsXY](EN-UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 

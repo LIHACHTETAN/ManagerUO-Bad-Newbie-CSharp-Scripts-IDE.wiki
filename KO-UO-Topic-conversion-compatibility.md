@@ -116,8 +116,8 @@ UO.BoxHack();
 - 호환성 절차는 게임 세계를 바꾸지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     CompatibilityNotice();
     return null;
@@ -137,7 +137,7 @@ void CompatibilityNotice()
 - 진단 메시지 후에 실행이 계속됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -154,7 +154,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.BoxHack();
         UO.Print("continued");
@@ -162,6 +162,39 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-boxhack-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-boxhack-uoboxhack--uoboxhack"></a>
+#### `UO.BoxHack()` — `UO.BoxHack()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-4#helper-42d052e9ec1072e3).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "boxhack":
+
+                case "fixtalk":
+
+                case "fixwalk":
+
+                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -174,7 +207,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-dynamic UO.EUO2ID(object? arg0);
+dynamic UO.EUO2ID(object? euo);
 ```
 
 A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니다.
@@ -182,7 +215,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 <a name="uo-euo2id-매개변수"></a>
 ### 매개변수
 
-- `EUO` — EasyUO 문자열/값. 문자는 대문자로 변환됩니다. 문자가 아닌 문자는 건너뜁니다.
+- `euo` — EasyUO 문자열/값. 문자는 대문자로 변환됩니다. 문자가 아닌 문자는 건너뜁니다.
 
 <a name="uo-euo2id-반환값"></a>
 ### 반환값
@@ -231,8 +264,8 @@ UO.Print(Convert.ToString(value));
 - 대소문자는 중요하지 않습니다. 하이픈과 느낌표는 건너뜁니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.EUO2ID("b-!");
     UO.Print(Convert.ToString(value));
@@ -248,7 +281,7 @@ async Task<object?> RunScenarioAsync()
 - 코드 0; 결과는 발견된 개체를 나타내지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -265,7 +298,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.EUO2ID("A");
         UO.Print(Convert.ToString(value));
@@ -273,6 +306,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-euo2id-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-euo2id-uoeuo2ideuo--uoeuo2idany"></a>
+#### `UO.EUO2ID(euo)` — `UO.EUO2ID(Any)`
+
+**매개변수:** `euo` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-B#helper-b32bf6513d81c2d9).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](KO-Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "euo2id":
+
+                case "euo2type": return new InjectionValue(DecodeEasyUoId(Text(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -285,7 +346,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-string UO.EUO2Inj(object? arg0);
+string UO.EUO2Inj(object? easyValue);
 ```
 
 A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니다.
@@ -342,8 +403,8 @@ UO.Print(Convert.ToString(value));
 - 대소문자는 중요하지 않습니다. 하이픈과 느낌표는 건너뜁니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.EUO2Inj("b-!");
     UO.Print(Convert.ToString(value));
@@ -359,7 +420,7 @@ async Task<object?> RunScenarioAsync()
 - 코드 0; 결과는 발견된 개체를 나타내지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -376,7 +437,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.EUO2Inj("A");
         UO.Print(Convert.ToString(value));
@@ -384,6 +445,52 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-euo2inj-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-euo2inj-uoeuo2injeasyvalue--uoeuo2injany"></a>
+#### `UO.EUO2Inj(easyValue)` — `UO.EUO2Inj(Any)`
+
+**매개변수:** `easyValue` (Any)
+
+**결과:** `string` / `String`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.EUO2Inj`](KO-Runtime-Helpers-7#helper-799f5b754d15a611).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `easyValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](KO-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(unchecked((int)value))`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public string EUO2Inj(InjectionValue easyValue)
+
+        {
+
+            uint value = 0;
+
+            foreach (char c in easyValue.ToString().ToUpperInvariant())
+
+            {
+
+                if (c < 'A' || c > 'Z')
+
+                    continue;
+
+                value = unchecked(value * 26 + (uint)(c - 'A'));
+
+            }
+
+            return NumberConversions.ToHex(unchecked((int)value));
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -396,7 +503,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-dynamic UO.EUO2Type(object? arg0);
+dynamic UO.EUO2Type(object? euo);
 ```
 
 A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니다.
@@ -404,7 +511,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 <a name="uo-euo2type-매개변수"></a>
 ### 매개변수
 
-- `EUO` — EasyUO 문자열/값. 문자는 대문자로 변환됩니다. 문자가 아닌 문자는 건너뜁니다.
+- `euo` — EasyUO 문자열/값. 문자는 대문자로 변환됩니다. 문자가 아닌 문자는 건너뜁니다.
 
 <a name="uo-euo2type-반환값"></a>
 ### 반환값
@@ -453,8 +560,8 @@ UO.Print(Convert.ToString(value));
 - 대소문자는 중요하지 않습니다. 하이픈과 느낌표는 건너뜁니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.EUO2Type("b-!");
     UO.Print(Convert.ToString(value));
@@ -470,7 +577,7 @@ async Task<object?> RunScenarioAsync()
 - 코드 0; 결과는 발견된 개체를 나타내지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -487,7 +594,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.EUO2Type("A");
         UO.Print(Convert.ToString(value));
@@ -495,6 +602,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-euo2type-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-euo2type-uoeuo2typeeuo--uoeuo2typeany"></a>
+#### `UO.EUO2Type(euo)` — `UO.EUO2Type(Any)`
+
+**매개변수:** `euo` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-C#helper-ce33b78a55472106).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](KO-Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "euo2id":
+
+                case "euo2type": return new InjectionValue(DecodeEasyUoId(Text(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -507,7 +642,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-int UO.Hex2Int(object? arg0);
+int UO.Hex2Int(object? value);
 ```
 
 숫자 값이나 숫자 텍스트를 int로 변환합니다.
@@ -564,8 +699,8 @@ UO.Print(UO.Hex2Int("0x40001234"));
 - 이름에도 불구하고 10진수 텍스트가 허용됩니다. 잘못된 텍스트는 FormatException을 제공하고, 지원되지 않는 유형은 InvalidCastException를 제공합니다. 오버플로 double—변환 오류.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.Hex2Int("255"));
     UO.Print(UO.Hex2Int("0xFFFFFFFF"));
@@ -581,7 +716,7 @@ async Task<object?> RunScenarioAsync()
 - 역방향 서식은 UO.Int2Hex입니다. 변환은 객체의 존재를 증명하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -598,7 +733,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var number = UO.Hex2Int("0x000000FF");
         UO.Print(UO.Int2Hex(number));
@@ -606,6 +741,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-hex2int-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-hex2int-uohex2intvalue--uohex2intany"></a>
+#### `UO.Hex2Int(value)` — `UO.Hex2Int(Any)`
+
+**매개변수:** `value` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Hex2Int`](KO-Runtime-Helpers-A#helper-a02791b3a003926a).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int Hex2Int(InjectionValue value) => NumberConversions.ToInt(value);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -618,7 +778,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-string UO.Inj2EUO(object? arg0);
+string UO.Inj2EUO(object? serialValue);
 ```
 
 EasyUO의 경우 32비트 숫자 serial를 문자 A..Z로 인코딩합니다.
@@ -675,8 +835,8 @@ UO.Print(UO.Inj2EUO(0));
 - 알고리즘은 문자 A + 값 % 26를 왼쪽에 삽입하고 uint를 26로 0으로 나눕니다. 이는 Excel A1 열 번호가 아닌 프로젝트 자체 변환입니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.Inj2EUO(26));
     UO.Print(UO.Inj2EUO(25));
@@ -692,7 +852,7 @@ async Task<object?> RunScenarioAsync()
 - EUO2Inj는 16진수 문자열로 역변환을 수행합니다. 인코딩은 객체를 생성하지 않으며 클라이언트에서 객체를 요청하지도 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -709,7 +869,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.Hex2Int("0x40001234");
         var encoded = UO.Inj2EUO(value);
@@ -719,6 +879,55 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-inj2euo-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-inj2euo-uoinj2euoserialvalue--uoinj2euoany"></a>
+#### `UO.Inj2EUO(serialValue)` — `UO.Inj2EUO(Any)`
+
+**매개변수:** `serialValue` (Any)
+
+**결과:** `string` / `String`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Inj2EUO`](KO-Runtime-Helpers-7#helper-747d9022e3296b9e).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(serialValue)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public string Inj2EUO(InjectionValue serialValue)
+
+        {
+
+            uint value = unchecked((uint)NumberConversions.ToInt(serialValue));
+
+            if (value == 0)
+
+                return "A";
+
+            var result = new StringBuilder();
+
+            while (value > 0)
+
+            {
+
+                result.Insert(0, (char)('A' + value % 26));
+
+                value /= 26;
+
+            }
+
+            return result.ToString();
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -731,7 +940,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-string UO.Int2Hex(object? arg0);
+string UO.Int2Hex(object? value);
 ```
 
 int 형식을 16진수 serial 문자열로 지정합니다.
@@ -788,8 +997,8 @@ UO.Print(UO.Int2Hex(1073746484));
 - NumberConversions.ToInt가 변환을 수행한 다음 ToHex가 X8 형식을 사용합니다. 예를 들어 -1는 "0xFFFFFFFF"를 제공합니다. 잘못된 숫자 텍스트로 인해 오류가 발생합니다. 이것은 serial의 존재 여부를 테스트하는 것이 아닙니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.Int2Hex(-1));
     return null;
@@ -804,7 +1013,7 @@ async Task<object?> RunScenarioAsync()
 - 숫자를 표현하려면 변환만으로 충분합니다. 물체의 존재 여부는 UO.Exists로 별도로 확인됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -821,7 +1030,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var encoded = UO.Int2Hex(255);
         UO.Print(encoded);
@@ -830,6 +1039,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-int2hex-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-int2hex-uoint2hexvalue--uoint2hexany"></a>
+#### `UO.Int2Hex(value)` — `UO.Int2Hex(Any)`
+
+**매개변수:** `value` (Any)
+
+**결과:** `string` / `String`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Int2Hex`](KO-Runtime-Helpers-1#helper-19f8a4eace7437b6).
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](KO-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(NumberConversions.ToInt(value))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public string Int2Hex(InjectionValue value) => NumberConversions.ToHex(NumberConversions.ToInt(value));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -842,7 +1077,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-int UO.ScanInt(object? arg0, object? arg1);
+int UO.ScanInt(object? textValue, object? startValue);
 ```
 
 문자열의 position에서 시작하여 첫 번째 부호 있는 double/hex 숫자를 찾습니다.
@@ -900,8 +1135,8 @@ UO.Print(UO.ScanInt("gold=123", 0));
 - Regex.Match는 하위 문자열(시작)에 적용됩니다. 첫 번째 일치 항목이 TryStr2Int 변환에 실패하면 다음 숫자는 검색되지 않습니다. .5와 같은 분수 부분은 숫자 토큰에 포함되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.ScanInt("-7 0xFF", 3));
     return null;
@@ -916,7 +1151,7 @@ async Task<object?> RunScenarioAsync()
 - 음수 시작은 0가 되고 줄 끝 이후의 시작은 text.Length가 되며 결과는 0입니다. 원래 줄은 변경되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -933,7 +1168,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = "count=0x20";
         var amount = UO.ScanInt(text, 6);
@@ -942,6 +1177,45 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-scanint-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-scanint-uoscaninttextvalue-startvalue--uoscanintanyany"></a>
+#### `UO.ScanInt(textValue, startValue)` — `UO.ScanInt(Any,Any)`
+
+**매개변수:** `textValue` (Any), `startValue` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ScanInt`](KO-Runtime-Helpers-9#helper-93aa1a3abe2b81ca).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `textValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(startValue)`.
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](KO-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(match.Value, out int value)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int ScanInt(InjectionValue textValue, InjectionValue startValue)
+
+        {
+
+            string text = textValue.ToString() ?? string.Empty;
+
+            int start = Math.Max(0, Math.Min(text.Length, NumberConversions.ToInt(startValue)));
+
+            Match match = Regex.Match(text.Substring(start), @"[-+]?(?:0[xX][0-9A-Fa-f]+|\d+)", RegexOptions.CultureInvariant);
+
+            return match.Success && NumberConversions.TryStr2Int(match.Value, out int value) ? value : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -954,7 +1228,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.ShutdownWindows(object? arg0);
+void UO.ShutdownWindows(object? state);
 ```
 
 스크립트에서 Windows를 종료하려는 시도를 항상 거부합니다.
@@ -1009,8 +1283,8 @@ UO.ShutdownWindows(0);
 - ExecuteLegacyManualAlias는 즉시 예외를 발생시킵니다. 종료, 재부팅 또는 외부 프로세스 시작이 수행되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ShutdownWindows(1);
     return null;
@@ -1025,7 +1299,7 @@ async Task<object?> RunScenarioAsync()
 - 세 가지 예제 모두 의도적으로 금지된 호출을 표시하고 실행 시 실패합니다. 성공적인 종료를 위한 조건으로 사용할 수 없습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1042,7 +1316,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print("The next command is expected to fail");
         UO.ShutdownWindows(0);
@@ -1050,3 +1324,29 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-shutdownwindows-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-shutdownwindows-uoshutdownwindowsstate--uoshutdownwindowsany"></a>
+#### `UO.ShutdownWindows(state)` — `UO.ShutdownWindows(Any)`
+
+**매개변수:** `state` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-1#helper-1a75130fcbd459ed).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "shutdownwindows":
+
+                    throw new NativeSubrutineException("shutdownwindows is intentionally blocked: scripts may not shut down Windows.");
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

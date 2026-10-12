@@ -72,7 +72,7 @@ UO.GlobalChatSendMsg("Hello");
 ### C# 簽章
 
 ```csharp
-void UO.AddChatUserIgnore(object? arg0);
+void UO.AddChatUserIgnore(object? userName);
 ```
 
 將寄件者姓名新增至本機日誌訊息過濾清單。過濾器在此客戶端上運行，不會向伺服器發送請求。
@@ -80,7 +80,7 @@ void UO.AddChatUserIgnore(object? arg0);
 <a name="uo-addchatuserignore-參數"></a>
 ### 參數
 
-- `UserName` 是日誌發送者的名稱。空值或包含空格的值將被忽略；邊緣空間被移除。
+- `userName` 是日誌發送者的名稱。空值或包含空格的值將被忽略；邊緣空間被移除。
 
 <a name="uo-addchatuserignore-傳回值"></a>
 ### 傳回值
@@ -128,8 +128,8 @@ UO.AddChatUserIgnore("ExampleVendor");
 - 透過字串變數傳遞名稱。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var sender = "ExampleVendor";
     UO.AddChatUserIgnore(sender);
@@ -145,7 +145,7 @@ async Task<object?> RunScenarioAsync()
 - 將兩個名字加入本地過濾器；該呼叫不會在伺服器上阻止它們。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -162,7 +162,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddChatUserIgnore("ExampleVendor");
         UO.AddChatUserIgnore("ExamplePlayer");
@@ -170,6 +170,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addchatuserignore-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-addchatuserignore-uoaddchatuserignoreusername--uoaddchatuserignoreany"></a>
+#### `UO.AddChatUserIgnore(userName)` — `UO.AddChatUserIgnore(Any)`
+
+**參數:** `userName` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-09563d39850bb9de).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddChatUserIgnore`](ZH-TW-Runtime-Helpers-6#helper-6aed3108867cf0c8): `bridge.AddChatUserIgnore(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "addchatuserignore": bridge.AddChatUserIgnore(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -238,8 +264,8 @@ UO.Bow();
 - 在發送操作之前檢查連接。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Connected()))
     {
@@ -260,7 +286,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 完全聲明的過程會調度相同的操作。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -277,7 +303,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         Greet();
         return null;
@@ -289,6 +315,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-bow-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-bow-uobow--uobow"></a>
+#### `UO.Bow()` — `UO.Bow()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-B#helper-b5c49ece93be294e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Bow`](ZH-TW-Runtime-Helpers-7#helper-7e1c42317e683b25): `bridge.Bow()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "bow": bridge.Bow(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -357,8 +408,8 @@ UO.ClearChatUserIgnore();
 - 代表供應商重新啟用訊息顯示。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddChatUserIgnore("Vendor");
     UO.ClearChatUserIgnore();
@@ -374,7 +425,7 @@ async Task<object?> RunScenarioAsync()
 - 清除空集是可以接受的，並且不會建立新設定。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -391,7 +442,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearChatUserIgnore();
         UO.ClearChatUserIgnore();
@@ -399,6 +450,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearchatuserignore-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-clearchatuserignore-uoclearchatuserignore--uoclearchatuserignore"></a>
+#### `UO.ClearChatUserIgnore()` — `UO.ClearChatUserIgnore()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-5#helper-55c3395fc29a09fc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearChatUserIgnore`](ZH-TW-Runtime-Helpers-D#helper-df67821e71bcc138): `bridge.ClearChatUserIgnore()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "clearchatuserignore": bridge.ClearChatUserIgnore(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -411,7 +487,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.EmoteAction(object? arg0);
+void UO.EmoteAction(object? action);
 ```
 
 將角色動作/動畫字串名稱傳送到GameActions.EmoteAction。
@@ -467,8 +543,8 @@ UO.EmoteAction("bow");
 - 動作名稱 salute 已傳遞。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.EmoteAction("salute");
     return null;
@@ -483,7 +559,7 @@ async Task<object?> RunScenarioAsync()
 - 傳遞操作字串時不指派物件目標。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -500,7 +576,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var action = "bow";
         UO.EmoteAction(action);
@@ -508,6 +584,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-emoteaction-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-emoteaction-uoemoteactionaction--uoemoteactionany"></a>
+#### `UO.EmoteAction(action)` — `UO.EmoteAction(Any)`
+
+**參數:** `action` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-B#helper-b444e90bbe174b77).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EmoteAction`](ZH-TW-Runtime-Helpers-5#helper-51064afdc3c824fd): `bridge.EmoteAction(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "emoteaction": bridge.EmoteAction(Text(0)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -521,7 +623,7 @@ class ScriptScenario
 
 ```csharp
 void UO.FilterSpeech();
-void UO.FilterSpeech(object? arg0);
+void UO.FilterSpeech(object? enabled);
 ```
 
 啟用或停用客戶端語音過濾器。
@@ -577,8 +679,8 @@ UO.FilterSpeech();
 - 顯式的 0 會關閉客戶端過濾器。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.FilterSpeech(0);
     return null;
@@ -593,7 +695,7 @@ async Task<object?> RunScenarioAsync()
 - 過濾器開啟並明顯返回到關閉狀態。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -610,7 +712,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.FilterSpeech(1);
         UO.FilterSpeech(0);
@@ -618,6 +720,50 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-filterspeech-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-filterspeech-uofilterspeech--uofilterspeech"></a>
+#### `UO.FilterSpeech()` — `UO.FilterSpeech()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-E#helper-e816ec42616b9761).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSpeechFilter`](ZH-TW-Runtime-Helpers-8#helper-86f8746f23acdc2f): `bridge.SetSpeechFilter(state.SpeechFilter)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "filterspeech": state.SpeechFilter = arguments.Length == 0 || Arg(0) != 0 ? 1 : 0; bridge.SetSpeechFilter(state.SpeechFilter); break;
+```
+
+<a name="uo-filterspeech-uofilterspeechenabled--uofilterspeechany"></a>
+#### `UO.FilterSpeech(enabled)` — `UO.FilterSpeech(Any)`
+
+**參數:** `enabled` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-E#helper-e816ec42616b9761).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSpeechFilter`](ZH-TW-Runtime-Helpers-8#helper-86f8746f23acdc2f): `bridge.SetSpeechFilter(state.SpeechFilter)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "filterspeech": state.SpeechFilter = arguments.Length == 0 || Arg(0) != 0 ? 1 : 0; bridge.SetSpeechFilter(state.SpeechFilter); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -686,8 +832,8 @@ UO.FixTalk();
 - 相容性程式不會改變遊戲世界。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     CompatibilityNotice();
     return null;
@@ -707,7 +853,7 @@ void CompatibilityNotice()
 - 診斷訊息出現後，繼續執行。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -724,7 +870,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.FixTalk();
         UO.Print("continued");
@@ -732,6 +878,39 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-fixtalk-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-fixtalk-uofixtalk--uofixtalk"></a>
+#### `UO.FixTalk()` — `UO.FixTalk()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-0#helper-0801ea8753b9905a).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "boxhack":
+
+                case "fixtalk":
+
+                case "fixwalk":
+
+                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -801,8 +980,8 @@ UO.Print(UO.GlobalChatActiveChannel());
 - 讀取ChatManager.CurrentChannelName。空行——没有名称，没有错误代码；通道本身未进入。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var channel = UO.GlobalChatActiveChannel();
     if (Truth(Len(channel) > 0))
@@ -825,7 +1004,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 讀取目前本地狀態。沒有軟體包、目標或自動更新；個別讀取可能會看到不同的狀態。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -842,7 +1021,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.GlobalChatActiveChannel();
         UO.Wait(500);
@@ -853,6 +1032,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-globalchatactivechannel-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-globalchatactivechannel-uoglobalchatactivechannel--uoglobalchatactivechannel"></a>
+#### `UO.GlobalChatActiveChannel()` — `UO.GlobalChatActiveChannel()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#helper-f699f03db152709c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatActiveChannel`](ZH-TW-Runtime-Helpers-1#helper-1d3bf3541ea9ea75): `bridge.GlobalChatActiveChannel()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "globalchatactivechannel": return new InjectionValue(bridge.GlobalChatActiveChannel());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -923,8 +1127,8 @@ UO.Print(UO.GetArrayLength(channels));
 - Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。該列表對於客戶端來說是已知的，並且在伺服器更新之前可能不完整。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var channels = UO.GlobalChatChannelsList();
     if (Truth(UO.GetArrayLength(channels) > 0))
@@ -946,7 +1150,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 讀取目前本地狀態。沒有軟體包、目標或自動更新；個別讀取可能會看到不同的狀態。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -963,7 +1167,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.GlobalChatChannelsList();
         UO.Wait(500);
@@ -974,6 +1178,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-globalchatchannelslist-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-globalchatchannelslist-uoglobalchatchannelslist--uoglobalchatchannelslist"></a>
+#### `UO.GlobalChatChannelsList()` — `UO.GlobalChatChannelsList()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-A#helper-ab8887dbb9e34da5).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](ZH-TW-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GlobalChatChannels())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatChannels`](ZH-TW-Runtime-Helpers-1#helper-118ee599099eb245): `bridge.GlobalChatChannels()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "globalchatchannelslist": return StringArray(bridge.GlobalChatChannels());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -986,7 +1216,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.GlobalChatJoinChannel(object? arg0);
+void UO.GlobalChatJoinChannel(object? chName);
 ```
 
 請求進入全球聊天頻道。
@@ -994,7 +1224,7 @@ void UO.GlobalChatJoinChannel(object? arg0);
 <a name="uo-globalchatjoinchannel-參數"></a>
 ### 參數
 
-- `ChName` — 透過 ToString 發送文字；儲存為已傳送。
+- `chName` — 透過 ToString 發送文字；儲存為已傳送。
 
 <a name="uo-globalchatjoinchannel-傳回值"></a>
 ### 傳回值
@@ -1043,8 +1273,8 @@ UO.GlobalChatJoinChannel("General");
 - 傳送具有給定頻道名稱的 Send_ChatJoinCommand。頻道的存在和進入權限由伺服器決定。單獨讀取本機活動通道的名稱。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var message = "General";
     if (Truth(UO.IsOnline()))
@@ -1066,7 +1296,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge 在遊戲串流上發送請求。伺服器規則適用；沒有內建的等待確認。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1083,7 +1313,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         SendText("General");
         return null;
@@ -1101,6 +1331,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-globalchatjoinchannel-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-globalchatjoinchannel-uoglobalchatjoinchannelchname--uoglobalchatjoinchannelany"></a>
+#### `UO.GlobalChatJoinChannel(chName)` — `UO.GlobalChatJoinChannel(Any)`
+
+**參數:** `chName` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-2#helper-22e59a9eced3b948).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatJoin`](ZH-TW-Runtime-Helpers-8#helper-8dde0acad3ce0eab): `bridge.GlobalChatJoin(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "globalchatjoinchannel": bridge.GlobalChatJoin(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1170,8 +1426,8 @@ UO.GlobalChatLeaveChannel();
 - GlobalChatLeave 發送Send_ChatLeaveChannelCommand。聊天資料處理完畢後，本地頻道名稱會改變。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.GlobalChatActiveChannel());
     UO.GlobalChatLeaveChannel();
@@ -1187,7 +1443,7 @@ async Task<object?> RunScenarioAsync()
 - 在範例中，UO.Wait僅指定腳本暫停；暫停的結束並不能證明伺服器已經完成了請求。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1204,7 +1460,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GlobalChatLeaveChannel();
         UO.Wait(500);
@@ -1213,6 +1469,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-globalchatleavechannel-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-globalchatleavechannel-uoglobalchatleavechannel--uoglobalchatleavechannel"></a>
+#### `UO.GlobalChatLeaveChannel()` — `UO.GlobalChatLeaveChannel()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#helper-f22f86662f5910e3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatLeave`](ZH-TW-Runtime-Helpers-A#helper-a07dd956e0152d3b): `bridge.GlobalChatLeave()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "globalchatleavechannel": bridge.GlobalChatLeave(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1225,7 +1506,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.GlobalChatSendMsg(object? arg0);
+void UO.GlobalChatSendMsg(object? msgText);
 ```
 
 向全域聊天發送訊息。
@@ -1233,7 +1514,7 @@ void UO.GlobalChatSendMsg(object? arg0);
 <a name="uo-globalchatsendmsg-參數"></a>
 ### 參數
 
-- `MsgText` — 透過 ToString 發送文字；儲存為已傳送。
+- `msgText` — 透過 ToString 發送文字；儲存為已傳送。
 
 <a name="uo-globalchatsendmsg-傳回值"></a>
 ### 傳回值
@@ -1282,8 +1563,8 @@ UO.GlobalChatSendMsg("Hello");
 - 發送帶有傳輸文字的 Send_ChatMessageCommand。通道使用客戶端/伺服器聊天狀態；團隊本身不選擇頻道。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var message = "Hello";
     if (Truth(UO.IsOnline()))
@@ -1305,7 +1586,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge 在遊戲串流上發送請求。伺服器規則適用；沒有內建的等待確認。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1322,7 +1603,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         SendText("Hello");
         return null;
@@ -1341,6 +1622,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-globalchatsendmsg-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-globalchatsendmsg-uoglobalchatsendmsgmsgtext--uoglobalchatsendmsgany"></a>
+#### `UO.GlobalChatSendMsg(msgText)` — `UO.GlobalChatSendMsg(Any)`
+
+**參數:** `msgText` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-6#helper-6a1f49a0b42e2c49).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatSend`](ZH-TW-Runtime-Helpers-F#helper-f754b355dd89436c): `bridge.GlobalChatSend(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "globalchatsendmsg": bridge.GlobalChatSend(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-msg"></a>
@@ -1352,7 +1659,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.Msg(object? arg0);
+void UO.Msg(object? message);
 ```
 
 顯示有​​關腳本進度或停止條件的本機訊息。你可以看到它，而不是其他玩家。
@@ -1410,8 +1717,8 @@ UO.Msg("Processed item entries: " + Convert.ToString(processed));
 - 讀取角色的體重和最大值。零/未知的最大值不被視為過載。如果重量 >= 最大值，則列印一行並 Main 結束；物品不會被丟棄。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -1435,7 +1742,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main 記住重量，等待 1000 毫秒，並呼叫完全宣告的 ReportWeight。助手僅在重量變化時進行列印，並返回新的重量以供下一次檢查。它本身不會創建無限循環。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1452,7 +1759,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -1473,6 +1780,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-msg-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-msg-uomsgmessage--uomsgstring"></a>
+#### `UO.Msg(message)` — `UO.Msg(String)`
+
+**參數:** `message` (String)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Msg`](ZH-TW-Runtime-Helpers-0#helper-0153fb60b97570b9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`](ZH-TW-Runtime-Helpers-A#helper-a346bde8beea23df): `bridge.ServerPrint(message)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void Msg(string message) => bridge.ServerPrint(message);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1542,8 +1874,8 @@ UO.Salute();
 - Salute 透過 Invoke 呼叫 GameActions.EmoteAction("salute")。這是一個角色動作，而不是UO.Say文本。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsOnline()))
     {
@@ -1564,7 +1896,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 在範例中，UO.Wait僅指定腳本暫停；暫停的結束並不能證明伺服器已經完成了請求。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1581,7 +1913,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Salute();
         UO.Wait(1000);
@@ -1590,6 +1922,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-salute-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-salute-uosalute--uosalute"></a>
+#### `UO.Salute()` — `UO.Salute()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-B#helper-b3399a6a704b1b77).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Salute`](ZH-TW-Runtime-Helpers-8#helper-8bbd2de8d27cc8d9): `bridge.Salute()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "salute": bridge.Salute(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1602,7 +1959,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.Say(object? arg0);
+void UO.Say(object? message);
 ```
 
 將角色的正常語音傳送到伺服器：例如，向銀行家發送地址或向寵物發送命令。
@@ -1662,8 +2019,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - petName是你的寵物的名字，這裡是Shadow。它組成了一行《Shadow follow me》。這是讓你的寵物跟隨你的命令，而不是讓你的角色移動的UO.Follow。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var petName = "Shadow";
     if (Truth(UO.Connected()))
@@ -1685,7 +2042,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequestBankIfHeavy 檢查連接和可靠的正最大重量。只有當過載時，它才會發送bank並返回1作為已發送請求的標誌。 0—請求未發送。這個結果屬於助手，而不是語音命令。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1702,7 +2059,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequestBankIfHeavy();
         return null;
@@ -1729,6 +2086,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-say-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-say-uosaymessage--uosaystring"></a>
+#### `UO.Say(message)` — `UO.Say(String)`
+
+**參數:** `message` (String)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Say`](ZH-TW-Runtime-Helpers-7#helper-768e8e197d391cd4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Say`](ZH-TW-Runtime-Helpers-8#helper-8bd8b705484ddc52): `bridge.Say(message)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void Say(string message) => bridge.Say(message);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-sayu"></a>
@@ -1740,7 +2122,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.SayU(object? arg0);
+void UO.SayU(object? text);
 ```
 
 將角色的正常語音傳送到伺服器：例如，向銀行家發送地址或向寵物發送命令。
@@ -1800,8 +2182,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - petName是你的寵物的名字，這裡是Shadow。它組成了一行《Shadow follow me》。這是讓你的寵物跟隨你的命令，而不是讓你的角色移動的UO.Follow。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var petName = "Shadow";
     if (Truth(UO.Connected()))
@@ -1823,7 +2205,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequestBankIfHeavy 檢查連接和可靠的正最大重量。只有當過載時，它才會發送bank並返回1作為已發送請求的標誌。 0—請求未發送。這個結果屬於助手，而不是語音命令。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1840,7 +2222,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequestBankIfHeavy();
         return null;
@@ -1867,6 +2249,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-sayu-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-sayu-uosayutext--uosayuany"></a>
+#### `UO.SayU(text)` — `UO.SayU(Any)`
+
+**參數:** `text` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-4#helper-42b888ecdbe82df7).
+- [`InjectionScript.Runtime.InjectionApiUO.Say`](ZH-TW-Runtime-Helpers-7#helper-768e8e197d391cd4): `Say(arguments.Length > 0 ? arguments[0].ToString() : string.Empty)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "sayu": Say(arguments.Length > 0 ? arguments[0].ToString() : string.Empty); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-uoamessage"></a>
@@ -1878,7 +2286,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.UOAMessage(object? arg0);
+void UO.UOAMessage(object? text);
 ```
 
 在 ClassicUO 處列印本地訊息，並將 hue 設定為 UO.FontColor。適用於庫存、路線狀態或階段完成情況的腳本通知。
@@ -1944,8 +2352,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 完整通知接受文本和hue。最後安裝的 hue 保留用於該運行時的下一個 UOAMessage。這裡沒有內建的 FontColor() 可供閱讀。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     Notice("Supplies checked", 0x0044);
     Notice("Restock needed", 0x0021);
@@ -1967,7 +2375,7 @@ void Notice(dynamic text, dynamic hue)
 - 0x03B2 — 新運行時的初始值FontColor。最後根據正常完成/錯誤處理準確地返回選定的基礎；它不會恢復未知的先前值。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1984,7 +2392,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var baseHue = 0x03B2;
         try
@@ -2004,6 +2412,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-uoamessage-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-uoamessage-uouoamessagetext--uouoamessageany"></a>
+#### `UO.UOAMessage(text)` — `UO.UOAMessage(Any)`
+
+**參數:** `text` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-9#helper-9d04d05271e2912b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](ZH-TW-Runtime-Helpers-C#helper-c717484eee38f833): `bridge.Print(state.FontColor, Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "uoamessage": bridge.Print(state.FontColor, Text(0)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-uosay"></a>
@@ -2015,7 +2449,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.UOSay(object? arg0);
+void UO.UOSay(object? text);
 ```
 
 將角色的正常語音傳送到伺服器：例如，向銀行家發送地址或向寵物發送命令。
@@ -2075,8 +2509,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - petName是你的寵物的名字，這裡是Shadow。它組成了一行《Shadow follow me》。這是讓你的寵物跟隨你的命令，而不是讓你的角色移動的UO.Follow。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var petName = "Shadow";
     if (Truth(UO.Connected()))
@@ -2098,7 +2532,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequestBankIfHeavy 檢查連接和可靠的正最大重量。只有當過載時，它才會發送bank並返回1作為已發送請求的標誌。 0—請求未發送。這個結果屬於助手，而不是語音命令。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2115,7 +2549,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequestBankIfHeavy();
         return null;
@@ -2142,6 +2576,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-uosay-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-uosay-uouosaytext--uouosayany"></a>
+#### `UO.UOSay(text)` — `UO.UOSay(Any)`
+
+**參數:** `text` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-5#helper-582011eed19aca09).
+- [`InjectionScript.Runtime.InjectionApiUO.Say`](ZH-TW-Runtime-Helpers-7#helper-768e8e197d391cd4): `Say(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "uosay": Say(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-uosaycolor"></a>
@@ -2153,7 +2613,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.UOSayColor(object? arg0, object? arg1);
+void UO.UOSayColor(object? text, object? color);
 ```
 
 將角色的正常語音傳送到伺服器：例如，向銀行家發送地址或向寵物發送命令。
@@ -2161,7 +2621,7 @@ void UO.UOSayColor(object? arg0, object? arg1);
 <a name="uo-uosaycolor-參數"></a>
 ### 參數
 
-- `Color` - UO hue，而非 RGB。數字或十六進位字串；橋接器使用低 16 位元。不要與graphic/type混淆。範例中的0x0044 就是所選的hue。對於協議版本2.0.0及更高版本，客戶端發送Unicode語音；對於較年長的人 - ASCII 演講。名稱 SayU 不會強制舊協定採用 Unicode。無明顯顏色時，取輪廓的SpeechHue；UO.UOSayColor中的0xFFFF也選這個顏色。文字被傳送到伺服器，但腳本不會將其作為程式碼執行。
+- `color` - UO hue，而非 RGB。數字或十六進位字串；橋接器使用低 16 位元。不要與graphic/type混淆。範例中的0x0044 就是所選的hue。對於協議版本2.0.0及更高版本，客戶端發送Unicode語音；對於較年長的人 - ASCII 演講。名稱 SayU 不會強制舊協定採用 Unicode。無明顯顏色時，取輪廓的SpeechHue；UO.UOSayColor中的0xFFFF也選這個顏色。文字被傳送到伺服器，但腳本不會將其作為程式碼執行。
 
 <a name="uo-uosaycolor-傳回值"></a>
 ### 傳回值
@@ -2215,8 +2675,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - petName是你的寵物的名字，這裡是Shadow。它組成了一行《Shadow follow me》。這是讓你的寵物跟隨你的命令，而不是讓你的角色移動的UO.Follow。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var petName = "Shadow";
     if (Truth(UO.Connected()))
@@ -2238,7 +2698,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - RequestBankIfHeavy 檢查連接和可靠的正最大重量。只有當過載時，它才會發送bank並返回1作為已發送請求的標誌。 0—請求未發送。這個結果屬於助手，而不是語音命令。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2255,7 +2715,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return RequestBankIfHeavy();
         return null;
@@ -2281,3 +2741,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-uosaycolor-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-uosaycolor-uouosaycolortext-color--uouosaycoloranyany"></a>
+#### `UO.UOSayColor(text, color)` — `UO.UOSayColor(Any,Any)`
+
+**參數:** `text` (Any), `color` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-B#helper-b6f1a0b6298c4afc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Say`](ZH-TW-Runtime-Helpers-F#helper-f3521d4999bb4b41): `bridge.Say(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "uosaycolor": bridge.Say(Text(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

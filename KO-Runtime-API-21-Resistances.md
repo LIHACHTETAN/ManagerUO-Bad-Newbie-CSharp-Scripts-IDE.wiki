@@ -42,7 +42,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getfireresist"></a>
-### [UO.GetFireResist](KO-UO-Topic-character#uo-getfireresist)
+### [UO.GetFireResist](KO-UO-Topic-character-Part-2#uo-getfireresist)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -98,42 +98,42 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-physicalresist"></a>
-### [UO.PhysicalResist](KO-UO-Topic-character-Part-3#uo-physicalresist)
+### [UO.PhysicalResist](KO-UO-Topic-character-Part-4#uo-physicalresist)
 
 [캐릭터](KO-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-poisonresist"></a>
-### [UO.PoisonResist](KO-UO-Topic-character-Part-3#uo-poisonresist)
+### [UO.PoisonResist](KO-UO-Topic-character-Part-4#uo-poisonresist)
 
 [캐릭터](KO-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-resistcold"></a>
-### [UO.ResistCold](KO-UO-Topic-character-Part-3#uo-resistcold)
+### [UO.ResistCold](KO-UO-Topic-character-Part-4#uo-resistcold)
 
 [캐릭터](KO-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-resistenergy"></a>
-### [UO.ResistEnergy](KO-UO-Topic-character-Part-3#uo-resistenergy)
+### [UO.ResistEnergy](KO-UO-Topic-character-Part-4#uo-resistenergy)
 
 [캐릭터](KO-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-resistfire"></a>
-### [UO.ResistFire](KO-UO-Topic-character-Part-3#uo-resistfire)
+### [UO.ResistFire](KO-UO-Topic-character-Part-4#uo-resistfire)
 
 [캐릭터](KO-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-resistphysical"></a>
-### [UO.ResistPhysical](KO-UO-Topic-character-Part-3#uo-resistphysical)
+### [UO.ResistPhysical](KO-UO-Topic-character-Part-4#uo-resistphysical)
 
 [캐릭터](KO-UO-Topic-character)
 

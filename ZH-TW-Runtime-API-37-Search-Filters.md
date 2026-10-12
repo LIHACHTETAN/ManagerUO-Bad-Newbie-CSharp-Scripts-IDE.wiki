@@ -77,7 +77,7 @@
 從搜尋的指定忽略集中刪除指定的屬性。
 
 <a id="api-uo-getignorelist"></a>
-### [UO.GetIgnoreList](ZH-TW-UO-Topic-search#uo-getignorelist)
+### [UO.GetIgnoreList](ZH-TW-UO-Topic-search-Part-2#uo-getignorelist)
 
 [搜尋](ZH-TW-UO-Topic-search)
 

@@ -56,7 +56,7 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 문자 항목 EasyUO를 숫자 식별자로 디코딩합니다. 두 명령 모두 DecodeEasyUoId를 사용합니다. 결과는 16진수 문자열이 아닌 int입니다.
 
 <a id="api-uo-getfounditems"></a>
-### [UO.GetFoundItems](KO-UO-Topic-search#uo-getfounditems)
+### [UO.GetFoundItems](KO-UO-Topic-search-Part-2#uo-getfounditems)
 
 [검색](KO-UO-Topic-search)
 
@@ -126,7 +126,7 @@ InJournal 또는 InJournalBetweenTimes 에 대한 마지막 호출에서 찾은 
 Creates or updates a **local client-side ground `Item`** through the ClassicUO `World` item collection. The item is made drawable, receives the requested graphic/hue/count and world coordinates, and uses the current player's Z coordinate. When `serial=0`, C# allocates a free local item serial automatically.
 
 <a id="api-uo-receiveobjectname"></a>
-### [UO.ReceiveObjectName](KO-UO-Topic-items#uo-receiveobjectname)
+### [UO.ReceiveObjectName](KO-UO-Topic-items-Part-2#uo-receiveobjectname)
 
 [아이템](KO-UO-Topic-items)
 

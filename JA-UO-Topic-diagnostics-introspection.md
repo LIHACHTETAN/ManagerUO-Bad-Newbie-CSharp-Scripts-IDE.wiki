@@ -60,7 +60,7 @@ return UO.ApiNameExists("UO.GetType");
 ### C# のシグネチャ
 
 ```csharp
-int UO.ApiNameExists(object? arg0);
+int UO.ApiNameExists(object? name);
 ```
 
 呼び出されるネイティブ関数名の登録を確認します。
@@ -112,8 +112,8 @@ return UO.ApiNameExists("UO.GetType");
 ネイティブ名の登録だけを確認します。`Convert.ToInt32` は .NET メソッドであり、UO API の登録ではないため、`ApiNameExists` は `0` を返します。このメソッドは通常の C# で利用できます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var name = "Convert.ToInt32";
     return UO.ApiNameExists(name);
@@ -127,7 +127,7 @@ async Task<object?> RunScenarioAsync()
 各数値結果を `0` と比較した後、`&&` で 2 つの `bool` 値を組み合わせます。この名前の場合、結果は `false` です。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -144,7 +144,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return HasBoth("GetType", "UO.GetType");
         return null;
@@ -157,6 +157,41 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-apinameexists-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-apinameexists-uoapinameexistsname--uoapinameexistsstring"></a>
+#### `UO.ApiNameExists(name)` — `UO.ApiNameExists(String)`
+
+**引数:** `name` (String)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ApiNameExists`](JA-Runtime-Helpers-0#helper-0b04464a550f85ad).
+- [`InjectionScript.Runtime.InjectionApiUO.NormalizeApiName`](JA-Runtime-Helpers-6#helper-64f147eab42c6214): `NormalizeApiName(name)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int ApiNameExists(string name)
+
+        {
+
+            string normalized = NormalizeApiName(name);
+
+            return metadata.NativeSubrutines.Any(definition =>
+
+                definition.Name.Equals(normalized, StringComparison.OrdinalIgnoreCase)) ? 1 : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-apiparameterexists"></a>
@@ -168,7 +203,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-int UO.ApiParameterExists(object? arg0);
+int UO.ApiParameterExists(object? name);
 ```
 
 ランタイム値または名前付きオブジェクトが登録されているかどうかを確認します。
@@ -220,8 +255,8 @@ return UO.ApiParameterExists("UO.GetHP");
 登録済みの `backpack` セレクターを確認し、`1` を返します。C# メソッドの引数や、ゲーム内でのバックパックの存在を確認するものではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var name = "backpack";
     return UO.ApiParameterExists(name);
@@ -237,7 +272,7 @@ async Task<object?> RunScenarioAsync()
 - 3 番目の例には、完全なヘルパー関数が含まれています。削除された短い形式またはサポートされていないアリティを、利用可能な形式と比較します。パラメータ名、first、second、および count のパス名/カウントは変更されません。結果は、呼び出しチェックの場合は 0、値チェックの場合は 0:1 です。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -254,7 +289,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return CompareNames("GetHP", "UO.GetHP");
         return null;
@@ -267,6 +302,51 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-apiparameterexists-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-apiparameterexists-uoapiparameterexistsname--uoapiparameterexistsstring"></a>
+#### `UO.ApiParameterExists(name)` — `UO.ApiParameterExists(String)`
+
+**引数:** `name` (String)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ApiParameterExists`](JA-Runtime-Helpers-5#helper-5a06539c0d471ef3).
+- [`InjectionScript.Runtime.Metadata.IntrinsicVariableExists`](JA-Runtime-Helpers-B#helper-b2372a7e4d1be25e): `metadata.IntrinsicVariableExists(value)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int ApiParameterExists(string name)
+
+        {
+
+            string value = (name ?? string.Empty).Trim();
+
+            if (value.Length == 0)
+
+                return 0;
+
+
+
+            if (Metadata.ShortcutVariables.Any(item => item.Equals(value, StringComparison.OrdinalIgnoreCase)))
+
+                return 1;
+
+
+
+            return metadata.IntrinsicVariableExists(value) ? 1 : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-apisignatureexists"></a>
@@ -278,7 +358,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-int UO.ApiSignatureExists(object? arg0, object? arg1);
+int UO.ApiSignatureExists(object? name, object? argumentCount);
 ```
 
 指定された数の引数を使用して名前の登録をテストします。
@@ -331,8 +411,8 @@ return UO.ApiSignatureExists("UO.GetType",1);
 `UO.FindType` の引数が 1 個と 0 個の形式を確認します。結果は文字列 `"1:0"` です。引数なしの形式は登録されていません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     return Convert.ToString(UO.ApiSignatureExists("UO.FindType", 1)) + ":" + Convert.ToString(UO.ApiSignatureExists("UO.FindType", 0));
     return null;
@@ -347,7 +427,7 @@ async Task<object?> RunScenarioAsync()
 - 3 番目の例には、完全なヘルパー関数が含まれています。削除された短い形式またはサポートされていないアリティを、利用可能な形式と比較します。パラメータ名、first、second、および count のパス名/カウントは変更されません。結果は、呼び出しチェックの場合は 0、値チェックの場合は 0:1 です。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -364,7 +444,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return CheckForm("UO.GetType", 0);
         return null;
@@ -376,6 +456,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-apisignatureexists-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-apisignatureexists-uoapisignatureexistsname-argumentcount--uoapisignatureexistsstringinteger"></a>
+#### `UO.ApiSignatureExists(name, argumentCount)` — `UO.ApiSignatureExists(String,Integer)`
+
+**引数:** `name` (String), `argumentCount` (Integer)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ApiSignatureExists`](JA-Runtime-Helpers-3#helper-300ad5ea123b474b).
+- [`InjectionScript.Runtime.Metadata.NativeSubrutineExists`](JA-Runtime-Helpers-D#helper-d277bd32545f6cd4): `metadata.NativeSubrutineExists(NormalizeApiName(name), argumentCount)`.
+- [`InjectionScript.Runtime.InjectionApiUO.NormalizeApiName`](JA-Runtime-Helpers-6#helper-64f147eab42c6214): `NormalizeApiName(name)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int ApiSignatureExists(string name, int argumentCount)
+
+            => metadata.NativeSubrutineExists(NormalizeApiName(name), argumentCount) ? 1 : 0;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -449,8 +557,8 @@ UO.Print("Client folder: " + info[2]);
 - ArrayLength はフィールドの数を返します。最後の有効なインデックスは、長さから 1 を引いたものと等しくなります。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var info = UO.ClientInfo();
     var i = 0;
@@ -475,7 +583,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ClientCaption はタイトルとバージョンの文字列を返します。元の配列は変更されません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -492,7 +600,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print(ClientCaption());
         return null;
@@ -514,6 +622,45 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clientinfo-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-clientinfo-uoclientinfo--uoclientinfo"></a>
+#### `UO.ClientInfo()` — `UO.ClientInfo()`
+
+**引数:** 引数はありません。
+
+**結果:** `dynamic` / `Array`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#helper-f163501b231ae31c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RuntimeProductName`](JA-Runtime-Helpers-A#helper-a0531e710e3c33a8): `bridge.RuntimeProductName`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RuntimeProductVersion`](JA-Runtime-Helpers-0#helper-0582d841b89f6032): `bridge.RuntimeProductVersion`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientPath`](JA-Runtime-Helpers-3#helper-3422af6b90270cdd): `bridge.ClientPath`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "clientinfo":
+
+                    return new InjectionValue(new[]
+
+                    {
+
+                        new InjectionValue(bridge.RuntimeProductName),
+
+                        new InjectionValue(bridge.RuntimeProductVersion),
+
+                        new InjectionValue(bridge.ClientPath)
+
+                    });
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-dump"></a>
@@ -526,7 +673,7 @@ class ScriptScenario
 
 ```csharp
 void UO.Dump();
-void UO.Dump(object? arg0);
+void UO.Dump(object? @object);
 ```
 
 クライアントが認識しているオブジェクトの診断スナップショットを印刷します。
@@ -582,8 +729,8 @@ UO.Dump();
 - すべてのフィールドは自分のキャラクターに固有です。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Dump("self");
     return null;
@@ -598,7 +745,7 @@ async Task<object?> RunScenarioAsync()
 - Exists チェックは、欠落しているモデルを null フィールドを持つオブジェクトから分離します。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -615,7 +762,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.LastTarget();
         if (Truth(UO.Exists(id)))
@@ -629,6 +776,84 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dump-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-dump-uodump--uodump"></a>
+#### `UO.Dump()` — `UO.Dump()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-5#helper-5878b956269590c4).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"0x{id:X8} {bridge.GetName(id)} type=0x{bridge.GetGraphics(id):X4} hue=0x{bridge.GetColor(id):X4} xyz={bridge.GetX(id)},{bridge.GetY(id)},{bridge.GetZ(id)}")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](JA-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGraphics`](JA-Runtime-Helpers-2#helper-25bd7917ecaf6417): `bridge.GetGraphics(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetColor`](JA-Runtime-Helpers-1#helper-1ed7aa08d9d714bb): `bridge.GetColor(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](JA-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](JA-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "dump":
+
+                {
+
+                    int id = Arg(0, bridge.LastTarget);
+
+                    SystemMessage($"0x{id:X8} {bridge.GetName(id)} type=0x{bridge.GetGraphics(id):X4} hue=0x{bridge.GetColor(id):X4} xyz={bridge.GetX(id)},{bridge.GetY(id)},{bridge.GetZ(id)}");
+
+                    break;
+
+                }
+```
+
+<a name="uo-dump-uodumpobject--uodumpany"></a>
+#### `UO.Dump(object)` — `UO.Dump(Any)`
+
+**引数:** `object` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-5#helper-5878b956269590c4).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"0x{id:X8} {bridge.GetName(id)} type=0x{bridge.GetGraphics(id):X4} hue=0x{bridge.GetColor(id):X4} xyz={bridge.GetX(id)},{bridge.GetY(id)},{bridge.GetZ(id)}")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](JA-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGraphics`](JA-Runtime-Helpers-2#helper-25bd7917ecaf6417): `bridge.GetGraphics(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetColor`](JA-Runtime-Helpers-1#helper-1ed7aa08d9d714bb): `bridge.GetColor(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](JA-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](JA-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "dump":
+
+                {
+
+                    int id = Arg(0, bridge.LastTarget);
+
+                    SystemMessage($"0x{id:X8} {bridge.GetName(id)} type=0x{bridge.GetGraphics(id):X4} hue=0x{bridge.GetColor(id):X4} xyz={bridge.GetX(id)},{bridge.GetY(id)},{bridge.GetZ(id)}");
+
+                    break;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -703,8 +928,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - インデックス 2 と 3 はアドレスとポートです。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var info = UO.ExtendedInfo();
     UO.Print(Convert.ToString(info[2]) + ":" + Convert.ToString(info[3]));
@@ -720,7 +945,7 @@ async Task<object?> RunScenarioAsync()
 - インデックス 1 — ClientPath ではなく、CurrentProfilePath。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -737,7 +962,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var info = UO.ExtendedInfo();
         var path = info[1];
@@ -746,6 +971,36 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-extendedinfo-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-extendedinfo-uoextendedinfo--uoextendedinfo"></a>
+#### `UO.ExtendedInfo()` — `UO.ExtendedInfo()`
+
+**引数:** 引数はありません。
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-6#helper-6a2694280753a353).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientPath`](JA-Runtime-Helpers-3#helper-3422af6b90270cdd): `bridge.ClientPath`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CurrentProfilePath`](JA-Runtime-Helpers-0#helper-03791d9cd245078e): `bridge.CurrentProfilePath`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GameServerAddress`](JA-Runtime-Helpers-0#helper-0b4808ae21b970c2): `bridge.GameServerAddress`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GameServerPort`](JA-Runtime-Helpers-7#helper-7e99ac1c31c5224d): `bridge.GameServerPort`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "extendedinfo":
+
+                    return new InjectionValue(new[] { new InjectionValue(bridge.ClientPath), new InjectionValue(bridge.CurrentProfilePath), new InjectionValue(bridge.GameServerAddress), new InjectionValue(bridge.GameServerPort) });
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -758,7 +1013,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-string UO.GetInfo(object? arg0);
+string UO.GetInfo(object? arg);
 ```
 
 正確な文字セレクターの文字名のみを返します。
@@ -815,8 +1070,8 @@ UO.Print(name);
 - 文字が一致しないため、UNKNOWN が返されます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.GetInfo("Character");
     UO.Print(value);
@@ -832,7 +1087,7 @@ async Task<object?> RunScenarioAsync()
 - プロファイルはこの実装ではサポートされていません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -849,7 +1104,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.GetInfo("profile");
         UO.Print(value);
@@ -857,6 +1112,43 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getinfo-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getinfo-uogetinfoarg--uogetinfostring"></a>
+#### `UO.GetInfo(arg)` — `UO.GetInfo(String)`
+
+**引数:** `arg` (String)
+
+**結果:** `string` / `String`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetInfo`](JA-Runtime-Helpers-F#helper-f4bc12154782bfdc).
+- [`InjectionScript.Runtime.InjectionApiUO.GetName`](JA-Runtime-Helpers-B#helper-b0effe3373382b8d): `GetName("self")`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+private string GetInfo(string arg)
+
+        {
+
+            if (arg.Equals("character", StringComparison.Ordinal))
+
+                return GetName("self");
+
+
+
+            return "UNKNOWN";
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -923,8 +1215,8 @@ UO.Help();
 - ExecuteLegacyManualAlias は、UO.*、設定されたチャット プレフィックス、およびオプション > C# IDE > SystemMessage 経由の手動に関する行を表示します。ヘルプ リクエストはサーバーに送信されません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Help();
     UO.OpenIDE();
@@ -940,7 +1232,7 @@ async Task<object?> RunScenarioAsync()
 - 指定されたローカル データのみを変更または表示します。このコマンドにはサーバーの確認はありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -957,7 +1249,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Help();
         UO.Print("Options > C# IDE > Manual");
@@ -965,6 +1257,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-help-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-help-uohelp--uohelp"></a>
+#### `UO.Help()` — `UO.Help()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-F#helper-f515f9c3254e6c2f).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("C# Scripts IDE: use UO.* in scripts or the configured chat prefix. Open Options > C# Scripts IDE > Manual.")`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "help": SystemMessage("C# Scripts IDE: use UO.* in scripts or the configured chat prefix. Open Options > C# Scripts IDE > Manual."); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -978,7 +1295,7 @@ class ScriptScenario
 
 ```csharp
 void UO.Info();
-void UO.Info(object? arg0);
+void UO.Info(object? @object);
 ```
 
 ロードされたアイテムまたはキャラクターに関する情報を表示します: serial、graphic/type、オブジェクトの色、座標、プロパティ。
@@ -1037,8 +1354,8 @@ UO.Info("self");
 - Exists では、欠落しているオブジェクトに関する情報のクエリを実行できなくなります。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("chest")))
     {
@@ -1064,7 +1381,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - GetGraphic は、数値 graphic/type を個別に返します。 Info 自体は何も返しません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1081,7 +1398,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Exists("lasttarget")))
         {
@@ -1097,6 +1414,84 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-info-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-info-uoinfo--uoinfo"></a>
+#### `UO.Info()` — `UO.Info()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-5#helper-54cae32392deeaea).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveObjectInfoTarget`](JA-Runtime-Helpers-D#helper-d3d5c7d77981178f): `bridge.RequestInteractiveObjectInfoTarget()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetObjectInfoText(id))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetObjectInfoText`](JA-Runtime-Helpers-5#helper-5cb77a1da579a5be): `bridge.GetObjectInfoText(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "info":
+
+                {
+
+                    if (arguments.Length == 0 && bridge.RequestInteractiveObjectInfoTarget() != 0)
+
+                        break;
+
+                    int id = Arg(0, bridge.LastTarget);
+
+                    SystemMessage(bridge.GetObjectInfoText(id));
+
+                    break;
+
+                }
+```
+
+<a name="uo-info-uoinfoobject--uoinfoany"></a>
+#### `UO.Info(object)` — `UO.Info(Any)`
+
+**引数:** `object` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-5#helper-54cae32392deeaea).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveObjectInfoTarget`](JA-Runtime-Helpers-D#helper-d3d5c7d77981178f): `bridge.RequestInteractiveObjectInfoTarget()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetObjectInfoText(id))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetObjectInfoText`](JA-Runtime-Helpers-5#helper-5cb77a1da579a5be): `bridge.GetObjectInfoText(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "info":
+
+                {
+
+                    if (arguments.Length == 0 && bridge.RequestInteractiveObjectInfoTarget() != 0)
+
+                        break;
+
+                    int id = Arg(0, bridge.LastTarget);
+
+                    SystemMessage(bridge.GetObjectInfoText(id));
+
+                    break;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-infocolor"></a>
@@ -1109,7 +1504,7 @@ class ScriptScenario
 
 ```csharp
 void UO.InfoColor();
-void UO.InfoColor(object? arg0);
+void UO.InfoColor(object? @object);
 ```
 
 既知の hue オブジェクトを出力します。
@@ -1166,8 +1561,8 @@ UO.InfoColor();
 - ExecuteLegacyManualAlias はブリッジGetColor を読み取り、X4 から 0x をフォーマットし、SystemMessage を介して出力します。 For the value int use GetColor;このコマンドの結果は hue を返しません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.InfoColor("self");
     return null;
@@ -1182,7 +1577,7 @@ async Task<object?> RunScenarioAsync()
 - ローカルカラーは判読可能です。未知のオブジェクトは、ブリッジ規則に従って値 GetColor (通常は 0) を与えます。 null hue は、それ自体ではオブジェクトが存在しないことを証明しません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1199,7 +1594,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Exists("lasttarget")))
         {
@@ -1213,6 +1608,54 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-infocolor-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-infocolor-uoinfocolor--uoinfocolor"></a>
+#### `UO.InfoColor()` — `UO.InfoColor()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-0#helper-05c2dd646293f10e).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"0x{bridge.GetColor(Arg(0, bridge.LastTarget)):X4}")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetColor`](JA-Runtime-Helpers-1#helper-1ed7aa08d9d714bb): `bridge.GetColor(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "infocolor": SystemMessage($"0x{bridge.GetColor(Arg(0, bridge.LastTarget)):X4}"); break;
+```
+
+<a name="uo-infocolor-uoinfocolorobject--uoinfocolorany"></a>
+#### `UO.InfoColor(object)` — `UO.InfoColor(Any)`
+
+**引数:** `object` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-0#helper-05c2dd646293f10e).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"0x{bridge.GetColor(Arg(0, bridge.LastTarget)):X4}")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetColor`](JA-Runtime-Helpers-1#helper-1ed7aa08d9d714bb): `bridge.GetColor(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "infocolor": SystemMessage($"0x{bridge.GetColor(Arg(0, bridge.LastTarget)):X4}"); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-infogump"></a>
@@ -1225,7 +1668,7 @@ class ScriptScenario
 
 ```csharp
 void UO.InfoGump();
-void UO.InfoGump(object? arg0);
+void UO.InfoGump(object? gump);
 ```
 
 サーバーガンプの詳細なテキストインスペクターを開きます。
@@ -1284,8 +1727,8 @@ UO.InfoGump();
 - 0x87654321 は、最上位ビットを持つ ID の例です。正確に比較され、最後のウィンドウに置き換えられることはありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.InfoGump(0x87654321);
     return null;
@@ -1300,7 +1743,7 @@ async Task<object?> RunScenarioAsync()
 - 最初の呼び出しではリストが表示されます。次に、最初のウィンドウの GumpID が読み取られ、詳細インスペクターが開きます。 ID が同じ場合、最初に一致したものが選択されます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1317,7 +1760,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.InfoGumps();
         if (Truth(UO.GetGumpsCount() > 0))
@@ -1333,6 +1776,65 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-infogump-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-infogump-uoinfogump--uoinfogump"></a>
+#### `UO.InfoGump()` — `UO.InfoGump()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.InfoGump`](JA-Runtime-Helpers-B#helper-b0c886a7947b6eac).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowGumpInspector`](JA-Runtime-Helpers-B#helper-b1c7dda230ac9f72): `bridge.ShowGumpInspector(-1)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void InfoGump()
+
+        {
+
+            // Action command: no active server gump is a normal no-op/error-report case,
+
+            // not a runtime exception. The ClassicUO bridge reports the condition.
+
+            bridge.ShowGumpInspector(-1);
+
+        }
+```
+
+<a name="uo-infogump-uoinfogumpgump--uoinfogumpany"></a>
+#### `UO.InfoGump(gump)` — `UO.InfoGump(Any)`
+
+**引数:** `gump` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.InfoGump`](JA-Runtime-Helpers-A#helper-ad9dcd551330f98d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowGumpInspector`](JA-Runtime-Helpers-B#helper-b1c7dda230ac9f72): `bridge.ShowGumpInspector(NumberConversions.ToInt(gump))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(gump)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void InfoGump(InjectionValue gump)
+
+        {
+
+            bridge.ShowGumpInspector(NumberConversions.ToInt(gump));
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-infogumps"></a>
@@ -1345,7 +1847,7 @@ class ScriptScenario
 
 ```csharp
 void UO.InfoGumps();
-void UO.InfoGumps(object? arg0);
+void UO.InfoGumps(object? gump);
 ```
 
 引数を指定しないと、アクティブなサーバーガンプのリストが開きます。引数付き - 選択されたガンプの詳細なインスペクター。
@@ -1404,8 +1906,8 @@ UO.InfoGumps();
 - 0x87654321 は、最上位ビットを持つ ID の例です。正確に比較され、最後のウィンドウに置き換えられることはありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.InfoGumps(0x87654321);
     return null;
@@ -1420,7 +1922,7 @@ async Task<object?> RunScenarioAsync()
 - 最初の呼び出しではリストが表示されます。次に、最初のウィンドウの GumpID が読み取られ、詳細インスペクターが開きます。 ID が同じ場合、最初に一致したものが選択されます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1437,7 +1939,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.InfoGumps();
         if (Truth(UO.GetGumpsCount() > 0))
@@ -1453,6 +1955,60 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-infogumps-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-infogumps-uoinfogumps--uoinfogumps"></a>
+#### `UO.InfoGumps()` — `UO.InfoGumps()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.InfoGumps`](JA-Runtime-Helpers-9#helper-96d2eb31215f3f66).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowGumpListInspector`](JA-Runtime-Helpers-5#helper-563d21afbbedb0dc): `bridge.ShowGumpListInspector()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void InfoGumps()
+
+        {
+
+            bridge.ShowGumpListInspector();
+
+        }
+```
+
+<a name="uo-infogumps-uoinfogumpsgump--uoinfogumpsany"></a>
+#### `UO.InfoGumps(gump)` — `UO.InfoGumps(Any)`
+
+**引数:** `gump` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.InfoGumps`](JA-Runtime-Helpers-E#helper-e8282a0c2d91c7a6).
+- [`InjectionScript.Runtime.InjectionApiUO.InfoGump`](JA-Runtime-Helpers-A#helper-ad9dcd551330f98d): `InfoGump(gump)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void InfoGumps(InjectionValue gump)
+
+        {
+
+            InfoGump(gump);
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-infotile"></a>
@@ -1465,8 +2021,8 @@ class ScriptScenario
 
 ```csharp
 void UO.InfoTile();
-void UO.InfoTile(object? arg0);
-void UO.InfoTile(object? arg0, object? arg1);
+void UO.InfoTile(object? x);
+void UO.InfoTile(object? x, object? y);
 ```
 
 現在のマップの土地/静的オブジェクトに関する情報を表示します。
@@ -1528,8 +2084,8 @@ UO.InfoTile();
 - コマンドはこのセルのグランドを記述します。静的オブジェクトの場合は、インタラクティブな選択または API 静的読み取りが必要です。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.InfoTile(1445, 1690);
     return null;
@@ -1545,7 +2101,7 @@ async Task<object?> RunScenarioAsync()
 - 高さとマップは引数として指定されません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1562,7 +2118,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var x = UO.GetX() + 1;
         UO.InfoTile(x);
@@ -1570,6 +2126,128 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-infotile-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-infotile-uoinfotile--uoinfotile"></a>
+#### `UO.InfoTile()` — `UO.InfoTile()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-3#helper-30393936340ab850).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveTileInfoTarget`](JA-Runtime-Helpers-F#helper-fd3614fee3c8d926): `bridge.RequestInteractiveTileInfoTarget()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileInfoText`](JA-Runtime-Helpers-A#helper-ab39ba7d19f5ec47): `bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](JA-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](JA-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](JA-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "infotile":
+
+                    if (arguments.Length == 0 && bridge.RequestInteractiveTileInfoTarget() != 0)
+
+                        break;
+
+                    SystemMessage(bridge.GetTileInfoText(
+
+                        arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self),
+
+                        arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self),
+
+                        bridge.WorldNumber));
+
+                    break;
+```
+
+<a name="uo-infotile-uoinfotilex--uoinfotileany"></a>
+#### `UO.InfoTile(x)` — `UO.InfoTile(Any)`
+
+**引数:** `x` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-3#helper-30393936340ab850).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveTileInfoTarget`](JA-Runtime-Helpers-F#helper-fd3614fee3c8d926): `bridge.RequestInteractiveTileInfoTarget()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileInfoText`](JA-Runtime-Helpers-A#helper-ab39ba7d19f5ec47): `bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](JA-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](JA-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](JA-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "infotile":
+
+                    if (arguments.Length == 0 && bridge.RequestInteractiveTileInfoTarget() != 0)
+
+                        break;
+
+                    SystemMessage(bridge.GetTileInfoText(
+
+                        arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self),
+
+                        arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self),
+
+                        bridge.WorldNumber));
+
+                    break;
+```
+
+<a name="uo-infotile-uoinfotilex-y--uoinfotileanyany"></a>
+#### `UO.InfoTile(x, y)` — `UO.InfoTile(Any,Any)`
+
+**引数:** `x` (Any), `y` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-3#helper-30393936340ab850).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveTileInfoTarget`](JA-Runtime-Helpers-F#helper-fd3614fee3c8d926): `bridge.RequestInteractiveTileInfoTarget()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileInfoText`](JA-Runtime-Helpers-A#helper-ab39ba7d19f5ec47): `bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](JA-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](JA-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](JA-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "infotile":
+
+                    if (arguments.Length == 0 && bridge.RequestInteractiveTileInfoTarget() != 0)
+
+                        break;
+
+                    SystemMessage(bridge.GetTileInfoText(
+
+                        arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self),
+
+                        arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self),
+
+                        bridge.WorldNumber));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1639,8 +2317,8 @@ UO.Version();
 - ExecuteLegacyManualAlias は、SystemMessage を介してブリッジ.RuntimeProductName とブリッジ.RuntimeProductVersion を出力します。これはログ文字列であり、返されるバージョン番号ではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Version();
     UO.Help();
@@ -1656,7 +2334,7 @@ async Task<object?> RunScenarioAsync()
 - 指定されたローカル データのみを変更または表示します。このコマンドにはサーバーの確認はありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1673,7 +2351,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Version();
         UO.Print(UO.GetUserCodepage());
@@ -1681,3 +2359,30 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-version-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-version-uoversion--uoversion"></a>
+#### `UO.Version()` — `UO.Version()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-0#helper-00ae4218cfb47a48).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{bridge.RuntimeProductName} v{bridge.RuntimeProductVersion}")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RuntimeProductName`](JA-Runtime-Helpers-A#helper-a0531e710e3c33a8): `bridge.RuntimeProductName`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RuntimeProductVersion`](JA-Runtime-Helpers-0#helper-0582d841b89f6032): `bridge.RuntimeProductVersion`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "version": SystemMessage($"{bridge.RuntimeProductName} v{bridge.RuntimeProductVersion}"); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

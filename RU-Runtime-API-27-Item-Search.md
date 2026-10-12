@@ -63,49 +63,49 @@
 Разрешает именованный список, созданный в состоянии выполнения, затем выполняет то же ядро ​​поиска, которое используется FindType/FindNotoriety. Имя списка не рассматривается как числовое значение type string.
 
 <a id="api-uo-findman"></a>
-### [UO.FindMan](RU-UO-Topic-search#uo-findman)
+### [UO.FindMan](RU-UO-Topic-search-Part-2#uo-findman)
 
 [Поиск](RU-UO-Topic-search)
 
 Scans loaded mobiles only and applies notoriety, distance, nearest, Z/body/color/self and Ignore filters supported by the selected overload.
 
 <a id="api-uo-findnotoriety"></a>
-### [UO.FindNotoriety](RU-UO-Topic-search#uo-findnotoriety)
+### [UO.FindNotoriety](RU-UO-Topic-search-Part-2#uo-findnotoriety)
 
 [Поиск](RU-UO-Topic-search)
 
 Scans loaded World.Mobiles using the real Mobile.Notoriety field, body/type, distance/Z and Ignore rules. The registered result uses first-match semantics unless nearest ordering is requested.
 
 <a id="api-uo-findquantity"></a>
-### [UO.FindQuantity](RU-UO-Topic-search#uo-findquantity)
+### [UO.FindQuantity](RU-UO-Topic-search-Part-2#uo-findquantity)
 
 [Поиск](RU-UO-Topic-search)
 
 Возвращает размер стека (количество) последнего найденного предмета.
 
 <a id="api-uo-findtype"></a>
-### [UO.FindType](RU-UO-Topic-search#uo-findtype)
+### [UO.FindType](RU-UO-Topic-search-Part-2#uo-findtype)
 
 [Поиск](RU-UO-Topic-search)
 
 Запускает общее ядро ​​поиска с учетом запрошенного type/цвета/контейнера и дополнительных фильтров расстояния/известности/ближайших. Ignore, FindDistance и FindVertical учитываются, когда перегрузка не заменяет их явно.
 
 <a id="api-uo-findtypeex"></a>
-### [UO.FindTypeEx](RU-UO-Topic-search#uo-findtypeex)
+### [UO.FindTypeEx](RU-UO-Topic-search-Part-2#uo-findtypeex)
 
 [Поиск](RU-UO-Topic-search)
 
 Ищет объекты с указанным типом ObjType и цветом Color в заданном контейнере Container .
 
 <a id="api-uo-findvertical"></a>
-### [UO.FindVertical](RU-UO-Topic-search#uo-findvertical)
+### [UO.FindVertical](RU-UO-Topic-search-Part-2#uo-findvertical)
 
 [Поиск](RU-UO-Topic-search)
 
 Получает или задает общий вертикальный допуск, используемый операциями ядра поиска на основе ground, такими как `FindType`, `FindTypeEx` и `FindTypesArrayEx`, когда перегрузка не предоставляет свой собственный явный предел Z. Значение профиля/времени выполнения по умолчанию — **2**.
 
 <a id="api-uo-getfindedlist"></a>
-### [UO.GetFindedList](RU-UO-Topic-search#uo-getfindedlist)
+### [UO.GetFindedList](RU-UO-Topic-search-Part-2#uo-getfindedlist)
 
 [Поиск](RU-UO-Topic-search)
 

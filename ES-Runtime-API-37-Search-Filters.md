@@ -77,7 +77,7 @@ Borra la lista de mensajes de registro ignorados completados a través de AddJou
 Elimina las propiedades especificadas del conjunto ignorado especificado para la búsqueda.
 
 <a id="api-uo-getignorelist"></a>
-### [UO.GetIgnoreList](ES-UO-Topic-search#uo-getignorelist)
+### [UO.GetIgnoreList](ES-UO-Topic-search-Part-2#uo-getignorelist)
 
 [Buscar](ES-UO-Topic-search)
 

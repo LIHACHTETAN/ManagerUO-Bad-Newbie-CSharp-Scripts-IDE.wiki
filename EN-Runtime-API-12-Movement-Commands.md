@@ -112,14 +112,14 @@ The getter returns the current bool state; the setter normalizes to 0/1. When tr
 The getter returns the configured non-negative weight; the setter clamps negative input to 0. MoveTo applies max(1,value). Optimized=true uses that weight in the A* remaining-distance cost; Optimized=false forces an effective value of 1 for that request.
 
 <a id="api-uo-moveitem"></a>
-### [UO.MoveItem](EN-UO-Topic-items#uo-moveitem)
+### [UO.MoveItem](EN-UO-Topic-items-Part-2#uo-moveitem)
 
 [Items](EN-UO-Topic-items)
 
 Moves an item to the specified container or to the ground.
 
 <a id="api-uo-moveitems"></a>
-### [UO.MoveItems](EN-UO-Topic-items#uo-moveitems)
+### [UO.MoveItems](EN-UO-Topic-items-Part-2#uo-moveitems)
 
 [Items](EN-UO-Topic-items)
 
@@ -168,21 +168,21 @@ Moves the character to Xdst,Ydst with the current height and Accuracy tolerance.
 Moves to a 3D point x,y,z. accuracyXY — horizontal tolerance (0–20), accuracyZ — vertical tolerance (0–255), running — running mode. Returns 1 only if both tolerances are reached. In extended forms, timeout is specified in ms, maxSteps limits the number of steps; 0 means no additional restriction. The omitted avoidMobiles/openDoors are inherited from runtime.
 
 <a id="api-uo-pmove"></a>
-### [UO.PMove](EN-UO-Topic-movement#uo-pmove)
+### [UO.PMove](EN-UO-Topic-movement-Part-2#uo-pmove)
 
 [Movement](EN-UO-Topic-movement)
 
 Legacy sequential move to x,y: chooses direction, takes a step and waits 75 ms, repeating until point is reached or 30 seconds. Does not use full A*. The three-argument form accepts z, but the current implementation does not use it. To account for heights and obstacles, use MoveXYZ.
 
 <a id="api-uo-predicteddirection"></a>
-### [UO.PredictedDirection](EN-UO-Topic-movement#uo-predicteddirection)
+### [UO.PredictedDirection](EN-UO-Topic-movement-Part-2#uo-predicteddirection)
 
 [Movement](EN-UO-Topic-movement)
 
 Returns the character's predicted direction based on the current motion path.
 
 <a id="api-uo-removeearrings"></a>
-### [UO.RemoveEarrings](EN-UO-Topic-character-Part-3#uo-removeearrings)
+### [UO.RemoveEarrings](EN-UO-Topic-character-Part-4#uo-removeearrings)
 
 [Character](EN-UO-Topic-character)
 
@@ -203,21 +203,21 @@ Removes the corresponding client-side overlay from `WorldMapGump` and from C# ru
 Sends a request to exclude the specified mobile from the group (party).
 
 <a id="api-uo-removehat"></a>
-### [UO.RemoveHat](EN-UO-Topic-character-Part-3#uo-removehat)
+### [UO.RemoveHat](EN-UO-Topic-character-Part-4#uo-removehat)
 
 [Character](EN-UO-Topic-character)
 
 Removes an item from the Hat layer via Unequip. The result depends on the availability of the item and the server permission of the operation.
 
 <a id="api-uo-removeneckless"></a>
-### [UO.RemoveNeckless](EN-UO-Topic-character-Part-3#uo-removeneckless)
+### [UO.RemoveNeckless](EN-UO-Topic-character-Part-4#uo-removeneckless)
 
 [Character](EN-UO-Topic-character)
 
 Remove the necklace
 
 <a id="api-uo-removering"></a>
-### [UO.RemoveRing](EN-UO-Topic-character-Part-3#uo-removering)
+### [UO.RemoveRing](EN-UO-Topic-character-Part-4#uo-removering)
 
 [Character](EN-UO-Topic-character)
 

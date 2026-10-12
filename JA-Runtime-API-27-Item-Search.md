@@ -63,49 +63,49 @@ FindType 、 FindTypeEx または FindTypesArrayEx への最後の呼び出し�
 実行時状態で作成された名前付きリストを解決し、FindType/FindNotoriety で使用されるのと同じ検索コアを実行します。リスト名は数値 type string として扱われません。
 
 <a id="api-uo-findman"></a>
-### [UO.FindMan](JA-UO-Topic-search#uo-findman)
+### [UO.FindMan](JA-UO-Topic-search-Part-2#uo-findman)
 
 [検索](JA-UO-Topic-search)
 
 Scans loaded mobiles only and applies notoriety, distance, nearest, Z/body/color/self and Ignore filters supported by the selected overload.
 
 <a id="api-uo-findnotoriety"></a>
-### [UO.FindNotoriety](JA-UO-Topic-search#uo-findnotoriety)
+### [UO.FindNotoriety](JA-UO-Topic-search-Part-2#uo-findnotoriety)
 
 [検索](JA-UO-Topic-search)
 
 Scans loaded World.Mobiles using the real Mobile.Notoriety field, body/type, distance/Z and Ignore rules. The registered result uses first-match semantics unless nearest ordering is requested.
 
 <a id="api-uo-findquantity"></a>
-### [UO.FindQuantity](JA-UO-Topic-search#uo-findquantity)
+### [UO.FindQuantity](JA-UO-Topic-search-Part-2#uo-findquantity)
 
 [検索](JA-UO-Topic-search)
 
 最後に見つかった項目のスタック サイズ (カウント) を返します。
 
 <a id="api-uo-findtype"></a>
-### [UO.FindType](JA-UO-Topic-search#uo-findtype)
+### [UO.FindType](JA-UO-Topic-search-Part-2#uo-findtype)
 
 [検索](JA-UO-Topic-search)
 
 要求された type/color/container およびオプションの距離/悪名/最近接フィルターに対して共有検索コアを実行します。 Ignore、FindDistance、および FindVertical は、オーバーロードによって明示的に置き換えられない場合には尊重されます。
 
 <a id="api-uo-findtypeex"></a>
-### [UO.FindTypeEx](JA-UO-Topic-search#uo-findtypeex)
+### [UO.FindTypeEx](JA-UO-Topic-search-Part-2#uo-findtypeex)
 
 [検索](JA-UO-Topic-search)
 
 指定された Container 内で、指定されたタイプ ObjType と色 Color を持つオブジェクトを検索します。
 
 <a id="api-uo-findvertical"></a>
-### [UO.FindVertical](JA-UO-Topic-search#uo-findvertical)
+### [UO.FindVertical](JA-UO-Topic-search-Part-2#uo-findvertical)
 
 [検索](JA-UO-Topic-search)
 
 オーバーロードが独自の明示的な Z 制限を提供しない場合に、`FindType`、`FindTypeEx`、`FindTypesArrayEx` などのground ベースの検索コア操作で使用される共有垂直許容値を取得または設定します。デフォルトのプロファイル/ランタイム値は **2** です。
 
 <a id="api-uo-getfindedlist"></a>
-### [UO.GetFindedList](JA-UO-Topic-search#uo-getfindedlist)
+### [UO.GetFindedList](JA-UO-Topic-search-Part-2#uo-getfindedlist)
 
 [検索](JA-UO-Topic-search)
 

@@ -462,14 +462,14 @@ EasyUO グローバル変数の値をインデックス num で返します。
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-getflying"></a>
-### [UO.GetFlying](JA-UO-Topic-character#uo-getflying)
+### [UO.GetFlying](JA-UO-Topic-character-Part-2#uo-getflying)
 
 [キャラクター](JA-UO-Topic-character)
 
 現在のキャラクター/クライアントの状態またはランタイムの登録値を読み取ります。タイプは署名で指定されます。書き込むには、適切な Set メソッドが登録されている場合はそれを使用します。
 
 <a id="api-uo-getfrozen"></a>
-### [UO.GetFrozen](JA-UO-Topic-character#uo-getfrozen)
+### [UO.GetFrozen](JA-UO-Topic-character-Part-2#uo-getfrozen)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -595,14 +595,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 オブジェクト (デフォルトではプレイヤー キャラクター) のパラメーター (オブジェクトが実行されているかどうか) を返します。
 
 <a id="api-uo-getstatlockstate"></a>
-### [UO.GetStatLockState](JA-UO-Topic-character-Part-2#uo-getstatlockstate)
+### [UO.GetStatLockState](JA-UO-Topic-character-Part-3#uo-getstatlockstate)
 
 [キャラクター](JA-UO-Topic-character)
 
 指定された特性のロック状態を返します。
 
 <a id="api-uo-getstr"></a>
-### [UO.GetStr](JA-UO-Topic-character-Part-2#uo-getstr)
+### [UO.GetStr](JA-UO-Topic-character-Part-3#uo-getstr)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -616,7 +616,7 @@ Reads Strength from `PlayerMobile`. `UO.GetStr()` is equivalent to reading the a
 指定されたマップ ポイントにおけるランドスケープ タイルの平均表面高さ (Z) を返します。
 
 <a id="api-uo-gettitle"></a>
-### [UO.GetTitle](JA-UO-Topic-character-Part-2#uo-gettitle)
+### [UO.GetTitle](JA-UO-Topic-character-Part-3#uo-gettitle)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -735,7 +735,7 @@ Operates on the active C#/ClassicUO runtime, network or profile state through th
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-int"></a>
-### [UO.Int](JA-UO-Topic-character-Part-2#uo-int)
+### [UO.Int](JA-UO-Topic-character-Part-3#uo-int)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -861,7 +861,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 最後に見つかったログ エントリからスピーカー名を返します。
 
 <a id="api-uo-losoptions"></a>
-### [UO.LOSOptions](JA-UO-Topic-world-geometry#uo-losoptions)
+### [UO.LOSOptions](JA-UO-Topic-world-geometry-Part-2#uo-losoptions)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -896,14 +896,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 テキストをサーバーに出力します。
 
 <a id="api-uo-opendoor"></a>
-### [UO.OpenDoor](JA-UO-Topic-movement#uo-opendoor)
+### [UO.OpenDoor](JA-UO-Topic-movement-Part-2#uo-opendoor)
 
 [移動](JA-UO-Topic-movement)
 
 キャラクターのドアを開けるリクエストをサーバーに送信します。
 
 <a id="api-uo-paralyzed"></a>
-### [UO.Paralyzed](JA-UO-Topic-character-Part-3#uo-paralyzed)
+### [UO.Paralyzed](JA-UO-Topic-character-Part-4#uo-paralyzed)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -938,7 +938,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-picking"></a>
-### [UO.Picking](JA-UO-Topic-items#uo-picking)
+### [UO.Picking](JA-UO-Topic-items-Part-2#uo-picking)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -952,21 +952,21 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 WAV ファイルを非同期的に再生します。
 
 <a id="api-uo-predictedx"></a>
-### [UO.PredictedX](JA-UO-Topic-movement#uo-predictedx)
+### [UO.PredictedX](JA-UO-Topic-movement-Part-2#uo-predictedx)
 
 [移動](JA-UO-Topic-movement)
 
 現在のモーション パスに基づいて、文字の予測された X 座標を返します。
 
 <a id="api-uo-predictedy"></a>
-### [UO.PredictedY](JA-UO-Topic-movement#uo-predictedy)
+### [UO.PredictedY](JA-UO-Topic-movement-Part-2#uo-predictedy)
 
 [移動](JA-UO-Topic-movement)
 
 現在のモーション パスに基づいて、文字の予測された Y 座標を返します。
 
 <a id="api-uo-predictedz"></a>
-### [UO.PredictedZ](JA-UO-Topic-movement#uo-predictedz)
+### [UO.PredictedZ](JA-UO-Topic-movement-Part-2#uo-predictedz)
 
 [移動](JA-UO-Topic-movement)
 
@@ -1022,7 +1022,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 指定されたモバイルの名前を変更するリクエストをサーバーに送信します。
 
 <a id="api-uo-requeststats"></a>
-### [UO.RequestStats](JA-UO-Topic-character-Part-3#uo-requeststats)
+### [UO.RequestStats](JA-UO-Topic-character-Part-4#uo-requeststats)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -1232,7 +1232,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 保存されているラベル Timer を 10 分の 1 秒単位で返します。この実装では、特にテスト Move() が成功したときに更新されます。これは別個のアニメーション フレーム カウンターではありません。
 
 <a id="api-uo-ticksuse"></a>
-### [UO.TicksUse](JA-UO-Topic-items#uo-ticksuse)
+### [UO.TicksUse](JA-UO-Topic-items-Part-2#uo-ticksuse)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -1246,7 +1246,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Gargoyle キャラクターの飛行モードを切り替えます。
 
 <a id="api-uo-unsetarm"></a>
-### [UO.UnsetArm](JA-UO-Topic-character-Part-4#uo-unsetarm)
+### [UO.UnsetArm](JA-UO-Topic-character-Part-5#uo-unsetarm)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -1260,14 +1260,14 @@ Gargoyle キャラクターの飛行モードを切り替えます。
 現在の「キャッチバッグ」をリセットします。
 
 <a id="api-uo-usefromground"></a>
-### [UO.UseFromGround](JA-UO-Topic-items#uo-usefromground)
+### [UO.UseFromGround](JA-UO-Topic-items-Part-2#uo-usefromground)
 
 [アイテム](JA-UO-Topic-items)
 
 地面上で指定されたタイプと色のオブジェクトを探し、それを使用します (double-クリック)。
 
 <a id="api-uo-useotherpaperdollscroll"></a>
-### [UO.UseOtherPaperdollScroll](JA-UO-Topic-character-Part-4#uo-useotherpaperdollscroll)
+### [UO.UseOtherPaperdollScroll](JA-UO-Topic-character-Part-5#uo-useotherpaperdollscroll)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -1288,7 +1288,7 @@ Compatibility query for proxy mode. The current ClassicUO/C# embedded runtime do
 Replays the command and typed arguments stored by the `UO.SetRec()` recorder through the same legacy compatibility dispatcher. Replay does not consume the recording, so the same action can be executed repeatedly. If no valid recording exists, `UO.UseRec()` performs no action and reports the missing recording in a connected client.
 
 <a id="api-uo-useselfpaperdollscroll"></a>
-### [UO.UseSelfPaperdollScroll](JA-UO-Topic-character-Part-4#uo-useselfpaperdollscroll)
+### [UO.UseSelfPaperdollScroll](JA-UO-Topic-character-Part-5#uo-useselfpaperdollscroll)
 
 [キャラクター](JA-UO-Topic-character)
 

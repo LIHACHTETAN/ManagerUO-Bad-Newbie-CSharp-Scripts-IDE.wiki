@@ -70,7 +70,7 @@ Legge il valore registrato dello stato corrente del carattere/client o del runti
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](IT-UO-Topic-character#uo-getgold)
+### [UO.GetGold](IT-UO-Topic-character-Part-2#uo-getgold)
 
 [Carattere](IT-UO-Topic-character)
 
@@ -98,7 +98,7 @@ Legge il valore registrato dello stato corrente del carattere/client o del runti
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](IT-UO-Topic-character-Part-2#uo-gold)
+### [UO.Gold](IT-UO-Topic-character-Part-3#uo-gold)
 
 [Carattere](IT-UO-Topic-character)
 
@@ -140,7 +140,7 @@ Restituisce il numero di serie (ID) dell'ultimo oggetto o cellulare preso di mir
 Legge lo stato di movimento attuale del personaggio: 1 - in movimento, 0 - non in movimento. La lettura in sé non innesca il movimento.
 
 <a id="api-uo-name"></a>
-### [UO.Name](IT-UO-Topic-items#uo-name)
+### [UO.Name](IT-UO-Topic-items-Part-2#uo-name)
 
 [Oggetti](IT-UO-Topic-items)
 

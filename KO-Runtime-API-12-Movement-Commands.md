@@ -112,14 +112,14 @@ The getter returns the current bool state; the setter normalizes to 0/1. When tr
 The getter returns the configured non-negative weight; the setter clamps negative input to 0. MoveTo applies max(1,value). Optimized=true uses that weight in the A* remaining-distance cost; Optimized=false forces an effective value of 1 for that request.
 
 <a id="api-uo-moveitem"></a>
-### [UO.MoveItem](KO-UO-Topic-items#uo-moveitem)
+### [UO.MoveItem](KO-UO-Topic-items-Part-2#uo-moveitem)
 
 [아이템](KO-UO-Topic-items)
 
 아이템을 지정된 컨테이너나 땅으로 옮깁니다.
 
 <a id="api-uo-moveitems"></a>
-### [UO.MoveItems](KO-UO-Topic-items#uo-moveitems)
+### [UO.MoveItems](KO-UO-Topic-items-Part-2#uo-moveitems)
 
 [아이템](KO-UO-Topic-items)
 
@@ -168,21 +168,21 @@ The getter returns the stored non-negative cost; the setter clamps negative inpu
 3D 포인트 x,y,z로 이동합니다. accuracyXY — 수평 공차(0–20), accuracyZ — 수직 공차(0–255), 실행 중 — 실행 모드. 두 허용오차에 모두 도달한 경우에만 1를 반환합니다. 확장 형식에서는 시간 초과가 ms 단위로 지정되며, maxSteps는 단계 수를 제한합니다. 0는 추가 제한이 없음을 의미합니다. 생략된 avoidMobiles/openDoors는 런타임에서 상속됩니다.
 
 <a id="api-uo-pmove"></a>
-### [UO.PMove](KO-UO-Topic-movement#uo-pmove)
+### [UO.PMove](KO-UO-Topic-movement-Part-2#uo-pmove)
 
 [이동](KO-UO-Topic-movement)
 
 x,y로의 레거시 순차 이동: 방향을 선택하고 한 단계를 밟은 후 75 ms를 기다리고, 지점에 도달하거나 30초가 될 때까지 반복합니다. 전체 A*를 사용하지 않습니다. 세 개의 인수 형식은 z를 허용하지만 현재 구현에서는 이를 사용하지 않습니다. 높이와 장애물을 고려하려면 MoveXYZ를 사용하세요.
 
 <a id="api-uo-predicteddirection"></a>
-### [UO.PredictedDirection](KO-UO-Topic-movement#uo-predicteddirection)
+### [UO.PredictedDirection](KO-UO-Topic-movement-Part-2#uo-predicteddirection)
 
 [이동](KO-UO-Topic-movement)
 
 현재 모션 경로를 기반으로 캐릭터의 예측 방향을 반환합니다.
 
 <a id="api-uo-removeearrings"></a>
-### [UO.RemoveEarrings](KO-UO-Topic-character-Part-3#uo-removeearrings)
+### [UO.RemoveEarrings](KO-UO-Topic-character-Part-4#uo-removeearrings)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -203,21 +203,21 @@ Removes the corresponding client-side overlay from `WorldMapGump` and from C# ru
 지정된 모바일을 그룹(파티)에서 제외해 달라는 요청을 보냅니다.
 
 <a id="api-uo-removehat"></a>
-### [UO.RemoveHat](KO-UO-Topic-character-Part-3#uo-removehat)
+### [UO.RemoveHat](KO-UO-Topic-character-Part-4#uo-removehat)
 
 [캐릭터](KO-UO-Topic-character)
 
 Unequip를 통해 모자 레이어에서 항목을 제거합니다. 결과는 항목의 가용성과 작업의 서버 권한에 따라 달라집니다.
 
 <a id="api-uo-removeneckless"></a>
-### [UO.RemoveNeckless](KO-UO-Topic-character-Part-3#uo-removeneckless)
+### [UO.RemoveNeckless](KO-UO-Topic-character-Part-4#uo-removeneckless)
 
 [캐릭터](KO-UO-Topic-character)
 
 목걸이를 제거하세요
 
 <a id="api-uo-removering"></a>
-### [UO.RemoveRing](KO-UO-Topic-character-Part-3#uo-removering)
+### [UO.RemoveRing](KO-UO-Topic-character-Part-4#uo-removering)
 
 [캐릭터](KO-UO-Topic-character)
 

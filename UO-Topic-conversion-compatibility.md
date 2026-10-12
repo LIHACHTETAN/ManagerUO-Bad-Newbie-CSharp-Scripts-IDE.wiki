@@ -116,8 +116,8 @@ UO.BoxHack();
 - Процедура сумісності не змінює світ ігор.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     CompatibilityNotice();
     return null;
@@ -137,7 +137,7 @@ void CompatibilityNotice()
 - Після діагностичного повідомлення виконання продовжується.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -154,7 +154,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.BoxHack();
         UO.Print("continued");
@@ -162,6 +162,39 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-boxhack-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-boxhack-uoboxhack--uoboxhack"></a>
+#### `UO.BoxHack()` — `UO.BoxHack()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-4#helper-42d052e9ec1072e3).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "boxhack":
+
+                case "fixtalk":
+
+                case "fixwalk":
+
+                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -174,7 +207,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.EUO2ID(object? arg0);
+dynamic UO.EUO2ID(object? euo);
 ```
 
 Декодує літерний запис EasyUO на основі 26 з A=0.
@@ -182,7 +215,7 @@ dynamic UO.EUO2ID(object? arg0);
 <a name="uo-euo2id-параметри"></a>
 ### Параметри
 
-- `EUO` — Рядок/значення EasyUO. Літери наводяться до верхнього регістру; небуквенні символи пропускаються.
+- `euo` — Рядок/значення EasyUO. Літери наводяться до верхнього регістру; небуквенні символи пропускаються.
 
 <a name="uo-euo2id-повернене-значення"></a>
 ### Повернене значення
@@ -231,8 +264,8 @@ UO.Print(Convert.ToString(value));
 - Реєстр не важливий; дефіс та знак оклику пропускаються.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.EUO2ID("b-!");
     UO.Print(Convert.ToString(value));
@@ -248,7 +281,7 @@ async Task<object?> RunScenarioAsync()
 - A кодує нуль; результат не означає знайдений об'єкт.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -265,7 +298,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.EUO2ID("A");
         UO.Print(Convert.ToString(value));
@@ -273,6 +306,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-euo2id-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-euo2id-uoeuo2ideuo--uoeuo2idany"></a>
+#### `UO.EUO2ID(euo)` — `UO.EUO2ID(Any)`
+
+**Параметри:** `euo` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-B#helper-b32bf6513d81c2d9).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "euo2id":
+
+                case "euo2type": return new InjectionValue(DecodeEasyUoId(Text(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -285,7 +346,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-string UO.EUO2Inj(object? arg0);
+string UO.EUO2Inj(object? easyValue);
 ```
 
 Декодує літерний запис EasyUO на основі 26 з A=0.
@@ -342,8 +403,8 @@ UO.Print(Convert.ToString(value));
 - Реєстр не важливий; дефіс та знак оклику пропускаються.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.EUO2Inj("b-!");
     UO.Print(Convert.ToString(value));
@@ -359,7 +420,7 @@ async Task<object?> RunScenarioAsync()
 - A кодує нуль; результат не означає знайдений об'єкт.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -376,7 +437,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.EUO2Inj("A");
         UO.Print(Convert.ToString(value));
@@ -384,6 +445,52 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-euo2inj-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-euo2inj-uoeuo2injeasyvalue--uoeuo2injany"></a>
+#### `UO.EUO2Inj(easyValue)` — `UO.EUO2Inj(Any)`
+
+**Параметри:** `easyValue` (Any)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.EUO2Inj`](Runtime-Helpers-7#helper-799f5b754d15a611).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `easyValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(unchecked((int)value))`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string EUO2Inj(InjectionValue easyValue)
+
+        {
+
+            uint value = 0;
+
+            foreach (char c in easyValue.ToString().ToUpperInvariant())
+
+            {
+
+                if (c < 'A' || c > 'Z')
+
+                    continue;
+
+                value = unchecked(value * 26 + (uint)(c - 'A'));
+
+            }
+
+            return NumberConversions.ToHex(unchecked((int)value));
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -396,7 +503,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.EUO2Type(object? arg0);
+dynamic UO.EUO2Type(object? euo);
 ```
 
 Декодує літерний запис EasyUO на основі 26 з A=0.
@@ -404,7 +511,7 @@ dynamic UO.EUO2Type(object? arg0);
 <a name="uo-euo2type-параметри"></a>
 ### Параметри
 
-- `EUO` — Рядок/значення EasyUO. Літери наводяться до верхнього регістру; небуквенні символи пропускаються.
+- `euo` — Рядок/значення EasyUO. Літери наводяться до верхнього регістру; небуквенні символи пропускаються.
 
 <a name="uo-euo2type-повернене-значення"></a>
 ### Повернене значення
@@ -453,8 +560,8 @@ UO.Print(Convert.ToString(value));
 - Реєстр не важливий; дефіс та знак оклику пропускаються.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.EUO2Type("b-!");
     UO.Print(Convert.ToString(value));
@@ -470,7 +577,7 @@ async Task<object?> RunScenarioAsync()
 - A кодує нуль; результат не означає знайдений об'єкт.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -487,7 +594,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.EUO2Type("A");
         UO.Print(Convert.ToString(value));
@@ -495,6 +602,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-euo2type-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-euo2type-uoeuo2typeeuo--uoeuo2typeany"></a>
+#### `UO.EUO2Type(euo)` — `UO.EUO2Type(Any)`
+
+**Параметри:** `euo` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-C#helper-ce33b78a55472106).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "euo2id":
+
+                case "euo2type": return new InjectionValue(DecodeEasyUoId(Text(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -507,7 +642,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.Hex2Int(object? arg0);
+int UO.Hex2Int(object? value);
 ```
 
 Перетворює числове значення або числовий текст на int.
@@ -564,8 +699,8 @@ UO.Print(UO.Hex2Int("0x40001234"));
 - Незважаючи на ім'я, приймається десятковий текст. Неправильний текст дає FormatException, непідтримуваний тип - InvalidCastException; переповнення double – помилку перетворення.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.Hex2Int("255"));
     UO.Print(UO.Hex2Int("0xFFFFFFFF"));
@@ -581,7 +716,7 @@ async Task<object?> RunScenarioAsync()
 - Зворотне форматування - UO.Int2Hex. Перетворення не доводить існування об'єкта.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -598,7 +733,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var number = UO.Hex2Int("0x000000FF");
         UO.Print(UO.Int2Hex(number));
@@ -606,6 +741,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-hex2int-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-hex2int-uohex2intvalue--uohex2intany"></a>
+#### `UO.Hex2Int(value)` — `UO.Hex2Int(Any)`
+
+**Параметри:** `value` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Hex2Int`](Runtime-Helpers-A#helper-a02791b3a003926a).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Hex2Int(InjectionValue value) => NumberConversions.ToInt(value);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -618,7 +778,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-string UO.Inj2EUO(object? arg0);
+string UO.Inj2EUO(object? serialValue);
 ```
 
 Кодує 32-бітне число serial літерами A..Z для EasyUO.
@@ -675,8 +835,8 @@ UO.Print(UO.Inj2EUO(0));
 - Алгоритм вставляє ліворуч букву A + value % 26 і ділить uint на 26 до нуля. Це власна конвертація проекту, не Excel A1 номер колонки.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.Inj2EUO(26));
     UO.Print(UO.Inj2EUO(25));
@@ -692,7 +852,7 @@ async Task<object?> RunScenarioAsync()
 - EUO2Inj виконує зворотну конвертацію в hex-рядок. Кодування не створює об'єкт і не вимагає його у клієнта.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -709,7 +869,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.Hex2Int("0x40001234");
         var encoded = UO.Inj2EUO(value);
@@ -719,6 +879,55 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-inj2euo-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-inj2euo-uoinj2euoserialvalue--uoinj2euoany"></a>
+#### `UO.Inj2EUO(serialValue)` — `UO.Inj2EUO(Any)`
+
+**Параметри:** `serialValue` (Any)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Inj2EUO`](Runtime-Helpers-7#helper-747d9022e3296b9e).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(serialValue)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string Inj2EUO(InjectionValue serialValue)
+
+        {
+
+            uint value = unchecked((uint)NumberConversions.ToInt(serialValue));
+
+            if (value == 0)
+
+                return "A";
+
+            var result = new StringBuilder();
+
+            while (value > 0)
+
+            {
+
+                result.Insert(0, (char)('A' + value % 26));
+
+                value /= 26;
+
+            }
+
+            return result.ToString();
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -731,7 +940,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-string UO.Int2Hex(object? arg0);
+string UO.Int2Hex(object? value);
 ```
 
 Форматує int як hexadecimal serial-рядок.
@@ -788,8 +997,8 @@ UO.Print(UO.Int2Hex(1073746484));
 - NumberConversions.ToInt виконує перетворення, потім ToHex використовує формат X8. Наприклад -1 дає "0xFFFFFFFF". Неправильний числовий текст викликає помилку; це не перевірка існування serial.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.Int2Hex(-1));
     return null;
@@ -804,7 +1013,7 @@ async Task<object?> RunScenarioAsync()
 - Для уявлення числа достатньо конвертації; наявність об'єкта перевіряється UO.Exists окремо.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -821,7 +1030,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var encoded = UO.Int2Hex(255);
         UO.Print(encoded);
@@ -830,6 +1039,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-int2hex-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-int2hex-uoint2hexvalue--uoint2hexany"></a>
+#### `UO.Int2Hex(value)` — `UO.Int2Hex(Any)`
+
+**Параметри:** `value` (Any)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Int2Hex`](Runtime-Helpers-1#helper-19f8a4eace7437b6).
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(NumberConversions.ToInt(value))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string Int2Hex(InjectionValue value) => NumberConversions.ToHex(NumberConversions.ToInt(value));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -842,7 +1077,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.ScanInt(object? arg0, object? arg1);
+int UO.ScanInt(object? textValue, object? startValue);
 ```
 
 Знаходить перше підписане double/hex-число у рядку, починаючи з позиції.
@@ -900,8 +1135,8 @@ UO.Print(UO.ScanInt("gold=123", 0));
 - Regex.Match застосовується до Substring(start). Якщо перший збіг не вдається перетворити TryStr2Int, наступні числа не шукаються. Дробова частина, наприклад .5, не входить до числового токена.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.ScanInt("-7 0xFF", 3));
     return null;
@@ -916,7 +1151,7 @@ async Task<object?> RunScenarioAsync()
 - Негативний start стає 0, start за кінцем рядка - text.Length і результат 0. Вихідний рядок не змінюється.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -933,7 +1168,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = "count=0x20";
         var amount = UO.ScanInt(text, 6);
@@ -942,6 +1177,45 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-scanint-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-scanint-uoscaninttextvalue-startvalue--uoscanintanyany"></a>
+#### `UO.ScanInt(textValue, startValue)` — `UO.ScanInt(Any,Any)`
+
+**Параметри:** `textValue` (Any), `startValue` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ScanInt`](Runtime-Helpers-9#helper-93aa1a3abe2b81ca).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `textValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(startValue)`.
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(match.Value, out int value)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int ScanInt(InjectionValue textValue, InjectionValue startValue)
+
+        {
+
+            string text = textValue.ToString() ?? string.Empty;
+
+            int start = Math.Max(0, Math.Min(text.Length, NumberConversions.ToInt(startValue)));
+
+            Match match = Regex.Match(text.Substring(start), @"[-+]?(?:0[xX][0-9A-Fa-f]+|\d+)", RegexOptions.CultureInvariant);
+
+            return match.Success && NumberConversions.TryStr2Int(match.Value, out int value) ? value : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -954,7 +1228,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.ShutdownWindows(object? arg0);
+void UO.ShutdownWindows(object? state);
 ```
 
 Завжди відхиляє спробу вимкнення Windows зі скрипту.
@@ -1009,8 +1283,8 @@ UO.ShutdownWindows(0);
 - ExecuteLegacyManualAlias відразу кидає виняток. Ні вимкнення, ні перезавантаження, ні запуску зовнішнього процесу не виконується.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ShutdownWindows(1);
     return null;
@@ -1025,7 +1299,7 @@ async Task<object?> RunScenarioAsync()
 - Усі три приклади навмисно показують заборонені дзвінки та при запуску завершуються помилкою. Їх не можна використовувати як умову успішного вимкнення.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1042,7 +1316,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print("The next command is expected to fail");
         UO.ShutdownWindows(0);
@@ -1050,3 +1324,29 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-shutdownwindows-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-shutdownwindows-uoshutdownwindowsstate--uoshutdownwindowsany"></a>
+#### `UO.ShutdownWindows(state)` — `UO.ShutdownWindows(Any)`
+
+**Параметри:** `state` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-1#helper-1a75130fcbd459ed).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "shutdownwindows":
+
+                    throw new NativeSubrutineException("shutdownwindows is intentionally blocked: scripts may not shut down Windows.");
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

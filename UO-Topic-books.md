@@ -121,8 +121,8 @@ UO.BookClearText();
 - Всі приклади припускають, що потрібна книга вже відкрита, необхідні сторінки отримані, а для запису редагована книга. Числа 1, 2 та 3 — номери сторінок; переконайтеся, що вони є. Текст/імена демонстраційні.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.BookClearText();
     UO.BookSetHeader("New expedition", "Alice");
@@ -139,7 +139,7 @@ async Task<object?> RunScenarioAsync()
 - Всі приклади припускають, що потрібна книга вже відкрита, необхідні сторінки отримані, а для запису редагована книга. Числа 1, 2 та 3 — номери сторінок; переконайтеся, що вони є. Текст/імена демонстраційні.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -156,7 +156,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ResetNotebook("Supply list", "Alice", "Bandages" + Chr(10) + "Food");
         return null;
@@ -173,6 +173,37 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-bookcleartext-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-bookcleartext-uobookcleartext--uobookcleartext"></a>
+#### `UO.BookClearText()` — `UO.BookClearText()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-E#helper-e3eab5e7c1bde597).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookClearText`](Runtime-Helpers-4#helper-4db928076a593dac): `bridge.BookClearText()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "bookcleartext":
+
+                    state.BookPages.Clear();
+
+                    bridge.BookClearText();
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-bookgetpagetext"></a>
@@ -184,7 +215,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.BookGetPageText(object? arg0);
+dynamic UO.BookGetPageText(object? page);
 ```
 
 Читає текст однієї сторінки останньої відкритої книги.
@@ -192,7 +223,7 @@ dynamic UO.BookGetPageText(object? arg0);
 <a name="uo-bookgetpagetext-параметри"></a>
 ### Параметри
 
-- `Page` — Номер сторінки від 1, не serial книги. Верхня межа – кількість сторінок, повідомлена сервером.
+- `page` — Номер сторінки від 1, не serial книги. Верхня межа – кількість сторінок, повідомлена сервером.
 
 <a name="uo-bookgetpagetext-повернене-значення"></a>
 ### Повернене значення
@@ -248,8 +279,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Всі приклади припускають, що потрібна книга вже відкрита, необхідні сторінки отримані, а для запису редагована книга. Числа 1, 2 та 3 — номери сторінок; переконайтеся, що вони є. Текст/імена демонстраційні.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var firstPage = UO.BookGetPageText(1);
     if (Truth(firstPage != ""))
@@ -271,7 +302,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Всі приклади припускають, що потрібна книга вже відкрита, необхідні сторінки отримані, а для запису редагована книга. Числа 1, 2 та 3 — номери сторінок; переконайтеся, що вони є. Текст/імена демонстраційні.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -288,7 +319,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ReplaceCampNote(2);
         return null;
@@ -307,6 +338,48 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-bookgetpagetext-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-bookgetpagetext-uobookgetpagetextpage--uobookgetpagetextany"></a>
+#### `UO.BookGetPageText(page)` — `UO.BookGetPageText(Any)`
+
+**Параметри:** `page` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-4#helper-465000504b0a8abf).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookGetPageText`](Runtime-Helpers-B#helper-b3e14f363e684ee9): `bridge.BookGetPageText(pageNumber)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "bookgetpagetext":
+
+                {
+
+                    int pageNumber = Math.Max(1, Arg(0));
+
+                    string liveText = bridge.BookGetPageText(pageNumber);
+
+                    if (!string.IsNullOrEmpty(liveText))
+
+                        return new InjectionValue(liveText);
+
+                    int page = pageNumber - 1;
+
+                    return new InjectionValue(page < state.BookPages.Count ? state.BookPages[page] : string.Empty);
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-booksetheader"></a>
@@ -318,7 +391,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.BookSetHeader(object? arg0, object? arg1);
+void UO.BookSetHeader(object? title, object? author);
 ```
 
 Задає заголовок і автора відкритої книги, що редагується.
@@ -326,8 +399,8 @@ void UO.BookSetHeader(object? arg0, object? arg1);
 <a name="uo-booksetheader-параметри"></a>
 ### Параметри
 
-- `Title` - Заголовок; графічний редактор та команда зберігають перші 47 символів.
-- `Author` - Автор; зберігаються перші 29 символів.
+- `title` - Заголовок; графічний редактор та команда зберігають перші 47 символів.
+- `author` - Автор; зберігаються перші 29 символів.
 
 <a name="uo-booksetheader-повернене-значення"></a>
 ### Повернене значення
@@ -377,8 +450,8 @@ UO.BookSetHeader("Mining route", "Alice");
 - Всі приклади припускають, що потрібна книга вже відкрита, необхідні сторінки отримані, а для запису редагована книга. Числа 1, 2 та 3 — номери сторінок; переконайтеся, що вони є. Текст/імена демонстраційні.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var route = "Northern mine";
     var author = "Alice";
@@ -396,7 +469,7 @@ async Task<object?> RunScenarioAsync()
 - Допоміжна функція наведена цілком. Її true означає лише виконання локальної перевірки та виклику; підтвердження запису сервером вона не повертає.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -413,7 +486,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var requested = SetNotebookHeader("Supply list", "Alice");
         return null;
@@ -435,6 +508,40 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-booksetheader-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-booksetheader-uobooksetheadertitle-author--uobooksetheaderanyany"></a>
+#### `UO.BookSetHeader(title, author)` — `UO.BookSetHeader(Any,Any)`
+
+**Параметри:** `title` (Any), `author` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-5#helper-579aec939d22a9b8).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookSetHeader`](Runtime-Helpers-4#helper-49eba810446d32e3): `bridge.BookSetHeader(state.BookTitle, state.BookAuthor)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "booksetheader":
+
+                    state.BookTitle = Text(0);
+
+                    state.BookAuthor = Text(1);
+
+                    bridge.BookSetHeader(state.BookTitle, state.BookAuthor);
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-booksetpagetext"></a>
@@ -446,7 +553,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.BookSetPageText(object? arg0, object? arg1);
+void UO.BookSetPageText(object? page, object? text);
 ```
 
 Замінює текст однієї сторінки відкритої книги, що редагується.
@@ -454,8 +561,8 @@ void UO.BookSetPageText(object? arg0, object? arg1);
 <a name="uo-booksetpagetext-параметри"></a>
 ### Параметри
 
-- `Page` — Номер сторінки від 1, не serial книги. Верхня межа – кількість сторінок, повідомлена сервером.
-- `Text` - Текст. Рядки поділяються Chr(10); Chr(13) видаляється. До 10 рядків на сторінку та 53 символів у рядку. Нульовий символ заборонено.
+- `page` — Номер сторінки від 1, не serial книги. Верхня межа – кількість сторінок, повідомлена сервером.
+- `text` - Текст. Рядки поділяються Chr(10); Chr(13) видаляється. До 10 рядків на сторінку та 53 символів у рядку. Нульовий символ заборонено.
 
 <a name="uo-booksetpagetext-повернене-значення"></a>
 ### Повернене значення
@@ -505,8 +612,8 @@ UO.BookSetPageText(2, "Camp A");
 - Всі приклади припускають, що потрібна книга вже відкрита, необхідні сторінки отримані, а для запису редагована книга. Числа 1, 2 та 3 — номери сторінок; переконайтеся, що вони є. Текст/імена демонстраційні.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.BookSetPageText(1, "Supplies" + Chr(10) + "Bandages" + Chr(10) + "Food");
     return null;
@@ -524,7 +631,7 @@ string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 - Допоміжна функція наведена цілком. Її true означає лише виконання локальної перевірки та виклику; підтвердження запису сервером вона не повертає.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -541,7 +648,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var requested = AppendNote(1, "Return before night");
         return null;
@@ -592,6 +699,47 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-booksetpagetext-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-booksetpagetext-uobooksetpagetextpage-text--uobooksetpagetextanyany"></a>
+#### `UO.BookSetPageText(page, text)` — `UO.BookSetPageText(Any,Any)`
+
+**Параметри:** `page` (Any), `text` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-1#helper-1e19e43953f9ca87).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookSetPageText`](Runtime-Helpers-7#helper-73460fb3f74c0e45): `bridge.BookSetPageText(page + 1, state.BookPages[page])`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "booksetpagetext":
+
+                {
+
+                    int page = Math.Max(0, Arg(0) - 1);
+
+                    while (state.BookPages.Count <= page) state.BookPages.Add(string.Empty);
+
+                    state.BookPages[page] = Text(1);
+
+                    bridge.BookSetPageText(page + 1, state.BookPages[page]);
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-booksettext"></a>
@@ -603,7 +751,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.BookSetText(object? arg0);
+void UO.BookSetText(object? text);
 ```
 
 Записує текст з першої сторінки відкритої книги, що редагується.
@@ -611,7 +759,7 @@ void UO.BookSetText(object? arg0);
 <a name="uo-booksettext-параметри"></a>
 ### Параметри
 
-- `Text` - Текст. Рядки поділяються Chr(10); Chr(13) видаляється. До 10 рядків на сторінку та 53 символів у рядку. Нульовий символ заборонено.
+- `text` - Текст. Рядки поділяються Chr(10); Chr(13) видаляється. До 10 рядків на сторінку та 53 символів у рядку. Нульовий символ заборонено.
 
 <a name="uo-booksettext-повернене-значення"></a>
 ### Повернене значення
@@ -664,8 +812,8 @@ string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 - Всі приклади припускають, що потрібна книга вже відкрита, необхідні сторінки отримані, а для запису редагована книга. Числа 1, 2 та 3 — номери сторінок; переконайтеся, що вони є. Текст/імена демонстраційні.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.BookSetText("Camp A" + Chr(12) + "Camp B" + Chr(12) + "Return home");
     return null;
@@ -682,7 +830,7 @@ string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 - Всі приклади припускають, що потрібна книга вже відкрита, необхідні сторінки отримані, а для запису редагована книга. Числа 1, 2 та 3 — номери сторінок; переконайтеся, що вони є. Текст/імена демонстраційні.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -699,7 +847,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         WriteRoute("Northern mine", "Bring bandages");
         return null;
@@ -715,3 +863,43 @@ class ScriptScenario
     string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-booksettext-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-booksettext-uobooksettexttext--uobooksettextany"></a>
+#### `UO.BookSetText(text)` — `UO.BookSetText(Any)`
+
+**Параметри:** `text` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-B#helper-b2e2c2aba8883238).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookSetText`](Runtime-Helpers-0#helper-0c15188c1ae2b350): `bridge.BookSetText(bookText)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "booksettext":
+
+                {
+
+                    string bookText = Text(0) ?? string.Empty;
+
+                    state.BookPages.Clear();
+
+                    state.BookPages.AddRange(bookText.Split(new[] { '\f' }, StringSplitOptions.None));
+
+                    bridge.BookSetText(bookText);
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

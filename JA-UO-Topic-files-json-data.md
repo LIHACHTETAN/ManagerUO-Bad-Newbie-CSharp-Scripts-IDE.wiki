@@ -105,7 +105,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C# のシグネチャ
 
 ```csharp
-dynamic UO.GetArrayLength(object? arg0);
+dynamic UO.GetArrayLength(object? arg);
 ```
 
 限られた反復と安全なインデックス読み取りのために、直接の配列セルをカウントします。
@@ -172,8 +172,8 @@ return total;
 - ローカル チェック: サーバーにリクエストを送信せず、項目を移動したり、配列を変更したりしません。例には、ライブ インベントリではなくトレーニング データが含まれています。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] first = new dynamic[checked((int)(2) + 1)];
     first[0] = 100;
@@ -200,7 +200,7 @@ async Task<object?> RunScenarioAsync()
 - ローカル チェック: サーバーにリクエストを送信せず、項目を移動したり、配列を変更したりしません。例には、ライブ インベントリではなくトレーニング データが含まれています。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -217,7 +217,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var route = "not an array";
         if (Truth(UO.GetArrayLength(route) == 0))
@@ -233,6 +233,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getarraylength-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getarraylength-uogetarraylengtharg--uogetarraylengthany"></a>
+#### `UO.GetArrayLength(arg)` — `UO.GetArrayLength(Any)`
+
+**引数:** `arg` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InternalSubrutines.GetArrayLength`](JA-Runtime-Helpers-E#helper-ee0f76bf3ef1645f).
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public static InjectionValue GetArrayLength(InjectionValue arg) => arg.Kind==InjectionValueKind.Array?new InjectionValue(arg.Array.Length):InjectionValue.Zero;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getword"></a>
@@ -244,8 +268,8 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-string UO.GetWord(object? arg0, object? arg1);
-string UO.GetWord(object? arg0, object? arg1, object? arg2);
+string UO.GetWord(object? value, object? wordIndex);
+string UO.GetWord(object? value, object? wordIndex, object? delimiter);
 ```
 
 テキストから単一の単語またはフィールドを取得します。座標、優先順位のリスト、または保存されたスクリプト設定を解析するのに役立ちます。
@@ -335,8 +359,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - PriorityAt はリスト「mage||tank|archer|」を取得します。インデックス=1。区切り文字 |空の要素を破棄するため、結果はタンクになります。名前は任意です。ここでは、ClassMask の登録や服装のチェックは行われません。数えたり選択したりするときは、同じ除算ルールを使用します。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     return PriorityAt("mage||tank|archer|", 1);
     return null;
@@ -356,7 +380,7 @@ dynamic PriorityAt(dynamic names, dynamic index)
 - ReadPlace は、「Britain::Bank:west」を正確な区切り文字 :: で分割します。インデックス 1 は、内側の単一コロンを残して Bank:west を返します。空ではない部分がちょうど 2 つない場合、ヘルパーは "" を返します。パーツの周囲のスペースは保持されます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -373,7 +397,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return ReadPlace("Britain::Bank:west");
         return null;
@@ -393,6 +417,51 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getword-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getword-uogetwordvalue-wordindex--uogetwordstringinteger"></a>
+#### `UO.GetWord(value, wordIndex)` — `UO.GetWord(String,Integer)`
+
+**引数:** `value` (String), `wordIndex` (Integer)
+
+**結果:** `string` / `String`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApi.GetWord`](JA-Runtime-Helpers-6#helper-62767f59c1ed5eff).
+- [`InjectionScript.Runtime.InjectionApi.GetWord`](JA-Runtime-Helpers-4#helper-43a601d890170d61): `GetWord(value,wordIndex," ")`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+private static string GetWord(string value,int wordIndex) => GetWord(value,wordIndex," ");
+```
+
+<a name="uo-getword-uogetwordvalue-wordindex-delimiter--uogetwordstringintegerstring"></a>
+#### `UO.GetWord(value, wordIndex, delimiter)` — `UO.GetWord(String,Integer,String)`
+
+**引数:** `value` (String), `wordIndex` (Integer), `delimiter` (String)
+
+**結果:** `string` / `String`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApi.GetWord`](JA-Runtime-Helpers-4#helper-43a601d890170d61).
+- [`InjectionScript.Runtime.InjectionApi.SplitWords`](JA-Runtime-Helpers-6#helper-64929a41121b2aea): `SplitWords(value,delimiter)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+private static string GetWord(string value,int wordIndex,string delimiter)
+        {
+            var words=SplitWords(value,delimiter);return wordIndex>=0&&wordIndex<words.Length?words[wordIndex]:string.Empty;
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getwordcount"></a>
@@ -404,8 +473,8 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-int UO.GetWordCount(object? arg0);
-int UO.GetWordCount(object? arg0, object? arg1);
+int UO.GetWordCount(object? value);
+int UO.GetWordCount(object? value, object? delimiter);
 ```
 
 空ではないテキストフィールドをカウントします。解析する前に座標の数を確認し、リストの列挙の境界を決定できます。
@@ -490,8 +559,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - JoinPriorities は「メイジ||タンク|アーチャー|」を取得します。 3 つの空でない要素を 1 回カウントし、インデックス 0..2 を反復処理して、「mage > Tank > Archer」を返します。始まり、終わり、そして繰り返し |別の優先順位を作成しないでください。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     return JoinPriorities("mage||tank|archer|");
     return null;
@@ -527,7 +596,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CountPlaces は「英国::銀行:西::」を取得します。 :: 区切り文字によって 2 つのフィールドが指定され、末尾の空のフィールドが削除されます。結果は 2 です。シングル: Bank:west 内でテキストが分割されません。これはクライアントからの都市のリストではなく、セットアップ形式の例です。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -544,7 +613,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return CountPlaces("Britain::Bank:west::");
         return null;
@@ -557,6 +626,48 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getwordcount-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getwordcount-uogetwordcountvalue--uogetwordcountstring"></a>
+#### `UO.GetWordCount(value)` — `UO.GetWordCount(String)`
+
+**引数:** `value` (String)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApi.GetWordCount`](JA-Runtime-Helpers-8#helper-8114e5dcdc5389d5).
+- [`InjectionScript.Runtime.InjectionApi.GetWordCount`](JA-Runtime-Helpers-F#helper-f9e5e3193e9db113): `GetWordCount(value," ")`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+private static int GetWordCount(string value) => GetWordCount(value," ");
+```
+
+<a name="uo-getwordcount-uogetwordcountvalue-delimiter--uogetwordcountstringstring"></a>
+#### `UO.GetWordCount(value, delimiter)` — `UO.GetWordCount(String,String)`
+
+**引数:** `value` (String), `delimiter` (String)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApi.GetWordCount`](JA-Runtime-Helpers-F#helper-f9e5e3193e9db113).
+- [`InjectionScript.Runtime.InjectionApi.SplitWords`](JA-Runtime-Helpers-6#helper-64929a41121b2aea): `SplitWords(value,delimiter)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+private static int GetWordCount(string value,string delimiter) => SplitWords(value,delimiter).Length;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-random"></a>
@@ -568,8 +679,8 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-int UO.Random(object? arg0);
-int UO.Random(object? arg0, object? arg1);
+int UO.Random(object? max);
+int UO.Random(object? min, object? max);
 ```
 
 ランダムな整数を返します。新しい形式 UO.Random(min, max) は、最小値から最大値までの数値を選択します。以前の形式 UO.Random(max) が保持され、0 から max −1 までが選択されます。結果は変数に保存し、遅延、座標、インデックス、または条件として使用できます。
@@ -637,8 +748,8 @@ UO.Print("Roll: " + Convert.ToString(roll));
 - サーバーのアクションと要件に基づいて下限を選択します。次のアクションで応答が必要な場合、ランダムな遅延はサーバーの応答を待つ代わりにはなりません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var delay = UO.Random(350, 700);
     UO.Print("Waiting " + Convert.ToString(delay) + " ms");
@@ -658,7 +769,7 @@ async Task<object?> RunScenarioAsync()
 - Print をスクリプト内の目的のアクションに置き換え、それらのアクションの条件、範囲、サーバー応答チェックを維持します。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -675,7 +786,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var choice = UO.Random(1, 3);
         if (Truth(choice == 1))
@@ -728,8 +839,8 @@ UO.Print("Drag a source item; position: " + Convert.ToString(x) + ", " + Convert
 - ランダムなセルは通行できないか、マップの境界を越えている可能性があります。ゲームのアクションの前に、適切な座標とルートのチェックを使用してください。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var offsetX = UO.Random(-2, 2);
     var offsetY = UO.Random(-2, 2);
@@ -750,7 +861,7 @@ async Task<object?> RunScenarioAsync()
 - インデックス選択の場合、count は正の値である必要があります。特別な互換性のあるケース Random(0)=0 は、空のコレクションのインデックス 0 に要素があることを意味するものではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -767,7 +878,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var count = 10;
         var index = UO.Random(count);
@@ -797,3 +908,95 @@ UO.Print("Fixed: " + Convert.ToString(fixedValue));
 UO.Print("Negative: " + Convert.ToString(negative));
 UO.Print("Signed Integer: " + Convert.ToString(signedValue));
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-random-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-random-uorandommax--uorandominteger"></a>
+#### `UO.Random(max)` — `UO.Random(Integer)`
+
+**引数:** `max` (Integer)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Random`](JA-Runtime-Helpers-A#helper-a767e5ec40eb6013).
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int Random(int max)
+
+        {
+
+            lock (randomSync) return random.Next(max);
+
+        }
+```
+
+<a name="uo-random-uorandommin-max--uorandomintegerinteger"></a>
+#### `UO.Random(min, max)` — `UO.Random(Integer,Integer)`
+
+**引数:** `min` (Integer), `max` (Integer)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Random`](JA-Runtime-Helpers-7#helper-728aeedd59e7f6e1).
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int Random(int min, int max)
+
+        {
+
+            if (min > max)
+
+                throw new NativeSubrutineException("UO.Random(min, max): min must not exceed max.");
+
+            if (min == max) return min;
+
+            long count = (long)max - min + 1;
+
+            lock (randomSync)
+
+            {
+
+                if (count <= int.MaxValue)
+
+                    return (int)(min + (long)random.Next((int)count));
+
+
+
+                // Inclusive Int32.MaxValue and the full signed range must not
+
+                // overflow. Rejection avoids modulo bias; reuse the four bytes.
+
+                const ulong domain = 1UL << 32;
+
+                ulong limit = domain - domain % (ulong)count;
+
+                uint sample;
+
+                do
+
+                {
+
+                    random.NextBytes(randomRangeBytes);
+
+                    sample = BitConverter.ToUInt32(randomRangeBytes, 0);
+
+                } while (sample >= limit);
+
+                return (int)(min + (long)(sample % (ulong)count));
+
+            }
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

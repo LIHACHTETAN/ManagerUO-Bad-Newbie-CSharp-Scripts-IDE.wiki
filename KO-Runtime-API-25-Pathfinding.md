@@ -14,7 +14,7 @@
 인덱스가 ScriptIndex 인 스크립트 파일의 전체 경로를 반환합니다.
 
 <a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](KO-UO-Topic-movement#uo-newmovexy)
+### [UO.NewMoveXY](KO-UO-Topic-movement-Part-2#uo-newmovexy)
 
 [이동](KO-UO-Topic-movement)
 

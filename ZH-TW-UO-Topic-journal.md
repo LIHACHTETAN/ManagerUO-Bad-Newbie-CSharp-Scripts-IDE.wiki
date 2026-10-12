@@ -13,8 +13,8 @@
 | Journal | [UO.Journal](ZH-TW-UO-Topic-journal#uo-journal) |
 | InJournal | [UO.InJournal](ZH-TW-UO-Topic-journal#uo-injournal) |
 | InJournalBetweenTimes | [UO.InJournalBetweenTimes](ZH-TW-UO-Topic-journal#uo-injournalbetweentimes) |
-| WaitJournalLine | [UO.WaitJournalLine](ZH-TW-UO-Topic-journal#uo-waitjournalline) |
-| System Journal | [UO.AddToSystemJournal](ZH-TW-UO-Topic-journal#uo-addtosystemjournal) · [UO.AddToSystemJournalEx](ZH-TW-UO-Topic-journal#uo-addtosystemjournalex) · [UO.ClearSystemJournal](ZH-TW-UO-Topic-journal#uo-clearsystemjournal) · [UO.WaitJournalLineSystem](ZH-TW-UO-Topic-journal#uo-waitjournallinesystem) |
+| WaitJournalLine | [UO.WaitJournalLine](ZH-TW-UO-Topic-journal-Part-2#uo-waitjournalline) |
+| System Journal | [UO.AddToSystemJournal](ZH-TW-UO-Topic-journal#uo-addtosystemjournal) · [UO.AddToSystemJournalEx](ZH-TW-UO-Topic-journal#uo-addtosystemjournalex) · [UO.ClearSystemJournal](ZH-TW-UO-Topic-journal#uo-clearsystemjournal) · [UO.WaitJournalLineSystem](ZH-TW-UO-Topic-journal-Part-2#uo-waitjournallinesystem) |
 | Journal Ignore | [UO.AddJournalIgnore](ZH-TW-UO-Topic-journal#uo-addjournalignore) · [UO.ClearJournalIgnore](ZH-TW-UO-Topic-journal#uo-clearjournalignore) |
 | Journal Color | [UO.JournalColor](ZH-TW-UO-Topic-journal#uo-journalcolor) · [UO.GetJournalColor](ZH-TW-UO-Topic-journal#uo-getjournalcolor) |
 | Journal Serial | [UO.JournalSerial](ZH-TW-UO-Topic-journal#uo-journalserial) · [UO.GetJournalSerial](ZH-TW-UO-Topic-journal#uo-getjournalserial) |
@@ -30,7 +30,7 @@
 
 ### Waiting
 
-[UO.WaitJournalLine](ZH-TW-UO-Topic-journal#uo-waitjournalline) · [UO.WaitJournalLineSystem](ZH-TW-UO-Topic-journal#uo-waitjournallinesystem) · [UO.WaitingForJournalText](ZH-TW-UO-Topic-journal#uo-waitingforjournaltext)
+[UO.WaitJournalLine](ZH-TW-UO-Topic-journal-Part-2#uo-waitjournalline) · [UO.WaitJournalLineSystem](ZH-TW-UO-Topic-journal-Part-2#uo-waitjournallinesystem) · [UO.WaitingForJournalText](ZH-TW-UO-Topic-journal-Part-2#uo-waitingforjournaltext)
 
 ### 系統Journal
 
@@ -69,7 +69,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.WaitJournalLine
 
-[參數、結果及所有場景](ZH-TW-UO-Topic-journal#uo-waitjournalline)
+[參數、結果及所有場景](ZH-TW-UO-Topic-journal-Part-2#uo-waitjournalline)
 
 ```csharp
 var started = Now();
@@ -86,6 +86,10 @@ else
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
+## 參考章節
+
+[1](ZH-TW-UO-Topic-journal) · [2](ZH-TW-UO-Topic-journal-Part-2)
+
 ## 完整指令說明
 
 ---
@@ -99,7 +103,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C# 簽章
 
 ```csharp
-void UO.AddJournalIgnore(object? arg0);
+void UO.AddJournalIgnore(object? str);
 ```
 
 為 ClassicUO 遊戲日誌條目新增本機文字篩選器。
@@ -107,7 +111,7 @@ void UO.AddJournalIgnore(object? arg0);
 <a name="uo-addjournalignore-參數"></a>
 ### 參數
 
-- `Convert.ToString` - 要在日記條目文字中搜尋的非空白文字片段。
+- `str` - 要在日記條目文字中搜尋的非空白文字片段。
 
 <a name="uo-addjournalignore-傳回值"></a>
 ### 傳回值
@@ -155,8 +159,8 @@ UO.AddJournalIgnore("You see");
 - 過濾器搜尋不區分大小寫的子字串。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var phrase = "vendor";
     UO.AddJournalIgnore(phrase);
@@ -172,7 +176,7 @@ async Task<object?> RunScenarioAsync()
 - 多個呼叫添加獨立的文字過濾器。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -189,7 +193,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddJournalIgnore("You see");
         UO.AddJournalIgnore("vendor");
@@ -197,6 +201,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addjournalignore-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-addjournalignore-uoaddjournalignorestr--uoaddjournalignoreany"></a>
+#### `UO.AddJournalIgnore(str)` — `UO.AddJournalIgnore(Any)`
+
+**參數:** `str` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-00bbd67be8deef42).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddJournalIgnore`](ZH-TW-Runtime-Helpers-1#helper-18f04ebe48a83b58): `bridge.AddJournalIgnore(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "addjournalignore": bridge.AddJournalIgnore(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -209,7 +239,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.AddToJournal(object? arg0);
+void UO.AddToJournal(object? text);
 ```
 
 顯示有​​關腳本進度或停止條件的本機訊息。你可以看到它，而不是其他玩家。
@@ -267,8 +297,8 @@ UO.AddToJournal("Processed item entries: " + Convert.ToString(processed));
 - 讀取角色的體重和最大值。零/未知的最大值不被視為過載。如果重量 >= 最大值，則列印一行並 Main 結束；物品不會被丟棄。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -292,7 +322,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main 記住重量，等待 1000 毫秒，並呼叫完全宣告的 ReportWeight。助手僅在重量變化時進行列印，並返回新的重量以供下一次檢查。它本身不會創建無限循環。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -309,7 +339,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -331,6 +361,38 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addtojournal-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-addtojournal-uoaddtojournaltext--uoaddtojournalany"></a>
+#### `UO.AddToJournal(text)` — `UO.AddToJournal(Any)`
+
+**參數:** `text` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-6#helper-6a597fd08c5390b6).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "addtojournal":
+
+                case "addtosystemjournal":
+
+                case "clientprint":
+
+                    SystemMessage(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-addtosystemjournal"></a>
@@ -342,7 +404,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.AddToSystemJournal(object? arg0);
+void UO.AddToSystemJournal(object? text);
 ```
 
 顯示有​​關腳本進度或停止條件的本機訊息。你可以看到它，而不是其他玩家。
@@ -400,8 +462,8 @@ UO.AddToSystemJournal("Processed item entries: " + Convert.ToString(processed));
 - 讀取角色的體重和最大值。零/未知的最大值不被視為過載。如果重量 >= 最大值，則列印一行並 Main 結束；物品不會被丟棄。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -425,7 +487,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main 記住重量，等待 1000 毫秒，並呼叫完全宣告的 ReportWeight。助手僅在重量變化時進行列印，並返回新的重量以供下一次檢查。它本身不會創建無限循環。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -442,7 +504,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -464,6 +526,38 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addtosystemjournal-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-addtosystemjournal-uoaddtosystemjournaltext--uoaddtosystemjournalany"></a>
+#### `UO.AddToSystemJournal(text)` — `UO.AddToSystemJournal(Any)`
+
+**參數:** `text` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#helper-ebbffb998462ea08).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "addtojournal":
+
+                case "addtosystemjournal":
+
+                case "clientprint":
+
+                    SystemMessage(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-addtosystemjournalex"></a>
@@ -475,7 +569,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.AddToSystemJournalEx(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+void UO.AddToSystemJournalEx(object? text, object? textColor, object? bgColor, object? fontSize, object? fontName);
 ```
 
 將本機行輸出到遊戲視窗並記錄指定設計的近似顯示。對於可區分的腳本診斷訊息很有用。
@@ -483,10 +577,10 @@ void UO.AddToSystemJournalEx(object? arg0, object? arg1, object? arg2, object? a
 <a name="uo-addtosystemjournalex-參數"></a>
 ### 參數
 
-- `TextColor` — 0xRRGGBB 格式的文字顏色，而非 UO hue。不使用 Alpha 通道。範例 0xFF8800 - 橘色；引擎從UO調色盤中選擇最接近的顏色。
-- `BGColor` - 負數 - 預設背景；非負 - RGB 0xRRGGBB。請求的背景被寫入IDE的輸出，但線後面的單獨彩色矩形不會在遊戲視窗中繪製。
-- `FontSize` — 請求的大小（以點為單位）：值 <= 0 替換為 10，然後套用範圍 4..72。遊戲字體數量以整數計算：(size + 1) / 3；遊戲視窗中沒有確切的桌面尺寸。
-- `FontName` — 用於寫入設計資訊以輸出 IDE 的字體名稱。邊緣周圍的空白被刪除；空值表示 Consolas。此命令不會將任意 Windows 字型載入到遊戲視窗中。
+- `textColor` — 0xRRGGBB 格式的文字顏色，而非 UO hue。不使用 Alpha 通道。範例 0xFF8800 - 橘色；引擎從UO調色盤中選擇最接近的顏色。
+- `bgColor` - 負數 - 預設背景；非負 - RGB 0xRRGGBB。請求的背景被寫入IDE的輸出，但線後面的單獨彩色矩形不會在遊戲視窗中繪製。
+- `fontSize` — 請求的大小（以點為單位）：值 <= 0 替換為 10，然後套用範圍 4..72。遊戲字體數量以整數計算：(size + 1) / 3；遊戲視窗中沒有確切的桌面尺寸。
+- `fontName` — 用於寫入設計資訊以輸出 IDE 的字體名稱。邊緣周圍的空白被刪除；空值表示 Consolas。此命令不會將任意 Windows 字型載入到遊戲視窗中。
 
 <a name="uo-addtosystemjournalex-傳回值"></a>
 ### 傳回值
@@ -536,8 +630,8 @@ UO.AddToSystemJournalEx("Route started", 0xFF8800, -1, 12, "Consolas");
 - 0x112233 的正 BGColor 值將後台請求儲存在IDE 中。使用FontSize=0 10時，空的FontName就變成Consolas。在遊戲視窗中，背景不會根據此參數被繪製。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddToSystemJournalEx("Formatting details", 0x33AAFF, 0x112233, 0, "");
     return null;
@@ -552,7 +646,7 @@ async Task<object?> RunScenarioAsync()
 - ReportCount是一個完全聲明的過程。它僅報告數量的變化，選擇綠色RGB表示增加，選擇紅色表示減少。傳回新數量以供下次比較；結果屬於ReportCount，而不是AddToSystemJournalEx。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -569,7 +663,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = 10;
         previous = ReportCount(previous, 12);
@@ -596,6 +690,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addtosystemjournalex-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-addtosystemjournalex-uoaddtosystemjournalextext-textcolor-bgcolor-fontsize-fontname--uoaddtosystemjournalexanyanyanyanyany"></a>
+#### `UO.AddToSystemJournalEx(text, textColor, bgColor, fontSize, fontName)` — `UO.AddToSystemJournalEx(Any,Any,Any,Any,Any)`
+
+**參數:** `text` (Any), `textColor` (Any), `bgColor` (Any), `fontSize` (Any), `fontName` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#helper-cefdce47724a7b30).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PrintFormattedJournal`](ZH-TW-Runtime-Helpers-8#helper-8981d83be496a9f8): `bridge.PrintFormattedJournal(Text(0), Arg(1), Arg(2), Arg(3), Text(4))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "addtosystemjournalex":
+
+                    bridge.PrintFormattedJournal(Text(0), Arg(1), Arg(2), Arg(3), Text(4)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-changejournallength"></a>
@@ -607,7 +730,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.ChangeJournalLength(object? arg0);
+void UO.ChangeJournalLength(object? newLength);
 ```
 
 變更保留的客戶端日誌歷史記錄限制。
@@ -663,8 +786,8 @@ UO.ChangeJournalLength(100);
 - 當限制減少時，舊條目將被刪除。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ChangeJournalLength(1);
     return null;
@@ -679,7 +802,7 @@ async Task<object?> RunScenarioAsync()
 - 零被歸一化為1，而不是清除日誌。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -696,13 +819,39 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ChangeJournalLength(0);
         return null;
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-changejournallength-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-changejournallength-uochangejournallengthnewlength--uochangejournallengthany"></a>
+#### `UO.ChangeJournalLength(newLength)` — `UO.ChangeJournalLength(Any)`
+
+**參數:** `newLength` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-F#helper-fe4fd1249a6c11f9).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, 100)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLength`](ZH-TW-Runtime-Helpers-3#helper-3faa5230498c7973): `bridge.SetJournalLength(state.JournalLength)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "changejournallength": state.JournalLength = Math.Max(1, Arg(0, 100)); bridge.SetJournalLength(state.JournalLength); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -776,8 +925,8 @@ UO.Print("Search matches after clear: " + Convert.ToString(count));
 - 時間戳通常足以排除舊訊息；清理也會影響其他腳本。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClearJournal();
     var started = Now();
@@ -796,7 +945,7 @@ async Task<object?> RunScenarioAsync()
 - 文字變數儲存了先前讀取的副本，而GetFoundedText已經被清除。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -813,7 +962,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = UO.Journal(0);
         UO.ClearJournal();
@@ -823,6 +972,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearjournal-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-clearjournal-uoclearjournal--uoclearjournal"></a>
+#### `UO.ClearJournal()` — `UO.ClearJournal()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-062ccd5908b91ff8).
+- [`InjectionScript.Runtime.InjectionApiUO.DeleteJournal`](ZH-TW-Runtime-Helpers-9#helper-9e196c36580c027b): `DeleteJournal()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "clearjournal": DeleteJournal(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -891,8 +1065,8 @@ UO.ClearJournalIgnore();
 - 允許再次顯示“您看到”文字。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddJournalIgnore("You see");
     UO.ClearJournalIgnore();
@@ -908,7 +1082,7 @@ async Task<object?> RunScenarioAsync()
 - 清除空集是可以接受的，並且不會建立新設定。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -925,7 +1099,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearJournalIgnore();
         UO.ClearJournalIgnore();
@@ -933,6 +1107,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearjournalignore-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-clearjournalignore-uoclearjournalignore--uoclearjournalignore"></a>
+#### `UO.ClearJournalIgnore()` — `UO.ClearJournalIgnore()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-1#helper-10fd624dfcfa2ea5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearJournalIgnore`](ZH-TW-Runtime-Helpers-5#helper-51362c06d1211035): `bridge.ClearJournalIgnore()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "clearjournalignore": bridge.ClearJournalIgnore(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1006,8 +1205,8 @@ UO.Print("Search matches after clear: " + Convert.ToString(count));
 - 時間戳通常足以排除舊訊息；清理也會影響其他腳本。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClearSystemJournal();
     var started = Now();
@@ -1026,7 +1225,7 @@ async Task<object?> RunScenarioAsync()
 - 文字變數儲存了先前讀取的副本，而GetFoundedText已經被清除。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1043,7 +1242,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = UO.Journal(0);
         UO.ClearSystemJournal();
@@ -1053,6 +1252,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearsystemjournal-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-clearsystemjournal-uoclearsystemjournal--uoclearsystemjournal"></a>
+#### `UO.ClearSystemJournal()` — `UO.ClearSystemJournal()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#helper-edcc14212f74c013).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DeleteSystemJournal`](ZH-TW-Runtime-Helpers-A#helper-a39e54070f27000e): `bridge.DeleteSystemJournal()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SelectJournalEntry`](ZH-TW-Runtime-Helpers-F#helper-f235666fb4823fd4): `SelectJournalEntry(null)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "clearsystemjournal": bridge.DeleteSystemJournal(); SelectJournalEntry(null); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1066,7 +1291,7 @@ class ScriptScenario
 
 ```csharp
 void UO.DeleteJournal();
-void UO.DeleteJournal(object? arg0);
+void UO.DeleteJournal(object? text);
 ```
 
 從共用本機日誌中刪除行。
@@ -1127,8 +1352,8 @@ UO.Print("Search matches after clear: " + Convert.ToString(count));
 - 時間戳通常足以排除舊訊息；清理也會影響其他腳本。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.DeleteJournal();
     var started = Now();
@@ -1147,7 +1372,7 @@ async Task<object?> RunScenarioAsync()
 - 文字變數儲存了先前讀取的副本，而GetFoundedText已經被清除。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1164,7 +1389,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = UO.Journal(0);
         UO.DeleteJournal();
@@ -1188,6 +1413,57 @@ UO.DeleteJournal("notice|warning");
 var found = UO.InJournal("notice|warning", -1);
 UO.Print(Convert.ToString(found));
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-deletejournal-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-deletejournal-uodeletejournal--uodeletejournal"></a>
+#### `UO.DeleteJournal()` — `UO.DeleteJournal()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.DeleteJournal`](ZH-TW-Runtime-Helpers-9#helper-9e196c36580c027b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DeleteJournal`](ZH-TW-Runtime-Helpers-F#helper-fda6a446931d9cc3): `bridge.DeleteJournal()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SelectJournalEntry`](ZH-TW-Runtime-Helpers-F#helper-f235666fb4823fd4): `SelectJournalEntry(null)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void DeleteJournal()
+
+        {
+
+            bridge.DeleteJournal();
+
+            SelectJournalEntry(null);
+
+        }
+```
+
+<a name="uo-deletejournal-uodeletejournaltext--uodeletejournalany"></a>
+#### `UO.DeleteJournal(text)` — `UO.DeleteJournal(Any)`
+
+**參數:** `text` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.DeleteJournal`](ZH-TW-Runtime-Helpers-7#helper-71e8848d1c868570).
+- [`InjectionScript.Runtime.InjectionApiUO.DeleteJournal`](ZH-TW-Runtime-Helpers-6#helper-64562784cdf6cc56): `DeleteJournal((string)text)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void DeleteJournal(InjectionValue text) => DeleteJournal((string)text);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1273,8 +1549,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 如果字串包含多個選項，則依序傳回第一個符合模式。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.InJournal("mining|ore|empty", -1) > 0))
     {
@@ -1297,7 +1573,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Journal 之後的新 getter 呼叫不再描述先前的模式。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1314,7 +1590,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success|failed") > 0))
         {
@@ -1329,6 +1605,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-foundedparamid-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-foundedparamid-uofoundedparamid--uofoundedparamid"></a>
+#### `UO.FoundedParamId()` — `UO.FoundedParamId()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#helper-e2e42de373948061).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "foundedparamid":
+
+                    return new InjectionValue(foundedTextId >= 0 ? foundedTextId : 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1407,8 +1709,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 索引檢查可讓您區分不存在記錄和有效的 null 或空白欄位。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -1433,7 +1735,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 儲存的var不會隨著新的搜尋、清除或接收訊息而改變。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1450,7 +1752,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -1465,6 +1767,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtext-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getfoundedtext-uogetfoundedtext--uogetfoundedtext"></a>
+#### `UO.GetFoundedText()` — `UO.GetFoundedText()`
+
+**參數:** 沒有參數。
+
+**結果:** `string` / `String`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedText`](ZH-TW-Runtime-Helpers-5#helper-58d03a841356c8d0).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public string GetFoundedText() => selectedJournalEntry?.Text ?? string.Empty;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1543,8 +1869,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 索引檢查可讓您區分不存在記錄和有效的 null 或空白欄位。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -1569,7 +1895,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 儲存的var不會隨著新的搜尋、清除或接收訊息而改變。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1586,7 +1912,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -1601,6 +1927,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtextcolor-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getfoundedtextcolor-uogetfoundedtextcolor--uogetfoundedtextcolor"></a>
+#### `UO.GetFoundedTextColor()` — `UO.GetFoundedTextColor()`
+
+**參數:** 沒有參數。
+
+**結果:** `string` / `String`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextColor`](ZH-TW-Runtime-Helpers-2#helper-2b2c43d5b6c03355).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public string GetFoundedTextColor() => selectedJournalEntry != null ? $"0x{selectedJournalEntry.Color:X4}" : "0x0000";
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1686,8 +2036,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 如果字串包含多個選項，則依序傳回第一個符合模式。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.InJournal("mining|ore|empty", -1) > 0))
     {
@@ -1710,7 +2060,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Journal 之後的新 getter 呼叫不再描述先前的模式。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1727,7 +2077,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success|failed") > 0))
         {
@@ -1742,6 +2092,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtextid-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getfoundedtextid-uogetfoundedtextid--uogetfoundedtextid"></a>
+#### `UO.GetFoundedTextID()` — `UO.GetFoundedTextID()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextID`](ZH-TW-Runtime-Helpers-7#helper-74a835b808fee54b).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int GetFoundedTextID() => foundedTextId >= 0 ? foundedTextId : 0;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1820,8 +2194,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 有效條目允許使用空白文字。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     if (Truth(UO.GetFoundedTextIndex() >= 0))
@@ -1844,7 +2218,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 刪除後可能會增加或變為-1； GetFoundedText 仍包含已儲存的文字。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1861,7 +2235,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("needle") > 0))
         {
@@ -1877,6 +2251,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtextindex-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getfoundedtextindex-uogetfoundedtextindex--uogetfoundedtextindex"></a>
+#### `UO.GetFoundedTextIndex()` — `UO.GetFoundedTextIndex()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextIndex`](ZH-TW-Runtime-Helpers-7#helper-79dc02fd3f22786f).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int GetFoundedTextIndex() => selectedJournalEntry != null && bridge is IApiJournalReader reader
+
+            ? reader.FindJournalEntryIndex(selectedJournalEntry.Identity) : foundedTextIndex;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1955,8 +2355,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 索引檢查可讓您區分不存在記錄和有效的 null 或空白欄位。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -1981,7 +2381,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 儲存的var不會隨著新的搜尋、清除或接收訊息而改變。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1998,7 +2398,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -2013,6 +2413,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtextserial-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getfoundedtextserial-uogetfoundedtextserial--uogetfoundedtextserial"></a>
+#### `UO.GetFoundedTextSerial()` — `UO.GetFoundedTextSerial()`
+
+**參數:** 沒有參數。
+
+**結果:** `string` / `String`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextSerial`](ZH-TW-Runtime-Helpers-7#helper-7bd938355a6f56f6).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public string GetFoundedTextSerial() => selectedJournalEntry != null
+
+            ? $"0x{unchecked((uint)selectedJournalEntry.Serial):X8}" : "0x00000000";
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2091,8 +2517,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 索引檢查可讓您區分不存在記錄和有效的 null 或空白欄位。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -2117,7 +2543,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 儲存的var不會隨著新的搜尋、清除或接收訊息而改變。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2134,7 +2560,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -2150,6 +2576,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtexttimer-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getfoundedtexttimer-uogetfoundedtexttimer--uogetfoundedtexttimer"></a>
+#### `UO.GetFoundedTextTimer()` — `UO.GetFoundedTextTimer()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextTimer`](ZH-TW-Runtime-Helpers-1#helper-1ec5610288d63166).
+- [`InjectionScript.Runtime.InjectionApiUO.JournalEntryTime`](ZH-TW-Runtime-Helpers-D#helper-dc5c2005cb4a8ac5): `JournalEntryTime(selectedJournalEntry.Timestamp)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int GetFoundedTextTimer() => selectedJournalEntry != null ? JournalEntryTime(selectedJournalEntry.Timestamp) : 0;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getjournal"></a>
@@ -2161,7 +2612,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-string UO.GetJournal(object? arg0);
+string UO.GetJournal(object? index);
 ```
 
 讀取目前索引處的行文本，並為 GetFoundedText/Line* 選擇該條目。
@@ -2170,7 +2621,6 @@ string UO.GetJournal(object? arg0);
 ### 參數
 
 - `index` - 必填 int - 目前索引：0 表示最新行，1 - 上一行。當訊息到達時索引會移動。這不是serial，也不是ID模式的變體，也不是InJournal的正結果。
-- `StringIndex` - 必填 int - 目前索引：0 表示最新行，1 - 上一行。當訊息到達時索引會移動。這不是serial，也不是ID模式的變體，也不是InJournal的正結果。
 
 <a name="uo-getjournal-傳回值"></a>
 ### 傳回值
@@ -2224,8 +2674,8 @@ UO.Print(author + ": " + text);
 - 日誌可能會在呼叫之間發生變化。對於已經找到的行數據，使用GetFoundedText。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -2248,7 +2698,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 儲存測試結果，直到診斷輸出加入到日誌中。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2265,7 +2715,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = UO.GetJournal(0);
         var index = UO.LineIndex();
@@ -2286,6 +2736,40 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getjournal-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getjournal-uogetjournalindex--uogetjournalinteger"></a>
+#### `UO.GetJournal(index)` — `UO.GetJournal(Integer)`
+
+**參數:** `index` (Integer)
+
+**結果:** `string` / `String`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetJournalText`](ZH-TW-Runtime-Helpers-0#helper-06acf6150c9a526d).
+- [`InjectionScript.Runtime.InjectionApiUO.SelectJournalEntry`](ZH-TW-Runtime-Helpers-F#helper-f235666fb4823fd4): `SelectJournalEntry(ReadJournalSnapshot(index))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ReadJournalSnapshot`](ZH-TW-Runtime-Helpers-F#helper-f57873b3e2886c31): `ReadJournalSnapshot(index)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public string GetJournalText(int index)
+
+        {
+
+            SelectJournalEntry(ReadJournalSnapshot(index));
+
+            return selectedJournalEntry?.Text ?? string.Empty;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getjournalcolor"></a>
@@ -2297,7 +2781,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-string UO.GetJournalColor(object? arg0);
+string UO.GetJournalColor(object? index);
 ```
 
 讀取目前索引處行的 hue 字段，而不更改所選條目。
@@ -2361,8 +2845,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 搜尋選擇的條目GetFoundedText/Line* 不會更改。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -2385,7 +2869,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 如需再次讀取目前行0，請再次呼叫該指令；這可能已經是另一個條目了。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2402,7 +2886,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.GetJournalColor(0);
         UO.Wait(100);
@@ -2411,6 +2895,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getjournalcolor-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getjournalcolor-uogetjournalcolorindex--uogetjournalcolorinteger"></a>
+#### `UO.GetJournalColor(index)` — `UO.GetJournalColor(Integer)`
+
+**參數:** `index` (Integer)
+
+**結果:** `string` / `String`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.JournalColor`](ZH-TW-Runtime-Helpers-8#helper-83a282b59164d61f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalColor`](ZH-TW-Runtime-Helpers-D#helper-d9a8be7a6f1f9354): `bridge.JournalColor(index)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public string JournalColor(int index) => bridge.JournalColor(index);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2423,7 +2932,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-string UO.GetJournalSerial(object? arg0);
+string UO.GetJournalSerial(object? index);
 ```
 
 讀取目前索引處行的 serial 字段，而不更改所選條目。
@@ -2487,8 +2996,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 搜尋選擇的條目GetFoundedText/Line* 不會更改。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -2511,7 +3020,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 如需再次讀取目前行0，請再次呼叫該指令；這可能已經是另一個條目了。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2528,7 +3037,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.GetJournalSerial(0);
         UO.Wait(100);
@@ -2537,6 +3046,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getjournalserial-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getjournalserial-uogetjournalserialindex--uogetjournalserialinteger"></a>
+#### `UO.GetJournalSerial(index)` — `UO.GetJournalSerial(Integer)`
+
+**參數:** `index` (Integer)
+
+**結果:** `string` / `String`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.JournalSerial`](ZH-TW-Runtime-Helpers-1#helper-14f838d465e5408e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalSerial`](ZH-TW-Runtime-Helpers-D#helper-d1c5e4d2e9f5248f): `bridge.JournalSerial(index)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public string JournalSerial(int index) => bridge.JournalSerial(index);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2612,8 +3146,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 這是本地儲存的行總數； LineCount指的是最後一次搜尋。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var total = UO.HighJournal() + 1;
     UO.Print("Rows: " + Convert.ToString(total));
@@ -2630,7 +3164,7 @@ async Task<object?> RunScenarioAsync()
 - 此索引可能會隨著傳入訊息而變化；緩衝區在呼叫之間不會凍結。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2647,7 +3181,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var index = UO.HighJournal();
         if (Truth(index >= 0))
@@ -2663,6 +3197,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-highjournal-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-highjournal-uohighjournal--uohighjournal"></a>
+#### `UO.HighJournal()` — `UO.HighJournal()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-D#helper-d9c13e4475dd62d7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalEntryCount`](ZH-TW-Runtime-Helpers-6#helper-6a5f444900d40366): `bridge.JournalEntryCount()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "highjournal": return new InjectionValue(bridge.JournalEntryCount() == 0 ? -1 : bridge.JournalEntryCount() - 1);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-injournal"></a>
@@ -2674,13 +3233,13 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.InJournal(object? arg0);
-int UO.InJournal(object? arg0, object? arg1);
-int UO.InJournal(object? arg0, object? arg1, object? arg2);
-int UO.InJournal(object? arg0, object? arg1, object? arg2, object? arg3);
-int UO.InJournal(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-int UO.InJournal(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-int UO.InJournal(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+int UO.InJournal(object? pattern);
+int UO.InJournal(object? pattern, object? maxLinesOrIgnoreCase);
+int UO.InJournal(object? pattern, object? serial, object? color);
+int UO.InJournal(object? pattern, object? serial, object? color, object? startTime);
+int UO.InJournal(object? pattern, object? serial, object? color, object? startTime, object? endTime);
+int UO.InJournal(object? pattern, object? serial, object? color, object? startTime, object? endTime, object? newestOnly);
+int UO.InJournal(object? pattern, object? serial, object? color, object? startTime, object? endTime, object? newestOnly, object? caseSensitive);
 ```
 
 在本機日誌中搜尋訊息並儲存找到的記錄及其欄位。
@@ -2689,7 +3248,6 @@ int UO.InJournal(object? arg0, object? arg1, object? arg2, object? arg3, object?
 ### 參數
 
 - `pattern` — 透過 | 搜尋到的子字串或多個替代項，例如 success|failed。每個替代項邊緣的空格將被刪除，空替代項將被跳過。這是純文本，而不是正規表示式。使用非空模板。
-- `Convert.ToString` — 透過 | 搜尋到的子字串或多個替代項，例如 success|failed。每個替代項邊緣的空格將被刪除，空替代項將被跳過。這是純文本，而不是正規表示式。使用非空模板。
 - `maxLinesOrIgnoreCase` — 僅兩個參數的形式： -1 — 整個可用日誌，不區分大小寫； 0 - 不檢查任何線路；正數 - 檢查最後一行的數量不超過此數量，區分大小寫。其他負值僅限於0。
 - `serial` — 第三個及後續參數包括擴展形式。這種形式的第二個參數是訊息作者的數字serial，而不是graphic/type。 -1禁用過濾器；0選擇serial=0。包含數字的十六進位字串也會轉換為數字；這裡不允許使用物件別名。
 - `color` — 擴充形式的第三個參數是數字 UO hue; -1或0xFFFF停用過濾器。 0選擇hue=0。這不是RGB。
@@ -2757,8 +3315,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 結果=0成功，1失敗；這是替代的數字，而不是說話者的ID。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var found = UO.InJournal("success|failed", -1);
     if (Truth(found > 0))
@@ -2782,7 +3340,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 找到包含位置加上1，不符。寫入診斷文字也可以加入到日誌中。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2799,7 +3357,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var found = UO.InJournal("bank", 20);
         var matches = UO.LineCount();
@@ -2838,8 +3396,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 省略newestOnly和caseSensitive：false和false。如果沒有匹配，則返回0。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var started = Now();
     UO.Wait(100);
@@ -2855,6 +3413,169 @@ async Task<object?> RunScenarioAsync()
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-injournal-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-injournal-uoinjournalpattern--uoinjournalany"></a>
+#### `UO.InJournal(pattern)` — `UO.InJournal(Any)`
+
+**參數:** `pattern` (Any/String)
+
+**結果:** `int` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-6#helper-63120908418238ad).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournal`](ZH-TW-Runtime-Helpers-0#helper-09adaceb2be61ed2): `InJournal(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "injournal": return new InjectionValue(InJournal(Text(0)));
+```
+
+<a name="uo-injournal-uoinjournalpattern--uoinjournalstring"></a>
+#### `UO.InJournal(pattern)` — `UO.InJournal(String)`
+
+**參數:** `pattern` (Any/String)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.InJournal`](ZH-TW-Runtime-Helpers-0#helper-09adaceb2be61ed2).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalCore`](ZH-TW-Runtime-Helpers-B#helper-be348883783d5ef9): `InJournalCore(pattern, -1, ignoreCase: false)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int InJournal(string pattern)
+
+            => InJournalCore(pattern, -1, ignoreCase: false);
+```
+
+<a name="uo-injournal-uoinjournalpattern-maxlinesorignorecase--uoinjournalstringinteger"></a>
+#### `UO.InJournal(pattern, maxLinesOrIgnoreCase)` — `UO.InJournal(String,Integer)`
+
+**參數:** `pattern` (String), `maxLinesOrIgnoreCase` (Integer)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.InJournal`](ZH-TW-Runtime-Helpers-6#helper-68c36f19cb529c1a).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalCore`](ZH-TW-Runtime-Helpers-B#helper-be348883783d5ef9): `InJournalCore(pattern, maxLinesOrIgnoreCase == -1 ? -1 : Math.Max(0, maxLinesOrIgnoreCase), ignoreCase: maxLinesOrIgnoreCase == -1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int InJournal(string pattern, int maxLinesOrIgnoreCase)
+
+            => InJournalCore(pattern,
+
+                maxLinesOrIgnoreCase == -1 ? -1 : Math.Max(0, maxLinesOrIgnoreCase),
+
+                ignoreCase: maxLinesOrIgnoreCase == -1);
+```
+
+<a name="uo-injournal-uoinjournalpattern-serial-color--uoinjournalanyanyany"></a>
+#### `UO.InJournal(pattern, serial, color)` — `UO.InJournal(Any,Any,Any)`
+
+**參數:** `pattern` (Any), `serial` (Any), `color` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](ZH-TW-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](ZH-TW-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactInJournal(values))
+```
+
+<a name="uo-injournal-uoinjournalpattern-serial-color-starttime--uoinjournalanyanyanyany"></a>
+#### `UO.InJournal(pattern, serial, color, startTime)` — `UO.InJournal(Any,Any,Any,Any)`
+
+**參數:** `pattern` (Any), `serial` (Any), `color` (Any), `startTime` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](ZH-TW-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](ZH-TW-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactInJournal(values))
+```
+
+<a name="uo-injournal-uoinjournalpattern-serial-color-starttime-endtime--uoinjournalanyanyanyanyany"></a>
+#### `UO.InJournal(pattern, serial, color, startTime, endTime)` — `UO.InJournal(Any,Any,Any,Any,Any)`
+
+**參數:** `pattern` (Any), `serial` (Any), `color` (Any), `startTime` (Any), `endTime` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](ZH-TW-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](ZH-TW-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactInJournal(values))
+```
+
+<a name="uo-injournal-uoinjournalpattern-serial-color-starttime-endtime-newestonly--uoinjournalanyanyanyanyanyany"></a>
+#### `UO.InJournal(pattern, serial, color, startTime, endTime, newestOnly)` — `UO.InJournal(Any,Any,Any,Any,Any,Any)`
+
+**參數:** `pattern` (Any), `serial` (Any), `color` (Any), `startTime` (Any), `endTime` (Any), `newestOnly` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](ZH-TW-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](ZH-TW-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactInJournal(values))
+```
+
+<a name="uo-injournal-uoinjournalpattern-serial-color-starttime-endtime-newestonly-casesensitive--uoinjournalanyanyanyanyanyanyany"></a>
+#### `UO.InJournal(pattern, serial, color, startTime, endTime, newestOnly, caseSensitive)` — `UO.InJournal(Any,Any,Any,Any,Any,Any,Any)`
+
+**參數:** `pattern` (Any), `serial` (Any), `color` (Any), `startTime` (Any), `endTime` (Any), `newestOnly` (Any), `caseSensitive` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](ZH-TW-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](ZH-TW-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactInJournal(values))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-injournalbetweentimes"></a>
@@ -2866,9 +3587,9 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C# 簽章
 
 ```csharp
-int UO.InJournalBetweenTimes(object? arg0, object? arg1);
-int UO.InJournalBetweenTimes(object? arg0, object? arg1, object? arg2);
-int UO.InJournalBetweenTimes(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.InJournalBetweenTimes(object? pattern, object? startTime);
+int UO.InJournalBetweenTimes(object? pattern, object? startTime, object? endTime);
+int UO.InJournalBetweenTimes(object? pattern, object? startTime, object? endTime, object? limit);
 ```
 
 搜尋兩個執行時間戳之間的字串並儲存最新的匹配條目。
@@ -2877,11 +3598,9 @@ int UO.InJournalBetweenTimes(object? arg0, object? arg1, object? arg2, object? a
 ### 參數
 
 - `pattern` — 透過 | 搜尋到的子字串或多個替代項，例如 success|failed。每個替代項邊緣的空格將被刪除，空替代項將被跳過。這是純文本，而不是正規表示式。使用非空模板。
-- `text` — 透過 | 搜尋到的子字串或多個替代項，例如 success|failed。每個替代項邊緣的空格將被刪除，空替代項將被跳過。這是純文本，而不是正規表示式。使用非空模板。
 - `startTime` — 强制标签 Now()：从运行时开始算起的 int 毫秒数。 0 - 開始執行。这不是记录的年龄或小数日期LineTime。
 - `endTime` — 可選的 Now() 結束標籤。如果省略或非正數，則使用目前時間。正邊界可以以相反的順序傳達；未來的邊界僅限於當前時間。
 - `limit` - 可選的第四個參數： -1 - 無限制且不區分大小寫；正數 — 區間內的最大行數，區分大小寫； 0 和除 -1 之外的負值 - 不檢查字串。
-- `maxLinesOrIgnoreCase` — 相容註冊中限制的第四個參數的另一個名稱：-1 停用限制和區分大小寫，否則為非負行限制。
 
 <a name="uo-injournalbetweentimes-傳回值"></a>
 ### 傳回值
@@ -2942,8 +3661,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 結束後的新訊息不包括在內。運行之前的舊記錄也在區間之外。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ended = Now();
     var found = UO.InJournalBetweenTimes("notice", 0, ended);
@@ -2961,7 +3680,7 @@ async Task<object?> RunScenarioAsync()
 - 結果ID：0為成功，1為失敗。需檢查發現 > 0。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2978,7 +3697,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var started = Now();
         UO.Wait(350);
@@ -2996,6 +3715,167 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-injournalbetweentimes-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime--uoinjournalbetweentimesanyany"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime)` — `UO.InJournalBetweenTimes(Any,Any)`
+
+**參數:** `pattern` (Any/String), `startTime` (Any/Integer)
+
+**結果:** `int` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-3#helper-3cd57e690d4f6d37).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](ZH-TW-Runtime-Helpers-D#helper-dbe2274817a55478): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](ZH-TW-Runtime-Helpers-B#helper-b775a713963ea1f5): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](ZH-TW-Runtime-Helpers-0#helper-0c02891ca0c0f4fa): `InJournalBetweenTimes(Text(0), Arg(1))`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "injournalbetweentimes":
+
+                    if (arguments.Length > 3)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3)));
+
+                    if (arguments.Length > 2)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2)));
+
+                    return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1)));
+```
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime--uoinjournalbetweentimesstringinteger"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime)` — `UO.InJournalBetweenTimes(String,Integer)`
+
+**參數:** `pattern` (Any/String), `startTime` (Any/Integer)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](ZH-TW-Runtime-Helpers-0#helper-0c02891ca0c0f4fa).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimesCore`](ZH-TW-Runtime-Helpers-B#helper-baa8378f0b60387c): `InJournalBetweenTimesCore(pattern, startTime, CurrentJournalTime(), -1, ignoreCase: false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CurrentJournalTime`](ZH-TW-Runtime-Helpers-8#helper-8d396f97bf6e0f77): `CurrentJournalTime()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int InJournalBetweenTimes(string pattern, int startTime)
+
+            => InJournalBetweenTimesCore(pattern, startTime, CurrentJournalTime(), -1, ignoreCase: false);
+```
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime-endtime--uoinjournalbetweentimesanyanyany"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime, endTime)` — `UO.InJournalBetweenTimes(Any,Any,Any)`
+
+**參數:** `pattern` (Any/String), `startTime` (Any/Integer), `endTime` (Any/Integer)
+
+**結果:** `int` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-3#helper-3cd57e690d4f6d37).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](ZH-TW-Runtime-Helpers-D#helper-dbe2274817a55478): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](ZH-TW-Runtime-Helpers-B#helper-b775a713963ea1f5): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](ZH-TW-Runtime-Helpers-0#helper-0c02891ca0c0f4fa): `InJournalBetweenTimes(Text(0), Arg(1))`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "injournalbetweentimes":
+
+                    if (arguments.Length > 3)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3)));
+
+                    if (arguments.Length > 2)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2)));
+
+                    return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1)));
+```
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime-endtime--uoinjournalbetweentimesstringintegerinteger"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime, endTime)` — `UO.InJournalBetweenTimes(String,Integer,Integer)`
+
+**參數:** `pattern` (Any/String), `startTime` (Any/Integer), `endTime` (Any/Integer)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](ZH-TW-Runtime-Helpers-B#helper-b775a713963ea1f5).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimesCore`](ZH-TW-Runtime-Helpers-B#helper-baa8378f0b60387c): `InJournalBetweenTimesCore(pattern, startTime, endTime, -1, ignoreCase: false)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int InJournalBetweenTimes(string pattern, int startTime, int endTime)
+
+            => InJournalBetweenTimesCore(pattern, startTime, endTime, -1, ignoreCase: false);
+```
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime-endtime-limit--uoinjournalbetweentimesanyanyanyany"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime, endTime, limit)` — `UO.InJournalBetweenTimes(Any,Any,Any,Any)`
+
+**參數:** `pattern` (Any/String), `startTime` (Any/Integer), `endTime` (Any/Integer), `limit` (Any/Integer)
+
+**結果:** `int` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-3#helper-3cd57e690d4f6d37).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](ZH-TW-Runtime-Helpers-D#helper-dbe2274817a55478): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](ZH-TW-Runtime-Helpers-B#helper-b775a713963ea1f5): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](ZH-TW-Runtime-Helpers-0#helper-0c02891ca0c0f4fa): `InJournalBetweenTimes(Text(0), Arg(1))`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "injournalbetweentimes":
+
+                    if (arguments.Length > 3)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3)));
+
+                    if (arguments.Length > 2)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2)));
+
+                    return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1)));
+```
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime-endtime-limit--uoinjournalbetweentimesstringintegerintegerinteger"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime, endTime, limit)` — `UO.InJournalBetweenTimes(String,Integer,Integer,Integer)`
+
+**參數:** `pattern` (Any/String), `startTime` (Any/Integer), `endTime` (Any/Integer), `limit` (Any/Integer)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](ZH-TW-Runtime-Helpers-D#helper-dbe2274817a55478).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimesCore`](ZH-TW-Runtime-Helpers-B#helper-baa8378f0b60387c): `InJournalBetweenTimesCore(pattern, startTime, endTime, limit == -1 ? -1 : Math.Max(0, limit), ignoreCase: limit == -1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int InJournalBetweenTimes(string pattern, int startTime, int endTime, int limit)
+
+            => InJournalBetweenTimesCore(pattern, startTime, endTime,
+
+                limit == -1 ? -1 : Math.Max(0, limit), ignoreCase: limit == -1);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-journal"></a>
@@ -3007,7 +3887,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-string UO.Journal(object? arg0);
+string UO.Journal(object? index);
 ```
 
 讀取目前索引處的行文本，並為 GetFoundedText/Line* 選擇該條目。
@@ -3016,7 +3896,6 @@ string UO.Journal(object? arg0);
 ### 參數
 
 - `index` - 必填 int - 目前索引：0 表示最新行，1 - 上一行。當訊息到達時索引會移動。這不是serial，也不是ID模式的變體，也不是InJournal的正結果。
-- `StringIndex` - 必填 int - 目前索引：0 表示最新行，1 - 上一行。當訊息到達時索引會移動。這不是serial，也不是ID模式的變體，也不是InJournal的正結果。
 
 <a name="uo-journal-傳回值"></a>
 ### 傳回值
@@ -3070,8 +3949,8 @@ UO.Print(author + ": " + text);
 - 日誌可能會在呼叫之間發生變化。對於已經找到的行數據，使用GetFoundedText。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -3094,7 +3973,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 儲存測試結果，直到診斷輸出加入到日誌中。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3111,7 +3990,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = UO.Journal(0);
         var index = UO.LineIndex();
@@ -3132,6 +4011,58 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-journal-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-journal-uojournalindex--uojournalany"></a>
+#### `UO.Journal(index)` — `UO.Journal(Any)`
+
+**參數:** `index` (Any/Integer)
+
+**結果:** `string` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-3#helper-3168d49df456227a).
+- [`InjectionScript.Runtime.InjectionApiUO.GetJournalText`](ZH-TW-Runtime-Helpers-0#helper-06acf6150c9a526d): `GetJournalText(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "journal": return new InjectionValue(GetJournalText(Arg(0)));
+```
+
+<a name="uo-journal-uojournalindex--uojournalinteger"></a>
+#### `UO.Journal(index)` — `UO.Journal(Integer)`
+
+**參數:** `index` (Any/Integer)
+
+**結果:** `string` / `String`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetJournalText`](ZH-TW-Runtime-Helpers-0#helper-06acf6150c9a526d).
+- [`InjectionScript.Runtime.InjectionApiUO.SelectJournalEntry`](ZH-TW-Runtime-Helpers-F#helper-f235666fb4823fd4): `SelectJournalEntry(ReadJournalSnapshot(index))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ReadJournalSnapshot`](ZH-TW-Runtime-Helpers-F#helper-f57873b3e2886c31): `ReadJournalSnapshot(index)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public string GetJournalText(int index)
+
+        {
+
+            SelectJournalEntry(ReadJournalSnapshot(index));
+
+            return selectedJournalEntry?.Text ?? string.Empty;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-journalcolor"></a>
@@ -3143,7 +4074,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-string UO.JournalColor(object? arg0);
+string UO.JournalColor(object? index);
 ```
 
 讀取目前索引處行的 hue 字段，而不更改所選條目。
@@ -3207,8 +4138,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 搜尋選擇的條目GetFoundedText/Line* 不會更改。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -3231,7 +4162,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 如需再次讀取目前行0，請再次呼叫該指令；這可能已經是另一個條目了。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3248,7 +4179,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.JournalColor(0);
         UO.Wait(100);
@@ -3257,6 +4188,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-journalcolor-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-journalcolor-uojournalcolorindex--uojournalcolorinteger"></a>
+#### `UO.JournalColor(index)` — `UO.JournalColor(Integer)`
+
+**參數:** `index` (Integer)
+
+**結果:** `string` / `String`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.JournalColor`](ZH-TW-Runtime-Helpers-8#helper-83a282b59164d61f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalColor`](ZH-TW-Runtime-Helpers-D#helper-d9a8be7a6f1f9354): `bridge.JournalColor(index)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public string JournalColor(int index) => bridge.JournalColor(index);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3269,7 +4225,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-string UO.JournalSerial(object? arg0);
+string UO.JournalSerial(object? index);
 ```
 
 讀取目前索引處行的 serial 字段，而不更改所選條目。
@@ -3333,8 +4289,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 搜尋選擇的條目GetFoundedText/Line* 不會更改。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -3357,7 +4313,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 如需再次讀取目前行0，請再次呼叫該指令；這可能已經是另一個條目了。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3374,7 +4330,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.JournalSerial(0);
         UO.Wait(100);
@@ -3383,6 +4339,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-journalserial-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-journalserial-uojournalserialindex--uojournalserialinteger"></a>
+#### `UO.JournalSerial(index)` — `UO.JournalSerial(Integer)`
+
+**參數:** `index` (Integer)
+
+**結果:** `string` / `String`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.JournalSerial`](ZH-TW-Runtime-Helpers-1#helper-14f838d465e5408e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalSerial`](ZH-TW-Runtime-Helpers-D#helper-d1c5e4d2e9f5248f): `bridge.JournalSerial(index)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public string JournalSerial(int index) => bridge.JournalSerial(index);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3395,7 +4376,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.JournalTimer(object? arg0);
+int UO.JournalTimer(object? index);
 ```
 
 讀取目前索引處的行的時間戳字段，而不更改所選條目。
@@ -3459,8 +4440,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 搜尋選擇的條目GetFoundedText/Line* 不會更改。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -3483,7 +4464,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 如需再次讀取目前行0，請再次呼叫該指令；這可能已經是另一個條目了。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3500,7 +4481,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.JournalTimer(0);
         UO.Wait(100);
@@ -3509,6 +4490,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-journaltimer-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-journaltimer-uojournaltimerindex--uojournaltimerinteger"></a>
+#### `UO.JournalTimer(index)` — `UO.JournalTimer(Integer)`
+
+**參數:** `index` (Integer)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.JournalTimer`](ZH-TW-Runtime-Helpers-0#helper-0c35a47d75a68f4f).
+- [`InjectionScript.Runtime.InjectionApiUO.JournalEntryTime`](ZH-TW-Runtime-Helpers-6#helper-6f9bab2b0df7c587): `JournalEntryTime(index)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int JournalTimer(int index) => JournalEntryTime(index);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3581,8 +4587,8 @@ UO.Print(text);
 - 若要搜尋整個日誌，請使用InJournal。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.LastJournalMessage();
     if (Truth(FindText(text, "bank") > 0))
@@ -3611,7 +4617,7 @@ int FindText(int start, object? text, object? value)
 - 最後一則訊息可能與找到的訊息不同； found > 0 表示尋找成功。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3628,7 +4634,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var found = UO.InJournal("needle");
         var matched = UO.GetFoundedText();
@@ -3639,6 +4645,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lastjournalmessage-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-lastjournalmessage-uolastjournalmessage--uolastjournalmessage"></a>
+#### `UO.LastJournalMessage()` — `UO.LastJournalMessage()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#helper-9262b63927d260f2).
+- [`InjectionScript.Runtime.InjectionApiUO.GetJournalText`](ZH-TW-Runtime-Helpers-0#helper-06acf6150c9a526d): `GetJournalText(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "lastjournalmessage": return new InjectionValue(GetJournalText(0));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3711,8 +4742,8 @@ UO.Print(text);
 - 若要搜尋整個日誌，請使用InJournal。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.LastMessage();
     if (Truth(FindText(text, "bank") > 0))
@@ -3741,7 +4772,7 @@ int FindText(int start, object? text, object? value)
 - 最後一則訊息可能與找到的訊息不同； found > 0 表示尋找成功。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3758,7 +4789,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var found = UO.InJournal("needle");
         var matched = UO.GetFoundedText();
@@ -3769,6 +4800,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lastmessage-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-lastmessage-uolastmessage--uolastmessage"></a>
+#### `UO.LastMessage()` — `UO.LastMessage()`
+
+**參數:** 沒有參數。
+
+**結果:** `string` / `String`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.LastMessage`](ZH-TW-Runtime-Helpers-F#helper-fee22eee2bf104fb).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastMessage`](ZH-TW-Runtime-Helpers-1#helper-11649e9542d02552): `bridge.LastMessage()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public string LastMessage() => bridge.LastMessage();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3841,8 +4897,8 @@ UO.Print(Convert.ToString(matches));
 - 計數範圍可以從 0 到 10，即使還有更多較舊的匹配。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var result = UO.InJournal("ore", 10);
     UO.Print(Convert.ToString(UO.LineCount()));
@@ -3859,7 +4915,7 @@ async Task<object?> RunScenarioAsync()
 - checkedMatches等於0或1，並不表示整個日誌中的總匹配。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3876,7 +4932,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var result = UO.InJournal("ore", -1, -1, 0, 0, true, false);
         var checkedMatches = UO.LineCount();
@@ -3885,6 +4941,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linecount-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-linecount-uolinecount--uolinecount"></a>
+#### `UO.LineCount()` — `UO.LineCount()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-7#helper-72b8d5fc64d5e7f5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalMatchCount`](ZH-TW-Runtime-Helpers-6#helper-65c6654762b535b4): `bridge.JournalMatchCount()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "linecount": return new InjectionValue(bridge.JournalMatchCount());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3962,8 +5043,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 索引檢查可讓您區分不存在記錄和有效的 null 或空白欄位。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -3988,7 +5069,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 儲存的var不會隨著新的搜尋、清除或接收訊息而改變。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4005,7 +5086,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4020,6 +5101,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lineid-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-lineid-uolineid--uolineid"></a>
+#### `UO.LineID()` — `UO.LineID()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-B#helper-bb547dc37a78e6a8).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "lineid": return new InjectionValue(selectedJournalEntry?.Serial ?? 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4098,8 +5203,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 有效條目允許使用空白文字。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     if (Truth(UO.LineIndex() >= 0))
@@ -4122,7 +5227,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 刪除後可能會增加或變為-1； GetFoundedText 仍包含已儲存的文字。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4139,7 +5244,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("needle") > 0))
         {
@@ -4155,6 +5260,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lineindex-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-lineindex-uolineindex--uolineindex"></a>
+#### `UO.LineIndex()` — `UO.LineIndex()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#helper-e2d002807cd83e19).
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextIndex`](ZH-TW-Runtime-Helpers-7#helper-79dc02fd3f22786f): `GetFoundedTextIndex()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "lineindex": return new InjectionValue(GetFoundedTextIndex());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4232,8 +5362,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 索引檢查可讓您區分不存在記錄和有效的 null 或空白欄位。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4258,7 +5388,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 儲存的var不會隨著新的搜尋、清除或接收訊息而改變。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4275,7 +5405,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4290,6 +5420,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linemsgtype-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-linemsgtype-uolinemsgtype--uolinemsgtype"></a>
+#### `UO.LineMsgType()` — `UO.LineMsgType()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-A#helper-a7a56a0cf5b45d41).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "linemsgtype": return new InjectionValue(selectedJournalEntry?.MessageType ?? 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4367,8 +5521,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 索引檢查可讓您區分不存在記錄和有效的 null 或空白欄位。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4393,7 +5547,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 儲存的var不會隨著新的搜尋、清除或接收訊息而改變。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4410,7 +5564,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4425,6 +5579,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linename-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-linename-uolinename--uolinename"></a>
+#### `UO.LineName()` — `UO.LineName()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-5#helper-593d5eb131733ee0).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "linename": return new InjectionValue(selectedJournalEntry?.Name ?? string.Empty);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4502,8 +5680,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 索引檢查可讓您區分不存在記錄和有效的 null 或空白欄位。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4528,7 +5706,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 儲存的var不會隨著新的搜尋、清除或接收訊息而改變。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4545,7 +5723,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4560,6 +5738,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linetextcolor-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-linetextcolor-uolinetextcolor--uolinetextcolor"></a>
+#### `UO.LineTextColor()` — `UO.LineTextColor()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-6#helper-6d0780633fdeb8be).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "linetextcolor":
+
+                    return new InjectionValue(selectedJournalEntry?.Color ?? 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4637,8 +5841,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 索引檢查可讓您區分不存在記錄和有效的 null 或空白欄位。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4663,7 +5867,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 儲存的var不會隨著新的搜尋、清除或接收訊息而改變。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4680,7 +5884,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4695,6 +5899,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linetextfont-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-linetextfont-uolinetextfont--uolinetextfont"></a>
+#### `UO.LineTextFont()` — `UO.LineTextFont()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-8#helper-8a3e7a99e0656c67).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "linetextfont": return new InjectionValue(selectedJournalEntry?.Font ?? 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4772,8 +6000,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 索引檢查可讓您區分不存在記錄和有效的 null 或空白欄位。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4798,7 +6026,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 儲存的var不會隨著新的搜尋、清除或接收訊息而改變。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4815,7 +6043,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4830,6 +6058,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linetime-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-linetime-uolinetime--uolinetime"></a>
+#### `UO.LineTime()` — `UO.LineTime()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-0255997a1657c575).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "linetime": return new InjectionValue(selectedJournalEntry?.Timestamp ?? 0d);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4907,8 +6159,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 索引檢查可讓您區分不存在記錄和有效的 null 或空白欄位。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4933,7 +6185,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 儲存的var不會隨著新的搜尋、清除或接收訊息而改變。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4950,7 +6202,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4965,6 +6217,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linetype-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-linetype-uolinetype--uolinetype"></a>
+#### `UO.LineType()` — `UO.LineType()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#helper-96546328b6a7f779).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "linetype": return new InjectionValue(selectedJournalEntry?.TextType ?? 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -5040,8 +6316,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 此索引可能會隨著傳入訊息而變化；緩衝區在呼叫之間不會凍結。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var index = UO.LowJournal();
     if (Truth(index >= 0))
@@ -5064,7 +6340,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - LowJournal 和 HighJournal 形成索引的邊界。這不是行數；而是行數。日誌內容可能會在呼叫之間發生變化。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -5081,7 +6357,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int first = UO.LowJournal();
         int last = UO.HighJournal();
@@ -5094,6 +6370,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lowjournal-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-lowjournal-uolowjournal--uolowjournal"></a>
+#### `UO.LowJournal()` — `UO.LowJournal()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-A#helper-a21f1e736cd3677b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalEntryCount`](ZH-TW-Runtime-Helpers-6#helper-6a5f444900d40366): `bridge.JournalEntryCount()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "lowjournal": return new InjectionValue(bridge.JournalEntryCount() == 0 ? -1 : 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setjournalline"></a>
@@ -5105,8 +6406,8 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.SetJournalLine(object? arg0);
-void UO.SetJournalLine(object? arg0, object? arg1);
+void UO.SetJournalLine(object? index);
+void UO.SetJournalLine(object? stringIndex, object? text);
 ```
 
 更改一行文字；一種單獨的單一參數形式指定搜尋的下限。
@@ -5115,9 +6416,8 @@ void UO.SetJournalLine(object? arg0, object? arg1);
 ### 參數
 
 - `index` — 對於表單（索引，文字）：0 中的目前索引，其中 0 是新行。對於表單（索引）：從內部緩衝區開頭跳過的舊行數，而不是索引Journal； 0 取消限制。負的單一參數界限僅限於 0。
-- `StringIndex` — 相容的雙參數日誌記錄中的索引名稱：0 中的目前索引 Journal。
+- `stringIndex` — 相容的雙參數日誌記錄中的索引名稱：0 中的目前索引 Journal。
 - `text` — 現有行的新文本，包括空白行。需採用文字替換形式。
-- `Text` — 相容註冊中的相同文字值。
 
 <a name="uo-setjournalline-傳回值"></a>
 ### 傳回值
@@ -5174,8 +6474,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 跳過無效索引。即使使用 text=""，exists 也可以是 true。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetJournalLine(0, "");
     var text = UO.Journal(0);
@@ -5194,7 +6494,7 @@ async Task<object?> RunScenarioAsync()
 - 搜尋不受限制且不區分大小寫。此表格不取代任何文字。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -5211,7 +6511,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SetJournalLine(0);
         var found = UO.InJournal("notice", -1);
@@ -5221,433 +6521,70 @@ class ScriptScenario
 }
 ```
 
----
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setjournalline-命令實作"></a>
+### 命令實作
 
-<a name="uo-waitjournalline"></a>
-## UO.WaitJournalLine
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
 
-[Українська](UO-Topic-journal#uo-waitjournalline) · [Русский](RU-UO-Topic-journal#uo-waitjournalline) · [English](EN-UO-Topic-journal#uo-waitjournalline) · [Deutsch](DE-UO-Topic-journal#uo-waitjournalline) · [Français](FR-UO-Topic-journal#uo-waitjournalline) · [Italiano](IT-UO-Topic-journal#uo-waitjournalline) · [Español](ES-UO-Topic-journal#uo-waitjournalline) · [繁體中文](ZH-TW-UO-Topic-journal#uo-waitjournalline) · [日本語](JA-UO-Topic-journal#uo-waitjournalline) · [한국어](KO-UO-Topic-journal#uo-waitjournalline)
+<a name="uo-setjournalline-uosetjournallineindex--uosetjournallineinteger"></a>
+#### `UO.SetJournalLine(index)` — `UO.SetJournalLine(Integer)`
 
-<a name="uo-waitjournalline-c-簽章"></a>
-### C# 簽章
+**參數:** `index` (Integer)
 
-```csharp
-dynamic UO.WaitJournalLine(object? arg0, object? arg1, object? arg2);
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetJournalLine`](ZH-TW-Runtime-Helpers-6#helper-6699aaed56b144e0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLine`](ZH-TW-Runtime-Helpers-5#helper-58d3c68d5de2b9af): `bridge.SetJournalLine(index)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void SetJournalLine(int index) => bridge.SetJournalLine(index);
 ```
 
-等待本地日誌中的合適訊息。
+<a name="uo-setjournalline-uosetjournallinestringindex-text--uosetjournallineanyany"></a>
+#### `UO.SetJournalLine(stringIndex, text)` — `UO.SetJournalLine(Any,Any)`
 
-<a name="uo-waitjournalline-參數"></a>
-### 參數
+**參數:** `stringIndex` (Any/Integer), `text` (Any/String)
 
-- `StartTime` - 所需的開始標籤：int Now()（以毫秒為單位），0 - 執行開始。也接受從 LineTime 開始的 double OLE 日期（現代日期 20000…100000 天）。整個20000…100000始終是毫秒，而不是日期。不要透露條目的年齡。
-- `Convert.ToString` — 透過 | 搜尋到的子字串或多個替代項，例如 success|failed。每個替代項邊緣的空格將被刪除，空替代項將被跳過。這是純文本，而不是正規表示式。使用非空模板。不區分大小寫的搜尋。
-- `MaxWaitTimeMS` — 強制 int 超時（以毫秒為單位）；正值限制等待，0表示無限制等待。負值僅限於0。停止腳本會中斷等待。
+**結果:** `void` / `Unit`.
 
-<a name="uo-waitjournalline-傳回值"></a>
-### 傳回值
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#helper-e42d8462f81b4443).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLine`](ZH-TW-Runtime-Helpers-8#helper-8b45c5b28accf6aa): `bridge.SetJournalLine(Arg(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLine`](ZH-TW-Runtime-Helpers-5#helper-58d3c68d5de2b9af): `bridge.SetJournalLine(Arg(0))`.
 
-bool - true（如果找到文字），false（如果存在未匹配的正超時）。這不是指數或數量。布林值也可以在腳本中顯示為1/0。
+內部實作程式碼，不能作為獨立腳本執行。
 
-該命令的結果是一個數字標誌： 1 表示滿足條件， 0 - 未實現。後 var 結果=命令（...）檢查是否（結果！= 0) 或 if (結果 == 0）。儲存一次呼叫的結果：重複呼叫可以再次執行該操作或讀取已經變更的狀態。
+```csharp INTERNALIMPLEMENTATION
+case "setjournalline":
 
-<a name="uo-waitjournalline-行為"></a>
-### 行為
+                    if (arguments.Length > 1) bridge.SetJournalLine(Arg(0), Text(1));
 
-- 搜尋並Journal/GetJournal/LastJournalMessage儲存目前腳本中單一條目的文字和欄位。新訊息不會取代這些欄位。如果一筆記錄被從有限日誌中逐出，則保留的欄位仍然存在，但LineIndex/GetFoundedTextIndex返回-1。下一次搜尋或讀取會選擇另一個條目；不成功的搜尋、無效的索引以及透過此腳本清除都會重設選擇。
-- 呼叫時初始邊界是固定的，輪詢大約每25 ms 發生一次。預期本身不會觸發技能或物品。 wait後的LineCount指的是最後一次搜尋。
-- 若要僅過濾系統字串，請使用WaitJournalLineSystem。
+                    else bridge.SetJournalLine(Arg(0));
 
-<a name="uo-waitjournalline-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
-<a name="uo-waitjournalline-簡單範例"></a>
-#### 簡單範例
-
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
-
-將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
-
-```csharp
-object? result = UO.WaitJournalLine(Now(), "success|failed", 3000);
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+                    return InjectionValue.Unit;
 ```
 
-<a name="uo-waitjournalline-1儲存標籤後等待---直接腳本"></a>
-#### 1。儲存標籤後等待 - 直接腳本
+<a name="uo-setjournalline-uosetjournallinestringindex-text--uosetjournallineintegerstring"></a>
+#### `UO.SetJournalLine(stringIndex, text)` — `UO.SetJournalLine(Integer,String)`
 
-**參數與執行流程：**
+**參數:** `stringIndex` (Any/Integer), `text` (Any/String)
 
-- 開始 - 等待之前的限制。 3000 — 最长等待时间（以毫秒为单位）。此模式包含兩個結果。
-- false — 在此期間找不到文字；伺服器可以使用不同的措詞。
+**結果:** `void` / `Unit`.
 
-```csharp
-var started = Now();
-var found = UO.WaitJournalLine(started, "success|failed", 3000);
-if (Truth(found))
-{
-    UO.Print(UO.GetFoundedText());
-}
-else
-{
-    UO.Print("Timeout");
-}
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetJournalLine`](ZH-TW-Runtime-Helpers-E#helper-e68190c3f3ad0b29).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLine`](ZH-TW-Runtime-Helpers-8#helper-8b45c5b28accf6aa): `bridge.SetJournalLine(index, text)`.
 
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void SetJournalLine(int index, string text) => bridge.SetJournalLine(index, text);
 ```
 
-<a name="uo-waitjournalline-2從執行開始進行簡短檢查---腳本函數"></a>
-#### 2。從執行開始進行簡短檢查 - 腳本函數
-
-**參數與執行流程：**
-
-- 0 - 運行時開始，不停用逾時。 100 - 超時。
-- 找到的行可能在呼叫之前已經存在於日誌中。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.WaitJournalLine(0, "notice", 100)))
-    {
-        var author = UO.LineName();
-        UO.Print(author);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-waitjournalline-3選定行的日曆邊界---腳本類"></a>
-#### 3。選定行的日曆邊界 - 腳本類
-
-**參數與執行流程：**
-
-- stamp 保存 double LineTime 而不使用 Convert.ToInt32/Convert.ToString：這是日曆日期，而不是 Now()。 1500 — 等待毫秒數。
-- 邊框已開啟。如果所選字串包含回應，則它本身可能是合適的。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var text = UO.Journal(0);
-        if (Truth(UO.LineIndex() >= 0))
-        {
-            var stamp = UO.LineTime();
-            var found = UO.WaitJournalLine(stamp, "response", 1500);
-            UO.Print(Convert.ToString(found));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-waitjournallinesystem"></a>
-## UO.WaitJournalLineSystem
-
-[Українська](UO-Topic-journal#uo-waitjournallinesystem) · [Русский](RU-UO-Topic-journal#uo-waitjournallinesystem) · [English](EN-UO-Topic-journal#uo-waitjournallinesystem) · [Deutsch](DE-UO-Topic-journal#uo-waitjournallinesystem) · [Français](FR-UO-Topic-journal#uo-waitjournallinesystem) · [Italiano](IT-UO-Topic-journal#uo-waitjournallinesystem) · [Español](ES-UO-Topic-journal#uo-waitjournallinesystem) · [繁體中文](ZH-TW-UO-Topic-journal#uo-waitjournallinesystem) · [日本語](JA-UO-Topic-journal#uo-waitjournallinesystem) · [한국어](KO-UO-Topic-journal#uo-waitjournallinesystem)
-
-<a name="uo-waitjournallinesystem-c-簽章"></a>
-### C# 簽章
-
-```csharp
-dynamic UO.WaitJournalLineSystem(object? arg0, object? arg1, object? arg2);
-```
-
-等待帶有作者係統名稱的合適訊息。
-
-<a name="uo-waitjournallinesystem-參數"></a>
-### 參數
-
-- `StartTime` - 所需的開始標籤：int Now()（以毫秒為單位），0 - 執行開始。也接受從 LineTime 開始的 double OLE 日期（現代日期 20000…100000 天）。整個20000…100000始終是毫秒，而不是日期。不要透露條目的年齡。
-- `Convert.ToString` — 透過 | 搜尋到的子字串或多個替代項，例如 success|failed。每個替代項邊緣的空格將被刪除，空替代項將被跳過。這是純文本，而不是正規表示式。使用非空模板。不區分大小寫的搜尋。
-- `MaxWaitTimeMS` — 強制 int 超時（以毫秒為單位）；正值限制等待，0表示無限制等待。負值僅限於0。停止腳本會中斷等待。
-
-<a name="uo-waitjournallinesystem-傳回值"></a>
-### 傳回值
-
-bool - true（如果找到文字），false（如果存在未匹配的正超時）。這不是指數或數量。布林值也可以在腳本中顯示為1/0。
-
-該命令的結果是一個數字標誌： 1 表示滿足條件， 0 - 未實現。後 var 結果=命令（...）檢查是否（結果！= 0) 或 if (結果 == 0）。儲存一次呼叫的結果：重複呼叫可以再次執行該操作或讀取已經變更的狀態。
-
-<a name="uo-waitjournallinesystem-行為"></a>
-### 行為
-
-- 搜尋並Journal/GetJournal/LastJournalMessage儲存目前腳本中單一條目的文字和欄位。新訊息不會取代這些欄位。如果一筆記錄被從有限日誌中逐出，則保留的欄位仍然存在，但LineIndex/GetFoundedTextIndex返回-1。下一次搜尋或讀取會選擇另一個條目；不成功的搜尋、無效的索引以及透過此腳本清除都會重設選擇。
-- 呼叫時初始邊界是固定的，輪詢大約每25 ms 發生一次。預期本身不會觸發技能或物品。 wait後的LineCount指的是最後一次搜尋。
-- 在此改編中，系統由作者姓名標識，不區分大小寫；此指令適用於普通日誌ClassicUO。
-
-<a name="uo-waitjournallinesystem-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
-<a name="uo-waitjournallinesystem-簡單範例"></a>
-#### 簡單範例
-
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
-
-將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
-
-```csharp
-object? result = UO.WaitJournalLineSystem(Now(), "success|failed", 3000);
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
-
-<a name="uo-waitjournallinesystem-1儲存標籤後等待---直接腳本"></a>
-#### 1。儲存標籤後等待 - 直接腳本
-
-**參數與執行流程：**
-
-- 開始 - 等待之前的限制。 3000 — 最长等待时间（以毫秒为单位）。此模式包含兩個結果。
-- false — 在此期間找不到文字；伺服器可以使用不同的措詞。
-
-```csharp
-var started = Now();
-var found = UO.WaitJournalLineSystem(started, "success|failed", 3000);
-if (Truth(found))
-{
-    UO.Print(UO.GetFoundedText());
-}
-else
-{
-    UO.Print("Timeout");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-waitjournallinesystem-2從執行開始進行簡短檢查---腳本函數"></a>
-#### 2。從執行開始進行簡短檢查 - 腳本函數
-
-**參數與執行流程：**
-
-- 0 - 運行時開始，不停用逾時。 100 - 超時。
-- 找到的行可能在呼叫之前已經存在於日誌中。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.WaitJournalLineSystem(0, "notice", 100)))
-    {
-        var author = UO.LineName();
-        UO.Print(author);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-waitjournallinesystem-3選定行的日曆邊界---腳本類"></a>
-#### 3。選定行的日曆邊界 - 腳本類
-
-**參數與執行流程：**
-
-- stamp 保存 double LineTime 而不使用 Convert.ToInt32/Convert.ToString：這是日曆日期，而不是 Now()。 1500 — 等待毫秒數。
-- 邊框已開啟。如果所選字串包含回應，則它本身可能是合適的。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var text = UO.Journal(0);
-        if (Truth(UO.LineIndex() >= 0))
-        {
-            var stamp = UO.LineTime();
-            var found = UO.WaitJournalLineSystem(stamp, "response", 1500);
-            UO.Print(Convert.ToString(found));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-waitingforjournaltext"></a>
-## UO.WaitingForJournalText
-
-[Українська](UO-Topic-journal#uo-waitingforjournaltext) · [Русский](RU-UO-Topic-journal#uo-waitingforjournaltext) · [English](EN-UO-Topic-journal#uo-waitingforjournaltext) · [Deutsch](DE-UO-Topic-journal#uo-waitingforjournaltext) · [Français](FR-UO-Topic-journal#uo-waitingforjournaltext) · [Italiano](IT-UO-Topic-journal#uo-waitingforjournaltext) · [Español](ES-UO-Topic-journal#uo-waitingforjournaltext) · [繁體中文](ZH-TW-UO-Topic-journal#uo-waitingforjournaltext) · [日本語](JA-UO-Topic-journal#uo-waitingforjournaltext) · [한국어](KO-UO-Topic-journal#uo-waitingforjournaltext)
-
-<a name="uo-waitingforjournaltext-c-簽章"></a>
-### C# 簽章
-
-```csharp
-void UO.WaitingForJournalText(object? arg0, object? arg1, object? arg2);
-void UO.WaitingForJournalText(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.WaitingForJournalText(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-void UO.WaitingForJournalText(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-```
-
-需要附加比較模式和可選技能/項目啟動的文字。
-
-<a name="uo-waitingforjournaltext-參數"></a>
-### 參數
-
-- `startTime` — 強制標籤 Now()，從運行時開始算起的 int 毫秒數。檢查標籤不小於startTime的行； 0 包含零標籤的條目。
-- `maxDelay` — 強制最大等待時間（以毫秒為單位）。 0和負值意味著立即通過而不是無限等待。
-- `text` — 透過 | 搜尋到的子字串或多個替代項，例如 success|failed。每個替代項邊緣的空格將被刪除，空替代項將被跳過。這是純文本，而不是正規表示式。使用非空模板。
-- `equals` - 可選int：0（預設）- 子字串；非零值 - 所有文字必須符合一種替代文字。
-- `ignoreCase` - 可選int：0（預設）- 區分大小寫；非零 - 忽略。
-- `skillNameOrObjectId` - 依名稱、serial/十六進位字串或可解析物件別名的可選技能。首先識別技能名稱，否則使用物件。 0/空行禁用該操作。技能/物品在搜尋前觸發一次。
-
-<a name="uo-waitingforjournaltext-傳回值"></a>
-### 傳回值
-
-void - 無回傳值，不要將呼叫指派給變數。完成後，GetFoundedTextIndex >= 0 表示所選條目仍然可用； -1 - 未找到/記錄已刪除。僅當選擇成功時，GetFoundedTextID才會顯示匹配的選項。
-
-<a name="uo-waitingforjournaltext-行為"></a>
-### 行為
-
-- 搜尋並Journal/GetJournal/LastJournalMessage儲存目前腳本中單一條目的文字和欄位。新訊息不會取代這些欄位。如果一筆記錄被從有限日誌中逐出，則保留的欄位仍然存在，但LineIndex/GetFoundedTextIndex返回-1。下一次搜尋或讀取會選擇另一個條目；不成功的搜尋、無效的索引以及透過此腳本清除都會重設選擇。
-- 輪詢暫停時間長達 25 毫秒；停止腳本會中斷它。空的替代列表找不到文字。對於bool結果，使用WaitJournalLine及其自己的參數和零超時的意義。
-
-<a name="uo-waitingforjournaltext-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
-<a name="uo-waitingforjournaltext-簡單範例"></a>
-#### 簡單範例
-
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
-
-指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
-
-```csharp
-UO.Print("Calling UO.WaitingForJournalText");
-UO.WaitingForJournalText(Now(), 2000, "notice");
-```
-
-<a name="uo-waitingforjournaltext-1期望一個子字串---直接腳本"></a>
-#### 1。期望一個子字串 - 直接腳本
-
-**參數與執行流程：**
-
-- startTime — 等待前標記； maxDelay=2000毫秒；區分大小寫的子字串比較。
-- 該命令不傳回 true/false：選取的條目已檢查。
-
-```csharp
-var started = Now();
-UO.WaitingForJournalText(started, 2000, "notice");
-if (Truth(UO.GetFoundedTextIndex() >= 0))
-{
-    UO.Print(UO.GetFoundedText());
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-waitingforjournaltext-2不區分大小寫的精確匹配---腳本函數"></a>
-#### 2。不區分大小寫的精確匹配 - 腳本函數
-
-**參數與執行流程：**
-
-- startTime=0； maxDelay=0 - 一次通過。 equals=1 — 所有文本，ignoreCase=1 — 無大小寫。
-- 顯示替代號碼0或1；有額外單字的長行是行不通的。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    UO.WaitingForJournalText(0, 0, "success|failed", 1, 1);
-    if (Truth(UO.GetFoundedTextIndex() >= 0))
-    {
-        UO.Print(Convert.ToString(UO.GetFoundedTextID()));
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-waitingforjournaltext-3運行技能並期望結果---腳本類"></a>
-#### 3。運行技能並期望結果 - 腳本類
-
-**參數與執行流程：**
-
-- 隱藏的第六個參數運行該技能一次。 equals=0 — 子字串，ignoreCase=1 — 無大小寫。
-- 隱藏/失敗一詞是範例，請將其替換為您伺服器的文字。您可以指定serial或lastobject來使用該物品，而不是技能。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var started = Now();
-        UO.WaitingForJournalText(started, 3000, "hidden|failed", 0, 1, "Hiding");
-        if (Truth(UO.GetFoundedTextIndex() >= 0))
-        {
-            UO.Print(UO.GetFoundedText());
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-    private int Now() => global::ClassicUO.CSharp.CSharpScriptContext.Current.Now();
-}
-```
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

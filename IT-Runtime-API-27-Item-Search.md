@@ -63,49 +63,49 @@ Restituisce il numero totale di elementi trovati dall'ultima ricerca, incluso il
 Risolve l'elenco denominato creato nello stato di runtime, quindi esegue lo stesso Search Core utilizzato da FindType/FindNotoriety. Il nome dell'elenco non viene trattato come un numero type string.
 
 <a id="api-uo-findman"></a>
-### [UO.FindMan](IT-UO-Topic-search#uo-findman)
+### [UO.FindMan](IT-UO-Topic-search-Part-2#uo-findman)
 
 [Cerca](IT-UO-Topic-search)
 
 Scans loaded mobiles only and applies notoriety, distance, nearest, Z/body/color/self and Ignore filters supported by the selected overload.
 
 <a id="api-uo-findnotoriety"></a>
-### [UO.FindNotoriety](IT-UO-Topic-search#uo-findnotoriety)
+### [UO.FindNotoriety](IT-UO-Topic-search-Part-2#uo-findnotoriety)
 
 [Cerca](IT-UO-Topic-search)
 
 Scans loaded World.Mobiles using the real Mobile.Notoriety field, body/type, distance/Z and Ignore rules. The registered result uses first-match semantics unless nearest ordering is requested.
 
 <a id="api-uo-findquantity"></a>
-### [UO.FindQuantity](IT-UO-Topic-search#uo-findquantity)
+### [UO.FindQuantity](IT-UO-Topic-search-Part-2#uo-findquantity)
 
 [Cerca](IT-UO-Topic-search)
 
 Restituisce la dimensione dello stack (conteggio) dell'ultimo elemento trovato.
 
 <a id="api-uo-findtype"></a>
-### [UO.FindType](IT-UO-Topic-search#uo-findtype)
+### [UO.FindType](IT-UO-Topic-search-Part-2#uo-findtype)
 
 [Cerca](IT-UO-Topic-search)
 
 Esegue il Search Core condiviso rispetto al type/colore/contenitore richiesto e ai filtri opzionali distanza/notorietà/più vicino. Ignore, FindDistance e FindVertical vengono rispettati quando il sovraccarico non li sostituisce esplicitamente.
 
 <a id="api-uo-findtypeex"></a>
-### [UO.FindTypeEx](IT-UO-Topic-search#uo-findtypeex)
+### [UO.FindTypeEx](IT-UO-Topic-search-Part-2#uo-findtypeex)
 
 [Cerca](IT-UO-Topic-search)
 
 Cerca oggetti con il tipo specificato ObjType e il colore Color nel contenitore specificato.
 
 <a id="api-uo-findvertical"></a>
-### [UO.FindVertical](IT-UO-Topic-search#uo-findvertical)
+### [UO.FindVertical](IT-UO-Topic-search-Part-2#uo-findvertical)
 
 [Cerca](IT-UO-Topic-search)
 
 Ottiene o imposta la tolleranza verticale condivisa utilizzata dalle operazioni Search Core basate su ground come `FindType`, `FindTypeEx` e `FindTypesArrayEx` quando un sovraccarico non fornisce il proprio limite Z esplicito. Il valore predefinito del profilo/runtime è **2**.
 
 <a id="api-uo-getfindedlist"></a>
-### [UO.GetFindedList](IT-UO-Topic-search#uo-getfindedlist)
+### [UO.GetFindedList](IT-UO-Topic-search-Part-2#uo-getfindedlist)
 
 [Cerca](IT-UO-Topic-search)
 

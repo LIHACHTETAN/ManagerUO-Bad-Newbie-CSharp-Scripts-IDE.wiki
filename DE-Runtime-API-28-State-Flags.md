@@ -49,7 +49,7 @@ Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuel
 Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](DE-UO-Topic-character-Part-2#uo-hidden)
+### [UO.Hidden](DE-UO-Topic-character-Part-3#uo-hidden)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -84,14 +84,14 @@ mobile ist versteckt (unsichtbar), false otherwise.
 Handy ist vergiftet, false otherwise.
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](DE-UO-Topic-character-Part-3#uo-poison)
+### [UO.Poison](DE-UO-Topic-character-Part-4#uo-poison)
 
 [Charakter](DE-UO-Topic-character)
 
 Fügt der Giftflasche und dem Giftgegenstand eine Fertigkeitsvergiftung zu.
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](DE-UO-Topic-character-Part-3#uo-poisoned)
+### [UO.Poisoned](DE-UO-Topic-character-Part-4#uo-poisoned)
 
 [Charakter](DE-UO-Topic-character)
 

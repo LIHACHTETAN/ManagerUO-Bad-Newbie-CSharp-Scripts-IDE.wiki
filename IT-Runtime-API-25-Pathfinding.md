@@ -14,7 +14,7 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 Restituisce il percorso completo del file di script con indice ScriptIndex .
 
 <a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](IT-UO-Topic-movement#uo-newmovexy)
+### [UO.NewMoveXY](IT-UO-Topic-movement-Part-2#uo-newmovexy)
 
 [Movimento](IT-UO-Topic-movement)
 

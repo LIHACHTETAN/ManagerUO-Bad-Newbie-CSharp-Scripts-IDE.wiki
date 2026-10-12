@@ -145,8 +145,8 @@ string TrimText(object? value) => (Convert.ToString(value) ?? "").Trim();
 - example.com 地址僅供參考，不提供此類服務。用你自己的替換它們；運行該範例會產生一個真正的HTTP查詢。此範例不執行遊戲操作。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.HTTP_Get("https://example.com/route-name");
     var routeName = UO.HTTP_Body();
@@ -164,7 +164,7 @@ async Task<object?> RunScenarioAsync()
 - 在 GET 和 System.IO.MemoryStream 之後，位元組位於流中，HTTP_Body 為空。這個規則也適用於正確的二元答案；空文本並不意味著沒有位元組。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -181,7 +181,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         using (var data = new System.IO.MemoryStream())
         {
@@ -196,6 +196,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-http_body-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-http_body-uohttp_body--uohttp_body"></a>
+#### `UO.HTTP_Body()` — `UO.HTTP_Body()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-2#helper-2ea1efdd7dc33b9b).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "http_body": return new InjectionValue(httpBody);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-http_get"></a>
@@ -207,8 +231,8 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.HTTP_Get(object? arg0);
-void UO.HTTP_Get(object? arg0, object? arg1);
+void UO.HTTP_Get(object? url);
+void UO.HTTP_Get(object? url, object? lStream);
 ```
 
 在 HTTP/HTTPS 上載入資料。適合從您的服務讀取設定或接收檔案；不管理遊戲連線或執行下載的程式碼。
@@ -216,8 +240,8 @@ void UO.HTTP_Get(object? arg0, object? arg1);
 <a name="uo-http_get-參數"></a>
 ### 參數
 
-- `URL` - 必需 string：完整地址 http:// 或 https://. 將 example.com 替換為您的服務地址。此請求不需要遊戲和遊戲伺服器；使用進程的正常網路連接，而不是遊戲代理設定檔。
-- `LStream` 是可選標準 .NET System.IO.Stream，可寫入：例如 new System.IO.MemoryStream() 或 System.IO.File.Create(path)。沒有它或有0/null，文字顯示為HTTP_Body()。線程接收原始位元組。對於可查找流，先前的內容被重設為零，寫入前後的位置變成0；不可查找執行緒接收對目前位置的寫入。透過 File.Create 建立 FileStream 會立即使檔案無效；父目錄必須存在。不適當的參數或唯讀流在請求之前被拒絕。
+- `url` - 必需 string：完整地址 http:// 或 https://. 將 example.com 替換為您的服務地址。此請求不需要遊戲和遊戲伺服器；使用進程的正常網路連接，而不是遊戲代理設定檔。
+- `lStream` 是可選標準 .NET System.IO.Stream，可寫入：例如 new System.IO.MemoryStream() 或 System.IO.File.Create(path)。沒有它或有0/null，文字顯示為HTTP_Body()。線程接收原始位元組。對於可查找流，先前的內容被重設為零，寫入前後的位置變成0；不可查找執行緒接收對目前位置的寫入。透過 File.Create 建立 FileStream 會立即使檔案無效；父目錄必須存在。不適當的參數或唯讀流在請求之前被拒絕。
 
 <a name="uo-http_get-傳回值"></a>
 ### 傳回值
@@ -283,8 +307,8 @@ return 30;
 - 傳輸標準 System.IO.MemoryStream。它接收回應的原始位元組； HTTP_Body 變空。只有收到非空資料後才會取代現有的download.bin。檢查長度並不能證明內容正確。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     using (var data = new System.IO.MemoryStream())
     {
@@ -311,7 +335,7 @@ async Task<object?> RunScenarioAsync()
 - System.IO.File.Create 建立或立即清空檔案； GET 寫入原始位元組。如果回應為空，則檔案將保持為空。若要儲存先前的版本，請先像先前的腳本一樣使用MemoryStream。使用關閉流。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -328,7 +352,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         using (var output = System.IO.File.Create("http-download.bin"))
         {
@@ -340,6 +364,181 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-http_get-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-http_get-uohttp_geturl--uohttp_getany"></a>
+#### `UO.HTTP_Get(url)` — `UO.HTTP_Get(Any)`
+
+**參數:** `url` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#helper-c4186dd529d7b722).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HttpRequest`](ZH-TW-Runtime-Helpers-0#helper-0ff8fdf48bbec27a): `bridge.HttpRequest("GET", Text(0), string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.ObjectTypes.MemoryStreamObject.ReplaceBytes`](ZH-TW-Runtime-Helpers-6#helper-6c6377ba1abc9714): `memoryStream.ReplaceBytes(raw)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "http_get":
+
+                {
+
+                    bool hasStream = arguments.Length > 1
+
+                        && !(arguments[1].Kind == InjectionValueKind.Integer && arguments[1].Integer == 0)
+
+                        && arguments[1].Kind != InjectionValueKind.Unit;
+
+                    // Validate before network side effects and before changing the last response.
+
+                    if (hasStream && !(arguments[1].Object is MemoryStreamObject))
+
+                        throw new NativeSubrutineException("UO.HTTP_Get: LStream must be a writable System.IO.Stream, 0, or omitted.");
+
+
+
+                    string[] response = bridge.HttpRequest("GET", Text(0), string.Empty);
+
+                    httpHeader = response.Length > 1 ? response[1] : string.Empty;
+
+                    httpBody = hasStream ? string.Empty : response.Length > 0 ? response[0] : string.Empty;
+
+                    if (!hasStream)
+
+                    {
+
+                        return InjectionValue.Unit;
+
+                    }
+
+
+
+                    byte[] raw = response.Length > 3 && !string.IsNullOrEmpty(response[3])
+
+                        ? Convert.FromBase64String(response[3])
+
+                        : Array.Empty<byte>();
+
+                    if (arguments[1].Object is MemoryStreamObject memoryStream)
+
+                        memoryStream.ReplaceBytes(raw);
+
+                    else
+
+                        throw new NativeSubrutineException("UO.HTTP_Get: LStream must be a writable System.IO.Stream.");
+
+
+
+                    // Stream overloads keep the response as bytes, not cached text.
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<a name="uo-http_get-uohttp_geturl-lstream--uohttp_getanyany"></a>
+#### `UO.HTTP_Get(url, lStream)` — `UO.HTTP_Get(Any,Any)`
+
+**參數:** `url` (Any), `lStream` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`ClassicUO.CSharp.CSharpScriptGlobals.CSharpScriptGlobals`](ZH-TW-Runtime-Helpers-A#helper-a70b7441b189e55a).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#helper-c4186dd529d7b722).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HttpRequest`](ZH-TW-Runtime-Helpers-0#helper-0ff8fdf48bbec27a): `bridge.HttpRequest("GET", Text(0), string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.ObjectTypes.MemoryStreamObject.ReplaceBytes`](ZH-TW-Runtime-Helpers-6#helper-6c6377ba1abc9714): `memoryStream.ReplaceBytes(raw)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+if (name == "HTTP_Get" && arguments.Length == 2 && arguments[1] is Stream stream)
+            {
+                if (!stream.CanWrite) throw new ArgumentException("HTTP_Get requires a writable .NET stream.");
+                // Adapt the existing binary response path without fetching the
+                // response twice or converting its bytes through text encoding.
+                var type = typeof(InjectionValue).Assembly.GetType("InjectionScript.Runtime.ObjectTypes.MemoryStreamObject", throwOnError: true)!;
+                using var native = (IDisposable)Activator.CreateInstance(type, nonPublic: true)!;
+                value = Invoke(name, [arguments[0], native]);
+                var bytes = (InjectionValue)type.GetMethod("ToArray")!.Invoke(native, null)!;
+                byte[] payload = bytes.Array.Select(item => checked((byte)item.Integer)).ToArray();
+                if (stream.CanSeek) { stream.SetLength(0); stream.Position = 0; }
+                stream.Write(payload);
+                if (stream.CanSeek) stream.Position = 0;
+            }
+            else value = Invoke(name, arguments);
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "http_get":
+
+                {
+
+                    bool hasStream = arguments.Length > 1
+
+                        && !(arguments[1].Kind == InjectionValueKind.Integer && arguments[1].Integer == 0)
+
+                        && arguments[1].Kind != InjectionValueKind.Unit;
+
+                    // Validate before network side effects and before changing the last response.
+
+                    if (hasStream && !(arguments[1].Object is MemoryStreamObject))
+
+                        throw new NativeSubrutineException("UO.HTTP_Get: LStream must be a writable System.IO.Stream, 0, or omitted.");
+
+
+
+                    string[] response = bridge.HttpRequest("GET", Text(0), string.Empty);
+
+                    httpHeader = response.Length > 1 ? response[1] : string.Empty;
+
+                    httpBody = hasStream ? string.Empty : response.Length > 0 ? response[0] : string.Empty;
+
+                    if (!hasStream)
+
+                    {
+
+                        return InjectionValue.Unit;
+
+                    }
+
+
+
+                    byte[] raw = response.Length > 3 && !string.IsNullOrEmpty(response[3])
+
+                        ? Convert.FromBase64String(response[3])
+
+                        : Array.Empty<byte>();
+
+                    if (arguments[1].Object is MemoryStreamObject memoryStream)
+
+                        memoryStream.ReplaceBytes(raw);
+
+                    else
+
+                        throw new NativeSubrutineException("UO.HTTP_Get: LStream must be a writable System.IO.Stream.");
+
+
+
+                    // Stream overloads keep the response as bytes, not cached text.
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -424,8 +623,8 @@ string ReadHeader(string headers, string name)
 - 检查本地保存的标题文本。 Content-Type本身並不保證JSON的正確性；單獨檢查System.Text.Json的內容。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.HTTP_Get("https://example.com/csharp-status");
     string headers = Convert.ToString(UO.HTTP_Header()) ?? "";
@@ -442,7 +641,7 @@ async Task<object?> RunScenarioAsync()
 - GET 将源字节转发到 System.IO.MemoryStream。最后的响应头仍然是HTTP_Header；此表单的文本HTTP_Body为空。僅標題儲存到文件中。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -459,7 +658,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         using (var data = new System.IO.MemoryStream())
         {
@@ -475,6 +674,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-http_header-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-http_header-uohttp_header--uohttp_header"></a>
+#### `UO.HTTP_Header()` — `UO.HTTP_Header()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-1#helper-17577a5a2b5bfda3).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "http_header": return new InjectionValue(httpHeader);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-http_post"></a>
@@ -486,7 +709,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-dynamic UO.HTTP_Post(object? arg0, object? arg1);
+dynamic UO.HTTP_Post(object? url, object? postData);
 ```
 
 使用 POST 方法將文字傳送至其 HTTP 服務並回傳回應文字。例如，腳本可以報告路線停靠點。這不是現成的 Telegram/Discord 命令：它們的協定、授權和請求格式需要單獨的支援。
@@ -494,8 +717,8 @@ dynamic UO.HTTP_Post(object? arg0, object? arg1);
 <a name="uo-http_post-參數"></a>
 ### 參數
 
-- `URL` - 必需 string：完整地址 http:// 或 https://. 將 example.com 替換為您的服務地址。此請求不需要遊戲和遊戲伺服器；使用進程的正常網路連接，而不是遊戲代理設定檔。
-- `PostData` — 強制 string 帶請求正文。由UTF-8發送，內容類型：text/plain；字符集=utf-8。沒有自動表單編碼並切換到 application/json。 System.Text.Json.JsonSerializer.Serialize 僅產生文字：範例伺服器應完全接受 JSON 作為文字/純文字。您無法使用這些命令配置自訂標頭。
+- `url` - 必需 string：完整地址 http:// 或 https://. 將 example.com 替換為您的服務地址。此請求不需要遊戲和遊戲伺服器；使用進程的正常網路連接，而不是遊戲代理設定檔。
+- `postData` — 強制 string 帶請求正文。由UTF-8發送，內容類型：text/plain；字符集=utf-8。沒有自動表單編碼並切換到 application/json。 System.Text.Json.JsonSerializer.Serialize 僅產生文字：範例伺服器應完全接受 JSON 作為文字/純文字。您無法使用這些命令配置自訂標頭。
 
 <a name="uo-http_post-傳回值"></a>
 ### 傳回值
@@ -552,8 +775,8 @@ string TrimText(object? value) => (Convert.ToString(value) ?? "").Trim();
 - System.Text.Json.JsonSerializer 轉義字典字串。檢查JSON後讀取狀態值；將演示地址替換為您的地址。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var report = new Dictionary<string, string>
     {
@@ -587,7 +810,7 @@ async Task<object?> RunScenarioAsync()
 - example.com 地址僅供參考，不提供此類服務。用你自己的替換它們；運行該範例會產生一個真正的HTTP查詢。此範例不執行遊戲操作。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -604,7 +827,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var firstReply = UO.HTTP_Post("https://example.com/C#-event", "Route stopped");
         var firstHeaders = UO.HTTP_Header();
@@ -614,6 +837,44 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-http_post-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-http_post-uohttp_posturl-postdata--uohttp_postanyany"></a>
+#### `UO.HTTP_Post(url, postData)` — `UO.HTTP_Post(Any,Any)`
+
+**參數:** `url` (Any), `postData` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-A#helper-a7652629a4d66010).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HttpRequest`](ZH-TW-Runtime-Helpers-0#helper-0ff8fdf48bbec27a): `bridge.HttpRequest("POST", Text(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "http_post":
+
+                {
+
+                    string[] response = bridge.HttpRequest("POST", Text(0), Text(1));
+
+                    httpBody = response.Length > 0 ? response[0] : string.Empty;
+
+                    httpHeader = response.Length > 1 ? response[1] : string.Empty;
+
+                    return new InjectionValue(httpBody);
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -626,7 +887,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-dynamic UO.Messenger(object? arg0);
+dynamic UO.Messenger(object? provider);
 ```
 
 建立用於文字通知和接收 Telegram、Discord 或 Viber 訊息的物件。例如，腳本可以發出資源收集結束的訊號或檢查來自預先指定使用者的停止請求。創建物件尚未連接機器人，也不會發送任何內容。
@@ -703,8 +964,8 @@ using (var resource = bot)
 - 您需要自己的機器人設定。範例使用本地測試答案進行測試；它們沒有發送給真正的用戶。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var bot = UO.Messenger("discord");
     using (var resource = bot)
@@ -738,7 +999,7 @@ string TrimText(object? value) => (Convert.ToString(value) ?? "").Trim();
 - System.Text.Json 讀取本機埠/publicUrl。令牌儲存在單獨的本機檔案中；此範例不執行實際調度。檢查受信任的SenderId，而不是任意傳入的文字。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -755,7 +1016,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var settingsDocument = System.Text.Json.JsonDocument.Parse(System.IO.File.ReadAllText("viber-settings.json"));
         using (settingsDocument)
@@ -785,3 +1046,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-messenger-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-messenger-uomessengerprovider--uomessengerstring"></a>
+#### `UO.Messenger(provider)` — `UO.Messenger(String)`
+
+**參數:** `provider` (String)
+
+**結果:** `dynamic` / `Object`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionRuntime.CreateMessenger`](ZH-TW-Runtime-Helpers-E#helper-e67c5ad95c8134c0).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+private InjectionObject CreateMessenger(string provider)
+        {
+            var owner=NativeScriptResourceScope.Current??throw new StatementFailedException("Create messenger objects inside an active C# script execution.");owner.Checkpoint();
+            var client=MessengerFactory!=null?MessengerFactory(provider,()=>owner.Cancellation,owner.Checkpoint):new Messaging.MessengerClient(provider,()=>owner.Cancellation,owner.Checkpoint);
+            var resource=new MessengerObject(client,owner.Forget,file=>Path.GetFullPath(Path.Combine(paths.ScriptPath??string.Empty,file)));owner.Track(resource);return resource;
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

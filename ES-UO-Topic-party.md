@@ -132,8 +132,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - La reutilización de una variable no vuelve a leer el grupo modificado.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var inParty = UO.InParty();
     UO.Print("Party 1/0: " + Convert.ToString(inParty));
@@ -193,6 +193,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-inparty-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-inparty-uoinparty--uoinparty"></a>
+#### `UO.InParty()` — `UO.InParty()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-3#helper-39f3a6828881564b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.InParty`](ES-Runtime-Helpers-F#helper-f143eb7f3ad9292f): `bridge.InParty()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "inparty": return new InjectionValue(bridge.InParty());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-invitetoparty"></a>
@@ -204,7 +229,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-void UO.InviteToParty(object? arg0);
+void UO.InviteToParty(object? objID);
 ```
 
 Solicita una invitación para que un personaje se una al grupo.
@@ -212,9 +237,7 @@ Solicita una invitación para que un personaje se una al grupo.
 <a name="uo-invitetoparty-parámetros"></a>
 ### Parámetros
 
-- `id` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
-- `ObjID` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
-- `serialOrName` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
+- `objID` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
 
 <a name="uo-invitetoparty-valor-devuelto"></a>
 ### Valor devuelto
@@ -269,8 +292,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - PartyInvite pasa el serial a través de _manager.QueueTarget, luego llama a RequestPartyInviteByTarget. Primero, se prepara la cola del objetivo y luego se envía la solicitud de invitación.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("self");
     if (Truth(UO.Exists(id)))
@@ -292,7 +315,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge envía la solicitud en la transmisión del juego. Se aplican las reglas del servidor; No hay espera de confirmación incorporada.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -309,7 +332,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyToLoaded(UO.GetSerial("lasttarget"));
         return null;
@@ -326,6 +349,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-invitetoparty-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-invitetoparty-uoinvitetopartyobjid--uoinvitetopartyany"></a>
+#### `UO.InviteToParty(objID)` — `UO.InviteToParty(Any)`
+
+**Parámetros:** `objID` (Any)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-5#helper-5f7c0c873d001ef9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyInvite`](ES-Runtime-Helpers-E#helper-e1e5a090ee2ceb80): `bridge.PartyInvite(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "invitetoparty": bridge.PartyInvite(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -395,8 +444,8 @@ UO.PartyAcceptInvite();
 - PartyAcceptInvite si Party.Inviter es distinto de cero, envía RequestPartyAccept, asigna localmente Leader=Inviter y borra Inviter. Sin invitación no hay acción.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.PartyAcceptInvite();
     UO.Print(UO.InParty());
@@ -412,7 +461,7 @@ async Task<object?> RunScenarioAsync()
 - En los ejemplos, UO.Wait especifica solo una pausa del script; el final de la pausa no prueba que el servidor haya completado la solicitud.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -429,7 +478,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.PartyAcceptInvite();
         UO.Wait(500);
@@ -438,6 +487,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partyacceptinvite-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-partyacceptinvite-uopartyacceptinvite--uopartyacceptinvite"></a>
+#### `UO.PartyAcceptInvite()` — `UO.PartyAcceptInvite()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-7#helper-7e84cbf9516be394).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyAcceptInvite`](ES-Runtime-Helpers-2#helper-27205c40bd7c2bd4): `bridge.PartyAcceptInvite()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "partyacceptinvite": bridge.PartyAcceptInvite(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -450,7 +524,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-void UO.PartyCanLootMe(object? arg0);
+void UO.PartyCanLootMe(object? value);
 ```
 
 Cambia si los miembros del grupo pueden quitar objetos de un cadáver.
@@ -458,7 +532,7 @@ Cambia si los miembros del grupo pueden quitar objetos de un cadáver.
 <a name="uo-partycanlootme-parámetros"></a>
 ### Parámetros
 
-- `Value` - 0 se apaga; cualquier número entero distinto de cero incluye.
+- `value` - 0 se apaga; cualquier número entero distinto de cero incluye.
 
 <a name="uo-partycanlootme-valor-devuelto"></a>
 ### Valor devuelto
@@ -507,8 +581,8 @@ UO.PartyCanLootMe(1);
 - PartyCanLoot configura localmente Party.CanLoot y llama a RequestPartyLootState (habilitado). El valor distinto de cero se activa, 0 se desactiva. El servidor todavía verifica las reglas.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.PartyCanLootMe(0);
     return null;
@@ -523,7 +597,7 @@ async Task<object?> RunScenarioAsync()
 - Bridge envía la solicitud en la transmisión del juego. Se aplican las reglas del servidor; No hay espera de confirmación incorporada.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -540,7 +614,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyMode(1);
         return null;
@@ -552,6 +626,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partycanlootme-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-partycanlootme-uopartycanlootmevalue--uopartycanlootmeany"></a>
+#### `UO.PartyCanLootMe(value)` — `UO.PartyCanLootMe(Any)`
+
+**Parámetros:** `value` (Any)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-8#helper-8e3b20d44576e177).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyCanLoot`](ES-Runtime-Helpers-1#helper-1f2ec060ab360d7d): `bridge.PartyCanLoot(Arg(0) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "partycanlootme": bridge.PartyCanLoot(Arg(0) != 0); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -621,8 +721,8 @@ UO.PartyDeclineInvite();
 - PartyDeclineInvite si Party.Inviter no es cero, envía Send_PartyDecline y borra Inviter. Sin invitación no hay acción.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.PartyDeclineInvite();
     UO.Print(UO.InParty());
@@ -638,7 +738,7 @@ async Task<object?> RunScenarioAsync()
 - En los ejemplos, UO.Wait especifica solo una pausa del script; el final de la pausa no prueba que el servidor haya completado la solicitud.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -655,7 +755,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.PartyDeclineInvite();
         UO.Wait(500);
@@ -664,6 +764,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partydeclineinvite-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-partydeclineinvite-uopartydeclineinvite--uopartydeclineinvite"></a>
+#### `UO.PartyDeclineInvite()` — `UO.PartyDeclineInvite()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-7#helper-7ce7397bff30c9c4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyDeclineInvite`](ES-Runtime-Helpers-4#helper-4dd2b45d8ec7b8b8): `bridge.PartyDeclineInvite()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "partydeclineinvite": bridge.PartyDeclineInvite(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -733,8 +858,8 @@ UO.PartyLeave();
 - PartyLeave si hay un Jugador, llama a GameActions.RequestPartyQuit(_world.Player); sin Player no envía nada.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.InParty()))
     {
@@ -755,7 +880,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - En los ejemplos, UO.Wait especifica solo una pausa del script; el final de la pausa no prueba que el servidor haya completado la solicitud.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -772,7 +897,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.PartyLeave();
         UO.Wait(500);
@@ -781,6 +906,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partyleave-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-partyleave-uopartyleave--uopartyleave"></a>
+#### `UO.PartyLeave()` — `UO.PartyLeave()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-7#helper-7753cf59007b65e8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyLeave`](ES-Runtime-Helpers-E#helper-ec77b11e3257b27d): `bridge.PartyLeave()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "partyleave": bridge.PartyLeave(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -851,8 +1001,8 @@ UO.Print(UO.GetArrayLength(members));
 - Bridge filtra las entradas Party.Members que no están vacías y las almacena serial en orden de lista. La llamada no actualiza el grupo desde el servidor y no invita a miembros.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var members = UO.PartyMembersList();
     if (Truth(UO.GetArrayLength(members) > 0))
@@ -875,7 +1025,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Lee el estado local actual. No hay paquete, objetivo o actualización automática; las lecturas individuales pueden ver diferentes estados.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -892,7 +1042,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.PartyMembersList();
         UO.Wait(500);
@@ -903,6 +1053,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partymemberslist-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-partymemberslist-uopartymemberslist--uopartymemberslist"></a>
+#### `UO.PartyMembersList()` — `UO.PartyMembersList()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-F#helper-f57d4a0c8a2f4e9d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyMembersList`](ES-Runtime-Helpers-E#helper-e7392d5628e42c16): `bridge.PartyMembersList()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "partymemberslist":
+
+                    return new InjectionValue(bridge.PartyMembersList().Select(serial => new InjectionValue(serial)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -915,7 +1092,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-void UO.PartyPrivateMessageTo(object? arg0, object? arg1);
+void UO.PartyPrivateMessageTo(object? objID, object? msg);
 ```
 
 Envía un mensaje privado a un miembro del grupo.
@@ -923,8 +1100,8 @@ Envía un mensaje privado a un miembro del grupo.
 <a name="uo-partyprivatemessageto-parámetros"></a>
 ### Parámetros
 
-- `ObjID` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
-- `Msg` — Texto a través de ToString; guardado como transmitido.
+- `objID` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
+- `msg` — Texto a través de ToString; guardado como transmitido.
 
 <a name="uo-partyprivatemessageto-valor-devuelto"></a>
 ### Valor devuelto
@@ -973,8 +1150,8 @@ UO.PartyPrivateMessageTo("lasttarget", "Ready");
 - PartySay obtiene Texto(1) y Arg(0); GameActions.SayParty(texto, serial) dirige el mensaje al serial transmitido. El orden es primero ObjID y luego Msg.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("lasttarget");
     if (Truth(UO.Exists(id)))
@@ -996,7 +1173,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge envía la solicitud en la transmisión del juego. Se aplican las reglas del servidor; No hay espera de confirmación incorporada.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1013,7 +1190,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         SendPartyMessage(UO.GetSerial("lasttarget"), "Ready");
         return null;
@@ -1032,6 +1209,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partyprivatemessageto-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-partyprivatemessageto-uopartyprivatemessagetoobjid-msg--uopartyprivatemessagetoanyany"></a>
+#### `UO.PartyPrivateMessageTo(objID, msg)` — `UO.PartyPrivateMessageTo(Any,Any)`
+
+**Parámetros:** `objID` (Any), `msg` (Any)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-8#helper-8773db800170fd7c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartySay`](ES-Runtime-Helpers-5#helper-5b4dd54cb4f3c7c1): `bridge.PartySay(Text(1), Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "partyprivatemessageto": bridge.PartySay(Text(1), Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-partysay"></a>
@@ -1043,7 +1247,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-void UO.PartySay(object? arg0);
+void UO.PartySay(object? msg);
 ```
 
 Envía un mensaje a todo el grupo.
@@ -1051,7 +1255,7 @@ Envía un mensaje a todo el grupo.
 <a name="uo-partysay-parámetros"></a>
 ### Parámetros
 
-- `Msg` — Texto a través de ToString; guardado como transmitido.
+- `msg` — Texto a través de ToString; guardado como transmitido.
 
 <a name="uo-partysay-valor-devuelto"></a>
 ### Valor devuelto
@@ -1100,8 +1304,8 @@ UO.PartySay("Ready");
 - Llamadas GameActions.SayParty(texto, 0). Nulo serial significa mensaje grupal; La composición y entrega del grupo están determinadas por el servidor.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var message = "Ready";
     if (Truth(UO.IsOnline()))
@@ -1123,7 +1327,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge envía la solicitud en la transmisión del juego. Se aplican las reglas del servidor; No hay espera de confirmación incorporada.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1140,7 +1344,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         SendText("Ready");
         return null;
@@ -1159,6 +1363,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partysay-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-partysay-uopartysaymsg--uopartysayany"></a>
+#### `UO.PartySay(msg)` — `UO.PartySay(Any)`
+
+**Parámetros:** `msg` (Any)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-1#helper-1e4971317e7327c9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartySay`](ES-Runtime-Helpers-5#helper-5b4dd54cb4f3c7c1): `bridge.PartySay(Text(0), 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "partysay": bridge.PartySay(Text(0), 0); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-removefromparty"></a>
@@ -1170,7 +1400,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-void UO.RemoveFromParty(object? arg0);
+void UO.RemoveFromParty(object? objID);
 ```
 
 Solicita la eliminación de un miembro del grupo vía serial.
@@ -1178,9 +1408,7 @@ Solicita la eliminación de un miembro del grupo vía serial.
 <a name="uo-removefromparty-parámetros"></a>
 ### Parámetros
 
-- `id` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
-- `ObjID` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
-- `serialOrName` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
+- `objID` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
 
 <a name="uo-removefromparty-valor-devuelto"></a>
 ### Valor devuelto
@@ -1235,8 +1463,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - PartyRemove llama a RequestPartyRemoveMember. La resolución depende del rol del personaje y del servidor actual; La lista de participantes no se modifica sincrónicamente con este comando.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("self");
     if (Truth(UO.Exists(id)))
@@ -1258,7 +1486,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge envía la solicitud en la transmisión del juego. Se aplican las reglas del servidor; No hay espera de confirmación incorporada.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1275,7 +1503,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyToLoaded(UO.GetSerial("lasttarget"));
         return null;
@@ -1292,3 +1520,29 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-removefromparty-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-removefromparty-uoremovefrompartyobjid--uoremovefrompartyany"></a>
+#### `UO.RemoveFromParty(objID)` — `UO.RemoveFromParty(Any)`
+
+**Parámetros:** `objID` (Any)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-5#helper-5135f5c72290f1f2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyRemove`](ES-Runtime-Helpers-5#helper-567c42d9e71b0547): `bridge.PartyRemove(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "removefromparty": bridge.PartyRemove(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

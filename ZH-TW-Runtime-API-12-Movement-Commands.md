@@ -112,14 +112,14 @@ The getter returns the current bool state; the setter normalizes to 0/1. When tr
 The getter returns the configured non-negative weight; the setter clamps negative input to 0. MoveTo applies max(1,value). Optimized=true uses that weight in the A* remaining-distance cost; Optimized=false forces an effective value of 1 for that request.
 
 <a id="api-uo-moveitem"></a>
-### [UO.MoveItem](ZH-TW-UO-Topic-items#uo-moveitem)
+### [UO.MoveItem](ZH-TW-UO-Topic-items-Part-2#uo-moveitem)
 
 [物品](ZH-TW-UO-Topic-items)
 
 將物品移動到指定的容器或地面。
 
 <a id="api-uo-moveitems"></a>
-### [UO.MoveItems](ZH-TW-UO-Topic-items#uo-moveitems)
+### [UO.MoveItems](ZH-TW-UO-Topic-items-Part-2#uo-moveitems)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -168,21 +168,21 @@ The getter returns the stored non-negative cost; the setter clamps negative inpu
 移動到 3D 點 x,y,z。 accuracyXY — 水平公差（0–20），accuracyZ — 垂直公差（0–255），running — 運行模式。僅當達到兩個公差時才返回 1。在擴展形式中，超時以毫秒為單位指定，maxSteps限制步數； 0表示沒有附加限制。省略的avoidMobiles/openDoors是從運行時繼承的。
 
 <a id="api-uo-pmove"></a>
-### [UO.PMove](ZH-TW-UO-Topic-movement#uo-pmove)
+### [UO.PMove](ZH-TW-UO-Topic-movement-Part-2#uo-pmove)
 
 [運動](ZH-TW-UO-Topic-movement)
 
 傳統順序移動到 x,y：選擇方向，踏出一步並等待 75 毫秒，重複直到到達點或 30 秒。不使用完整的 A*。三參數形式接受 z，但目前實作不使用它。要考慮高度和障礙物，請使用 MoveXYZ。
 
 <a id="api-uo-predicteddirection"></a>
-### [UO.PredictedDirection](ZH-TW-UO-Topic-movement#uo-predicteddirection)
+### [UO.PredictedDirection](ZH-TW-UO-Topic-movement-Part-2#uo-predicteddirection)
 
 [運動](ZH-TW-UO-Topic-movement)
 
 根據目前運動路徑返回角色的預測方向。
 
 <a id="api-uo-removeearrings"></a>
-### [UO.RemoveEarrings](ZH-TW-UO-Topic-character-Part-3#uo-removeearrings)
+### [UO.RemoveEarrings](ZH-TW-UO-Topic-character-Part-4#uo-removeearrings)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -203,21 +203,21 @@ Removes the corresponding client-side overlay from `WorldMapGump` and from C# ru
 發送請求以從群組（方）中排除指定的行動裝置。
 
 <a id="api-uo-removehat"></a>
-### [UO.RemoveHat](ZH-TW-UO-Topic-character-Part-3#uo-removehat)
+### [UO.RemoveHat](ZH-TW-UO-Topic-character-Part-4#uo-removehat)
 
 [人物](ZH-TW-UO-Topic-character)
 
 通过 Unequip 从帽子层移除物品。結果取決於專案的可用性和操作的伺服器權限。
 
 <a id="api-uo-removeneckless"></a>
-### [UO.RemoveNeckless](ZH-TW-UO-Topic-character-Part-3#uo-removeneckless)
+### [UO.RemoveNeckless](ZH-TW-UO-Topic-character-Part-4#uo-removeneckless)
 
 [人物](ZH-TW-UO-Topic-character)
 
 取下項鍊
 
 <a id="api-uo-removering"></a>
-### [UO.RemoveRing](ZH-TW-UO-Topic-character-Part-3#uo-removering)
+### [UO.RemoveRing](ZH-TW-UO-Topic-character-Part-4#uo-removering)
 
 [人物](ZH-TW-UO-Topic-character)
 

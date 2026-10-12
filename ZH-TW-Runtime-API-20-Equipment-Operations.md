@@ -63,7 +63,7 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 Finds the first matching item type in the backpack and equips it. With a named/string layer the general C# overload performs the action and returns Unit. With two exact int arguments the legacy Equipt compatibility overload returns 1 on successful equip and 0 when no item is found or equip fails.
 
 <a id="api-uo-getequipment"></a>
-### [UO.GetEquipment](ZH-TW-UO-Topic-character#uo-getequipment)
+### [UO.GetEquipment](ZH-TW-UO-Topic-character-Part-2#uo-getequipment)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -98,14 +98,14 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-objatlayer"></a>
-### [UO.ObjAtLayer](ZH-TW-UO-Topic-character-Part-3#uo-objatlayer)
+### [UO.ObjAtLayer](ZH-TW-UO-Topic-character-Part-4#uo-objatlayer)
 
 [人物](ZH-TW-UO-Topic-character)
 
 Looks up the item occupying the requested equipment layer. The direct C# compatibility return is deliberately dynamic: 0 when empty, otherwise a hex serial string.
 
 <a id="api-uo-objatlayerex"></a>
-### [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-3#uo-objatlayerex)
+### [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex)
 
 讀取指定層中指定載入角色的項目/容器。
 
@@ -126,35 +126,35 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-undress"></a>
-### [UO.Undress](ZH-TW-UO-Topic-character-Part-4#uo-undress)
+### [UO.Undress](ZH-TW-UO-Topic-character-Part-5#uo-undress)
 
 [人物](ZH-TW-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-unequip"></a>
-### [UO.Unequip](ZH-TW-UO-Topic-character-Part-4#uo-unequip)
+### [UO.Unequip](ZH-TW-UO-Topic-character-Part-5#uo-unequip)
 
 [人物](ZH-TW-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-unequipitems"></a>
-### [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-4#uo-unequipitems)
+### [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems)
 
 [人物](ZH-TW-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-unsetdress"></a>
-### [UO.UnsetDress](ZH-TW-UO-Topic-character-Part-4#uo-unsetdress)
+### [UO.UnsetDress](ZH-TW-UO-Topic-character-Part-5#uo-unsetdress)
 
 [人物](ZH-TW-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-wearitem"></a>
-### [UO.WearItem](ZH-TW-UO-Topic-character-Part-4#uo-wearitem)
+### [UO.WearItem](ZH-TW-UO-Topic-character-Part-5#uo-wearitem)
 
 [人物](ZH-TW-UO-Topic-character)
 

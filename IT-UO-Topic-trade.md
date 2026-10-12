@@ -65,7 +65,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### Firme C#
 
 ```csharp
-dynamic UO.CancelTrade(object? arg0);
+dynamic UO.CancelTrade(object? tradeNum);
 ```
 
 Annulla lo scambio selezionato e ne chiude la finestra.
@@ -73,7 +73,7 @@ Annulla lo scambio selezionato e ne chiude la finestra.
 <a name="uo-canceltrade-parametri"></a>
 ### Parametri
 
-- `TradeNum` — Intero: numero della finestra corrente da 1 a TradeCount(). 0 e valori negativi non sono ammessi. Questo non è serial.
+- `tradeNum` — Intero: numero della finestra corrente da 1 a TradeCount(). 0 e valori negativi non sono ammessi. Questo non è serial.
 
 <a name="uo-canceltrade-valore-restituito"></a>
 ### Valore restituito
@@ -131,8 +131,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ConfirmTrade e il suo record TradeCheck inviano il pacchetto solo quando cambia il consenso. Il consenso di qualcun altro è determinato dal server. CancelTrade invia la cancellazione una volta. 1/true è lo stato/l'elaborazione locale e non una garanzia di completamento dello scambio. I nomi ed entrambi gli accordi non dimostrano che la composizione delle voci non sia cambiata.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var tradeNumber = 2;
     if (Truth(UO.TradeCount() >= tradeNumber))
@@ -155,7 +155,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - L'aiutante viene fornito per intero e viene effettivamente chiamato da Main. I controlli Range/ID riducono il rischio di errore, ma più chiamate non sono atomiche: la finestra può cambiare tra di loro. Per l'azione expectedPartner: carattere serial salvato; questa non è una revisione del prezzo o del contenuto dello scambio.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -172,7 +172,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var expectedPartner = UO.GetTradeOpponent(1);
         var result = ApplyToPartner(1, expectedPartner);
@@ -199,6 +199,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-canceltrade-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-canceltrade-uocanceltradetradenum--uocanceltradeany"></a>
+#### `UO.CancelTrade(tradeNum)` — `UO.CancelTrade(Any)`
+
+**Parametri:** `tradeNum` (Any)
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-6#helper-6adf0f3d34b02c99).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelTrade`](IT-Runtime-Helpers-4#helper-475068583e9a6c9f): `bridge.CancelTrade(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "canceltrade": return new InjectionValue(bridge.CancelTrade(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-confirmtrade"></a>
@@ -210,7 +236,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-dynamic UO.ConfirmTrade(object? arg0);
+dynamic UO.ConfirmTrade(object? tradeNum);
 ```
 
 Imposta il flag di consenso personalizzato sull'exchange selezionato.
@@ -218,7 +244,7 @@ Imposta il flag di consenso personalizzato sull'exchange selezionato.
 <a name="uo-confirmtrade-parametri"></a>
 ### Parametri
 
-- `TradeNum` — Intero: numero della finestra corrente da 1 a TradeCount(). 0 e valori negativi non sono ammessi. Questo non è serial.
+- `tradeNum` — Intero: numero della finestra corrente da 1 a TradeCount(). 0 e valori negativi non sono ammessi. Questo non è serial.
 
 <a name="uo-confirmtrade-valore-restituito"></a>
 ### Valore restituito
@@ -276,8 +302,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ConfirmTrade e il suo record TradeCheck inviano il pacchetto solo quando cambia il consenso. Il consenso di qualcun altro è determinato dal server. CancelTrade invia la cancellazione una volta. 1/true è lo stato/l'elaborazione locale e non una garanzia di completamento dello scambio. I nomi ed entrambi gli accordi non dimostrano che la composizione delle voci non sia cambiata.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var tradeNumber = 2;
     if (Truth(UO.TradeCount() >= tradeNumber))
@@ -300,7 +326,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - L'aiutante viene fornito per intero e viene effettivamente chiamato da Main. I controlli Range/ID riducono il rischio di errore, ma più chiamate non sono atomiche: la finestra può cambiare tra di loro. Per l'azione expectedPartner: carattere serial salvato; questa non è una revisione del prezzo o del contenuto dello scambio.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -317,7 +343,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var expectedPartner = UO.GetTradeOpponent(1);
         var result = ApplyToPartner(1, expectedPartner);
@@ -344,6 +370,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-confirmtrade-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-confirmtrade-uoconfirmtradetradenum--uoconfirmtradeany"></a>
+#### `UO.ConfirmTrade(tradeNum)` — `UO.ConfirmTrade(Any)`
+
+**Parametri:** `tradeNum` (Any)
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-0#helper-0fe7128190519bb8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ConfirmTrade`](IT-Runtime-Helpers-6#helper-62e3ccc8649eaeef): `bridge.ConfirmTrade(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "confirmtrade": return new InjectionValue(bridge.ConfirmTrade(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gettradecontainer"></a>
@@ -355,7 +407,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-dynamic UO.GetTradeContainer(object? arg0, object? arg1);
+dynamic UO.GetTradeContainer(object? tradeNum, object? num);
 ```
 
 Restituisce il numerico serial di uno dei due contenitori di scambio.
@@ -363,8 +415,8 @@ Restituisce il numerico serial di uno dei due contenitori di scambio.
 <a name="uo-gettradecontainer-parametri"></a>
 ### Parametri
 
-- `TradeNum` — Intero: numero della finestra corrente da 1 a TradeCount(). 0 e valori negativi non sono ammessi. Questo non è serial.
-- `Num` - 1 - contenitore proprio, 2 - contenitore del partner. I restanti valori restituiscono 0.
+- `tradeNum` — Intero: numero della finestra corrente da 1 a TradeCount(). 0 e valori negativi non sono ammessi. Questo non è serial.
+- `num` - 1 - contenitore proprio, 2 - contenitore del partner. I restanti valori restituiscono 0.
 
 <a name="uo-gettradecontainer-valore-restituito"></a>
 ### Valore restituito
@@ -417,8 +469,8 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - totale: istantanea del numero di finestre; indice - indice/numero corrente. L'esempio di enumerazione non conferma nulla. In GetTradeContainer due chiamate leggono il proprio contenitore (1) e quello di qualcun altro (2) della prima finestra (1).
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ours = UO.GetTradeContainer(1, 1);
     var theirs = UO.GetTradeContainer(1, 2);
@@ -437,7 +489,7 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - L'aiutante viene fornito per intero e viene effettivamente chiamato da Main. I controlli Range/ID riducono il rischio di errore, ma più chiamate non sono atomiche: la finestra può cambiare tra di loro. Per l'azione expectedPartner: carattere serial salvato; questa non è una revisione del prezzo o del contenuto dello scambio.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -454,7 +506,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTradeValue(1);
         UO.Print(Hex(value));
@@ -477,6 +529,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gettradecontainer-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-gettradecontainer-uogettradecontainertradenum-num--uogettradecontaineranyany"></a>
+#### `UO.GetTradeContainer(tradeNum, num)` — `UO.GetTradeContainer(Any,Any)`
+
+**Parametri:** `tradeNum` (Any), `num` (Any)
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-A#helper-a9168436bca9384f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTradeContainer`](IT-Runtime-Helpers-4#helper-4f25c3323732446c): `bridge.GetTradeContainer(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "gettradecontainer": return new InjectionValue(bridge.GetTradeContainer(Arg(0), Arg(1)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gettradeopponent"></a>
@@ -488,7 +566,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-dynamic UO.GetTradeOpponent(object? arg0);
+dynamic UO.GetTradeOpponent(object? tradeNum);
 ```
 
 Restituisce il numero serial del carattere partner.
@@ -496,7 +574,7 @@ Restituisce il numero serial del carattere partner.
 <a name="uo-gettradeopponent-parametri"></a>
 ### Parametri
 
-- `TradeNum` — Intero: numero della finestra corrente da 1 a TradeCount(). 0 e valori negativi non sono ammessi. Questo non è serial.
+- `tradeNum` — Intero: numero della finestra corrente da 1 a TradeCount(). 0 e valori negativi non sono ammessi. Questo non è serial.
 
 <a name="uo-gettradeopponent-valore-restituito"></a>
 ### Valore restituito
@@ -549,8 +627,8 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - totale: istantanea del numero di finestre; indice - indice/numero corrente. L'esempio di enumerazione non conferma nulla. In GetTradeContainer due chiamate leggono il proprio contenitore (1) e quello di qualcun altro (2) della prima finestra (1).
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var total = UO.TradeCount();
     for (int index = (int)(1); index <= total - 0; index += (int)(1))
@@ -573,7 +651,7 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - L'aiutante viene fornito per intero e viene effettivamente chiamato da Main. I controlli Range/ID riducono il rischio di errore, ma più chiamate non sono atomiche: la finestra può cambiare tra di loro. Per l'azione expectedPartner: carattere serial salvato; questa non è una revisione del prezzo o del contenuto dello scambio.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -590,7 +668,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTradeValue(1);
         UO.Print(Hex(value));
@@ -613,6 +691,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gettradeopponent-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-gettradeopponent-uogettradeopponenttradenum--uogettradeopponentany"></a>
+#### `UO.GetTradeOpponent(tradeNum)` — `UO.GetTradeOpponent(Any)`
+
+**Parametri:** `tradeNum` (Any)
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-F#helper-fef7d3a8ed043652).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTradeOpponent`](IT-Runtime-Helpers-0#helper-0a6d6b7119f461ab): `bridge.GetTradeOpponent(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "gettradeopponent": return new InjectionValue(bridge.GetTradeOpponent(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gettradeopponentname"></a>
@@ -624,7 +728,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-dynamic UO.GetTradeOpponentName(object? arg0);
+dynamic UO.GetTradeOpponentName(object? tradeNum);
 ```
 
 Restituisce il nome del partner ricevuto insieme alla finestra di scambio.
@@ -632,7 +736,7 @@ Restituisce il nome del partner ricevuto insieme alla finestra di scambio.
 <a name="uo-gettradeopponentname-parametri"></a>
 ### Parametri
 
-- `TradeNum` — Intero: numero della finestra corrente da 1 a TradeCount(). 0 e valori negativi non sono ammessi. Questo non è serial.
+- `tradeNum` — Intero: numero della finestra corrente da 1 a TradeCount(). 0 e valori negativi non sono ammessi. Questo non è serial.
 
 <a name="uo-gettradeopponentname-valore-restituito"></a>
 ### Valore restituito
@@ -683,8 +787,8 @@ UO.Print(Convert.ToString(value));
 - totale: istantanea del numero di finestre; indice - indice/numero corrente. L'esempio di enumerazione non conferma nulla. In GetTradeContainer due chiamate leggono il proprio contenitore (1) e quello di qualcun altro (2) della prima finestra (1).
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var total = UO.TradeCount();
     for (int index = (int)(1); index <= total - 0; index += (int)(1))
@@ -705,7 +809,7 @@ async Task<object?> RunScenarioAsync()
 - L'aiutante viene fornito per intero e viene effettivamente chiamato da Main. I controlli Range/ID riducono il rischio di errore, ma più chiamate non sono atomiche: la finestra può cambiare tra di loro. Per l'azione expectedPartner: carattere serial salvato; questa non è una revisione del prezzo o del contenuto dello scambio.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -722,7 +826,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTradeValue(1);
         UO.Print(Convert.ToString(value));
@@ -743,6 +847,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gettradeopponentname-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-gettradeopponentname-uogettradeopponentnametradenum--uogettradeopponentnameany"></a>
+#### `UO.GetTradeOpponentName(tradeNum)` — `UO.GetTradeOpponentName(Any)`
+
+**Parametri:** `tradeNum` (Any)
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-A#helper-a422fc033dd56d44).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTradeOpponentName`](IT-Runtime-Helpers-7#helper-7448292fe0f6224a): `bridge.GetTradeOpponentName(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "gettradeopponentname": return new InjectionValue(bridge.GetTradeOpponentName(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -837,7 +967,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - L'aiutante viene fornito per intero e viene effettivamente chiamato da Main. I controlli Range/ID riducono il rischio di errore, ma più chiamate non sono atomiche: la finestra può cambiare tra di loro. Per l'azione expectedPartner: carattere serial salvato; questa non è una revisione del prezzo o del contenuto dello scambio.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -854,7 +984,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTradeState();
         UO.Print(Convert.ToString(value));
@@ -868,6 +998,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-istrade-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-istrade-uoistrade--uoistrade"></a>
+#### `UO.IsTrade()` — `UO.IsTrade()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-0#helper-0ccdc1949a57d12c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsTrade`](IT-Runtime-Helpers-E#helper-eff247e972bae18d): `bridge.IsTrade()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "istrade": return new InjectionValue(bridge.IsTrade());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-tradecheck"></a>
@@ -879,9 +1034,9 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-int UO.TradeCheck(object? arg0);
-dynamic UO.TradeCheck(object? arg0, object? arg1);
-int UO.TradeCheck(object? arg0, object? arg1, object? arg2);
+int UO.TradeCheck(object? windowIndex);
+dynamic UO.TradeCheck(object? tradeNum, object? num);
+int UO.TradeCheck(object? windowIndex, object? checkbox, object? stateValue);
 ```
 
 Legge i flag di consenso; il modulo a tre parametri modifica anche la propria casella di controllo.
@@ -890,8 +1045,8 @@ Legge i flag di consenso; il modulo a tre parametri modifica anche la propria ca
 ### Parametri
 
 - `windowIndex` — Numero intero: indice della finestra corrente da 0 a TradeCount()-1. Un indice negativo o mancante produce un risultato vuoto. Questo non è serial.
-- `TradeNum` — Numero intero: indice della finestra corrente da 0 a TradeCount()-1. Un indice negativo o mancante produce un risultato vuoto. Questo non è serial.
-- `Num` - Solo forma a due parametri: 1 - bandiera propria, 2 - bandiera del partner; altri significati danno 0. TradeNum qui inizia con 0.
+- `tradeNum` — Numero intero: indice della finestra corrente da 0 a TradeCount()-1. Un indice negativo o mancante produce un risultato vuoto. Questo non è serial.
+- `num` - Solo forma a due parametri: 1 - bandiera propria, 2 - bandiera del partner; altri significati danno 0. TradeNum qui inizia con 0.
 - `checkbox` — Solo forma a tre parametri: 0 — la tua bandiera, 1 — quella del tuo partner. La bandiera di qualcun altro viene solo letta; un altro significato è dato da 0.
 - `stateValue` — Solo con checkbox=0: 0/false rimuove il consenso, qualsiasi numero diverso da zero/true lo include. Se checkbox=1 il valore viene ignorato.
 
@@ -948,8 +1103,8 @@ UO.Print(Convert.ToString(own) + "/" + Convert.ToString(sameOwn) + "/" + Convert
 - UO.TradeCheck(0,0,false) revoca il proprio consenso. UO.TradeCheck(0,1,false) legge solo il consenso del partner: false non può cambiare la posizione di qualcun altro. Ci aspettiamo il risultato 0 dopo il ritiro.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var cleared = UO.TradeCheck(0, 0, false);
     var other = UO.TradeCheck(0, 1, false);
@@ -966,7 +1121,7 @@ async Task<object?> RunScenarioAsync()
 - L'aiutante viene fornito per intero e viene effettivamente chiamato da Main. I controlli Range/ID riducono il rischio di errore, ma più chiamate non sono atomiche: la finestra può cambiare tra di loro. Per l'azione expectedPartner: carattere serial salvato; questa non è una revisione del prezzo o del contenuto dello scambio.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -983,7 +1138,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var accepted = BothAccepted(0);
         if (Truth(Truth(accepted) == true))
@@ -1010,6 +1165,82 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-tradecheck-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-tradecheck-uotradecheckwindowindex--uotradecheckany"></a>
+#### `UO.TradeCheck(windowIndex)` — `UO.TradeCheck(Any)`
+
+**Parametri:** `windowIndex` (Any)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.TradeCheck`](IT-Runtime-Helpers-3#helper-3de91eb0fe7f52a4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TradeCheck`](IT-Runtime-Helpers-F#helper-fb1485e00b69450c): `bridge.TradeCheck(NumberConversions.ToInt(windowIndex), 0, 0, false)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(windowIndex)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int TradeCheck(InjectionValue windowIndex)
+
+            => bridge.TradeCheck(NumberConversions.ToInt(windowIndex), 0, 0, false);
+```
+
+<a name="uo-tradecheck-uotradechecktradenum-num--uotradecheckanyany"></a>
+#### `UO.TradeCheck(tradeNum, num)` — `UO.TradeCheck(Any,Any)`
+
+**Parametri:** `tradeNum` (Any), `num` (Any)
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-1#helper-1432cb2754bd1f7b).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TradeCheck`](IT-Runtime-Helpers-F#helper-fb1485e00b69450c): `bridge.TradeCheck(Arg(0), tradeSide - 1, 0, false)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "tradecheck":
+
+                    // The compatibility reader uses participants 1/2; the legacy
+
+                    // one/three-argument forms use checkbox indices 0/1.
+
+                    int tradeSide = Arg(1);
+
+                    return new InjectionValue(tradeSide is 1 or 2
+
+                        ? bridge.TradeCheck(Arg(0), tradeSide - 1, 0, false) : 0);
+```
+
+<a name="uo-tradecheck-uotradecheckwindowindex-checkbox-statevalue--uotradecheckanyanyany"></a>
+#### `UO.TradeCheck(windowIndex, checkbox, stateValue)` — `UO.TradeCheck(Any,Any,Any)`
+
+**Parametri:** `windowIndex` (Any), `checkbox` (Any), `stateValue` (Any)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.TradeCheck`](IT-Runtime-Helpers-6#helper-66b335b0beda9251).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TradeCheck`](IT-Runtime-Helpers-F#helper-fb1485e00b69450c): `bridge.TradeCheck(NumberConversions.ToInt(windowIndex), NumberConversions.ToInt(checkbox), NumberConversions.ToInt(stateValue), true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(windowIndex)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int TradeCheck(InjectionValue windowIndex, InjectionValue checkbox, InjectionValue stateValue)
+
+            => bridge.TradeCheck(NumberConversions.ToInt(windowIndex), NumberConversions.ToInt(checkbox), NumberConversions.ToInt(stateValue), true);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-tradecontainer"></a>
@@ -1021,7 +1252,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-string UO.TradeContainer(object? arg0);
+string UO.TradeContainer(object? windowIndex);
 ```
 
 Restituisce serial del suo contenitore di scambio come stringa esadecimale.
@@ -1080,8 +1311,8 @@ UO.Print(Convert.ToString(value));
 - totale: istantanea del numero di finestre; indice - indice/numero corrente. L'esempio di enumerazione non conferma nulla. In GetTradeContainer due chiamate leggono il proprio contenitore (1) e quello di qualcun altro (2) della prima finestra (1).
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var total = UO.TradeCount();
     for (int index = (int)(0); index <= total - 1; index += (int)(1))
@@ -1102,7 +1333,7 @@ async Task<object?> RunScenarioAsync()
 - L'aiutante viene fornito per intero e viene effettivamente chiamato da Main. I controlli Range/ID riducono il rischio di errore, ma più chiamate non sono atomiche: la finestra può cambiare tra di loro. Per l'azione expectedPartner: carattere serial salvato; questa non è una revisione del prezzo o del contenuto dello scambio.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1119,7 +1350,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTradeValue(0);
         UO.Print(Convert.ToString(value));
@@ -1140,6 +1371,33 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-tradecontainer-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-tradecontainer-uotradecontainerwindowindex--uotradecontainerany"></a>
+#### `UO.TradeContainer(windowIndex)` — `UO.TradeContainer(Any)`
+
+**Parametri:** `windowIndex` (Any)
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.TradeContainer`](IT-Runtime-Helpers-3#helper-3e1aa8178a082c81).
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](IT-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(bridge.TradeContainer(NumberConversions.ToInt(windowIndex)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TradeContainer`](IT-Runtime-Helpers-2#helper-278d1f2efa1df76b): `bridge.TradeContainer(NumberConversions.ToInt(windowIndex))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(windowIndex)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public string TradeContainer(InjectionValue windowIndex) => NumberConversions.ToHex(bridge.TradeContainer(NumberConversions.ToInt(windowIndex)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1232,7 +1490,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - L'aiutante viene fornito per intero e viene effettivamente chiamato da Main. I controlli Range/ID riducono il rischio di errore, ma più chiamate non sono atomiche: la finestra può cambiare tra di loro. Per l'azione expectedPartner: carattere serial salvato; questa non è una revisione del prezzo o del contenuto dello scambio.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1249,7 +1507,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTradeState();
         UO.Print(Convert.ToString(value));
@@ -1263,6 +1521,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-tradecount-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-tradecount-uotradecount--uotradecount"></a>
+#### `UO.TradeCount()` — `UO.TradeCount()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.TradeCount`](IT-Runtime-Helpers-4#helper-4e892098d58c7d3b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TradeCount`](IT-Runtime-Helpers-0#helper-097b3d17d421b097): `bridge.TradeCount()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int TradeCount() => bridge.TradeCount();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-tradename"></a>
@@ -1274,7 +1557,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-string UO.TradeName(object? arg0);
+string UO.TradeName(object? windowIndex);
 ```
 
 Restituisce il nome del partner dalla finestra di scambio in base all'indice da zero.
@@ -1333,8 +1616,8 @@ UO.Print(Convert.ToString(value));
 - totale: istantanea del numero di finestre; indice - indice/numero corrente. L'esempio di enumerazione non conferma nulla. In GetTradeContainer due chiamate leggono il proprio contenitore (1) e quello di qualcun altro (2) della prima finestra (1).
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var total = UO.TradeCount();
     for (int index = (int)(0); index <= total - 1; index += (int)(1))
@@ -1355,7 +1638,7 @@ async Task<object?> RunScenarioAsync()
 - L'aiutante viene fornito per intero e viene effettivamente chiamato da Main. I controlli Range/ID riducono il rischio di errore, ma più chiamate non sono atomiche: la finestra può cambiare tra di loro. Per l'azione expectedPartner: carattere serial salvato; questa non è una revisione del prezzo o del contenuto dello scambio.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1372,7 +1655,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTradeValue(0);
         UO.Print(Convert.ToString(value));
@@ -1394,6 +1677,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-tradename-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-tradename-uotradenamewindowindex--uotradenameany"></a>
+#### `UO.TradeName(windowIndex)` — `UO.TradeName(Any)`
+
+**Parametri:** `windowIndex` (Any)
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.TradeName`](IT-Runtime-Helpers-A#helper-a38dd701b305e764).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TradeName`](IT-Runtime-Helpers-3#helper-30d163f0a3f82410): `bridge.TradeName(NumberConversions.ToInt(windowIndex))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(windowIndex)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public string TradeName(InjectionValue windowIndex) => bridge.TradeName(NumberConversions.ToInt(windowIndex));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-tradeopponent"></a>
@@ -1405,7 +1714,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-string UO.TradeOpponent(object? arg0);
+string UO.TradeOpponent(object? windowIndex);
 ```
 
 Restituisce serial del contenitore partner come stringa esadecimale; questo non è un carattere ID.
@@ -1464,8 +1773,8 @@ UO.Print(Convert.ToString(value));
 - totale: istantanea del numero di finestre; indice - indice/numero corrente. L'esempio di enumerazione non conferma nulla. In GetTradeContainer due chiamate leggono il proprio contenitore (1) e quello di qualcun altro (2) della prima finestra (1).
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var total = UO.TradeCount();
     for (int index = (int)(0); index <= total - 1; index += (int)(1))
@@ -1486,7 +1795,7 @@ async Task<object?> RunScenarioAsync()
 - L'aiutante viene fornito per intero e viene effettivamente chiamato da Main. I controlli Range/ID riducono il rischio di errore, ma più chiamate non sono atomiche: la finestra può cambiare tra di loro. Per l'azione expectedPartner: carattere serial salvato; questa non è una revisione del prezzo o del contenuto dello scambio.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1503,7 +1812,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTradeValue(0);
         UO.Print(Convert.ToString(value));
@@ -1524,3 +1833,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-tradeopponent-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-tradeopponent-uotradeopponentwindowindex--uotradeopponentany"></a>
+#### `UO.TradeOpponent(windowIndex)` — `UO.TradeOpponent(Any)`
+
+**Parametri:** `windowIndex` (Any)
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.TradeOpponent`](IT-Runtime-Helpers-E#helper-e3e25cb332a4d5d1).
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](IT-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(bridge.TradeOpponent(NumberConversions.ToInt(windowIndex)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TradeOpponent`](IT-Runtime-Helpers-F#helper-fdd0547985e4bde3): `bridge.TradeOpponent(NumberConversions.ToInt(windowIndex))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(windowIndex)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public string TradeOpponent(InjectionValue windowIndex) => NumberConversions.ToHex(bridge.TradeOpponent(NumberConversions.ToInt(windowIndex)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

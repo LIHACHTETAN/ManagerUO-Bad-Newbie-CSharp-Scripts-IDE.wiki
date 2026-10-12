@@ -85,7 +85,7 @@ UO.Print(Convert.ToString(value));
 ### C# のシグネチャ
 
 ```csharp
-double UO.GetSkillCap(object? arg0);
+double UO.GetSkillCap(object? skillName);
 ```
 
 サーバーから受信したスキル制限を読み取ります。
@@ -93,7 +93,7 @@ double UO.GetSkillCap(object? arg0);
 <a name="uo-getskillcap-引数"></a>
 ### 引数
 
-- `SkillName` - 必要なスキル: "Mining" や "Animal Lore" などのクライアント データの名前、または 0 から Skills.Length − 1 までの 10 進数のインデックス、数値または文字列。名前の大文字と小文字は重要ではありません。末尾のスペースは削除され、_ はスペースに置き換えられます。インデックスは件名のIDや1のインデックスではありません。数値文字列は常にインデックスを意味します。
+- `skillName` - 必要なスキル: "Mining" や "Animal Lore" などのクライアント データの名前、または 0 から Skills.Length − 1 までの 10 進数のインデックス、数値または文字列。名前の大文字と小文字は重要ではありません。末尾のスペースは削除され、_ はスペースに置き換えられます。インデックスは件名のIDや1のインデックスではありません。数値文字列は常にインデックスを意味します。
 
 <a name="uo-getskillcap-戻り値"></a>
 ### 戻り値
@@ -145,8 +145,8 @@ UO.Print(Convert.ToString(value));
 - しきい値 95.1 とモード 0/1/2 は例として示されています。 −1はモードを変更する前にチェックされます。書き込み後は、ローカル コピーのみが読み取られます。サーバーの応答を待っているわけではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetSkillLockState("Mining") >= 0))
     {
@@ -211,6 +211,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getskillcap-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getskillcap-uogetskillcapskillname--uogetskillcapany"></a>
+#### `UO.GetSkillCap(skillName)` — `UO.GetSkillCap(Any)`
+
+**引数:** `skillName` (Any)
+
+**結果:** `double` / `Decimal`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-4#helper-41bd3a14bc8cc243).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetSkillValue`](JA-Runtime-Helpers-F#helper-fb34eeee9450033d): `bridge.GetSkillValue(Text(0), false, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "getskillcap": return new InjectionValue(bridge.GetSkillValue(Text(0), false, true));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getskillcurrentvalue"></a>
@@ -222,7 +248,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-double UO.GetSkillCurrentValue(object? arg0);
+double UO.GetSkillCurrentValue(object? skillName);
 ```
 
 修飾子付きのスキルの実効値を読み取ります。
@@ -230,7 +256,7 @@ double UO.GetSkillCurrentValue(object? arg0);
 <a name="uo-getskillcurrentvalue-引数"></a>
 ### 引数
 
-- `SkillName` - 必要なスキル: "Mining" や "Animal Lore" などのクライアント データの名前、または 0 から Skills.Length − 1 までの 10 進数のインデックス、数値または文字列。名前の大文字と小文字は重要ではありません。末尾のスペースは削除され、_ はスペースに置き換えられます。インデックスは件名のIDや1のインデックスではありません。数値文字列は常にインデックスを意味します。
+- `skillName` - 必要なスキル: "Mining" や "Animal Lore" などのクライアント データの名前、または 0 から Skills.Length − 1 までの 10 進数のインデックス、数値または文字列。名前の大文字と小文字は重要ではありません。末尾のスペースは削除され、_ はスペースに置き換えられます。インデックスは件名のIDや1のインデックスではありません。数値文字列は常にインデックスを意味します。
 
 <a name="uo-getskillcurrentvalue-戻り値"></a>
 ### 戻り値
@@ -282,8 +308,8 @@ UO.Print(Convert.ToString(value));
 - しきい値 95.1 とモード 0/1/2 は例として示されています。 −1はモードを変更する前にチェックされます。書き込み後は、ローカル コピーのみが読み取られます。サーバーの応答を待っているわけではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetSkillLockState("Mining") >= 0))
     {
@@ -348,6 +374,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getskillcurrentvalue-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getskillcurrentvalue-uogetskillcurrentvalueskillname--uogetskillcurrentvalueany"></a>
+#### `UO.GetSkillCurrentValue(skillName)` — `UO.GetSkillCurrentValue(Any)`
+
+**引数:** `skillName` (Any)
+
+**結果:** `double` / `Decimal`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-1#helper-1cc8aa1bae70065b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetSkillValue`](JA-Runtime-Helpers-F#helper-fb34eeee9450033d): `bridge.GetSkillValue(Text(0), true, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "getskillcurrentvalue": return new InjectionValue(bridge.GetSkillValue(Text(0), true, false));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getskilllockstate"></a>
@@ -359,7 +411,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-int UO.GetSkillLockState(object? arg0);
+int UO.GetSkillLockState(object? skillName);
 ```
 
 ローカルスキルチェンジモードを読み込みます。
@@ -367,7 +419,7 @@ int UO.GetSkillLockState(object? arg0);
 <a name="uo-getskilllockstate-引数"></a>
 ### 引数
 
-- `SkillName` - 必要なスキル: "Mining" や "Animal Lore" などのクライアント データの名前、または 0 から Skills.Length − 1 までの 10 進数のインデックス、数値または文字列。名前の大文字と小文字は重要ではありません。末尾のスペースは削除され、_ はスペースに置き換えられます。インデックスは件名のIDや1のインデックスではありません。数値文字列は常にインデックスを意味します。
+- `skillName` - 必要なスキル: "Mining" や "Animal Lore" などのクライアント データの名前、または 0 から Skills.Length − 1 までの 10 進数のインデックス、数値または文字列。名前の大文字と小文字は重要ではありません。末尾のスペースは削除され、_ はスペースに置き換えられます。インデックスは件名のIDや1のインデックスではありません。数値文字列は常にインデックスを意味します。
 
 <a name="uo-getskilllockstate-戻り値"></a>
 ### 戻り値
@@ -419,8 +471,8 @@ UO.Print(Convert.ToString(mode));
 - しきい値 95.1 とモード 0/1/2 は例として示されています。 −1はモードを変更する前にチェックされます。書き込み後は、ローカル コピーのみが読み取られます。サーバーの応答を待っているわけではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var mode = UO.GetSkillLockState("Mining");
     if (Truth(mode == 2))
@@ -493,6 +545,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getskilllockstate-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getskilllockstate-uogetskilllockstateskillname--uogetskilllockstateany"></a>
+#### `UO.GetSkillLockState(skillName)` — `UO.GetSkillLockState(Any)`
+
+**引数:** `skillName` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-E#helper-e84fb89f2c16a4fe).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetSkillLockState`](JA-Runtime-Helpers-B#helper-b47b0bdf8849fe10): `bridge.GetSkillLockState(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "getskilllockstate": return new InjectionValue(bridge.GetSkillLockState(Text(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getskillvalue"></a>
@@ -504,7 +582,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-double UO.GetSkillValue(object? arg0);
+double UO.GetSkillValue(object? skillName);
 ```
 
 修飾子なしでスキルの基本値を読み取ります。
@@ -512,7 +590,7 @@ double UO.GetSkillValue(object? arg0);
 <a name="uo-getskillvalue-引数"></a>
 ### 引数
 
-- `SkillName` - 必要なスキル: "Mining" や "Animal Lore" などのクライアント データの名前、または 0 から Skills.Length − 1 までの 10 進数のインデックス、数値または文字列。名前の大文字と小文字は重要ではありません。末尾のスペースは削除され、_ はスペースに置き換えられます。インデックスは件名のIDや1のインデックスではありません。数値文字列は常にインデックスを意味します。
+- `skillName` - 必要なスキル: "Mining" や "Animal Lore" などのクライアント データの名前、または 0 から Skills.Length − 1 までの 10 進数のインデックス、数値または文字列。名前の大文字と小文字は重要ではありません。末尾のスペースは削除され、_ はスペースに置き換えられます。インデックスは件名のIDや1のインデックスではありません。数値文字列は常にインデックスを意味します。
 
 <a name="uo-getskillvalue-戻り値"></a>
 ### 戻り値
@@ -564,8 +642,8 @@ UO.Print(Convert.ToString(value));
 - しきい値 95.1 とモード 0/1/2 は例として示されています。 −1はモードを変更する前にチェックされます。書き込み後は、ローカル コピーのみが読み取られます。サーバーの応答を待っているわけではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetSkillLockState("Mining") >= 0))
     {
@@ -630,6 +708,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getskillvalue-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getskillvalue-uogetskillvalueskillname--uogetskillvalueany"></a>
+#### `UO.GetSkillValue(skillName)` — `UO.GetSkillValue(Any)`
+
+**引数:** `skillName` (Any)
+
+**結果:** `double` / `Decimal`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-5#helper-587fbf94ab7ebb1c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetSkillValue`](JA-Runtime-Helpers-F#helper-fb34eeee9450033d): `bridge.GetSkillValue(Text(0), false, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "getskillvalue": return new InjectionValue(bridge.GetSkillValue(Text(0), false, false));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setskilllockstate"></a>
@@ -641,7 +745,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.SetSkillLockState(object? arg0, object? arg1);
+void UO.SetSkillLockState(object? skillName, object? skillState);
 ```
 
 スキルモードへの変更を要求します。
@@ -649,7 +753,7 @@ void UO.SetSkillLockState(object? arg0, object? arg1);
 <a name="uo-setskilllockstate-引数"></a>
 ### 引数
 
-- `SkillName` - 必要なスキル: "Mining" や "Animal Lore" などのクライアント データの名前、または 0 から Skills.Length − 1 までの 10 進数のインデックス、数値または文字列。名前の大文字と小文字は重要ではありません。末尾のスペースは削除され、_ はスペースに置き換えられます。インデックスは件名のIDや1のインデックスではありません。数値文字列は常にインデックスを意味します。
+- `skillName` - 必要なスキル: "Mining" や "Animal Lore" などのクライアント データの名前、または 0 から Skills.Length − 1 までの 10 進数のインデックス、数値または文字列。名前の大文字と小文字は重要ではありません。末尾のスペースは削除され、_ はスペースに置き換えられます。インデックスは件名のIDや1のインデックスではありません。数値文字列は常にインデックスを意味します。
 - `skillState` — 必須モード: 0 — 増加、1 — 減少、2 — ブロック。これらは 3 つのコードであり、bool ではありません。 true/false は、すべてのモードの名前を置き換えるわけではありません。
 
 <a name="uo-setskilllockstate-戻り値"></a>
@@ -703,8 +807,8 @@ UO.Print(Convert.ToString(UO.GetSkillLockState(selector)));
 - しきい値 95.1 とモード 0/1/2 は例として示されています。 −1はモードを変更する前にチェックされます。書き込み後は、ローカル コピーのみが読み取られます。サーバーの応答を待っているわけではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var selector = "Mining";
     var before = UO.GetSkillLockState(selector);
@@ -733,7 +837,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 [スキル](JA-Skill-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -750,7 +854,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyMode("Mining", 2);
         return null;
@@ -775,6 +879,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setskilllockstate-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-setskilllockstate-uosetskilllockstateskillname-skillstate--uosetskilllockstateanyany"></a>
+#### `UO.SetSkillLockState(skillName, skillState)` — `UO.SetSkillLockState(Any,Any)`
+
+**引数:** `skillName` (Any), `skillState` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-9#helper-9a257937f8dcf08e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSkillLockState`](JA-Runtime-Helpers-E#helper-ed1b5b511a5836cd): `bridge.SetSkillLockState(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "setskilllockstate":
+
+                case "skilllockstate": bridge.SetSkillLockState(Text(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-skilllockstate"></a>
@@ -786,7 +919,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.SkillLockState(object? arg0, object? arg1);
+void UO.SkillLockState(object? skillName, object? skillState);
 ```
 
 スキルモードへの変更を要求します。
@@ -794,7 +927,7 @@ void UO.SkillLockState(object? arg0, object? arg1);
 <a name="uo-skilllockstate-引数"></a>
 ### 引数
 
-- `SkillName` - 必要なスキル: "Mining" や "Animal Lore" などのクライアント データの名前、または 0 から Skills.Length − 1 までの 10 進数のインデックス、数値または文字列。名前の大文字と小文字は重要ではありません。末尾のスペースは削除され、_ はスペースに置き換えられます。インデックスは件名のIDや1のインデックスではありません。数値文字列は常にインデックスを意味します。
+- `skillName` - 必要なスキル: "Mining" や "Animal Lore" などのクライアント データの名前、または 0 から Skills.Length − 1 までの 10 進数のインデックス、数値または文字列。名前の大文字と小文字は重要ではありません。末尾のスペースは削除され、_ はスペースに置き換えられます。インデックスは件名のIDや1のインデックスではありません。数値文字列は常にインデックスを意味します。
 - `skillState` — 必須モード: 0 — 増加、1 — 減少、2 — ブロック。これらは 3 つのコードであり、bool ではありません。 true/false は、すべてのモードの名前を置き換えるわけではありません。
 
 <a name="uo-skilllockstate-戻り値"></a>
@@ -848,8 +981,8 @@ UO.Print(Convert.ToString(UO.GetSkillLockState(selector)));
 - しきい値 95.1 とモード 0/1/2 は例として示されています。 −1はモードを変更する前にチェックされます。書き込み後は、ローカル コピーのみが読み取られます。サーバーの応答を待っているわけではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var selector = "Mining";
     var before = UO.GetSkillLockState(selector);
@@ -873,7 +1006,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - すべてのヘルパー コードは Main の下に示されています。セレクターはスキル/特性を選択し、モードは記録モードを設定します。 ReadValue/ReadMode 元の番号を返します。 ApplyMode は引数をチェックし、アクションを実行しますが、値を返しません。読み取り例のUO.Wait(1000) は 2 つの画像を分離します。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -890,7 +1023,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyMode("Mining", 2);
         return null;
@@ -915,6 +1048,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-skilllockstate-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-skilllockstate-uoskilllockstateskillname-skillstate--uoskilllockstateanyany"></a>
+#### `UO.SkillLockState(skillName, skillState)` — `UO.SkillLockState(Any,Any)`
+
+**引数:** `skillName` (Any), `skillState` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#helper-a6bbf283af267e7a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSkillLockState`](JA-Runtime-Helpers-E#helper-ed1b5b511a5836cd): `bridge.SetSkillLockState(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "setskilllockstate":
+
+                case "skilllockstate": bridge.SetSkillLockState(Text(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-skillval"></a>
@@ -926,8 +1088,8 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-int UO.SkillVal(object? arg0);
-int UO.SkillVal(object? arg0, object? arg1);
+int UO.SkillVal(object? skillName);
+int UO.SkillVal(object? skill, object? variant);
 ```
 
 スキルまたはそのモード/成長のレガシー値を読み取ります。
@@ -987,8 +1149,8 @@ UO.Print(UO.SkillVal("Mining", 1));
 - バリアントを選択する前に SkillBaseVal が取得され、スキルが初めて読み取られる場合はベースラインが保存されます。したがって、variant=0/1/3 を読み取っても、将来の成長のバリアント =2 の開始点が設定されます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var baseline = UO.SkillVal("Mining", 2);
     UO.Wait(1000);
@@ -1010,7 +1172,7 @@ async Task<object?> RunScenarioAsync()
 [スキル](JA-Skill-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1027,7 +1189,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var lockMode = UO.SkillVal("Mining", 3);
         if (Truth(lockMode == 2))
@@ -1042,6 +1204,52 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-skillval-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-skillval-uoskillvalskillname--uoskillvalstring"></a>
+#### `UO.SkillVal(skillName)` — `UO.SkillVal(String)`
+
+**引数:** `skillName` (String)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.SkillVal`](JA-Runtime-Helpers-C#helper-cd2c5ac597adcd0a).
+- [`InjectionScript.Runtime.InjectionApiUO.SkillVal`](JA-Runtime-Helpers-F#helper-ffca0e5f05af8228): `SkillVal(skillName, 0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int SkillVal(string skillName) => SkillVal(skillName, 0);
+```
+
+<a name="uo-skillval-uoskillvalskill-variant--uoskillvalanyany"></a>
+#### `UO.SkillVal(skill, variant)` — `UO.SkillVal(Any,Any)`
+
+**引数:** `skill` (Any), `variant` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [SkillVal]`](JA-Runtime-Helpers-6#helper-6aed10a9d1f6aee8).
+- [`InjectionScript.Runtime.InjectionApiUO.SkillVal`](JA-Runtime-Helpers-F#helper-ffca0e5f05af8228): `SkillVal(values[0].ToString(), NumberConversions.ToInt(values[1]))`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `values[0].ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+
+呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(SkillVal(values[0].ToString(), NumberConversions.ToInt(values[1])))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-snoop"></a>
@@ -1054,7 +1262,7 @@ class ScriptScenario
 
 ```csharp
 void UO.Snoop();
-void UO.Snoop(object? arg0);
+void UO.Snoop(object? container);
 ```
 
 コンテナ/オブジェクトを使用し、通常はそれを開くように要求します。
@@ -1111,8 +1319,8 @@ UO.Snoop();
 - ExecuteLegacyManualAlias は、bridge.UseObject(Arg(0,bridge.LastTarget)) を呼び出します。これは通常の double クリック リクエストであり、スヌーピング スキル用の個別のクライアント アルゴリズムではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsContainer("lasttarget")))
     {
@@ -1133,7 +1341,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge はゲーム ストリームでリクエストを送信します。サーバールールが適用されます。確認を待つ組み込み機能はありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1150,7 +1358,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.GetSerial("lasttarget");
         if (Truth(UO.Exists(id)))
@@ -1166,6 +1374,52 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-snoop-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-snoop-uosnoop--uosnoop"></a>
+#### `UO.Snoop()` — `UO.Snoop()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-1#helper-1cab56e6adce20d0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](JA-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "snoop": bridge.UseObject(Arg(0, bridge.LastTarget)); break;
+```
+
+<a name="uo-snoop-uosnoopcontainer--uosnoopany"></a>
+#### `UO.Snoop(container)` — `UO.Snoop(Any)`
+
+**引数:** `container` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-1#helper-1cab56e6adce20d0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](JA-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "snoop": bridge.UseObject(Arg(0, bridge.LastTarget)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1235,8 +1489,8 @@ UO.Print(UO.StealthCnt());
 - Player がない場合、または Player が非表示になっていない場合、count=0 がリセットされ、現在の X/Y (または -1) ​​が保存されます。ステルス時、以前に保存された X/Y と比較し、オフセットを追加して座標を更新します。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var before = UO.StealthCnt();
     UO.Wait(500);
@@ -1253,7 +1507,7 @@ async Task<object?> RunScenarioAsync()
 - カウンタは読み取られると変化します。通話間を行ったり来たりすることはスキップできます。 X/Y を使用せずに Z を変更しても、カウンターは増加しません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1270,7 +1524,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Hidden()))
         {
@@ -1287,6 +1541,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-stealthcnt-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-stealthcnt-uostealthcnt--uostealthcnt"></a>
+#### `UO.StealthCnt()` — `UO.StealthCnt()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.StealthCnt`](JA-Runtime-Helpers-2#helper-23e4362d84b102fd).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StealthCnt`](JA-Runtime-Helpers-3#helper-3943568c1fcaa32b): `bridge.StealthCnt()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int StealthCnt() => bridge.StealthCnt();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1357,8 +1636,8 @@ UO.Print(stamp);
 - フィールド ticksSkill を返します。正常に受け入れられた UseSkill/UseSkillAtTarget によって更新されます。すべての手動/サーバーアクティビティを自動的に監視するわけではありません。コマンド自体はマークを変更しません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var stamp = UO.TicksSkill();
     var ageTenths = UO.Timer() - stamp;
@@ -1380,7 +1659,7 @@ async Task<object?> RunScenarioAsync()
 [スキル](JA-Skill-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1397,7 +1676,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.TicksSkill();
         UO.Wait(250);
@@ -1407,6 +1686,30 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ticksskill-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-ticksskill-uoticksskill--uoticksskill"></a>
+#### `UO.TicksSkill()` — `UO.TicksSkill()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.TicksSkill`](JA-Runtime-Helpers-8#helper-8413268c9ac41c6f).
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int TicksSkill() => ticksSkill;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1420,8 +1723,8 @@ class ScriptScenario
 
 ```csharp
 void UO.Track();
-void UO.Track(object? arg0);
-void UO.Track(object? arg0, object? arg1, object? arg2);
+void UO.Track(object? flag);
+void UO.Track(object? flagRaw, object? x, object? y);
 ```
 
 座標へのローカル矢印を作成または削除します。返却場所を示すのに役立ちます。追跡スキルをトリガーせず、クリーチャーを検索せず、キャラクターを動かしません。
@@ -1482,8 +1785,8 @@ UO.Track();
 - 現在の地図上の1450,1690へのローカル矢印を表示します。すでに 1 マス以内にいる場合は、Track(0) でそれを除去します。座標を置き換えてください。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 1450;
     var y = 1690;
@@ -1507,7 +1810,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - MarkIfDistant 関数は同じ X/Y と距離を使用します。ターゲットが 2 セルより遠い場合は矢印を置き、そうでない場合は矢印を削除します。関数全体を以下に示します。ここには何の動きも達成への期待もありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1524,7 +1827,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         MarkIfDistant(1450, 1690);
         return null;
@@ -1546,6 +1849,73 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-track-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-track-uotrack--uotrack"></a>
+#### `UO.Track()` — `UO.Track()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](JA-Runtime-Helpers-C#helper-cfd336780e1cc50d).
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](JA-Runtime-Helpers-5#helper-51a1670bee6192d4): `Track(1, GetX(), GetY())`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetX`](JA-Runtime-Helpers-3#helper-387ce7e60dc28bc5): `GetX()`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetY`](JA-Runtime-Helpers-2#helper-20df63e0a5a77e91): `GetY()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void Track() => Track(1, GetX(), GetY());
+```
+
+<a name="uo-track-uotrackflag--uotrackany"></a>
+#### `UO.Track(flag)` — `UO.Track(Any)`
+
+**引数:** `flag` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](JA-Runtime-Helpers-6#helper-6cbc3862ce739a06).
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](JA-Runtime-Helpers-5#helper-51a1670bee6192d4): `Track(NumberConversions.ToInt(flag), GetX(), GetY())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(flag)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetX`](JA-Runtime-Helpers-3#helper-387ce7e60dc28bc5): `GetX()`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetY`](JA-Runtime-Helpers-2#helper-20df63e0a5a77e91): `GetY()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void Track(InjectionValue flag) => Track(NumberConversions.ToInt(flag), GetX(), GetY());
+```
+
+<a name="uo-track-uotrackflagraw-x-y--uotrackanyanyany"></a>
+#### `UO.Track(flagRaw, x, y)` — `UO.Track(Any,Any,Any)`
+
+**引数:** `flagRaw` (Any), `x` (Any), `y` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](JA-Runtime-Helpers-8#helper-8d9d6e46aa94a6d8).
+- [`InjectionScript.Runtime.InjectionApiUO.Track`](JA-Runtime-Helpers-5#helper-51a1670bee6192d4): `Track(NumberConversions.ToInt(flagRaw), NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(flagRaw)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void Track(InjectionValue flagRaw, InjectionValue x, InjectionValue y)
+
+            => Track(NumberConversions.ToInt(flagRaw), NumberConversions.ToInt(x), NumberConversions.ToInt(y));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-useskill"></a>
@@ -1557,7 +1927,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-int UO.UseSkill(object? arg0);
+int UO.UseSkill(object? skillName);
 ```
 
 サーバーにスキルを名前で使用するように要求します。パラメーターは 1 つだけです: skillName。 UO.UseSkill("Hiding") は自分の性格を隠そうとします。スキルにターゲットが必要な場合は、ゲームの照準器でターゲットを選択するか、別のコマンド WaitTargetObject で事前に選択します。
@@ -1738,3 +2108,34 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-useskill-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-useskill-uouseskillskillname--uouseskillstring"></a>
+#### `UO.UseSkill(skillName)` — `UO.UseSkill(String)`
+
+**引数:** `skillName` (String)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.UseSkill`](JA-Runtime-Helpers-3#helper-3ebd18055033b48c).
+- [`InjectionScript.Runtime.InjectionApiUO.UseSkillCore`](JA-Runtime-Helpers-F#helper-fdd3c128357cc5f2): `UseSkillCore(skillName)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int UseSkill(string skillName)
+
+        {
+
+            return UseSkillCore(skillName) ? 1 : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

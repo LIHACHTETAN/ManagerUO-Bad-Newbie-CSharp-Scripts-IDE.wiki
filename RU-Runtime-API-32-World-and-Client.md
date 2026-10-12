@@ -42,14 +42,14 @@ Reads the actual loaded ClassicUO multi/house component collection. Each returne
 Возвращает массив записей земли, статики и загруженных мировых предметов на клетке x,y. Без map используется текущая карта. Каждая запись описывает тип слоя, serial, graphic, координаты, цвет и свойства tiledata; это массив записей, а не строковый serial.
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](RU-UO-Topic-search#uo-getworlditems)
+### [UO.GetWorldItems](RU-UO-Topic-search-Part-2#uo-getworlditems)
 
 [Поиск](RU-UO-Topic-search)
 
 Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](RU-UO-Topic-world-geometry#uo-isworldcellpassable)
+### [UO.IsWorldCellPassable](RU-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 

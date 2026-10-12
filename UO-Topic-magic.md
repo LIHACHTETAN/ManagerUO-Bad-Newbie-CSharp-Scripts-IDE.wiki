@@ -75,7 +75,7 @@ UO.Print(Convert.ToString(accepted));
 ### C#-сигнатури
 
 ```csharp
-void UO.AddGate(object? arg0);
+void UO.AddGate(object? bookSerial);
 ```
 
 <a name="uo-addgate-параметри"></a>
@@ -129,8 +129,8 @@ UO.AddGate("0x40012345");
 - Використовувати значення з рядка передане сумісному скрипту.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var bookSerial = "0x40012345";
     UO.AddGate(bookSerial);
@@ -147,7 +147,7 @@ async Task<object?> RunScenarioAsync()
 - Виклик зберігає compatibility-дані; він не використовує книгу у світі.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -164,7 +164,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         RememberGateBook("0x40012345");
         return null;
@@ -177,6 +177,44 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addgate-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-addgate-uoaddgatebookserial--uoaddgateany"></a>
+#### `UO.AddGate(bookSerial)` — `UO.AddGate(Any)`
+
+**Параметри:** `bookSerial` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-1#helper-1114d0aca126fde8).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "adddir":
+
+                case "addfindlist":
+
+                case "addgate":
+
+                case "addrecall":
+
+                case "addstep":
+
+                    LegacyList(name).Add(string.Join("|", arguments.Select(value => value.ToString())));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-addrecall"></a>
@@ -188,7 +226,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.AddRecall(object? arg0);
+void UO.AddRecall(object? bookSerial);
 ```
 
 <a name="uo-addrecall-параметри"></a>
@@ -242,8 +280,8 @@ UO.AddRecall("0x40012345");
 - Надіслати ідентифікатор через рядкову змінну.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var bookSerial = "0x40012345";
     UO.AddRecall(bookSerial);
@@ -259,7 +297,7 @@ async Task<object?> RunScenarioAsync()
 - Кожен виклик додає окремий запис до AddRecall поточного runtime.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -276,7 +314,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddRecall("0x40012345");
         UO.AddRecall("0x40012346");
@@ -284,6 +322,44 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addrecall-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-addrecall-uoaddrecallbookserial--uoaddrecallany"></a>
+#### `UO.AddRecall(bookSerial)` — `UO.AddRecall(Any)`
+
+**Параметри:** `bookSerial` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-B#helper-b5b1904f13e472a5).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "adddir":
+
+                case "addfindlist":
+
+                case "addgate":
+
+                case "addrecall":
+
+                case "addstep":
+
+                    LegacyList(name).Add(string.Join("|", arguments.Select(value => value.ToString())));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -296,7 +372,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.Cast(object? arg0);
+int UO.Cast(object? spellName);
 ```
 
 Запитує застосування заклинання за назвою. Рівно один параметр: spellName, наприклад UO.Cast("Heal"). Мета вибирається окремо: мишкою прицілом, що з'явився, або через WaitTargetObject перед Cast. Прийняття запиту не підтверджує успішного ефекту.
@@ -471,6 +547,49 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cast-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-cast-uocastspellname--uocaststring"></a>
+#### `UO.Cast(spellName)` — `UO.Cast(String)`
+
+**Параметри:** `spellName` (String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Cast`](Runtime-Helpers-F#helper-fc74e9e407031700).
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int((spellName ?? string.Empty).Trim(), out _)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("UO.Cast: use one spell name, for example UO.Cast(\"Heal\").")`.
+- [`InjectionScript.Runtime.InjectionApiUO.CastCore`](Runtime-Helpers-0#helper-03658929093ca8af): `CastCore(spellName)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Cast(string spellName)
+
+        {
+
+            if (NumberConversions.TryStr2Int((spellName ?? string.Empty).Trim(), out _))
+
+            {
+
+                SystemMessage("UO.Cast: use one spell name, for example UO.Cast(\"Heal\").");
+
+                return 0;
+
+            }
+
+            return CastCore(spellName) ? 1 : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-castability"></a>
@@ -482,7 +601,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.CastAbility(object? arg0);
+int UO.CastAbility(object? abilityId);
 ```
 
 Перемикає вибрану здатність поточної зброї через UseAbility: повторний виклик вже вибраної здатності знімає вибір.
@@ -490,8 +609,7 @@ int UO.CastAbility(object? arg0);
 <a name="uo-castability-параметри"></a>
 ### Параметри
 
-- `abilityName` — Назва здібності або числовий рядок, що дозволяється ResolveClassicUOAbilityId; невідоме значення дає 0.
-- `abilityId` — int від 1 до довжини каталогу AbilityData.Abilities; Здатність повинна збігатися з першим або вторинним поточним персонажем.
+- `abilityId` — Назва здібності або числовий рядок, що дозволяється ResolveClassicUOAbilityId; невідоме значення дає 0.
 
 <a name="uo-castability-повернене-значення"></a>
 ### Повернене значення
@@ -547,8 +665,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Ім'я дозволяється в ID та перевіряється проти поточної зброї.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var accepted = UO.CastAbility("Armor Ignore");
     UO.Print(Convert.ToString(accepted));
@@ -569,7 +687,7 @@ async Task<object?> RunScenarioAsync()
 [Spells / Заклинання](Spell-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -586,7 +704,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var accepted = UO.CastAbility(0);
         UO.Print(Convert.ToString(accepted));
@@ -594,6 +712,57 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-castability-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-castability-uocastabilityabilityid--uocastabilityinteger"></a>
+#### `UO.CastAbility(abilityId)` — `UO.CastAbility(Integer)`
+
+**Параметри:** `abilityId` (Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](Runtime-Helpers-4#helper-44a32e59a82edc3f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](Runtime-Helpers-6#helper-64cbbf3b72112897): `bridge.UseAbility(abilityId)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int UseAbility(int abilityId) => bridge.UseAbility(abilityId);
+```
+
+<a name="uo-castability-uocastabilityabilityid--uocastabilitystring"></a>
+#### `UO.CastAbility(abilityId)` — `UO.CastAbility(String)`
+
+**Параметри:** `abilityId` (Integer/String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](Runtime-Helpers-1#helper-1fe1ff4b641f859e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveAbility`](Runtime-Helpers-3#helper-3d375a1f8be97ca8): `bridge.ResolveAbility(abilityName)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](Runtime-Helpers-6#helper-64cbbf3b72112897): `bridge.UseAbility(abilityId)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int UseAbility(string abilityName)
+
+        {
+
+            int abilityId = bridge.ResolveAbility(abilityName);
+
+            return abilityId > 0 ? bridge.UseAbility(abilityId) : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -606,7 +775,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.CastToObject(object? arg0, object? arg1);
+dynamic UO.CastToObject(object? spellName, object? objID);
 ```
 
 Ставить очікувану об'єктну мету і відправляє заклинання на ім'я або числове ID.
@@ -614,8 +783,8 @@ dynamic UO.CastToObject(object? arg0, object? arg1);
 <a name="uo-casttoobject-параметри"></a>
 ### Параметри
 
-- `SpellName` - string з ім'ям заклинання, у тому числі underscore замість пробілу, або числовий ID для bridge.Cast.
-- `ObjID` — Serial об'єкта або підтримуване ім'я self/backpack/lasttarget/збереженого об'єкта; числові рядки та 0x-рядки дозволяються runtime.
+- `spellName` - string з ім'ям заклинання, у тому числі underscore замість пробілу, або числовий ID для bridge.Cast.
+- `objID` — Serial об'єкта або підтримуване ім'я self/backpack/lasttarget/збереженого об'єкта; числові рядки та 0x-рядки дозволяються runtime.
 
 <a name="uo-casttoobject-повернене-значення"></a>
 ### Повернене значення
@@ -665,8 +834,8 @@ UO.Print(Convert.ToString(accepted));
 - Числова форма передає ID 4 клієнту; 1 означає надсилання запиту.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var accepted = UO.CastToObject(4, UO.Self());
     UO.Print(Convert.ToString(accepted));
@@ -687,7 +856,7 @@ async Task<object?> RunScenarioAsync()
 [Spells / Заклинання](Spell-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -704,7 +873,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var target = UO.LastTarget();
         if (Truth(UO.Exists(target)))
@@ -720,6 +889,62 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-casttoobject-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-casttoobject-uocasttoobjectspellname-objid--uocasttoobjectanyany"></a>
+#### `UO.CastToObject(spellName, objID)` — `UO.CastToObject(Any,Any)`
+
+**Параметри:** `spellName` (Any), `objID` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-D#helper-dead15661a0b61b8).
+- [`InjectionScript.Runtime.InjectionApiUO.CastAtTarget`](Runtime-Helpers-3#helper-3355be612a124ba3): `CastAtTarget(arguments[0], arguments[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](Runtime-Helpers-0#helper-07761552562c6d2e): `WaitTargetObject(Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Cast`](Runtime-Helpers-3#helper-3ca1db594292222e): `bridge.Cast(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelTarget`](Runtime-Helpers-9#helper-9022a5fcc749b807): `bridge.CancelTarget()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "casttoobject":
+
+                    if (arguments[0].Kind == InjectionValueKind.String)
+
+                        return CastAtTarget(arguments[0], arguments[1]) != 0 ? InjectionValue.True : InjectionValue.False;
+
+
+
+                    WaitTargetObject(Arg(1));
+
+                    int castAccepted = bridge.Cast(Arg(0));
+
+                    if (castAccepted != 0)
+
+                    {
+
+                        ticksSpell = Timer();
+
+                        return InjectionValue.True;
+
+                    }
+
+
+
+                    bridge.CancelTarget();
+
+                    return InjectionValue.False;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isactivespellability"></a>
@@ -731,7 +956,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.IsActiveSpellAbility(object? arg0);
+dynamic UO.IsActiveSpellAbility(object? spellName);
 ```
 
 Перевіряє, чи сервер про активний стан обраної здатності/заклинання. Корисна перед повторною активацією здатності, що підтримується. Сама нічого не включає, не кастує та не вибирає мету.
@@ -739,7 +964,7 @@ dynamic UO.IsActiveSpellAbility(object? arg0);
 <a name="uo-isactivespellability-параметри"></a>
 ### Параметри
 
-- `SpellName` — Єдиний обов'язковий параметр: англійське ім'я з каталогу заклинань або цілий ID. Наприклад, "Confidence" і 402 позначають одне заклинання Bushido. Регістр не важливий, підкреслення імені замінюються пробілами. Числовий рядок також розпізнається. Не передавайте ID персонажа, type предмета чи номер навички.
+- `spellName` — Єдиний обов'язковий параметр: англійське ім'я з каталогу заклинань або цілий ID. Наприклад, "Confidence" і 402 позначають одне заклинання Bushido. Регістр не важливий, підкреслення імені замінюються пробілами. Числовий рядок також розпізнається. Не передавайте ID персонажа, type предмета чи номер навички.
 
 <a name="uo-isactivespellability-повернене-значення"></a>
 ### Повернене значення
@@ -797,8 +1022,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - "Confidence" - той же ID 402. Cast приймає лише назву. Запит надсилається один раз, якщо активного статусу немає; він не гарантує успіху на сервері. Не запускайте цей фрагмент у швидкому циклі: відповідь сервера може запізнюватися.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsActiveSpellAbility("Confidence") == 0))
     {
@@ -824,7 +1049,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 [Spells / Заклинання](Spell-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -841,7 +1066,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(WaitAbilityState("Confidence", true, 500)))
         {
@@ -875,6 +1100,46 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isactivespellability-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-isactivespellability-uoisactivespellabilityspellname--uoisactivespellabilityany"></a>
+#### `UO.IsActiveSpellAbility(spellName)` — `UO.IsActiveSpellAbility(Any)`
+
+**Параметри:** `spellName` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-A#helper-a0ef094f08888bdb).
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertSpellName`](Runtime-Helpers-7#helper-7443d91d56d78e93): `ConvertSpellName(Text(0).Replace('_', ' '))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsActiveSpell`](Runtime-Helpers-4#helper-44f3cc04fa63cc80): `bridge.IsActiveSpell(spellId.Value)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "isactivespellability":
+
+                {
+
+                    int? spellId = arguments[0].Kind == InjectionValueKind.String
+
+                        ? ConvertSpellName(Text(0).Replace('_', ' '))
+
+                        : (int?)Arg(0);
+
+                    return new InjectionValue(spellId.HasValue ? bridge.IsActiveSpell(spellId.Value) : 0);
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -945,8 +1210,8 @@ UO.Print(stamp);
 - Повертає поле ticksSpell. Його оновлює успішно прийнятий Cast/CastAtTarget; це не автоматичне відстеження всіх ручних/серверних дій. Сама команда позначку не змінює.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var stamp = UO.TicksSpell();
     var ageTenths = UO.Timer() - stamp;
@@ -968,7 +1233,7 @@ async Task<object?> RunScenarioAsync()
 [Spells / Заклинання](Spell-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -985,7 +1250,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.TicksSpell();
         UO.Wait(250);
@@ -995,3 +1260,27 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ticksspell-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-ticksspell-uoticksspell--uoticksspell"></a>
+#### `UO.TicksSpell()` — `UO.TicksSpell()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.TicksSpell`](Runtime-Helpers-0#helper-0f7ee75cbf4705e0).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int TicksSpell() => ticksSpell;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

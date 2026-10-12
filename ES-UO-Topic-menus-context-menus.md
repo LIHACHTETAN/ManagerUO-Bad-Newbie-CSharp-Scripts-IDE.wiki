@@ -73,7 +73,7 @@ UO.WaitMenu("Craft", "Tools");
 ### Firmas de C#
 
 ```csharp
-void UO.AutoMenu(object? arg0, object? arg1);
+void UO.AutoMenu(object? prompt, object? choice);
 ```
 
 Registra un enlace de menú persistente: cuando aparece un menú de servidor con un título adecuado, el cliente selecciona el elemento apropiado. La llamada no abre el menú y no lo espera de forma síncrona.
@@ -130,8 +130,8 @@ UO.AutoMenu("Choose material", "Copper");
 - Las subcadenas se comparan sin distinguir entre mayúsculas y minúsculas; El gancho también afecta a los menús coincidentes posteriores.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var menuCaption = "choose color";
     var itemCaption = "blue";
@@ -149,7 +149,7 @@ async Task<object?> RunScenarioAsync()
 - Se pueden realizar otras acciones del script antes de que aparezca el menú.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -166,7 +166,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AutoMenu("Choose material", "Iron");
         UO.CancelMenu();
@@ -174,6 +174,36 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-automenu-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-automenu-uoautomenuprompt-choice--uoautomenuanyany"></a>
+#### `UO.AutoMenu(prompt, choice)` — `UO.AutoMenu(Any,Any)`
+
+**Parámetros:** `prompt` (Any), `choice` (Any)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-B#helper-b5a1aaeac4db1917).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddMenuHook`](ES-Runtime-Helpers-6#helper-62800ff204dc86e1): `bridge.AddMenuHook(arguments[0].ToString(), arguments[1].ToString(), true)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ES-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "automenu":
+
+                    if (arguments.Length >= 2) bridge.AddMenuHook(arguments[0].ToString(), arguments[1].ToString(), true);
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -242,8 +272,8 @@ UO.CancelAllMenuHooks();
 - El anzuelo se retira inmediatamente; Los menús futuros coincidentes ya no se seleccionan automáticamente.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AutoMenu("Choose material", "Iron");
     UO.CancelAllMenuHooks();
@@ -259,7 +289,7 @@ async Task<object?> RunScenarioAsync()
 - El primer comando elimina los ganchos; el segundo cancela por separado los menús antiguos abiertos.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -276,7 +306,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.CancelAllMenuHooks();
         UO.CloseMenu();
@@ -284,6 +314,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cancelallmenuhooks-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-cancelallmenuhooks-uocancelallmenuhooks--uocancelallmenuhooks"></a>
+#### `UO.CancelAllMenuHooks()` — `UO.CancelAllMenuHooks()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-5#helper-5d0fb477b04eb64e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMenuHooks`](ES-Runtime-Helpers-4#helper-4093f957f4a9f620): `bridge.ClearMenuHooks()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "cancelallmenuhooks": bridge.ClearMenuHooks(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -352,8 +407,8 @@ UO.CancelMenu();
 - El anzuelo se retira inmediatamente; Los menús futuros coincidentes ya no se seleccionan automáticamente.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AutoMenu("Choose material", "Iron");
     UO.CancelMenu();
@@ -369,7 +424,7 @@ async Task<object?> RunScenarioAsync()
 - El primer comando elimina los ganchos; el segundo cancela por separado los menús antiguos abiertos.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -386,7 +441,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.CancelMenu();
         UO.CloseMenu();
@@ -394,6 +449,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cancelmenu-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-cancelmenu-uocancelmenu--uocancelmenu"></a>
+#### `UO.CancelMenu()` — `UO.CancelMenu()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-6#helper-6b8a413e6e01e9de).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMenuHooks`](ES-Runtime-Helpers-4#helper-4093f957f4a9f620): `bridge.ClearMenuHooks()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "cancelmenu": bridge.ClearMenuHooks(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -462,8 +542,8 @@ UO.ClearContextMenu();
 - Elimine el menú contextual local después de leer la instantánea.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var entries = UO.GetContextMenu();
     UO.ClearContextMenu();
@@ -479,7 +559,7 @@ async Task<object?> RunScenarioAsync()
 - Borrar un conjunto vacío es aceptable y no crea una nueva configuración.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -496,7 +576,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearContextMenu();
         UO.ClearContextMenu();
@@ -504,6 +584,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearcontextmenu-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-clearcontextmenu-uoclearcontextmenu--uoclearcontextmenu"></a>
+#### `UO.ClearContextMenu()` — `UO.ClearContextMenu()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-F#helper-fcfa5ca733504de5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearContextMenu`](ES-Runtime-Helpers-1#helper-1fe5ea627519f4a1): `bridge.ClearContextMenu()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearcontextmenu": bridge.ClearContextMenu(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -572,8 +677,8 @@ UO.CloseMenu();
 - La selección automática y los menús abiertos se manejan mediante comandos separados.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.CancelAllMenuHooks();
     UO.CloseMenu();
@@ -589,7 +694,7 @@ async Task<object?> RunScenarioAsync()
 - Se guarda una instantánea de la lista en elementos incluso después de cancelar el menú.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -606,7 +711,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetLastMenuItems();
         UO.Print(Convert.ToString(ArrayLength(items)));
@@ -617,6 +722,31 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-closemenu-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-closemenu-uoclosemenu--uoclosemenu"></a>
+#### `UO.CloseMenu()` — `UO.CloseMenu()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-2#helper-2101e20177ad39a6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseMenu`](ES-Runtime-Helpers-7#helper-75da68b15225de74): `bridge.CloseMenu()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "closemenu": bridge.CloseMenu(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -629,7 +759,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-void UO.ConsoleEntryReply(object? arg0);
+void UO.ConsoleEntryReply(object? text);
 ```
 
 Responde con texto al mensaje del servidor activo a través de MessageManager.SendServerPromptResponse.
@@ -637,7 +767,7 @@ Responde con texto al mensaje del servidor activo a través de MessageManager.Se
 <a name="uo-consoleentryreply-parámetros"></a>
 ### Parámetros
 
-- `Text`: el valor que se convertirá en una cadena. Se envía una cadena vacía como respuesta vacía.
+- `text`: el valor que se convertirá en una cadena. Se envía una cadena vacía como respuesta vacía.
 
 <a name="uo-consoleentryreply-valor-devuelto"></a>
 ### Valor devuelto
@@ -685,8 +815,8 @@ UO.ConsoleEntryReply("reply");
 - El texto vacío se envía al administrador como respuesta vacía.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ConsoleEntryReply("");
     return null;
@@ -701,7 +831,7 @@ async Task<object?> RunScenarioAsync()
 - El nombre de la variable no afecta el formato de solicitud del servidor seleccionado.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -718,7 +848,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var reply = "New item name";
         UO.ConsoleEntryReply(reply);
@@ -726,6 +856,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-consoleentryreply-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-consoleentryreply-uoconsoleentryreplytext--uoconsoleentryreplyany"></a>
+#### `UO.ConsoleEntryReply(text)` — `UO.ConsoleEntryReply(Any)`
+
+**Parámetros:** `text` (Any)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-B#helper-b4d790a925d5619c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ReplyServerPrompt`](ES-Runtime-Helpers-F#helper-fa1dd6bd15c9fbeb): `bridge.ReplyServerPrompt(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "consoleentryreply":
+
+                case "consoleentryunicodereply": bridge.ReplyServerPrompt(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -738,7 +896,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-void UO.ConsoleEntryUnicodeReply(object? arg0);
+void UO.ConsoleEntryUnicodeReply(object? text);
 ```
 
 Responde con texto al mensaje del servidor activo a través de MessageManager.SendServerPromptResponse.
@@ -746,7 +904,7 @@ Responde con texto al mensaje del servidor activo a través de MessageManager.Se
 <a name="uo-consoleentryunicodereply-parámetros"></a>
 ### Parámetros
 
-- `Text`: el valor que se convertirá en una cadena. Se envía una cadena vacía como respuesta vacía.
+- `text`: el valor que se convertirá en una cadena. Se envía una cadena vacía como respuesta vacía.
 
 <a name="uo-consoleentryunicodereply-valor-devuelto"></a>
 ### Valor devuelto
@@ -794,8 +952,8 @@ UO.ConsoleEntryUnicodeReply("reply");
 - El texto vacío se envía al administrador como respuesta vacía.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ConsoleEntryUnicodeReply("");
     return null;
@@ -810,7 +968,7 @@ async Task<object?> RunScenarioAsync()
 - El nombre de la variable no afecta el formato de solicitud del servidor seleccionado.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -827,7 +985,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var reply = "New item name";
         UO.ConsoleEntryUnicodeReply(reply);
@@ -835,6 +993,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-consoleentryunicodereply-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-consoleentryunicodereply-uoconsoleentryunicodereplytext--uoconsoleentryunicodereplyany"></a>
+#### `UO.ConsoleEntryUnicodeReply(text)` — `UO.ConsoleEntryUnicodeReply(Any)`
+
+**Parámetros:** `text` (Any)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-C#helper-c42afa26aa1b7747).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ReplyServerPrompt`](ES-Runtime-Helpers-F#helper-fa1dd6bd15c9fbeb): `bridge.ReplyServerPrompt(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "consoleentryreply":
+
+                case "consoleentryunicodereply": bridge.ReplyServerPrompt(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -931,7 +1117,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - La matriz guardada no desaparece después de borrar el modelo de menú.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -948,7 +1134,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var entries = UO.GetContextMenu();
         UO.ClearContextMenu();
@@ -959,6 +1145,32 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getcontextmenu-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getcontextmenu-uogetcontextmenu--uogetcontextmenu"></a>
+#### `UO.GetContextMenu()` — `UO.GetContextMenu()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-5#helper-5b1e5fe065df28d0).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](ES-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetContextMenu())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetContextMenu`](ES-Runtime-Helpers-5#helper-5aa8284336e1c877): `bridge.GetContextMenu()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "getcontextmenu": return StringArray(bridge.GetContextMenu());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1034,8 +1246,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - El índice 0 se lee sólo después de comprobar el tamaño.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var items = UO.GetLastMenuItems();
     if (Truth(ArrayLength(items) > 0))
@@ -1058,7 +1270,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - La matriz permanece disponible después de cancelar el menú del servidor.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1075,7 +1287,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetLastMenuItems();
         UO.CloseMenu();
@@ -1086,6 +1298,32 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getlastmenuitems-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getlastmenuitems-uogetlastmenuitems--uogetlastmenuitems"></a>
+#### `UO.GetLastMenuItems()` — `UO.GetLastMenuItems()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-D#helper-d43a5d5e58f4574b).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](ES-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetLastMenuItems())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastMenuItems`](ES-Runtime-Helpers-E#helper-e9ab1447f350d576): `bridge.GetLastMenuItems()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "getlastmenuitems": return StringArray(bridge.GetLastMenuItems());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1098,7 +1336,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-dynamic UO.GetMenuItems(object? arg0);
+dynamic UO.GetMenuItems(object? caption);
 ```
 
 Lee los elementos del menú del servidor antiguo ya abierto.
@@ -1106,7 +1344,7 @@ Lee los elementos del menú del servidor antiguo ya abierto.
 <a name="uo-getmenuitems-parámetros"></a>
 ### Parámetros
 
-- `Caption` — Subcadena del título del menú del servidor antiguo; buscar OrdinalIgnoreCase. Una línea vacía coincide con cualquier encabezado.
+- `caption` — Subcadena del título del menú del servidor antiguo; buscar OrdinalIgnoreCase. Una línea vacía coincide con cualquier encabezado.
 
 <a name="uo-getmenuitems-valor-devuelto"></a>
 ### Valor devuelto
@@ -1161,8 +1399,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - El índice 0 se lee sólo después de comprobar el tamaño.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var items = UO.GetMenuItems("");
     if (Truth(ArrayLength(items) > 0))
@@ -1185,7 +1423,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - La matriz permanece disponible después de cancelar el menú del servidor.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1202,7 +1440,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetMenuItems("");
         UO.CloseMenu();
@@ -1213,6 +1451,33 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmenuitems-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getmenuitems-uogetmenuitemscaption--uogetmenuitemsany"></a>
+#### `UO.GetMenuItems(caption)` — `UO.GetMenuItems(Any)`
+
+**Parámetros:** `caption` (Any)
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-6#helper-6d2cfed2c462cfe9).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](ES-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetMenuItems(Text(0), false))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMenuItems`](ES-Runtime-Helpers-0#helper-007451697e3063b0): `bridge.GetMenuItems(Text(0), false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "getmenuitems": return StringArray(bridge.GetMenuItems(Text(0), false));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1225,7 +1490,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-dynamic UO.GetMenuItemsEx(object? arg0);
+dynamic UO.GetMenuItemsEx(object? caption);
 ```
 
 Lee los elementos del menú del servidor antiguo ya abierto.
@@ -1233,7 +1498,7 @@ Lee los elementos del menú del servidor antiguo ya abierto.
 <a name="uo-getmenuitemsex-parámetros"></a>
 ### Parámetros
 
-- `Caption` — Subcadena del título del menú del servidor antiguo; buscar OrdinalIgnoreCase. Una línea vacía coincide con cualquier encabezado.
+- `caption` — Subcadena del título del menú del servidor antiguo; buscar OrdinalIgnoreCase. Una línea vacía coincide con cualquier encabezado.
 
 <a name="uo-getmenuitemsex-valor-devuelto"></a>
 ### Valor devuelto
@@ -1288,8 +1553,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - El índice 0 se lee sólo después de comprobar el tamaño.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var items = UO.GetMenuItemsEx("");
     if (Truth(ArrayLength(items) > 0))
@@ -1312,7 +1577,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - La matriz permanece disponible después de cancelar el menú del servidor.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1329,7 +1594,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetMenuItemsEx("");
         UO.CloseMenu();
@@ -1340,6 +1605,33 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmenuitemsex-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getmenuitemsex-uogetmenuitemsexcaption--uogetmenuitemsexany"></a>
+#### `UO.GetMenuItemsEx(caption)` — `UO.GetMenuItemsEx(Any)`
+
+**Parámetros:** `caption` (Any)
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-F#helper-fba3d54c9d334e2a).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](ES-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetMenuItems(Text(0), true))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMenuItems`](ES-Runtime-Helpers-0#helper-007451697e3063b0): `bridge.GetMenuItems(Text(0), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "getmenuitemsex": return StringArray(bridge.GetMenuItems(Text(0), true));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1409,8 +1701,8 @@ UO.Print(UO.MenuHookPresent());
 - Lee la presencia de ganchos de menú registrados. No espera un menú, no comprueba el servidor y no consume un gancho.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.WaitMenu("Craft", "Tools");
     UO.Print(UO.MenuHookPresent());
@@ -1426,7 +1718,7 @@ async Task<object?> RunScenarioAsync()
 - Lee el estado local actual. No hay paquete, objetivo o actualización automática; las lecturas individuales pueden ver diferentes estados.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1443,7 +1735,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.MenuHookPresent();
         UO.Wait(500);
@@ -1454,6 +1746,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-menuhookpresent-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-menuhookpresent-uomenuhookpresent--uomenuhookpresent"></a>
+#### `UO.MenuHookPresent()` — `UO.MenuHookPresent()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-0#helper-0f0f8a149464c280).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MenuHookPresent`](ES-Runtime-Helpers-5#helper-5cac47b67425f76b): `bridge.MenuHookPresent()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "menuhookpresent": return new InjectionValue(bridge.MenuHookPresent());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1523,8 +1840,8 @@ UO.Print(UO.MenuPresent());
 - MenuPresent llama directamente a WaitingMenu. No marca GetGumpsCount, menús contextuales ni ganchos registrados.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.MenuPresent()))
     {
@@ -1545,7 +1862,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Lee el estado local actual. No hay paquete, objetivo o actualización automática; las lecturas individuales pueden ver diferentes estados.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1562,7 +1879,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.MenuPresent();
         UO.Wait(500);
@@ -1573,6 +1890,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-menupresent-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-menupresent-uomenupresent--uomenupresent"></a>
+#### `UO.MenuPresent()` — `UO.MenuPresent()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-D#helper-d6f4fb62dbe5bb03).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MenuPresent`](ES-Runtime-Helpers-0#helper-076caedfd3dc2711): `bridge.MenuPresent()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "menupresent": return new InjectionValue(bridge.MenuPresent());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1585,7 +1927,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-void UO.RequestContextMenu(object? arg0);
+void UO.RequestContextMenu(object? objID);
 ```
 
 Solicita el menú contextual del objeto.
@@ -1593,9 +1935,7 @@ Solicita el menú contextual del objeto.
 <a name="uo-requestcontextmenu-parámetros"></a>
 ### Parámetros
 
-- `id` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
-- `ObjID` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
-- `serialOrName` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
+- `objID` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
 
 <a name="uo-requestcontextmenu-valor-devuelto"></a>
 ### Valor devuelto
@@ -1650,8 +1990,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Llamadas de puente GameActions.OpenPopupMenu. La respuesta se guarda por separado y se lee GetContextMenu; El comando no selecciona la barra de menú.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("self");
     if (Truth(UO.Exists(id)))
@@ -1673,7 +2013,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge envía la solicitud en la transmisión del juego. Se aplican las reglas del servidor; No hay espera de confirmación incorporada.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1690,7 +2030,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyToLoaded(UO.GetSerial("lasttarget"));
         return null;
@@ -1708,6 +2048,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-requestcontextmenu-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-requestcontextmenu-uorequestcontextmenuobjid--uorequestcontextmenuany"></a>
+#### `UO.RequestContextMenu(objID)` — `UO.RequestContextMenu(Any)`
+
+**Parámetros:** `objID` (Any)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-6#helper-64030c7faa9d8334).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestContextMenu`](ES-Runtime-Helpers-D#helper-d8aa8bddee0bd98d): `bridge.RequestContextMenu(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "requestcontextmenu": bridge.RequestContextMenu(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setcontextmenuhook"></a>
@@ -1719,7 +2085,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-void UO.SetContextMenuHook(object? arg0, object? arg1);
+void UO.SetContextMenuHook(object? menuID, object? entryNumber);
 ```
 
 Registra una selección única de un elemento del menú contextual.
@@ -1727,8 +2093,8 @@ Registra una selección única de un elemento del menú contextual.
 <a name="uo-setcontextmenuhook-parámetros"></a>
 ### Parámetros
 
-- `MenuID` — Serie del objeto de menú, reducida a uint; 0 se adapta a cualquier serial. Esto no es un servidor gump ID.
-- `EntryNumber` — Índice de punto cero; un valor negativo desactiva el enlace de contexto pendiente. 0..GetArrayLength(UO.GetContextMenu())-1.
+- `menuID` — Serie del objeto de menú, reducida a uint; 0 se adapta a cualquier serial. Esto no es un servidor gump ID.
+- `entryNumber` — Índice de punto cero; un valor negativo desactiva el enlace de contexto pendiente. 0..GetArrayLength(UO.GetContextMenu())-1.
 
 <a name="uo-setcontextmenuhook-valor-devuelto"></a>
 ### Valor devuelto
@@ -1777,8 +2143,8 @@ UO.SetContextMenuHook(0, 0);
 - Bridge pasa datos a _manager.SetContextMenuHook, donde se almacena _contextMenuSerial/_contextMenuEntry. El controlador ProcessMenuHooks espera un menú contextual coincidente existente.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("lasttarget");
     UO.SetContextMenuHook(UO.Hex2Int(id), 0);
@@ -1795,7 +2161,7 @@ async Task<object?> RunScenarioAsync()
 - Si SelectYokoItem tiene éxito, los campos se borran a 0/-1. Este configurador no solicita el menú: use RequestContextMenu solo. La llamada en sí no bloquea ni confirma la acción del servidor.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1812,7 +2178,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SetContextMenuHook(0, -1);
         UO.Print(UO.GetContextMenu());
@@ -1820,6 +2186,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setcontextmenuhook-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-setcontextmenuhook-uosetcontextmenuhookmenuid-entrynumber--uosetcontextmenuhookanyany"></a>
+#### `UO.SetContextMenuHook(menuID, entryNumber)` — `UO.SetContextMenuHook(Any,Any)`
+
+**Parámetros:** `menuID` (Any), `entryNumber` (Any)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-7#helper-74c7c5f8331e76b1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetContextMenuHook`](ES-Runtime-Helpers-2#helper-2cf5f101752a3007): `bridge.SetContextMenuHook(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "setcontextmenuhook": bridge.SetContextMenuHook(Arg(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1832,9 +2224,9 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-void UO.WaitMenu(object? arg0, object? arg1);
-void UO.WaitMenu(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.WaitMenu(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+void UO.WaitMenu(object? menuCaption, object? elementCaption);
+void UO.WaitMenu(object? prompt1, object? choice1, object? prompt2, object? choice2);
+void UO.WaitMenu(object? prompt1, object? choice1, object? prompt2, object? choice2, object? prompt3, object? choice3);
 ```
 
 Registra hasta tres ganchos de menú de un solo uso.
@@ -1842,13 +2234,13 @@ Registra hasta tres ganchos de menú de un solo uso.
 <a name="uo-waitmenu-parámetros"></a>
 ### Parámetros
 
-- `prompt`: cadena de plantilla de título del menú del servidor. Los pares se pasan en orden encabezado, elemento.
-- `MenuCaption`: cadena de plantilla de título del menú del servidor. Los pares se pasan en orden encabezado, elemento.
+- `menuCaption / prompt1 / prompt2 / prompt3`: cadena de plantilla de título del menú del servidor. Los pares se pasan en orden encabezado, elemento.
+- `menuCaption`: cadena de plantilla de título del menú del servidor. Los pares se pasan en orden encabezado, elemento.
 - `prompt1`: cadena de plantilla de título del menú del servidor. Los pares se pasan en orden encabezado, elemento.
 - `prompt2`: cadena de plantilla de título del menú del servidor. Los pares se pasan en orden encabezado, elemento.
 - `prompt3`: cadena de plantilla de título del menú del servidor. Los pares se pasan en orden encabezado, elemento.
-- `choice` — Línea para seleccionar un elemento para el encabezado correspondiente. No el botón de goma normal ID.
-- `ElementCaption` — Línea para seleccionar un elemento para el encabezado correspondiente. No el botón de goma normal ID.
+- `elementCaption / choice1 / choice2 / choice3` — Línea para seleccionar un elemento para el encabezado correspondiente. No el botón de goma normal ID.
+- `elementCaption` — Línea para seleccionar un elemento para el encabezado correspondiente. No el botón de goma normal ID.
 - `choice1` — Línea para seleccionar un elemento para el encabezado correspondiente. No el botón de goma normal ID.
 - `choice2` — Línea para seleccionar un elemento para el encabezado correspondiente. No el botón de goma normal ID.
 - `choice3` — Línea para seleccionar un elemento para el encabezado correspondiente. No el botón de goma normal ID.
@@ -1901,8 +2293,8 @@ UO.WaitMenu("Craft", "Tools");
 - Cada par se pasa a _manager.AddMenuHook(mensaje, elección, false). Los formularios registrados son argumentos 2/4/6. false indica gancho desechable; AutoMenu/dos argumentos VendorMenu usa un gancho constante.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.WaitMenu("Craft", "Tools", "Tools", "Shovel");
     return null;
@@ -1917,7 +2309,7 @@ async Task<object?> RunScenarioAsync()
 - No bloquea el script hasta que aparece el menú. El gerente consume el gancho cuando el menú es adecuado; el resultado de la ejecución por parte del servidor no se devuelve. Para un menú use WaitingMenu, para ganchos - MenuHookPresent.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1934,7 +2326,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitMenu("Craft", "Tools", "Tools", "Shovel", "Amount", "One");
         UO.Print(UO.MenuHookPresent());
@@ -1942,6 +2334,86 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitmenu-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-waitmenu-uowaitmenumenucaption-elementcaption--uowaitmenuanyany"></a>
+#### `UO.WaitMenu(menuCaption, elementCaption)` — `UO.WaitMenu(Any,Any)`
+
+**Parámetros:** `menuCaption` (Any/String), `elementCaption` (Any/String)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-C#helper-ca2bf5c629352996).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitMenu`](ES-Runtime-Helpers-4#helper-4f492f6405e8fa07): `bridge.WaitMenu(arguments.Select(value => value.ToString()).ToArray())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ES-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "waitmenu": bridge.WaitMenu(arguments.Select(value => value.ToString()).ToArray()); return InjectionValue.Unit;
+```
+
+<a name="uo-waitmenu-uowaitmenumenucaption-elementcaption--uowaitmenustringstring"></a>
+#### `UO.WaitMenu(menuCaption, elementCaption)` — `UO.WaitMenu(String,String)`
+
+**Parámetros:** `menuCaption` (Any/String), `elementCaption` (Any/String)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitMenu`](ES-Runtime-Helpers-1#helper-1dd638591e5553ef).
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitMenu(string prompt, string choice)
+
+            => bridge.WaitMenu(prompt, choice);
+```
+
+<a name="uo-waitmenu-uowaitmenuprompt1-choice1-prompt2-choice2--uowaitmenustringstringstringstring"></a>
+#### `UO.WaitMenu(prompt1, choice1, prompt2, choice2)` — `UO.WaitMenu(String,String,String,String)`
+
+**Parámetros:** `prompt1` (String), `choice1` (String), `prompt2` (String), `choice2` (String)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitMenu`](ES-Runtime-Helpers-2#helper-20cd9b71fe8a3996).
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitMenu(string prompt1, string choice1, string prompt2, string choice2)
+
+            => bridge.WaitMenu(prompt1, choice1, prompt2, choice2);
+```
+
+<a name="uo-waitmenu-uowaitmenuprompt1-choice1-prompt2-choice2-prompt3-choice3--uowaitmenustringstringstringstringstringstring"></a>
+#### `UO.WaitMenu(prompt1, choice1, prompt2, choice2, prompt3, choice3)` — `UO.WaitMenu(String,String,String,String,String,String)`
+
+**Parámetros:** `prompt1` (String), `choice1` (String), `prompt2` (String), `choice2` (String), `prompt3` (String), `choice3` (String)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitMenu`](ES-Runtime-Helpers-5#helper-54212fbd911f8ed9).
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitMenu(string prompt1, string choice1, string prompt2, string choice2, string prompt3, string choice3)
+
+            => bridge.WaitMenu(prompt1, choice1, prompt2, choice2, prompt3, choice3);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1954,7 +2426,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-void UO.WaitTextEntry(object? arg0);
+void UO.WaitTextEntry(object? value);
 ```
 
 Intenta escribir texto en la entrada de texto del gump actual.
@@ -1962,7 +2434,7 @@ Intenta escribir texto en la entrada de texto del gump actual.
 <a name="uo-waittextentry-parámetros"></a>
 ### Parámetros
 
-- `Value` — Texto a través de ToString; guardado como transmitido.
+- `value` — Texto a través de ToString; guardado como transmitido.
 
 <a name="uo-waittextentry-valor-devuelto"></a>
 ### Valor devuelto
@@ -2011,8 +2483,8 @@ UO.WaitTextEntry("Example");
 - ExecuteClientApiCompatibility llama a SetGumpValue(-1, "entrada de texto", -1, Texto(0)). key=-1 no es un índice nulo normal: la escritura solo es posible si un campo existente se asigna a dicho ID en la implementación de gump.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetGumpsCount() > 0))
     {
@@ -2033,7 +2505,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - No espera a un futuro gump, no abre un mensaje y no registra un gancho. Si no hay ningún campo coincidente, SetGumpValue muestra un mensaje. Para un campo conocido, utilice SetGump con un ID/index explícito.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2050,7 +2522,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitTextEntry("Example");
         UO.Print("Check the target field in the current gump");
@@ -2058,6 +2530,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittextentry-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-waittextentry-uowaittextentryvalue--uowaittextentryany"></a>
+#### `UO.WaitTextEntry(value)` — `UO.WaitTextEntry(Any)`
+
+**Parámetros:** `value` (Any)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-B#helper-b7165142cbef3cf4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](ES-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "textentry", -1, Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "waittextentry": bridge.SetGumpValue(-1, "textentry", -1, Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2070,11 +2568,11 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-int UO.WaitingForMenu(object? arg0);
-int UO.WaitingForMenu(object? arg0, object? arg1);
-int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2);
-int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2, object? arg3);
-int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+int UO.WaitingForMenu(object? delay);
+int UO.WaitingForMenu(object? delay, object? menuCount);
+int UO.WaitingForMenu(object? delay, object? menuCount, object? blockMenu);
+int UO.WaitingForMenu(object? delay, object? menuCount, object? blockMenu, object? menuName);
+int UO.WaitingForMenu(object? delayValue, object? menuCountValue, object? blockMenuValue, object? menuNameValue, object? skillOrSerial);
 ```
 
 El número requerido de apariciones del menú del servidor es limitado.
@@ -2139,8 +2637,8 @@ UO.Print(UO.WaitingForMenu(3000));
 - Después de TriggerWaitAction se lee GetLastMenuIdentity; la nueva identidad aumenta el contador. Una identidad vacía restablece la memoria de la anterior, por lo que el mismo menú se puede volver a contar después de cerrar/reabrir.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.WaitingForMenu(3000, 1, 1, "Craft"));
     return null;
@@ -2155,7 +2653,7 @@ async Task<object?> RunScenarioAsync()
 - El límite de conteo se verifica solo con una nueva identidad. Si y coincide, blockMenu cierra el menú. Entre controles UO.Wait a 25 ms; el encabezado lo verifica el ordinal, no la subcadena.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2172,7 +2670,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var found = UO.WaitingForMenu(3000, 1, 0, "Craft", "lasttarget");
         if (Truth(found))
@@ -2186,6 +2684,191 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitingformenu-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-waitingformenu-uowaitingformenudelay--uowaitingformenuany"></a>
+#### `UO.WaitingForMenu(delay)` — `UO.WaitingForMenu(Any)`
+
+**Parámetros:** `delay` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-C#helper-c266c0e309441c25).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, InjectionValue.Zero, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingForMenu(InjectionValue delay) => WaitingForMenu(delay, InjectionValue.Zero, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero);
+```
+
+<a name="uo-waitingformenu-uowaitingformenudelay-menucount--uowaitingformenuanyany"></a>
+#### `UO.WaitingForMenu(delay, menuCount)` — `UO.WaitingForMenu(Any,Any)`
+
+**Parámetros:** `delay` (Any), `menuCount` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-1#helper-1d8ff5e268bceb82).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, menuCount, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount) => WaitingForMenu(delay, menuCount, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero);
+```
+
+<a name="uo-waitingformenu-uowaitingformenudelay-menucount-blockmenu--uowaitingformenuanyanyany"></a>
+#### `UO.WaitingForMenu(delay, menuCount, blockMenu)` — `UO.WaitingForMenu(Any,Any,Any)`
+
+**Parámetros:** `delay` (Any), `menuCount` (Any), `blockMenu` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-4#helper-4e33d14c3de6e531).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, menuCount, blockMenu, new InjectionValue(string.Empty), InjectionValue.Zero)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount, InjectionValue blockMenu) => WaitingForMenu(delay, menuCount, blockMenu, new InjectionValue(string.Empty), InjectionValue.Zero);
+```
+
+<a name="uo-waitingformenu-uowaitingformenudelay-menucount-blockmenu-menuname--uowaitingformenuanyanyanyany"></a>
+#### `UO.WaitingForMenu(delay, menuCount, blockMenu, menuName)` — `UO.WaitingForMenu(Any,Any,Any,Any)`
+
+**Parámetros:** `delay` (Any), `menuCount` (Any), `blockMenu` (Any), `menuName` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-1#helper-16bd62baa91c74d2).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, menuCount, blockMenu, menuName, InjectionValue.Zero)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount, InjectionValue blockMenu, InjectionValue menuName) => WaitingForMenu(delay, menuCount, blockMenu, menuName, InjectionValue.Zero);
+```
+
+<a name="uo-waitingformenu-uowaitingformenudelayvalue-menucountvalue-blockmenuvalue-menunamevalue-skillorserial--uowaitingformenuanyanyanyanyany"></a>
+#### `UO.WaitingForMenu(delayValue, menuCountValue, blockMenuValue, menuNameValue, skillOrSerial)` — `UO.WaitingForMenu(Any,Any,Any,Any,Any)`
+
+**Parámetros:** `delayValue` (Any), `menuCountValue` (Any), `blockMenuValue` (Any), `menuNameValue` (Any), `skillOrSerial` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-6#helper-60bebe6b17e89fb4).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ES-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(delayValue)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ES-Runtime-Helpers-6#helper-62aab63838058ca3): `menuNameValue.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.TriggerWaitAction`](ES-Runtime-Helpers-4#helper-4b34b4cd7f79f627): `TriggerWaitAction(skillOrSerial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastMenuIdentity`](ES-Runtime-Helpers-B#helper-b1dc7714eb69ca02): `bridge.GetLastMenuIdentity()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastMenuCaption`](ES-Runtime-Helpers-D#helper-de73435894a0a88c): `bridge.GetLastMenuCaption()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseMenu`](ES-Runtime-Helpers-7#helper-75da68b15225de74): `bridge.CloseMenu()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](ES-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(Math.Min(25, Math.Max(1, delay)))`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingForMenu(InjectionValue delayValue, InjectionValue menuCountValue, InjectionValue blockMenuValue, InjectionValue menuNameValue, InjectionValue skillOrSerial)
+
+        {
+
+            int delay = Math.Max(0, NumberConversions.ToInt(delayValue));
+
+            int requiredMenuCount = Math.Max(1, NumberConversions.ToInt(menuCountValue));
+
+            bool blockMenu = NumberConversions.ToInt(blockMenuValue) != 0;
+
+            string expectedName = menuNameValue.ToString() ?? string.Empty;
+
+            DateTime deadline = timeSource.Now.AddMilliseconds(delay);
+
+            string previousIdentity = string.Empty;
+
+            int observedMenuCount = 0;
+
+
+
+            TriggerWaitAction(skillOrSerial);
+
+
+
+            do
+
+            {
+
+                string identity = bridge.GetLastMenuIdentity() ?? string.Empty;
+
+                if (identity.Length == 0)
+
+                {
+
+                    // Reset between server menus so an identical menu opened again
+
+                    // still counts as a new appearance.
+
+                    previousIdentity = string.Empty;
+
+                }
+
+                else if (!identity.Equals(previousIdentity, StringComparison.Ordinal))
+
+                {
+
+                    previousIdentity = identity;
+
+                    observedMenuCount++;
+
+                    string caption = bridge.GetLastMenuCaption() ?? string.Empty;
+
+                    bool nameMatches = expectedName.Length == 0
+
+                        || caption.Equals(expectedName, StringComparison.Ordinal);
+
+                    if (observedMenuCount >= requiredMenuCount && nameMatches)
+
+                    {
+
+                        if (blockMenu)
+
+                            bridge.CloseMenu();
+
+                        return 1;
+
+                    }
+
+                }
+
+
+
+                if (timeSource.Now >= deadline)
+
+                    break;
+
+                bridge.Wait(Math.Min(25, Math.Max(1, delay)));
+
+            }
+
+            while (true);
+
+
+
+            return 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2255,8 +2938,8 @@ UO.Print(UO.WaitingMenu());
 - Lee _world.ServerMenus.Snapshot().Length != 0. Los menús del servidor heredado están separados de los menús contextuales y del servidor normal.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.WaitingMenu()))
     {
@@ -2277,7 +2960,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Lee el estado local actual. No hay paquete, objetivo o actualización automática; las lecturas individuales pueden ver diferentes estados.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2294,7 +2977,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.WaitingMenu();
         UO.Wait(500);
@@ -2305,3 +2988,28 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitingmenu-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-waitingmenu-uowaitingmenu--uowaitingmenu"></a>
+#### `UO.WaitingMenu()` — `UO.WaitingMenu()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingMenu`](ES-Runtime-Helpers-6#helper-65f2988ae4ec998c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitingMenu`](ES-Runtime-Helpers-A#helper-aaf35b54c1fdea1d): `bridge.WaitingMenu()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingMenu() => bridge.WaitingMenu();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

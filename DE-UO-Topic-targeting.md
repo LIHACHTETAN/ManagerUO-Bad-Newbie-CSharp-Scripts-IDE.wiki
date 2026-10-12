@@ -142,8 +142,8 @@ UO.CancelTarget();
 - Alte Antworten werden entfernt, bevor ein neues Ziel festgelegt wird.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.CancelTarget();
     UO.WaitTargetXYZ(1445, 1690, 0);
@@ -194,6 +194,54 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-canceltarget-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-canceltarget-uocanceltarget--uocanceltarget"></a>
+#### `UO.CancelTarget()` — `UO.CancelTarget()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.CancelTarget`](DE-Runtime-Helpers-1#helper-114c01138961e82b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWaitTargetQueue`](DE-Runtime-Helpers-6#helper-645bfb722a27829f): `bridge.GetWaitTargetQueue()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsTargeting`](DE-Runtime-Helpers-A#helper-a46e9004df627c9d): `bridge.IsTargeting()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelTarget`](DE-Runtime-Helpers-9#helper-9022a5fcc749b807): `bridge.CancelTarget()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](DE-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("Targeting cancelled")`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void CancelTarget()
+
+        {
+
+            var waitTargetQueue = bridge.GetWaitTargetQueue();
+
+            if (waitTargetQueue.Length > 0 || bridge.IsTargeting() != 0)
+
+            {
+
+                bridge.CancelTarget();
+
+                SystemMessage("Targeting cancelled");
+
+            }
+
+            else
+
+                SystemMessage("Error: no target to cancel");
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -267,8 +315,8 @@ UO.CancelWaitTarget();
 - Alte Antworten werden entfernt, bevor ein neues Ziel festgelegt wird.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.CancelWaitTarget();
     UO.WaitTargetXYZ(1445, 1690, 0);
@@ -319,6 +367,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cancelwaittarget-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-cancelwaittarget-uocancelwaittarget--uocancelwaittarget"></a>
+#### `UO.CancelWaitTarget()` — `UO.CancelWaitTarget()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-8#helper-8a41c22f02754ec9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelWaitTarget`](DE-Runtime-Helpers-D#helper-d2b93e82972cdefd): `bridge.CancelWaitTarget()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "cancelwaittarget": bridge.CancelWaitTarget(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -407,8 +480,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ClientTargetResponsePresent ergibt 1, aber die Länge des Arrays beträgt 0. Greifen Sie nicht auf result[0] zu, ohne die Länge zu überprüfen.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClientRequestObjectTarget();
     UO.CancelTarget();
@@ -433,7 +506,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Die Antwort enthält fünf Felder; serial ist im Ergebnis[0]. Timeout und Abbruch führen zu keinem nutzbaren serial.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -450,7 +523,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClientRequestObjectTarget();
         if (UO.WaitForClientTargetResponse(5000) == 0)
@@ -465,6 +538,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clientrequestobjecttarget-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-clientrequestobjecttarget-uoclientrequestobjecttarget--uoclientrequestobjecttarget"></a>
+#### `UO.ClientRequestObjectTarget()` — `UO.ClientRequestObjectTarget()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-8#helper-80310dd9ab0dcfee).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestClientTarget`](DE-Runtime-Helpers-2#helper-2468e7f368bf3a7c): `bridge.RequestClientTarget(false)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "clientrequestobjecttarget": bridge.RequestClientTarget(false); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -549,8 +647,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Für die Zelle stehen X/Y/Z in den Feldern 2/3/4. Globale Stores-Strings; graphic und serial ersetzen hier keine Koordinaten.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClientRequestTileTarget();
     if (UO.WaitForClientTargetResponse(5000) == 0)
@@ -606,6 +704,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clientrequesttiletarget-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-clientrequesttiletarget-uoclientrequesttiletarget--uoclientrequesttiletarget"></a>
+#### `UO.ClientRequestTileTarget()` — `UO.ClientRequestTileTarget()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-D#helper-d4ab0f2e13bebcc3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestClientTarget`](DE-Runtime-Helpers-2#helper-2468e7f368bf3a7c): `bridge.RequestClientTarget(true)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "clientrequesttiletarget": bridge.RequestClientTarget(true); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -692,8 +815,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Typ, Koordinaten und serial sind separate Felder. In diesem Array gibt es keinen statischen Layer-Index.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClientRequestTileTarget();
     if (Truth(UO.WaitForClientTargetResponse(5000)))
@@ -722,7 +845,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ClientTargetResponsePresent ergibt 1, aber die Länge des Arrays beträgt 0. Greifen Sie nicht auf result[0] zu, ohne die Länge zu überprüfen.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -739,7 +862,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClientRequestObjectTarget();
         UO.CancelTarget();
@@ -756,6 +879,33 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clienttargetresponse-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-clienttargetresponse-uoclienttargetresponse--uoclienttargetresponse"></a>
+#### `UO.ClientTargetResponse()` — `UO.ClientTargetResponse()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-3#helper-3c581e99cee5b27f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientTargetResponse`](DE-Runtime-Helpers-D#helper-d974c43074e2aa90): `bridge.ClientTargetResponse()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "clienttargetresponse":
+
+                    return new InjectionValue(bridge.ClientTargetResponse().Select(value => new InjectionValue(value)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -837,8 +987,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Sowohl die Bereitschaft der Antwort als auch ihr Inhalt werden überprüft. Das Attribut 1 ist nicht das serial-Objekt.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClientRequestObjectTarget();
     if (UO.WaitForClientTargetResponse(5000) == 0)
@@ -898,6 +1048,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clienttargetresponsepresent-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-clienttargetresponsepresent-uoclienttargetresponsepresent--uoclienttargetresponsepresent"></a>
+#### `UO.ClientTargetResponsePresent()` — `UO.ClientTargetResponsePresent()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-0#helper-03a6165886209873).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientTargetResponsePresent`](DE-Runtime-Helpers-8#helper-8f06eadea671866c): `bridge.ClientTargetResponsePresent()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "clienttargetresponsepresent": return new InjectionValue(bridge.ClientTargetResponsePresent());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1004,7 +1179,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Eine Warteschlange ohne Cursor und ein Cursor ohne Warteschlange sind möglich; diese Werte sind nicht austauschbar.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1021,7 +1196,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print("Queued: " + Convert.ToString(UO.IsWaitTargetActive()));
         UO.Print("Cursor: " + Convert.ToString(UO.TargetPresent()));
@@ -1029,6 +1204,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-iswaittargetactive-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-iswaittargetactive-uoiswaittargetactive--uoiswaittargetactive"></a>
+#### `UO.IsWaitTargetActive()` — `UO.IsWaitTargetActive()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-7#helper-78ff6b4281589647).
+- [`InjectionScript.Runtime.InjectionApiUO.Waiting`](DE-Runtime-Helpers-E#helper-e1bada92fcb5c152): `Waiting()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "iswaittargetactive": return new InjectionValue(Waiting());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1104,8 +1304,8 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - id – gespeichert serial. Exists prüft vor GetX/GetY, ob ein Objekt vorhanden ist. Gespeicherte und aktuelle Koordinaten können abweichen. Mit serial=0 gibt das Beispiel den ausgewählten Punkt aus, aber 0 selbst beweist nicht, dass der Punkt ausgewählt wurde.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.LastTarget();
     var x = UO.LastTargetX();
@@ -1130,7 +1330,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Minimum/Maximum gibt den akzeptablen Bereich des Assistentenergebnisses an, nicht die API-Parameter. Der Assistent ist vollständig definiert; -1 ist ein eigenes Zeichen dafür, dass der Wert außerhalb des Bereichs liegt. Für ID speichert die Prüfung alle serial ungleich Null, einschließlich des höchstwertigen Bits, anstelle des Bereichs.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1147,7 +1347,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTargetValue();
         UO.Print("Checked value: " + Convert.ToString(value));
@@ -1168,6 +1368,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lasttarget-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-lasttarget-uolasttarget--uolasttarget"></a>
+#### `UO.LastTarget()` — `UO.LastTarget()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-9#helper-943919f6cf2f615d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](DE-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "lasttarget": return new InjectionValue(bridge.LastTarget);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1241,8 +1466,8 @@ UO.Print("Saved value: " + Convert.ToString(value));
 - id – gespeichert serial. Exists prüft vor GetX/GetY, ob ein Objekt vorhanden ist. Gespeicherte und aktuelle Koordinaten können abweichen. Mit serial=0 gibt das Beispiel den ausgewählten Punkt aus, aber 0 selbst beweist nicht, dass der Punkt ausgewählt wurde.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.LastTarget();
     var x = UO.LastTargetX();
@@ -1267,7 +1492,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Minimum/Maximum gibt den akzeptablen Bereich des Assistentenergebnisses an, nicht die API-Parameter. Der Assistent ist vollständig definiert; -1 ist ein eigenes Zeichen dafür, dass der Wert außerhalb des Bereichs liegt. Für ID speichert die Prüfung alle serial ungleich Null, einschließlich des höchstwertigen Bits, anstelle des Bereichs.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1284,7 +1509,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTargetValue(0, 65535);
         UO.Print("Checked value: " + Convert.ToString(value));
@@ -1305,6 +1530,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lasttargetx-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-lasttargetx-uolasttargetx--uolasttargetx"></a>
+#### `UO.LastTargetX()` — `UO.LastTargetX()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.LastTargetX`](DE-Runtime-Helpers-A#helper-a7aa0244cda16d72).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](DE-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](DE-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int LastTargetX() => bridge is ITargetSnapshotBridge snapshot ? snapshot.LastTargetX : bridge.GetX(bridge.LastTarget);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1378,8 +1629,8 @@ UO.Print("Saved value: " + Convert.ToString(value));
 - id – gespeichert serial. Exists prüft vor GetX/GetY, ob ein Objekt vorhanden ist. Gespeicherte und aktuelle Koordinaten können abweichen. Mit serial=0 gibt das Beispiel den ausgewählten Punkt aus, aber 0 selbst beweist nicht, dass der Punkt ausgewählt wurde.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.LastTarget();
     var x = UO.LastTargetX();
@@ -1404,7 +1655,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Minimum/Maximum gibt den akzeptablen Bereich des Assistentenergebnisses an, nicht die API-Parameter. Der Assistent ist vollständig definiert; -1 ist ein eigenes Zeichen dafür, dass der Wert außerhalb des Bereichs liegt. Für ID speichert die Prüfung alle serial ungleich Null, einschließlich des höchstwertigen Bits, anstelle des Bereichs.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1421,7 +1672,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTargetValue(0, 65535);
         UO.Print("Checked value: " + Convert.ToString(value));
@@ -1443,6 +1694,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lasttargety-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-lasttargety-uolasttargety--uolasttargety"></a>
+#### `UO.LastTargetY()` — `UO.LastTargetY()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.LastTargetY`](DE-Runtime-Helpers-1#helper-15518b60f8a79430).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](DE-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](DE-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int LastTargetY() => bridge is ITargetSnapshotBridge snapshot ? snapshot.LastTargetY : bridge.GetY(bridge.LastTarget);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-lasttile"></a>
@@ -1455,7 +1732,7 @@ class ScriptScenario
 
 ```csharp
 string UO.LastTile();
-int UO.LastTile(object? arg0);
+int UO.LastTile(object? index);
 ```
 
 Liest das zuletzt gespeicherte Kachelziel.
@@ -1512,8 +1789,8 @@ UO.Print(UO.LastTile());
 - NormalizeLastTile ergänzt die fehlenden Felder auf vier. Die Zeile enthält nicht map/hue/serial. Der Wert 0 kann ein echtes graphic/Koordinate oder kein Feld bedeuten.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.LastTile(1));
     UO.Print(UO.LastTile(2));
@@ -1530,7 +1807,7 @@ async Task<object?> RunScenarioAsync()
 - Der Befehl liest nur das gespeicherte Kachelziel; erstellt kein Ziel und wählt keine neue Zelle aus. WaitTargetTile("lasttile") verwendet eine separate Datensatzpräsenzprüfung.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1547,7 +1824,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var graphic = UO.LastTile(0);
         var x = UO.LastTile(1);
@@ -1558,6 +1835,76 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lasttile-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-lasttile-uolasttile--uolasttile"></a>
+#### `UO.LastTile()` — `UO.LastTile()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `string` / `String`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.LastTile`](DE-Runtime-Helpers-E#helper-ef038c5ed03de882).
+- [`InjectionScript.Runtime.InjectionApiUO.NormalizeLastTile`](DE-Runtime-Helpers-9#helper-9d362ea67928a55f): `NormalizeLastTile(bridge.LastTile())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTile`](DE-Runtime-Helpers-6#helper-6b1024548571bd2e): `bridge.LastTile()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public string LastTile()
+
+        {
+
+            int[] tileInfo = NormalizeLastTile(bridge.LastTile());
+
+
+
+            return $"{tileInfo[0]} {tileInfo[1]} {tileInfo[2]} {tileInfo[3]}";
+
+        }
+```
+
+<a name="uo-lasttile-uolasttileindex--uolasttileany"></a>
+#### `UO.LastTile(index)` — `UO.LastTile(Any)`
+
+**Parameter:** `index` (Any)
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.LastTile`](DE-Runtime-Helpers-A#helper-a1e741a1e7ef9294).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.NormalizeLastTile`](DE-Runtime-Helpers-9#helper-9d362ea67928a55f): `NormalizeLastTile(bridge?.LastTile())`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int LastTile(InjectionValue index)
+
+        {
+
+            var i = NumberConversions.ToInt(index);
+
+            if (i < 0 || i > 3)
+
+                return 0;
+
+
+
+            return NormalizeLastTile(bridge?.LastTile())[i];
+
+
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1571,9 +1918,9 @@ class ScriptScenario
 
 ```csharp
 void UO.Target();
-void UO.Target(object? arg0);
-void UO.Target(object? arg0, object? arg1);
-void UO.Target(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+void UO.Target(object? @object);
+void UO.Target(object? targetKey, object? target);
+void UO.Target(object? targetKey, object? target, object? targetType, object? @type, object? x, object? y, object? z);
 ```
 
 Storniert/setzt das erwartete Ziel oder sendet ein explizites Zielpaket.
@@ -1641,8 +1988,8 @@ UO.Target();
 - Formulare ohne/eins-Argumente gehen entlang ExecuteLegacyManualAlias und steuern die Warteschlange. Formulare 2/7 rufen Target direkt auf und senden Send_TargetObject, nicht die Warteschlange des nächsten Ziels.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.TargetPresent()))
     {
@@ -1663,7 +2010,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge.Target überprüft den aktiven Cursor/die Übereinstimmung mit targetKey nicht; Übergeben Sie den Strom ID. Verwenden Sie nicht den alten Schlüssel aus der vorherigen Anfrage. Der Anruf wartet nicht darauf, vom Server angenommen zu werden.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1680,7 +2027,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.TargetPresent()))
         {
@@ -1694,6 +2041,199 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-target-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-target-uotarget--uotarget"></a>
+#### `UO.Target()` — `UO.Target()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-4#helper-42d2b3d13c72f52c).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](DE-Runtime-Helpers-2#helper-2ffb92e92dd69aeb): `WaitTargetObject(arguments[0].ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.CancelTarget`](DE-Runtime-Helpers-1#helper-114c01138961e82b): `CancelTarget()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "target":
+
+                    if (arguments.Length > 0) WaitTargetObject(arguments[0].ToString());
+
+                    else CancelTarget();
+
+                    break;
+```
+
+<a name="uo-target-uotargetobject--uotargetany"></a>
+#### `UO.Target(object)` — `UO.Target(Any)`
+
+**Parameter:** `object` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-4#helper-42d2b3d13c72f52c).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](DE-Runtime-Helpers-2#helper-2ffb92e92dd69aeb): `WaitTargetObject(arguments[0].ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.CancelTarget`](DE-Runtime-Helpers-1#helper-114c01138961e82b): `CancelTarget()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "target":
+
+                    if (arguments.Length > 0) WaitTargetObject(arguments[0].ToString());
+
+                    else CancelTarget();
+
+                    break;
+```
+
+<a name="uo-target-uotargettargetkey-target--uotargetanyany"></a>
+#### `UO.Target(targetKey, target)` — `UO.Target(Any,Any)`
+
+**Parameter:** `targetKey` (Any), `target` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Target`](DE-Runtime-Helpers-B#helper-b83d8e306a5bf074).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(targetKey)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTile`](DE-Runtime-Helpers-6#helper-6b1024548571bd2e): `bridge.LastTile()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Target`](DE-Runtime-Helpers-A#helper-a8684079cf6de9b7): `bridge.Target(key, 0, 1, tile[0], tile[1], tile[2], tile[3])`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](DE-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("UO.Target: lasttile is unavailable")`.
+- [`InjectionScript.Runtime.InjectionApiUO.TryGetObject`](DE-Runtime-Helpers-F#helper-f5c47458d1e7c6ae): `TryGetObject(target, out int serial)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void Target(InjectionValue targetKey, InjectionValue target)
+
+        {
+
+            int key = NumberConversions.ToInt(targetKey);
+
+            string selector = target.Kind == InjectionValueKind.String ? target.String : string.Empty;
+
+
+
+            if (selector.Equals("lasttile", StringComparison.OrdinalIgnoreCase))
+
+            {
+
+                int[] tile = bridge.LastTile() ?? Array.Empty<int>();
+
+                if (tile.Length >= 4)
+
+                    bridge.Target(key, 0, 1, tile[0], tile[1], tile[2], tile[3]);
+
+                else
+
+                    SystemMessage("UO.Target: lasttile is unavailable");
+
+                return;
+
+            }
+
+
+
+            if (TryGetObject(target, out int serial))
+
+                bridge.Target(key, serial, 0, 0, 0, 0, 0);
+
+            else
+
+                SystemMessage($"UO.Target: invalid target '{selector}'");
+
+        }
+```
+
+<a name="uo-target-uotargettargetkey-target-targettype-type-x-y-z--uotargetanyanyanyanyanyanyany"></a>
+#### `UO.Target(targetKey, target, targetType, type, x, y, z)` — `UO.Target(Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameter:** `targetKey` (Any), `target` (Any), `targetType` (Any), `type` (Any), `x` (Any), `y` (Any), `z` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Target`](DE-Runtime-Helpers-0#helper-0b33b8a261f4e332).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(targetType)`.
+- [`InjectionScript.Runtime.InjectionApiUO.TryGetObject`](DE-Runtime-Helpers-F#helper-f5c47458d1e7c6ae): `TryGetObject(target, out serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Target`](DE-Runtime-Helpers-A#helper-a8684079cf6de9b7): `bridge.Target ( NumberConversions.ToInt(targetKey), serial, targetTypeValue, ResolveType(type), NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(z) )`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](DE-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void Target
+
+        (
+
+            InjectionValue targetKey,
+
+            InjectionValue target,
+
+            InjectionValue targetType,
+
+            InjectionValue type,
+
+            InjectionValue x,
+
+            InjectionValue y,
+
+            InjectionValue z
+
+        )
+
+        {
+
+            int targetTypeValue = NumberConversions.ToInt(targetType);
+
+            string selector = target.Kind == InjectionValueKind.String ? target.String : string.Empty;
+
+            int serial = 0;
+
+
+
+            if (targetTypeValue == 0 && !selector.Equals("ground", StringComparison.OrdinalIgnoreCase))
+
+                TryGetObject(target, out serial);
+
+
+
+            bridge.Target
+
+            (
+
+                NumberConversions.ToInt(targetKey),
+
+                serial,
+
+                targetTypeValue,
+
+                ResolveType(type),
+
+                NumberConversions.ToInt(x),
+
+                NumberConversions.ToInt(y),
+
+                NumberConversions.ToInt(z)
+
+            );
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-targetbyresource"></a>
@@ -1705,7 +2245,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.TargetByResource(object? arg0, object? arg1);
+void UO.TargetByResource(object? objID, object? resource);
 ```
 
 Sucht nach einem Gegenstand bei graphic, bereitet ein bestimmtes Ziel vor und verwendet den gefundenen Gegenstand.
@@ -1713,8 +2253,8 @@ Sucht nach einem Gegenstand bei graphic, bereitet ein bestimmtes Ziel vor und ve
 <a name="uo-targetbyresource-parameter"></a>
 ### Parameter
 
-- `ObjID` – Serielles/ID-Objekt: int, numerische/Hex-Zeichenfolge oder etablierter Alias, zum Beispiel „lasttarget“. Dies ist nicht graphic/type. Überprüfen Sie das geladene Objekt, bevor Sie Maßnahmen ergreifen.
-- `Resource` – Zu durchsuchendes Grafik-/type-Element, ResolveType zulässig; Dies ist nicht die Ressourcenfeldnummer von Pascal API.
+- `objID` – Serielles/ID-Objekt: int, numerische/Hex-Zeichenfolge oder etablierter Alias, zum Beispiel „lasttarget“. Dies ist nicht graphic/type. Überprüfen Sie das geladene Objekt, bevor Sie Maßnahmen ergreifen.
+- `resource` – Zu durchsuchendes Grafik-/type-Element, ResolveType zulässig; Dies ist nicht die Ressourcenfeldnummer von Pascal API.
 
 <a name="uo-targetbyresource-rückgabewert"></a>
 ### Rückgabewert
@@ -1763,8 +2303,8 @@ UO.TargetByResource("self", "0x0E21");
 - In dieser Implementierung sucht FindType(ResolveType(Ressource), -1, 0, -1, true) nach einem Element. Wenn gefunden != 0, zuerst Bridge.WaitTargetObject(ObjID), dann Bridge.UseObject(gefunden).
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("lasttarget")))
     {
@@ -1785,7 +2325,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Es wurde nichts gefunden - nichts ist installiert oder verwendet. Der Befehl sendet kein separates Ressourcenzielpaket; Scope=0 wählt Gegenstände mit RootContainer=Player.Serial aus, einschließlich Inventarinhalten/Ausrüstung; recursive=true wird an Bridge übergeben, aber dieser Scope0-Zweig selbst verwendet RootContainer.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1802,7 +2342,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.TargetByResource("self", "0x0E21");
         UO.Print(UO.Waiting());
@@ -1811,6 +2351,45 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-targetbyresource-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-targetbyresource-uotargetbyresourceobjid-resource--uotargetbyresourceanyany"></a>
+#### `UO.TargetByResource(objID, resource)` — `UO.TargetByResource(Any,Any)`
+
+**Parameter:** `objID` (Any), `resource` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-B#helper-b581b36419b1652e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](DE-Runtime-Helpers-0#helper-045e1b40d9b8d484): `bridge.FindType(ResolveType(arguments[1]), -1, 0, -1, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](DE-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitTargetObject`](DE-Runtime-Helpers-8#helper-8632242dbf20d835): `bridge.WaitTargetObject(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](DE-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(found)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "targetbyresource":
+
+                {
+
+                    int found = bridge.FindType(ResolveType(arguments[1]), -1, 0, -1, true);
+
+                    if (found != 0) { bridge.WaitTargetObject(Arg(0)); bridge.UseObject(found); }
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1886,8 +2465,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - In TargetToObject wird object übergeben, nicht der Cursor.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var cursor = UO.TargetID();
     var targetSerial = UO.GetSerial("lasttarget");
@@ -1906,7 +2485,7 @@ async Task<object?> RunScenarioAsync()
 - Das Vorzeichen des Auftretens ist das Ergebnis WaitForTarget; Das Cursorzeichen wird hierfür nicht überprüft.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1923,7 +2502,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.WaitForTarget(1000)))
         {
@@ -1941,6 +2520,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-targetid-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-targetid-uotargetid--uotargetid"></a>
+#### `UO.TargetID()` — `UO.TargetID()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-6#helper-6111d2cfd43a168b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTargetCursorId`](DE-Runtime-Helpers-C#helper-c3c0278903ac764d): `bridge.GetTargetCursorId()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "targetid": return new InjectionValue(bridge.GetTargetCursorId());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2014,8 +2618,8 @@ UO.Print(Convert.ToString(UO.TargetPresent()));
 - CancelTarget löscht in diesem Client auch vorbereitete Antworten.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.TargetPresent()))
     {
@@ -2037,7 +2641,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - TargetToObject reagiert nur auf das aktive Serverziel; Bei einem Timeout wird die Verzweigung nicht ausgeführt.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2054,7 +2658,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.UseSkill("Anatomy");
         if (Truth(UO.WaitForTarget(3000)))
@@ -2072,6 +2676,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-targetpresent-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-targetpresent-uotargetpresent--uotargetpresent"></a>
+#### `UO.TargetPresent()` — `UO.TargetPresent()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-0#helper-08fc82ffa4885afa).
+- [`InjectionScript.Runtime.InjectionApiUO.IsTargeting`](DE-Runtime-Helpers-9#helper-9b373f1db195c12b): `IsTargeting()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "targetpresent": return new InjectionValue(IsTargeting());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-targettoobject"></a>
@@ -2083,7 +2712,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.TargetToObject(object? arg0);
+void UO.TargetToObject(object? objID);
 ```
 
 Reagiert sofort auf ein bereits aktives Serverzielobjekt serial.
@@ -2091,7 +2720,7 @@ Reagiert sofort auf ein bereits aktives Serverzielobjekt serial.
 <a name="uo-targettoobject-parameter"></a>
 ### Parameter
 
-- `ObjID` – Seriennummer/ID eines Elements oder Zeichens, einer Zahl oder einer Hex-/Dezimalzeichenfolge, self/backpack/lasttarget/lastobject oder gespeicherter Name AddObject. Das ist nicht type. Bevor Sie auf ein benanntes Objekt einwirken, prüfen Sie Exists; Ein nicht aufgelöster Alias ​​ergibt serial 0.
+- `objID` – Seriennummer/ID eines Elements oder Zeichens, einer Zahl oder einer Hex-/Dezimalzeichenfolge, self/backpack/lasttarget/lastobject oder gespeicherter Name AddObject. Das ist nicht type. Bevor Sie auf ein benanntes Objekt einwirken, prüfen Sie Exists; Ein nicht aufgelöster Alias ​​ergibt serial 0.
 
 <a name="uo-targettoobject-rückgabewert"></a>
 ### Rückgabewert
@@ -2148,8 +2777,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Der Befehl wird erst aufgerufen, nachdem der Anblick erscheint; Die Spielaktion kann dann mit einem Serverausfall enden.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.WaitForTarget(3000)))
     {
@@ -2175,7 +2804,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - In Ermangelung eines neuen Spielraums weckt die Herausforderung keine Vorfreude. Die Warteschlangenausgabe bleibt 0, es sei denn, ein anderes Skript hat sie geändert.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2192,7 +2821,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.CancelTarget();
         UO.TargetToObject("self");
@@ -2201,6 +2830,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-targettoobject-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-targettoobject-uotargettoobjectobjid--uotargettoobjectany"></a>
+#### `UO.TargetToObject(objID)` — `UO.TargetToObject(Any)`
+
+**Parameter:** `objID` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-A#helper-a5d9c9fbd6ef904b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TargetToObject`](DE-Runtime-Helpers-A#helper-a85a2a8befb4e862): `bridge.TargetToObject(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "targettoobject": bridge.TargetToObject(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2213,7 +2868,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.TargetToTile(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.TargetToTile(object? tile, object? x, object? y, object? z);
 ```
 
 Reagiert sofort mit Kachelkoordinaten auf ein bereits aktives Serverziel.
@@ -2221,12 +2876,9 @@ Reagiert sofort mit Kachelkoordinaten auf ein bereits aktives Serverziel.
 <a name="uo-targettotile-parameter"></a>
 ### Parameter
 
-- `Tile` – Grafik/type Kachel, 0..65535, nicht serial. Null gibt ein Koordinatenziel ohne angegebene Grafik an.
-- `X` – Welt-X-Koordinate auf der aktuellen Karte, 0..65535. Dies ist kein Bildschirmpixel oder eine Gump-Koordinate.
+- `tile` – Grafik/type Kachel, 0..65535, nicht serial. Null gibt ein Koordinatenziel ohne angegebene Grafik an.
 - `x` – Welt-X-Koordinate auf der aktuellen Karte, 0..65535. Dies ist kein Bildschirmpixel oder eine Gump-Koordinate.
-- `Y` – Welt-Y-Koordinate auf der aktuellen Karte, 0..65535.
 - `y` – Welt-Y-Koordinate auf der aktuellen Karte, 0..65535.
-- `Z` – Höhe des Spielpunkts, für ein Netzwerkziel verwenden Sie -128..127. Dabei handelt es sich nicht um einen Boden oder eine Geräteschicht.
 - `z` – Höhe des Spielpunkts, für ein Netzwerkziel verwenden Sie -128..127. Dabei handelt es sich nicht um einen Boden oder eine Geräteschicht.
 
 <a name="uo-targettotile-rückgabewert"></a>
@@ -2284,8 +2936,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Der Befehl wird erst aufgerufen, nachdem der Anblick erscheint; Die Spielaktion kann dann mit einem Serverausfall enden.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.WaitForTarget(3000)))
     {
@@ -2311,7 +2963,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - In Ermangelung eines neuen Spielraums weckt die Herausforderung keine Vorfreude. Die Warteschlangenausgabe bleibt 0, es sei denn, ein anderes Skript hat sie geändert.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2328,7 +2980,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.CancelTarget();
         UO.TargetToTile(0x0CCA, 1445, 1690, 0);
@@ -2337,6 +2989,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-targettotile-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-targettotile-uotargettotiletile-x-y-z--uotargettotileanyanyanyany"></a>
+#### `UO.TargetToTile(tile, x, y, z)` — `UO.TargetToTile(Any,Any,Any,Any)`
+
+**Parameter:** `tile` (Any), `x` (Any), `y` (Any), `z` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-2#helper-24ad0fd53c70d6a9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TargetToTile`](DE-Runtime-Helpers-7#helper-78aa6e9faffa305f): `bridge.TargetToTile(Arg(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "targettotile":
+
+                    bridge.TargetToTile(Arg(0), Arg(1), Arg(2), Arg(3)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2349,7 +3029,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.TargetToXYZ(object? arg0, object? arg1, object? arg2);
+void UO.TargetToXYZ(object? x, object? y, object? z);
 ```
 
 Reagiert sofort mit Kachelkoordinaten auf ein bereits aktives Serverziel.
@@ -2357,11 +3037,8 @@ Reagiert sofort mit Kachelkoordinaten auf ein bereits aktives Serverziel.
 <a name="uo-targettoxyz-parameter"></a>
 ### Parameter
 
-- `X` – Welt-X-Koordinate auf der aktuellen Karte, 0..65535. Dies ist kein Bildschirmpixel oder eine Gump-Koordinate.
 - `x` – Welt-X-Koordinate auf der aktuellen Karte, 0..65535. Dies ist kein Bildschirmpixel oder eine Gump-Koordinate.
-- `Y` – Welt-Y-Koordinate auf der aktuellen Karte, 0..65535.
 - `y` – Welt-Y-Koordinate auf der aktuellen Karte, 0..65535.
-- `Z` – Höhe des Spielpunkts, für ein Netzwerkziel verwenden Sie -128..127. Dabei handelt es sich nicht um einen Boden oder eine Geräteschicht.
 - `z` – Höhe des Spielpunkts, für ein Netzwerkziel verwenden Sie -128..127. Dabei handelt es sich nicht um einen Boden oder eine Geräteschicht.
 
 <a name="uo-targettoxyz-rückgabewert"></a>
@@ -2419,8 +3096,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Der Befehl wird erst aufgerufen, nachdem der Anblick erscheint; Die Spielaktion kann dann mit einem Serverausfall enden.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.WaitForTarget(3000)))
     {
@@ -2446,7 +3123,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - In Ermangelung eines neuen Spielraums weckt die Herausforderung keine Vorfreude. Die Warteschlangenausgabe bleibt 0, es sei denn, ein anderes Skript hat sie geändert.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2463,7 +3140,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.CancelTarget();
         UO.TargetToXYZ(1445, 1690, 0);
@@ -2472,6 +3149,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-targettoxyz-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-targettoxyz-uotargettoxyzx-y-z--uotargettoxyzanyanyany"></a>
+#### `UO.TargetToXYZ(x, y, z)` — `UO.TargetToXYZ(Any,Any,Any)`
+
+**Parameter:** `x` (Any), `y` (Any), `z` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-8#helper-8c27fea0507cb4b8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TargetToTile`](DE-Runtime-Helpers-7#helper-78aa6e9faffa305f): `bridge.TargetToTile(0, Arg(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "targettoxyz":
+
+                    bridge.TargetToTile(0, Arg(0), Arg(1), Arg(2)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2545,8 +3250,8 @@ UO.Print(Convert.ToString(UO.Targeting()));
 - CancelTarget löscht in diesem Client auch vorbereitete Antworten.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Targeting()))
     {
@@ -2568,7 +3273,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - TargetToObject reagiert nur auf das aktive Serverziel; Bei einem Timeout wird die Verzweigung nicht ausgeführt.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2585,7 +3290,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.UseSkill("Anatomy");
         if (Truth(UO.WaitForTarget(3000)))
@@ -2602,6 +3307,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-targeting-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-targeting-uotargeting--uotargeting"></a>
+#### `UO.Targeting()` — `UO.Targeting()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.IsTargeting`](DE-Runtime-Helpers-9#helper-9b373f1db195c12b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsTargeting`](DE-Runtime-Helpers-A#helper-a46e9004df627c9d): `bridge.IsTargeting()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int IsTargeting() => bridge.IsTargeting();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2699,7 +3429,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - Die numerische Form aktualisiert die Markierung wie die Zeichenfolgenform; TicksTarget hat keine Parameter.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2716,7 +3446,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var selfId = UO.Hex2Int(UO.GetSerial("self"));
         UO.WaitTargetObject(selfId);
@@ -2726,6 +3456,30 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-tickstarget-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-tickstarget-uotickstarget--uotickstarget"></a>
+#### `UO.TicksTarget()` — `UO.TicksTarget()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `int` / `Integer`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.TicksTarget`](DE-Runtime-Helpers-1#helper-1b7ec99ebaac6a6e).
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public int TicksTarget() => ticksTarget;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2738,7 +3492,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-dynamic UO.WaitForClientTargetResponse(object? arg0);
+dynamic UO.WaitForClientTargetResponse(object? maxWaitTimeMS);
 ```
 
 Wartet darauf, dass die lokale Auswahl ClientRequestObjectTarget/ClientRequestTileTarget abgeschlossen ist.
@@ -2746,7 +3500,7 @@ Wartet darauf, dass die lokale Auswahl ClientRequestObjectTarget/ClientRequestTi
 <a name="uo-waitforclienttargetresponse-parameter"></a>
 ### Parameter
 
-- `MaxWaitTimeMS` – Maximale Zeit in Millisekunden. 0 und negative Werte ergeben einen Scheck, ohne auf unbestimmte Zeit zu warten.
+- `maxWaitTimeMS` – Maximale Zeit in Millisekunden. 0 und negative Werte ergeben einen Scheck, ohne auf unbestimmte Zeit zu warten.
 
 <a name="uo-waitforclienttargetresponse-rückgabewert"></a>
 ### Rückgabewert
@@ -2814,8 +3568,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Typ, Koordinaten und serial sind separate Felder. In diesem Array gibt es keinen statischen Layer-Index.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClientRequestTileTarget();
     if (Truth(UO.WaitForClientTargetResponse(5000)))
@@ -2843,7 +3597,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Der Timeout wird in Millisekunden angegeben. Ein erfolgreiches Warten bedeutet eine Antwort, deren Inhalt gesondert geprüft werden muss.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2860,7 +3614,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClientRequestTileTarget();
         int ready = UO.WaitForClientTargetResponse(3000);
@@ -2881,6 +3635,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitforclienttargetresponse-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-waitforclienttargetresponse-uowaitforclienttargetresponsemaxwaittimems--uowaitforclienttargetresponseany"></a>
+#### `UO.WaitForClientTargetResponse(maxWaitTimeMS)` — `UO.WaitForClientTargetResponse(Any)`
+
+**Parameter:** `maxWaitTimeMS` (Any)
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-2#helper-20001757852bc73e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitForClientTargetResponse`](DE-Runtime-Helpers-A#helper-a69013b2bfee3b54): `bridge.WaitForClientTargetResponse(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "waitforclienttargetresponse": return new InjectionValue(bridge.WaitForClientTargetResponse(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-waitfortarget"></a>
@@ -2892,7 +3672,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-dynamic UO.WaitForTarget(object? arg0);
+dynamic UO.WaitForTarget(object? maxWaitTimeMS);
 ```
 
 Wartet darauf, dass der aktive Zielcursor innerhalb des Timeouts erscheint.
@@ -2900,7 +3680,7 @@ Wartet darauf, dass der aktive Zielcursor innerhalb des Timeouts erscheint.
 <a name="uo-waitfortarget-parameter"></a>
 ### Parameter
 
-- `MaxWaitTimeMS` – Maximale Wartezeit in Millisekunden. Null- und negative Werte ergeben eine sofortige Prüfung; Es ist kein endloses Warten.
+- `maxWaitTimeMS` – Maximale Wartezeit in Millisekunden. Null- und negative Werte ergeben eine sofortige Prüfung; Es ist kein endloses Warten.
 
 <a name="uo-waitfortarget-rückgabewert"></a>
 ### Rückgabewert
@@ -2959,8 +3739,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - bereit - 1 oder 0; Es gibt keine lange Pause.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ready = UO.WaitForTarget(0);
     UO.Print(Convert.ToString(ready));
@@ -2977,7 +3757,7 @@ async Task<object?> RunScenarioAsync()
 - Das Fehlen einer Sicht kann bedeuten, dass die Aktion fehlgeschlagen ist oder automatisch ausgeführt wird: Überprüfen Sie das Spielprotokoll.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2994,7 +3774,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.WaitForTarget(500) == 0))
         {
@@ -3009,6 +3789,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitfortarget-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-waitfortarget-uowaitfortargetmaxwaittimems--uowaitfortargetany"></a>
+#### `UO.WaitForTarget(maxWaitTimeMS)` — `UO.WaitForTarget(Any)`
+
+**Parameter:** `maxWaitTimeMS` (Any)
+
+**Ergebnis:** `dynamic` / `Any`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-6#helper-65df593943a129e2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitUntilTargeting`](DE-Runtime-Helpers-A#helper-ace2f0e0c4f1f2b4): `bridge.WaitUntilTargeting(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "waitfortarget": return new InjectionValue(bridge.WaitUntilTargeting(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-waittarget"></a>
@@ -3020,13 +3826,13 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.WaitTarget(object? arg0);
-void UO.WaitTarget(object? arg0, object? arg1);
-void UO.WaitTarget(object? arg0, object? arg1, object? arg2);
-void UO.WaitTarget(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.WaitTarget(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-void UO.WaitTarget(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-void UO.WaitTarget(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+void UO.WaitTarget(object? target);
+void UO.WaitTarget(object? target, object? @type);
+void UO.WaitTarget(object? target, object? @type, object? color);
+void UO.WaitTarget(object? target, object? @type, object? color, object? distance);
+void UO.WaitTarget(object? target, object? @type, object? color, object? distance, object? notoriety);
+void UO.WaitTarget(object? target, object? @type, object? color, object? distance, object? notoriety, object? nearest);
+void UO.WaitTarget(object? target, object? @type, object? color, object? distance, object? notoriety, object? nearest, object? maxZ);
 ```
 
 Platziert serial in der Warteschlange der nächsten Zielanforderung oder wählt mithilfe von Filtern ein Ziel aus.
@@ -3089,8 +3895,8 @@ UO.WaitTarget("self");
 - Bei der Suche werden self, serial=0, reguläre Ignorierlisten und ausgewählte benannte type-Filter ausgeschlossen; Duplikate werden entfernt. Direkt positiv serial passiert diese Filter nicht.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.WaitTarget(0, -1, -1, 10, 3, true, 20);
     return null;
@@ -3105,7 +3911,7 @@ async Task<object?> RunScenarioAsync()
 - Die Suche liest nur geladene Objekte. Keine Übereinstimmungen/ungültige Sentinel-Nachricht und CancelNextTarget. Eine erfolgreiche Auswahl ruft WaitTargetObject auf und aktualisiert TicksTarget. WaitTarget selbst verwendet das Element nicht, öffnet das Ziel nicht und wartet nicht darauf, dass der Server es verarbeitet.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3122,7 +3928,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitTarget("lasttarget");
         UO.Print(UO.Waiting());
@@ -3131,6 +3937,203 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittarget-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-waittarget-uowaittargettarget--uowaittargetany"></a>
+#### `UO.WaitTarget(target)` — `UO.WaitTarget(Any)`
+
+**Parameter:** `target` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](DE-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](DE-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitTarget(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waittarget-uowaittargettarget-type--uowaittargetanyany"></a>
+#### `UO.WaitTarget(target, type)` — `UO.WaitTarget(Any,Any)`
+
+**Parameter:** `target` (Any), `type` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](DE-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](DE-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitTarget(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waittarget-uowaittargettarget-type-color--uowaittargetanyanyany"></a>
+#### `UO.WaitTarget(target, type, color)` — `UO.WaitTarget(Any,Any,Any)`
+
+**Parameter:** `target` (Any), `type` (Any), `color` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](DE-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](DE-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitTarget(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waittarget-uowaittargettarget-type-color-distance--uowaittargetanyanyanyany"></a>
+#### `UO.WaitTarget(target, type, color, distance)` — `UO.WaitTarget(Any,Any,Any,Any)`
+
+**Parameter:** `target` (Any), `type` (Any), `color` (Any), `distance` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](DE-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](DE-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitTarget(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waittarget-uowaittargettarget-type-color-distance-notoriety--uowaittargetanyanyanyanyany"></a>
+#### `UO.WaitTarget(target, type, color, distance, notoriety)` — `UO.WaitTarget(Any,Any,Any,Any,Any)`
+
+**Parameter:** `target` (Any), `type` (Any), `color` (Any), `distance` (Any), `notoriety` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](DE-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](DE-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitTarget(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waittarget-uowaittargettarget-type-color-distance-notoriety-nearest--uowaittargetanyanyanyanyanyany"></a>
+#### `UO.WaitTarget(target, type, color, distance, notoriety, nearest)` — `UO.WaitTarget(Any,Any,Any,Any,Any,Any)`
+
+**Parameter:** `target` (Any), `type` (Any), `color` (Any), `distance` (Any), `notoriety` (Any), `nearest` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](DE-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](DE-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitTarget(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waittarget-uowaittargettarget-type-color-distance-notoriety-nearest-maxz--uowaittargetanyanyanyanyanyanyany"></a>
+#### `UO.WaitTarget(target, type, color, distance, notoriety, nearest, maxZ)` — `UO.WaitTarget(Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameter:** `target` (Any), `type` (Any), `color` (Any), `distance` (Any), `notoriety` (Any), `nearest` (Any), `maxZ` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](DE-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](DE-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
+
+Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitTarget(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3143,8 +4146,8 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.WaitTargetGround(object? arg0);
-void UO.WaitTargetGround(object? arg0, object? arg1);
+void UO.WaitTargetGround(object? @type);
+void UO.WaitTargetGround(object? @type, object? color);
 ```
 
 Sucht nach einem Element bei graphic/hue und platziert es in der Warteschlange des nächsten Ziels.
@@ -3202,8 +4205,8 @@ UO.WaitTargetGround("0x0E21");
 - Geltungsbereich: ground/Containerselektor 1 ohne rekursive Suche. Bridge.FindType gibt das gefundene serial zurück; wenn serial>0 Brücke.WaitTargetObject aufgerufen wird. Diese Methoden aktualisieren die Laufzeit TicksTarget nicht direkt.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.WaitTargetGround("0x0E21", -1);
     return null;
@@ -3218,7 +4221,7 @@ async Task<object?> RunScenarioAsync()
 - Kein Artikel – Nachricht und CancelNextTarget. Die Suche kann das allgemeine FindItem/FoundItems ändern; Der Befehl verwendet das gefundene Element nicht und wartet nicht auf den Cursor.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3235,7 +4238,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitTargetGround("0x0E21", -1);
         UO.Print(UO.Waiting());
@@ -3244,6 +4247,73 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittargetground-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-waittargetground-uowaittargetgroundtype--uowaittargetgroundany"></a>
+#### `UO.WaitTargetGround(type)` — `UO.WaitTargetGround(Any)`
+
+**Parameter:** `type` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetGround`](DE-Runtime-Helpers-2#helper-2b069287c7aaf367).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetGround`](DE-Runtime-Helpers-C#helper-c58b187a00fd3fc5): `WaitTargetGround(type, new InjectionValue(-1))`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetGround(InjectionValue type) => WaitTargetGround(type, new InjectionValue(-1));
+```
+
+<a name="uo-waittargetground-uowaittargetgroundtype-color--uowaittargetgroundanyany"></a>
+#### `UO.WaitTargetGround(type, color)` — `UO.WaitTargetGround(Any,Any)`
+
+**Parameter:** `type` (Any), `color` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetGround`](DE-Runtime-Helpers-C#helper-c58b187a00fd3fc5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](DE-Runtime-Helpers-0#helper-045e1b40d9b8d484): `bridge.FindType(ResolveType(type), NumberConversions.ToInt(color), 1, -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](DE-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](DE-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("No ground item found. Next target request will be canceled")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelNextTarget`](DE-Runtime-Helpers-1#helper-144c9f8a441eb698): `bridge.CancelNextTarget()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitTargetObject`](DE-Runtime-Helpers-8#helper-8632242dbf20d835): `bridge.WaitTargetObject(item)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetGround(InjectionValue type, InjectionValue color)
+
+        {
+
+            int item = bridge.FindType(ResolveType(type), NumberConversions.ToInt(color), 1, -1, false);
+
+            if (item <= 0)
+
+            {
+
+                SystemMessage("No ground item found. Next target request will be canceled");
+
+                bridge.CancelNextTarget();
+
+            }
+
+            else
+
+                bridge.WaitTargetObject(item);
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3317,8 +4387,8 @@ UO.WaitTargetLast();
 - Die Exists-Prüfung filtert ein unbekanntes Objekt heraus; Die Wahl des Objekttyps und die Gültigkeit der Fähigkeit bleiben Skriptbedingungen.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("lasttarget")))
     {
@@ -3342,7 +4412,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CancelWaitTarget hebt die Vorbereitung auf, ohne das bereits geöffnete benutzerdefinierte Fadenkreuz zu schließen.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3359,7 +4429,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitTargetLast();
         if (Truth(UO.IsWaitTargetActive()))
@@ -3374,6 +4444,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittargetlast-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-waittargetlast-uowaittargetlast--uowaittargetlast"></a>
+#### `UO.WaitTargetLast()` — `UO.WaitTargetLast()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetLast`](DE-Runtime-Helpers-9#helper-9343a34c9dfd2c69).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](DE-Runtime-Helpers-2#helper-2ffb92e92dd69aeb): `WaitTargetObject("lasttarget")`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetLast() => WaitTargetObject("lasttarget");
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-waittargetobject"></a>
@@ -3385,8 +4480,8 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.WaitTargetObject(object? arg0);
-void UO.WaitTargetObject(object? arg0, object? arg1);
+void UO.WaitTargetObject(object? objID);
+void UO.WaitTargetObject(object? id1, object? id2);
 ```
 
 Bereitet eine oder zwei aufeinanderfolgende serial-Antworten auf Server-Sichtungen vor.
@@ -3394,8 +4489,8 @@ Bereitet eine oder zwei aufeinanderfolgende serial-Antworten auf Server-Sichtung
 <a name="uo-waittargetobject-parameter"></a>
 ### Parameter
 
-- `id` – Seriennummer/ID eines Elements oder Zeichens, einer Zahl oder einer Hex-/Dezimalzeichenfolge, self/backpack/lasttarget/lastobject oder gespeicherter Name AddObject. Das ist nicht type. Bevor Sie auf ein benanntes Objekt einwirken, prüfen Sie Exists; Ein nicht aufgelöster Alias ​​ergibt serial 0. Ein einzelnes Argument spezifiziert ein Ziel. Die numerischen und Zeichenfolgenformen aktualisieren TicksTarget auf die gleiche Weise.
-- `ObjID` – Seriennummer/ID eines Elements oder Zeichens, einer Zahl oder einer Hex-/Dezimalzeichenfolge, self/backpack/lasttarget/lastobject oder gespeicherter Name AddObject. Das ist nicht type. Bevor Sie auf ein benanntes Objekt einwirken, prüfen Sie Exists; Ein nicht aufgelöster Alias ​​ergibt serial 0. Ein einzelnes Argument spezifiziert ein Ziel. Die numerischen und Zeichenfolgenformen aktualisieren TicksTarget auf die gleiche Weise.
+- `objID / id1 / id2` – Seriennummer/ID eines Elements oder Zeichens, einer Zahl oder einer Hex-/Dezimalzeichenfolge, self/backpack/lasttarget/lastobject oder gespeicherter Name AddObject. Das ist nicht type. Bevor Sie auf ein benanntes Objekt einwirken, prüfen Sie Exists; Ein nicht aufgelöster Alias ​​ergibt serial 0. Ein einzelnes Argument spezifiziert ein Ziel. Die numerischen und Zeichenfolgenformen aktualisieren TicksTarget auf die gleiche Weise.
+- `objID` – Seriennummer/ID eines Elements oder Zeichens, einer Zahl oder einer Hex-/Dezimalzeichenfolge, self/backpack/lasttarget/lastobject oder gespeicherter Name AddObject. Das ist nicht type. Bevor Sie auf ein benanntes Objekt einwirken, prüfen Sie Exists; Ein nicht aufgelöster Alias ​​ergibt serial 0. Ein einzelnes Argument spezifiziert ein Ziel. Die numerischen und Zeichenfolgenformen aktualisieren TicksTarget auf die gleiche Weise.
 - `id1` – Seriennummer/ID eines Elements oder Zeichens, einer Zahl oder einer Hex-/Dezimalzeichenfolge, self/backpack/lasttarget/lastobject oder gespeicherter Name AddObject. Das ist nicht type. Bevor Sie auf ein benanntes Objekt einwirken, prüfen Sie Exists; Ein nicht aufgelöster Alias ​​ergibt serial 0. Das erste Ziel des Formulars besteht aus zwei Zeilen.
 - `id2` – Seriennummer/ID eines Elements oder Zeichens, einer Zahl oder einer Hex-/Dezimalzeichenfolge, self/backpack/lasttarget/lastobject oder gespeicherter Name AddObject. Das ist nicht type. Bevor Sie auf ein benanntes Objekt einwirken, prüfen Sie Exists; Ein nicht aufgelöster Alias ​​ergibt serial 0. Der zweite Zweck des Formulars besteht darin, zwei Zeilen zu verwenden. gilt für den nächsten Einzelbereich.
 
@@ -3452,8 +4547,8 @@ UO.UseSkill("Anatomy");
 - Hier wurde gerade das Ziel vorbereitet. Der nächste Schritt des Skripts sollte eine Aktion aufrufen, die tatsächlich ein Ziel erwartet.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var objectId = 0x40001234;
     if (Truth(UO.Exists(objectId)))
@@ -3477,7 +4572,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Der erste Server-Anblick verwendet den ersten, der zweite den zweiten. Nur für Action mit zwei aufeinanderfolgenden Visierungen geeignet; Löschen Sie ein unnötiges zweites Ziel, bevor Sie eine weitere Aktion ausführen.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3494,7 +4589,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var first = UO.GetSerial("source");
         var second = UO.GetSerial("destination");
@@ -3511,6 +4606,68 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittargetobject-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-waittargetobject-uowaittargetobjectobjid--uowaittargetobjectany"></a>
+#### `UO.WaitTargetObject(objID)` — `UO.WaitTargetObject(Any)`
+
+**Parameter:** `objID` (Any/String)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-8#helper-87940edd095a8ce0).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](DE-Runtime-Helpers-0#helper-07761552562c6d2e): `WaitTargetObject(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "waittargetobject": WaitTargetObject(Arg(0)); return InjectionValue.Unit;
+```
+
+<a name="uo-waittargetobject-uowaittargetobjectobjid--uowaittargetobjectstring"></a>
+#### `UO.WaitTargetObject(objID)` — `UO.WaitTargetObject(String)`
+
+**Parameter:** `objID` (Any/String)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](DE-Runtime-Helpers-2#helper-2ffb92e92dd69aeb).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](DE-Runtime-Helpers-0#helper-07761552562c6d2e): `WaitTargetObject(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetObject(string id) => WaitTargetObject(GetObject(id));
+```
+
+<a name="uo-waittargetobject-uowaittargetobjectid1-id2--uowaittargetobjectstringstring"></a>
+#### `UO.WaitTargetObject(id1, id2)` — `UO.WaitTargetObject(String,String)`
+
+**Parameter:** `id1` (String), `id2` (String)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](DE-Runtime-Helpers-B#helper-bc82b8d5576134d1).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](DE-Runtime-Helpers-7#helper-781ec0078ea6e9dd): `WaitTargetObject(GetObject(id1), GetObject(id2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id1)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetObject(string id1, string id2) => WaitTargetObject(GetObject(id1), GetObject(id2));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-waittargetobjecttype"></a>
@@ -3522,8 +4679,8 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.WaitTargetObjectType(object? arg0, object? arg1);
-void UO.WaitTargetObjectType(object? arg0, object? arg1, object? arg2);
+void UO.WaitTargetObjectType(object? id, object? @type);
+void UO.WaitTargetObjectType(object? id, object? @type, object? color);
 ```
 
 Bereitet zwei aufeinanderfolgende Ziele vor: ein bestimmtes Objekt und ein gefundenes Objekt auf dem Boden.
@@ -3582,8 +4739,8 @@ UO.WaitTargetObjectType("self", "0x0E21");
 - Ermöglicht zuerst serial bis GetObject; die zweite sucht nach FindType(type,color,1,-1,false). Wenn beide positiv sind, wird „bridge.WaitTargetObject(first,second)“ aufgerufen. Die Reihenfolge der Ziele bleibt erhalten.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.WaitTargetObjectType("lasttarget", "0x0E21", -1);
     return null;
@@ -3598,7 +4755,7 @@ async Task<object?> RunScenarioAsync()
 - Wenn mindestens ein Ziel fehlt/nicht positiv ist – Meldung und CancelNextTarget, werden beide Ziele nicht gesetzt. Der Zweig aktualisiert TicksTarget nicht und verwendet das Element nicht.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3615,7 +4772,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitTargetObjectType("self", "0x0E21", -1);
         UO.Print(UO.Waiting());
@@ -3624,6 +4781,78 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittargetobjecttype-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-waittargetobjecttype-uowaittargetobjecttypeid-type--uowaittargetobjecttypeanyany"></a>
+#### `UO.WaitTargetObjectType(id, type)` — `UO.WaitTargetObjectType(Any,Any)`
+
+**Parameter:** `id` (Any), `type` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObjectType`](DE-Runtime-Helpers-4#helper-4765b1a464e17a90).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObjectType`](DE-Runtime-Helpers-8#helper-8cc3fe90ea182ad3): `WaitTargetObjectType(id, type, new InjectionValue(-1))`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetObjectType(InjectionValue id, InjectionValue type)
+
+            => WaitTargetObjectType(id, type, new InjectionValue(-1));
+```
+
+<a name="uo-waittargetobjecttype-uowaittargetobjecttypeid-type-color--uowaittargetobjecttypeanyanyany"></a>
+#### `UO.WaitTargetObjectType(id, type, color)` — `UO.WaitTargetObjectType(Any,Any,Any)`
+
+**Parameter:** `id` (Any), `type` (Any), `color` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObjectType`](DE-Runtime-Helpers-8#helper-8cc3fe90ea182ad3).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](DE-Runtime-Helpers-0#helper-045e1b40d9b8d484): `bridge.FindType(ResolveType(type), NumberConversions.ToInt(color), 1, -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](DE-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](DE-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("UO.WaitTargetObjectType: object or ground item not found")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelNextTarget`](DE-Runtime-Helpers-1#helper-144c9f8a441eb698): `bridge.CancelNextTarget()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitTargetObject`](DE-Runtime-Helpers-F#helper-f8090edc466b00b8): `bridge.WaitTargetObject(first, second)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetObjectType(InjectionValue id, InjectionValue type, InjectionValue color)
+
+        {
+
+            int first = GetObject(id);
+
+            int second = bridge.FindType(ResolveType(type), NumberConversions.ToInt(color), 1, -1, false);
+
+            if (first <= 0 || second <= 0)
+
+            {
+
+                SystemMessage("UO.WaitTargetObjectType: object or ground item not found");
+
+                bridge.CancelNextTarget();
+
+                return;
+
+            }
+
+            bridge.WaitTargetObject(first, second);
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3697,8 +4926,8 @@ UO.WaitTargetSelf();
 - Die Exists-Prüfung filtert ein unbekanntes Objekt heraus; Die Wahl des Objekttyps und die Gültigkeit der Fähigkeit bleiben Skriptbedingungen.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("self")))
     {
@@ -3722,7 +4951,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CancelWaitTarget hebt die Vorbereitung auf, ohne das bereits geöffnete benutzerdefinierte Fadenkreuz zu schließen.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3739,7 +4968,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitTargetSelf();
         if (Truth(UO.IsWaitTargetActive()))
@@ -3754,6 +4983,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittargetself-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-waittargetself-uowaittargetself--uowaittargetself"></a>
+#### `UO.WaitTargetSelf()` — `UO.WaitTargetSelf()`
+
+**Parameter:** Keine Parameter.
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetSelf`](DE-Runtime-Helpers-D#helper-d4c5fc651b84da08).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](DE-Runtime-Helpers-2#helper-2ffb92e92dd69aeb): `WaitTargetObject("self")`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetSelf() => WaitTargetObject("self");
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-waittargettile"></a>
@@ -3765,9 +5019,9 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.WaitTargetTile(object? arg0);
-void UO.WaitTargetTile(object? arg0, object? arg1, object? arg2);
-void UO.WaitTargetTile(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.WaitTargetTile(object? selector);
+void UO.WaitTargetTile(object? x, object? y, object? z);
+void UO.WaitTargetTile(object? @type, object? x, object? y, object? z);
 ```
 
 Bereitet ein Koordinatenziel mit optionalen Kachelgrafiken vor.
@@ -3777,11 +5031,8 @@ Bereitet ein Koordinatenziel mit optionalen Kachelgrafiken vor.
 
 - `selector` – Nur in Ein-Argument-Form: die Zeichenfolge „lasttile“, die den gespeicherten Punkt wiederholt.
 - `type` – Grafik/type Kachel, 0..65535, nicht serial. Null gibt ein Koordinatenziel ohne angegebene Grafik an. Präsens in Form mit vier Argumenten; in der Form x/y/z ist gleich 0.
-- `X` – Welt-X-Koordinate auf der aktuellen Karte, 0..65535. Dies ist kein Bildschirmpixel oder eine Gump-Koordinate.
 - `x` – Welt-X-Koordinate auf der aktuellen Karte, 0..65535. Dies ist kein Bildschirmpixel oder eine Gump-Koordinate.
-- `Y` – Welt-Y-Koordinate auf der aktuellen Karte, 0..65535.
 - `y` – Welt-Y-Koordinate auf der aktuellen Karte, 0..65535.
-- `Z` – Höhe des Spielpunkts, für ein Netzwerkziel verwenden Sie -128..127. Dabei handelt es sich nicht um einen Boden oder eine Geräteschicht.
 - `z` – Höhe des Spielpunkts, für ein Netzwerkziel verwenden Sie -128..127. Dabei handelt es sich nicht um einen Boden oder eine Geräteschicht.
 
 <a name="uo-waittargettile-rückgabewert"></a>
@@ -3836,8 +5087,8 @@ UO.WaitTargetTile(1445, 1690, 0);
 - Grafik und Koordinaten müssen das gewünschte Kartenobjekt beschreiben; Der Server prüft die Gültigkeit des Ziels.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.CancelWaitTarget();
     UO.WaitTargetTile(0x0CCA, 1445, 1690, 0);
@@ -3854,7 +5105,7 @@ async Task<object?> RunScenarioAsync()
 - Es werden die letzten Felder der Kachel in TargetManager verwendet. Vor der ersten Wahl können sie Null sein: Wählen Sie zunächst den gewünschten Punkt im Spiel aus. Mit drei oder vier Argumenten können Sie es explizit festlegen.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3871,13 +5122,123 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitTargetTile("lasttile");
         return null;
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittargettile-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-waittargettile-uowaittargettileselector--uowaittargettileany"></a>
+#### `UO.WaitTargetTile(selector)` — `UO.WaitTargetTile(Any)`
+
+**Parameter:** `selector` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetTile`](DE-Runtime-Helpers-8#helper-8ab9f78c6f8a4f9f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTile`](DE-Runtime-Helpers-6#helper-6b1024548571bd2e): `bridge.LastTile()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](DE-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("UO.WaitTargetTile: lasttile is unavailable; next target request canceled.")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelNextTarget`](DE-Runtime-Helpers-1#helper-144c9f8a441eb698): `bridge.CancelNextTarget()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitTargetTile`](DE-Runtime-Helpers-0#helper-0272bb374f8ce9dc): `bridge.WaitTargetTile(tile[0], tile[1], tile[2], tile[3])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](DE-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetTile(InjectionValue selector)
+
+        {
+
+            string name = selector.Kind == InjectionValueKind.String
+
+                ? (selector.String ?? string.Empty).Trim()
+
+                : string.Empty;
+
+            if (!name.Equals("lasttile", StringComparison.OrdinalIgnoreCase))
+
+                throw new NativeSubrutineException("UO.WaitTargetTile(one argument) accepts only 'lasttile'.");
+
+
+
+            int[] tile = bridge.LastTile() ?? Array.Empty<int>();
+
+            if (tile.Length < 4)
+
+            {
+
+                SystemMessage("UO.WaitTargetTile: lasttile is unavailable; next target request canceled.");
+
+                bridge.CancelNextTarget();
+
+                return;
+
+            }
+
+            bridge.WaitTargetTile(tile[0], tile[1], tile[2], tile[3]);
+
+            ticksTarget = Timer();
+
+        }
+```
+
+<a name="uo-waittargettile-uowaittargettilex-y-z--uowaittargettileanyanyany"></a>
+#### `UO.WaitTargetTile(x, y, z)` — `UO.WaitTargetTile(Any,Any,Any)`
+
+**Parameter:** `x` (Any), `y` (Any), `z` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetTile`](DE-Runtime-Helpers-C#helper-cbbadbdf9fb639ac).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetTile`](DE-Runtime-Helpers-A#helper-a9bda87af54bd258): `WaitTargetTile(new InjectionValue(0), x, y, z)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetTile(InjectionValue x, InjectionValue y, InjectionValue z)
+
+            => WaitTargetTile(new InjectionValue(0), x, y, z);
+```
+
+<a name="uo-waittargettile-uowaittargettiletype-x-y-z--uowaittargettileanyanyanyany"></a>
+#### `UO.WaitTargetTile(type, x, y, z)` — `UO.WaitTargetTile(Any,Any,Any,Any)`
+
+**Parameter:** `type` (Any), `x` (Any), `y` (Any), `z` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetTile`](DE-Runtime-Helpers-A#helper-a9bda87af54bd258).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitTargetTile`](DE-Runtime-Helpers-0#helper-0272bb374f8ce9dc): `bridge.WaitTargetTile(ResolveType(type), NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(z))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](DE-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](DE-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetTile(InjectionValue type, InjectionValue x, InjectionValue y, InjectionValue z)
+
+        {
+
+            bridge.WaitTargetTile(ResolveType(type), NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(z));
+
+            ticksTarget = Timer();
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3890,8 +5251,8 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.WaitTargetType(object? arg0);
-void UO.WaitTargetType(object? arg0, object? arg1);
+void UO.WaitTargetType(object? @type);
+void UO.WaitTargetType(object? @type, object? color);
 ```
 
 Sucht nach einem Element bei graphic/hue und platziert es in der Warteschlange des nächsten Ziels.
@@ -3949,8 +5310,8 @@ UO.WaitTargetType("0x0E21");
 - Geltungsbereich: Rucksack mit rekursiver Suche. Bridge.FindType gibt das gefundene serial zurück; wenn serial>0 Brücke.WaitTargetObject aufgerufen wird. Diese Methoden aktualisieren die Laufzeit TicksTarget nicht direkt.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.WaitTargetType("0x0E21", -1);
     return null;
@@ -3965,7 +5326,7 @@ async Task<object?> RunScenarioAsync()
 - Kein Artikel – Nachricht und CancelNextTarget. Die Suche kann das allgemeine FindItem/FoundItems ändern; Der Befehl verwendet das gefundene Element nicht und wartet nicht auf den Cursor.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3982,7 +5343,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitTargetType("0x0E21", -1);
         UO.Print(UO.Waiting());
@@ -3991,6 +5352,53 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittargettype-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-waittargettype-uowaittargettypetype--uowaittargettypeany"></a>
+#### `UO.WaitTargetType(type)` — `UO.WaitTargetType(Any)`
+
+**Parameter:** `type` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetType`](DE-Runtime-Helpers-0#helper-0ea55e88db2a87cd).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetType`](DE-Runtime-Helpers-4#helper-4cb2d937f897bccb): `WaitTargetType(ResolveType(type), -1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](DE-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetType(InjectionValue type) => WaitTargetType(ResolveType(type), -1);
+```
+
+<a name="uo-waittargettype-uowaittargettypetype-color--uowaittargettypeanyany"></a>
+#### `UO.WaitTargetType(type, color)` — `UO.WaitTargetType(Any,Any)`
+
+**Parameter:** `type` (Any), `color` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetType`](DE-Runtime-Helpers-B#helper-b15f43fecd5b6920).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetType`](DE-Runtime-Helpers-4#helper-4cb2d937f897bccb): `WaitTargetType(ResolveType(type), NumberConversions.ToInt(color))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](DE-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetType(InjectionValue type, InjectionValue color)
+
+            => WaitTargetType(ResolveType(type), NumberConversions.ToInt(color));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4003,7 +5411,7 @@ class ScriptScenario
 ### C#-Signaturen
 
 ```csharp
-void UO.WaitTargetXYZ(object? arg0, object? arg1, object? arg2);
+void UO.WaitTargetXYZ(object? x, object? y, object? z);
 ```
 
 Bereitet ein Koordinatenziel mit graphic=0 für die nächste Serversicht vor.
@@ -4011,11 +5419,8 @@ Bereitet ein Koordinatenziel mit graphic=0 für die nächste Serversicht vor.
 <a name="uo-waittargetxyz-parameter"></a>
 ### Parameter
 
-- `X` – Welt-X-Koordinate auf der aktuellen Karte, 0..65535. Dies ist kein Bildschirmpixel oder eine Gump-Koordinate.
 - `x` – Welt-X-Koordinate auf der aktuellen Karte, 0..65535. Dies ist kein Bildschirmpixel oder eine Gump-Koordinate.
-- `Y` – Welt-Y-Koordinate auf der aktuellen Karte, 0..65535.
 - `y` – Welt-Y-Koordinate auf der aktuellen Karte, 0..65535.
-- `Z` – Höhe des Spielpunkts, für ein Netzwerkziel verwenden Sie -128..127. Dabei handelt es sich nicht um einen Boden oder eine Geräteschicht.
 - `z` – Höhe des Spielpunkts, für ein Netzwerkziel verwenden Sie -128..127. Dabei handelt es sich nicht um einen Boden oder eine Geräteschicht.
 
 <a name="uo-waittargetxyz-rückgabewert"></a>
@@ -4069,8 +5474,8 @@ UO.WaitTargetXYZ(1445, 1690, 0);
 - Dies ist ein Koordinatenziel, kein object-Ziel auf dem serial des Charakters. Für Letzteres benötigen Sie WaitTargetSelf.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = UO.GetX();
     var y = UO.GetY();
@@ -4089,7 +5494,7 @@ async Task<object?> RunScenarioAsync()
 - Wenn kein geeignetes Werkzeug verfügbar ist, entfernen Sie das Präparat über CancelWaitTarget, bevor Sie mit einer anderen Aktion fortfahren.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4106,7 +5511,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.CancelWaitTarget();
         UO.WaitTargetXYZ(1445, 1690, 0);
@@ -4115,3 +5520,28 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittargetxyz-implementierung-des-befehls"></a>
+### Implementierung des Befehls
+
+C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
+
+<a name="uo-waittargetxyz-uowaittargetxyzx-y-z--uowaittargetxyzanyanyany"></a>
+#### `UO.WaitTargetXYZ(x, y, z)` — `UO.WaitTargetXYZ(Any,Any,Any)`
+
+**Parameter:** `x` (Any), `y` (Any), `z` (Any)
+
+**Ergebnis:** `void` / `Unit`.
+
+**Beim Aufruf:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-C#helper-cef153fea5fceef5).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetTile`](DE-Runtime-Helpers-A#helper-a9bda87af54bd258): `WaitTargetTile(new InjectionValue(0), arguments[0], arguments[1], arguments[2])`.
+
+Interner Implementierungscode; kein eigenständiges Skript.
+
+```csharp INTERNALIMPLEMENTATION
+case "waittargetxyz": WaitTargetTile(new InjectionValue(0), arguments[0], arguments[1], arguments[2]); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

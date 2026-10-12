@@ -13,8 +13,8 @@ Cerca e attendi messaggi, indici di riga, ora, colore e autore serial. Separa le
 | Journal | [UO.Journal](IT-UO-Topic-journal#uo-journal) |
 | InJournal | [UO.InJournal](IT-UO-Topic-journal#uo-injournal) |
 | InJournalBetweenTimes | [UO.InJournalBetweenTimes](IT-UO-Topic-journal#uo-injournalbetweentimes) |
-| WaitJournalLine | [UO.WaitJournalLine](IT-UO-Topic-journal#uo-waitjournalline) |
-| System Journal | [UO.AddToSystemJournal](IT-UO-Topic-journal#uo-addtosystemjournal) · [UO.AddToSystemJournalEx](IT-UO-Topic-journal#uo-addtosystemjournalex) · [UO.ClearSystemJournal](IT-UO-Topic-journal#uo-clearsystemjournal) · [UO.WaitJournalLineSystem](IT-UO-Topic-journal#uo-waitjournallinesystem) |
+| WaitJournalLine | [UO.WaitJournalLine](IT-UO-Topic-journal-Part-2#uo-waitjournalline) |
+| System Journal | [UO.AddToSystemJournal](IT-UO-Topic-journal#uo-addtosystemjournal) · [UO.AddToSystemJournalEx](IT-UO-Topic-journal#uo-addtosystemjournalex) · [UO.ClearSystemJournal](IT-UO-Topic-journal#uo-clearsystemjournal) · [UO.WaitJournalLineSystem](IT-UO-Topic-journal-Part-2#uo-waitjournallinesystem) |
 | Journal Ignore | [UO.AddJournalIgnore](IT-UO-Topic-journal#uo-addjournalignore) · [UO.ClearJournalIgnore](IT-UO-Topic-journal#uo-clearjournalignore) |
 | Journal Color | [UO.JournalColor](IT-UO-Topic-journal#uo-journalcolor) · [UO.GetJournalColor](IT-UO-Topic-journal#uo-getjournalcolor) |
 | Journal Serial | [UO.JournalSerial](IT-UO-Topic-journal#uo-journalserial) · [UO.GetJournalSerial](IT-UO-Topic-journal#uo-getjournalserial) |
@@ -30,7 +30,7 @@ Cerca e attendi messaggi, indici di riga, ora, colore e autore serial. Separa le
 
 ### Waiting
 
-[UO.WaitJournalLine](IT-UO-Topic-journal#uo-waitjournalline) · [UO.WaitJournalLineSystem](IT-UO-Topic-journal#uo-waitjournallinesystem) · [UO.WaitingForJournalText](IT-UO-Topic-journal#uo-waitingforjournaltext)
+[UO.WaitJournalLine](IT-UO-Topic-journal-Part-2#uo-waitjournalline) · [UO.WaitJournalLineSystem](IT-UO-Topic-journal-Part-2#uo-waitjournallinesystem) · [UO.WaitingForJournalText](IT-UO-Topic-journal-Part-2#uo-waitingforjournaltext)
 
 ### Sistema Journal
 
@@ -69,7 +69,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.WaitJournalLine
 
-[Parametri, risultato e tutti gli scenari](IT-UO-Topic-journal#uo-waitjournalline)
+[Parametri, risultato e tutti gli scenari](IT-UO-Topic-journal-Part-2#uo-waitjournalline)
 
 ```csharp
 var started = Now();
@@ -86,6 +86,10 @@ else
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
+## Parti del riferimento
+
+[1](IT-UO-Topic-journal) · [2](IT-UO-Topic-journal-Part-2)
+
 ## Riferimento completo dei comandi
 
 ---
@@ -99,7 +103,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### Firme C#
 
 ```csharp
-void UO.AddJournalIgnore(object? arg0);
+void UO.AddJournalIgnore(object? str);
 ```
 
 Aggiunge un filtro di testo locale per le voci del registro di gioco ClassicUO.
@@ -107,7 +111,7 @@ Aggiunge un filtro di testo locale per le voci del registro di gioco ClassicUO.
 <a name="uo-addjournalignore-parametri"></a>
 ### Parametri
 
-- `Convert.ToString` - frammento di testo non vuoto da cercare nel testo della registrazione a giornale.
+- `str` - frammento di testo non vuoto da cercare nel testo della registrazione a giornale.
 
 <a name="uo-addjournalignore-valore-restituito"></a>
 ### Valore restituito
@@ -155,8 +159,8 @@ UO.AddJournalIgnore("You see");
 - Il filtro cerca una sottostringa che non fa distinzione tra maiuscole e minuscole.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var phrase = "vendor";
     UO.AddJournalIgnore(phrase);
@@ -172,7 +176,7 @@ async Task<object?> RunScenarioAsync()
 - Più chiamate aggiungono filtri di testo indipendenti.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -189,7 +193,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddJournalIgnore("You see");
         UO.AddJournalIgnore("vendor");
@@ -197,6 +201,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addjournalignore-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-addjournalignore-uoaddjournalignorestr--uoaddjournalignoreany"></a>
+#### `UO.AddJournalIgnore(str)` — `UO.AddJournalIgnore(Any)`
+
+**Parametri:** `str` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-0#helper-00bbd67be8deef42).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddJournalIgnore`](IT-Runtime-Helpers-1#helper-18f04ebe48a83b58): `bridge.AddJournalIgnore(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "addjournalignore": bridge.AddJournalIgnore(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -209,7 +239,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.AddToJournal(object? arg0);
+void UO.AddToJournal(object? text);
 ```
 
 Mostra un messaggio locale sull'avanzamento dello script o sulla condizione di arresto. Lo vedi tu, non gli altri giocatori.
@@ -267,8 +297,8 @@ UO.AddToJournal("Processed item entries: " + Convert.ToString(processed));
 - Vengono letti il ​​peso e il massimo del personaggio. Un massimo pari a zero/sconosciuto non è considerato un sovraccarico. Se peso >= massimo, viene stampata una riga e Principale termina; gli oggetti non vengono buttati via.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -292,7 +322,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main ricorda il peso, attende 1000 millisecondi e chiama il ReportWeight completamente dichiarato. L'assistente stampa solo se il peso è cambiato e restituisce il nuovo peso per il controllo successivo. Di per sé non crea un ciclo infinito.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -309,7 +339,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -331,6 +361,38 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addtojournal-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-addtojournal-uoaddtojournaltext--uoaddtojournalany"></a>
+#### `UO.AddToJournal(text)` — `UO.AddToJournal(Any)`
+
+**Parametri:** `text` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-6#helper-6a597fd08c5390b6).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](IT-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "addtojournal":
+
+                case "addtosystemjournal":
+
+                case "clientprint":
+
+                    SystemMessage(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-addtosystemjournal"></a>
@@ -342,7 +404,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.AddToSystemJournal(object? arg0);
+void UO.AddToSystemJournal(object? text);
 ```
 
 Mostra un messaggio locale sull'avanzamento dello script o sulla condizione di arresto. Lo vedi tu, non gli altri giocatori.
@@ -400,8 +462,8 @@ UO.AddToSystemJournal("Processed item entries: " + Convert.ToString(processed));
 - Vengono letti il ​​peso e il massimo del personaggio. Un massimo pari a zero/sconosciuto non è considerato un sovraccarico. Se peso >= massimo, viene stampata una riga e Principale termina; gli oggetti non vengono buttati via.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var weight = UO.Weight();
     var maximum = UO.MaxWeight();
@@ -425,7 +487,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Main ricorda il peso, attende 1000 millisecondi e chiama il ReportWeight completamente dichiarato. L'assistente stampa solo se il peso è cambiato e restituisce il nuovo peso per il controllo successivo. Di per sé non crea un ciclo infinito.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -442,7 +504,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = UO.Weight();
         UO.Wait(1000);
@@ -464,6 +526,38 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addtosystemjournal-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-addtosystemjournal-uoaddtosystemjournaltext--uoaddtosystemjournalany"></a>
+#### `UO.AddToSystemJournal(text)` — `UO.AddToSystemJournal(Any)`
+
+**Parametri:** `text` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-E#helper-ebbffb998462ea08).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](IT-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "addtojournal":
+
+                case "addtosystemjournal":
+
+                case "clientprint":
+
+                    SystemMessage(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-addtosystemjournalex"></a>
@@ -475,7 +569,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.AddToSystemJournalEx(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+void UO.AddToSystemJournalEx(object? text, object? textColor, object? bgColor, object? fontSize, object? fontName);
 ```
 
 Visualizza una linea locale nella finestra di gioco e registra una visualizzazione approssimativa del disegno specificato. Utile per messaggi diagnostici di script distinguibili.
@@ -483,10 +577,10 @@ Visualizza una linea locale nella finestra di gioco e registra una visualizzazio
 <a name="uo-addtosystemjournalex-parametri"></a>
 ### Parametri
 
-- `TextColor` — Colore del testo nel formato 0xRRGGBB, non UO hue. Il canale alfa non viene utilizzato. Esempio 0xFF8800 - arancione; il motore seleziona il colore più vicino dalla tavolozza UO.
-- `BGColor` - Numero negativo - sfondo predefinito; non negativo - RGB 0xRRGGBB. Lo sfondo richiesto viene scritto nell'output di IDE, ma nella finestra di gioco non viene disegnato un rettangolo colorato separato dietro la linea.
-- `FontSize` — Dimensione richiesta in punti: il valore <= 0 è sostituito da 10, quindi viene applicato l'intervallo 4..72. Il numero del carattere del gioco viene calcolato come intero come (dimensione + 1) / 3; Non esiste una dimensione esatta del desktop nella finestra di gioco.
-- `FontName` - Nome del carattere per scrivere le informazioni di progettazione sull'output IDE. Lo spazio bianco attorno ai bordi viene rimosso; il valore vuoto significa Consolas. Questo comando non carica un carattere Windows arbitrario nella finestra del gioco.
+- `textColor` — Colore del testo nel formato 0xRRGGBB, non UO hue. Il canale alfa non viene utilizzato. Esempio 0xFF8800 - arancione; il motore seleziona il colore più vicino dalla tavolozza UO.
+- `bgColor` - Numero negativo - sfondo predefinito; non negativo - RGB 0xRRGGBB. Lo sfondo richiesto viene scritto nell'output di IDE, ma nella finestra di gioco non viene disegnato un rettangolo colorato separato dietro la linea.
+- `fontSize` — Dimensione richiesta in punti: il valore <= 0 è sostituito da 10, quindi viene applicato l'intervallo 4..72. Il numero del carattere del gioco viene calcolato come intero come (dimensione + 1) / 3; Non esiste una dimensione esatta del desktop nella finestra di gioco.
+- `fontName` - Nome del carattere per scrivere le informazioni di progettazione sull'output IDE. Lo spazio bianco attorno ai bordi viene rimosso; il valore vuoto significa Consolas. Questo comando non carica un carattere Windows arbitrario nella finestra del gioco.
 
 <a name="uo-addtosystemjournalex-valore-restituito"></a>
 ### Valore restituito
@@ -536,8 +630,8 @@ UO.AddToSystemJournalEx("Route started", 0xFF8800, -1, 12, "Consolas");
 - Un valore BGColor positivo di 0x112233 memorizza la richiesta di background in IDE. Poiché viene utilizzato FontSize=0 10, FontName vuoto diventa Consolas. Nella finestra di gioco, lo sfondo non viene dipinto secondo questo parametro.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddToSystemJournalEx("Formatting details", 0x33AAFF, 0x112233, 0, "");
     return null;
@@ -552,7 +646,7 @@ async Task<object?> RunScenarioAsync()
 - ReportCount è una procedura completamente dichiarata. Segnala solo le variazioni di quantità, selezionando il verde RGB per aumentare e il rosso per diminuire. Restituisce una nuova quantità per il confronto successivo; il risultato appartiene a ReportCount, non a AddToSystemJournalEx.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -569,7 +663,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = 10;
         previous = ReportCount(previous, 12);
@@ -596,6 +690,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addtosystemjournalex-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-addtosystemjournalex-uoaddtosystemjournalextext-textcolor-bgcolor-fontsize-fontname--uoaddtosystemjournalexanyanyanyanyany"></a>
+#### `UO.AddToSystemJournalEx(text, textColor, bgColor, fontSize, fontName)` — `UO.AddToSystemJournalEx(Any,Any,Any,Any,Any)`
+
+**Parametri:** `text` (Any), `textColor` (Any), `bgColor` (Any), `fontSize` (Any), `fontName` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-C#helper-cefdce47724a7b30).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PrintFormattedJournal`](IT-Runtime-Helpers-8#helper-8981d83be496a9f8): `bridge.PrintFormattedJournal(Text(0), Arg(1), Arg(2), Arg(3), Text(4))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "addtosystemjournalex":
+
+                    bridge.PrintFormattedJournal(Text(0), Arg(1), Arg(2), Arg(3), Text(4)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-changejournallength"></a>
@@ -607,7 +730,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.ChangeJournalLength(object? arg0);
+void UO.ChangeJournalLength(object? newLength);
 ```
 
 Modifica il limite della cronologia del registro client che viene conservato.
@@ -663,8 +786,8 @@ UO.ChangeJournalLength(100);
 - Quando il limite viene ridotto, le vecchie voci vengono cancellate.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ChangeJournalLength(1);
     return null;
@@ -679,7 +802,7 @@ async Task<object?> RunScenarioAsync()
 - Lo zero viene normalizzato su 1 anziché cancellare il registro.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -696,13 +819,39 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ChangeJournalLength(0);
         return null;
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-changejournallength-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-changejournallength-uochangejournallengthnewlength--uochangejournallengthany"></a>
+#### `UO.ChangeJournalLength(newLength)` — `UO.ChangeJournalLength(Any)`
+
+**Parametri:** `newLength` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-F#helper-fe4fd1249a6c11f9).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, 100)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLength`](IT-Runtime-Helpers-3#helper-3faa5230498c7973): `bridge.SetJournalLength(state.JournalLength)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "changejournallength": state.JournalLength = Math.Max(1, Arg(0, 100)); bridge.SetJournalLength(state.JournalLength); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -776,8 +925,8 @@ UO.Print("Search matches after clear: " + Convert.ToString(count));
 - Un timestamp è solitamente sufficiente per escludere i vecchi messaggi; La pulizia influisce anche su altri script.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClearJournal();
     var started = Now();
@@ -796,7 +945,7 @@ async Task<object?> RunScenarioAsync()
 - La variabile text memorizza la copia letta in precedenza e GetFoundedText è già stata cancellata.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -813,7 +962,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = UO.Journal(0);
         UO.ClearJournal();
@@ -823,6 +972,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearjournal-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-clearjournal-uoclearjournal--uoclearjournal"></a>
+#### `UO.ClearJournal()` — `UO.ClearJournal()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-0#helper-062ccd5908b91ff8).
+- [`InjectionScript.Runtime.InjectionApiUO.DeleteJournal`](IT-Runtime-Helpers-9#helper-9e196c36580c027b): `DeleteJournal()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearjournal": DeleteJournal(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -891,8 +1065,8 @@ UO.ClearJournalIgnore();
 - Consentire la visualizzazione del testo che vedi.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddJournalIgnore("You see");
     UO.ClearJournalIgnore();
@@ -908,7 +1082,7 @@ async Task<object?> RunScenarioAsync()
 - La cancellazione di un set vuoto è accettabile e non crea una nuova impostazione.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -925,7 +1099,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearJournalIgnore();
         UO.ClearJournalIgnore();
@@ -933,6 +1107,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearjournalignore-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-clearjournalignore-uoclearjournalignore--uoclearjournalignore"></a>
+#### `UO.ClearJournalIgnore()` — `UO.ClearJournalIgnore()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-1#helper-10fd624dfcfa2ea5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearJournalIgnore`](IT-Runtime-Helpers-5#helper-51362c06d1211035): `bridge.ClearJournalIgnore()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearjournalignore": bridge.ClearJournalIgnore(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1006,8 +1205,8 @@ UO.Print("Search matches after clear: " + Convert.ToString(count));
 - Un timestamp è solitamente sufficiente per escludere i vecchi messaggi; La pulizia influisce anche su altri script.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClearSystemJournal();
     var started = Now();
@@ -1026,7 +1225,7 @@ async Task<object?> RunScenarioAsync()
 - La variabile text memorizza la copia letta in precedenza e GetFoundedText è già stata cancellata.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1043,7 +1242,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = UO.Journal(0);
         UO.ClearSystemJournal();
@@ -1053,6 +1252,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearsystemjournal-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-clearsystemjournal-uoclearsystemjournal--uoclearsystemjournal"></a>
+#### `UO.ClearSystemJournal()` — `UO.ClearSystemJournal()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-E#helper-edcc14212f74c013).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DeleteSystemJournal`](IT-Runtime-Helpers-A#helper-a39e54070f27000e): `bridge.DeleteSystemJournal()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SelectJournalEntry`](IT-Runtime-Helpers-F#helper-f235666fb4823fd4): `SelectJournalEntry(null)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearsystemjournal": bridge.DeleteSystemJournal(); SelectJournalEntry(null); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1066,7 +1291,7 @@ class ScriptScenario
 
 ```csharp
 void UO.DeleteJournal();
-void UO.DeleteJournal(object? arg0);
+void UO.DeleteJournal(object? text);
 ```
 
 Rimuove le righe dal registro locale condiviso.
@@ -1127,8 +1352,8 @@ UO.Print("Search matches after clear: " + Convert.ToString(count));
 - Un timestamp è solitamente sufficiente per escludere i vecchi messaggi; La pulizia influisce anche su altri script.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.DeleteJournal();
     var started = Now();
@@ -1147,7 +1372,7 @@ async Task<object?> RunScenarioAsync()
 - La variabile text memorizza la copia letta in precedenza e GetFoundedText è già stata cancellata.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1164,7 +1389,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = UO.Journal(0);
         UO.DeleteJournal();
@@ -1188,6 +1413,57 @@ UO.DeleteJournal("notice|warning");
 var found = UO.InJournal("notice|warning", -1);
 UO.Print(Convert.ToString(found));
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-deletejournal-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-deletejournal-uodeletejournal--uodeletejournal"></a>
+#### `UO.DeleteJournal()` — `UO.DeleteJournal()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.DeleteJournal`](IT-Runtime-Helpers-9#helper-9e196c36580c027b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DeleteJournal`](IT-Runtime-Helpers-F#helper-fda6a446931d9cc3): `bridge.DeleteJournal()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SelectJournalEntry`](IT-Runtime-Helpers-F#helper-f235666fb4823fd4): `SelectJournalEntry(null)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public void DeleteJournal()
+
+        {
+
+            bridge.DeleteJournal();
+
+            SelectJournalEntry(null);
+
+        }
+```
+
+<a name="uo-deletejournal-uodeletejournaltext--uodeletejournalany"></a>
+#### `UO.DeleteJournal(text)` — `UO.DeleteJournal(Any)`
+
+**Parametri:** `text` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.DeleteJournal`](IT-Runtime-Helpers-7#helper-71e8848d1c868570).
+- [`InjectionScript.Runtime.InjectionApiUO.DeleteJournal`](IT-Runtime-Helpers-6#helper-64562784cdf6cc56): `DeleteJournal((string)text)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public void DeleteJournal(InjectionValue text) => DeleteJournal((string)text);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1273,8 +1549,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Se la stringa contiene più opzioni, viene restituito il primo modello corrispondente in ordine.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.InJournal("mining|ore|empty", -1) > 0))
     {
@@ -1297,7 +1573,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - La nuova chiamata getter dopo Journal non descrive più il modello precedente.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1314,7 +1590,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success|failed") > 0))
         {
@@ -1329,6 +1605,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-foundedparamid-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-foundedparamid-uofoundedparamid--uofoundedparamid"></a>
+#### `UO.FoundedParamId()` — `UO.FoundedParamId()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-E#helper-e2e42de373948061).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "foundedparamid":
+
+                    return new InjectionValue(foundedTextId >= 0 ? foundedTextId : 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1407,8 +1709,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il controllo dell'indice permette di distinguere tra l'assenza di un record e un campo valido nullo o vuoto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -1433,7 +1735,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il var salvato non cambia con una nuova ricerca, cancellazione o ricezione di messaggi.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1450,7 +1752,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -1465,6 +1767,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtext-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-getfoundedtext-uogetfoundedtext--uogetfoundedtext"></a>
+#### `UO.GetFoundedText()` — `UO.GetFoundedText()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedText`](IT-Runtime-Helpers-5#helper-58d03a841356c8d0).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetFoundedText() => selectedJournalEntry?.Text ?? string.Empty;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1543,8 +1869,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il controllo dell'indice permette di distinguere tra l'assenza di un record e un campo valido nullo o vuoto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -1569,7 +1895,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il var salvato non cambia con una nuova ricerca, cancellazione o ricezione di messaggi.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1586,7 +1912,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -1601,6 +1927,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtextcolor-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-getfoundedtextcolor-uogetfoundedtextcolor--uogetfoundedtextcolor"></a>
+#### `UO.GetFoundedTextColor()` — `UO.GetFoundedTextColor()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextColor`](IT-Runtime-Helpers-2#helper-2b2c43d5b6c03355).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetFoundedTextColor() => selectedJournalEntry != null ? $"0x{selectedJournalEntry.Color:X4}" : "0x0000";
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1686,8 +2036,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Se la stringa contiene più opzioni, viene restituito il primo modello corrispondente in ordine.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.InJournal("mining|ore|empty", -1) > 0))
     {
@@ -1710,7 +2060,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - La nuova chiamata getter dopo Journal non descrive più il modello precedente.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1727,7 +2077,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success|failed") > 0))
         {
@@ -1742,6 +2092,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtextid-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-getfoundedtextid-uogetfoundedtextid--uogetfoundedtextid"></a>
+#### `UO.GetFoundedTextID()` — `UO.GetFoundedTextID()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextID`](IT-Runtime-Helpers-7#helper-74a835b808fee54b).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetFoundedTextID() => foundedTextId >= 0 ? foundedTextId : 0;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1820,8 +2194,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Per una voce valida è consentito il testo vuoto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     if (Truth(UO.GetFoundedTextIndex() >= 0))
@@ -1844,7 +2218,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - dopo può aumentare o diventare -1 quando viene rimosso; GetFoundedText contiene ancora il testo salvato.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1861,7 +2235,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("needle") > 0))
         {
@@ -1877,6 +2251,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtextindex-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-getfoundedtextindex-uogetfoundedtextindex--uogetfoundedtextindex"></a>
+#### `UO.GetFoundedTextIndex()` — `UO.GetFoundedTextIndex()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextIndex`](IT-Runtime-Helpers-7#helper-79dc02fd3f22786f).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetFoundedTextIndex() => selectedJournalEntry != null && bridge is IApiJournalReader reader
+
+            ? reader.FindJournalEntryIndex(selectedJournalEntry.Identity) : foundedTextIndex;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1955,8 +2355,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il controllo dell'indice permette di distinguere tra l'assenza di un record e un campo valido nullo o vuoto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -1981,7 +2381,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il var salvato non cambia con una nuova ricerca, cancellazione o ricezione di messaggi.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1998,7 +2398,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -2013,6 +2413,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtextserial-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-getfoundedtextserial-uogetfoundedtextserial--uogetfoundedtextserial"></a>
+#### `UO.GetFoundedTextSerial()` — `UO.GetFoundedTextSerial()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextSerial`](IT-Runtime-Helpers-7#helper-7bd938355a6f56f6).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetFoundedTextSerial() => selectedJournalEntry != null
+
+            ? $"0x{unchecked((uint)selectedJournalEntry.Serial):X8}" : "0x00000000";
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2091,8 +2517,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il controllo dell'indice permette di distinguere tra l'assenza di un record e un campo valido nullo o vuoto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -2117,7 +2543,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il var salvato non cambia con una nuova ricerca, cancellazione o ricezione di messaggi.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2134,7 +2560,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -2150,6 +2576,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getfoundedtexttimer-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-getfoundedtexttimer-uogetfoundedtexttimer--uogetfoundedtexttimer"></a>
+#### `UO.GetFoundedTextTimer()` — `UO.GetFoundedTextTimer()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextTimer`](IT-Runtime-Helpers-1#helper-1ec5610288d63166).
+- [`InjectionScript.Runtime.InjectionApiUO.JournalEntryTime`](IT-Runtime-Helpers-D#helper-dc5c2005cb4a8ac5): `JournalEntryTime(selectedJournalEntry.Timestamp)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetFoundedTextTimer() => selectedJournalEntry != null ? JournalEntryTime(selectedJournalEntry.Timestamp) : 0;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getjournal"></a>
@@ -2161,7 +2612,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-string UO.GetJournal(object? arg0);
+string UO.GetJournal(object? index);
 ```
 
 Legge il testo di una riga all'indice corrente e seleziona quella voce per GetFoundedText/Line*.
@@ -2170,7 +2621,6 @@ Legge il testo di una riga all'indice corrente e seleziona quella voce per GetFo
 ### Parametri
 
 - `index` - Obbligatorio int - indice corrente: 0 indica la riga più recente, 1 - quella precedente. Gli indici vengono spostati quando arrivano i messaggi. Questo non è un serial, non una variante ID del modello e non un risultato positivo di InJournal.
-- `StringIndex` - Obbligatorio int - indice corrente: 0 indica la riga più recente, 1 - quella precedente. Gli indici vengono spostati quando arrivano i messaggi. Questo non è un serial, non una variante ID del modello e non un risultato positivo di InJournal.
 
 <a name="uo-getjournal-valore-restituito"></a>
 ### Valore restituito
@@ -2224,8 +2674,8 @@ UO.Print(author + ": " + text);
 - Il registro potrebbe cambiare tra una chiamata e l'altra. Per i dati di una riga già trovata, utilizzare GetFoundedText.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -2248,7 +2698,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Memorizzare il risultato del test finché l'output diagnostico non viene aggiunto al registro.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2265,7 +2715,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = UO.GetJournal(0);
         var index = UO.LineIndex();
@@ -2286,6 +2736,40 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getjournal-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-getjournal-uogetjournalindex--uogetjournalinteger"></a>
+#### `UO.GetJournal(index)` — `UO.GetJournal(Integer)`
+
+**Parametri:** `index` (Integer)
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetJournalText`](IT-Runtime-Helpers-0#helper-06acf6150c9a526d).
+- [`InjectionScript.Runtime.InjectionApiUO.SelectJournalEntry`](IT-Runtime-Helpers-F#helper-f235666fb4823fd4): `SelectJournalEntry(ReadJournalSnapshot(index))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ReadJournalSnapshot`](IT-Runtime-Helpers-F#helper-f57873b3e2886c31): `ReadJournalSnapshot(index)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetJournalText(int index)
+
+        {
+
+            SelectJournalEntry(ReadJournalSnapshot(index));
+
+            return selectedJournalEntry?.Text ?? string.Empty;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getjournalcolor"></a>
@@ -2297,7 +2781,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-string UO.GetJournalColor(object? arg0);
+string UO.GetJournalColor(object? index);
 ```
 
 Legge il campo hue della riga all'indice corrente senza modificare la voce selezionata.
@@ -2361,8 +2845,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - La voce GetFoundedText/Line* selezionata dalla ricerca non viene modificata.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -2385,7 +2869,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Per leggere nuovamente la riga corrente 0, richiamare nuovamente il comando; questa potrebbe già essere un'altra voce.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2402,7 +2886,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.GetJournalColor(0);
         UO.Wait(100);
@@ -2411,6 +2895,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getjournalcolor-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-getjournalcolor-uogetjournalcolorindex--uogetjournalcolorinteger"></a>
+#### `UO.GetJournalColor(index)` — `UO.GetJournalColor(Integer)`
+
+**Parametri:** `index` (Integer)
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.JournalColor`](IT-Runtime-Helpers-8#helper-83a282b59164d61f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalColor`](IT-Runtime-Helpers-D#helper-d9a8be7a6f1f9354): `bridge.JournalColor(index)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public string JournalColor(int index) => bridge.JournalColor(index);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2423,7 +2932,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-string UO.GetJournalSerial(object? arg0);
+string UO.GetJournalSerial(object? index);
 ```
 
 Legge il campo serial della riga all'indice corrente senza modificare la voce selezionata.
@@ -2487,8 +2996,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - La voce GetFoundedText/Line* selezionata dalla ricerca non viene modificata.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -2511,7 +3020,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Per leggere nuovamente la riga corrente 0, richiamare nuovamente il comando; questa potrebbe già essere un'altra voce.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2528,7 +3037,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.GetJournalSerial(0);
         UO.Wait(100);
@@ -2537,6 +3046,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getjournalserial-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-getjournalserial-uogetjournalserialindex--uogetjournalserialinteger"></a>
+#### `UO.GetJournalSerial(index)` — `UO.GetJournalSerial(Integer)`
+
+**Parametri:** `index` (Integer)
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.JournalSerial`](IT-Runtime-Helpers-1#helper-14f838d465e5408e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalSerial`](IT-Runtime-Helpers-D#helper-d1c5e4d2e9f5248f): `bridge.JournalSerial(index)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public string JournalSerial(int index) => bridge.JournalSerial(index);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2612,8 +3146,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Questo è il numero totale di righe archiviate localmente; LineCount si riferisce all'ultima ricerca.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var total = UO.HighJournal() + 1;
     UO.Print("Rows: " + Convert.ToString(total));
@@ -2630,7 +3164,7 @@ async Task<object?> RunScenarioAsync()
 - L'indice potrebbe spostarsi con i messaggi in arrivo; Il buffer non viene congelato tra le chiamate.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2647,7 +3181,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var index = UO.HighJournal();
         if (Truth(index >= 0))
@@ -2663,6 +3197,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-highjournal-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-highjournal-uohighjournal--uohighjournal"></a>
+#### `UO.HighJournal()` — `UO.HighJournal()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-D#helper-d9c13e4475dd62d7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalEntryCount`](IT-Runtime-Helpers-6#helper-6a5f444900d40366): `bridge.JournalEntryCount()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "highjournal": return new InjectionValue(bridge.JournalEntryCount() == 0 ? -1 : bridge.JournalEntryCount() - 1);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-injournal"></a>
@@ -2674,13 +3233,13 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-int UO.InJournal(object? arg0);
-int UO.InJournal(object? arg0, object? arg1);
-int UO.InJournal(object? arg0, object? arg1, object? arg2);
-int UO.InJournal(object? arg0, object? arg1, object? arg2, object? arg3);
-int UO.InJournal(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-int UO.InJournal(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-int UO.InJournal(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+int UO.InJournal(object? pattern);
+int UO.InJournal(object? pattern, object? maxLinesOrIgnoreCase);
+int UO.InJournal(object? pattern, object? serial, object? color);
+int UO.InJournal(object? pattern, object? serial, object? color, object? startTime);
+int UO.InJournal(object? pattern, object? serial, object? color, object? startTime, object? endTime);
+int UO.InJournal(object? pattern, object? serial, object? color, object? startTime, object? endTime, object? newestOnly);
+int UO.InJournal(object? pattern, object? serial, object? color, object? startTime, object? endTime, object? newestOnly, object? caseSensitive);
 ```
 
 Cerca un messaggio nel registro locale e salva il record trovato con i relativi campi.
@@ -2689,7 +3248,6 @@ Cerca un messaggio nel registro locale e salva il record trovato con i relativi 
 ### Parametri
 
 - `pattern` — La sottostringa cercata o diverse alternative tramite |, ad esempio successo|non riuscita. Gli spazi ai bordi di ciascuna alternativa vengono rimossi, le alternative vuote vengono saltate. Questo è testo semplice, non un'espressione regolare. Utilizza un modello non vuoto.
-- `Convert.ToString` — La sottostringa cercata o diverse alternative tramite |, ad esempio successo|non riuscita. Gli spazi ai bordi di ciascuna alternativa vengono rimossi, le alternative vuote vengono saltate. Questo è testo semplice, non un'espressione regolare. Utilizza un modello non vuoto.
 - `maxLinesOrIgnoreCase` — Solo la forma di due argomenti: -1 — l'intero registro disponibile, senza distinzione tra maiuscole e minuscole; 0 - non spuntare nessuna riga; numero positivo: seleziona non più di questo numero di ultime righe, con distinzione tra maiuscole e minuscole. Altri valori negativi sono limitati a 0.
 - `serial` — Il terzo e i successivi argomenti includono la forma estesa. Il secondo argomento di questa forma è il numerico serial dell'autore del messaggio, non graphic/type. -1 disabilita il filtro; 0 seleziona serial=0. Anche una stringa esadecimale contenente un numero viene convertita in un numero; il nome alias dell'oggetto non è consentito qui.
 - `color` — Il terzo argomento della forma estesa è numerico UO hue; -1 o 0xFFFF disabilita il filtro. 0 seleziona hue=0. Questo non è RGB.
@@ -2757,8 +3315,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - risultato=0 per successo, 1 per fallito; questo è il numero dell'alternativa, non quello dell'oratore ID.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var found = UO.InJournal("success|failed", -1);
     if (Truth(found > 0))
@@ -2782,7 +3340,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - trovato contiene la posizione più 1, non corrispondenze. Anche la scrittura di testo diagnostico può essere aggiunto al registro.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2799,7 +3357,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var found = UO.InJournal("bank", 20);
         var matches = UO.LineCount();
@@ -2838,8 +3396,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - newestOnly e caseSensitive vengono omessi: false e false. Senza corrispondenza, viene restituito 0.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var started = Now();
     UO.Wait(100);
@@ -2855,6 +3413,169 @@ async Task<object?> RunScenarioAsync()
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-injournal-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-injournal-uoinjournalpattern--uoinjournalany"></a>
+#### `UO.InJournal(pattern)` — `UO.InJournal(Any)`
+
+**Parametri:** `pattern` (Any/String)
+
+**Risultato:** `int` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-6#helper-63120908418238ad).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournal`](IT-Runtime-Helpers-0#helper-09adaceb2be61ed2): `InJournal(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "injournal": return new InjectionValue(InJournal(Text(0)));
+```
+
+<a name="uo-injournal-uoinjournalpattern--uoinjournalstring"></a>
+#### `UO.InJournal(pattern)` — `UO.InJournal(String)`
+
+**Parametri:** `pattern` (Any/String)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.InJournal`](IT-Runtime-Helpers-0#helper-09adaceb2be61ed2).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalCore`](IT-Runtime-Helpers-B#helper-be348883783d5ef9): `InJournalCore(pattern, -1, ignoreCase: false)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int InJournal(string pattern)
+
+            => InJournalCore(pattern, -1, ignoreCase: false);
+```
+
+<a name="uo-injournal-uoinjournalpattern-maxlinesorignorecase--uoinjournalstringinteger"></a>
+#### `UO.InJournal(pattern, maxLinesOrIgnoreCase)` — `UO.InJournal(String,Integer)`
+
+**Parametri:** `pattern` (String), `maxLinesOrIgnoreCase` (Integer)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.InJournal`](IT-Runtime-Helpers-6#helper-68c36f19cb529c1a).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalCore`](IT-Runtime-Helpers-B#helper-be348883783d5ef9): `InJournalCore(pattern, maxLinesOrIgnoreCase == -1 ? -1 : Math.Max(0, maxLinesOrIgnoreCase), ignoreCase: maxLinesOrIgnoreCase == -1)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int InJournal(string pattern, int maxLinesOrIgnoreCase)
+
+            => InJournalCore(pattern,
+
+                maxLinesOrIgnoreCase == -1 ? -1 : Math.Max(0, maxLinesOrIgnoreCase),
+
+                ignoreCase: maxLinesOrIgnoreCase == -1);
+```
+
+<a name="uo-injournal-uoinjournalpattern-serial-color--uoinjournalanyanyany"></a>
+#### `UO.InJournal(pattern, serial, color)` — `UO.InJournal(Any,Any,Any)`
+
+**Parametri:** `pattern` (Any), `serial` (Any), `color` (Any)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](IT-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](IT-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
+
+La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactInJournal(values))
+```
+
+<a name="uo-injournal-uoinjournalpattern-serial-color-starttime--uoinjournalanyanyanyany"></a>
+#### `UO.InJournal(pattern, serial, color, startTime)` — `UO.InJournal(Any,Any,Any,Any)`
+
+**Parametri:** `pattern` (Any), `serial` (Any), `color` (Any), `startTime` (Any)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](IT-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](IT-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
+
+La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactInJournal(values))
+```
+
+<a name="uo-injournal-uoinjournalpattern-serial-color-starttime-endtime--uoinjournalanyanyanyanyany"></a>
+#### `UO.InJournal(pattern, serial, color, startTime, endTime)` — `UO.InJournal(Any,Any,Any,Any,Any)`
+
+**Parametri:** `pattern` (Any), `serial` (Any), `color` (Any), `startTime` (Any), `endTime` (Any)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](IT-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](IT-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
+
+La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactInJournal(values))
+```
+
+<a name="uo-injournal-uoinjournalpattern-serial-color-starttime-endtime-newestonly--uoinjournalanyanyanyanyanyany"></a>
+#### `UO.InJournal(pattern, serial, color, startTime, endTime, newestOnly)` — `UO.InJournal(Any,Any,Any,Any,Any,Any)`
+
+**Parametri:** `pattern` (Any), `serial` (Any), `color` (Any), `startTime` (Any), `endTime` (Any), `newestOnly` (Any)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](IT-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](IT-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
+
+La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactInJournal(values))
+```
+
+<a name="uo-injournal-uoinjournalpattern-serial-color-starttime-endtime-newestonly-casesensitive--uoinjournalanyanyanyanyanyanyany"></a>
+#### `UO.InJournal(pattern, serial, color, startTime, endTime, newestOnly, caseSensitive)` — `UO.InJournal(Any,Any,Any,Any,Any,Any,Any)`
+
+**Parametri:** `pattern` (Any), `serial` (Any), `color` (Any), `startTime` (Any), `endTime` (Any), `newestOnly` (Any), `caseSensitive` (Any)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](IT-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](IT-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
+
+La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactInJournal(values))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-injournalbetweentimes"></a>
@@ -2866,9 +3587,9 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### Firme C#
 
 ```csharp
-int UO.InJournalBetweenTimes(object? arg0, object? arg1);
-int UO.InJournalBetweenTimes(object? arg0, object? arg1, object? arg2);
-int UO.InJournalBetweenTimes(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.InJournalBetweenTimes(object? pattern, object? startTime);
+int UO.InJournalBetweenTimes(object? pattern, object? startTime, object? endTime);
+int UO.InJournalBetweenTimes(object? pattern, object? startTime, object? endTime, object? limit);
 ```
 
 Cerca una stringa tra due timestamp di esecuzione e memorizza la voce corrispondente più recente.
@@ -2877,11 +3598,9 @@ Cerca una stringa tra due timestamp di esecuzione e memorizza la voce corrispond
 ### Parametri
 
 - `pattern` — La sottostringa cercata o diverse alternative tramite |, ad esempio successo|non riuscita. Gli spazi ai bordi di ciascuna alternativa vengono rimossi, le alternative vuote vengono saltate. Questo è testo semplice, non un'espressione regolare. Utilizza un modello non vuoto.
-- `text` — La sottostringa cercata o diverse alternative tramite |, ad esempio successo|non riuscita. Gli spazi ai bordi di ciascuna alternativa vengono rimossi, le alternative vuote vengono saltate. Questo è testo semplice, non un'espressione regolare. Utilizza un modello non vuoto.
 - `startTime` — Etichetta obbligatoria Now(): int millisecondi dall'inizio del runtime. 0 - inizio dell'esecuzione. Questa non è l'età del record o la data frazionaria LineTime.
 - `endTime` - Etichetta finale opzionale Now(). Se omesso o non positivo, viene utilizzata l'ora corrente. I confini positivi possono essere trasmessi in ordine inverso; il confine futuro è limitato all'ora corrente.
 - `limit` - Quarto argomento opzionale: -1 - nessun limite e senza distinzione tra maiuscole e minuscole; numero positivo: numero massimo di righe nell'intervallo, con distinzione tra maiuscole e minuscole; 0 e valori negativi tranne -1 - non controllano le stringhe.
-- `maxLinesOrIgnoreCase` — Un altro nome per il quarto argomento da limitare nella registrazione compatibile: -1 disabilita il limite e la distinzione tra maiuscole e minuscole, altrimenti limite di riga non negativo.
 
 <a name="uo-injournalbetweentimes-valore-restituito"></a>
 ### Valore restituito
@@ -2942,8 +3661,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - I nuovi messaggi dopo la fine non sono inclusi. Anche i vecchi record prima del runtime sono fuori dall'intervallo.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ended = Now();
     var found = UO.InJournalBetweenTimes("notice", 0, ended);
@@ -2961,7 +3680,7 @@ async Task<object?> RunScenarioAsync()
 - Risultato ID: 0 per successo, 1 per fallito. È richiesto il controllo trovato > 0.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2978,7 +3697,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var started = Now();
         UO.Wait(350);
@@ -2996,6 +3715,167 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-injournalbetweentimes-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime--uoinjournalbetweentimesanyany"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime)` — `UO.InJournalBetweenTimes(Any,Any)`
+
+**Parametri:** `pattern` (Any/String), `startTime` (Any/Integer)
+
+**Risultato:** `int` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-3#helper-3cd57e690d4f6d37).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](IT-Runtime-Helpers-D#helper-dbe2274817a55478): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](IT-Runtime-Helpers-B#helper-b775a713963ea1f5): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](IT-Runtime-Helpers-0#helper-0c02891ca0c0f4fa): `InJournalBetweenTimes(Text(0), Arg(1))`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "injournalbetweentimes":
+
+                    if (arguments.Length > 3)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3)));
+
+                    if (arguments.Length > 2)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2)));
+
+                    return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1)));
+```
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime--uoinjournalbetweentimesstringinteger"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime)` — `UO.InJournalBetweenTimes(String,Integer)`
+
+**Parametri:** `pattern` (Any/String), `startTime` (Any/Integer)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](IT-Runtime-Helpers-0#helper-0c02891ca0c0f4fa).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimesCore`](IT-Runtime-Helpers-B#helper-baa8378f0b60387c): `InJournalBetweenTimesCore(pattern, startTime, CurrentJournalTime(), -1, ignoreCase: false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CurrentJournalTime`](IT-Runtime-Helpers-8#helper-8d396f97bf6e0f77): `CurrentJournalTime()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int InJournalBetweenTimes(string pattern, int startTime)
+
+            => InJournalBetweenTimesCore(pattern, startTime, CurrentJournalTime(), -1, ignoreCase: false);
+```
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime-endtime--uoinjournalbetweentimesanyanyany"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime, endTime)` — `UO.InJournalBetweenTimes(Any,Any,Any)`
+
+**Parametri:** `pattern` (Any/String), `startTime` (Any/Integer), `endTime` (Any/Integer)
+
+**Risultato:** `int` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-3#helper-3cd57e690d4f6d37).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](IT-Runtime-Helpers-D#helper-dbe2274817a55478): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](IT-Runtime-Helpers-B#helper-b775a713963ea1f5): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](IT-Runtime-Helpers-0#helper-0c02891ca0c0f4fa): `InJournalBetweenTimes(Text(0), Arg(1))`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "injournalbetweentimes":
+
+                    if (arguments.Length > 3)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3)));
+
+                    if (arguments.Length > 2)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2)));
+
+                    return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1)));
+```
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime-endtime--uoinjournalbetweentimesstringintegerinteger"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime, endTime)` — `UO.InJournalBetweenTimes(String,Integer,Integer)`
+
+**Parametri:** `pattern` (Any/String), `startTime` (Any/Integer), `endTime` (Any/Integer)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](IT-Runtime-Helpers-B#helper-b775a713963ea1f5).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimesCore`](IT-Runtime-Helpers-B#helper-baa8378f0b60387c): `InJournalBetweenTimesCore(pattern, startTime, endTime, -1, ignoreCase: false)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int InJournalBetweenTimes(string pattern, int startTime, int endTime)
+
+            => InJournalBetweenTimesCore(pattern, startTime, endTime, -1, ignoreCase: false);
+```
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime-endtime-limit--uoinjournalbetweentimesanyanyanyany"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime, endTime, limit)` — `UO.InJournalBetweenTimes(Any,Any,Any,Any)`
+
+**Parametri:** `pattern` (Any/String), `startTime` (Any/Integer), `endTime` (Any/Integer), `limit` (Any/Integer)
+
+**Risultato:** `int` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-3#helper-3cd57e690d4f6d37).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](IT-Runtime-Helpers-D#helper-dbe2274817a55478): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](IT-Runtime-Helpers-B#helper-b775a713963ea1f5): `InJournalBetweenTimes(Text(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](IT-Runtime-Helpers-0#helper-0c02891ca0c0f4fa): `InJournalBetweenTimes(Text(0), Arg(1))`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "injournalbetweentimes":
+
+                    if (arguments.Length > 3)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3)));
+
+                    if (arguments.Length > 2)
+
+                        return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2)));
+
+                    return new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1)));
+```
+
+<a name="uo-injournalbetweentimes-uoinjournalbetweentimespattern-starttime-endtime-limit--uoinjournalbetweentimesstringintegerintegerinteger"></a>
+#### `UO.InJournalBetweenTimes(pattern, startTime, endTime, limit)` — `UO.InJournalBetweenTimes(String,Integer,Integer,Integer)`
+
+**Parametri:** `pattern` (Any/String), `startTime` (Any/Integer), `endTime` (Any/Integer), `limit` (Any/Integer)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`](IT-Runtime-Helpers-D#helper-dbe2274817a55478).
+- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimesCore`](IT-Runtime-Helpers-B#helper-baa8378f0b60387c): `InJournalBetweenTimesCore(pattern, startTime, endTime, limit == -1 ? -1 : Math.Max(0, limit), ignoreCase: limit == -1)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int InJournalBetweenTimes(string pattern, int startTime, int endTime, int limit)
+
+            => InJournalBetweenTimesCore(pattern, startTime, endTime,
+
+                limit == -1 ? -1 : Math.Max(0, limit), ignoreCase: limit == -1);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-journal"></a>
@@ -3007,7 +3887,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-string UO.Journal(object? arg0);
+string UO.Journal(object? index);
 ```
 
 Legge il testo di una riga all'indice corrente e seleziona quella voce per GetFoundedText/Line*.
@@ -3016,7 +3896,6 @@ Legge il testo di una riga all'indice corrente e seleziona quella voce per GetFo
 ### Parametri
 
 - `index` - Obbligatorio int - indice corrente: 0 indica la riga più recente, 1 - quella precedente. Gli indici vengono spostati quando arrivano i messaggi. Questo non è un serial, non una variante ID del modello e non un risultato positivo di InJournal.
-- `StringIndex` - Obbligatorio int - indice corrente: 0 indica la riga più recente, 1 - quella precedente. Gli indici vengono spostati quando arrivano i messaggi. Questo non è un serial, non una variante ID del modello e non un risultato positivo di InJournal.
 
 <a name="uo-journal-valore-restituito"></a>
 ### Valore restituito
@@ -3070,8 +3949,8 @@ UO.Print(author + ": " + text);
 - Il registro potrebbe cambiare tra una chiamata e l'altra. Per i dati di una riga già trovata, utilizzare GetFoundedText.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -3094,7 +3973,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Memorizzare il risultato del test finché l'output diagnostico non viene aggiunto al registro.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3111,7 +3990,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = UO.Journal(0);
         var index = UO.LineIndex();
@@ -3132,6 +4011,58 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-journal-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-journal-uojournalindex--uojournalany"></a>
+#### `UO.Journal(index)` — `UO.Journal(Any)`
+
+**Parametri:** `index` (Any/Integer)
+
+**Risultato:** `string` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-3#helper-3168d49df456227a).
+- [`InjectionScript.Runtime.InjectionApiUO.GetJournalText`](IT-Runtime-Helpers-0#helper-06acf6150c9a526d): `GetJournalText(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "journal": return new InjectionValue(GetJournalText(Arg(0)));
+```
+
+<a name="uo-journal-uojournalindex--uojournalinteger"></a>
+#### `UO.Journal(index)` — `UO.Journal(Integer)`
+
+**Parametri:** `index` (Any/Integer)
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetJournalText`](IT-Runtime-Helpers-0#helper-06acf6150c9a526d).
+- [`InjectionScript.Runtime.InjectionApiUO.SelectJournalEntry`](IT-Runtime-Helpers-F#helper-f235666fb4823fd4): `SelectJournalEntry(ReadJournalSnapshot(index))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ReadJournalSnapshot`](IT-Runtime-Helpers-F#helper-f57873b3e2886c31): `ReadJournalSnapshot(index)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetJournalText(int index)
+
+        {
+
+            SelectJournalEntry(ReadJournalSnapshot(index));
+
+            return selectedJournalEntry?.Text ?? string.Empty;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-journalcolor"></a>
@@ -3143,7 +4074,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-string UO.JournalColor(object? arg0);
+string UO.JournalColor(object? index);
 ```
 
 Legge il campo hue della riga all'indice corrente senza modificare la voce selezionata.
@@ -3207,8 +4138,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - La voce GetFoundedText/Line* selezionata dalla ricerca non viene modificata.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -3231,7 +4162,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Per leggere nuovamente la riga corrente 0, richiamare nuovamente il comando; questa potrebbe già essere un'altra voce.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3248,7 +4179,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.JournalColor(0);
         UO.Wait(100);
@@ -3257,6 +4188,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-journalcolor-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-journalcolor-uojournalcolorindex--uojournalcolorinteger"></a>
+#### `UO.JournalColor(index)` — `UO.JournalColor(Integer)`
+
+**Parametri:** `index` (Integer)
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.JournalColor`](IT-Runtime-Helpers-8#helper-83a282b59164d61f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalColor`](IT-Runtime-Helpers-D#helper-d9a8be7a6f1f9354): `bridge.JournalColor(index)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public string JournalColor(int index) => bridge.JournalColor(index);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3269,7 +4225,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-string UO.JournalSerial(object? arg0);
+string UO.JournalSerial(object? index);
 ```
 
 Legge il campo serial della riga all'indice corrente senza modificare la voce selezionata.
@@ -3333,8 +4289,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - La voce GetFoundedText/Line* selezionata dalla ricerca non viene modificata.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -3357,7 +4313,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Per leggere nuovamente la riga corrente 0, richiamare nuovamente il comando; questa potrebbe già essere un'altra voce.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3374,7 +4330,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.JournalSerial(0);
         UO.Wait(100);
@@ -3383,6 +4339,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-journalserial-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-journalserial-uojournalserialindex--uojournalserialinteger"></a>
+#### `UO.JournalSerial(index)` — `UO.JournalSerial(Integer)`
+
+**Parametri:** `index` (Integer)
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.JournalSerial`](IT-Runtime-Helpers-1#helper-14f838d465e5408e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalSerial`](IT-Runtime-Helpers-D#helper-d1c5e4d2e9f5248f): `bridge.JournalSerial(index)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public string JournalSerial(int index) => bridge.JournalSerial(index);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3395,7 +4376,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-int UO.JournalTimer(object? arg0);
+int UO.JournalTimer(object? index);
 ```
 
 Legge il campo timestamp di una riga all'indice corrente senza modificare la voce selezionata.
@@ -3459,8 +4440,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - La voce GetFoundedText/Line* selezionata dalla ricerca non viene modificata.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.HighJournal() >= 1))
     {
@@ -3483,7 +4464,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Per leggere nuovamente la riga corrente 0, richiamare nuovamente il comando; questa potrebbe già essere un'altra voce.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3500,7 +4481,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.JournalTimer(0);
         UO.Wait(100);
@@ -3509,6 +4490,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-journaltimer-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-journaltimer-uojournaltimerindex--uojournaltimerinteger"></a>
+#### `UO.JournalTimer(index)` — `UO.JournalTimer(Integer)`
+
+**Parametri:** `index` (Integer)
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.JournalTimer`](IT-Runtime-Helpers-0#helper-0c35a47d75a68f4f).
+- [`InjectionScript.Runtime.InjectionApiUO.JournalEntryTime`](IT-Runtime-Helpers-6#helper-6f9bab2b0df7c587): `JournalEntryTime(index)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int JournalTimer(int index) => JournalEntryTime(index);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3581,8 +4587,8 @@ UO.Print(text);
 - Per cercare nell'intero registro, utilizzare InJournal.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.LastJournalMessage();
     if (Truth(FindText(text, "bank") > 0))
@@ -3611,7 +4617,7 @@ int FindText(int start, object? text, object? value)
 - L'ultimo messaggio potrebbe essere diverso da quello trovato; trovato > 0 significa ricerca riuscita.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3628,7 +4634,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var found = UO.InJournal("needle");
         var matched = UO.GetFoundedText();
@@ -3639,6 +4645,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lastjournalmessage-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-lastjournalmessage-uolastjournalmessage--uolastjournalmessage"></a>
+#### `UO.LastJournalMessage()` — `UO.LastJournalMessage()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-9#helper-9262b63927d260f2).
+- [`InjectionScript.Runtime.InjectionApiUO.GetJournalText`](IT-Runtime-Helpers-0#helper-06acf6150c9a526d): `GetJournalText(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "lastjournalmessage": return new InjectionValue(GetJournalText(0));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3711,8 +4742,8 @@ UO.Print(text);
 - Per cercare nell'intero registro, utilizzare InJournal.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.LastMessage();
     if (Truth(FindText(text, "bank") > 0))
@@ -3741,7 +4772,7 @@ int FindText(int start, object? text, object? value)
 - L'ultimo messaggio potrebbe essere diverso da quello trovato; trovato > 0 significa ricerca riuscita.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3758,7 +4789,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var found = UO.InJournal("needle");
         var matched = UO.GetFoundedText();
@@ -3769,6 +4800,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lastmessage-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-lastmessage-uolastmessage--uolastmessage"></a>
+#### `UO.LastMessage()` — `UO.LastMessage()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.LastMessage`](IT-Runtime-Helpers-F#helper-fee22eee2bf104fb).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastMessage`](IT-Runtime-Helpers-1#helper-11649e9542d02552): `bridge.LastMessage()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public string LastMessage() => bridge.LastMessage();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3841,8 +4897,8 @@ UO.Print(Convert.ToString(matches));
 - Il conteggio può variare da 0 a 10, anche se ci sono molte più partite più vecchie.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var result = UO.InJournal("ore", 10);
     UO.Print(Convert.ToString(UO.LineCount()));
@@ -3859,7 +4915,7 @@ async Task<object?> RunScenarioAsync()
 - checkedMatches è uguale a 0 o 1 e non indica il numero totale di corrispondenze nell'intero registro.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3876,7 +4932,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var result = UO.InJournal("ore", -1, -1, 0, 0, true, false);
         var checkedMatches = UO.LineCount();
@@ -3885,6 +4941,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linecount-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-linecount-uolinecount--uolinecount"></a>
+#### `UO.LineCount()` — `UO.LineCount()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-7#helper-72b8d5fc64d5e7f5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalMatchCount`](IT-Runtime-Helpers-6#helper-65c6654762b535b4): `bridge.JournalMatchCount()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "linecount": return new InjectionValue(bridge.JournalMatchCount());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3962,8 +5043,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il controllo dell'indice permette di distinguere tra l'assenza di un record e un campo valido nullo o vuoto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -3988,7 +5069,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il var salvato non cambia con una nuova ricerca, cancellazione o ricezione di messaggi.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4005,7 +5086,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4020,6 +5101,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lineid-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-lineid-uolineid--uolineid"></a>
+#### `UO.LineID()` — `UO.LineID()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-B#helper-bb547dc37a78e6a8).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "lineid": return new InjectionValue(selectedJournalEntry?.Serial ?? 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4098,8 +5203,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Per una voce valida è consentito il testo vuoto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     if (Truth(UO.LineIndex() >= 0))
@@ -4122,7 +5227,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - dopo può aumentare o diventare -1 quando viene rimosso; GetFoundedText contiene ancora il testo salvato.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4139,7 +5244,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("needle") > 0))
         {
@@ -4155,6 +5260,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lineindex-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-lineindex-uolineindex--uolineindex"></a>
+#### `UO.LineIndex()` — `UO.LineIndex()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-E#helper-e2d002807cd83e19).
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextIndex`](IT-Runtime-Helpers-7#helper-79dc02fd3f22786f): `GetFoundedTextIndex()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "lineindex": return new InjectionValue(GetFoundedTextIndex());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4232,8 +5362,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il controllo dell'indice permette di distinguere tra l'assenza di un record e un campo valido nullo o vuoto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4258,7 +5388,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il var salvato non cambia con una nuova ricerca, cancellazione o ricezione di messaggi.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4275,7 +5405,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4290,6 +5420,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linemsgtype-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-linemsgtype-uolinemsgtype--uolinemsgtype"></a>
+#### `UO.LineMsgType()` — `UO.LineMsgType()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-A#helper-a7a56a0cf5b45d41).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "linemsgtype": return new InjectionValue(selectedJournalEntry?.MessageType ?? 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4367,8 +5521,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il controllo dell'indice permette di distinguere tra l'assenza di un record e un campo valido nullo o vuoto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4393,7 +5547,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il var salvato non cambia con una nuova ricerca, cancellazione o ricezione di messaggi.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4410,7 +5564,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4425,6 +5579,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linename-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-linename-uolinename--uolinename"></a>
+#### `UO.LineName()` — `UO.LineName()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-5#helper-593d5eb131733ee0).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "linename": return new InjectionValue(selectedJournalEntry?.Name ?? string.Empty);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4502,8 +5680,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il controllo dell'indice permette di distinguere tra l'assenza di un record e un campo valido nullo o vuoto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4528,7 +5706,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il var salvato non cambia con una nuova ricerca, cancellazione o ricezione di messaggi.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4545,7 +5723,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4560,6 +5738,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linetextcolor-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-linetextcolor-uolinetextcolor--uolinetextcolor"></a>
+#### `UO.LineTextColor()` — `UO.LineTextColor()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-6#helper-6d0780633fdeb8be).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "linetextcolor":
+
+                    return new InjectionValue(selectedJournalEntry?.Color ?? 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4637,8 +5841,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il controllo dell'indice permette di distinguere tra l'assenza di un record e un campo valido nullo o vuoto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4663,7 +5867,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il var salvato non cambia con una nuova ricerca, cancellazione o ricezione di messaggi.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4680,7 +5884,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4695,6 +5899,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linetextfont-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-linetextfont-uolinetextfont--uolinetextfont"></a>
+#### `UO.LineTextFont()` — `UO.LineTextFont()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-8#helper-8a3e7a99e0656c67).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "linetextfont": return new InjectionValue(selectedJournalEntry?.Font ?? 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4772,8 +6000,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il controllo dell'indice permette di distinguere tra l'assenza di un record e un campo valido nullo o vuoto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4798,7 +6026,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il var salvato non cambia con una nuova ricerca, cancellazione o ricezione di messaggi.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4815,7 +6043,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4830,6 +6058,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linetime-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-linetime-uolinetime--uolinetime"></a>
+#### `UO.LineTime()` — `UO.LineTime()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-0#helper-0255997a1657c575).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "linetime": return new InjectionValue(selectedJournalEntry?.Timestamp ?? 0d);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4907,8 +6159,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il controllo dell'indice permette di distinguere tra l'assenza di un record e un campo valido nullo o vuoto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.Journal(0);
     var index = UO.LineIndex();
@@ -4933,7 +6185,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il var salvato non cambia con una nuova ricerca, cancellazione o ricezione di messaggi.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4950,7 +6202,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.InJournal("success") > 0))
         {
@@ -4965,6 +6217,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-linetype-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-linetype-uolinetype--uolinetype"></a>
+#### `UO.LineType()` — `UO.LineType()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-9#helper-96546328b6a7f779).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "linetype": return new InjectionValue(selectedJournalEntry?.TextType ?? 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -5040,8 +6316,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - L'indice potrebbe spostarsi con i messaggi in arrivo; Il buffer non viene congelato tra le chiamate.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var index = UO.LowJournal();
     if (Truth(index >= 0))
@@ -5064,7 +6340,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - LowJournal e HighJournal formano i confini degli indici. Non è il numero di righe; il contenuto del registro può cambiare tra una chiamata e l'altra.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -5081,7 +6357,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int first = UO.LowJournal();
         int last = UO.HighJournal();
@@ -5094,6 +6370,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lowjournal-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-lowjournal-uolowjournal--uolowjournal"></a>
+#### `UO.LowJournal()` — `UO.LowJournal()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-A#helper-a21f1e736cd3677b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalEntryCount`](IT-Runtime-Helpers-6#helper-6a5f444900d40366): `bridge.JournalEntryCount()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "lowjournal": return new InjectionValue(bridge.JournalEntryCount() == 0 ? -1 : 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setjournalline"></a>
@@ -5105,8 +6406,8 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.SetJournalLine(object? arg0);
-void UO.SetJournalLine(object? arg0, object? arg1);
+void UO.SetJournalLine(object? index);
+void UO.SetJournalLine(object? stringIndex, object? text);
 ```
 
 Modifica il testo di una riga; una forma separata con un argomento specifica il limite inferiore della ricerca.
@@ -5115,9 +6416,8 @@ Modifica il testo di una riga; una forma separata con un argomento specifica il 
 ### Parametri
 
 - `index` — Per modulo (indice,testo): indice corrente da 0, dove 0 è una nuova riga. Per modulo (indice): numero di vecchie righe saltate dall'inizio del buffer interno, non indice Journal; 0 rimuove la restrizione. Il limite negativo di un argomento è limitato a 0.
-- `StringIndex` — Il nome dell'indice nella registrazione compatibile a due argomenti: l'indice corrente Journal da 0.
+- `stringIndex` — Il nome dell'indice nella registrazione compatibile a due argomenti: l'indice corrente Journal da 0.
 - `text` — Nuovo testo di una riga esistente, inclusa una riga vuota. Obbligatorio nel modulo di sostituzione del testo.
-- `Text` - Stesso valore di testo nella registrazione compatibile.
 
 <a name="uo-setjournalline-valore-restituito"></a>
 ### Valore restituito
@@ -5174,8 +6474,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - L'indice non valido viene ignorato. esiste può essere true anche con text="".
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetJournalLine(0, "");
     var text = UO.Journal(0);
@@ -5194,7 +6494,7 @@ async Task<object?> RunScenarioAsync()
 - Ricerca senza restrizioni e senza distinzione tra maiuscole e minuscole. Nessun testo viene sostituito da questo modulo.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -5211,7 +6511,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SetJournalLine(0);
         var found = UO.InJournal("notice", -1);
@@ -5221,433 +6521,70 @@ class ScriptScenario
 }
 ```
 
----
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setjournalline-implementazione-del-comando"></a>
+### Implementazione del comando
 
-<a name="uo-waitjournalline"></a>
-## UO.WaitJournalLine
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
 
-[Українська](UO-Topic-journal#uo-waitjournalline) · [Русский](RU-UO-Topic-journal#uo-waitjournalline) · [English](EN-UO-Topic-journal#uo-waitjournalline) · [Deutsch](DE-UO-Topic-journal#uo-waitjournalline) · [Français](FR-UO-Topic-journal#uo-waitjournalline) · [Italiano](IT-UO-Topic-journal#uo-waitjournalline) · [Español](ES-UO-Topic-journal#uo-waitjournalline) · [繁體中文](ZH-TW-UO-Topic-journal#uo-waitjournalline) · [日本語](JA-UO-Topic-journal#uo-waitjournalline) · [한국어](KO-UO-Topic-journal#uo-waitjournalline)
+<a name="uo-setjournalline-uosetjournallineindex--uosetjournallineinteger"></a>
+#### `UO.SetJournalLine(index)` — `UO.SetJournalLine(Integer)`
 
-<a name="uo-waitjournalline-firme-c"></a>
-### Firme C#
+**Parametri:** `index` (Integer)
 
-```csharp
-dynamic UO.WaitJournalLine(object? arg0, object? arg1, object? arg2);
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetJournalLine`](IT-Runtime-Helpers-6#helper-6699aaed56b144e0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLine`](IT-Runtime-Helpers-5#helper-58d3c68d5de2b9af): `bridge.SetJournalLine(index)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetJournalLine(int index) => bridge.SetJournalLine(index);
 ```
 
-Attende un messaggio adatto nel registro locale.
+<a name="uo-setjournalline-uosetjournallinestringindex-text--uosetjournallineanyany"></a>
+#### `UO.SetJournalLine(stringIndex, text)` — `UO.SetJournalLine(Any,Any)`
 
-<a name="uo-waitjournalline-parametri"></a>
-### Parametri
+**Parametri:** `stringIndex` (Any/Integer), `text` (Any/String)
 
-- `StartTime` - Etichetta di inizio richiesta: int Now() in millisecondi, 0 - inizio dell'esecuzione. È accettata anche la data double OLE da LineTime (date moderne 20000…100000 giorni). Gli interi 20000…100000 sono sempre millisecondi, non una data. Non comunicare l'età dell'iscrizione.
-- `Convert.ToString` — La sottostringa cercata o diverse alternative tramite |, ad esempio successo|non riuscita. Gli spazi ai bordi di ciascuna alternativa vengono rimossi, le alternative vuote vengono saltate. Questo è testo semplice, non un'espressione regolare. Utilizza un modello non vuoto. Ricerca senza distinzione tra maiuscole e minuscole.
-- `MaxWaitTimeMS` - Timeout int obbligatorio in millisecondi; un valore positivo limita l'attesa, 0 significa attesa senza limite. I valori negativi sono limitati a 0. L'arresto dello script interrompe l'attesa.
+**Risultato:** `void` / `Unit`.
 
-<a name="uo-waitjournalline-valore-restituito"></a>
-### Valore restituito
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-E#helper-e42d8462f81b4443).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLine`](IT-Runtime-Helpers-8#helper-8b45c5b28accf6aa): `bridge.SetJournalLine(Arg(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLine`](IT-Runtime-Helpers-5#helper-58d3c68d5de2b9af): `bridge.SetJournalLine(Arg(0))`.
 
-bool - true se viene trovato il testo, false se c'è un timeout positivo senza corrispondenza. Questo non è un indice o una quantità. I valori booleani possono anche essere visualizzati come 1/0 nello script.
+Codice interno di implementazione; non è uno script autonomo.
 
-Il risultato del comando è un flag numerico: 1 significa una condizione soddisfatta, 0 significa una condizione non soddisfatta. Dopo var risultato = comando(...) controlla se (risultato != 0) o se (risultato == 0). Salva il risultato di una chiamata: una chiamata ripetuta può eseguire nuovamente l'azione o leggere lo stato che è già cambiato.
+```csharp INTERNALIMPLEMENTATION
+case "setjournalline":
 
-<a name="uo-waitjournalline-comportamento"></a>
-### Comportamento
+                    if (arguments.Length > 1) bridge.SetJournalLine(Arg(0), Text(1));
 
-- Cerca e Journal/GetJournal/LastJournalMessage salva il testo e i campi di una singola voce nello script corrente. I nuovi messaggi non sostituiscono questi campi. Se un record viene eliminato da un giornale limitato, i campi conservati rimangono, ma LineIndex/GetFoundedTextIndex restituiscono -1. La successiva ricerca o lettura seleziona un'altra voce; una ricerca non riuscita, un indice non valido e la cancellazione tramite questo script reimpostano la selezione.
-- Il limite iniziale è fisso quando viene chiamato, il polling avviene circa ogni 25 ms. L'anticipazione in sé non attiva l'abilità o l'oggetto. LineCount after wait si riferisce all'ultima ricerca.
-- Per filtrare solo le stringhe di sistema, utilizzare WaitJournalLineSystem.
+                    else bridge.SetJournalLine(Arg(0));
 
-<a name="uo-waitjournalline-script-c-autonomi"></a>
-### Script C# autonomi
-
-Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
-
-<a name="uo-waitjournalline-esempio-semplice"></a>
-#### Esempio semplice
-
-Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
-
-Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
-
-```csharp
-object? result = UO.WaitJournalLine(Now(), "success|failed", 3000);
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+                    return InjectionValue.Unit;
 ```
 
-<a name="uo-waitjournalline-1-in-attesa-dopo-unetichetta-salvata---script-diretto"></a>
-#### 1. In attesa dopo un'etichetta salvata - script diretto
+<a name="uo-setjournalline-uosetjournallinestringindex-text--uosetjournallineintegerstring"></a>
+#### `UO.SetJournalLine(stringIndex, text)` — `UO.SetJournalLine(Integer,String)`
 
-**Parametri e flusso di esecuzione:**
+**Parametri:** `stringIndex` (Any/Integer), `text` (Any/String)
 
-- iniziato: il limite prima di aspettare. 3000: attesa massima in millisecondi. Il modello contiene due risultati.
-- false: il testo non è stato trovato entro questo periodo; il server avrebbe potuto utilizzare una formulazione diversa.
+**Risultato:** `void` / `Unit`.
 
-```csharp
-var started = Now();
-var found = UO.WaitJournalLine(started, "success|failed", 3000);
-if (Truth(found))
-{
-    UO.Print(UO.GetFoundedText());
-}
-else
-{
-    UO.Print("Timeout");
-}
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetJournalLine`](IT-Runtime-Helpers-E#helper-e68190c3f3ad0b29).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLine`](IT-Runtime-Helpers-8#helper-8b45c5b28accf6aa): `bridge.SetJournalLine(index, text)`.
 
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetJournalLine(int index, string text) => bridge.SetJournalLine(index, text);
 ```
 
-<a name="uo-waitjournalline-2-breve-controllo-dallinizio-dellesecuzione---funzione-script"></a>
-#### 2. Breve controllo dall'inizio dell'esecuzione - funzione script
-
-**Parametri e flusso di esecuzione:**
-
-- 0 - avvio del runtime, non disabilitazione del timeout. 100 - timeout.
-- La riga trovata potrebbe già essere nel registro prima della chiamata.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.WaitJournalLine(0, "notice", 100)))
-    {
-        var author = UO.LineName();
-        UO.Print(author);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-waitjournalline-3-confine-del-calendario-della-riga-selezionata---classe-di-script"></a>
-#### 3. Confine del calendario della riga selezionata - Classe di script
-
-**Parametri e flusso di esecuzione:**
-
-- stamp salva double LineTime senza Convert.ToInt32/Convert.ToString: questa è una data di calendario, non Adesso(). 1500 — millisecondi di attesa.
-- Il confine è attivato. La stringa selezionata stessa potrebbe essere adatta se contiene una risposta.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var text = UO.Journal(0);
-        if (Truth(UO.LineIndex() >= 0))
-        {
-            var stamp = UO.LineTime();
-            var found = UO.WaitJournalLine(stamp, "response", 1500);
-            UO.Print(Convert.ToString(found));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-waitjournallinesystem"></a>
-## UO.WaitJournalLineSystem
-
-[Українська](UO-Topic-journal#uo-waitjournallinesystem) · [Русский](RU-UO-Topic-journal#uo-waitjournallinesystem) · [English](EN-UO-Topic-journal#uo-waitjournallinesystem) · [Deutsch](DE-UO-Topic-journal#uo-waitjournallinesystem) · [Français](FR-UO-Topic-journal#uo-waitjournallinesystem) · [Italiano](IT-UO-Topic-journal#uo-waitjournallinesystem) · [Español](ES-UO-Topic-journal#uo-waitjournallinesystem) · [繁體中文](ZH-TW-UO-Topic-journal#uo-waitjournallinesystem) · [日本語](JA-UO-Topic-journal#uo-waitjournallinesystem) · [한국어](KO-UO-Topic-journal#uo-waitjournallinesystem)
-
-<a name="uo-waitjournallinesystem-firme-c"></a>
-### Firme C#
-
-```csharp
-dynamic UO.WaitJournalLineSystem(object? arg0, object? arg1, object? arg2);
-```
-
-Attende un messaggio opportuno con il nome dell'autore System.
-
-<a name="uo-waitjournallinesystem-parametri"></a>
-### Parametri
-
-- `StartTime` - Etichetta di inizio richiesta: int Now() in millisecondi, 0 - inizio dell'esecuzione. È accettata anche la data double OLE da LineTime (date moderne 20000…100000 giorni). Gli interi 20000…100000 sono sempre millisecondi, non una data. Non comunicare l'età dell'iscrizione.
-- `Convert.ToString` — La sottostringa cercata o diverse alternative tramite |, ad esempio successo|non riuscita. Gli spazi ai bordi di ciascuna alternativa vengono rimossi, le alternative vuote vengono saltate. Questo è testo semplice, non un'espressione regolare. Utilizza un modello non vuoto. Ricerca senza distinzione tra maiuscole e minuscole.
-- `MaxWaitTimeMS` - Timeout int obbligatorio in millisecondi; un valore positivo limita l'attesa, 0 significa attesa senza limite. I valori negativi sono limitati a 0. L'arresto dello script interrompe l'attesa.
-
-<a name="uo-waitjournallinesystem-valore-restituito"></a>
-### Valore restituito
-
-bool - true se viene trovato il testo, false se c'è un timeout positivo senza corrispondenza. Questo non è un indice o una quantità. I valori booleani possono anche essere visualizzati come 1/0 nello script.
-
-Il risultato del comando è un flag numerico: 1 significa una condizione soddisfatta, 0 significa una condizione non soddisfatta. Dopo var risultato = comando(...) controlla se (risultato != 0) o se (risultato == 0). Salva il risultato di una chiamata: una chiamata ripetuta può eseguire nuovamente l'azione o leggere lo stato che è già cambiato.
-
-<a name="uo-waitjournallinesystem-comportamento"></a>
-### Comportamento
-
-- Cerca e Journal/GetJournal/LastJournalMessage salva il testo e i campi di una singola voce nello script corrente. I nuovi messaggi non sostituiscono questi campi. Se un record viene eliminato da un giornale limitato, i campi conservati rimangono, ma LineIndex/GetFoundedTextIndex restituiscono -1. La successiva ricerca o lettura seleziona un'altra voce; una ricerca non riuscita, un indice non valido e la cancellazione tramite questo script reimpostano la selezione.
-- Il limite iniziale è fisso quando viene chiamato, il polling avviene circa ogni 25 ms. L'anticipazione in sé non attiva l'abilità o l'oggetto. LineCount after wait si riferisce all'ultima ricerca.
-- In questo adattamento, System è identificato dal nome dell'autore, senza distinzione tra maiuscole e minuscole; Il team collabora con la rivista generale ClassicUO.
-
-<a name="uo-waitjournallinesystem-script-c-autonomi"></a>
-### Script C# autonomi
-
-Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
-
-<a name="uo-waitjournallinesystem-esempio-semplice"></a>
-#### Esempio semplice
-
-Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
-
-Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
-
-```csharp
-object? result = UO.WaitJournalLineSystem(Now(), "success|failed", 3000);
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
-
-<a name="uo-waitjournallinesystem-1-in-attesa-dopo-unetichetta-salvata---script-diretto"></a>
-#### 1. In attesa dopo un'etichetta salvata - script diretto
-
-**Parametri e flusso di esecuzione:**
-
-- iniziato: il limite prima di aspettare. 3000: attesa massima in millisecondi. Il modello contiene due risultati.
-- false: il testo non è stato trovato entro questo periodo; il server avrebbe potuto utilizzare una formulazione diversa.
-
-```csharp
-var started = Now();
-var found = UO.WaitJournalLineSystem(started, "success|failed", 3000);
-if (Truth(found))
-{
-    UO.Print(UO.GetFoundedText());
-}
-else
-{
-    UO.Print("Timeout");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-waitjournallinesystem-2-breve-controllo-dallinizio-dellesecuzione---funzione-script"></a>
-#### 2. Breve controllo dall'inizio dell'esecuzione - funzione script
-
-**Parametri e flusso di esecuzione:**
-
-- 0 - avvio del runtime, non disabilitazione del timeout. 100 - timeout.
-- La riga trovata potrebbe già essere nel registro prima della chiamata.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.WaitJournalLineSystem(0, "notice", 100)))
-    {
-        var author = UO.LineName();
-        UO.Print(author);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-waitjournallinesystem-3-confine-del-calendario-della-riga-selezionata---classe-di-script"></a>
-#### 3. Confine del calendario della riga selezionata - Classe di script
-
-**Parametri e flusso di esecuzione:**
-
-- stamp salva double LineTime senza Convert.ToInt32/Convert.ToString: questa è una data di calendario, non Adesso(). 1500 — millisecondi di attesa.
-- Il confine è attivato. La stringa selezionata stessa potrebbe essere adatta se contiene una risposta.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var text = UO.Journal(0);
-        if (Truth(UO.LineIndex() >= 0))
-        {
-            var stamp = UO.LineTime();
-            var found = UO.WaitJournalLineSystem(stamp, "response", 1500);
-            UO.Print(Convert.ToString(found));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-waitingforjournaltext"></a>
-## UO.WaitingForJournalText
-
-[Українська](UO-Topic-journal#uo-waitingforjournaltext) · [Русский](RU-UO-Topic-journal#uo-waitingforjournaltext) · [English](EN-UO-Topic-journal#uo-waitingforjournaltext) · [Deutsch](DE-UO-Topic-journal#uo-waitingforjournaltext) · [Français](FR-UO-Topic-journal#uo-waitingforjournaltext) · [Italiano](IT-UO-Topic-journal#uo-waitingforjournaltext) · [Español](ES-UO-Topic-journal#uo-waitingforjournaltext) · [繁體中文](ZH-TW-UO-Topic-journal#uo-waitingforjournaltext) · [日本語](JA-UO-Topic-journal#uo-waitingforjournaltext) · [한국어](KO-UO-Topic-journal#uo-waitingforjournaltext)
-
-<a name="uo-waitingforjournaltext-firme-c"></a>
-### Firme C#
-
-```csharp
-void UO.WaitingForJournalText(object? arg0, object? arg1, object? arg2);
-void UO.WaitingForJournalText(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.WaitingForJournalText(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-void UO.WaitingForJournalText(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-```
-
-È previsto testo con modalità di confronto aggiuntive e lancio di abilità/oggetti opzionali.
-
-<a name="uo-waitingforjournaltext-parametri"></a>
-### Parametri
-
-- `startTime` — Etichetta obbligatoria Now(), int millisecondi dall'inizio del runtime. Vengono controllate le righe con etichetta non inferiore a startTime; 0 include voci con etichetta zero.
-- `maxDelay` - Attesa massima obbligatoria in millisecondi. 0 e valori negativi indicano un passaggio immediato anziché un'attesa infinita.
-- `text` — La sottostringa cercata o diverse alternative tramite |, ad esempio successo|non riuscita. Gli spazi ai bordi di ciascuna alternativa vengono rimossi, le alternative vuote vengono saltate. Questo è testo semplice, non un'espressione regolare. Utilizza un modello non vuoto.
-- `equals` - Opzionale int: 0 (predefinito) - sottostringa; valore diverso da zero: tutto il testo deve corrispondere a un'alternativa.
-- `ignoreCase` - Opzionale int: 0 (predefinito) - con distinzione tra maiuscole e minuscole; diverso da zero: ignora.
-- `skillNameOrObjectId` - Abilità opzionale per nome, serial/stringa esadecimale o alias oggetto risolvibile. Prima viene riconosciuto il nome dell'abilità, altrimenti viene utilizzato l'oggetto. 0/linea vuota disabilita l'azione. L'abilità/oggetto viene attivato una volta prima della ricerca.
-
-<a name="uo-waitingforjournaltext-valore-restituito"></a>
-### Valore restituito
-
-void - nessun valore restituito, non assegnare la chiamata a una variabile. Una volta completato, GetFoundedTextIndex >= 0 significa che la voce selezionata è ancora disponibile; -1 - non trovato/record eliminato. GetFoundedTextID mostra l'alternativa corrispondente solo se la selezione ha successo.
-
-<a name="uo-waitingforjournaltext-comportamento"></a>
-### Comportamento
-
-- Cerca e Journal/GetJournal/LastJournalMessage salva il testo e i campi di una singola voce nello script corrente. I nuovi messaggi non sostituiscono questi campi. Se un record viene eliminato da un giornale limitato, i campi conservati rimangono, ma LineIndex/GetFoundedTextIndex restituiscono -1. La successiva ricerca o lettura seleziona un'altra voce; una ricerca non riuscita, un indice non valido e la cancellazione tramite questo script reimpostano la selezione.
-- Interrogazione con pausa fino a 25 ms; l'interruzione dello script lo interrompe. Un elenco vuoto di alternative non trova il testo. Per il risultato bool, utilizzare WaitJournalLine con i propri parametri e il significato di un timeout pari a zero.
-
-<a name="uo-waitingforjournaltext-script-c-autonomi"></a>
-### Script C# autonomi
-
-Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
-
-<a name="uo-waitingforjournaltext-esempio-semplice"></a>
-#### Esempio semplice
-
-Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
-
-Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
-
-```csharp
-UO.Print("Calling UO.WaitingForJournalText");
-UO.WaitingForJournalText(Now(), 2000, "notice");
-```
-
-<a name="uo-waitingforjournaltext-1-è-prevista-una-sottostringa-script-diretto"></a>
-#### 1. È prevista una sottostringa: script diretto
-
-**Parametri e flusso di esecuzione:**
-
-- startTime — segna prima di attendere; maxDelay=2000ms; confronto di sottostringhe con distinzione tra maiuscole e minuscole.
-- Il comando non restituisce true/false: la voce selezionata viene controllata.
-
-```csharp
-var started = Now();
-UO.WaitingForJournalText(started, 2000, "notice");
-if (Truth(UO.GetFoundedTextIndex() >= 0))
-{
-    UO.Print(UO.GetFoundedText());
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-waitingforjournaltext-2-corrispondenza-esatta-senza-maiuscole-e-minuscole---funzione-script"></a>
-#### 2. Corrispondenza esatta senza maiuscole e minuscole - funzione script
-
-**Parametri e flusso di esecuzione:**
-
-- startTime=0; maxDelay=0 - un passaggio. è uguale a = 1 — tutto il testo, ignoreCase=1 — nessun caso.
-- Viene visualizzato il numero alternativo 0 o 1; una lunga riga con parole aggiuntive non funzionerà.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    UO.WaitingForJournalText(0, 0, "success|failed", 1, 1);
-    if (Truth(UO.GetFoundedTextIndex() >= 0))
-    {
-        UO.Print(Convert.ToString(UO.GetFoundedTextID()));
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-waitingforjournaltext-3-esegui-labilità-e-aspettati-il-risultato-classe-di-script"></a>
-#### 3. Esegui l'abilità e aspettati il ​​risultato: classe di script
-
-**Parametri e flusso di esecuzione:**
-
-- Il sesto argomento di Nascondersi esegue l'abilità una volta. equals=0 — sottostringa, ignoreCase=1 — nessun caso.
-- Le parole nascosto/fallito sono esempi, sostituiscile con il testo del tuo server. Invece di una competenza, puoi specificare serial o lastobject per utilizzare l'oggetto.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var started = Now();
-        UO.WaitingForJournalText(started, 3000, "hidden|failed", 0, 1, "Hiding");
-        if (Truth(UO.GetFoundedTextIndex() >= 0))
-        {
-            UO.Print(UO.GetFoundedText());
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-    private int Now() => global::ClassicUO.CSharp.CSharpScriptContext.Current.Now();
-}
-```
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

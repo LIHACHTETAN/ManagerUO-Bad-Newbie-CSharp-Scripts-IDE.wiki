@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-updateobject"></a>
-### [UO.UpdateObject](FR-UO-Topic-items#uo-updateobject)
+### [UO.UpdateObject](FR-UO-Topic-items-Part-2#uo-updateobject)
 
 [Objets](FR-UO-Topic-items)
 

@@ -67,7 +67,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetMultiAllParts(object? arg0);
+dynamic UO.GetMultiAllParts(object? multiID);
 ```
 
 Читає запис компонент одного будинку.
@@ -75,7 +75,7 @@ dynamic UO.GetMultiAllParts(object? arg0);
 <a name="uo-getmultiallparts-параметри"></a>
 ### Параметри
 
-- `MultiID` — Serial/ID конкретного об'єкта: int, десятковий/hex-рядок або встановлений аліас self, backpack, lasttarget, lastobject або ім'я AddObject. Це не graphic/type. Має бути ID завантаженого будинку в HouseManager.
+- `multiID` — Serial/ID конкретного об'єкта: int, десятковий/hex-рядок або встановлений аліас self, backpack, lasttarget, lastobject або ім'я AddObject. Це не graphic/type. Має бути ID завантаженого будинку в HouseManager.
 
 <a name="uo-getmultiallparts-повернене-значення"></a>
 ### Повернене значення
@@ -137,8 +137,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Індекси [5]/[6]/[7] натомість містять відносні зміщення.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var houses = UO.GetMultis();
     if (Truth(ArrayLength(houses) == 0))
@@ -171,7 +171,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Не передавайте part[0] у команду, що очікує serial вдома: це graphic окремої компоненти.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -188,7 +188,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var houses = UO.GetMultis();
         if (Truth(ArrayLength(houses) == 0))
@@ -214,6 +214,36 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmultiallparts-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getmultiallparts-uogetmultiallpartsmultiid--uogetmultiallpartsany"></a>
+#### `UO.GetMultiAllParts(multiID)` — `UO.GetMultiAllParts(Any)`
+
+**Параметри:** `multiID` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-A#helper-a77295c6341adaf1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMultiAllParts`](Runtime-Helpers-B#helper-b43c0e81f545fcfc): `bridge.GetMultiAllParts(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getmultiallparts":
+
+                    return new InjectionValue((bridge.GetMultiAllParts(Arg(0)) ?? Array.Empty<int[]>())
+
+                        .Select(part => new InjectionValue((part ?? Array.Empty<int>()).Select(value => new InjectionValue(value)).ToArray())).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getmultipartsatposition"></a>
@@ -225,7 +255,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetMultiPartsAtPosition(object? arg0, object? arg1);
+dynamic UO.GetMultiPartsAtPosition(object? x, object? y);
 ```
 
 Читає компоненти будинків у зазначеній світовій клітині.
@@ -233,8 +263,8 @@ dynamic UO.GetMultiPartsAtPosition(object? arg0, object? arg1);
 <a name="uo-getmultipartsatposition-параметри"></a>
 ### Параметри
 
-- `X` — Світова координата X клітинки поточної карти, не зміщення всередині будинку.
-- `Y` - Світова координата Y клітини. Повертаються компоненти всіх завантажених будинків у цій клітині, всіх висотах Z.
+- `x` — Світова координата X клітинки поточної карти, не зміщення всередині будинку.
+- `y` - Світова координата Y клітини. Повертаються компоненти всіх завантажених будинків у цій клітині, всіх висотах Z.
 
 <a name="uo-getmultipartsatposition-повернене-значення"></a>
 ### Повернене значення
@@ -289,8 +319,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - Індекси [5]/[6]/[7] натомість містять відносні зміщення.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var parts = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY());
     if (Truth(ArrayLength(parts) > 0))
@@ -317,7 +347,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Не передавайте part[0] у команду, що очікує serial вдома: це graphic окремої компоненти.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -334,7 +364,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var parts = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY());
         var i = 0;
@@ -353,6 +383,36 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmultipartsatposition-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getmultipartsatposition-uogetmultipartsatpositionx-y--uogetmultipartsatpositionanyany"></a>
+#### `UO.GetMultiPartsAtPosition(x, y)` — `UO.GetMultiPartsAtPosition(Any,Any)`
+
+**Параметри:** `x` (Any), `y` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-A#helper-a5a455f20bc891e5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMultiPartsAtPosition`](Runtime-Helpers-D#helper-db7518b811eda830): `bridge.GetMultiPartsAtPosition(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getmultipartsatposition":
+
+                    return new InjectionValue((bridge.GetMultiPartsAtPosition(Arg(0), Arg(1)) ?? Array.Empty<int[]>())
+
+                        .Select(part => new InjectionValue((part ?? Array.Empty<int>()).Select(value => new InjectionValue(value)).ToArray())).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -428,8 +488,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - items[i] - числовий serial. Hex використовується лише для виведення. Цикл не звертається за останнім індексом.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var items = UO.GetMultis();
     var i = 0;
@@ -456,7 +516,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Перевіряються дві різні речі: запис у знімку та існування об'єкту зараз. Порядок без явного сортування означає близькість.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -473,7 +533,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetMultis();
         if (Truth(ArrayLength(items) > 0))
@@ -497,6 +557,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmultis-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getmultis-uogetmultis--uogetmultis"></a>
+#### `UO.GetMultis()` — `UO.GetMultis()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-B#helper-b365aecac816c8c2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWorldItems`](Runtime-Helpers-2#helper-23d42981a758d0ff): `bridge.GetWorldItems()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsHouse`](Runtime-Helpers-8#helper-83a7a9a92f5dce8e): `bridge.IsHouse(id)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getmultis":
+
+                    return new InjectionValue(bridge.GetWorldItems().Where(id => bridge.IsHouse(id) != 0).Select(id => new InjectionValue(id)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-ishouse"></a>
@@ -508,7 +596,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.IsHouse(object? arg0);
+int UO.IsHouse(object? objID);
 ```
 
 Перевіряє ознаку multi у завантаженого об'єкта: будинку, корабля або іншої багатотайлової конструкції.
@@ -516,7 +604,7 @@ int UO.IsHouse(object? arg0);
 <a name="uo-ishouse-параметри"></a>
 ### Параметри
 
-- `ObjID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває.
+- `objID` — Обов'язковий serial/ID конкретного об'єкта: int, hex-рядок або аліас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse або ім'я AddObject. Це не graphic/type. Невстановлене ім'я дозволяється у 0; ніякий новий target команда не відкриває.
 
 <a name="uo-ishouse-повернене-значення"></a>
 ### Повернене значення
@@ -575,8 +663,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Нуль без Exists міг би означати відсутність об'єкта, а чи не звичайний предмет.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.Exists(target)))
@@ -609,7 +697,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Щоб перевірити конструкцію, передайте її власний serial; команда не шукає будинок навколо персонажа.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -626,7 +714,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var selfIsMulti = UO.IsHouse("self");
         var selectedIsMulti = UO.IsHouse("lasttarget");
@@ -636,3 +724,29 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ishouse-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-ishouse-uoishouseobjid--uoishouseany"></a>
+#### `UO.IsHouse(objID)` — `UO.IsHouse(Any)`
+
+**Параметри:** `objID` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-3#helper-31ceefd5d2745d00).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsHouse`](Runtime-Helpers-8#helper-83a7a9a92f5dce8e): `bridge.IsHouse(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "ishouse": return new InjectionValue(bridge.IsHouse(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

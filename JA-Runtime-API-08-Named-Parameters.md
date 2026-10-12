@@ -70,7 +70,7 @@ FindType 、 FindTypeEx または FindTypesArrayEx を通じて見つかった�
 現在のキャラクター/クライアントの状態またはランタイムの登録値を読み取ります。タイプは署名で指定されます。書き込むには、適切な Set メソッドが登録されている場合はそれを使用します。
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](JA-UO-Topic-character#uo-getgold)
+### [UO.GetGold](JA-UO-Topic-character-Part-2#uo-getgold)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -98,7 +98,7 @@ FindType 、 FindTypeEx または FindTypesArrayEx を通じて見つかった�
 現在のキャラクター/クライアントの状態またはランタイムの登録値を読み取ります。タイプは署名で指定されます。書き込むには、適切な Set メソッドが登録されている場合はそれを使用します。
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](JA-UO-Topic-character-Part-2#uo-gold)
+### [UO.Gold](JA-UO-Topic-character-Part-3#uo-gold)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -140,7 +140,7 @@ FindType 、 FindTypeEx または FindTypesArrayEx を通じて見つかった�
 現在のキャラクターの移動状態を読み取ります: 1 - 移動中、0 - 移動していません。読むこと自体が動きを引き起こすわけではありません。
 
 <a id="api-uo-name"></a>
-### [UO.Name](JA-UO-Topic-items#uo-name)
+### [UO.Name](JA-UO-Topic-items-Part-2#uo-name)
 
 [アイテム](JA-UO-Topic-items)
 

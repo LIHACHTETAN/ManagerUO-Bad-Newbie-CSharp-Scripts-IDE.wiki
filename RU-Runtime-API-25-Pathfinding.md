@@ -14,7 +14,7 @@
 Возвращает полный путь к файлу скрипта с индексом ScriptIndex .
 
 <a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](RU-UO-Topic-movement#uo-newmovexy)
+### [UO.NewMoveXY](RU-UO-Topic-movement-Part-2#uo-newmovexy)
 
 [Движение](RU-UO-Topic-movement)
 

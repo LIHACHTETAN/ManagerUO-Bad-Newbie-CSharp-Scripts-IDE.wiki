@@ -67,7 +67,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C# のシグネチャ
 
 ```csharp
-dynamic UO.GetMultiAllParts(object? arg0);
+dynamic UO.GetMultiAllParts(object? multiID);
 ```
 
 ある家のコンポーネントの記録を読み取ります。
@@ -75,7 +75,7 @@ dynamic UO.GetMultiAllParts(object? arg0);
 <a name="uo-getmultiallparts-引数"></a>
 ### 引数
 
-- `MultiID` — 特定のオブジェクトのシリアル/ID: int、10 進数/16 進数の文字列、またはセットエイリアス self、backpack、lasttarget、lastobject または名前 AddObject。これはgraphic/typeではありません。自宅のHouseManagerにはIDがロードされているはずです。
+- `multiID` — 特定のオブジェクトのシリアル/ID: int、10 進数/16 進数の文字列、またはセットエイリアス self、backpack、lasttarget、lastobject または名前 AddObject。これはgraphic/typeではありません。自宅のHouseManagerにはIDがロードされているはずです。
 
 <a name="uo-getmultiallparts-戻り値"></a>
 ### 戻り値
@@ -137,8 +137,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - インデックス [5]/[6]/[7] には、代わりに相対オフセットが含まれます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var houses = UO.GetMultis();
     if (Truth(ArrayLength(houses) == 0))
@@ -171,7 +171,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ホームで serial を期待するコマンドに part[0] を渡さないでください。それは別のコンポーネントの graphic です。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -188,7 +188,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var houses = UO.GetMultis();
         if (Truth(ArrayLength(houses) == 0))
@@ -214,6 +214,36 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmultiallparts-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getmultiallparts-uogetmultiallpartsmultiid--uogetmultiallpartsany"></a>
+#### `UO.GetMultiAllParts(multiID)` — `UO.GetMultiAllParts(Any)`
+
+**引数:** `multiID` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#helper-a77295c6341adaf1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMultiAllParts`](JA-Runtime-Helpers-B#helper-b43c0e81f545fcfc): `bridge.GetMultiAllParts(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "getmultiallparts":
+
+                    return new InjectionValue((bridge.GetMultiAllParts(Arg(0)) ?? Array.Empty<int[]>())
+
+                        .Select(part => new InjectionValue((part ?? Array.Empty<int>()).Select(value => new InjectionValue(value)).ToArray())).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getmultipartsatposition"></a>
@@ -225,7 +255,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-dynamic UO.GetMultiPartsAtPosition(object? arg0, object? arg1);
+dynamic UO.GetMultiPartsAtPosition(object? x, object? y);
 ```
 
 指定されたワールド セル内の家のコンポーネントを読み取ります。
@@ -233,8 +263,8 @@ dynamic UO.GetMultiPartsAtPosition(object? arg0, object? arg1);
 <a name="uo-getmultipartsatposition-引数"></a>
 ### 引数
 
-- `X` — 家の内部のオフセットではなく、現在のマップ セルのワールド X 座標。
-- `Y` — セルの世界座標 Y。このセル内のロードされたすべての家のコンポーネントが、すべての Z 高さで返されます。
+- `x` — 家の内部のオフセットではなく、現在のマップ セルのワールド X 座標。
+- `y` — セルの世界座標 Y。このセル内のロードされたすべての家のコンポーネントが、すべての Z 高さで返されます。
 
 <a name="uo-getmultipartsatposition-戻り値"></a>
 ### 戻り値
@@ -289,8 +319,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - インデックス [5]/[6]/[7] には、代わりに相対オフセットが含まれます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var parts = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY());
     if (Truth(ArrayLength(parts) > 0))
@@ -317,7 +347,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ホームで serial を期待するコマンドに part[0] を渡さないでください。それは別のコンポーネントの graphic です。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -334,7 +364,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var parts = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY());
         var i = 0;
@@ -353,6 +383,36 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmultipartsatposition-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getmultipartsatposition-uogetmultipartsatpositionx-y--uogetmultipartsatpositionanyany"></a>
+#### `UO.GetMultiPartsAtPosition(x, y)` — `UO.GetMultiPartsAtPosition(Any,Any)`
+
+**引数:** `x` (Any), `y` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#helper-a5a455f20bc891e5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMultiPartsAtPosition`](JA-Runtime-Helpers-D#helper-db7518b811eda830): `bridge.GetMultiPartsAtPosition(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "getmultipartsatposition":
+
+                    return new InjectionValue((bridge.GetMultiPartsAtPosition(Arg(0), Arg(1)) ?? Array.Empty<int[]>())
+
+                        .Select(part => new InjectionValue((part ?? Array.Empty<int>()).Select(value => new InjectionValue(value)).ToArray())).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -428,8 +488,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - items[i] — 数値 serial。 16 進数は出力のみに使用されます。ループは最後のインデックスにはアクセスしません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var items = UO.GetMultis();
     var i = 0;
@@ -456,7 +516,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - スナップショット内のレコードと現在のオブジェクトの存在という 2 つの異なることがチェックされます。明示的な並べ替えのない順序は、近いことを意味しません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -473,7 +533,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetMultis();
         if (Truth(ArrayLength(items) > 0))
@@ -497,6 +557,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmultis-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getmultis-uogetmultis--uogetmultis"></a>
+#### `UO.GetMultis()` — `UO.GetMultis()`
+
+**引数:** 引数はありません。
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-B#helper-b365aecac816c8c2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWorldItems`](JA-Runtime-Helpers-2#helper-23d42981a758d0ff): `bridge.GetWorldItems()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsHouse`](JA-Runtime-Helpers-8#helper-83a7a9a92f5dce8e): `bridge.IsHouse(id)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "getmultis":
+
+                    return new InjectionValue(bridge.GetWorldItems().Where(id => bridge.IsHouse(id) != 0).Select(id => new InjectionValue(id)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-ishouse"></a>
@@ -508,7 +596,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-int UO.IsHouse(object? arg0);
+int UO.IsHouse(object? objID);
 ```
 
 ロードされたオブジェクト (家、船、または別のマルチタイル構造物) のマルチ フラグを確認します。
@@ -516,7 +604,7 @@ int UO.IsHouse(object? arg0);
 <a name="uo-ishouse-引数"></a>
 ### 引数
 
-- `ObjID` — 特定のオブジェクトの必須 serial/ID: int、16 進文字列またはエイリアス self、backpack、lasttarget、lastobject、lastcontainer、laststatus、finditem、lastcorpse または name AddObject。これはgraphic/typeではありません。指定されていない名前は 0 に解決されます。このコマンドは新しいターゲットを開きません。
+- `objID` — 特定のオブジェクトの必須 serial/ID: int、16 進文字列またはエイリアス self、backpack、lasttarget、lastobject、lastcontainer、laststatus、finditem、lastcorpse または name AddObject。これはgraphic/typeではありません。指定されていない名前は 0 に解決されます。このコマンドは新しいターゲットを開きません。
 
 <a name="uo-ishouse-戻り値"></a>
 ### 戻り値
@@ -575,8 +663,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Exists のないゼロは、通常のオブジェクトではなく、オブジェクトが存在しないことを意味する可能性があります。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.Exists(target)))
@@ -609,7 +697,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 構造をテストするには、それ自体の serial を渡します。チームはキャラクターの周りに家を探しているわけではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -626,7 +714,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var selfIsMulti = UO.IsHouse("self");
         var selectedIsMulti = UO.IsHouse("lasttarget");
@@ -636,3 +724,29 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ishouse-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-ishouse-uoishouseobjid--uoishouseany"></a>
+#### `UO.IsHouse(objID)` — `UO.IsHouse(Any)`
+
+**引数:** `objID` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-3#helper-31ceefd5d2745d00).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsHouse`](JA-Runtime-Helpers-8#helper-83a7a9a92f5dce8e): `bridge.IsHouse(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "ishouse": return new InjectionValue(bridge.IsHouse(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

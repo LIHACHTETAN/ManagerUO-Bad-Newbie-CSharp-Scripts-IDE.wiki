@@ -63,7 +63,7 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 Finds the first matching item type in the backpack and equips it. With a named/string layer the general C# overload performs the action and returns Unit. With two exact int arguments the legacy Equipt compatibility overload returns 1 on successful equip and 0 when no item is found or equip fails.
 
 <a id="api-uo-getequipment"></a>
-### [UO.GetEquipment](ES-UO-Topic-character#uo-getequipment)
+### [UO.GetEquipment](ES-UO-Topic-character-Part-2#uo-getequipment)
 
 [Personaje](ES-UO-Topic-character)
 
@@ -98,14 +98,14 @@ Devuelve la cadena de estado del móvil con ObjID.
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-objatlayer"></a>
-### [UO.ObjAtLayer](ES-UO-Topic-character-Part-3#uo-objatlayer)
+### [UO.ObjAtLayer](ES-UO-Topic-character-Part-4#uo-objatlayer)
 
 [Personaje](ES-UO-Topic-character)
 
 Looks up the item occupying the requested equipment layer. The direct C# compatibility return is deliberately dynamic: 0 when empty, otherwise a hex serial string.
 
 <a id="api-uo-objatlayerex"></a>
-### [UO.ObjAtLayerEx](ES-UO-Topic-character-Part-3#uo-objatlayerex)
+### [UO.ObjAtLayerEx](ES-UO-Topic-character-Part-4#uo-objatlayerex)
 
 Lee un elemento/contenedor en la capa especificada para el carácter cargado especificado.
 
@@ -126,35 +126,35 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-undress"></a>
-### [UO.Undress](ES-UO-Topic-character-Part-4#uo-undress)
+### [UO.Undress](ES-UO-Topic-character-Part-5#uo-undress)
 
 [Personaje](ES-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-unequip"></a>
-### [UO.Unequip](ES-UO-Topic-character-Part-4#uo-unequip)
+### [UO.Unequip](ES-UO-Topic-character-Part-5#uo-unequip)
 
 [Personaje](ES-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-unequipitems"></a>
-### [UO.UnequipItems](ES-UO-Topic-character-Part-4#uo-unequipitems)
+### [UO.UnequipItems](ES-UO-Topic-character-Part-5#uo-unequipitems)
 
 [Personaje](ES-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-unsetdress"></a>
-### [UO.UnsetDress](ES-UO-Topic-character-Part-4#uo-unsetdress)
+### [UO.UnsetDress](ES-UO-Topic-character-Part-5#uo-unsetdress)
 
 [Personaje](ES-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-wearitem"></a>
-### [UO.WearItem](ES-UO-Topic-character-Part-4#uo-wearitem)
+### [UO.WearItem](ES-UO-Topic-character-Part-5#uo-wearitem)
 
 [Personaje](ES-UO-Topic-character)
 

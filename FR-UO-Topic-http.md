@@ -145,8 +145,8 @@ string TrimText(object? value) => (Convert.ToString(value) ?? "").Trim();
 - Les adresses example.com sont illustratives et ne fournissent pas un tel service. Remplacez-les par les vôtres ; l'exécution de l'exemple crée une véritable requête HTTP. L'exemple n'effectue pas d'actions de jeu.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.HTTP_Get("https://example.com/route-name");
     var routeName = UO.HTTP_Body();
@@ -164,7 +164,7 @@ async Task<object?> RunScenarioAsync()
 - Après GET avec System.IO.MemoryStream les octets sont dans le flux et HTTP_Body est vide. Cette règle s'applique également à une réponse binaire correcte ; un texte vide ne signifie pas qu'il n'y a pas d'octets.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -181,7 +181,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         using (var data = new System.IO.MemoryStream())
         {
@@ -196,6 +196,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-http_body-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-http_body-uohttp_body--uohttp_body"></a>
+#### `UO.HTTP_Body()` — `UO.HTTP_Body()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `dynamic` / `Any`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-2#helper-2ea1efdd7dc33b9b).
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "http_body": return new InjectionValue(httpBody);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-http_get"></a>
@@ -207,8 +231,8 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.HTTP_Get(object? arg0);
-void UO.HTTP_Get(object? arg0, object? arg1);
+void UO.HTTP_Get(object? url);
+void UO.HTTP_Get(object? url, object? lStream);
 ```
 
 Charge les données sur HTTP/HTTPS. Convient pour lire les paramètres de votre service ou recevoir un fichier ; ne gère pas la connexion du jeu et n'exécute pas le code téléchargé.
@@ -216,8 +240,8 @@ Charge les données sur HTTP/HTTPS. Convient pour lire les paramètres de votre 
 <a name="uo-http_get-paramètres"></a>
 ### Paramètres
 
-- `URL` - Obligatoire string : adresse complète http:// ou https://. Remplacez exemple.com par l'adresse de votre service. Le jeu et le serveur de jeu ne sont pas nécessaires pour cette requête ; La connexion réseau normale du processus est utilisée, et non le profil proxy du jeu.
-- `LStream` est un standard facultatif .NET System.IO.Stream, inscriptible : par exemple new System.IO.MemoryStream() ou System.IO.File.Create(path). Sans cela ou avec 0/null le texte se lit HTTP_Body(). Le thread reçoit les octets d'origine. Pour un flux recherché, le contenu précédent est réinitialisé à zéro et la position avant et après l'écriture devient 0 ; Le thread non recherché reçoit une écriture à la position actuelle. La création de FileStream via File.Create annule immédiatement le fichier ; le répertoire parent doit exister. Un argument inapproprié ou un flux en lecture seule est rejeté avant la requête.
+- `url` - Obligatoire string : adresse complète http:// ou https://. Remplacez exemple.com par l'adresse de votre service. Le jeu et le serveur de jeu ne sont pas nécessaires pour cette requête ; La connexion réseau normale du processus est utilisée, et non le profil proxy du jeu.
+- `lStream` est un standard facultatif .NET System.IO.Stream, inscriptible : par exemple new System.IO.MemoryStream() ou System.IO.File.Create(path). Sans cela ou avec 0/null le texte se lit HTTP_Body(). Le thread reçoit les octets d'origine. Pour un flux recherché, le contenu précédent est réinitialisé à zéro et la position avant et après l'écriture devient 0 ; Le thread non recherché reçoit une écriture à la position actuelle. La création de FileStream via File.Create annule immédiatement le fichier ; le répertoire parent doit exister. Un argument inapproprié ou un flux en lecture seule est rejeté avant la requête.
 
 <a name="uo-http_get-valeur-de-retour"></a>
 ### Valeur de retour
@@ -283,8 +307,8 @@ return 30;
 - Le standard System.IO.MemoryStream est transmis. Il reçoit les octets originaux de la réponse ; HTTP_Body devient vide. Le download.bin existant n'est remplacé qu'après réception de données non vides. Vérifier la longueur ne prouve pas que le contenu est correct.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     using (var data = new System.IO.MemoryStream())
     {
@@ -311,7 +335,7 @@ async Task<object?> RunScenarioAsync()
 - System.IO.File.Create crée ou annule immédiatement un fichier ; GET écrit les octets d'origine. Si la réponse est vide, le fichier restera vide. Pour enregistrer la version précédente, utilisez d'abord MemoryStream comme dans le script précédent. using ferme le flux.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -328,7 +352,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         using (var output = System.IO.File.Create("http-download.bin"))
         {
@@ -340,6 +364,181 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-http_get-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-http_get-uohttp_geturl--uohttp_getany"></a>
+#### `UO.HTTP_Get(url)` — `UO.HTTP_Get(Any)`
+
+**Paramètres:** `url` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-C#helper-c4186dd529d7b722).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HttpRequest`](FR-Runtime-Helpers-0#helper-0ff8fdf48bbec27a): `bridge.HttpRequest("GET", Text(0), string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.ObjectTypes.MemoryStreamObject.ReplaceBytes`](FR-Runtime-Helpers-6#helper-6c6377ba1abc9714): `memoryStream.ReplaceBytes(raw)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "http_get":
+
+                {
+
+                    bool hasStream = arguments.Length > 1
+
+                        && !(arguments[1].Kind == InjectionValueKind.Integer && arguments[1].Integer == 0)
+
+                        && arguments[1].Kind != InjectionValueKind.Unit;
+
+                    // Validate before network side effects and before changing the last response.
+
+                    if (hasStream && !(arguments[1].Object is MemoryStreamObject))
+
+                        throw new NativeSubrutineException("UO.HTTP_Get: LStream must be a writable System.IO.Stream, 0, or omitted.");
+
+
+
+                    string[] response = bridge.HttpRequest("GET", Text(0), string.Empty);
+
+                    httpHeader = response.Length > 1 ? response[1] : string.Empty;
+
+                    httpBody = hasStream ? string.Empty : response.Length > 0 ? response[0] : string.Empty;
+
+                    if (!hasStream)
+
+                    {
+
+                        return InjectionValue.Unit;
+
+                    }
+
+
+
+                    byte[] raw = response.Length > 3 && !string.IsNullOrEmpty(response[3])
+
+                        ? Convert.FromBase64String(response[3])
+
+                        : Array.Empty<byte>();
+
+                    if (arguments[1].Object is MemoryStreamObject memoryStream)
+
+                        memoryStream.ReplaceBytes(raw);
+
+                    else
+
+                        throw new NativeSubrutineException("UO.HTTP_Get: LStream must be a writable System.IO.Stream.");
+
+
+
+                    // Stream overloads keep the response as bytes, not cached text.
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<a name="uo-http_get-uohttp_geturl-lstream--uohttp_getanyany"></a>
+#### `UO.HTTP_Get(url, lStream)` — `UO.HTTP_Get(Any,Any)`
+
+**Paramètres:** `url` (Any), `lStream` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`ClassicUO.CSharp.CSharpScriptGlobals.CSharpScriptGlobals`](FR-Runtime-Helpers-A#helper-a70b7441b189e55a).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-C#helper-c4186dd529d7b722).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HttpRequest`](FR-Runtime-Helpers-0#helper-0ff8fdf48bbec27a): `bridge.HttpRequest("GET", Text(0), string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.ObjectTypes.MemoryStreamObject.ReplaceBytes`](FR-Runtime-Helpers-6#helper-6c6377ba1abc9714): `memoryStream.ReplaceBytes(raw)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+if (name == "HTTP_Get" && arguments.Length == 2 && arguments[1] is Stream stream)
+            {
+                if (!stream.CanWrite) throw new ArgumentException("HTTP_Get requires a writable .NET stream.");
+                // Adapt the existing binary response path without fetching the
+                // response twice or converting its bytes through text encoding.
+                var type = typeof(InjectionValue).Assembly.GetType("InjectionScript.Runtime.ObjectTypes.MemoryStreamObject", throwOnError: true)!;
+                using var native = (IDisposable)Activator.CreateInstance(type, nonPublic: true)!;
+                value = Invoke(name, [arguments[0], native]);
+                var bytes = (InjectionValue)type.GetMethod("ToArray")!.Invoke(native, null)!;
+                byte[] payload = bytes.Array.Select(item => checked((byte)item.Integer)).ToArray();
+                if (stream.CanSeek) { stream.SetLength(0); stream.Position = 0; }
+                stream.Write(payload);
+                if (stream.CanSeek) stream.Position = 0;
+            }
+            else value = Invoke(name, arguments);
+```
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "http_get":
+
+                {
+
+                    bool hasStream = arguments.Length > 1
+
+                        && !(arguments[1].Kind == InjectionValueKind.Integer && arguments[1].Integer == 0)
+
+                        && arguments[1].Kind != InjectionValueKind.Unit;
+
+                    // Validate before network side effects and before changing the last response.
+
+                    if (hasStream && !(arguments[1].Object is MemoryStreamObject))
+
+                        throw new NativeSubrutineException("UO.HTTP_Get: LStream must be a writable System.IO.Stream, 0, or omitted.");
+
+
+
+                    string[] response = bridge.HttpRequest("GET", Text(0), string.Empty);
+
+                    httpHeader = response.Length > 1 ? response[1] : string.Empty;
+
+                    httpBody = hasStream ? string.Empty : response.Length > 0 ? response[0] : string.Empty;
+
+                    if (!hasStream)
+
+                    {
+
+                        return InjectionValue.Unit;
+
+                    }
+
+
+
+                    byte[] raw = response.Length > 3 && !string.IsNullOrEmpty(response[3])
+
+                        ? Convert.FromBase64String(response[3])
+
+                        : Array.Empty<byte>();
+
+                    if (arguments[1].Object is MemoryStreamObject memoryStream)
+
+                        memoryStream.ReplaceBytes(raw);
+
+                    else
+
+                        throw new NativeSubrutineException("UO.HTTP_Get: LStream must be a writable System.IO.Stream.");
+
+
+
+                    // Stream overloads keep the response as bytes, not cached text.
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -424,8 +623,8 @@ string ReadHeader(string headers, string name)
 - Le texte d'en-tête enregistré localement est vérifié. Content-Type lui-même ne garantit pas l'exactitude de JSON ; vérifiez le contenu séparément System.Text.Json.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.HTTP_Get("https://example.com/csharp-status");
     string headers = Convert.ToString(UO.HTTP_Header()) ?? "";
@@ -442,7 +641,7 @@ async Task<object?> RunScenarioAsync()
 - GET transmet les octets sources à System.IO.MemoryStream. Les derniers en-têtes de réponse indiquent toujours HTTP_Header ; le texte HTTP_Body de ce formulaire est vide. Seuls les en-têtes sont enregistrés dans le fichier.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -459,7 +658,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         using (var data = new System.IO.MemoryStream())
         {
@@ -475,6 +674,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-http_header-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-http_header-uohttp_header--uohttp_header"></a>
+#### `UO.HTTP_Header()` — `UO.HTTP_Header()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `dynamic` / `Any`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-1#helper-17577a5a2b5bfda3).
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "http_header": return new InjectionValue(httpHeader);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-http_post"></a>
@@ -486,7 +709,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-dynamic UO.HTTP_Post(object? arg0, object? arg1);
+dynamic UO.HTTP_Post(object? url, object? postData);
 ```
 
 Envoie un texte à son service HTTP en utilisant la méthode POST et renvoie le texte de réponse. Par exemple, un script peut signaler un arrêt d'itinéraire. Il ne s'agit pas d'une commande Telegram/Discord toute faite : leur protocole, leur autorisation et leur format de demande nécessitent un support séparé.
@@ -494,8 +717,8 @@ Envoie un texte à son service HTTP en utilisant la méthode POST et renvoie le 
 <a name="uo-http_post-paramètres"></a>
 ### Paramètres
 
-- `URL` - Obligatoire string : adresse complète http:// ou https://. Remplacez exemple.com par l'adresse de votre service. Le jeu et le serveur de jeu ne sont pas nécessaires pour cette requête ; La connexion réseau normale du processus est utilisée, et non le profil proxy du jeu.
-- `PostData` — Obligatoire string avec le corps de la demande. Envoyé par UTF-8 avec Content-Type : text/plain ; charset=utf-8. Il n'y a pas d'encodage de formulaire automatique ni de passage à application/json. System.Text.Json.JsonSerializer.Serialize génère uniquement du texte : l'exemple de serveur doit accepter JSON exactement comme text/plain. Vous ne pouvez pas configurer d'en-têtes personnalisés à l'aide de ces commandes.
+- `url` - Obligatoire string : adresse complète http:// ou https://. Remplacez exemple.com par l'adresse de votre service. Le jeu et le serveur de jeu ne sont pas nécessaires pour cette requête ; La connexion réseau normale du processus est utilisée, et non le profil proxy du jeu.
+- `postData` — Obligatoire string avec le corps de la demande. Envoyé par UTF-8 avec Content-Type : text/plain ; charset=utf-8. Il n'y a pas d'encodage de formulaire automatique ni de passage à application/json. System.Text.Json.JsonSerializer.Serialize génère uniquement du texte : l'exemple de serveur doit accepter JSON exactement comme text/plain. Vous ne pouvez pas configurer d'en-têtes personnalisés à l'aide de ces commandes.
 
 <a name="uo-http_post-valeur-de-retour"></a>
 ### Valeur de retour
@@ -552,8 +775,8 @@ string TrimText(object? value) => (Convert.ToString(value) ?? "").Trim();
 - System.Text.Json.JsonSerializer échappe aux chaînes du dictionnaire. La valeur d'état est lue après vérification de JSON ; Remplacez l'adresse de démonstration par la vôtre.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var report = new Dictionary<string, string>
     {
@@ -587,7 +810,7 @@ async Task<object?> RunScenarioAsync()
 - Les adresses example.com sont illustratives et ne fournissent pas un tel service. Remplacez-les par les vôtres ; l'exécution de l'exemple crée une véritable requête HTTP. L'exemple n'effectue pas d'actions de jeu.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -604,7 +827,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var firstReply = UO.HTTP_Post("https://example.com/C#-event", "Route stopped");
         var firstHeaders = UO.HTTP_Header();
@@ -614,6 +837,44 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-http_post-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-http_post-uohttp_posturl-postdata--uohttp_postanyany"></a>
+#### `UO.HTTP_Post(url, postData)` — `UO.HTTP_Post(Any,Any)`
+
+**Paramètres:** `url` (Any), `postData` (Any)
+
+**Résultat:** `dynamic` / `Any`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-A#helper-a7652629a4d66010).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HttpRequest`](FR-Runtime-Helpers-0#helper-0ff8fdf48bbec27a): `bridge.HttpRequest("POST", Text(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "http_post":
+
+                {
+
+                    string[] response = bridge.HttpRequest("POST", Text(0), Text(1));
+
+                    httpBody = response.Length > 0 ? response[0] : string.Empty;
+
+                    httpHeader = response.Length > 1 ? response[1] : string.Empty;
+
+                    return new InjectionValue(httpBody);
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -626,7 +887,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-dynamic UO.Messenger(object? arg0);
+dynamic UO.Messenger(object? provider);
 ```
 
 Crée un objet pour les notifications textuelles et la réception de messages Telegram, Discord ou Viber. Par exemple, le script pourrait signaler la fin de la collecte de ressources ou rechercher une demande d'arrêt émanant d'un utilisateur prédéfini. La création d'un objet ne connecte pas encore le bot et n'envoie rien.
@@ -703,8 +964,8 @@ using (var resource = bot)
 - Vous avez besoin de vos propres paramètres de bot. Les exemples sont testés avec des réponses aux tests locaux ; ils n'ont pas été envoyés à de vrais utilisateurs.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var bot = UO.Messenger("discord");
     using (var resource = bot)
@@ -738,7 +999,7 @@ string TrimText(object? value) => (Convert.ToString(value) ?? "").Trim();
 - System.Text.Json lit le port local/publicUrl. Le jeton est stocké dans un fichier local distinct ; les expéditions réelles ne sont pas effectuées par cet exemple. Le SenderId de confiance est coché, pas le texte entrant arbitraire.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -755,7 +1016,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var settingsDocument = System.Text.Json.JsonDocument.Parse(System.IO.File.ReadAllText("viber-settings.json"));
         using (settingsDocument)
@@ -785,3 +1046,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-messenger-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-messenger-uomessengerprovider--uomessengerstring"></a>
+#### `UO.Messenger(provider)` — `UO.Messenger(String)`
+
+**Paramètres:** `provider` (String)
+
+**Résultat:** `dynamic` / `Object`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionRuntime.CreateMessenger`](FR-Runtime-Helpers-E#helper-e67c5ad95c8134c0).
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+private InjectionObject CreateMessenger(string provider)
+        {
+            var owner=NativeScriptResourceScope.Current??throw new StatementFailedException("Create messenger objects inside an active C# script execution.");owner.Checkpoint();
+            var client=MessengerFactory!=null?MessengerFactory(provider,()=>owner.Cancellation,owner.Checkpoint):new Messaging.MessengerClient(provider,()=>owner.Cancellation,owner.Checkpoint);
+            var resource=new MessengerObject(client,owner.Forget,file=>Path.GetFullPath(Path.Combine(paths.ScriptPath??string.Empty,file)));owner.Track(resource);return resource;
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

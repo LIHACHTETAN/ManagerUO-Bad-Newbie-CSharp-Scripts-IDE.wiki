@@ -21,14 +21,14 @@
 지정된 ObjID를 가진 객체 또는 모바일의 Y 좌표를 반환합니다.
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](KO-UO-Topic-character-Part-2#uo-getyellowbar)
+### [UO.GetYellowBar](KO-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [캐릭터](KO-UO-Topic-character)
 
 로드된 캐릭터에 노란색 체력 표시줄 플래그가 설정되어 있으면(IsYellowHits) 1를 반환하고, 그렇지 않으면 0를 반환합니다. 이는 클라이언트 플래그이며, 서버 무적성에 대한 독립적인 증거가 아닙니다.
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](KO-UO-Topic-world-geometry#uo-getz)
+### [UO.GetZ](KO-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 

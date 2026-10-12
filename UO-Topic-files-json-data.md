@@ -105,7 +105,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C#-сигнатури
 
 ```csharp
-dynamic UO.GetArrayLength(object? arg0);
+dynamic UO.GetArrayLength(object? arg);
 ```
 
 Вважає безпосередні осередки масиву для обмеженого перебору та безпечного читання індексу.
@@ -172,8 +172,8 @@ return total;
 - Локальна перевірка: не надсилає запит серверу, не переміщує предмети та не змінює масив. У прикладах подано навчальні дані, а не живий інвентар.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] first = new dynamic[checked((int)(2) + 1)];
     first[0] = 100;
@@ -200,7 +200,7 @@ async Task<object?> RunScenarioAsync()
 - Локальна перевірка: не надсилає запит серверу, не переміщує предмети та не змінює масив. У прикладах подано навчальні дані, а не живий інвентар.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -217,7 +217,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var route = "not an array";
         if (Truth(UO.GetArrayLength(route) == 0))
@@ -233,6 +233,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getarraylength-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getarraylength-uogetarraylengtharg--uogetarraylengthany"></a>
+#### `UO.GetArrayLength(arg)` — `UO.GetArrayLength(Any)`
+
+**Параметри:** `arg` (Any)
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InternalSubrutines.GetArrayLength`](Runtime-Helpers-E#helper-ee0f76bf3ef1645f).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public static InjectionValue GetArrayLength(InjectionValue arg) => arg.Kind==InjectionValueKind.Array?new InjectionValue(arg.Array.Length):InjectionValue.Zero;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getword"></a>
@@ -244,8 +268,8 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-string UO.GetWord(object? arg0, object? arg1);
-string UO.GetWord(object? arg0, object? arg1, object? arg2);
+string UO.GetWord(object? value, object? wordIndex);
+string UO.GetWord(object? value, object? wordIndex, object? delimiter);
 ```
 
 Отримує окреме слово або поле з тексту. Стане в нагоді для розбирання координат, списку пріоритетів або збереженої настройки скрипта.
@@ -335,8 +359,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - PriorityAt отримує список "mage||tank|archer|" та index=1. Розділювач | відкидає порожні елементи, тому результат tank. Довільні імена; тут вони не реєструють ClassMask і не перевіряють одяг. Використовуйте ті самі правила поділу під час підрахунку та вибору.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     return PriorityAt("mage||tank|archer|", 1);
     return null;
@@ -356,7 +380,7 @@ dynamic PriorityAt(dynamic names, dynamic index)
 - ReadPlace ділить "Britain::Bank:west" точним роздільником ::. Індекс 1 повертає Bank:west, внутрішня одиночна двокрапка залишається. Якщо немає двох непустих частин, помічник повертає " " . Прогалини навколо частин зберігаються.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -373,7 +397,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return ReadPlace("Britain::Bank:west");
         return null;
@@ -393,6 +417,51 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getword-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getword-uogetwordvalue-wordindex--uogetwordstringinteger"></a>
+#### `UO.GetWord(value, wordIndex)` — `UO.GetWord(String,Integer)`
+
+**Параметри:** `value` (String), `wordIndex` (Integer)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApi.GetWord`](Runtime-Helpers-6#helper-62767f59c1ed5eff).
+- [`InjectionScript.Runtime.InjectionApi.GetWord`](Runtime-Helpers-4#helper-43a601d890170d61): `GetWord(value,wordIndex," ")`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+private static string GetWord(string value,int wordIndex) => GetWord(value,wordIndex," ");
+```
+
+<a name="uo-getword-uogetwordvalue-wordindex-delimiter--uogetwordstringintegerstring"></a>
+#### `UO.GetWord(value, wordIndex, delimiter)` — `UO.GetWord(String,Integer,String)`
+
+**Параметри:** `value` (String), `wordIndex` (Integer), `delimiter` (String)
+
+**Результат:** `string` / `String`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApi.GetWord`](Runtime-Helpers-4#helper-43a601d890170d61).
+- [`InjectionScript.Runtime.InjectionApi.SplitWords`](Runtime-Helpers-6#helper-64929a41121b2aea): `SplitWords(value,delimiter)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+private static string GetWord(string value,int wordIndex,string delimiter)
+        {
+            var words=SplitWords(value,delimiter);return wordIndex>=0&&wordIndex<words.Length?words[wordIndex]:string.Empty;
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getwordcount"></a>
@@ -404,8 +473,8 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.GetWordCount(object? arg0);
-int UO.GetWordCount(object? arg0, object? arg1);
+int UO.GetWordCount(object? value);
+int UO.GetWordCount(object? value, object? delimiter);
 ```
 
 Вважає непустими поля тексту. Дозволяє перевірити кількість координат перед розбором та визначити межі перебору списку.
@@ -490,8 +559,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - JoinPriorities отримує "mage||tank|archer|". Один раз рахує три непусті елементи, перебирає індекси 0..2 і повертає "mage > tank > archer". Початкові, кінцеві та повторні | не створюють окремого пріоритету.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     return JoinPriorities("mage||tank|archer|");
     return null;
@@ -527,7 +596,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CountPlaces отримує "Britain::Bank:west::". Розділювач :: дає два поля, кінцеве порожнє поле видаляється: результат 2. Одиночне: усередині Bank:west не поділяє текст. Це не перелік міст із клієнта, а приклад вашого формату налаштування.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -544,7 +613,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return CountPlaces("Britain::Bank:west::");
         return null;
@@ -557,6 +626,48 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getwordcount-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-getwordcount-uogetwordcountvalue--uogetwordcountstring"></a>
+#### `UO.GetWordCount(value)` — `UO.GetWordCount(String)`
+
+**Параметри:** `value` (String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApi.GetWordCount`](Runtime-Helpers-8#helper-8114e5dcdc5389d5).
+- [`InjectionScript.Runtime.InjectionApi.GetWordCount`](Runtime-Helpers-F#helper-f9e5e3193e9db113): `GetWordCount(value," ")`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+private static int GetWordCount(string value) => GetWordCount(value," ");
+```
+
+<a name="uo-getwordcount-uogetwordcountvalue-delimiter--uogetwordcountstringstring"></a>
+#### `UO.GetWordCount(value, delimiter)` — `UO.GetWordCount(String,String)`
+
+**Параметри:** `value` (String), `delimiter` (String)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApi.GetWordCount`](Runtime-Helpers-F#helper-f9e5e3193e9db113).
+- [`InjectionScript.Runtime.InjectionApi.SplitWords`](Runtime-Helpers-6#helper-64929a41121b2aea): `SplitWords(value,delimiter)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+private static int GetWordCount(string value,string delimiter) => SplitWords(value,delimiter).Length;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-random"></a>
@@ -568,8 +679,8 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-int UO.Random(object? arg0);
-int UO.Random(object? arg0, object? arg1);
+int UO.Random(object? max);
+int UO.Random(object? min, object? max);
 ```
 
 Повертає випадкове ціле число. Нова форма UO.Random(min, max) вибирає число ВІД min ДО max включно. Колишня форма UO.Random(max) збережена: вона вибирає від 0 до max−1. Результат можна зберегти в змінну та використовувати як затримку, координату, індекс чи умову.
@@ -637,8 +748,8 @@ UO.Print("Roll: " + Convert.ToString(roll));
 - Підберіть нижню межу під дії та вимоги вашого сервера. Випадкова затримка не замінює очікування відповіді сервера, якщо наступній дії потрібна ця відповідь.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var delay = UO.Random(350, 700);
     UO.Print("Waiting " + Convert.ToString(delay) + " ms");
@@ -658,7 +769,7 @@ async Task<object?> RunScenarioAsync()
 - Замініть Print потрібними діями вашого скрипта, зберігши перевірки умов, дальності та відповіді сервера для цих дій.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -675,7 +786,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var choice = UO.Random(1, 3);
         if (Truth(choice == 1))
@@ -728,8 +839,8 @@ UO.Print("Drag a source item; position: " + Convert.ToString(x) + ", " + Convert
 - Випадкова клітина може виявитися непрохідною або за кордоном картки. Перед ігровою дією використовуйте відповідні перевірки координат та маршруту.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var offsetX = UO.Random(-2, 2);
     var offsetY = UO.Random(-2, 2);
@@ -750,7 +861,7 @@ async Task<object?> RunScenarioAsync()
 - count має бути позитивним для вибору індексу. Особливий сумісний випадок Random(0)=0 не означає, що порожня колекція має елемент з індексом 0.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -767,7 +878,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var count = 10;
         var index = UO.Random(count);
@@ -797,3 +908,95 @@ UO.Print("Fixed: " + Convert.ToString(fixedValue));
 UO.Print("Negative: " + Convert.ToString(negative));
 UO.Print("Signed Integer: " + Convert.ToString(signedValue));
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-random-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-random-uorandommax--uorandominteger"></a>
+#### `UO.Random(max)` — `UO.Random(Integer)`
+
+**Параметри:** `max` (Integer)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Random`](Runtime-Helpers-A#helper-a767e5ec40eb6013).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Random(int max)
+
+        {
+
+            lock (randomSync) return random.Next(max);
+
+        }
+```
+
+<a name="uo-random-uorandommin-max--uorandomintegerinteger"></a>
+#### `UO.Random(min, max)` — `UO.Random(Integer,Integer)`
+
+**Параметри:** `min` (Integer), `max` (Integer)
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.Random`](Runtime-Helpers-7#helper-728aeedd59e7f6e1).
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Random(int min, int max)
+
+        {
+
+            if (min > max)
+
+                throw new NativeSubrutineException("UO.Random(min, max): min must not exceed max.");
+
+            if (min == max) return min;
+
+            long count = (long)max - min + 1;
+
+            lock (randomSync)
+
+            {
+
+                if (count <= int.MaxValue)
+
+                    return (int)(min + (long)random.Next((int)count));
+
+
+
+                // Inclusive Int32.MaxValue and the full signed range must not
+
+                // overflow. Rejection avoids modulo bias; reuse the four bytes.
+
+                const ulong domain = 1UL << 32;
+
+                ulong limit = domain - domain % (ulong)count;
+
+                uint sample;
+
+                do
+
+                {
+
+                    random.NextBytes(randomRangeBytes);
+
+                    sample = BitConverter.ToUInt32(randomRangeBytes, 0);
+
+                } while (sample >= limit);
+
+                return (int)(min + (long)(sample % (ulong)count));
+
+            }
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

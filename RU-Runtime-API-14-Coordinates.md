@@ -21,14 +21,14 @@
 Возвращает координату Y объекта или мобила с указанным ObjID .
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](RU-UO-Topic-character-Part-2#uo-getyellowbar)
+### [UO.GetYellowBar](RU-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [Персонаж](RU-UO-Topic-character)
 
 Возвращает 1, если у загруженного персонажа установлен флаг жёлтой полосы здоровья (IsYellowHits), иначе 0. Это именно клиентский флаг, а не независимое доказательство серверной неуязвимости.
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](RU-UO-Topic-world-geometry#uo-getz)
+### [UO.GetZ](RU-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 

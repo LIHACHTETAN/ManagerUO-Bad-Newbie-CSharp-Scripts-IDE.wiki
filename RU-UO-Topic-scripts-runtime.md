@@ -91,7 +91,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C#-сигнатуры
 
 ```csharp
-void UO.CallSub(object? arg0);
+void UO.CallSub(object? subrutineName);
 ```
 
 Запускает C#-делегат, заранее зарегистрированный в текущем выполнении через RegisterRoutine(name, handler). Вызов возвращает управление до завершения помощника; одну зарегистрированную задачу нельзя накладывать саму на себя.
@@ -99,7 +99,7 @@ void UO.CallSub(object? arg0);
 <a name="uo-callsub-параметры"></a>
 ### Параметры
 
-- `arg0` — строковое имя, заданное RegisterRoutine. Пробелы по краям удаляются; поиск зарегистрированного имени не зависит от регистра.
+- `subrutineName` — строковое имя, заданное RegisterRoutine. Пробелы по краям удаляются; поиск зарегистрированного имени не зависит от регистра.
 
 <a name="uo-callsub-возвращает"></a>
 ### Возвращает
@@ -294,6 +294,43 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-callsub-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-callsub-uocallsubsubrutinename--uocallsubstring"></a>
+#### `UO.CallSub(subrutineName)` — `UO.CallSub(String)`
+
+**Параметры:** `subrutineName` (String)
+
+**Результат:** `void` / `Unit`.
+
+**При вызове:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-C#helper-caa7d4eeab0ee40d).
+- [`InjectionScript.Runtime.InjectionApiUO.CallSub`](RU-Runtime-Helpers-B#helper-b956df90f4c1f5ef).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exec`](RU-Runtime-Helpers-6#helper-69fd37d20bf83ac7): `bridge.Exec(subrutineName)`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "CallSub":
+                string called = Convert.ToString(arguments[0]) ?? "";
+                if (Exists(called)) Start(called);
+                else if (events is ICSharpScriptHost host && host.HasCSharpScript(called)) host.ExecuteCSharpScript("exec \"" + called + "\"");
+                else throw new ArgumentException($"Register the C# routine or load a C# script entry named '{called}' before calling it.");
+                return true;
+```
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void CallSub(string subrutineName) => bridge.Exec(subrutineName);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-date"></a>
@@ -398,7 +435,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - MonthPart(stamp) показана целиком: деление с округлением вниз и MOD 100 извлекают месяц. day — две последние цифры; shortYear — неполный год. Для 260930 получаются 26, 9, 30.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -415,7 +452,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var stamp = UO.Date();
         var month = MonthPart(stamp);
@@ -432,6 +469,38 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-date-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-date-uodate--uodate"></a>
+#### `UO.Date()` — `UO.Date()`
+
+**Параметры:** Параметров нет.
+
+**Результат:** `int` / `Integer`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.Date`](RU-Runtime-Helpers-7#helper-7f10b330acaf02c0).
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Date()
+
+        {
+
+            var now = timeSource.Now;
+
+            return (now.Year % 100) * 10000 + now.Month * 100 + now.Day;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-exec"></a>
@@ -443,7 +512,7 @@ class ScriptScenario
 ### C#-сигнатуры
 
 ```csharp
-void UO.Exec(object? arg0);
+void UO.Exec(object? parameters);
 ```
 
 Выполняет текстовую игровую команду либо запускает зарегистрированный C#-делегат или загруженный C#-файл.
@@ -451,7 +520,7 @@ void UO.Exec(object? arg0);
 <a name="uo-exec-параметры"></a>
 ### Параметры
 
-- `arg0` — строка команды: например "useskill Hiding", "exec Worker 42" или "exec Child.csx::Main 'north gate' 42". Выражение C# вроде 2+3 внутри строки автоматически не вычисляется.
+- `parameters` — строка команды: например "useskill Hiding", "exec Worker 42" или "exec Child.csx::Main 'north gate' 42". Выражение C# вроде 2+3 внутри строки автоматически не вычисляется.
 
 <a name="uo-exec-возвращает"></a>
 ### Возвращает
@@ -597,6 +666,88 @@ class ScriptScenario
 UO.Exec("startscript 'C:\\UO Scripts\\Gather.csx'");
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-exec-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-exec-uoexecparameters--uoexecstring"></a>
+#### `UO.Exec(parameters)` — `UO.Exec(String)`
+
+**Параметры:** `parameters` (String)
+
+**Результат:** `void` / `Unit`.
+
+**При вызове:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-2#helper-29a2deba6b49fe23).
+- [`InjectionScript.Runtime.InjectionRuntime.Exec`](RU-Runtime-Helpers-6#helper-6751cde95d7a6bca).
+- [`InjectionScript.Runtime.InjectionRuntime.Tokenize`](RU-Runtime-Helpers-5#helper-54572e913ee302db): `Tokenize(parameters)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exec`](RU-Runtime-Helpers-6#helper-69fd37d20bf83ac7): `bridge.Exec(parts[1].Text)`.
+- [`InjectionScript.Runtime.InjectionRuntime.TryHandleLegacyConsoleCommand`](RU-Runtime-Helpers-4#helper-4f59834924636595): `TryHandleLegacyConsoleCommand(command, rawArguments)`.
+- [`InjectionScript.Runtime.InjectionRuntime.NormalizeConsoleAlias`](RU-Runtime-Helpers-C#helper-c203c9d1727f4137): `NormalizeConsoleAlias(command)`.
+- [`InjectionScript.Runtime.InjectionRuntime.IsRemainderTextCommand`](RU-Runtime-Helpers-0#helper-00d4e9f87cda2172): `IsRemainderTextCommand(command)`.
+- [`InjectionScript.Runtime.InjectionRuntime.ToConsoleValue`](RU-Runtime-Helpers-C#helper-c19541b157b986d7): `ToConsoleValue(token.Text)`.
+- [`InjectionScript.Runtime.InjectionRuntime.CallNativeSubrutine`](RU-Runtime-Helpers-6#helper-6deb2edd03db077c): `CallNativeSubrutine(command, args)`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "Exec":
+                var words = CommandWords(Convert.ToString(arguments[0]) ?? "");
+                if (words.Length == 0) return false;
+                int offset = words[0].Equals("exec", StringComparison.OrdinalIgnoreCase) || words[0].Equals("_exec", StringComparison.OrdinalIgnoreCase) ? 1 : 0;
+                if (words.Length > offset && Exists(words[offset]))
+                { Start(words[offset], words.Skip(offset + 1).ToArray()); return true; }
+                if (words.Length > offset && events is ICSharpScriptHost scriptHost
+                    && (offset == 1 || scriptHost.HasCSharpScript(words[offset])))
+                {
+                    string command = Convert.ToString(arguments[0]) ?? "";
+                    if (words[0].Equals("_exec", StringComparison.OrdinalIgnoreCase)) command = "exec" + command.TrimStart()[5..];
+                    scriptHost.ExecuteCSharpScript(command); return true;
+                }
+                return false;
+```
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void Exec(string parameters)
+        {
+            ConsoleToken[] parts = Tokenize(parameters).ToArray();
+            if (parts.Length == 0)
+                return;
+
+            string command = parts[0].Text;
+            if (command.Equals("exec", StringComparison.OrdinalIgnoreCase))
+            {
+                if (parts.Length != 2 || string.IsNullOrWhiteSpace(parts[1].Text))
+                    throw new NativeSubrutineException("Usage: exec script_function");
+                bridge.Exec(parts[1].Text);
+                return;
+            }
+
+            ConsoleToken[] arguments = parts.Skip(1).ToArray();
+            string[] rawArguments = arguments.Select(token => token.Text).ToArray();
+            if (TryHandleLegacyConsoleCommand(command, rawArguments))
+                return;
+
+            command = NormalizeConsoleAlias(command);
+            if (IsRemainderTextCommand(command) && rawArguments.Length > 0)
+                arguments = new[] { new ConsoleToken(string.Join(" ", rawArguments), true) };
+            else if (command.Equals("ColorPrint", StringComparison.OrdinalIgnoreCase) && rawArguments.Length > 1)
+                arguments = new[] { arguments[0], new ConsoleToken(string.Join(" ", rawArguments.Skip(1)), true) };
+            else if (command.Equals("CharPrint", StringComparison.OrdinalIgnoreCase) && rawArguments.Length > 2)
+                arguments = new[] { arguments[0], arguments[1], new ConsoleToken(string.Join(" ", rawArguments.Skip(2)), true) };
+
+            InjectionValue[] args = arguments.Select(token => token.Quoted
+                ? new InjectionValue(token.Text) : ToConsoleValue(token.Text)).ToArray();
+            CallNativeSubrutine(command, args);
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-funrunning"></a>
@@ -608,7 +759,7 @@ UO.Exec("startscript 'C:\\UO Scripts\\Gather.csx'");
 ### C#-сигнатуры
 
 ```csharp
-int UO.FunRunning(object? arg0);
+int UO.FunRunning(object? subrutineName);
 ```
 
 Проверяет, выполняется ли зарегистрированный C#-callback с указанным именем. Результат 1 включает ручную паузу; завершённая либо отменяющаяся задача даёт 0.
@@ -616,7 +767,7 @@ int UO.FunRunning(object? arg0);
 <a name="uo-funrunning-параметры"></a>
 ### Параметры
 
-- `arg0` — строковое имя, заданное RegisterRoutine. Пробелы по краям удаляются; поиск зарегистрированного имени не зависит от регистра.
+- `subrutineName` — строковое имя, заданное RegisterRoutine. Пробелы по краям удаляются; поиск зарегистрированного имени не зависит от регистра.
 
 <a name="uo-funrunning-возвращает"></a>
 ### Возвращает
@@ -762,6 +913,41 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-funrunning-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-funrunning-uofunrunningsubrutinename--uofunrunningstring"></a>
+#### `UO.FunRunning(subrutineName)` — `UO.FunRunning(String)`
+
+**Параметры:** `subrutineName` (String)
+
+**Результат:** `int` / `Integer`.
+
+**При вызове:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-7#helper-70d5a8bfb8058b88).
+- [`InjectionScript.Runtime.InjectionApiUO.FunRunning`](RU-Runtime-Helpers-E#helper-e59ef452343e10c2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FunRunning`](RU-Runtime-Helpers-5#helper-5e623a5fe213fe14): `bridge.FunRunning(subrutineName)`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "FunRunning":
+                string runningName = Convert.ToString(arguments[0]) ?? "";
+                result = IsRunning(runningName) || events is ICSharpScriptHost runningHost && runningHost.IsCSharpScriptRunning(runningName) ? 1 : 0;
+                return true;
+```
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int FunRunning(string subrutineName) => bridge.FunRunning(subrutineName) ? 1 : 0;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getpausescriptondisconnectstatus"></a>
@@ -830,8 +1016,8 @@ UO.Print(Convert.ToString(enabled));
 - Флаг настройки и соединение читаются независимо.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var pauseOnDisconnect = UO.GetPauseScriptOnDisconnectStatus();
     var online = UO.Connected();
@@ -877,6 +1063,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getpausescriptondisconnectstatus-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-getpausescriptondisconnectstatus-uogetpausescriptondisconnectstatus--uogetpausescriptondisconnectstatus"></a>
+#### `UO.GetPauseScriptOnDisconnectStatus()` — `UO.GetPauseScriptOnDisconnectStatus()`
+
+**Параметры:** Параметров нет.
+
+**Результат:** `dynamic` / `Any`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-A#helper-ab4f4e8aec086a7e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPauseScriptOnDisconnectStatus`](RU-Runtime-Helpers-9#helper-91a6521675ace3d8): `bridge.GetPauseScriptOnDisconnectStatus()`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getpausescriptondisconnectstatus": return new InjectionValue(bridge.GetPauseScriptOnDisconnectStatus());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getscriptname"></a>
@@ -888,7 +1099,7 @@ class ScriptScenario
 ### C#-сигнатуры
 
 ```csharp
-string UO.GetScriptName(object? arg0);
+string UO.GetScriptName(object? scriptIndex);
 ```
 
 Читает отображаемое имя активного запуска.
@@ -896,7 +1107,7 @@ string UO.GetScriptName(object? arg0);
 <a name="uo-getscriptname-параметры"></a>
 ### Параметры
 
-- `ScriptIndex` — Обязательный ScriptIndex — целое число, индекс с нуля из свежего GetScriptsList. Для отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат. Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
+- `scriptIndex` — Обязательный ScriptIndex — целое число, индекс с нуля из свежего GetScriptsList. Для отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат. Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
 <a name="uo-getscriptname-возвращает"></a>
 ### Возвращает
@@ -955,8 +1166,8 @@ UO.Print(name);
 - Обязательный ScriptIndex — целое число, индекс с нуля из свежего GetScriptsList. Для отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат. Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var indices = UO.GetScriptsList();
     foreach (var index in indices)
@@ -980,7 +1191,7 @@ async Task<object?> RunScenarioAsync()
 - Обязательный ScriptIndex — целое число, индекс с нуля из свежего GetScriptsList. Для отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат. Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -997,7 +1208,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print(DescribeScript(0));
         return null;
@@ -1017,6 +1228,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getscriptname-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-getscriptname-uogetscriptnamescriptindex--uogetscriptnameany"></a>
+#### `UO.GetScriptName(scriptIndex)` — `UO.GetScriptName(Any)`
+
+**Параметры:** `scriptIndex` (Any)
+
+**Результат:** `string` / `String`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-1#helper-1e01ecd282c95acb).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptName`](RU-Runtime-Helpers-9#helper-979764bb197ce411): `bridge.GetScriptName(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getscriptname": return new InjectionValue(bridge.GetScriptName(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getscriptpath"></a>
@@ -1028,7 +1265,7 @@ class ScriptScenario
 ### C#-сигнатуры
 
 ```csharp
-string UO.GetScriptPath(object? arg0);
+string UO.GetScriptPath(object? scriptIndex);
 ```
 
 Читает путь исходного файла активного запуска.
@@ -1036,7 +1273,7 @@ string UO.GetScriptPath(object? arg0);
 <a name="uo-getscriptpath-параметры"></a>
 ### Параметры
 
-- `ScriptIndex` — Обязательный ScriptIndex — целое число, индекс с нуля из свежего GetScriptsList. Для отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат. Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
+- `scriptIndex` — Обязательный ScriptIndex — целое число, индекс с нуля из свежего GetScriptsList. Для отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат. Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
 <a name="uo-getscriptpath-возвращает"></a>
 ### Возвращает
@@ -1100,8 +1337,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Обязательный ScriptIndex — целое число, индекс с нуля из свежего GetScriptsList. Для отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат. Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var indices = UO.GetScriptsList();
     foreach (var index in indices)
@@ -1124,7 +1361,7 @@ async Task<object?> RunScenarioAsync()
 - Обязательный ScriptIndex — целое число, индекс с нуля из свежего GetScriptsList. Для отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат. Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1141,7 +1378,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print(ReadScriptPath(0, "path unavailable"));
         return null;
@@ -1162,6 +1399,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getscriptpath-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-getscriptpath-uogetscriptpathscriptindex--uogetscriptpathany"></a>
+#### `UO.GetScriptPath(scriptIndex)` — `UO.GetScriptPath(Any)`
+
+**Параметры:** `scriptIndex` (Any)
+
+**Результат:** `string` / `String`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-2#helper-21f819697225012f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptPath`](RU-Runtime-Helpers-6#helper-6f6c1fa4aa5de610): `bridge.GetScriptPath(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getscriptpath": return new InjectionValue(bridge.GetScriptPath(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getscriptstate"></a>
@@ -1173,7 +1436,7 @@ class ScriptScenario
 ### C#-сигнатуры
 
 ```csharp
-int UO.GetScriptState(object? arg0);
+int UO.GetScriptState(object? scriptIndex);
 ```
 
 Читает состояние выполнения по индексу.
@@ -1181,7 +1444,7 @@ int UO.GetScriptState(object? arg0);
 <a name="uo-getscriptstate-параметры"></a>
 ### Параметры
 
-- `ScriptIndex` — Обязательный ScriptIndex — целое число, индекс с нуля из свежего GetScriptsList. Для отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат. Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
+- `scriptIndex` — Обязательный ScriptIndex — целое число, индекс с нуля из свежего GetScriptsList. Для отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат. Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
 <a name="uo-getscriptstate-возвращает"></a>
 ### Возвращает
@@ -1245,8 +1508,8 @@ UO.Print(text);
 - Обязательный ScriptIndex — целое число, индекс с нуля из свежего GetScriptsList. Для отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат. Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var paused = 0;
     var indices = UO.GetScriptsList();
@@ -1276,7 +1539,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Обязательный ScriptIndex — целое число, индекс с нуля из свежего GetScriptsList. Для отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат. Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1293,7 +1556,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(IsScriptActive(0)) == true))
         {
@@ -1316,6 +1579,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getscriptstate-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-getscriptstate-uogetscriptstatescriptindex--uogetscriptstateany"></a>
+#### `UO.GetScriptState(scriptIndex)` — `UO.GetScriptState(Any)`
+
+**Параметры:** `scriptIndex` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-9#helper-9499adacc04b2f7f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptState`](RU-Runtime-Helpers-A#helper-ad680e5140d33730): `bridge.GetScriptState(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getscriptstate": return new InjectionValue(bridge.GetScriptState(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1415,7 +1704,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - int >= 0: число активных запусков, включая приостановленные. Это количество, а не bool и не индекс скрипта.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1432,7 +1721,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(HasOtherScripts()))
         {
@@ -1455,6 +1744,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getscriptscount-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-getscriptscount-uogetscriptscount--uogetscriptscount"></a>
+#### `UO.GetScriptsCount()` — `UO.GetScriptsCount()`
+
+**Параметры:** Параметров нет.
+
+**Результат:** `int` / `Integer`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-9#helper-9de90986fa11e19a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptsCount`](RU-Runtime-Helpers-D#helper-d51576b6e7175e89): `bridge.GetScriptsCount()`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getscriptscount": return new InjectionValue(bridge.GetScriptsCount());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1534,8 +1848,8 @@ foreach (var index in indices)
 - Array из int: индексы 0..N-1 либо пустой массив. Элементы — числа, а не имена и не текстовые записи.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var indices = UO.GetScriptsList();
     if (Truth(ArrayLength(indices) > 0))
@@ -1561,7 +1875,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Array из int: индексы 0..N-1 либо пустой массив. Элементы — числа, а не имена и не текстовые записи.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1578,7 +1892,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var index = FindNamedScript("Mining");
         if (Truth(index >= 0))
@@ -1611,6 +1925,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getscriptslist-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-getscriptslist-uogetscriptslist--uogetscriptslist"></a>
+#### `UO.GetScriptsList()` — `UO.GetScriptsList()`
+
+**Параметры:** Параметров нет.
+
+**Результат:** `dynamic` / `Array`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-2#helper-29d518509a5bdef2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptsList`](RU-Runtime-Helpers-8#helper-81fff8c572040f2d): `bridge.GetScriptsList()`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "getscriptslist": return new InjectionValue(bridge.GetScriptsList().Select(value => new InjectionValue(value)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-launch"></a>
@@ -1622,10 +1961,10 @@ class ScriptScenario
 ### C#-сигнатуры
 
 ```csharp
-int UO.Launch(object? arg0);
-int UO.Launch(object? arg0, object? arg1);
-int UO.Launch(object? arg0, object? arg1, object? arg2);
-int UO.Launch(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.Launch(object? file);
+int UO.Launch(object? file, object? parameters);
+int UO.Launch(object? file, object? parameters, object? workingDirectory);
+int UO.Launch(object? file, object? parameters, object? workingDirectory, object? hidden);
 ```
 
 <a name="uo-launch-параметры"></a>
@@ -1684,8 +2023,8 @@ return started;
 - Папка и отчёт должны существовать; замените их своими. Chr(34) заключает полный путь отчёта в двойные кавычки внутри arguments. notepad.exe должен быть доступен системе. false разрешает обычное окно редактора.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var report = "C:\\UO Scripts\\loot report.txt";
     var arguments = Chr(34) + report + Chr(34);
@@ -1704,7 +2043,7 @@ string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
 - Пример для Windows запускает встроенную cmd.exe. В папке скрипта создаётся или перезаписывается log-files.txt со списком *.log. Пустой третий аргумент сохраняет папку скрипта, true скрывает консоль. true из Main означает только запуск: файл может быть ещё не готов, а отсутствие *.log или ошибка утилиты не меняют уже полученный результат Launch.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1721,7 +2060,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var started = UO.Launch("cmd.exe", "/d /c dir /b *.log > log-files.txt", "", true);
         if (Truth(started == 0))
@@ -1737,6 +2076,90 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-launch-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-launch-uolaunchfile--uolaunchany"></a>
+#### `UO.Launch(file)` — `UO.Launch(Any)`
+
+**Параметры:** `file` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](RU-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](RU-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
+
+Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactLaunch(values))
+```
+
+<a name="uo-launch-uolaunchfile-parameters--uolaunchanyany"></a>
+#### `UO.Launch(file, parameters)` — `UO.Launch(Any,Any)`
+
+**Параметры:** `file` (Any), `parameters` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](RU-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](RU-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
+
+Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactLaunch(values))
+```
+
+<a name="uo-launch-uolaunchfile-parameters-workingdirectory--uolaunchanyanyany"></a>
+#### `UO.Launch(file, parameters, workingDirectory)` — `UO.Launch(Any,Any,Any)`
+
+**Параметры:** `file` (Any), `parameters` (Any), `workingDirectory` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](RU-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](RU-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
+
+Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactLaunch(values))
+```
+
+<a name="uo-launch-uolaunchfile-parameters-workingdirectory-hidden--uolaunchanyanyanyany"></a>
+#### `UO.Launch(file, parameters, workingDirectory, hidden)` — `UO.Launch(Any,Any,Any,Any)`
+
+**Параметры:** `file` (Any), `parameters` (Any), `workingDirectory` (Any), `hidden` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](RU-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](RU-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
+
+Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactLaunch(values))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-pauseresumescript"></a>
@@ -1748,7 +2171,7 @@ class ScriptScenario
 ### C#-сигнатуры
 
 ```csharp
-void UO.PauseResumeScript(object? arg0);
+void UO.PauseResumeScript(object? scriptIndex);
 ```
 
 Переключает ручную паузу одного активного запуска. Используйте для временной остановки добычи или другой процедуры без потери её текущего выполнения.
@@ -1756,7 +2179,7 @@ void UO.PauseResumeScript(object? arg0);
 <a name="uo-pauseresumescript-параметры"></a>
 ### Параметры
 
-- `ScriptIndex` — Обязательный ScriptIndex — текущий индекс запуска: 0 обозначает первый, далее 1, 2… Получайте его через GetScriptsList; это не serial, имя файла и не результат StartScript. Отрицательный/отсутствующий индекс ничего не меняет.
+- `scriptIndex` — Обязательный ScriptIndex — текущий индекс запуска: 0 обозначает первый, далее 1, 2… Получайте его через GetScriptsList; это не serial, имя файла и не результат StartScript. Отрицательный/отсутствующий индекс ничего не меняет.
 
 <a name="uo-pauseresumescript-возвращает"></a>
 ### Возвращает
@@ -1826,8 +2249,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Индексы динамические: после завершения другого запуска позиции могут сдвинуться. Несколько API-вызовов не являются атомарной операцией. Примеры рассчитаны на отсутствие параллельного изменения списка; ищите нужный запуск заново перед действием и не храните индекс через UO.Wait.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var index = FindNamedRun("MineOre");
     if (Truth(index >= 0))
@@ -1867,7 +2290,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Индексы динамические: после завершения другого запуска позиции могут сдвинуться. Несколько API-вызовов не являются атомарной операцией. Примеры рассчитаны на отсутствие параллельного изменения списка; ищите нужный запуск заново перед действием и не храните индекс через UO.Wait.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1884,7 +2307,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var wantedPath = "D:/Game/AutoLoad/Scripts/Worker.csx";
         var index = FindFileRun(wantedPath);
@@ -1916,6 +2339,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-pauseresumescript-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-pauseresumescript-uopauseresumescriptscriptindex--uopauseresumescriptany"></a>
+#### `UO.PauseResumeScript(scriptIndex)` — `UO.PauseResumeScript(Any)`
+
+**Параметры:** `scriptIndex` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-E#helper-ee0180e0a4ce62fc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PauseResumeScript`](RU-Runtime-Helpers-E#helper-eb45b6d1694177c2): `bridge.PauseResumeScript(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "pauseresumescript": bridge.PauseResumeScript(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setevent"></a>
@@ -1927,9 +2376,9 @@ class ScriptScenario
 ### C#-сигнатуры
 
 ```csharp
-void UO.SetEvent(object? arg0, object? arg1);
-void UO.SetEvent(object? arg0, object? arg1, object? arg2);
-void UO.SetEvent(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.SetEvent(object? name, object? stateValue);
+void UO.SetEvent(object? name, object? stateValue, object? repeatOrHandler);
+void UO.SetEvent(object? nameValue, object? stateValue, object? repeatValue, object? subNameValue);
 ```
 
 Включает или выключает наблюдение за изменениями состояния персонажа и позволяет выбрать одноразовую либо повторяющуюся реакцию. Например, можно один раз отменить оставшийся target после смерти или получать предупреждения о низкой выносливости. Обработчик задаётся отдельно от условия; основной скрипт должен продолжать выполнять UO.Wait.
@@ -2030,8 +2479,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - true, "OnFatigue" отличается от true, true: последний вариант задаёт повторение без процедуры. Скрипт не повышает выносливость и не меняет скорость сервера.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var registrationOnFatigue = RegisterRoutine("OnFatigue", OnFatigue);
     UO.SetEvent("evChangeStamina", true, "OnFatigue");
@@ -2071,7 +2520,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Замена не прерывает уже запущенную старую процедуру. Эти короткие обработчики не используют локальные переменные Main. При запрете наложения процедур менеджер может отклонить запуск — для такого режима проверяйте Mana прямо в Main.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2088,7 +2537,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var registrationOnManaLog = RegisterRoutine("OnManaLog", OnManaLog);
         var registrationOnLowMana = RegisterRoutine("OnLowMana", OnLowMana);
@@ -2128,6 +2577,170 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setevent-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-setevent-uoseteventname-statevalue--uoseteventanyany"></a>
+#### `UO.SetEvent(name, stateValue)` — `UO.SetEvent(Any,Any)`
+
+**Параметры:** `name` (Any), `stateValue` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**При вызове:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-9#helper-9b4351c0ffc4b828).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-F#helper-f1e1a34fe9b9b2fe).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-B#helper-bdda263848663aa6): `SetEvent(name, stateValue, InjectionValue.True, new InjectionValue(string.Empty))`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "SetEvent": SetStateEvent(arguments); return true;
+```
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetEvent(InjectionValue name, InjectionValue stateValue)
+
+            => SetEvent(name, stateValue, InjectionValue.True, new InjectionValue(string.Empty));
+```
+
+<a name="uo-setevent-uoseteventname-statevalue-repeatorhandler--uoseteventanyanyany"></a>
+#### `UO.SetEvent(name, stateValue, repeatOrHandler)` — `UO.SetEvent(Any,Any,Any)`
+
+**Параметры:** `name` (Any), `stateValue` (Any), `repeatOrHandler` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**При вызове:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-9#helper-9b4351c0ffc4b828).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-6#helper-6e981e93342a160d).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](RU-Runtime-Helpers-6#helper-62aab63838058ca3): `repeatOrHandler.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](RU-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(raw, out _)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-B#helper-bdda263848663aa6): `SetEvent(name, stateValue, InjectionValue.True, repeatOrHandler)`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "SetEvent": SetStateEvent(arguments); return true;
+```
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetEvent(InjectionValue name, InjectionValue stateValue, InjectionValue repeatOrHandler)
+
+        {
+
+            string raw = repeatOrHandler.ToString() ?? string.Empty;
+
+            if (!string.IsNullOrWhiteSpace(raw) && !NumberConversions.TryStr2Int(raw, out _))
+
+                SetEvent(name, stateValue, InjectionValue.True, repeatOrHandler);
+
+            else
+
+                SetEvent(name, stateValue, repeatOrHandler, new InjectionValue(string.Empty));
+
+        }
+```
+
+<a name="uo-setevent-uoseteventnamevalue-statevalue-repeatvalue-subnamevalue--uoseteventanyanyanyany"></a>
+#### `UO.SetEvent(nameValue, stateValue, repeatValue, subNameValue)` — `UO.SetEvent(Any,Any,Any,Any)`
+
+**Параметры:** `nameValue` (Any), `stateValue` (Any), `repeatValue` (Any), `subNameValue` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**При вызове:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-9#helper-9b4351c0ffc4b828).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-B#helper-bdda263848663aa6).
+- [`InjectionScript.Runtime.InjectionApiUO.NormalizeLegacyEventName`](RU-Runtime-Helpers-9#helper-9a7f589b32243acf): `NormalizeLegacyEventName(nameValue.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](RU-Runtime-Helpers-6#helper-62aab63838058ca3): `nameValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(stateValue)`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsSupportedLegacyEventName`](RU-Runtime-Helpers-F#helper-faeff96fcf78e8f0): `IsSupportedLegacyEventName(name)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](RU-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"SetEvent: unsupported event '{name}'. Supported: SeeNewPlayer, Death, ChangeHitPoints, ChangeMana, ChangeStamina.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.NormalizeLegacyEventHandler`](RU-Runtime-Helpers-3#helper-32a7e0e316faee7b): `NormalizeLegacyEventHandler(subNameValue.ToString())`.
+- [`InjectionScript.Runtime.InjectionApiUO.CaptureLegacyEventSnapshot`](RU-Runtime-Helpers-D#helper-ddfeb819996655c4): `CaptureLegacyEventSnapshot(subscription)`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "SetEvent": SetStateEvent(arguments); return true;
+```
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetEvent(InjectionValue nameValue, InjectionValue stateValue, InjectionValue repeatValue, InjectionValue subNameValue)
+
+        {
+
+            string name = NormalizeLegacyEventName(nameValue.ToString());
+
+            if (string.IsNullOrEmpty(name))
+
+                return;
+
+
+
+            bool enabled = NumberConversions.ToInt(stateValue) != 0;
+
+            eventStates[name] = enabled ? 1 : 0;
+
+            if (!enabled)
+
+            {
+
+                legacyEvents.Remove(name);
+
+                return;
+
+            }
+
+
+
+            if (!IsSupportedLegacyEventName(name))
+
+            {
+
+                eventStates[name] = 0;
+
+                legacyEvents.Remove(name);
+
+                SystemMessage($"SetEvent: unsupported event '{name}'. Supported: SeeNewPlayer, Death, ChangeHitPoints, ChangeMana, ChangeStamina.");
+
+                return;
+
+            }
+
+
+
+            var subscription = new LegacyEventSubscription
+
+            {
+
+                Name = name,
+
+                Repeat = NumberConversions.ToInt(repeatValue) != 0,
+
+                Handler = NormalizeLegacyEventHandler(subNameValue.ToString())
+
+            };
+
+            CaptureLegacyEventSnapshot(subscription);
+
+            legacyEvents[name] = subscription;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-seteventproc"></a>
@@ -2139,7 +2752,7 @@ class ScriptScenario
 ### C#-сигнатуры
 
 ```csharp
-void UO.SetEventProc(object? arg0, object? arg1);
+void UO.SetEventProc(object? eventname, object? procname);
 ```
 
 Назначает процедуру, которую клиент будет запускать при изменении наблюдаемого состояния: например, при потере здоровья, изменении маны или появлении нового mobile. Позволяет отделить реакцию от основного цикла. Регистрация сама ничего не запускает: Основной скрипт должен оставаться активным; C#-контрольные точки, WaitAsync и UO.Wait обрабатывают события.
@@ -2147,7 +2760,7 @@ void UO.SetEventProc(object? arg0, object? arg1);
 <a name="uo-seteventproc-параметры"></a>
 ### Параметры
 
-- `Eventname` — Строка с одним из пяти имён: ChangeHitPoints, ChangeMana, ChangeStamina, Death, SeeNewPlayer. Регистр не важен; допустим префикс ev, например evChangeMana. Пробелы по краям удаляются. Числового каталога событий нет; произвольное имя не создаёт новое событие.
+- `eventname` — Строка с одним из пяти имён: ChangeHitPoints, ChangeMana, ChangeStamina, Death, SeeNewPlayer. Регистр не важен; допустим префикс ev, например evChangeMana. Пробелы по краям удаляются. Числового каталога событий нет; произвольное имя не создаёт новое событие.
 
 <a name="uo-seteventproc-возвращает"></a>
 ### Возвращает
@@ -2237,8 +2850,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Ожидание длится 5 секунд. Восстановление ресурсов тоже обнаруживается, но if не выдаёт предупреждение, когда значение уже выше порога.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var registrationOnManaChanged = RegisterRoutine("OnManaChanged", OnManaChanged);
     var registrationOnStaminaChanged = RegisterRoutine("OnStaminaChanged", OnStaminaChanged);
@@ -2288,7 +2901,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - GetMobiles() — отдельное чтение актуального набора, не ID из события. Чтобы выбрать врага, нужны явные условия; пример намеренно никого не атакует.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2305,7 +2918,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var registrationOnMobileAppeared = RegisterRoutine("OnMobileAppeared", OnMobileAppeared);
         UO.SetEventProc("SeeNewPlayer", "OnMobileAppeared");
@@ -2336,6 +2949,56 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-seteventproc-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-seteventproc-uoseteventproceventname-procname--uoseteventprocanyany"></a>
+#### `UO.SetEventProc(eventname, procname)` — `UO.SetEventProc(Any,Any)`
+
+**Параметры:** `eventname` (Any), `procname` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**При вызове:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-2#helper-224030bee2c1a030).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-4#helper-4467855f6896290e).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-F#helper-f1e1a34fe9b9b2fe): `SetEvent(arguments[0], InjectionValue.False)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-B#helper-bdda263848663aa6): `SetEvent(arguments[0], InjectionValue.True, InjectionValue.True, arguments[1])`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "SetEventProc":
+                SetStateEvent([arguments[0], !string.IsNullOrWhiteSpace(Convert.ToString(arguments[1])), true, arguments[1]]);
+                return true;
+```
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "seteventproc":
+
+                {
+
+                    if (string.IsNullOrWhiteSpace(Text(1)))
+
+                        SetEvent(arguments[0], InjectionValue.False);
+
+                    else
+
+                        SetEvent(arguments[0], InjectionValue.True, InjectionValue.True, arguments[1]);
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setpausescriptondisconnectstatus"></a>
@@ -2347,7 +3010,7 @@ class ScriptScenario
 ### C#-сигнатуры
 
 ```csharp
-void UO.SetPauseScriptOnDisconnectStatus(object? arg0);
+void UO.SetPauseScriptOnDisconnectStatus(object? value);
 ```
 
 Меняет правило паузы скриптов при потере соединения.
@@ -2355,7 +3018,7 @@ void UO.SetPauseScriptOnDisconnectStatus(object? arg0);
 <a name="uo-setpausescriptondisconnectstatus-параметры"></a>
 ### Параметры
 
-- `Value` — 0 выключает; любое ненулевое целое включает.
+- `value` — 0 выключает; любое ненулевое целое включает.
 
 <a name="uo-setpausescriptondisconnectstatus-возвращает"></a>
 ### Возвращает
@@ -2404,8 +3067,8 @@ UO.SetPauseScriptOnDisconnectStatus(1);
 - SetPauseScriptOnDisconnectStatus задаёт _manager.PauseScriptsOnDisconnect = enabled != 0. Уже запущенные скрипты не получают здесь команду PauseResumeScript.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetPauseScriptOnDisconnectStatus(0);
     return null;
@@ -2420,7 +3083,7 @@ async Task<object?> RunScenarioAsync()
 - Меняет настройку клиента. Значение не является результатом проверки соединения и не подтверждает обработку сервером.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2437,7 +3100,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyMode(1);
         return null;
@@ -2450,6 +3113,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setpausescriptondisconnectstatus-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-setpausescriptondisconnectstatus-uosetpausescriptondisconnectstatusvalue--uosetpausescriptondisconnectstatusany"></a>
+#### `UO.SetPauseScriptOnDisconnectStatus(value)` — `UO.SetPauseScriptOnDisconnectStatus(Any)`
+
+**Параметры:** `value` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-5#helper-5934c6f6cf0a52f5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetPauseScriptOnDisconnectStatus`](RU-Runtime-Helpers-7#helper-7a9010838e65ce91): `bridge.SetPauseScriptOnDisconnectStatus(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "setpausescriptondisconnectstatus": bridge.SetPauseScriptOnDisconnectStatus(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setscriptname"></a>
@@ -2461,7 +3150,7 @@ class ScriptScenario
 ### C#-сигнатуры
 
 ```csharp
-void UO.SetScriptName(object? arg0, object? arg1);
+void UO.SetScriptName(object? scriptIndex, object? value);
 ```
 
 Меняет отображаемое имя одного активного запуска. Помогает различать выполняющиеся задачи в списке и через GetScriptName.
@@ -2469,8 +3158,8 @@ void UO.SetScriptName(object? arg0, object? arg1);
 <a name="uo-setscriptname-параметры"></a>
 ### Параметры
 
-- `ScriptIndex` — Обязательный ScriptIndex — текущий индекс запуска: 0 обозначает первый, далее 1, 2… Получайте его через GetScriptsList; это не serial, имя файла и не результат StartScript. Отрицательный/отсутствующий индекс ничего не меняет.
-- `Value` — Обязательный Value — новое имя, преобразуемое в строку. Пробелы допустимы; пустая строка также допустима. Это подпись текущего запуска, а не новое имя файла или процедуры в исходнике.
+- `scriptIndex` — Обязательный ScriptIndex — текущий индекс запуска: 0 обозначает первый, далее 1, 2… Получайте его через GetScriptsList; это не serial, имя файла и не результат StartScript. Отрицательный/отсутствующий индекс ничего не меняет.
+- `value` — Обязательный Value — новое имя, преобразуемое в строку. Пробелы допустимы; пустая строка также допустима. Это подпись текущего запуска, а не новое имя файла или процедуры в исходнике.
 
 <a name="uo-setscriptname-возвращает"></a>
 ### Возвращает
@@ -2539,8 +3228,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Индексы динамические: после завершения другого запуска позиции могут сдвинуться. Несколько API-вызовов не являются атомарной операцией. Примеры рассчитаны на отсутствие параллельного изменения списка; ищите нужный запуск заново перед действием и не храните индекс через UO.Wait.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var wantedPath = "D:/Game/AutoLoad/Scripts/Worker.csx";
     var index = FindFileRun(wantedPath);
@@ -2580,7 +3269,7 @@ string ReplaceText(object? value, object? oldValue, object? newValue) => (Conver
 - Индексы динамические: после завершения другого запуска позиции могут сдвинуться. Несколько API-вызовов не являются атомарной операцией. Примеры рассчитаны на отсутствие параллельного изменения списка; ищите нужный запуск заново перед действием и не храните индекс через UO.Wait.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2597,7 +3286,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var index = FindNamedRun("Mining");
         if (Truth(index >= 0))
@@ -2632,6 +3321,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setscriptname-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-setscriptname-uosetscriptnamescriptindex-value--uosetscriptnameanyany"></a>
+#### `UO.SetScriptName(scriptIndex, value)` — `UO.SetScriptName(Any,Any)`
+
+**Параметры:** `scriptIndex` (Any), `value` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-9#helper-9a2b91d921b5e9eb).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetScriptName`](RU-Runtime-Helpers-1#helper-1c5a38d2cc7b62ef): `bridge.SetScriptName(Arg(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "setscriptname": bridge.SetScriptName(Arg(0), Text(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-startscript"></a>
@@ -2643,7 +3359,7 @@ class ScriptScenario
 ### C#-сигнатуры
 
 ```csharp
-int UO.StartScript(object? arg0);
+int UO.StartScript(object? scriptPath);
 ```
 
 <a name="uo-startscript-параметры"></a>
@@ -2713,8 +3429,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Обязательный ScriptPath — строка. Относительный путь начинается в папке AutoLoad этого клиента; абсолютный путь допустим. Путь с пробелами заключайте в кавычки. Нужен .csx с кодом на верхнем уровне либо обычный .cs/.csproj с поддерживаемой точкой входа C#.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var count = UO.StartScript("Scripts/My Worker.csx");
     if (Truth(count != 65535))
@@ -2743,7 +3459,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Обязательный ScriptPath — строка. Относительный путь начинается в папке AutoLoad этого клиента; абсолютный путь допустим. Путь с пробелами заключайте в кавычки. Нужен .csx с кодом на верхнем уровне либо обычный .cs/.csproj с поддерживаемой точкой входа C#.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2760,7 +3476,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(TryStartCSharp("Scripts/Worker.csx")))
         {
@@ -2783,6 +3499,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-startscript-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-startscript-uostartscriptscriptpath--uostartscriptany"></a>
+#### `UO.StartScript(scriptPath)` — `UO.StartScript(Any)`
+
+**Параметры:** `scriptPath` (Any)
+
+**Результат:** `int` / `Integer`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-F#helper-f1b52d1eb691c526).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StartScript`](RU-Runtime-Helpers-6#helper-6daa5764082c0242): `bridge.StartScript(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "startscript": return new InjectionValue(bridge.StartScript(Text(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2853,8 +3595,8 @@ UO.StopAllScripts();
 - Индексы динамические: после завершения другого запуска позиции могут сдвинуться. Несколько API-вызовов не являются атомарной операцией. Примеры рассчитаны на отсутствие параллельного изменения списка; ищите нужный запуск заново перед действием и не храните индекс через UO.Wait.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Connected()))
     {
@@ -2879,7 +3621,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Индексы динамические: после завершения другого запуска позиции могут сдвинуться. Несколько API-вызовов не являются атомарной операцией. Примеры рассчитаны на отсутствие параллельного изменения списка; ищите нужный запуск заново перед действием и не храните индекс через UO.Wait.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2896,7 +3638,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var delayMs = 5000;
         UO.Wait(delayMs);
@@ -2905,6 +3647,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-stopallscripts-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-stopallscripts-uostopallscripts--uostopallscripts"></a>
+#### `UO.StopAllScripts()` — `UO.StopAllScripts()`
+
+**Параметры:** Параметров нет.
+
+**Результат:** `void` / `Unit`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-8#helper-80a311c6a670e078).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopAllScripts`](RU-Runtime-Helpers-2#helper-26c16927859ea765): `bridge.StopAllScripts()`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "stopallscripts": bridge.StopAllScripts(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2917,7 +3684,7 @@ class ScriptScenario
 ### C#-сигнатуры
 
 ```csharp
-void UO.StopScript(object? arg0);
+void UO.StopScript(object? scriptIndex);
 ```
 
 Запрашивает отмену одного активного запуска, в том числе стоящего на паузе. Используйте, когда работу этого запуска нужно закончить, а не продолжить позже.
@@ -2925,7 +3692,7 @@ void UO.StopScript(object? arg0);
 <a name="uo-stopscript-параметры"></a>
 ### Параметры
 
-- `ScriptIndex` — Обязательный ScriptIndex — текущий индекс запуска: 0 обозначает первый, далее 1, 2… Получайте его через GetScriptsList; это не serial, имя файла и не результат StartScript. Отрицательный/отсутствующий индекс ничего не меняет.
+- `scriptIndex` — Обязательный ScriptIndex — текущий индекс запуска: 0 обозначает первый, далее 1, 2… Получайте его через GetScriptsList; это не serial, имя файла и не результат StartScript. Отрицательный/отсутствующий индекс ничего не меняет.
 
 <a name="uo-stopscript-возвращает"></a>
 ### Возвращает
@@ -2995,8 +3762,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Индексы динамические: после завершения другого запуска позиции могут сдвинуться. Несколько API-вызовов не являются атомарной операцией. Примеры рассчитаны на отсутствие параллельного изменения списка; ищите нужный запуск заново перед действием и не храните индекс через UO.Wait.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var index = FindNamedRun("MineOre");
     if (Truth(index >= 0))
@@ -3036,7 +3803,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Индексы динамические: после завершения другого запуска позиции могут сдвинуться. Несколько API-вызовов не являются атомарной операцией. Примеры рассчитаны на отсутствие параллельного изменения списка; ищите нужный запуск заново перед действием и не храните индекс через UO.Wait.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3053,7 +3820,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var wantedPath = "D:/Game/AutoLoad/Scripts/Worker.csx";
         var index = FindFileRun(wantedPath);
@@ -3085,6 +3852,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-stopscript-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-stopscript-uostopscriptscriptindex--uostopscriptany"></a>
+#### `UO.StopScript(scriptIndex)` — `UO.StopScript(Any)`
+
+**Параметры:** `scriptIndex` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-D#helper-dda0275558da7740).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopScript`](RU-Runtime-Helpers-0#helper-0f2495420db3eec3): `bridge.StopScript(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "stopscript": bridge.StopScript(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-subexists"></a>
@@ -3096,7 +3889,7 @@ class ScriptScenario
 ### C#-сигнатуры
 
 ```csharp
-int UO.SubExists(object? arg0);
+int UO.SubExists(object? subrutineName);
 ```
 
 Проверяет, зарегистрирован ли C#-делегат с указанным именем в текущем выполнении. Это реестр callback-функций данной сессии, без автоматического поиска произвольных методов через reflection; явно загруженные файловые входы также доступны по ключу.
@@ -3104,7 +3897,7 @@ int UO.SubExists(object? arg0);
 <a name="uo-subexists-параметры"></a>
 ### Параметры
 
-- `arg0` — строковое имя, заданное RegisterRoutine. Пробелы по краям удаляются; поиск зарегистрированного имени не зависит от регистра.
+- `subrutineName` — строковое имя, заданное RegisterRoutine. Пробелы по краям удаляются; поиск зарегистрированного имени не зависит от регистра.
 
 <a name="uo-subexists-возвращает"></a>
 ### Возвращает
@@ -3299,6 +4092,41 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-subexists-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-subexists-uosubexistssubrutinename--uosubexistsstring"></a>
+#### `UO.SubExists(subrutineName)` — `UO.SubExists(String)`
+
+**Параметры:** `subrutineName` (String)
+
+**Результат:** `int` / `Integer`.
+
+**При вызове:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-A#helper-ab1077c24570fa16).
+- [`InjectionScript.Runtime.InjectionApiUO.SubExists`](RU-Runtime-Helpers-9#helper-9b79b7dc9c0bb1f9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SubExists`](RU-Runtime-Helpers-2#helper-2b08de49206f3314): `bridge.SubExists(subrutineName)`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "SubExists":
+                string requested = Convert.ToString(arguments[0]) ?? "";
+                result = Exists(requested) || events is ICSharpScriptHost known && known.HasCSharpScript(requested) ? 1 : 0;
+                return true;
+```
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int SubExists(string subrutineName) => bridge.SubExists(subrutineName) ? 1 : 0;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-terminate"></a>
@@ -3311,7 +4139,7 @@ class ScriptScenario
 
 ```csharp
 void UO.Terminate();
-void UO.Terminate(object? arg0);
+void UO.Terminate(object? subrutineName);
 ```
 
 <a name="uo-terminate-параметры"></a>
@@ -3368,8 +4196,8 @@ UO.Print("Cancellation requested for harvest.csx::Main");
 Точный ключ `harvest.csx::Main` отличается от `heal.csx::Main`. Замените демонстрационный ключ на ключ своего загруженного файла; произвольные суффиксы вроде `#2` не создают второй вход.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var procedureKey = "harvest.csx::Main";
     UO.Terminate(procedureKey);
@@ -3384,7 +4212,7 @@ async Task<object?> RunScenarioAsync()
 Строка `terminate harvest.csx::Main` передаёт тот же ключ через `UO.Exec`. Ключ с пробелами нужно заключить в кавычки внутри командной строки.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3401,7 +4229,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var command = "terminate harvest.csx::Main";
         UO.Exec(command);
@@ -3425,6 +4253,59 @@ if (UO.GetHP() <= 30)
     UO.Terminate();
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-terminate-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-terminate-uoterminate--uoterminate"></a>
+#### `UO.Terminate()` — `UO.Terminate()`
+
+**Параметры:** Параметров нет.
+
+**Результат:** `void` / `Unit`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.Terminate`](RU-Runtime-Helpers-6#helper-66fb45b9e4b6fdd2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](RU-Runtime-Helpers-9#helper-95d64ec97c642bfc): `bridge.Terminate(string.Empty)`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void Terminate() => bridge.Terminate(string.Empty);
+```
+
+<a name="uo-terminate-uoterminatesubrutinename--uoterminatestring"></a>
+#### `UO.Terminate(subrutineName)` — `UO.Terminate(String)`
+
+**Параметры:** `subrutineName` (String)
+
+**Результат:** `void` / `Unit`.
+
+**При вызове:**
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-7#helper-7695f77f11e1d761).
+- [`InjectionScript.Runtime.InjectionApiUO.Terminate`](RU-Runtime-Helpers-6#helper-6205bb5821527188).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](RU-Runtime-Helpers-9#helper-95d64ec97c642bfc): `bridge.Terminate(subrutineName)`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "Terminate" when arguments.Length == 1:
+                string routine = Convert.ToString(arguments[0]) ?? "";
+                if (Exists(routine)) { Cancel(routine); return true; }
+                if (Cancel(routine)) return true;
+                return false;
+```
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void Terminate(string subrutineName) => bridge.Terminate(subrutineName);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3509,8 +4390,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Для аварийной игровой клавиши используйте однострочную команду из первого примера: отдельная процедура EmergencyStop сама подчиняется запрету параллельных запусков.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print("Stopping all C# scripts");
     UO.Terminate("all");
@@ -3528,7 +4409,7 @@ async Task<object?> RunScenarioAsync()
 - Сначала выводится причина остановки. После запроса отмены текущая процедура тоже прекращается; рассчитывать на выполнение следующего действия нельзя.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3545,7 +4426,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var bag = UO.GetSerial("backpack");
         if (Truth(UO.Exists(bag) == 0))
@@ -3575,6 +4456,31 @@ if (UO.Connected() == 0)
     UO.TerminateAll();
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-terminateall-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-terminateall-uoterminateall--uoterminateall"></a>
+#### `UO.TerminateAll()` — `UO.TerminateAll()`
+
+**Параметры:** Параметров нет.
+
+**Результат:** `void` / `Unit`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.TerminateAll`](RU-Runtime-Helpers-0#helper-0673761e99013dfe).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](RU-Runtime-Helpers-9#helper-95d64ec97c642bfc): `bridge.Terminate("all")`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public void TerminateAll() => bridge.Terminate("all");
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3650,8 +4556,8 @@ UO.Print(Convert.ToString(hour) + ":" + Convert.ToString(minute) + ":" + Convert
 - 180000 — 18:00:00 включительно; 220000 — 22:00:00 не включительно. Одна проверка решает, продолжать ли Main. Расписание не регистрируется, серия автоматически не запускается.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var stamp = UO.Time();
     if (Truth(stamp >= 180000) && Truth(stamp < 220000))
@@ -3678,7 +4584,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ClockInWindow(stamp,first,last) принимает допустимые HHMMSS. 230000..20000 означает от 23:00 включительно до 02:00 не включительно: OR учитывает полночь. Равные границы означают пустой интервал. В тихий период Main завершается; функция приведена целиком.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3695,7 +4601,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(ClockInWindow(UO.Time(), 230000, 20000)))
         {
@@ -3725,6 +4631,38 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-time-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-time-uotime--uotime"></a>
+#### `UO.Time()` — `UO.Time()`
+
+**Параметры:** Параметров нет.
+
+**Результат:** `int` / `Integer`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.Time`](RU-Runtime-Helpers-A#helper-ae980b23d1c98929).
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Time()
+
+        {
+
+            var now = timeSource.Now;
+
+            return now.Hour * 10000 + now.Minute * 100 + now.Second;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3892,6 +4830,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-timer-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-timer-uotimer--uotimer"></a>
+#### `UO.Timer()` — `UO.Timer()`
+
+**Параметры:** Параметров нет.
+
+**Результат:** `int` / `Integer`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](RU-Runtime-Helpers-D#helper-da88028ce0608a94).
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Timer() => (int)Math.Max(0d, Math.Min(int.MaxValue, timeSource.SinceStart.TotalMilliseconds / 100d));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-wait"></a>
@@ -3903,7 +4865,7 @@ class ScriptScenario
 ### C#-сигнатуры
 
 ```csharp
-void UO.Wait(object? arg0);
+void UO.Wait(object? waitTimeMS);
 ```
 
 Приостанавливает текущий скрипт на заданное число миллисекунд. Полезно между повторными проверками состояния, чтобы скрипт не крутил непрерывный цикл.
@@ -3911,7 +4873,7 @@ void UO.Wait(object? arg0);
 <a name="uo-wait-параметры"></a>
 ### Параметры
 
-- `WaitTimeMS` — Целое время в миллисекундах: 1000 = одна секунда. Используйте 0..2147483647. Это не число шагов, не секунды и не таймаут подтверждения сервера.
+- `waitTimeMS` — Целое время в миллисекундах: 1000 = одна секунда. Используйте 0..2147483647. Это не число шагов, не секунды и не таймаут подтверждения сервера.
 
 <a name="uo-wait-возвращает"></a>
 ### Возвращает
@@ -3969,8 +4931,8 @@ UO.Print("Delay complete");
 - WaitForOnline полностью объявлена в этом скрипте. Аргумент 20 означает максимум двадцать пауз по 250 мс. Соединение проверяется перед паузами и ещё раз после последней. Помощник возвращает состояние Connected (1/0); сама команда ожидания ничего не возвращает и не подключается к серверу.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     return WaitForOnline(20);
     return null;
@@ -4003,7 +4965,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Цикл делает ровно три чтения веса. Между чтениями есть две паузы по 500 мс, после последнего паузы нет. Сообщение печатается при первом чтении и при изменении веса. Переменная previous хранит сравниваемое значение, а не настраивает игровой вес.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4020,7 +4982,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var previous = -1;
         var checks = 0;
@@ -4046,6 +5008,51 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-wait-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-wait-uowaitwaittimems--uowaitany"></a>
+#### `UO.Wait(waitTimeMS)` — `UO.Wait(Any)`
+
+**Параметры:** `waitTimeMS` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**При вызове:**
+- [`ClassicUO.CSharp.CSharpScriptGlobals.WaitAsync`](RU-Runtime-Helpers-9#helper-9c101b0f584344bd).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-C#helper-cdc8797b38537800).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitWithEvents`](RU-Runtime-Helpers-0#helper-0b888612bd2babbf): `WaitWithEvents(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public async Task WaitAsync(int milliseconds)
+    {
+        ArgumentOutOfRangeException.ThrowIfNegative(milliseconds);
+        Checkpoint();
+        // Short slices allow Pause to suspend further script progress promptly.
+        int remaining = milliseconds;
+        while (remaining > 0)
+        {
+            int slice = Math.Min(remaining, 25);
+            await Task.Delay(slice, Cancellation).ConfigureAwait(false);
+            Checkpoint(); remaining -= slice;
+        }
+    }
+```
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "wait": WaitWithEvents(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4152,7 +5159,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Возможна очередь без курсора и курсор без очереди; эти значения не взаимозаменяемы.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4169,7 +5176,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print("Queued: " + Convert.ToString(UO.Waiting()));
         UO.Print("Cursor: " + Convert.ToString(UO.TargetPresent()));
@@ -4177,3 +5184,28 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waiting-реализация-команды"></a>
+### Реализация команды
+
+C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
+
+<a name="uo-waiting-uowaiting--uowaiting"></a>
+#### `UO.Waiting()` — `UO.Waiting()`
+
+**Параметры:** Параметров нет.
+
+**Результат:** `int` / `Integer`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.Waiting`](RU-Runtime-Helpers-E#helper-e1bada92fcb5c152).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWaitTargetQueue`](RU-Runtime-Helpers-6#helper-645bfb722a27829f): `bridge.GetWaitTargetQueue()`.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public int Waiting() => bridge.GetWaitTargetQueue().Length > 0 ? 1 : 0;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

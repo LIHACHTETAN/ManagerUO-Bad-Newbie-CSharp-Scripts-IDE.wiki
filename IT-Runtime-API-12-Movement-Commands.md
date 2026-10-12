@@ -112,14 +112,14 @@ The getter returns the current bool state; the setter normalizes to 0/1. When tr
 The getter returns the configured non-negative weight; the setter clamps negative input to 0. MoveTo applies max(1,value). Optimized=true uses that weight in the A* remaining-distance cost; Optimized=false forces an effective value of 1 for that request.
 
 <a id="api-uo-moveitem"></a>
-### [UO.MoveItem](IT-UO-Topic-items#uo-moveitem)
+### [UO.MoveItem](IT-UO-Topic-items-Part-2#uo-moveitem)
 
 [Oggetti](IT-UO-Topic-items)
 
 Sposta un oggetto nel contenitore specificato o a terra.
 
 <a id="api-uo-moveitems"></a>
-### [UO.MoveItems](IT-UO-Topic-items#uo-moveitems)
+### [UO.MoveItems](IT-UO-Topic-items-Part-2#uo-moveitems)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -168,21 +168,21 @@ Sposta il personaggio su Xdst,Ydst con l'altezza corrente e la tolleranza di pre
 Si sposta su un punto 3D x,y,z. accuracyXY — tolleranza orizzontale (0–20), accuracyZ — tolleranza verticale (0–255), esecuzione — modalità di esecuzione. Restituisce 1 solo se vengono raggiunte entrambe le tolleranze. Nelle forme estese, il timeout è specificato in ms, maxSteps limita il numero di passaggi; 0 significa nessuna restrizione aggiuntiva. I avoidMobiles/openDoors omessi vengono ereditati dal runtime.
 
 <a id="api-uo-pmove"></a>
-### [UO.PMove](IT-UO-Topic-movement#uo-pmove)
+### [UO.PMove](IT-UO-Topic-movement-Part-2#uo-pmove)
 
 [Movimento](IT-UO-Topic-movement)
 
 Movimento sequenziale legacy verso x,y: sceglie la direzione, fa un passo e attende 75 ms, ripetendo fino al raggiungimento del punto o 30 secondi. Non utilizza A* completo. La forma a tre argomenti accetta z, ma l'attuale implementazione non la utilizza. Per tenere conto di altezze e ostacoli, utilizzare MoveXYZ.
 
 <a id="api-uo-predicteddirection"></a>
-### [UO.PredictedDirection](IT-UO-Topic-movement#uo-predicteddirection)
+### [UO.PredictedDirection](IT-UO-Topic-movement-Part-2#uo-predicteddirection)
 
 [Movimento](IT-UO-Topic-movement)
 
 Restituisce la direzione prevista del personaggio in base al percorso di movimento corrente.
 
 <a id="api-uo-removeearrings"></a>
-### [UO.RemoveEarrings](IT-UO-Topic-character-Part-3#uo-removeearrings)
+### [UO.RemoveEarrings](IT-UO-Topic-character-Part-4#uo-removeearrings)
 
 [Carattere](IT-UO-Topic-character)
 
@@ -203,21 +203,21 @@ Removes the corresponding client-side overlay from `WorldMapGump` and from C# ru
 Invia una richiesta per escludere il cellulare specificato dal gruppo (parte).
 
 <a id="api-uo-removehat"></a>
-### [UO.RemoveHat](IT-UO-Topic-character-Part-3#uo-removehat)
+### [UO.RemoveHat](IT-UO-Topic-character-Part-4#uo-removehat)
 
 [Carattere](IT-UO-Topic-character)
 
 Rimuove un oggetto dal livello Cappello tramite Unequip. Il risultato dipende dalla disponibilità dell'elemento e dall'autorizzazione del server dell'operazione.
 
 <a id="api-uo-removeneckless"></a>
-### [UO.RemoveNeckless](IT-UO-Topic-character-Part-3#uo-removeneckless)
+### [UO.RemoveNeckless](IT-UO-Topic-character-Part-4#uo-removeneckless)
 
 [Carattere](IT-UO-Topic-character)
 
 Rimuovi la collana
 
 <a id="api-uo-removering"></a>
-### [UO.RemoveRing](IT-UO-Topic-character-Part-3#uo-removering)
+### [UO.RemoveRing](IT-UO-Topic-character-Part-4#uo-removering)
 
 [Carattere](IT-UO-Topic-character)
 

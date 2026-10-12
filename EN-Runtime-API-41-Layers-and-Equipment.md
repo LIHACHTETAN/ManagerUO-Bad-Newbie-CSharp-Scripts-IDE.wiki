@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-mount"></a>
-### [UO.Mount](EN-UO-Topic-character-Part-3#uo-mount)
+### [UO.Mount](EN-UO-Topic-character-Part-4#uo-mount)
 
 [Character](EN-UO-Topic-character)
 

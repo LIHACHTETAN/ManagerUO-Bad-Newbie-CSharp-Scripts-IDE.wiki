@@ -70,7 +70,7 @@ FindType , FindTypeEx 또는 FindTypesArrayEx 를 통해 찾은 마지막 개체
 현재 캐릭터/클라이언트 상태 또는 런타임의 등록된 값을 읽습니다. 유형은 서명에 지정됩니다. 쓰려면 등록된 경우 적절한 Set 메서드를 사용하세요.
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](KO-UO-Topic-character#uo-getgold)
+### [UO.GetGold](KO-UO-Topic-character-Part-2#uo-getgold)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -98,7 +98,7 @@ FindType , FindTypeEx 또는 FindTypesArrayEx 를 통해 찾은 마지막 개체
 현재 캐릭터/클라이언트 상태 또는 런타임의 등록된 값을 읽습니다. 유형은 서명에 지정됩니다. 쓰려면 등록된 경우 적절한 Set 메서드를 사용하세요.
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](KO-UO-Topic-character-Part-2#uo-gold)
+### [UO.Gold](KO-UO-Topic-character-Part-3#uo-gold)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -140,7 +140,7 @@ FindType , FindTypeEx 또는 FindTypesArrayEx 를 통해 찾은 마지막 개체
 현재 캐릭터의 이동 상태를 읽습니다. 1 - 이동 중, 0 - 움직이지 않음. 읽기 자체는 움직임을 유발하지 않습니다.
 
 <a id="api-uo-name"></a>
-### [UO.Name](KO-UO-Topic-items#uo-name)
+### [UO.Name](KO-UO-Topic-items-Part-2#uo-name)
 
 [아이템](KO-UO-Topic-items)
 

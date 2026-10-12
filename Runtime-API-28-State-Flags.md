@@ -49,7 +49,7 @@
 Читає зареєстроване значення поточного стану персонажа/клієнта чи runtime. Тип вказаний у сигнатурі; для запису використовуйте відповідний Set-метод, якщо він зареєстрований.
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](UO-Topic-character-Part-2#uo-hidden)
+### [UO.Hidden](UO-Topic-character-Part-3#uo-hidden)
 
 [Персонаж](UO-Topic-character)
 
@@ -84,14 +84,14 @@
 мобільний отруєний, інакше false.
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](UO-Topic-character-Part-3#uo-poison)
+### [UO.Poison](UO-Topic-character-Part-4#uo-poison)
 
 [Персонаж](UO-Topic-character)
 
 Застосовує вміння Отруєння до пляшки з отрутою та предмета.
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](UO-Topic-character-Part-3#uo-poisoned)
+### [UO.Poisoned](UO-Topic-character-Part-4#uo-poisoned)
 
 [Персонаж](UO-Topic-character)
 

@@ -62,7 +62,7 @@ UO.Print(UO.UseVirtue("Honor"));
 
 ```csharp
 dynamic UO.GetQuestArrow();
-dynamic UO.GetQuestArrow(object? arg0);
+dynamic UO.GetQuestArrow(object? point);
 ```
 
 서버 작업 화살표의 위치를 ​​읽습니다. 서버에서 수신한 화살표가 가리키는 위치를 스크립트가 알 수 있도록 합니다. Track 명령을 읽지 않습니다.
@@ -126,8 +126,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 서버 화살표의 좌표를 로컬 마커 Track에 복사합니다. 이것은 운동이 아닙니다. 나중에 서버가 화살표를 이동하면 로컬 화살표는 같은 지점에 유지됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var arrow = UO.GetQuestArrow();
     if (Truth(arrow[0] == 1))
@@ -149,7 +149,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ArrowDistance는 서버 지점까지의 거리 UO.GetDistance(x,y)를 반환하고, 화살표가 없으면 −1를 반환합니다. 최대 2개의 셀 거리에서는 로컬 Track만 제거되고 서버 화살표는 남습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -166,7 +166,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var distance = ArrowDistance();
         if (Truth(distance >= 0) && Truth(distance <= 2))
@@ -191,6 +191,52 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getquestarrow-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getquestarrow-uogetquestarrow--uogetquestarrow"></a>
+#### `UO.GetQuestArrow()` — `UO.GetQuestArrow()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Array`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-5#helper-55dc4f0a1c9aac86).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetQuestArrow`](KO-Runtime-Helpers-2#helper-27b53088f3dd3320): `bridge.GetQuestArrow()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getquestarrow":
+
+                    return new InjectionValue(bridge.GetQuestArrow().Select(value => new InjectionValue(value)).ToArray());
+```
+
+<a name="uo-getquestarrow-uogetquestarrowpoint--uogetquestarrowany"></a>
+#### `UO.GetQuestArrow(point)` — `UO.GetQuestArrow(Any)`
+
+**매개변수:** `point` (Any)
+
+**결과:** `dynamic` / `Array`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-5#helper-55dc4f0a1c9aac86).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetQuestArrow`](KO-Runtime-Helpers-2#helper-27b53088f3dd3320): `bridge.GetQuestArrow()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getquestarrow":
+
+                    return new InjectionValue(bridge.GetQuestArrow().Select(value => new InjectionValue(value)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -260,8 +306,8 @@ UO.QuestRequest();
 - QuestRequest는 GameActions.RequestQuestMenu(_world)를 게임 스트림에 전달합니다. 팀은 작업을 읽거나 생성하지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsOnline()))
     {
@@ -282,7 +328,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -299,7 +345,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.QuestRequest();
         UO.Wait(500);
@@ -308,6 +354,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-questrequest-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-questrequest-uoquestrequest--uoquestrequest"></a>
+#### `UO.QuestRequest()` — `UO.QuestRequest()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-F#helper-ff20f15b59b31eb1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.QuestRequest`](KO-Runtime-Helpers-D#helper-da6b3ab7c1fdb4cf): `bridge.QuestRequest()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "questrequest": bridge.QuestRequest(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -377,8 +448,8 @@ UO.ReqVirtuesGump();
 - RequestVirtuesGump, 플레이어가 있으면 gumpID=0x1CD, 버튼=1 및 serial 문자로 ReplyGump을 호출합니다. 플레이어가 없으면 요청이 없습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Self() != 0))
     {
@@ -399,7 +470,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -416,7 +487,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ReqVirtuesGump();
         UO.Wait(500);
@@ -425,6 +496,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-reqvirtuesgump-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-reqvirtuesgump-uoreqvirtuesgump--uoreqvirtuesgump"></a>
+#### `UO.ReqVirtuesGump()` — `UO.ReqVirtuesGump()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-A#helper-a6d8fc3e1551d9d6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestVirtuesGump`](KO-Runtime-Helpers-6#helper-6289b0b09ce205e6): `bridge.RequestVirtuesGump()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "reqvirtuesgump": bridge.RequestVirtuesGump(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -437,7 +533,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-dynamic UO.UseVirtue(object? arg0);
+dynamic UO.UseVirtue(object? virtueName);
 ```
 
 미덕의 적용을 요청합니다.
@@ -445,7 +541,7 @@ dynamic UO.UseVirtue(object? arg0);
 <a name="uo-usevirtue-매개변수"></a>
 ### 매개변수
 
-- `VirtueName` — 명예/희생/용맹/연민/정직/겸손/정의/영성을 대소문자 구분 없이, 공백을 제거하고, 또는 double-text ID 1..8로 이름을 지정하세요.
+- `virtueName` — 명예/희생/용맹/연민/정직/겸손/정의/영성을 대소문자 구분 없이, 공백을 제거하고, 또는 double-text ID 1..8로 이름을 지정하세요.
 
 <a name="uo-usevirtue-반환값"></a>
 ### 반환값
@@ -494,8 +590,8 @@ UO.Print(UO.UseVirtue("Honor"));
 - 이름은 ID에 해당합니다: Honor=1, Sacrifice=2, Valor=3, Compassion=4, Honesty=5, Humility=6, Justice=7, Spirituality=8. 이 함수의 숫자 구문 분석에서는 0x 변환이 아닌 int.TryParse를 사용합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.UseVirtue("1"));
     return null;
@@ -510,7 +606,7 @@ async Task<object?> RunScenarioAsync()
 - 팀 자체에서는 후속 목표를 설정하거나 미덕 포인트/가용성을 확인하지 않습니다. 이는 서버에 의해 결정됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -527,7 +623,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var accepted = UO.UseVirtue("Honor");
         if (Truth(accepted))
@@ -541,3 +637,29 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-usevirtue-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-usevirtue-uousevirtuevirtuename--uousevirtueany"></a>
+#### `UO.UseVirtue(virtueName)` — `UO.UseVirtue(Any)`
+
+**매개변수:** `virtueName` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-4#helper-4b1bdd32ce5382e1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseVirtue`](KO-Runtime-Helpers-F#helper-fc4696da57854248): `bridge.UseVirtue(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "usevirtue": return new InjectionValue(bridge.UseVirtue(Text(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

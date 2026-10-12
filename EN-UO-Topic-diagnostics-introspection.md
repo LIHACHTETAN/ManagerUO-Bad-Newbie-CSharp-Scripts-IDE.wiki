@@ -60,7 +60,7 @@ return UO.ApiNameExists("UO.GetType");
 ### C# signatures
 
 ```csharp
-int UO.ApiNameExists(object? arg0);
+int UO.ApiNameExists(object? name);
 ```
 
 Checks the registration of the name of the native function being called.
@@ -112,8 +112,8 @@ return UO.ApiNameExists("UO.GetType");
 This checks native name registration only. `Convert.ToInt32` is a .NET method, not a UO API entry, so `ApiNameExists` returns `0`. The method remains available in normal C#.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var name = "Convert.ToInt32";
     return UO.ApiNameExists(name);
@@ -127,7 +127,7 @@ async Task<object?> RunScenarioAsync()
 Each numeric result is compared with `0`; `&&` then combines two `bool` values. For these names, the result is `false`.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -144,7 +144,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return HasBoth("GetType", "UO.GetType");
         return null;
@@ -157,6 +157,41 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-apinameexists-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-apinameexists-uoapinameexistsname--uoapinameexistsstring"></a>
+#### `UO.ApiNameExists(name)` — `UO.ApiNameExists(String)`
+
+**Parameters:** `name` (String)
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ApiNameExists`](EN-Runtime-Helpers-0#helper-0b04464a550f85ad).
+- [`InjectionScript.Runtime.InjectionApiUO.NormalizeApiName`](EN-Runtime-Helpers-6#helper-64f147eab42c6214): `NormalizeApiName(name)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public int ApiNameExists(string name)
+
+        {
+
+            string normalized = NormalizeApiName(name);
+
+            return metadata.NativeSubrutines.Any(definition =>
+
+                definition.Name.Equals(normalized, StringComparison.OrdinalIgnoreCase)) ? 1 : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-apiparameterexists"></a>
@@ -168,7 +203,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-int UO.ApiParameterExists(object? arg0);
+int UO.ApiParameterExists(object? name);
 ```
 
 Checks whether a runtime value or named object is registered.
@@ -220,8 +255,8 @@ return UO.ApiParameterExists("UO.GetHP");
 The registered `backpack` selector is checked and returns `1`. This does not inspect C# method parameters or prove that a backpack exists in the game world.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var name = "backpack";
     return UO.ApiParameterExists(name);
@@ -237,7 +272,7 @@ async Task<object?> RunScenarioAsync()
 - The third example contains a complete helper function. It compares the removed short form or unsupported arity with the available form. The parameters name, first, second and count pass names/counts unchanged. The result is 0 for call checks and 0:1 for value checks.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -254,7 +289,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return CompareNames("GetHP", "UO.GetHP");
         return null;
@@ -267,6 +302,51 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-apiparameterexists-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-apiparameterexists-uoapiparameterexistsname--uoapiparameterexistsstring"></a>
+#### `UO.ApiParameterExists(name)` — `UO.ApiParameterExists(String)`
+
+**Parameters:** `name` (String)
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ApiParameterExists`](EN-Runtime-Helpers-5#helper-5a06539c0d471ef3).
+- [`InjectionScript.Runtime.Metadata.IntrinsicVariableExists`](EN-Runtime-Helpers-B#helper-b2372a7e4d1be25e): `metadata.IntrinsicVariableExists(value)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public int ApiParameterExists(string name)
+
+        {
+
+            string value = (name ?? string.Empty).Trim();
+
+            if (value.Length == 0)
+
+                return 0;
+
+
+
+            if (Metadata.ShortcutVariables.Any(item => item.Equals(value, StringComparison.OrdinalIgnoreCase)))
+
+                return 1;
+
+
+
+            return metadata.IntrinsicVariableExists(value) ? 1 : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-apisignatureexists"></a>
@@ -278,7 +358,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-int UO.ApiSignatureExists(object? arg0, object? arg1);
+int UO.ApiSignatureExists(object? name, object? argumentCount);
 ```
 
 Tests the registration of a name with the given number of arguments.
@@ -331,8 +411,8 @@ return UO.ApiSignatureExists("UO.GetType",1);
 The one-argument and zero-argument forms of `UO.FindType` are checked. The result is the string `"1:0"`; the zero-argument form is not registered.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     return Convert.ToString(UO.ApiSignatureExists("UO.FindType", 1)) + ":" + Convert.ToString(UO.ApiSignatureExists("UO.FindType", 0));
     return null;
@@ -347,7 +427,7 @@ async Task<object?> RunScenarioAsync()
 - The third example contains a complete helper function. It compares the removed short form or unsupported arity with the available form. The parameters name, first, second and count pass names/counts unchanged. The result is 0 for call checks and 0:1 for value checks.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -364,7 +444,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return CheckForm("UO.GetType", 0);
         return null;
@@ -376,6 +456,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-apisignatureexists-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-apisignatureexists-uoapisignatureexistsname-argumentcount--uoapisignatureexistsstringinteger"></a>
+#### `UO.ApiSignatureExists(name, argumentCount)` — `UO.ApiSignatureExists(String,Integer)`
+
+**Parameters:** `name` (String), `argumentCount` (Integer)
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ApiSignatureExists`](EN-Runtime-Helpers-3#helper-300ad5ea123b474b).
+- [`InjectionScript.Runtime.Metadata.NativeSubrutineExists`](EN-Runtime-Helpers-D#helper-d277bd32545f6cd4): `metadata.NativeSubrutineExists(NormalizeApiName(name), argumentCount)`.
+- [`InjectionScript.Runtime.InjectionApiUO.NormalizeApiName`](EN-Runtime-Helpers-6#helper-64f147eab42c6214): `NormalizeApiName(name)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public int ApiSignatureExists(string name, int argumentCount)
+
+            => metadata.NativeSubrutineExists(NormalizeApiName(name), argumentCount) ? 1 : 0;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -449,8 +557,8 @@ UO.Print("Client folder: " + info[2]);
 - ArrayLength returns the number of fields. The last valid index is equal to the length minus 1.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var info = UO.ClientInfo();
     var i = 0;
@@ -475,7 +583,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ClientCaption returns a string of title and version. The original array is not changed.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -492,7 +600,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print(ClientCaption());
         return null;
@@ -514,6 +622,45 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clientinfo-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-clientinfo-uoclientinfo--uoclientinfo"></a>
+#### `UO.ClientInfo()` — `UO.ClientInfo()`
+
+**Parameters:** No parameters.
+
+**Result:** `dynamic` / `Array`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-F#helper-f163501b231ae31c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RuntimeProductName`](EN-Runtime-Helpers-A#helper-a0531e710e3c33a8): `bridge.RuntimeProductName`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RuntimeProductVersion`](EN-Runtime-Helpers-0#helper-0582d841b89f6032): `bridge.RuntimeProductVersion`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientPath`](EN-Runtime-Helpers-3#helper-3422af6b90270cdd): `bridge.ClientPath`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "clientinfo":
+
+                    return new InjectionValue(new[]
+
+                    {
+
+                        new InjectionValue(bridge.RuntimeProductName),
+
+                        new InjectionValue(bridge.RuntimeProductVersion),
+
+                        new InjectionValue(bridge.ClientPath)
+
+                    });
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-dump"></a>
@@ -526,7 +673,7 @@ class ScriptScenario
 
 ```csharp
 void UO.Dump();
-void UO.Dump(object? arg0);
+void UO.Dump(object? @object);
 ```
 
 Prints a diagnostic snapshot of an object known to the client.
@@ -582,8 +729,8 @@ UO.Dump();
 - All fields are specific to your own character.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Dump("self");
     return null;
@@ -598,7 +745,7 @@ async Task<object?> RunScenarioAsync()
 - The Exists check separates a missing model from an object with null fields.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -615,7 +762,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.LastTarget();
         if (Truth(UO.Exists(id)))
@@ -629,6 +776,84 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dump-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-dump-uodump--uodump"></a>
+#### `UO.Dump()` — `UO.Dump()`
+
+**Parameters:** No parameters.
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-5#helper-5878b956269590c4).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](EN-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"0x{id:X8} {bridge.GetName(id)} type=0x{bridge.GetGraphics(id):X4} hue=0x{bridge.GetColor(id):X4} xyz={bridge.GetX(id)},{bridge.GetY(id)},{bridge.GetZ(id)}")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](EN-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGraphics`](EN-Runtime-Helpers-2#helper-25bd7917ecaf6417): `bridge.GetGraphics(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetColor`](EN-Runtime-Helpers-1#helper-1ed7aa08d9d714bb): `bridge.GetColor(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](EN-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](EN-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](EN-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](EN-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "dump":
+
+                {
+
+                    int id = Arg(0, bridge.LastTarget);
+
+                    SystemMessage($"0x{id:X8} {bridge.GetName(id)} type=0x{bridge.GetGraphics(id):X4} hue=0x{bridge.GetColor(id):X4} xyz={bridge.GetX(id)},{bridge.GetY(id)},{bridge.GetZ(id)}");
+
+                    break;
+
+                }
+```
+
+<a name="uo-dump-uodumpobject--uodumpany"></a>
+#### `UO.Dump(object)` — `UO.Dump(Any)`
+
+**Parameters:** `object` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-5#helper-5878b956269590c4).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](EN-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"0x{id:X8} {bridge.GetName(id)} type=0x{bridge.GetGraphics(id):X4} hue=0x{bridge.GetColor(id):X4} xyz={bridge.GetX(id)},{bridge.GetY(id)},{bridge.GetZ(id)}")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](EN-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGraphics`](EN-Runtime-Helpers-2#helper-25bd7917ecaf6417): `bridge.GetGraphics(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetColor`](EN-Runtime-Helpers-1#helper-1ed7aa08d9d714bb): `bridge.GetColor(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](EN-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](EN-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](EN-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](EN-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "dump":
+
+                {
+
+                    int id = Arg(0, bridge.LastTarget);
+
+                    SystemMessage($"0x{id:X8} {bridge.GetName(id)} type=0x{bridge.GetGraphics(id):X4} hue=0x{bridge.GetColor(id):X4} xyz={bridge.GetX(id)},{bridge.GetY(id)},{bridge.GetZ(id)}");
+
+                    break;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -703,8 +928,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - The indices 2 and 3 are the address and port.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var info = UO.ExtendedInfo();
     UO.Print(Convert.ToString(info[2]) + ":" + Convert.ToString(info[3]));
@@ -720,7 +945,7 @@ async Task<object?> RunScenarioAsync()
 - Index 1 — CurrentProfilePath, not ClientPath.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -737,7 +962,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var info = UO.ExtendedInfo();
         var path = info[1];
@@ -746,6 +971,36 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-extendedinfo-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-extendedinfo-uoextendedinfo--uoextendedinfo"></a>
+#### `UO.ExtendedInfo()` — `UO.ExtendedInfo()`
+
+**Parameters:** No parameters.
+
+**Result:** `dynamic` / `Any`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-6#helper-6a2694280753a353).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientPath`](EN-Runtime-Helpers-3#helper-3422af6b90270cdd): `bridge.ClientPath`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CurrentProfilePath`](EN-Runtime-Helpers-0#helper-03791d9cd245078e): `bridge.CurrentProfilePath`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GameServerAddress`](EN-Runtime-Helpers-0#helper-0b4808ae21b970c2): `bridge.GameServerAddress`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GameServerPort`](EN-Runtime-Helpers-7#helper-7e99ac1c31c5224d): `bridge.GameServerPort`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "extendedinfo":
+
+                    return new InjectionValue(new[] { new InjectionValue(bridge.ClientPath), new InjectionValue(bridge.CurrentProfilePath), new InjectionValue(bridge.GameServerAddress), new InjectionValue(bridge.GameServerPort) });
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -758,7 +1013,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-string UO.GetInfo(object? arg0);
+string UO.GetInfo(object? arg);
 ```
 
 Returns the character name only for the exact character selector.
@@ -815,8 +1070,8 @@ UO.Print(name);
 - Character does not match and returns UNKNOWN.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.GetInfo("Character");
     UO.Print(value);
@@ -832,7 +1087,7 @@ async Task<object?> RunScenarioAsync()
 - profile is not supported by this implementation.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -849,7 +1104,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.GetInfo("profile");
         UO.Print(value);
@@ -857,6 +1112,43 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getinfo-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-getinfo-uogetinfoarg--uogetinfostring"></a>
+#### `UO.GetInfo(arg)` — `UO.GetInfo(String)`
+
+**Parameters:** `arg` (String)
+
+**Result:** `string` / `String`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetInfo`](EN-Runtime-Helpers-F#helper-f4bc12154782bfdc).
+- [`InjectionScript.Runtime.InjectionApiUO.GetName`](EN-Runtime-Helpers-B#helper-b0effe3373382b8d): `GetName("self")`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+private string GetInfo(string arg)
+
+        {
+
+            if (arg.Equals("character", StringComparison.Ordinal))
+
+                return GetName("self");
+
+
+
+            return "UNKNOWN";
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -923,8 +1215,8 @@ UO.Help();
 - ExecuteLegacyManualAlias displays a line about UO.*, the configured chat prefix and Options > C# IDE > Manual via SystemMessage. A help request is not sent to the server.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Help();
     UO.OpenIDE();
@@ -940,7 +1232,7 @@ async Task<object?> RunScenarioAsync()
 - Modifies or displays only the specified local data. This command does not have server confirmation.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -957,7 +1249,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Help();
         UO.Print("Options > C# IDE > Manual");
@@ -965,6 +1257,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-help-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-help-uohelp--uohelp"></a>
+#### `UO.Help()` — `UO.Help()`
+
+**Parameters:** No parameters.
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-F#helper-f515f9c3254e6c2f).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](EN-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("C# Scripts IDE: use UO.* in scripts or the configured chat prefix. Open Options > C# Scripts IDE > Manual.")`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "help": SystemMessage("C# Scripts IDE: use UO.* in scripts or the configured chat prefix. Open Options > C# Scripts IDE > Manual."); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -978,7 +1295,7 @@ class ScriptScenario
 
 ```csharp
 void UO.Info();
-void UO.Info(object? arg0);
+void UO.Info(object? @object);
 ```
 
 Shows information about the loaded item or character: serial, graphic/type, color, coordinates and properties of the object.
@@ -1037,8 +1354,8 @@ UO.Info("self");
 - Exists prevents querying for information about a missing object.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("chest")))
     {
@@ -1064,7 +1381,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - GetGraphic separately returns a numeric graphic/type. Info itself does not return anything.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1081,7 +1398,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Exists("lasttarget")))
         {
@@ -1097,6 +1414,84 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-info-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-info-uoinfo--uoinfo"></a>
+#### `UO.Info()` — `UO.Info()`
+
+**Parameters:** No parameters.
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-5#helper-54cae32392deeaea).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveObjectInfoTarget`](EN-Runtime-Helpers-D#helper-d3d5c7d77981178f): `bridge.RequestInteractiveObjectInfoTarget()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](EN-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetObjectInfoText(id))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetObjectInfoText`](EN-Runtime-Helpers-5#helper-5cb77a1da579a5be): `bridge.GetObjectInfoText(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](EN-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "info":
+
+                {
+
+                    if (arguments.Length == 0 && bridge.RequestInteractiveObjectInfoTarget() != 0)
+
+                        break;
+
+                    int id = Arg(0, bridge.LastTarget);
+
+                    SystemMessage(bridge.GetObjectInfoText(id));
+
+                    break;
+
+                }
+```
+
+<a name="uo-info-uoinfoobject--uoinfoany"></a>
+#### `UO.Info(object)` — `UO.Info(Any)`
+
+**Parameters:** `object` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-5#helper-54cae32392deeaea).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveObjectInfoTarget`](EN-Runtime-Helpers-D#helper-d3d5c7d77981178f): `bridge.RequestInteractiveObjectInfoTarget()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](EN-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetObjectInfoText(id))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetObjectInfoText`](EN-Runtime-Helpers-5#helper-5cb77a1da579a5be): `bridge.GetObjectInfoText(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](EN-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "info":
+
+                {
+
+                    if (arguments.Length == 0 && bridge.RequestInteractiveObjectInfoTarget() != 0)
+
+                        break;
+
+                    int id = Arg(0, bridge.LastTarget);
+
+                    SystemMessage(bridge.GetObjectInfoText(id));
+
+                    break;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-infocolor"></a>
@@ -1109,7 +1504,7 @@ class ScriptScenario
 
 ```csharp
 void UO.InfoColor();
-void UO.InfoColor(object? arg0);
+void UO.InfoColor(object? @object);
 ```
 
 Prints the known hue of the object.
@@ -1166,8 +1561,8 @@ UO.InfoColor();
 - ExecuteLegacyManualAlias reads bridge.GetColor, formats 0x from X4 and outputs through SystemMessage. For int value use GetColor; the result of this command does not return hue.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.InfoColor("self");
     return null;
@@ -1182,7 +1577,7 @@ async Task<object?> RunScenarioAsync()
 - Local color is readable; the unknown object gives the value GetColor according to the bridge rules (usually 0). A null hue by itself does not prove the absence of an object.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1199,7 +1594,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Exists("lasttarget")))
         {
@@ -1213,6 +1608,54 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-infocolor-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-infocolor-uoinfocolor--uoinfocolor"></a>
+#### `UO.InfoColor()` — `UO.InfoColor()`
+
+**Parameters:** No parameters.
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-0#helper-05c2dd646293f10e).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](EN-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"0x{bridge.GetColor(Arg(0, bridge.LastTarget)):X4}")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetColor`](EN-Runtime-Helpers-1#helper-1ed7aa08d9d714bb): `bridge.GetColor(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](EN-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "infocolor": SystemMessage($"0x{bridge.GetColor(Arg(0, bridge.LastTarget)):X4}"); break;
+```
+
+<a name="uo-infocolor-uoinfocolorobject--uoinfocolorany"></a>
+#### `UO.InfoColor(object)` — `UO.InfoColor(Any)`
+
+**Parameters:** `object` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-0#helper-05c2dd646293f10e).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](EN-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"0x{bridge.GetColor(Arg(0, bridge.LastTarget)):X4}")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetColor`](EN-Runtime-Helpers-1#helper-1ed7aa08d9d714bb): `bridge.GetColor(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](EN-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "infocolor": SystemMessage($"0x{bridge.GetColor(Arg(0, bridge.LastTarget)):X4}"); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-infogump"></a>
@@ -1225,7 +1668,7 @@ class ScriptScenario
 
 ```csharp
 void UO.InfoGump();
-void UO.InfoGump(object? arg0);
+void UO.InfoGump(object? gump);
 ```
 
 Opens a detailed text inspector of the server gump.
@@ -1284,8 +1727,8 @@ UO.InfoGump();
 - 0x87654321 is an example of ID with the most significant bit. It is compared exactly and not replaced by the last window.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.InfoGump(0x87654321);
     return null;
@@ -1300,7 +1743,7 @@ async Task<object?> RunScenarioAsync()
 - The first call shows the list. Then the GumpID of the first window is read and the detailed inspector is opened; if ID are the same, the first match will be selected.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1317,7 +1760,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.InfoGumps();
         if (Truth(UO.GetGumpsCount() > 0))
@@ -1333,6 +1776,65 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-infogump-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-infogump-uoinfogump--uoinfogump"></a>
+#### `UO.InfoGump()` — `UO.InfoGump()`
+
+**Parameters:** No parameters.
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.InfoGump`](EN-Runtime-Helpers-B#helper-b0c886a7947b6eac).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowGumpInspector`](EN-Runtime-Helpers-B#helper-b1c7dda230ac9f72): `bridge.ShowGumpInspector(-1)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public void InfoGump()
+
+        {
+
+            // Action command: no active server gump is a normal no-op/error-report case,
+
+            // not a runtime exception. The ClassicUO bridge reports the condition.
+
+            bridge.ShowGumpInspector(-1);
+
+        }
+```
+
+<a name="uo-infogump-uoinfogumpgump--uoinfogumpany"></a>
+#### `UO.InfoGump(gump)` — `UO.InfoGump(Any)`
+
+**Parameters:** `gump` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.InfoGump`](EN-Runtime-Helpers-A#helper-ad9dcd551330f98d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowGumpInspector`](EN-Runtime-Helpers-B#helper-b1c7dda230ac9f72): `bridge.ShowGumpInspector(NumberConversions.ToInt(gump))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(gump)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public void InfoGump(InjectionValue gump)
+
+        {
+
+            bridge.ShowGumpInspector(NumberConversions.ToInt(gump));
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-infogumps"></a>
@@ -1345,7 +1847,7 @@ class ScriptScenario
 
 ```csharp
 void UO.InfoGumps();
-void UO.InfoGumps(object? arg0);
+void UO.InfoGumps(object? gump);
 ```
 
 Without an argument, opens a list of active server gumps; with an argument - a detailed inspector of the selected gump.
@@ -1404,8 +1906,8 @@ UO.InfoGumps();
 - 0x87654321 is an example of ID with the most significant bit. It is compared exactly and not replaced by the last window.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.InfoGumps(0x87654321);
     return null;
@@ -1420,7 +1922,7 @@ async Task<object?> RunScenarioAsync()
 - The first call shows the list. Then the GumpID of the first window is read and the detailed inspector is opened; if ID are the same, the first match will be selected.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1437,7 +1939,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.InfoGumps();
         if (Truth(UO.GetGumpsCount() > 0))
@@ -1453,6 +1955,60 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-infogumps-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-infogumps-uoinfogumps--uoinfogumps"></a>
+#### `UO.InfoGumps()` — `UO.InfoGumps()`
+
+**Parameters:** No parameters.
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.InfoGumps`](EN-Runtime-Helpers-9#helper-96d2eb31215f3f66).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowGumpListInspector`](EN-Runtime-Helpers-5#helper-563d21afbbedb0dc): `bridge.ShowGumpListInspector()`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public void InfoGumps()
+
+        {
+
+            bridge.ShowGumpListInspector();
+
+        }
+```
+
+<a name="uo-infogumps-uoinfogumpsgump--uoinfogumpsany"></a>
+#### `UO.InfoGumps(gump)` — `UO.InfoGumps(Any)`
+
+**Parameters:** `gump` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.InfoGumps`](EN-Runtime-Helpers-E#helper-e8282a0c2d91c7a6).
+- [`InjectionScript.Runtime.InjectionApiUO.InfoGump`](EN-Runtime-Helpers-A#helper-ad9dcd551330f98d): `InfoGump(gump)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public void InfoGumps(InjectionValue gump)
+
+        {
+
+            InfoGump(gump);
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-infotile"></a>
@@ -1465,8 +2021,8 @@ class ScriptScenario
 
 ```csharp
 void UO.InfoTile();
-void UO.InfoTile(object? arg0);
-void UO.InfoTile(object? arg0, object? arg1);
+void UO.InfoTile(object? x);
+void UO.InfoTile(object? x, object? y);
 ```
 
 Shows information about the current map's land/static object.
@@ -1528,8 +2084,8 @@ UO.InfoTile();
 - The command describes the ground of this cell; for a static object you need an interactive selection or API read static.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.InfoTile(1445, 1690);
     return null;
@@ -1545,7 +2101,7 @@ async Task<object?> RunScenarioAsync()
 - Height and map are not specified as arguments.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1562,7 +2118,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var x = UO.GetX() + 1;
         UO.InfoTile(x);
@@ -1570,6 +2126,128 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-infotile-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-infotile-uoinfotile--uoinfotile"></a>
+#### `UO.InfoTile()` — `UO.InfoTile()`
+
+**Parameters:** No parameters.
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-3#helper-30393936340ab850).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveTileInfoTarget`](EN-Runtime-Helpers-F#helper-fd3614fee3c8d926): `bridge.RequestInteractiveTileInfoTarget()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](EN-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileInfoText`](EN-Runtime-Helpers-A#helper-ab39ba7d19f5ec47): `bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](EN-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](EN-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](EN-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "infotile":
+
+                    if (arguments.Length == 0 && bridge.RequestInteractiveTileInfoTarget() != 0)
+
+                        break;
+
+                    SystemMessage(bridge.GetTileInfoText(
+
+                        arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self),
+
+                        arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self),
+
+                        bridge.WorldNumber));
+
+                    break;
+```
+
+<a name="uo-infotile-uoinfotilex--uoinfotileany"></a>
+#### `UO.InfoTile(x)` — `UO.InfoTile(Any)`
+
+**Parameters:** `x` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-3#helper-30393936340ab850).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveTileInfoTarget`](EN-Runtime-Helpers-F#helper-fd3614fee3c8d926): `bridge.RequestInteractiveTileInfoTarget()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](EN-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileInfoText`](EN-Runtime-Helpers-A#helper-ab39ba7d19f5ec47): `bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](EN-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](EN-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](EN-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "infotile":
+
+                    if (arguments.Length == 0 && bridge.RequestInteractiveTileInfoTarget() != 0)
+
+                        break;
+
+                    SystemMessage(bridge.GetTileInfoText(
+
+                        arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self),
+
+                        arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self),
+
+                        bridge.WorldNumber));
+
+                    break;
+```
+
+<a name="uo-infotile-uoinfotilex-y--uoinfotileanyany"></a>
+#### `UO.InfoTile(x, y)` — `UO.InfoTile(Any,Any)`
+
+**Parameters:** `x` (Any), `y` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-3#helper-30393936340ab850).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveTileInfoTarget`](EN-Runtime-Helpers-F#helper-fd3614fee3c8d926): `bridge.RequestInteractiveTileInfoTarget()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](EN-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileInfoText`](EN-Runtime-Helpers-A#helper-ab39ba7d19f5ec47): `bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](EN-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](EN-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](EN-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "infotile":
+
+                    if (arguments.Length == 0 && bridge.RequestInteractiveTileInfoTarget() != 0)
+
+                        break;
+
+                    SystemMessage(bridge.GetTileInfoText(
+
+                        arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self),
+
+                        arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self),
+
+                        bridge.WorldNumber));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1639,8 +2317,8 @@ UO.Version();
 - ExecuteLegacyManualAlias outputs bridge.RuntimeProductName and bridge.RuntimeProductVersion via SystemMessage. This is a log string, not the version number returned.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Version();
     UO.Help();
@@ -1656,7 +2334,7 @@ async Task<object?> RunScenarioAsync()
 - Modifies or displays only the specified local data. This command does not have server confirmation.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1673,7 +2351,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Version();
         UO.Print(UO.GetUserCodepage());
@@ -1681,3 +2359,30 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-version-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-version-uoversion--uoversion"></a>
+#### `UO.Version()` — `UO.Version()`
+
+**Parameters:** No parameters.
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-0#helper-00ae4218cfb47a48).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](EN-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{bridge.RuntimeProductName} v{bridge.RuntimeProductVersion}")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RuntimeProductName`](EN-Runtime-Helpers-A#helper-a0531e710e3c33a8): `bridge.RuntimeProductName`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RuntimeProductVersion`](EN-Runtime-Helpers-0#helper-0582d841b89f6032): `bridge.RuntimeProductVersion`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "version": SystemMessage($"{bridge.RuntimeProductName} v{bridge.RuntimeProductVersion}"); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

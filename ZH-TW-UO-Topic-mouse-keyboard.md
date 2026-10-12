@@ -57,7 +57,7 @@ UO.KeyPress(0x70);
 ### C# 簽章
 
 ```csharp
-void UO.Click(object? arg0);
+void UO.Click(object? name);
 ```
 
 透過 GameActions.SingleClick 發送物件的點選。
@@ -113,8 +113,8 @@ UO.Click("self");
 - 在發送之前，會檢查目標的本地存在性。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.LastTarget();
     if (Truth(UO.Exists(target)))
@@ -136,7 +136,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 點擊背包不會像雙擊那樣打開它。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -153,7 +153,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var bag = UO.Backpack();
         if (Truth(bag != 0))
@@ -168,6 +168,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-click-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-click-uoclickname--uoclickany"></a>
+#### `UO.Click(name)` — `UO.Click(Any)`
+
+**參數:** `name` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Click`](ZH-TW-Runtime-Helpers-4#helper-49dc839cfccb5dba).
+- [`InjectionScript.Runtime.InjectionApiUO.ObjectChecked`](ZH-TW-Runtime-Helpers-E#helper-e3fd377b33eb7902): `ObjectChecked(name, id => Click(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.Click`](ZH-TW-Runtime-Helpers-C#helper-c3c0e744ec0ddecc): `Click(id)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void Click(InjectionValue name) => ObjectChecked(name, id => Click(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-keypress"></a>
@@ -179,9 +205,9 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.KeyPress(object? arg0);
-void UO.KeyPress(object? arg0, object? arg1);
-void UO.KeyPress(object? arg0, object? arg1, object? arg2);
+void UO.KeyPress(object? key);
+void UO.KeyPress(object? key, object? count);
+void UO.KeyPress(object? key, object? count, object? delay);
 ```
 
 合成一次或多次虛擬按鍵操作。
@@ -240,8 +266,8 @@ UO.KeyPress(0x70);
 - Press 將所有表格轉寄至KeyPress。 KeyPress執行迴圈計數>0:bridge.KeyPress(key),bridge.Wait(delay),count--。橋發送 user32 keybd_event down/up。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.KeyPress(0x70, 2, 250);
     return null;
@@ -256,7 +282,7 @@ async Task<object?> RunScenarioAsync()
 - 需要開啟具有輸入焦點的 Graphics ClassicUO；否則 RequireGameInput 會拋出錯誤。按一下處理目前介面/宏，不傳回伺服器指令的結果。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -273,7 +299,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.KeyPress(0x70, 0);
         UO.Print("Zero count sends no key");
@@ -281,6 +307,82 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-keypress-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-keypress-uokeypresskey--uokeypressinteger"></a>
+#### `UO.KeyPress(key)` — `UO.KeyPress(Integer)`
+
+**參數:** `key` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](ZH-TW-Runtime-Helpers-B#helper-bf13ca12b8aed727).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](ZH-TW-Runtime-Helpers-E#helper-e08ad21e0d20a63d): `KeyPress(key, 1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void KeyPress(int key) => KeyPress(key, 1);
+```
+
+<a name="uo-keypress-uokeypresskey-count--uokeypressintegerinteger"></a>
+#### `UO.KeyPress(key, count)` — `UO.KeyPress(Integer,Integer)`
+
+**參數:** `key` (Integer), `count` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](ZH-TW-Runtime-Helpers-E#helper-e08ad21e0d20a63d).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](ZH-TW-Runtime-Helpers-4#helper-40017d6d528c3ba6): `KeyPress(key, count, 105)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void KeyPress(int key, int count) => KeyPress(key, count, 105);
+```
+
+<a name="uo-keypress-uokeypresskey-count-delay--uokeypressintegerintegerinteger"></a>
+#### `UO.KeyPress(key, count, delay)` — `UO.KeyPress(Integer,Integer,Integer)`
+
+**參數:** `key` (Integer), `count` (Integer), `delay` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](ZH-TW-Runtime-Helpers-4#helper-40017d6d528c3ba6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.KeyPress`](ZH-TW-Runtime-Helpers-F#helper-f2bbd82ff5829c85): `bridge.KeyPress(key)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](ZH-TW-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(delay)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void KeyPress(int key, int count, int delay)
+
+        {
+
+            while (count > 0)
+
+            {
+
+                bridge.KeyPress(key);
+
+                bridge.Wait(delay);
+
+                count--;
+
+            }
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -293,7 +395,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.LClick(object? arg0, object? arg1);
+void UO.LClick(object? x, object? y);
 ```
 
 合成一次滑鼠點選：左鍵。
@@ -351,8 +453,8 @@ UO.LClick(100, 100);
 - Bridge 呼叫 WarpMouse(x,y)，更新 Mouse.Position 和 SDL_WarpMouseInWindow，然後MouseButton 向下/向上一次。雙擊之間沒有停頓。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 120;
     var y = 140;
@@ -369,7 +471,7 @@ async Task<object?> RunScenarioAsync()
 - 需要開啟輸入焦點的 ClassicUO 圖形視窗；否則RequireGameInput拋出InvalidOperationException。 user32 mouse_event 在 Windows 上可用。點下的按鈕/物件取決於目前介面。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -386,7 +488,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ClickAt(100, 100);
         return null;
@@ -399,6 +501,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lclick-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-lclick-uolclickx-y--uolclickintegerinteger"></a>
+#### `UO.LClick(x, y)` — `UO.LClick(Integer,Integer)`
+
+**參數:** `x` (Integer), `y` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.LClick`](ZH-TW-Runtime-Helpers-B#helper-b2a0be5ea5699171).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LClick`](ZH-TW-Runtime-Helpers-E#helper-ee3bc2e231659a50): `bridge.LClick(x, y)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void LClick(int x, int y) => bridge.LClick(x, y);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-ldblclick"></a>
@@ -410,7 +537,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.LDblClick(object? arg0, object? arg1);
+void UO.LDblClick(object? x, object? y);
 ```
 
 合成雙擊滑鼠：左鍵。
@@ -468,8 +595,8 @@ UO.LDblClick(100, 100);
 - Bridge 呼叫 WarpMouse(x,y)，更新 Mouse.Position 和 SDL_WarpMouseInWindow，然後MouseButton 向下/向上兩次。雙擊之間沒有停頓。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 120;
     var y = 140;
@@ -486,7 +613,7 @@ async Task<object?> RunScenarioAsync()
 - 需要開啟輸入焦點的 ClassicUO 圖形視窗；否則RequireGameInput拋出InvalidOperationException。 user32 mouse_event 在 Windows 上可用。點下的按鈕/物件取決於目前介面。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -503,7 +630,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ClickAt(100, 100);
         return null;
@@ -516,6 +643,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ldblclick-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-ldblclick-uoldblclickx-y--uoldblclickintegerinteger"></a>
+#### `UO.LDblClick(x, y)` — `UO.LDblClick(Integer,Integer)`
+
+**參數:** `x` (Integer), `y` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.LDblClick`](ZH-TW-Runtime-Helpers-B#helper-bf2a627e05e1d679).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LDblClick`](ZH-TW-Runtime-Helpers-5#helper-5e8a900043d0a164): `bridge.LDblClick(x, y)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void LDblClick(int x, int y) => bridge.LDblClick(x, y);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-press"></a>
@@ -527,9 +679,9 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.Press(object? arg0);
-void UO.Press(object? arg0, object? arg1);
-void UO.Press(object? arg0, object? arg1, object? arg2);
+void UO.Press(object? key);
+void UO.Press(object? key, object? count);
+void UO.Press(object? key, object? count, object? delay);
 ```
 
 合成一次或多次虛擬按鍵操作。
@@ -588,8 +740,8 @@ UO.Press(0x70);
 - Press 將所有表格轉寄至KeyPress。 KeyPress執行迴圈計數>0:bridge.KeyPress(key),bridge.Wait(delay),count--。橋發送 user32 keybd_event down/up。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Press(0x70, 2, 250);
     return null;
@@ -604,7 +756,7 @@ async Task<object?> RunScenarioAsync()
 - 需要開啟具有輸入焦點的 Graphics ClassicUO；否則 RequireGameInput 會拋出錯誤。按一下處理目前介面/宏，不傳回伺服器指令的結果。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -621,7 +773,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Press(0x70, 0);
         UO.Print("Zero count sends no key");
@@ -629,6 +781,65 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-press-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-press-uopresskey--uopressinteger"></a>
+#### `UO.Press(key)` — `UO.Press(Integer)`
+
+**參數:** `key` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Press`](ZH-TW-Runtime-Helpers-8#helper-86c1ba7c248bd5b3).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](ZH-TW-Runtime-Helpers-B#helper-bf13ca12b8aed727): `KeyPress(key)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void Press(int key) => KeyPress(key);
+```
+
+<a name="uo-press-uopresskey-count--uopressintegerinteger"></a>
+#### `UO.Press(key, count)` — `UO.Press(Integer,Integer)`
+
+**參數:** `key` (Integer), `count` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Press`](ZH-TW-Runtime-Helpers-4#helper-49017d38d65f4f75).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](ZH-TW-Runtime-Helpers-E#helper-e08ad21e0d20a63d): `KeyPress(key, count)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void Press(int key, int count) => KeyPress(key, count);
+```
+
+<a name="uo-press-uopresskey-count-delay--uopressintegerintegerinteger"></a>
+#### `UO.Press(key, count, delay)` — `UO.Press(Integer,Integer,Integer)`
+
+**參數:** `key` (Integer), `count` (Integer), `delay` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Press`](ZH-TW-Runtime-Helpers-A#helper-a21a08da92d099ca).
+- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](ZH-TW-Runtime-Helpers-4#helper-40017d6d528c3ba6): `KeyPress(key, count, delay)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void Press(int key, int count, int delay) => KeyPress(key, count, delay);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -641,7 +852,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.RClick(object? arg0, object? arg1);
+void UO.RClick(object? x, object? y);
 ```
 
 合成一次滑鼠點選：右鍵。
@@ -699,8 +910,8 @@ UO.RClick(100, 100);
 - Bridge 呼叫 WarpMouse(x,y)，更新 Mouse.Position 和 SDL_WarpMouseInWindow，然後MouseButton 向下/向上一次。雙擊之間沒有停頓。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 120;
     var y = 140;
@@ -717,7 +928,7 @@ async Task<object?> RunScenarioAsync()
 - 需要開啟輸入焦點的 ClassicUO 圖形視窗；否則RequireGameInput拋出InvalidOperationException。 user32 mouse_event 在 Windows 上可用。點下的按鈕/物件取決於目前介面。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -734,7 +945,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ClickAt(100, 100);
         return null;
@@ -747,6 +958,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-rclick-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-rclick-uorclickx-y--uorclickintegerinteger"></a>
+#### `UO.RClick(x, y)` — `UO.RClick(Integer,Integer)`
+
+**參數:** `x` (Integer), `y` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RClick`](ZH-TW-Runtime-Helpers-E#helper-edca463230848e48).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RClick`](ZH-TW-Runtime-Helpers-3#helper-37aafedad230a938): `bridge.RClick(x, y)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void RClick(int x, int y) => bridge.RClick(x, y);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-rdblclick"></a>
@@ -758,7 +994,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.RDblClick(object? arg0, object? arg1);
+void UO.RDblClick(object? x, object? y);
 ```
 
 合成雙擊滑鼠：右鍵。
@@ -816,8 +1052,8 @@ UO.RDblClick(100, 100);
 - Bridge 呼叫 WarpMouse(x,y)，更新 Mouse.Position 和 SDL_WarpMouseInWindow，然後MouseButton 向下/向上兩次。雙擊之間沒有停頓。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = 120;
     var y = 140;
@@ -834,7 +1070,7 @@ async Task<object?> RunScenarioAsync()
 - 需要開啟輸入焦點的 ClassicUO 圖形視窗；否則RequireGameInput拋出InvalidOperationException。 user32 mouse_event 在 Windows 上可用。點下的按鈕/物件取決於目前介面。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -851,7 +1087,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ClickAt(100, 100);
         return null;
@@ -863,3 +1099,28 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-rdblclick-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-rdblclick-uordblclickx-y--uordblclickintegerinteger"></a>
+#### `UO.RDblClick(x, y)` — `UO.RDblClick(Integer,Integer)`
+
+**參數:** `x` (Integer), `y` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RDblClick`](ZH-TW-Runtime-Helpers-6#helper-6a68a1150730bca4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RDblClick`](ZH-TW-Runtime-Helpers-E#helper-e9d0cde1421da7f8): `bridge.RDblClick(x, y)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void RDblClick(int x, int y) => bridge.RDblClick(x, y);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

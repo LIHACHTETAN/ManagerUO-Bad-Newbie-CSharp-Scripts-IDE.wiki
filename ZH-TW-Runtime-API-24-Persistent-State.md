@@ -462,14 +462,14 @@ Reads Dexterity from `PlayerMobile`. `UO.GetDex()` is equivalent to reading the 
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-getflying"></a>
-### [UO.GetFlying](ZH-TW-UO-Topic-character#uo-getflying)
+### [UO.GetFlying](ZH-TW-UO-Topic-character-Part-2#uo-getflying)
 
 [人物](ZH-TW-UO-Topic-character)
 
 讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
 
 <a id="api-uo-getfrozen"></a>
-### [UO.GetFrozen](ZH-TW-UO-Topic-character#uo-getfrozen)
+### [UO.GetFrozen](ZH-TW-UO-Topic-character-Part-2#uo-getfrozen)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -595,14 +595,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 傳回物件的參數（預設為 - 玩家角色） - 是否正在運行。
 
 <a id="api-uo-getstatlockstate"></a>
-### [UO.GetStatLockState](ZH-TW-UO-Topic-character-Part-2#uo-getstatlockstate)
+### [UO.GetStatLockState](ZH-TW-UO-Topic-character-Part-3#uo-getstatlockstate)
 
 [人物](ZH-TW-UO-Topic-character)
 
 傳回指定特徵的鎖定狀態。
 
 <a id="api-uo-getstr"></a>
-### [UO.GetStr](ZH-TW-UO-Topic-character-Part-2#uo-getstr)
+### [UO.GetStr](ZH-TW-UO-Topic-character-Part-3#uo-getstr)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -616,7 +616,7 @@ Reads Strength from `PlayerMobile`. `UO.GetStr()` is equivalent to reading the a
 傳回指定地圖點處景觀圖塊的平均表面高度 (Z)。
 
 <a id="api-uo-gettitle"></a>
-### [UO.GetTitle](ZH-TW-UO-Topic-character-Part-2#uo-gettitle)
+### [UO.GetTitle](ZH-TW-UO-Topic-character-Part-3#uo-gettitle)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -735,7 +735,7 @@ Operates on the active C#/ClassicUO runtime, network or profile state through th
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-int"></a>
-### [UO.Int](ZH-TW-UO-Topic-character-Part-2#uo-int)
+### [UO.Int](ZH-TW-UO-Topic-character-Part-3#uo-int)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -861,7 +861,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 返回找到的最後一個日誌條目中的發言者姓名。
 
 <a id="api-uo-losoptions"></a>
-### [UO.LOSOptions](ZH-TW-UO-Topic-world-geometry#uo-losoptions)
+### [UO.LOSOptions](ZH-TW-UO-Topic-world-geometry-Part-2#uo-losoptions)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -896,14 +896,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 向伺服器輸出文字。
 
 <a id="api-uo-opendoor"></a>
-### [UO.OpenDoor](ZH-TW-UO-Topic-movement#uo-opendoor)
+### [UO.OpenDoor](ZH-TW-UO-Topic-movement-Part-2#uo-opendoor)
 
 [運動](ZH-TW-UO-Topic-movement)
 
 向伺服器發送請求，為角色開門。
 
 <a id="api-uo-paralyzed"></a>
-### [UO.Paralyzed](ZH-TW-UO-Topic-character-Part-3#uo-paralyzed)
+### [UO.Paralyzed](ZH-TW-UO-Topic-character-Part-4#uo-paralyzed)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -938,7 +938,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-picking"></a>
-### [UO.Picking](ZH-TW-UO-Topic-items#uo-picking)
+### [UO.Picking](ZH-TW-UO-Topic-items-Part-2#uo-picking)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -952,21 +952,21 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 非同步播放WAV檔案。
 
 <a id="api-uo-predictedx"></a>
-### [UO.PredictedX](ZH-TW-UO-Topic-movement#uo-predictedx)
+### [UO.PredictedX](ZH-TW-UO-Topic-movement-Part-2#uo-predictedx)
 
 [運動](ZH-TW-UO-Topic-movement)
 
 傳回基於目前運動路徑的角色的預測 X 座標。
 
 <a id="api-uo-predictedy"></a>
-### [UO.PredictedY](ZH-TW-UO-Topic-movement#uo-predictedy)
+### [UO.PredictedY](ZH-TW-UO-Topic-movement-Part-2#uo-predictedy)
 
 [運動](ZH-TW-UO-Topic-movement)
 
 傳回基於目前運動路徑的角色的預測 Y 座標。
 
 <a id="api-uo-predictedz"></a>
-### [UO.PredictedZ](ZH-TW-UO-Topic-movement#uo-predictedz)
+### [UO.PredictedZ](ZH-TW-UO-Topic-movement-Part-2#uo-predictedz)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -1022,7 +1022,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 向伺服器發送請求以重新命名指定的手機。
 
 <a id="api-uo-requeststats"></a>
-### [UO.RequestStats](ZH-TW-UO-Topic-character-Part-3#uo-requeststats)
+### [UO.RequestStats](ZH-TW-UO-Topic-character-Part-4#uo-requeststats)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -1232,7 +1232,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 以十分之一秒的形式傳回儲存的標籤 Timer。在此實作中，特別是當測試 Move() 成功時，它會被更新。這不是一個單獨的動畫幀計數器。
 
 <a id="api-uo-ticksuse"></a>
-### [UO.TicksUse](ZH-TW-UO-Topic-items#uo-ticksuse)
+### [UO.TicksUse](ZH-TW-UO-Topic-items-Part-2#uo-ticksuse)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -1246,7 +1246,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 切換石像鬼角色的飛行模式。
 
 <a id="api-uo-unsetarm"></a>
-### [UO.UnsetArm](ZH-TW-UO-Topic-character-Part-4#uo-unsetarm)
+### [UO.UnsetArm](ZH-TW-UO-Topic-character-Part-5#uo-unsetarm)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -1260,14 +1260,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 重置目前的“catch bag”。
 
 <a id="api-uo-usefromground"></a>
-### [UO.UseFromGround](ZH-TW-UO-Topic-items#uo-usefromground)
+### [UO.UseFromGround](ZH-TW-UO-Topic-items-Part-2#uo-usefromground)
 
 [物品](ZH-TW-UO-Topic-items)
 
 在地面上尋找指定類型和顏色的物體，然後使用（double-單擊）它。
 
 <a id="api-uo-useotherpaperdollscroll"></a>
-### [UO.UseOtherPaperdollScroll](ZH-TW-UO-Topic-character-Part-4#uo-useotherpaperdollscroll)
+### [UO.UseOtherPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uo-useotherpaperdollscroll)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -1288,7 +1288,7 @@ Compatibility query for proxy mode. The current ClassicUO/C# embedded runtime do
 Replays the command and typed arguments stored by the `UO.SetRec()` recorder through the same legacy compatibility dispatcher. Replay does not consume the recording, so the same action can be executed repeatedly. If no valid recording exists, `UO.UseRec()` performs no action and reports the missing recording in a connected client.
 
 <a id="api-uo-useselfpaperdollscroll"></a>
-### [UO.UseSelfPaperdollScroll](ZH-TW-UO-Topic-character-Part-4#uo-useselfpaperdollscroll)
+### [UO.UseSelfPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uo-useselfpaperdollscroll)
 
 [人物](ZH-TW-UO-Topic-character)
 

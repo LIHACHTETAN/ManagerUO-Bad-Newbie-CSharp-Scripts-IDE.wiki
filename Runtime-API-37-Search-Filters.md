@@ -77,7 +77,7 @@
 Видаляє зазначені властивості із зазначеного набору ігнорування для пошуку.
 
 <a id="api-uo-getignorelist"></a>
-### [UO.GetIgnoreList](UO-Topic-search#uo-getignorelist)
+### [UO.GetIgnoreList](UO-Topic-search-Part-2#uo-getignorelist)
 
 [Пошук](UO-Topic-search)
 

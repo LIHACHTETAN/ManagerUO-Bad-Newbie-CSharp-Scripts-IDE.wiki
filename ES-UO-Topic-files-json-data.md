@@ -105,7 +105,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### Firmas de C#
 
 ```csharp
-dynamic UO.GetArrayLength(object? arg0);
+dynamic UO.GetArrayLength(object? arg);
 ```
 
 Cuenta las celdas de la matriz inmediata para una iteración limitada y una lectura segura del índice.
@@ -172,8 +172,8 @@ return total;
 - Comprobación local: no envía una solicitud al servidor, no mueve elementos ni modifica la matriz. Los ejemplos contienen datos de entrenamiento, no inventario en vivo.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] first = new dynamic[checked((int)(2) + 1)];
     first[0] = 100;
@@ -200,7 +200,7 @@ async Task<object?> RunScenarioAsync()
 - Comprobación local: no envía una solicitud al servidor, no mueve elementos ni modifica la matriz. Los ejemplos contienen datos de entrenamiento, no inventario en vivo.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -217,7 +217,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var route = "not an array";
         if (Truth(UO.GetArrayLength(route) == 0))
@@ -233,6 +233,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getarraylength-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getarraylength-uogetarraylengtharg--uogetarraylengthany"></a>
+#### `UO.GetArrayLength(arg)` — `UO.GetArrayLength(Any)`
+
+**Parámetros:** `arg` (Any)
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InternalSubrutines.GetArrayLength`](ES-Runtime-Helpers-E#helper-ee0f76bf3ef1645f).
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public static InjectionValue GetArrayLength(InjectionValue arg) => arg.Kind==InjectionValueKind.Array?new InjectionValue(arg.Array.Length):InjectionValue.Zero;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getword"></a>
@@ -244,8 +268,8 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-string UO.GetWord(object? arg0, object? arg1);
-string UO.GetWord(object? arg0, object? arg1, object? arg2);
+string UO.GetWord(object? value, object? wordIndex);
+string UO.GetWord(object? value, object? wordIndex, object? delimiter);
 ```
 
 Obtiene una sola palabra o campo del texto. Útil para analizar coordenadas, una lista de prioridades o configuraciones de script guardadas.
@@ -335,8 +359,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - PriorityAt obtiene la lista "mago||tanque|arquero|" e índice=1. Separador | descarta elementos vacíos, por lo que el resultado es tanque. Los nombres son arbitrarios; aquí no registran ClassMask ni revisan vestimenta. Utilice las mismas reglas de división al contar y seleccionar.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     return PriorityAt("mage||tank|archer|", 1);
     return null;
@@ -356,7 +380,7 @@ dynamic PriorityAt(dynamic names, dynamic index)
 - ReadPlace divide "Britain::Bank:west" con el delimitador exacto ::. El índice 1 devuelve Bank:west, dejando los dos puntos interiores. Si no hay exactamente dos partes que no estén vacías, el ayudante devuelve "". Se conservan los espacios alrededor de las piezas.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -373,7 +397,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return ReadPlace("Britain::Bank:west");
         return null;
@@ -393,6 +417,51 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getword-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getword-uogetwordvalue-wordindex--uogetwordstringinteger"></a>
+#### `UO.GetWord(value, wordIndex)` — `UO.GetWord(String,Integer)`
+
+**Parámetros:** `value` (String), `wordIndex` (Integer)
+
+**Resultado:** `string` / `String`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApi.GetWord`](ES-Runtime-Helpers-6#helper-62767f59c1ed5eff).
+- [`InjectionScript.Runtime.InjectionApi.GetWord`](ES-Runtime-Helpers-4#helper-43a601d890170d61): `GetWord(value,wordIndex," ")`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+private static string GetWord(string value,int wordIndex) => GetWord(value,wordIndex," ");
+```
+
+<a name="uo-getword-uogetwordvalue-wordindex-delimiter--uogetwordstringintegerstring"></a>
+#### `UO.GetWord(value, wordIndex, delimiter)` — `UO.GetWord(String,Integer,String)`
+
+**Parámetros:** `value` (String), `wordIndex` (Integer), `delimiter` (String)
+
+**Resultado:** `string` / `String`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApi.GetWord`](ES-Runtime-Helpers-4#helper-43a601d890170d61).
+- [`InjectionScript.Runtime.InjectionApi.SplitWords`](ES-Runtime-Helpers-6#helper-64929a41121b2aea): `SplitWords(value,delimiter)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+private static string GetWord(string value,int wordIndex,string delimiter)
+        {
+            var words=SplitWords(value,delimiter);return wordIndex>=0&&wordIndex<words.Length?words[wordIndex]:string.Empty;
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getwordcount"></a>
@@ -404,8 +473,8 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-int UO.GetWordCount(object? arg0);
-int UO.GetWordCount(object? arg0, object? arg1);
+int UO.GetWordCount(object? value);
+int UO.GetWordCount(object? value, object? delimiter);
 ```
 
 Cuenta los campos de texto que no están vacíos. Le permite verificar el número de coordenadas antes de analizar y determinar los límites de enumeración de la lista.
@@ -490,8 +559,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - JoinPriorities obtiene "mago||tanque|arquero|". Cuenta tres elementos no vacíos una vez, itera a través de los índices 0..2 y devuelve "mago > tanque > arquero". Principio, final y repetición | no cree una prioridad separada.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     return JoinPriorities("mage||tank|archer|");
     return null;
@@ -527,7 +596,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CountPlaces obtiene "Britain::Bank:west::". El separador :: proporciona dos campos, el campo vacío final se elimina: el resultado es 2. Único: Bank:west no divide el texto. Esta no es una lista de ciudades del cliente, sino un ejemplo de su formato de configuración.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -544,7 +613,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return CountPlaces("Britain::Bank:west::");
         return null;
@@ -557,6 +626,48 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getwordcount-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getwordcount-uogetwordcountvalue--uogetwordcountstring"></a>
+#### `UO.GetWordCount(value)` — `UO.GetWordCount(String)`
+
+**Parámetros:** `value` (String)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApi.GetWordCount`](ES-Runtime-Helpers-8#helper-8114e5dcdc5389d5).
+- [`InjectionScript.Runtime.InjectionApi.GetWordCount`](ES-Runtime-Helpers-F#helper-f9e5e3193e9db113): `GetWordCount(value," ")`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+private static int GetWordCount(string value) => GetWordCount(value," ");
+```
+
+<a name="uo-getwordcount-uogetwordcountvalue-delimiter--uogetwordcountstringstring"></a>
+#### `UO.GetWordCount(value, delimiter)` — `UO.GetWordCount(String,String)`
+
+**Parámetros:** `value` (String), `delimiter` (String)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApi.GetWordCount`](ES-Runtime-Helpers-F#helper-f9e5e3193e9db113).
+- [`InjectionScript.Runtime.InjectionApi.SplitWords`](ES-Runtime-Helpers-6#helper-64929a41121b2aea): `SplitWords(value,delimiter)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+private static int GetWordCount(string value,string delimiter) => SplitWords(value,delimiter).Length;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-random"></a>
@@ -568,8 +679,8 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-int UO.Random(object? arg0);
-int UO.Random(object? arg0, object? arg1);
+int UO.Random(object? max);
+int UO.Random(object? min, object? max);
 ```
 
 Devuelve un número entero aleatorio. El nuevo formulario UO.Random(min, max) selecciona el número DESDE el mínimo HASTA el máximo inclusive. Se conserva la forma anterior UO.Random(max): selecciona desde 0 hasta max−1. El resultado puede almacenarse en una variable y usarse como retraso, coordenada, índice o condición.
@@ -637,8 +748,8 @@ UO.Print("Roll: " + Convert.ToString(roll));
 - Elija el límite inferior según las acciones y requisitos de su servidor. El retraso aleatorio no sustituye a la espera de que el servidor responda si la siguiente acción necesita esa respuesta.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var delay = UO.Random(350, 700);
     UO.Print("Waiting " + Convert.ToString(delay) + " ms");
@@ -658,7 +769,7 @@ async Task<object?> RunScenarioAsync()
 - Reemplace Print con las acciones deseadas en su secuencia de comandos, manteniendo las comprobaciones de condición, rango y respuesta del servidor para esas acciones.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -675,7 +786,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var choice = UO.Random(1, 3);
         if (Truth(choice == 1))
@@ -728,8 +839,8 @@ UO.Print("Drag a source item; position: " + Convert.ToString(x) + ", " + Convert
 - Una celda aleatoria puede ser intransitable o estar más allá del borde del mapa. Antes de la acción del juego, utilice comprobaciones apropiadas de coordenadas y rutas.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var offsetX = UO.Random(-2, 2);
     var offsetY = UO.Random(-2, 2);
@@ -750,7 +861,7 @@ async Task<object?> RunScenarioAsync()
 - El recuento debe ser positivo para la selección del índice. El caso especial compatible Random(0)=0 no significa que la colección vacía tenga un elemento en el índice 0.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -767,7 +878,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var count = 10;
         var index = UO.Random(count);
@@ -797,3 +908,95 @@ UO.Print("Fixed: " + Convert.ToString(fixedValue));
 UO.Print("Negative: " + Convert.ToString(negative));
 UO.Print("Signed Integer: " + Convert.ToString(signedValue));
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-random-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-random-uorandommax--uorandominteger"></a>
+#### `UO.Random(max)` — `UO.Random(Integer)`
+
+**Parámetros:** `max` (Integer)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.Random`](ES-Runtime-Helpers-A#helper-a767e5ec40eb6013).
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int Random(int max)
+
+        {
+
+            lock (randomSync) return random.Next(max);
+
+        }
+```
+
+<a name="uo-random-uorandommin-max--uorandomintegerinteger"></a>
+#### `UO.Random(min, max)` — `UO.Random(Integer,Integer)`
+
+**Parámetros:** `min` (Integer), `max` (Integer)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.Random`](ES-Runtime-Helpers-7#helper-728aeedd59e7f6e1).
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int Random(int min, int max)
+
+        {
+
+            if (min > max)
+
+                throw new NativeSubrutineException("UO.Random(min, max): min must not exceed max.");
+
+            if (min == max) return min;
+
+            long count = (long)max - min + 1;
+
+            lock (randomSync)
+
+            {
+
+                if (count <= int.MaxValue)
+
+                    return (int)(min + (long)random.Next((int)count));
+
+
+
+                // Inclusive Int32.MaxValue and the full signed range must not
+
+                // overflow. Rejection avoids modulo bias; reuse the four bytes.
+
+                const ulong domain = 1UL << 32;
+
+                ulong limit = domain - domain % (ulong)count;
+
+                uint sample;
+
+                do
+
+                {
+
+                    random.NextBytes(randomRangeBytes);
+
+                    sample = BitConverter.ToUInt32(randomRangeBytes, 0);
+
+                } while (sample >= limit);
+
+                return (int)(min + (long)(sample % (ulong)count));
+
+            }
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

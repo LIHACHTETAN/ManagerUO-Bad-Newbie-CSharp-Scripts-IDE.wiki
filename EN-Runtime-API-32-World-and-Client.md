@@ -42,14 +42,14 @@ Returns a serial array of loaded world objects for which the client defines IsHo
 Returns an array of records of land, static, and loaded world items at cell x,y. Without map, the current map is used. Each entry describes the layer type, serial, graphic, coordinates, color, and tiledata properties; This is an array of records, not a string serial.
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](EN-UO-Topic-search#uo-getworlditems)
+### [UO.GetWorldItems](EN-UO-Topic-search-Part-2#uo-getworlditems)
 
 [Search](EN-UO-Topic-search)
 
 Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](EN-UO-Topic-world-geometry#uo-isworldcellpassable)
+### [UO.IsWorldCellPassable](EN-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 

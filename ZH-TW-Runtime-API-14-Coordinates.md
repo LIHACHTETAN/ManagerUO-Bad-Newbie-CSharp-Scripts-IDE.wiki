@@ -21,14 +21,14 @@
 傳回具有指定 ObjID 的物件或行動裝置的 Y 座標。
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](ZH-TW-UO-Topic-character-Part-2#uo-getyellowbar)
+### [UO.GetYellowBar](ZH-TW-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [人物](ZH-TW-UO-Topic-character)
 
 如果載入的角色設定了黃色生命條標誌（IsYellowHits），則回傳1，否則回傳0。這是一個客戶端標誌，而不是伺服器無懈可擊的獨立證明。
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](ZH-TW-UO-Topic-world-geometry#uo-getz)
+### [UO.GetZ](ZH-TW-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 

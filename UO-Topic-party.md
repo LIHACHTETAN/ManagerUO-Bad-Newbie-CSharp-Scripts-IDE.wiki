@@ -132,8 +132,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Повторне використання змінної не перечитує групу, що змінилася.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var inParty = UO.InParty();
     UO.Print("Party 1/0: " + Convert.ToString(inParty));
@@ -193,6 +193,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-inparty-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-inparty-uoinparty--uoinparty"></a>
+#### `UO.InParty()` — `UO.InParty()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `int` / `Integer`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-3#helper-39f3a6828881564b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.InParty`](Runtime-Helpers-F#helper-f143eb7f3ad9292f): `bridge.InParty()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "inparty": return new InjectionValue(bridge.InParty());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-invitetoparty"></a>
@@ -204,7 +229,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.InviteToParty(object? arg0);
+void UO.InviteToParty(object? objID);
 ```
 
 Запрошує запрошення персонажа до групи.
@@ -212,9 +237,7 @@ void UO.InviteToParty(object? arg0);
 <a name="uo-invitetoparty-параметри"></a>
 ### Параметри
 
-- `id` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
-- `ObjID` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
-- `serialOrName` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
+- `objID` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
 
 <a name="uo-invitetoparty-повернене-значення"></a>
 ### Повернене значення
@@ -269,8 +292,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - PartyInvite ставить serial через _manager.QueueTarget, потім викликає RequestPartyInviteByTarget. Спочатку готується черга мети, потім надсилається запит запрошення.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("self");
     if (Truth(UO.Exists(id)))
@@ -292,7 +315,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge надсилає запит на ігровому потоці. Діють правила сервера; вбудованого очікування підтвердження немає.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -309,7 +332,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyToLoaded(UO.GetSerial("lasttarget"));
         return null;
@@ -326,6 +349,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-invitetoparty-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-invitetoparty-uoinvitetopartyobjid--uoinvitetopartyany"></a>
+#### `UO.InviteToParty(objID)` — `UO.InviteToParty(Any)`
+
+**Параметри:** `objID` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-5#helper-5f7c0c873d001ef9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyInvite`](Runtime-Helpers-E#helper-e1e5a090ee2ceb80): `bridge.PartyInvite(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "invitetoparty": bridge.PartyInvite(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -395,8 +444,8 @@ UO.PartyAcceptInvite();
 - PartyAcceptInvite при ненульовому Party.Inviter посилає RequestPartyAccept, локально надає Leader=Inviter та очищає Inviter. Без запрошення немає.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.PartyAcceptInvite();
     UO.Print(UO.InParty());
@@ -412,7 +461,7 @@ async Task<object?> RunScenarioAsync()
 - У прикладах UO.Wait задає лише паузу скрипта; закінчення паузи не доводить виконання запиту сервером.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -429,7 +478,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.PartyAcceptInvite();
         UO.Wait(500);
@@ -438,6 +487,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partyacceptinvite-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-partyacceptinvite-uopartyacceptinvite--uopartyacceptinvite"></a>
+#### `UO.PartyAcceptInvite()` — `UO.PartyAcceptInvite()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-7#helper-7e84cbf9516be394).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyAcceptInvite`](Runtime-Helpers-2#helper-27205c40bd7c2bd4): `bridge.PartyAcceptInvite()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "partyacceptinvite": bridge.PartyAcceptInvite(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -450,7 +524,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.PartyCanLootMe(object? arg0);
+void UO.PartyCanLootMe(object? value);
 ```
 
 Змінює дозвіл учасникам групи знімати речі з трупа.
@@ -458,7 +532,7 @@ void UO.PartyCanLootMe(object? arg0);
 <a name="uo-partycanlootme-параметри"></a>
 ### Параметри
 
-- `Value` — 0 вимикає; будь-яке ненульове ціле включає.
+- `value` — 0 вимикає; будь-яке ненульове ціле включає.
 
 <a name="uo-partycanlootme-повернене-значення"></a>
 ### Повернене значення
@@ -507,8 +581,8 @@ UO.PartyCanLootMe(1);
 - PartyCanLoot локально задає Party.CanLoot і викликає RequestPartyLootState(enabled). Ненульовий Value включає, 0 вимикає. Сервер все одно перевіряє правила.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.PartyCanLootMe(0);
     return null;
@@ -523,7 +597,7 @@ async Task<object?> RunScenarioAsync()
 - Bridge надсилає запит на ігровому потоці. Діють правила сервера; вбудованого очікування підтвердження немає.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -540,7 +614,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyMode(1);
         return null;
@@ -552,6 +626,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partycanlootme-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-partycanlootme-uopartycanlootmevalue--uopartycanlootmeany"></a>
+#### `UO.PartyCanLootMe(value)` — `UO.PartyCanLootMe(Any)`
+
+**Параметри:** `value` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-8#helper-8e3b20d44576e177).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyCanLoot`](Runtime-Helpers-1#helper-1f2ec060ab360d7d): `bridge.PartyCanLoot(Arg(0) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "partycanlootme": bridge.PartyCanLoot(Arg(0) != 0); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -621,8 +721,8 @@ UO.PartyDeclineInvite();
 - PartyDeclineInvite при ненульовому Party.Inviter посилає Send_PartyDecline та очищає Inviter. Без запрошення немає.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.PartyDeclineInvite();
     UO.Print(UO.InParty());
@@ -638,7 +738,7 @@ async Task<object?> RunScenarioAsync()
 - У прикладах UO.Wait задає лише паузу скрипта; закінчення паузи не доводить виконання запиту сервером.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -655,7 +755,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.PartyDeclineInvite();
         UO.Wait(500);
@@ -664,6 +764,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partydeclineinvite-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-partydeclineinvite-uopartydeclineinvite--uopartydeclineinvite"></a>
+#### `UO.PartyDeclineInvite()` — `UO.PartyDeclineInvite()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-7#helper-7ce7397bff30c9c4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyDeclineInvite`](Runtime-Helpers-4#helper-4dd2b45d8ec7b8b8): `bridge.PartyDeclineInvite()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "partydeclineinvite": bridge.PartyDeclineInvite(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -733,8 +858,8 @@ UO.PartyLeave();
 - PartyLeave за наявності Player викликає GameActions.RequestPartyQuit(_world.Player); без Player нічого не посилає.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.InParty()))
     {
@@ -755,7 +880,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - У прикладах UO.Wait задає лише паузу скрипта; закінчення паузи не доводить виконання запиту сервером.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -772,7 +897,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.PartyLeave();
         UO.Wait(500);
@@ -781,6 +906,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partyleave-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-partyleave-uopartyleave--uopartyleave"></a>
+#### `UO.PartyLeave()` — `UO.PartyLeave()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-7#helper-7753cf59007b65e8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyLeave`](Runtime-Helpers-E#helper-ec77b11e3257b27d): `bridge.PartyLeave()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "partyleave": bridge.PartyLeave(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -851,8 +1001,8 @@ UO.Print(UO.GetArrayLength(members));
 - Bridge фільтрує непусті записи Party.Members і зберігає їх serial у порядку списку. Виклик не оновлює групу з сервера та не запрошує учасників.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var members = UO.PartyMembersList();
     if (Truth(UO.GetArrayLength(members) > 0))
@@ -875,7 +1025,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Читає поточний локальний стан. Пакету, target та автоматичного оновлення немає; окремі читання можуть бачити різні стани.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -892,7 +1042,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.PartyMembersList();
         UO.Wait(500);
@@ -903,6 +1053,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partymemberslist-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-partymemberslist-uopartymemberslist--uopartymemberslist"></a>
+#### `UO.PartyMembersList()` — `UO.PartyMembersList()`
+
+**Параметри:** Немає параметрів.
+
+**Результат:** `dynamic` / `Any`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-F#helper-f57d4a0c8a2f4e9d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyMembersList`](Runtime-Helpers-E#helper-e7392d5628e42c16): `bridge.PartyMembersList()`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "partymemberslist":
+
+                    return new InjectionValue(bridge.PartyMembersList().Select(serial => new InjectionValue(serial)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -915,7 +1092,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.PartyPrivateMessageTo(object? arg0, object? arg1);
+void UO.PartyPrivateMessageTo(object? objID, object? msg);
 ```
 
 Надсилає приватне повідомлення учаснику групи.
@@ -923,8 +1100,8 @@ void UO.PartyPrivateMessageTo(object? arg0, object? arg1);
 <a name="uo-partyprivatemessageto-параметри"></a>
 ### Параметри
 
-- `ObjID` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
-- `Msg` — Текст через ToString; зберігається як переданий.
+- `objID` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
+- `msg` — Текст через ToString; зберігається як переданий.
 
 <a name="uo-partyprivatemessageto-повернене-значення"></a>
 ### Повернене значення
@@ -973,8 +1150,8 @@ UO.PartyPrivateMessageTo("lasttarget", "Ready");
 - PartySay отримує Text(1) та Arg(0); GameActions.SayParty(text, serial) адресує повідомлення переданому serial. Порядок спочатку ObjID, потім Msg.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("lasttarget");
     if (Truth(UO.Exists(id)))
@@ -996,7 +1173,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge надсилає запит на ігровому потоці. Діють правила сервера; вбудованого очікування підтвердження немає.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1013,7 +1190,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         SendPartyMessage(UO.GetSerial("lasttarget"), "Ready");
         return null;
@@ -1032,6 +1209,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partyprivatemessageto-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-partyprivatemessageto-uopartyprivatemessagetoobjid-msg--uopartyprivatemessagetoanyany"></a>
+#### `UO.PartyPrivateMessageTo(objID, msg)` — `UO.PartyPrivateMessageTo(Any,Any)`
+
+**Параметри:** `objID` (Any), `msg` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-8#helper-8773db800170fd7c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartySay`](Runtime-Helpers-5#helper-5b4dd54cb4f3c7c1): `bridge.PartySay(Text(1), Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "partyprivatemessageto": bridge.PartySay(Text(1), Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-partysay"></a>
@@ -1043,7 +1247,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.PartySay(object? arg0);
+void UO.PartySay(object? msg);
 ```
 
 Надсилає повідомлення всій групі.
@@ -1051,7 +1255,7 @@ void UO.PartySay(object? arg0);
 <a name="uo-partysay-параметри"></a>
 ### Параметри
 
-- `Msg` — Текст через ToString; зберігається як переданий.
+- `msg` — Текст через ToString; зберігається як переданий.
 
 <a name="uo-partysay-повернене-значення"></a>
 ### Повернене значення
@@ -1100,8 +1304,8 @@ UO.PartySay("Ready");
 - Викликає GameActions.SayParty(text, 0). Нульовий serial означає групове повідомлення; склад групи та доставка визначаються сервером.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var message = "Ready";
     if (Truth(UO.IsOnline()))
@@ -1123,7 +1327,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge надсилає запит на ігровому потоці. Діють правила сервера; вбудованого очікування підтвердження немає.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1140,7 +1344,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         SendText("Ready");
         return null;
@@ -1159,6 +1363,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-partysay-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-partysay-uopartysaymsg--uopartysayany"></a>
+#### `UO.PartySay(msg)` — `UO.PartySay(Any)`
+
+**Параметри:** `msg` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-1#helper-1e4971317e7327c9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartySay`](Runtime-Helpers-5#helper-5b4dd54cb4f3c7c1): `bridge.PartySay(Text(0), 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "partysay": bridge.PartySay(Text(0), 0); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-removefromparty"></a>
@@ -1170,7 +1400,7 @@ class ScriptScenario
 ### C#-сигнатури
 
 ```csharp
-void UO.RemoveFromParty(object? arg0);
+void UO.RemoveFromParty(object? objID);
 ```
 
 Запитує видалення учасника групи по serial.
@@ -1178,9 +1408,7 @@ void UO.RemoveFromParty(object? arg0);
 <a name="uo-removefromparty-параметри"></a>
 ### Параметри
 
-- `id` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
-- `ObjID` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
-- `serialOrName` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
+- `objID` — Serial/ID об'єкта: int, числова/hex-рядок або встановлений аліас, наприклад "lasttarget". Це не graphic/type. До дії перевіряйте завантажений об'єкт.
 
 <a name="uo-removefromparty-повернене-значення"></a>
 ### Повернене значення
@@ -1235,8 +1463,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - PartyRemove викликає RequestPartyRemoveMember. Дозвіл залежить від ролі поточного персонажа та сервера; Список учасників не змінюється цією командою синхронно.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("self");
     if (Truth(UO.Exists(id)))
@@ -1258,7 +1486,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge надсилає запит на ігровому потоці. Діють правила сервера; вбудованого очікування підтвердження немає.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1275,7 +1503,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyToLoaded(UO.GetSerial("lasttarget"));
         return null;
@@ -1292,3 +1520,29 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-removefromparty-реалізація-команди"></a>
+### Реалізація команди
+
+C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
+
+<a name="uo-removefromparty-uoremovefrompartyobjid--uoremovefrompartyany"></a>
+#### `UO.RemoveFromParty(objID)` — `UO.RemoveFromParty(Any)`
+
+**Параметри:** `objID` (Any)
+
+**Результат:** `void` / `Unit`.
+
+**Під час виклику:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-5#helper-5135f5c72290f1f2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyRemove`](Runtime-Helpers-5#helper-567c42d9e71b0547): `bridge.PartyRemove(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+case "removefromparty": bridge.PartyRemove(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

@@ -77,7 +77,7 @@ Clears the list of ignored log messages populated via AddJournalIgnore .
 Removes the specified properties from the specified ignore set for the search.
 
 <a id="api-uo-getignorelist"></a>
-### [UO.GetIgnoreList](EN-UO-Topic-search#uo-getignorelist)
+### [UO.GetIgnoreList](EN-UO-Topic-search-Part-2#uo-getignorelist)
 
 [Search](EN-UO-Topic-search)
 

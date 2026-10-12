@@ -75,7 +75,7 @@ UO.Print(Convert.ToString(accepted));
 ### C# のシグネチャ
 
 ```csharp
-void UO.AddGate(object? arg0);
+void UO.AddGate(object? bookSerial);
 ```
 
 <a name="uo-addgate-引数"></a>
@@ -129,8 +129,8 @@ UO.AddGate("0x40012345");
 - 互換性のあるスクリプトに渡された文字列の値を使用します。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var bookSerial = "0x40012345";
     UO.AddGate(bookSerial);
@@ -147,7 +147,7 @@ async Task<object?> RunScenarioAsync()
 - この呼び出しでは互換性データが保存されます。彼は世界中でその本を使いません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -164,7 +164,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         RememberGateBook("0x40012345");
         return null;
@@ -177,6 +177,44 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addgate-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-addgate-uoaddgatebookserial--uoaddgateany"></a>
+#### `UO.AddGate(bookSerial)` — `UO.AddGate(Any)`
+
+**引数:** `bookSerial` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-1#helper-1114d0aca126fde8).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](JA-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "adddir":
+
+                case "addfindlist":
+
+                case "addgate":
+
+                case "addrecall":
+
+                case "addstep":
+
+                    LegacyList(name).Add(string.Join("|", arguments.Select(value => value.ToString())));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-addrecall"></a>
@@ -188,7 +226,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.AddRecall(object? arg0);
+void UO.AddRecall(object? bookSerial);
 ```
 
 <a name="uo-addrecall-引数"></a>
@@ -242,8 +280,8 @@ UO.AddRecall("0x40012345");
 - 文字列変数を介して識別子を渡します。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var bookSerial = "0x40012345";
     UO.AddRecall(bookSerial);
@@ -259,7 +297,7 @@ async Task<object?> RunScenarioAsync()
 - 呼び出しごとに、現在のランタイムの AddRecall に個別のエントリが追加されます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -276,7 +314,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddRecall("0x40012345");
         UO.AddRecall("0x40012346");
@@ -284,6 +322,44 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addrecall-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-addrecall-uoaddrecallbookserial--uoaddrecallany"></a>
+#### `UO.AddRecall(bookSerial)` — `UO.AddRecall(Any)`
+
+**引数:** `bookSerial` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-B#helper-b5b1904f13e472a5).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](JA-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "adddir":
+
+                case "addfindlist":
+
+                case "addgate":
+
+                case "addrecall":
+
+                case "addstep":
+
+                    LegacyList(name).Add(string.Join("|", arguments.Select(value => value.ToString())));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -296,7 +372,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-int UO.Cast(object? arg0);
+int UO.Cast(object? spellName);
 ```
 
 名前で呪文の使用を要求します。パラメーターは 1 つだけです: spellName (例: UO.Cast("Heal"))。ターゲットは個別に選択されます。マウスで表示された十字線を使用するか、Cast の前に WaitTargetObject を使用します。リクエストを受け入れても、効果が成功したことは確認されません。
@@ -471,6 +547,49 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cast-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-cast-uocastspellname--uocaststring"></a>
+#### `UO.Cast(spellName)` — `UO.Cast(String)`
+
+**引数:** `spellName` (String)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Cast`](JA-Runtime-Helpers-F#helper-fc74e9e407031700).
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](JA-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int((spellName ?? string.Empty).Trim(), out _)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("UO.Cast: use one spell name, for example UO.Cast(\"Heal\").")`.
+- [`InjectionScript.Runtime.InjectionApiUO.CastCore`](JA-Runtime-Helpers-0#helper-03658929093ca8af): `CastCore(spellName)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int Cast(string spellName)
+
+        {
+
+            if (NumberConversions.TryStr2Int((spellName ?? string.Empty).Trim(), out _))
+
+            {
+
+                SystemMessage("UO.Cast: use one spell name, for example UO.Cast(\"Heal\").");
+
+                return 0;
+
+            }
+
+            return CastCore(spellName) ? 1 : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-castability"></a>
@@ -482,7 +601,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-int UO.CastAbility(object? arg0);
+int UO.CastAbility(object? abilityId);
 ```
 
 UseAbility を介して、現在の武器の現在選択されている能力を切り替えます。すでに選択されている能力を再度呼び出すと、その選択が解除されます。
@@ -490,8 +609,7 @@ UseAbility を介して、現在の武器の現在選択されている能力を
 <a name="uo-castability-引数"></a>
 ### 引数
 
-- `abilityName` — ResolveClassicUOAbilityId によって解決される能力名または番号文字列。未知の値は 0 を与えます。
-- `abilityId` - 1 からディレクトリ長 AbilityData までの int。能力は現在のキャラクターのプライマリまたはセカンダリと一致する必要があります。
+- `abilityId` — ResolveClassicUOAbilityId によって解決される能力名または番号文字列。未知の値は 0 を与えます。
 
 <a name="uo-castability-戻り値"></a>
 ### 戻り値
@@ -547,8 +665,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 名前は ID に解決され、現在の武器と照合されます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var accepted = UO.CastAbility("Armor Ignore");
     UO.Print(Convert.ToString(accepted));
@@ -569,7 +687,7 @@ async Task<object?> RunScenarioAsync()
 [呪文/呪文](JA-Spell-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -586,7 +704,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var accepted = UO.CastAbility(0);
         UO.Print(Convert.ToString(accepted));
@@ -594,6 +712,57 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-castability-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-castability-uocastabilityabilityid--uocastabilityinteger"></a>
+#### `UO.CastAbility(abilityId)` — `UO.CastAbility(Integer)`
+
+**引数:** `abilityId` (Integer/String)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](JA-Runtime-Helpers-4#helper-44a32e59a82edc3f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](JA-Runtime-Helpers-6#helper-64cbbf3b72112897): `bridge.UseAbility(abilityId)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int UseAbility(int abilityId) => bridge.UseAbility(abilityId);
+```
+
+<a name="uo-castability-uocastabilityabilityid--uocastabilitystring"></a>
+#### `UO.CastAbility(abilityId)` — `UO.CastAbility(String)`
+
+**引数:** `abilityId` (Integer/String)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](JA-Runtime-Helpers-1#helper-1fe1ff4b641f859e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveAbility`](JA-Runtime-Helpers-3#helper-3d375a1f8be97ca8): `bridge.ResolveAbility(abilityName)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](JA-Runtime-Helpers-6#helper-64cbbf3b72112897): `bridge.UseAbility(abilityId)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int UseAbility(string abilityName)
+
+        {
+
+            int abilityId = bridge.ResolveAbility(abilityName);
+
+            return abilityId > 0 ? bridge.UseAbility(abilityId) : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -606,7 +775,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-dynamic UO.CastToObject(object? arg0, object? arg1);
+dynamic UO.CastToObject(object? spellName, object? objID);
 ```
 
 待機オブジェクトのターゲットを配置し、名前または数値 ID で呪文を送信します。
@@ -614,8 +783,8 @@ dynamic UO.CastToObject(object? arg0, object? arg1);
 <a name="uo-casttoobject-引数"></a>
 ### 引数
 
-- `SpellName` - string は、スペースの代わりにアンダースコアを含む呪文の名前、またはブリッジの場合は数値 ID です。Cast。
-- `ObjID` — オブジェクトのシリアル番号、または self/backpack/lasttarget/saved オブジェクトのサポートされている名前。数値文字列と 0x 文字列は実行時に解決されます。
+- `spellName` - string は、スペースの代わりにアンダースコアを含む呪文の名前、またはブリッジの場合は数値 ID です。Cast。
+- `objID` — オブジェクトのシリアル番号、または self/backpack/lasttarget/saved オブジェクトのサポートされている名前。数値文字列と 0x 文字列は実行時に解決されます。
 
 <a name="uo-casttoobject-戻り値"></a>
 ### 戻り値
@@ -665,8 +834,8 @@ UO.Print(Convert.ToString(accepted));
 - 数値形式は ID 4 をクライアントに渡します。 1 はリクエストの送信を意味します。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var accepted = UO.CastToObject(4, UO.Self());
     UO.Print(Convert.ToString(accepted));
@@ -687,7 +856,7 @@ async Task<object?> RunScenarioAsync()
 [呪文/呪文](JA-Spell-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -704,7 +873,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var target = UO.LastTarget();
         if (Truth(UO.Exists(target)))
@@ -720,6 +889,62 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-casttoobject-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-casttoobject-uocasttoobjectspellname-objid--uocasttoobjectanyany"></a>
+#### `UO.CastToObject(spellName, objID)` — `UO.CastToObject(Any,Any)`
+
+**引数:** `spellName` (Any), `objID` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-D#helper-dead15661a0b61b8).
+- [`InjectionScript.Runtime.InjectionApiUO.CastAtTarget`](JA-Runtime-Helpers-3#helper-3355be612a124ba3): `CastAtTarget(arguments[0], arguments[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](JA-Runtime-Helpers-0#helper-07761552562c6d2e): `WaitTargetObject(Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Cast`](JA-Runtime-Helpers-3#helper-3ca1db594292222e): `bridge.Cast(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](JA-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelTarget`](JA-Runtime-Helpers-9#helper-9022a5fcc749b807): `bridge.CancelTarget()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "casttoobject":
+
+                    if (arguments[0].Kind == InjectionValueKind.String)
+
+                        return CastAtTarget(arguments[0], arguments[1]) != 0 ? InjectionValue.True : InjectionValue.False;
+
+
+
+                    WaitTargetObject(Arg(1));
+
+                    int castAccepted = bridge.Cast(Arg(0));
+
+                    if (castAccepted != 0)
+
+                    {
+
+                        ticksSpell = Timer();
+
+                        return InjectionValue.True;
+
+                    }
+
+
+
+                    bridge.CancelTarget();
+
+                    return InjectionValue.False;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isactivespellability"></a>
@@ -731,7 +956,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-dynamic UO.IsActiveSpellAbility(object? arg0);
+dynamic UO.IsActiveSpellAbility(object? spellName);
 ```
 
 サーバーが選択した能力/呪文のアクティブ状態を報告したかどうかを確認します。チャネリングされたアビリティを再アクティブ化する前に役立ちます。何もオンにせず、ターゲットをキャストしたり選択したりしません。
@@ -739,7 +964,7 @@ dynamic UO.IsActiveSpellAbility(object? arg0);
 <a name="uo-isactivespellability-引数"></a>
 ### 引数
 
-- `SpellName` - 唯一の必須パラメータ: スペルカタログの英語名、または ID 全体。たとえば、「Confidence」と 402 は同じ武士道の呪文を表します。大文字と小文字は重要ではありません。名前内のアンダースコアはスペースに置き換えられます。数直線も認識されます。 ID キャラクター、type アイテム、またはスキル番号を渡さないでください。
+- `spellName` - 唯一の必須パラメータ: スペルカタログの英語名、または ID 全体。たとえば、「Confidence」と 402 は同じ武士道の呪文を表します。大文字と小文字は重要ではありません。名前内のアンダースコアはスペースに置き換えられます。数直線も認識されます。 ID キャラクター、type アイテム、またはスキル番号を渡さないでください。
 
 <a name="uo-isactivespellability-戻り値"></a>
 ### 戻り値
@@ -797,8 +1022,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 「自信」 - 同じID 402。 Cast は名前のみを受け入れます。アクティブなステータスがない場合、リクエストは 1 回送信されます。サーバー上での成功は保証されません。このスニペットを高速ループで実行しないでください。サーバーの応答が遅れる可能性があります。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsActiveSpellAbility("Confidence") == 0))
     {
@@ -824,7 +1049,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 [呪文/呪文](JA-Spell-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -841,7 +1066,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(WaitAbilityState("Confidence", true, 500)))
         {
@@ -875,6 +1100,46 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isactivespellability-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-isactivespellability-uoisactivespellabilityspellname--uoisactivespellabilityany"></a>
+#### `UO.IsActiveSpellAbility(spellName)` — `UO.IsActiveSpellAbility(Any)`
+
+**引数:** `spellName` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#helper-a0ef094f08888bdb).
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertSpellName`](JA-Runtime-Helpers-7#helper-7443d91d56d78e93): `ConvertSpellName(Text(0).Replace('_', ' '))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsActiveSpell`](JA-Runtime-Helpers-4#helper-44f3cc04fa63cc80): `bridge.IsActiveSpell(spellId.Value)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "isactivespellability":
+
+                {
+
+                    int? spellId = arguments[0].Kind == InjectionValueKind.String
+
+                        ? ConvertSpellName(Text(0).Replace('_', ' '))
+
+                        : (int?)Arg(0);
+
+                    return new InjectionValue(spellId.HasValue ? bridge.IsActiveSpell(spellId.Value) : 0);
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -945,8 +1210,8 @@ UO.Print(stamp);
 - フィールド ticksSpell を返します。正常に受け入れられた Cast/CastAtTarget によって更新されます。すべての手動/サーバーアクティビティを自動的に監視するわけではありません。コマンド自体はマークを変更しません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var stamp = UO.TicksSpell();
     var ageTenths = UO.Timer() - stamp;
@@ -968,7 +1233,7 @@ async Task<object?> RunScenarioAsync()
 [呪文/呪文](JA-Spell-Catalog)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -985,7 +1250,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.TicksSpell();
         UO.Wait(250);
@@ -995,3 +1260,27 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ticksspell-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-ticksspell-uoticksspell--uoticksspell"></a>
+#### `UO.TicksSpell()` — `UO.TicksSpell()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.TicksSpell`](JA-Runtime-Helpers-0#helper-0f7ee75cbf4705e0).
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int TicksSpell() => ticksSpell;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

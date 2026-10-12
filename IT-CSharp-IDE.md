@@ -37,3 +37,13 @@ Il file dell'editor e il set di esecuzione automatica vengono gestiti separatame
 <!-- CSharp-ENTRY-START -->
 Nel normale codice `.cs` o `.csproj`, `Main` o le istruzioni di primo livello hanno priorità anche se l’assembly contiene `ICSharpScript`. Senza un punto di ingresso eseguibile, serve una sola classe `ICSharpScript` pubblica e non astratta con un costruttore pubblico senza parametri. L’API di gioco è accessibile tramite il contesto passato o `CSharpScriptContext.Current`, non tramite una variabile globale `UO` non dichiarata.
 <!-- CSharp-ENTRY-END -->
+
+<!-- CSHARP-ARTIFACT-GUIDES -->
+
+- [Compilare e decompilare C#](IT-CSharp-Compile-and-Decompile)
+- [Script C# protetti e password](IT-CSharp-Protected-Scripts)
+
+
+<!-- SHARED_CSHARP_SESSION -->
+
+Client e Full_Client includono gli script C# e AutoLoad e condividono una sessione con Manager. Chiudere e riaprire la finestra di gioco conserva la connessione e gli script in esecuzione. Il C# Scripts IDE integrato è disponibile in Full_Client. In Client, gestisci gli script con Manager e Macros; abilita o disabilita C# e AutoLoad in Bad Newbie.

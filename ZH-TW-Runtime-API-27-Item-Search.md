@@ -63,49 +63,49 @@
 解析在運行時狀態建立的命名列表，然後執行FindType/FindNotoriety使用的相同搜尋核心。列表名稱不被視為數字 type string。
 
 <a id="api-uo-findman"></a>
-### [UO.FindMan](ZH-TW-UO-Topic-search#uo-findman)
+### [UO.FindMan](ZH-TW-UO-Topic-search-Part-2#uo-findman)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
 Scans loaded mobiles only and applies notoriety, distance, nearest, Z/body/color/self and Ignore filters supported by the selected overload.
 
 <a id="api-uo-findnotoriety"></a>
-### [UO.FindNotoriety](ZH-TW-UO-Topic-search#uo-findnotoriety)
+### [UO.FindNotoriety](ZH-TW-UO-Topic-search-Part-2#uo-findnotoriety)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
 Scans loaded World.Mobiles using the real Mobile.Notoriety field, body/type, distance/Z and Ignore rules. The registered result uses first-match semantics unless nearest ordering is requested.
 
 <a id="api-uo-findquantity"></a>
-### [UO.FindQuantity](ZH-TW-UO-Topic-search#uo-findquantity)
+### [UO.FindQuantity](ZH-TW-UO-Topic-search-Part-2#uo-findquantity)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
 傳回找到的最後一項的堆疊大小（計數）。
 
 <a id="api-uo-findtype"></a>
-### [UO.FindType](ZH-TW-UO-Topic-search#uo-findtype)
+### [UO.FindType](ZH-TW-UO-Topic-search-Part-2#uo-findtype)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
 針對請求的 type/顏色/容器和可選的距離/知名度/最近過濾器運行共享搜尋核心。當重載未明確替換Ignore、FindDistance和FindVertical時，將遵守它們。
 
 <a id="api-uo-findtypeex"></a>
-### [UO.FindTypeEx](ZH-TW-UO-Topic-search#uo-findtypeex)
+### [UO.FindTypeEx](ZH-TW-UO-Topic-search-Part-2#uo-findtypeex)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
 在給定的 Container 中搜尋具有指定類型 ObjType 和顏色 Color 的物件。
 
 <a id="api-uo-findvertical"></a>
-### [UO.FindVertical](ZH-TW-UO-Topic-search#uo-findvertical)
+### [UO.FindVertical](ZH-TW-UO-Topic-search-Part-2#uo-findvertical)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
 取得或設定當重載未提供其自己的顯式 Z 限制時，基於 ground 的搜尋核心操作（例如 `FindType`、`FindTypeEx` 和 `FindTypesArrayEx`）所使用的共享垂直容差。默认配置文件/运行时值为 **2**。
 
 <a id="api-uo-getfindedlist"></a>
-### [UO.GetFindedList](ZH-TW-UO-Topic-search#uo-getfindedlist)
+### [UO.GetFindedList](ZH-TW-UO-Topic-search-Part-2#uo-getfindedlist)
 
 [搜尋](ZH-TW-UO-Topic-search)
 

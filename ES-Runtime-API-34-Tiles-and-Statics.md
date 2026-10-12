@@ -119,21 +119,21 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Sin argumentos, habilita la selección de un terreno o mosaico estático y revela información sobre el mosaico seleccionado. Un objeto o personaje no se considera tal mosaico. El formulario con coordenadas muestra información sobre la celda del mapa actual en el registro; sin selección interactiva, se utilizan las coordenadas del personaje.
 
 <a id="api-uo-isminetile"></a>
-### [UO.IsMineTile](ES-UO-Topic-world-geometry#uo-isminetile)
+### [UO.IsMineTile](ES-UO-Topic-world-geometry-Part-2#uo-isminetile)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-istreetile"></a>
-### [UO.IsTreeTile](ES-UO-Topic-world-geometry#uo-istreetile)
+### [UO.IsTreeTile](ES-UO-Topic-world-geometry-Part-2#uo-istreetile)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-iswatertile"></a>
-### [UO.IsWaterTile](ES-UO-Topic-world-geometry#uo-iswatertile)
+### [UO.IsWaterTile](ES-UO-Topic-world-geometry-Part-2#uo-iswatertile)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 
@@ -147,14 +147,14 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-privategettile"></a>
-### [UO.PrivateGetTile](ES-UO-Topic-world-geometry#uo-privategettile)
+### [UO.PrivateGetTile](ES-UO-Topic-world-geometry-Part-2#uo-privategettile)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-readstaticsxy"></a>
-### [UO.ReadStaticsXY](ES-UO-Topic-world-geometry#uo-readstaticsxy)
+### [UO.ReadStaticsXY](ES-UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 

@@ -42,14 +42,14 @@ Devuelve una matriz serial de objetos del mundo cargados para los cuales el clie
 Devuelve una serie de registros de elementos terrestres, estáticos y cargados del mundo en las celdas x,y. Sin mapa, se utiliza el mapa actual. Cada entrada describe el tipo de capa, serial, graphic, las coordenadas, el color y las propiedades de los datos del mosaico; es una matriz de registros, no una cadena serial.
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](ES-UO-Topic-search#uo-getworlditems)
+### [UO.GetWorldItems](ES-UO-Topic-search-Part-2#uo-getworlditems)
 
 [Buscar](ES-UO-Topic-search)
 
 Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](ES-UO-Topic-world-geometry#uo-isworldcellpassable)
+### [UO.IsWorldCellPassable](ES-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 

@@ -74,8 +74,8 @@ UO.Print("Drag one complete stack into your vendor bag");
 
 ```csharp
 void UO.AllPrice();
-void UO.AllPrice(object? arg0);
-void UO.AllPrice(object? arg0, object? arg1);
+void UO.AllPrice(object? price);
+void UO.AllPrice(object? price, object? @type);
 ```
 
 공급업체의 인벤토리에 품목을 배치한 후 자동 가격 입력을 활성화합니다. 팀은 아이템 자체를 가지고 다니지 않습니다. 먼저 모드를 켠 다음 항목을 드래그하세요. 가격은 해당 서버 요청 후에만 전송됩니다. 두 번째 매개변수는 항목의 TYPE를 필터링합니다.
@@ -142,8 +142,8 @@ UO.Print("Drop goods into your vendor inventory");
 - 다른 유형은 자동 응답 없이 유지됩니다. 이러한 경우 가격을 수동으로 입력하거나 다른 필터를 사용하여 AllPrice를 포함하세요.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var itemType = "0x0F7A";
     var salePrice = 250;
@@ -161,7 +161,7 @@ async Task<object?> RunScenarioAsync()
 - type=0x0F7A는 무료 가격을 이 유형으로 제한합니다. 무료 판매의 동작은 서버 규칙에 따라 다릅니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -178,7 +178,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AllPrice(0, "0x0F7A");
         return null;
@@ -203,6 +203,89 @@ class ScriptScenario
 UO.AllPrice();
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-allprice-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-allprice-uoallprice--uoallprice"></a>
+#### `UO.AllPrice()` — `UO.AllPrice()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-A#helper-aed77d8ac966e6e8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AllPrice`](KO-Runtime-Helpers-5#helper-5b9f824779189978): `bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1, arguments.Length > 1 ? ResolveType(arguments[1]) : 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "allprice":
+
+                    bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1,
+
+                        arguments.Length > 1 ? ResolveType(arguments[1]) : 0);
+
+                    break;
+```
+
+<a name="uo-allprice-uoallpriceprice--uoallpriceany"></a>
+#### `UO.AllPrice(price)` — `UO.AllPrice(Any)`
+
+**매개변수:** `price` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-A#helper-aed77d8ac966e6e8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AllPrice`](KO-Runtime-Helpers-5#helper-5b9f824779189978): `bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1, arguments.Length > 1 ? ResolveType(arguments[1]) : 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "allprice":
+
+                    bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1,
+
+                        arguments.Length > 1 ? ResolveType(arguments[1]) : 0);
+
+                    break;
+```
+
+<a name="uo-allprice-uoallpriceprice-type--uoallpriceanyany"></a>
+#### `UO.AllPrice(price, type)` — `UO.AllPrice(Any,Any)`
+
+**매개변수:** `price` (Any), `type` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-A#helper-aed77d8ac966e6e8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AllPrice`](KO-Runtime-Helpers-5#helper-5b9f824779189978): `bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1, arguments.Length > 1 ? ResolveType(arguments[1]) : 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "allprice":
+
+                    bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1,
+
+                        arguments.Length > 1 ? ResolveType(arguments[1]) : 0);
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-autobuy"></a>
@@ -214,7 +297,7 @@ UO.AllPrice();
 ### C# 시그니처
 
 ```csharp
-void UO.AutoBuy(object? arg0, object? arg1, object? arg2);
+void UO.AutoBuy(object? itemType, object? itemColor, object? quantity);
 ```
 
 현재 Bad Newbie 프로필의 기본 기본 목록에서 자동 구매 규칙을 생성, 업데이트 또는 삭제합니다. 이 명령은 NPC 판매자 제안의 향후 처리를 구성합니다. 구매/판매를 말하지 않으며, 매장을 열지도 않고, 거래를 확인하지도 않습니다. 전체 절차: [스토어 목록](KO-Shop-Lists).
@@ -222,9 +305,9 @@ void UO.AutoBuy(object? arg0, object? arg1, object? arg2);
 <a name="uo-autobuy-매개변수"></a>
 ### 매개변수
 
-- `ItemType` - 그래픽 제품 0..65535: 예: 0x0F7A - Black Pearl, 0x0F51 - 단검. 판매자/아이템의 serial도 아니고 캐릭터의 body도 아닙니다. 음수 또는 65535보다 큰 숫자는 거부됩니다. 여기서 0xFFFF는 특정 graphic이며, 모든 상품의 마스크는 아닙니다.
-- `ItemColor` — 제품 색상: 음수 또는 0xFFFF — 모두; 0 - 도색되지 않은 항목만 해당됩니다. 정확한 hue을 위해서는 0..65534를 사용하세요. 이 범위를 벗어나는 색상을 사용하지 마십시오. 양수 값은 ushort로 변환됩니다. 필수의.
-- `Quantity` — 스택 수나 배낭에서 원하는 잔액이 아니라 수신된 한 매장 제안당 상품 UNITS 수입니다. 양성은 65535로 제한됩니다. 0/negative는 기본값에서 일치 규칙 type+color를 제거합니다. 그것은 “전체 수량”이 아닙니다. 필수의.
+- `itemType` - 그래픽 제품 0..65535: 예: 0x0F7A - Black Pearl, 0x0F51 - 단검. 판매자/아이템의 serial도 아니고 캐릭터의 body도 아닙니다. 음수 또는 65535보다 큰 숫자는 거부됩니다. 여기서 0xFFFF는 특정 graphic이며, 모든 상품의 마스크는 아닙니다.
+- `itemColor` — 제품 색상: 음수 또는 0xFFFF — 모두; 0 - 도색되지 않은 항목만 해당됩니다. 정확한 hue을 위해서는 0..65534를 사용하세요. 이 범위를 벗어나는 색상을 사용하지 마십시오. 양수 값은 ushort로 변환됩니다. 필수의.
+- `quantity` — 스택 수나 배낭에서 원하는 잔액이 아니라 수신된 한 매장 제안당 상품 UNITS 수입니다. 양성은 65535로 제한됩니다. 0/negative는 기본값에서 일치 규칙 type+color를 제거합니다. 그것은 “전체 수량”이 아닙니다. 필수의.
 
 <a name="uo-autobuy-반환값"></a>
 ### 반환값
@@ -276,8 +359,8 @@ UO.AutoBuy(0x0F7A, -1, 1);
 - 20 - 최대 1개 매장 응답으로, “20까지 수량을 가져오세요”가 아닙니다. AutoBuy에는 가격 및 이름 인수가 없습니다. 필요한 경우 AutoBuyEx를 사용하세요. 전체 예제는 아래 링크에서 확인할 수 있습니다. 상품 부족, 돈 및 서버 규칙에 따라 결과가 결정됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AutoBuy(0x0F7A, 0, 20);
     return null;
@@ -297,7 +380,7 @@ async Task<object?> RunScenarioAsync()
 [Shop 목록 / 매수 및 매도 목록](KO-Shop-Lists)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -314,7 +397,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         DisableReagentRule(0x0F7A);
         DisableReagentRule(0x0F84);
@@ -328,6 +411,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-autobuy-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-autobuy-uoautobuyitemtype-itemcolor-quantity--uoautobuyanyanyany"></a>
+#### `UO.AutoBuy(itemType, itemColor, quantity)` — `UO.AutoBuy(Any,Any,Any)`
+
+**매개변수:** `itemType` (Any), `itemColor` (Any), `quantity` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-9#helper-93e8a14e717f019c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](KO-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), Arg(1), Arg(2), 0, string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "autobuy":
+
+                    bridge.SetAutoBuyRule(Arg(0), Arg(1), Arg(2), 0, string.Empty); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-autobuyex"></a>
@@ -339,7 +450,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.AutoBuyEx(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+void UO.AutoBuyEx(object? itemType, object? itemColor, object? quantity, object? price, object? name);
 ```
 
 현재 Bad Newbie 프로필의 기본 기본 목록에서 자동 구매 규칙을 생성, 업데이트 또는 삭제합니다. 이 명령은 NPC 판매자 제안의 향후 처리를 구성합니다. 구매/판매를 말하지 않으며, 매장을 열지도 않고, 거래를 확인하지도 않습니다. 전체 절차: [스토어 목록](KO-Shop-Lists).
@@ -347,11 +458,11 @@ void UO.AutoBuyEx(object? arg0, object? arg1, object? arg2, object? arg3, object
 <a name="uo-autobuyex-매개변수"></a>
 ### 매개변수
 
-- `ItemType` - 그래픽 제품 0..65535: 예: 0x0F7A - Black Pearl, 0x0F51 - 단검. 판매자/아이템의 serial도 아니고 캐릭터의 body도 아닙니다. 음수 또는 65535보다 큰 숫자는 거부됩니다. 여기서 0xFFFF는 특정 graphic이며, 모든 상품의 마스크는 아닙니다.
-- `ItemColor` — 제품 색상: 음수 또는 0xFFFF — 모두; 0 - 도색되지 않은 항목만 해당됩니다. 정확한 hue을 위해서는 0..65534를 사용하세요. 이 범위를 벗어나는 색상을 사용하지 마십시오. 양수 값은 ushort로 변환됩니다. 필수의.
-- `Quantity` — 스택 수나 배낭에서 원하는 잔액이 아니라 수신된 한 매장 제안당 상품 UNITS 수입니다. 양성은 65535로 제한됩니다. 0/negative는 기본값에서 일치 규칙 type+color를 제거합니다. 그것은 “전체 수량”이 아닙니다. 필수의.
-- `Price` — 전체 거래가 아닌 한 단위의 최대 가격입니다. 0/음수 – 가격 상한선이 없습니다. 플러스 한도보다 비싼 제품은 통과가 허용됩니다. 가격은 서버에서 거래되거나 변경되지 않습니다. 필수의.
-- `Name` — PRODUCT 이름의 하위 문자열이며 대소문자를 구분하지 않습니다. 가장자리 공백이 제거되고 빈 줄 - 필터가 없습니다. 이는 판매자의 이름이나 목록의 이름이 아닙니다. 예를 들어, "Black Pearl"은 서버가 정확히 그러한 이름을 보낸 경우 매장 위치의 텍스트를 확인합니다. 필수의.
+- `itemType` - 그래픽 제품 0..65535: 예: 0x0F7A - Black Pearl, 0x0F51 - 단검. 판매자/아이템의 serial도 아니고 캐릭터의 body도 아닙니다. 음수 또는 65535보다 큰 숫자는 거부됩니다. 여기서 0xFFFF는 특정 graphic이며, 모든 상품의 마스크는 아닙니다.
+- `itemColor` — 제품 색상: 음수 또는 0xFFFF — 모두; 0 - 도색되지 않은 항목만 해당됩니다. 정확한 hue을 위해서는 0..65534를 사용하세요. 이 범위를 벗어나는 색상을 사용하지 마십시오. 양수 값은 ushort로 변환됩니다. 필수의.
+- `quantity` — 스택 수나 배낭에서 원하는 잔액이 아니라 수신된 한 매장 제안당 상품 UNITS 수입니다. 양성은 65535로 제한됩니다. 0/negative는 기본값에서 일치 규칙 type+color를 제거합니다. 그것은 “전체 수량”이 아닙니다. 필수의.
+- `price` — 전체 거래가 아닌 한 단위의 최대 가격입니다. 0/음수 – 가격 상한선이 없습니다. 플러스 한도보다 비싼 제품은 통과가 허용됩니다. 가격은 서버에서 거래되거나 변경되지 않습니다. 필수의.
+- `name` — PRODUCT 이름의 하위 문자열이며 대소문자를 구분하지 않습니다. 가장자리 공백이 제거되고 빈 줄 - 필터가 없습니다. 이는 판매자의 이름이나 목록의 이름이 아닙니다. 예를 들어, "Black Pearl"은 서버가 정확히 그러한 이름을 보낸 경우 매장 위치의 텍스트를 확인합니다. 필수의.
 
 <a name="uo-autobuyex-반환값"></a>
 ### 반환값
@@ -403,8 +514,8 @@ UO.AutoBuyEx(0x0F7A, -1, 1, 5, "");
 - 20 - 한 매장 응답에서 최대값이며, "수량을 20로 가져오세요"가 아닙니다. 5 — 단위당 가격, "Black Pearl" — 제품 이름의 하위 문자열입니다. 서버가 시약을 다르게 호출하는 경우 필터를 변경하거나 ""를 전달하십시오. 상품 부족, 돈 및 서버 규칙에 따라 결과가 결정됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AutoBuyEx(0x0F7A, 0, 20, 5, "Black Pearl");
     return null;
@@ -424,7 +535,7 @@ async Task<object?> RunScenarioAsync()
 [Shop 목록 / 매수 및 매도 목록](KO-Shop-Lists)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -441,7 +552,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         DisableReagentRule(0x0F7A);
         DisableReagentRule(0x0F84);
@@ -455,6 +566,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-autobuyex-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-autobuyex-uoautobuyexitemtype-itemcolor-quantity-price-name--uoautobuyexanyanyanyanyany"></a>
+#### `UO.AutoBuyEx(itemType, itemColor, quantity, price, name)` — `UO.AutoBuyEx(Any,Any,Any,Any,Any)`
+
+**매개변수:** `itemType` (Any), `itemColor` (Any), `quantity` (Any), `price` (Any), `name` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-6#helper-66e07c7a9ac06227).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](KO-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), Arg(1), Arg(2), Arg(3), Text(4))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(4)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "autobuyex":
+
+                    bridge.SetAutoBuyRule(Arg(0), Arg(1), Arg(2), Arg(3), Text(4)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-autosell"></a>
@@ -466,7 +606,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.AutoSell(object? arg0, object? arg1, object? arg2);
+void UO.AutoSell(object? itemType, object? itemColor, object? quantity);
 ```
 
 현재 Bad Newbie 프로필의 기본 기본 목록에서 자동 판매 규칙을 생성, 업데이트 또는 삭제합니다. 이 명령은 NPC 판매자 제안의 향후 처리를 구성합니다. 구매/판매를 말하지 않으며, 매장을 열지도 않고, 거래를 확인하지도 않습니다. 전체 절차: [스토어 목록](KO-Shop-Lists).
@@ -474,9 +614,9 @@ void UO.AutoSell(object? arg0, object? arg1, object? arg2);
 <a name="uo-autosell-매개변수"></a>
 ### 매개변수
 
-- `ItemType` - 그래픽 제품 0..65535: 예: 0x0F7A - Black Pearl, 0x0F51 - 단검. 판매자/아이템의 serial도 아니고 캐릭터의 body도 아닙니다. 음수 또는 65535보다 큰 숫자는 거부됩니다. 여기서 0xFFFF는 특정 graphic이며, 모든 상품의 마스크는 아닙니다.
-- `ItemColor` — 제품 색상: 음수 또는 0xFFFF — 모두; 0 - 도색되지 않은 항목만 해당됩니다. 정확한 hue을 위해서는 0..65534를 사용하세요. 이 범위를 벗어나는 색상을 사용하지 마십시오. 양수 값은 ushort로 변환됩니다. 필수의.
-- `Quantity` — 스택 수나 배낭에서 원하는 잔액이 아니라 수신된 한 매장 제안당 상품 UNITS 수입니다. 양성은 65535로 제한됩니다. 0/negative는 기본값에서 일치 규칙 type+color를 제거합니다. 그것은 “전체 수량”이 아닙니다. 필수의.
+- `itemType` - 그래픽 제품 0..65535: 예: 0x0F7A - Black Pearl, 0x0F51 - 단검. 판매자/아이템의 serial도 아니고 캐릭터의 body도 아닙니다. 음수 또는 65535보다 큰 숫자는 거부됩니다. 여기서 0xFFFF는 특정 graphic이며, 모든 상품의 마스크는 아닙니다.
+- `itemColor` — 제품 색상: 음수 또는 0xFFFF — 모두; 0 - 도색되지 않은 항목만 해당됩니다. 정확한 hue을 위해서는 0..65534를 사용하세요. 이 범위를 벗어나는 색상을 사용하지 마십시오. 양수 값은 ushort로 변환됩니다. 필수의.
+- `quantity` — 스택 수나 배낭에서 원하는 잔액이 아니라 수신된 한 매장 제안당 상품 UNITS 수입니다. 양성은 65535로 제한됩니다. 0/negative는 기본값에서 일치 규칙 type+color를 제거합니다. 그것은 “전체 수량”이 아닙니다. 필수의.
 
 <a name="uo-autosell-반환값"></a>
 ### 반환값
@@ -528,8 +668,8 @@ UO.AutoSell(0x0F51, -1, 1);
 - 0x1F03는 표준 graphic 로브의 예시이고, 0x0044는 hue의 예시입니다. 둘 다 귀하의 제품으로 교체하십시오. 5 — 가격이 아닌 단위; 최소 가격 및 이름 매개변수 Sell/AutoSell는 허용되지 않습니다. 서버는 판매 제안에 해당 품목을 포함해야 합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AutoSell(0x1F03, 0x0044, 5);
     return null;
@@ -549,7 +689,7 @@ async Task<object?> RunScenarioAsync()
 [Shop 목록 / 매수 및 매도 목록](KO-Shop-Lists)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -566,7 +706,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         RemoveSaleRule(0x0F51, -1);
         RemoveSaleRule(0x1F03, 0x0044);
@@ -580,6 +720,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-autosell-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-autosell-uoautosellitemtype-itemcolor-quantity--uoautosellanyanyany"></a>
+#### `UO.AutoSell(itemType, itemColor, quantity)` — `UO.AutoSell(Any,Any,Any)`
+
+**매개변수:** `itemType` (Any), `itemColor` (Any), `quantity` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-F#helper-fc46178a6c1a60e3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellRule`](KO-Runtime-Helpers-D#helper-d55f5268ccb2cbd3): `bridge.SetAutoSellRule(Arg(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "autosell":
+
+                    bridge.SetAutoSellRule(Arg(0), Arg(1), Arg(2)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-buy"></a>
@@ -591,11 +759,11 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.Buy(object? arg0);
-void UO.Buy(object? arg0, object? arg1);
-void UO.Buy(object? arg0, object? arg1, object? arg2);
-void UO.Buy(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.Buy(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+void UO.Buy(object? @type);
+void UO.Buy(object? @type, object? color);
+void UO.Buy(object? @type, object? color, object? quantity);
+void UO.Buy(object? @type, object? color, object? quantity, object? maxPrice);
+void UO.Buy(object? @type, object? color, object? quantity, object? maxPrice, object? name);
 ```
 
 현재 Bad Newbie 프로필의 기본 기본 목록에서 자동 구매 규칙을 생성, 업데이트 또는 삭제합니다. 이 명령은 NPC 판매자 제안의 향후 처리를 구성합니다. 구매/판매를 말하지 않으며, 매장을 열지도 않고, 거래를 확인하지도 않습니다. 전체 절차: [스토어 목록](KO-Shop-Lists).
@@ -659,8 +827,8 @@ UO.Buy(0x0F7A);
 - 20 - 한 매장 응답에서 최대값이며, "수량을 20로 가져오세요"가 아닙니다. 5 — 단위당 가격, "Black Pearl" — 제품 이름의 하위 문자열입니다. 서버가 시약을 다르게 호출하는 경우 필터를 변경하거나 ""를 전달하십시오. 상품 부족, 돈 및 서버 규칙에 따라 결과가 결정됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Buy(0x0F7A, 0, 20, 5, "Black Pearl");
     return null;
@@ -680,7 +848,7 @@ async Task<object?> RunScenarioAsync()
 [Shop 목록 / 매수 및 매도 목록](KO-Shop-Lists)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -697,7 +865,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         DisableReagentRule(0x0F7A);
         DisableReagentRule(0x0F84);
@@ -710,6 +878,129 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-buy-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-buy-uobuytype--uobuyany"></a>
+#### `UO.Buy(type)` — `UO.Buy(Any)`
+
+**매개변수:** `type` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-0#helper-0a3dd67c724297a1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](KO-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(4)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "buy":
+
+                    bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty);
+
+                    break;
+```
+
+<a name="uo-buy-uobuytype-color--uobuyanyany"></a>
+#### `UO.Buy(type, color)` — `UO.Buy(Any,Any)`
+
+**매개변수:** `type` (Any), `color` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-0#helper-0a3dd67c724297a1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](KO-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(4)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "buy":
+
+                    bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty);
+
+                    break;
+```
+
+<a name="uo-buy-uobuytype-color-quantity--uobuyanyanyany"></a>
+#### `UO.Buy(type, color, quantity)` — `UO.Buy(Any,Any,Any)`
+
+**매개변수:** `type` (Any), `color` (Any), `quantity` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-0#helper-0a3dd67c724297a1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](KO-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(4)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "buy":
+
+                    bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty);
+
+                    break;
+```
+
+<a name="uo-buy-uobuytype-color-quantity-maxprice--uobuyanyanyanyany"></a>
+#### `UO.Buy(type, color, quantity, maxPrice)` — `UO.Buy(Any,Any,Any,Any)`
+
+**매개변수:** `type` (Any), `color` (Any), `quantity` (Any), `maxPrice` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-0#helper-0a3dd67c724297a1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](KO-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(4)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "buy":
+
+                    bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty);
+
+                    break;
+```
+
+<a name="uo-buy-uobuytype-color-quantity-maxprice-name--uobuyanyanyanyanyany"></a>
+#### `UO.Buy(type, color, quantity, maxPrice, name)` — `UO.Buy(Any,Any,Any,Any,Any)`
+
+**매개변수:** `type` (Any), `color` (Any), `quantity` (Any), `maxPrice` (Any), `name` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-0#helper-0a3dd67c724297a1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](KO-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(4)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "buy":
+
+                    bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty);
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -778,8 +1069,8 @@ UO.ClearShopList();
 - 나머지 거래 규칙과 함께 붕대 구매 규칙을 제거합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AutoBuy(0x0E21, -1, 10);
     UO.ClearShopList();
@@ -800,7 +1091,7 @@ async Task<object?> RunScenarioAsync()
 [Shop 목록 / 매수 및 매도 목록](KO-Shop-Lists)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -817,7 +1108,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearShopList();
         UO.ClearShopList();
@@ -825,6 +1116,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearshoplist-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-clearshoplist-uoclearshoplist--uoclearshoplist"></a>
+#### `UO.ClearShopList()` — `UO.ClearShopList()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-8#helper-87168b9cbcf46ef5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearAutoShopRules`](KO-Runtime-Helpers-C#helper-c1920a4db418e1d5): `bridge.ClearAutoShopRules()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearshoplist":
+
+                    bridge.ClearAutoShopRules(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -898,8 +1216,8 @@ UO.Print("Delay ms: " + Convert.ToString(delay));
 - 프로필이 로드될 때 실제에는 65535가 포함되어야 합니다. Getter는 원래 인수 70000 대신 실제 제한된 값을 반환합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetAutoBuyDelay(70000);
     var actual = UO.GetAutoBuyDelay();
@@ -917,7 +1235,7 @@ async Task<object?> RunScenarioAsync()
 - 대기 시간이 0이라고 해서 작업이 완료되었음을 의미하는 것은 아닙니다. 거래 결과는 게임오브젝트를 확인하세요.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -934,7 +1252,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var current = UO.GetAutoBuyDelay();
         if (Truth(current == 0))
@@ -952,6 +1270,33 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getautobuydelay-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getautobuydelay-uogetautobuydelay--uogetautobuydelay"></a>
+#### `UO.GetAutoBuyDelay()` — `UO.GetAutoBuyDelay()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-E#helper-e39f6889d8a752f2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetAutoBuyDelay`](KO-Runtime-Helpers-2#helper-2218d689dd4a99fb): `bridge.GetAutoBuyDelay()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getautobuydelay":
+
+                    return new InjectionValue(bridge.GetAutoBuyDelay());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1025,8 +1370,8 @@ UO.Print("Delay ms: " + Convert.ToString(delay));
 - 프로필이 로드될 때 실제에는 65535가 포함되어야 합니다. Getter는 원래 인수 70000 대신 실제 제한된 값을 반환합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetAutoSellDelay(70000);
     var actual = UO.GetAutoSellDelay();
@@ -1044,7 +1389,7 @@ async Task<object?> RunScenarioAsync()
 - 대기 시간이 0이라고 해서 작업이 완료되었음을 의미하는 것은 아닙니다. 거래 결과는 게임오브젝트를 확인하세요.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1061,7 +1406,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var current = UO.GetAutoSellDelay();
         if (Truth(current == 0))
@@ -1080,6 +1425,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getautoselldelay-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getautoselldelay-uogetautoselldelay--uogetautoselldelay"></a>
+#### `UO.GetAutoSellDelay()` — `UO.GetAutoSellDelay()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-2#helper-2098720bb3eed1b3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetAutoSellDelay`](KO-Runtime-Helpers-3#helper-317a2f2f2d849370): `bridge.GetAutoSellDelay()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getautoselldelay":
+
+                    return new InjectionValue(bridge.GetAutoSellDelay());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getprice"></a>
@@ -1091,7 +1463,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-dynamic UO.GetPrice(object? arg0);
+dynamic UO.GetPrice(object? objID);
 ```
 
 serial 항목에 대해 클라이언트에게 알려진 Item.Price를 읽습니다.
@@ -1099,7 +1471,7 @@ serial 항목에 대해 클라이언트에게 알려진 Item.Price를 읽습니�
 <a name="uo-getprice-매개변수"></a>
 ### 매개변수
 
-- `ObjID` — self/backpack/lasttarget/저장된 객체의 객체 일련번호 또는 지원되는 이름입니다. 숫자 문자열과 0x 문자열은 런타임에 의해 해결됩니다.
+- `objID` — self/backpack/lasttarget/저장된 객체의 객체 일련번호 또는 지원되는 이름입니다. 숫자 문자열과 0x 문자열은 런타임에 의해 해결됩니다.
 
 <a name="uo-getprice-반환값"></a>
 ### 반환값
@@ -1154,8 +1526,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 누락된 항목은 0를 제공합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var price = UO.GetPrice(0);
     UO.Print(Convert.ToString(price));
@@ -1201,6 +1573,34 @@ class ScriptScenario
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getprice-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getprice-uogetpriceobjid--uogetpriceany"></a>
+#### `UO.GetPrice(objID)` — `UO.GetPrice(Any)`
+
+**매개변수:** `objID` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-E#helper-e2ce8e4784b7520d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPrice`](KO-Runtime-Helpers-E#helper-e858867fe568fe87): `bridge.GetPrice(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getprice":
+
+                    return new InjectionValue(bridge.GetPrice(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1286,8 +1686,8 @@ string ReadField(object? row, int index, string separator) { string[] fields = (
 - 사전 오픈 구매 제안에만 해당됩니다. 0x0E21 — 붕대, 5 — 최대 단가, 10 — 필수 수량. 첫 번째 적절한 위치를 차지합니다. 문장에서 정확한 serial를 읽습니다. 코드는 구매 자체를 시작하지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var rows = UO.GetShopList();
     for (int i = (int)(0); i <= ArrayLength(rows) - 1; i += (int)(1))
@@ -1335,7 +1735,7 @@ string ReadField(object? row, int index, string separator)
 [Shop 목록 / 매수 및 매도 목록](KO-Shop-Lists)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1352,7 +1752,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var available = CountOfferedType("0x0E21");
         if (Truth(available < 10))
@@ -1388,6 +1788,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getshoplist-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getshoplist-uogetshoplist--uogetshoplist"></a>
+#### `UO.GetShopList()` — `UO.GetShopList()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetShopList`](KO-Runtime-Helpers-3#helper-379443e621178acc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetShopList`](KO-Runtime-Helpers-B#helper-b861abcc841afd40): `bridge.GetShopList()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetShopList()
+
+            => new InjectionValue((bridge.GetShopList() ?? Array.Empty<string>()).Select(item => new InjectionValue(item)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-masspricemove"></a>
@@ -1400,9 +1827,9 @@ class ScriptScenario
 
 ```csharp
 void UO.MassPriceMove();
-void UO.MassPriceMove(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.MassPriceMove(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-void UO.MassPriceMove(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
+void UO.MassPriceMove(object? delay, object? quantity, object? @type, object? price);
+void UO.MassPriceMove(object? delay, object? quantity, object? @type, object? price, object? destination);
+void UO.MassPriceMove(object? delay, object? quantity, object? @type, object? price, object? destination, object? x, object? y, object? z);
 ```
 
 공급업체 재고의 자동 가격 책정을 통해 하나의 TYPE 품목을 대량으로 이전할 수 있습니다. 소스는 첫 번째 수동 전송에 의해 결정됩니다. 각 스택은 완전히 전송되며 하나의 항목으로 간주됩니다. 가격을 요청한 후 클라이언트는 응답하고 그 후에야 대기열을 계속합니다.
@@ -1477,8 +1904,8 @@ UO.Print("Drag one complete stack into your vendor bag");
 - X/Y/Z 누락: -1,-1,0. 대기열을 시작하려면 적절한 유형의 항목 하나를 수동으로 드래그합니다. 그것으로부터 원래의 가방이 결정됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddObject("vendor_bag");
     UO.MassPriceMove(500, 0, "0x0F7A", 250, "vendor_bag");
@@ -1498,7 +1925,7 @@ async Task<object?> RunScenarioAsync()
 - 호출되면 소스에서 적절한 샘플을 수동으로 끌어서 놓습니다. 서버가 배치를 거부하면 추가 요청이 중지됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1515,7 +1942,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var itemType = "0x0EED";
         var vendorBag = "0x40005678";
@@ -1542,6 +1969,166 @@ class ScriptScenario
 UO.MassPriceMove();
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-masspricemove-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-masspricemove-uomasspricemove--uomasspricemove"></a>
+#### `UO.MassPriceMove()` — `UO.MassPriceMove()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-6#helper-67208c850e822939).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](KO-Runtime-Helpers-3#helper-3e5bed6dcd51e7e1): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](KO-Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[4], true)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "masspricemove":
+
+                    if (arguments.Length == 0) bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0);
+
+                    else bridge.MassPriceMove(NumberConversions.ToInt(arguments[0]),
+
+                        NumberConversions.ToInt(arguments[1]), ResolveType(arguments[2]),
+
+                        NumberConversions.ToInt(arguments[3]),
+
+                        arguments.Length > 4 ? ResolveTransferDestination(arguments[4], true) : -1,
+
+                        arguments.Length > 5 ? NumberConversions.ToInt(arguments[5]) : -1,
+
+                        arguments.Length > 6 ? NumberConversions.ToInt(arguments[6]) : -1,
+
+                        arguments.Length > 7 ? NumberConversions.ToInt(arguments[7]) : 0);
+
+                    break;
+```
+
+<a name="uo-masspricemove-uomasspricemovedelay-quantity-type-price--uomasspricemoveanyanyanyany"></a>
+#### `UO.MassPriceMove(delay, quantity, type, price)` — `UO.MassPriceMove(Any,Any,Any,Any)`
+
+**매개변수:** `delay` (Any), `quantity` (Any), `type` (Any), `price` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-6#helper-67208c850e822939).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](KO-Runtime-Helpers-3#helper-3e5bed6dcd51e7e1): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](KO-Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[4], true)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "masspricemove":
+
+                    if (arguments.Length == 0) bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0);
+
+                    else bridge.MassPriceMove(NumberConversions.ToInt(arguments[0]),
+
+                        NumberConversions.ToInt(arguments[1]), ResolveType(arguments[2]),
+
+                        NumberConversions.ToInt(arguments[3]),
+
+                        arguments.Length > 4 ? ResolveTransferDestination(arguments[4], true) : -1,
+
+                        arguments.Length > 5 ? NumberConversions.ToInt(arguments[5]) : -1,
+
+                        arguments.Length > 6 ? NumberConversions.ToInt(arguments[6]) : -1,
+
+                        arguments.Length > 7 ? NumberConversions.ToInt(arguments[7]) : 0);
+
+                    break;
+```
+
+<a name="uo-masspricemove-uomasspricemovedelay-quantity-type-price-destination--uomasspricemoveanyanyanyanyany"></a>
+#### `UO.MassPriceMove(delay, quantity, type, price, destination)` — `UO.MassPriceMove(Any,Any,Any,Any,Any)`
+
+**매개변수:** `delay` (Any), `quantity` (Any), `type` (Any), `price` (Any), `destination` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-6#helper-67208c850e822939).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](KO-Runtime-Helpers-3#helper-3e5bed6dcd51e7e1): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](KO-Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[4], true)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "masspricemove":
+
+                    if (arguments.Length == 0) bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0);
+
+                    else bridge.MassPriceMove(NumberConversions.ToInt(arguments[0]),
+
+                        NumberConversions.ToInt(arguments[1]), ResolveType(arguments[2]),
+
+                        NumberConversions.ToInt(arguments[3]),
+
+                        arguments.Length > 4 ? ResolveTransferDestination(arguments[4], true) : -1,
+
+                        arguments.Length > 5 ? NumberConversions.ToInt(arguments[5]) : -1,
+
+                        arguments.Length > 6 ? NumberConversions.ToInt(arguments[6]) : -1,
+
+                        arguments.Length > 7 ? NumberConversions.ToInt(arguments[7]) : 0);
+
+                    break;
+```
+
+<a name="uo-masspricemove-uomasspricemovedelay-quantity-type-price-destination-x-y-z--uomasspricemoveanyanyanyanyanyanyanyany"></a>
+#### `UO.MassPriceMove(delay, quantity, type, price, destination, x, y, z)` — `UO.MassPriceMove(Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `delay` (Any), `quantity` (Any), `type` (Any), `price` (Any), `destination` (Any), `x` (Any), `y` (Any), `z` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-6#helper-67208c850e822939).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](KO-Runtime-Helpers-3#helper-3e5bed6dcd51e7e1): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](KO-Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[4], true)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "masspricemove":
+
+                    if (arguments.Length == 0) bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0);
+
+                    else bridge.MassPriceMove(NumberConversions.ToInt(arguments[0]),
+
+                        NumberConversions.ToInt(arguments[1]), ResolveType(arguments[2]),
+
+                        NumberConversions.ToInt(arguments[3]),
+
+                        arguments.Length > 4 ? ResolveTransferDestination(arguments[4], true) : -1,
+
+                        arguments.Length > 5 ? NumberConversions.ToInt(arguments[5]) : -1,
+
+                        arguments.Length > 6 ? NumberConversions.ToInt(arguments[6]) : -1,
+
+                        arguments.Length > 7 ? NumberConversions.ToInt(arguments[7]) : 0);
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-sell"></a>
@@ -1553,9 +2140,9 @@ UO.MassPriceMove();
 ### C# 시그니처
 
 ```csharp
-void UO.Sell(object? arg0);
-void UO.Sell(object? arg0, object? arg1);
-void UO.Sell(object? arg0, object? arg1, object? arg2);
+void UO.Sell(object? @type);
+void UO.Sell(object? @type, object? color);
+void UO.Sell(object? @type, object? color, object? quantity);
 ```
 
 현재 Bad Newbie 프로필의 기본 기본 목록에서 자동 판매 규칙을 생성, 업데이트 또는 삭제합니다. 이 명령은 NPC 판매자 제안의 향후 처리를 구성합니다. 구매/판매를 말하지 않으며, 매장을 열지도 않고, 거래를 확인하지도 않습니다. 전체 절차: [스토어 목록](KO-Shop-Lists).
@@ -1617,8 +2204,8 @@ UO.Sell(0x0F51);
 - 0x1F03는 표준 graphic 로브의 예시이고, 0x0044는 hue의 예시입니다. 둘 다 귀하의 제품으로 교체하십시오. 5 — 가격이 아닌 단위; 최소 가격 및 이름 매개변수 Sell/AutoSell는 허용되지 않습니다. 서버는 판매 제안에 해당 품목을 포함해야 합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Sell(0x1F03, 0x0044, 5);
     return null;
@@ -1638,7 +2225,7 @@ async Task<object?> RunScenarioAsync()
 [Shop 목록 / 매수 및 매도 목록](KO-Shop-Lists)
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1655,7 +2242,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         RemoveSaleRule(0x0F51, -1);
         RemoveSaleRule(0x1F03, 0x0044);
@@ -1669,6 +2256,80 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-sell-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-sell-uoselltype--uosellany"></a>
+#### `UO.Sell(type)` — `UO.Sell(Any)`
+
+**매개변수:** `type` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-A#helper-a6a019538844062c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellRule`](KO-Runtime-Helpers-D#helper-d55f5268ccb2cbd3): `bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "sell":
+
+                    bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1);
+
+                    break;
+```
+
+<a name="uo-sell-uoselltype-color--uosellanyany"></a>
+#### `UO.Sell(type, color)` — `UO.Sell(Any,Any)`
+
+**매개변수:** `type` (Any), `color` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-A#helper-a6a019538844062c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellRule`](KO-Runtime-Helpers-D#helper-d55f5268ccb2cbd3): `bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "sell":
+
+                    bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1);
+
+                    break;
+```
+
+<a name="uo-sell-uoselltype-color-quantity--uosellanyanyany"></a>
+#### `UO.Sell(type, color, quantity)` — `UO.Sell(Any,Any,Any)`
+
+**매개변수:** `type` (Any), `color` (Any), `quantity` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-A#helper-a6a019538844062c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellRule`](KO-Runtime-Helpers-D#helper-d55f5268ccb2cbd3): `bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "sell":
+
+                    bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1);
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-sendshopreply"></a>
@@ -1680,7 +2341,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.SendShopReply(object? arg0);
+void UO.SendShopReply(object? reply);
 ```
 
 NPC 판매자의 마지막 활성 제안으로 제품 선택을 보냅니다. 거래 방향은 NPC에서 구매하거나 그에게 판매하는 제안에 따라 결정됩니다.
@@ -1757,8 +2418,8 @@ string ReadField(object? row, int index, string separator) { string[] fields = (
 - BUY 제안에만 해당: 예산 30, 유형 0x0E21. 가격이 양수이고 남은 예산 범위 내인 경우 각 적격 품목에서 하나의 단위가 선택됩니다. 문자열은 |를 사용하여 연결됩니다. 하나의 SendShopReply는 전체 선택 항목을 보냅니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     double budget = 30;
     var reply = "";
@@ -1808,7 +2469,7 @@ string ReadField(object? row, int index, string separator)
 - 상점 창에서 수량을 미리 선택하세요. "accept"는 정확히 이 초안을 보냅니다. 게임 창을 닫으면 저장됩니다. 아무것도 선택하지 않으면 빈 응답이 전송됩니다. "1"은 serial 주체가 아닌 확인의 동의어입니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1825,7 +2486,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SendShopReply("accept");
         return null;
@@ -1855,6 +2516,32 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-sendshopreply-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-sendshopreply-uosendshopreplyreply--uosendshopreplyany"></a>
+#### `UO.SendShopReply(reply)` — `UO.SendShopReply(Any)`
+
+**매개변수:** `reply` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.SendShopReply`](KO-Runtime-Helpers-A#helper-ac096816286b3ce8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SendShopReply`](KO-Runtime-Helpers-F#helper-f2ddd7d7cdb30875): `bridge.SendShopReply(reply.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `reply.ToString()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void SendShopReply(InjectionValue reply) => bridge.SendShopReply(reply.ToString());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setautobuydelay"></a>
@@ -1866,7 +2553,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C# 시그니처
 
 ```csharp
-void UO.SetAutoBuyDelay(object? arg0);
+void UO.SetAutoBuyDelay(object? value);
 ```
 
 자동 구매 지연을 설정하고 현재 프로필을 저장합니다.
@@ -1874,7 +2561,7 @@ void UO.SetAutoBuyDelay(object? arg0);
 <a name="uo-setautobuydelay-매개변수"></a>
 ### 매개변수
 
-- `Value` — 필요한 밀리초 수입니다. 음수 값은 0로 제한되고, 65535보다 큰 값은 65535 수로 제한됩니다. 0는 추가 지연을 비활성화하지만 자동 거래 자체를 비활성화하지는 않습니다.
+- `value` — 필요한 밀리초 수입니다. 음수 값은 0로 제한되고, 65535보다 큰 값은 65535 수로 제한됩니다. 0는 추가 지연을 비활성화하지만 자동 거래 자체를 비활성화하지는 않습니다.
 
 <a name="uo-setautobuydelay-반환값"></a>
 ### 반환값
@@ -1928,8 +2615,8 @@ UO.Print(Convert.ToString(UO.GetAutoBuyDelay()));
 - 지연만 변경됩니다. 룰, 리스트, 일반 자동매매 스위치는 별도로 설정됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetAutoBuyDelay(0);
     var actual = UO.GetAutoBuyDelay();
@@ -1953,7 +2640,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 프로필이 로드되면 결과는 65535가 됩니다. 표준 지연으로 되돌리려면 3를 사용하여 명시적으로 setter를 호출하세요.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1970,7 +2657,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var requested = 70000;
         UO.SetAutoBuyDelay(requested);
@@ -1981,6 +2668,38 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setautobuydelay-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-setautobuydelay-uosetautobuydelayvalue--uosetautobuydelayany"></a>
+#### `UO.SetAutoBuyDelay(value)` — `UO.SetAutoBuyDelay(Any)`
+
+**매개변수:** `value` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-F#helper-f164857b005353fc).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyDelay`](KO-Runtime-Helpers-9#helper-96e0e556261c7083): `bridge.SetAutoBuyDelay(state.AutoBuyDelay)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "setautobuydelay":
+
+                    state.AutoBuyDelay = Math.Max(0, Arg(0));
+
+                    bridge.SetAutoBuyDelay(state.AutoBuyDelay);
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1993,7 +2712,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.SetAutoSellDelay(object? arg0);
+void UO.SetAutoSellDelay(object? value);
 ```
 
 자동 판매 지연을 설정하고 현재 프로필을 저장합니다.
@@ -2001,7 +2720,7 @@ void UO.SetAutoSellDelay(object? arg0);
 <a name="uo-setautoselldelay-매개변수"></a>
 ### 매개변수
 
-- `Value` — 필요한 밀리초 수입니다. 음수 값은 0로 제한되고, 65535보다 큰 값은 65535 수로 제한됩니다. 0는 추가 지연을 비활성화하지만 자동 거래 자체를 비활성화하지는 않습니다.
+- `value` — 필요한 밀리초 수입니다. 음수 값은 0로 제한되고, 65535보다 큰 값은 65535 수로 제한됩니다. 0는 추가 지연을 비활성화하지만 자동 거래 자체를 비활성화하지는 않습니다.
 
 <a name="uo-setautoselldelay-반환값"></a>
 ### 반환값
@@ -2055,8 +2774,8 @@ UO.Print(Convert.ToString(UO.GetAutoSellDelay()));
 - 지연만 변경됩니다. 룰, 리스트, 일반 자동매매 스위치는 별도로 설정됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetAutoSellDelay(0);
     var actual = UO.GetAutoSellDelay();
@@ -2080,7 +2799,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 프로필이 로드되면 결과는 65535가 됩니다. 표준 지연으로 되돌리려면 3를 사용하여 명시적으로 setter를 호출하세요.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2097,7 +2816,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var requested = 70000;
         UO.SetAutoSellDelay(requested);
@@ -2108,6 +2827,38 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setautoselldelay-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-setautoselldelay-uosetautoselldelayvalue--uosetautoselldelayany"></a>
+#### `UO.SetAutoSellDelay(value)` — `UO.SetAutoSellDelay(Any)`
+
+**매개변수:** `value` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-E#helper-e262adfdf2cca49b).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellDelay`](KO-Runtime-Helpers-3#helper-37b931df20630f69): `bridge.SetAutoSellDelay(state.AutoSellDelay)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "setautoselldelay":
+
+                    state.AutoSellDelay = Math.Max(0, Arg(0));
+
+                    bridge.SetAutoSellDelay(state.AutoSellDelay);
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2177,8 +2928,8 @@ UO.Shop();
 - ExecuteLegacyManualAlias는 브리지를 읽고 GetShopList는 "|"를 통해 행을 연결합니다. SystemMessage용. 판매자 메뉴가 열리지 않으며, 매수/매도가 이루어지지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Shop();
     UO.Print(UO.GetArrayLength(UO.GetShopList()));
@@ -2194,7 +2945,7 @@ async Task<object?> RunScenarioAsync()
 - 지정된 로컬 데이터만 수정하거나 표시합니다. 이 명령에는 서버 확인이 없습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2211,7 +2962,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Shop();
         UO.TextOpen();
@@ -2220,6 +2971,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-shop-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-shop-uoshop--uoshop"></a>
+#### `UO.Shop()` — `UO.Shop()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-4#helper-4d33b58c3cd2975f).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(string.Join(" | ", bridge.GetShopList()))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetShopList`](KO-Runtime-Helpers-B#helper-b861abcc841afd40): `bridge.GetShopList()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "shop": SystemMessage(string.Join(" | ", bridge.GetShopList())); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2232,8 +3009,8 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.VendorMenu(object? arg0);
-void UO.VendorMenu(object? arg0, object? arg1);
+void UO.VendorMenu(object? vendor);
+void UO.VendorMenu(object? menu, object? choice);
 ```
 
 판매자를 이용하거나 영구 메뉴훅을 등록합니다.
@@ -2298,8 +3075,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 하나의 인수는 브리지를 호출합니다.UseObject. 두 인수는 bridge.AddMenuHook(menu,choice,true)를 호출합니다. 여기서 true는 반복 가능한 후크를 의미합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.VendorMenu("Vendor", "Buy");
     return null;
@@ -2314,7 +3091,7 @@ async Task<object?> RunScenarioAsync()
 - 자동으로 구매하거나 판매하지 않습니다. 메뉴 열기 및 선택은 서버에 의해 결정됩니다. 등록된 후크는 취소될 때까지 일치하는 다음 메뉴에서 작동합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2331,7 +3108,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.VendorMenu("Vendor", "Buy");
         UO.Print(UO.MenuHookPresent());
@@ -2340,3 +3117,65 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-vendormenu-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-vendormenu-uovendormenuvendor--uovendormenuany"></a>
+#### `UO.VendorMenu(vendor)` — `UO.VendorMenu(Any)`
+
+**매개변수:** `vendor` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-3#helper-33895f859f1c4a3d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddMenuHook`](KO-Runtime-Helpers-6#helper-62800ff204dc86e1): `bridge.AddMenuHook(Text(0), Text(1), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](KO-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](KO-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "vendormenu":
+
+                    if (arguments.Length >= 2) bridge.AddMenuHook(Text(0), Text(1), true);
+
+                    else bridge.UseObject(Arg(0, bridge.LastTarget));
+
+                    break;
+```
+
+<a name="uo-vendormenu-uovendormenumenu-choice--uovendormenuanyany"></a>
+#### `UO.VendorMenu(menu, choice)` — `UO.VendorMenu(Any,Any)`
+
+**매개변수:** `menu` (Any), `choice` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-3#helper-33895f859f1c4a3d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddMenuHook`](KO-Runtime-Helpers-6#helper-62800ff204dc86e1): `bridge.AddMenuHook(Text(0), Text(1), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](KO-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](KO-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "vendormenu":
+
+                    if (arguments.Length >= 2) bridge.AddMenuHook(Text(0), Text(1), true);
+
+                    else bridge.UseObject(Arg(0, bridge.LastTarget));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

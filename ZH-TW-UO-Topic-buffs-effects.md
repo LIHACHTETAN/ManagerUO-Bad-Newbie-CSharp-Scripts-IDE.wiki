@@ -11,11 +11,11 @@
 |主題 |命令與解釋 |
 | --- | --- |
 | Buff Bar | [UO.GetBuffBarInfo](ZH-TW-UO-Topic-buffs-effects#uo-getbuffbarinfo) |
-| Poison | [UO.Poisoned](ZH-TW-UO-Topic-character-Part-3#uo-poisoned) |
-| Paralyze | [UO.Paralyzed](ZH-TW-UO-Topic-character-Part-3#uo-paralyzed) |
+| Poison | [UO.Poisoned](ZH-TW-UO-Topic-character-Part-4#uo-poisoned) |
+| Paralyze | [UO.Paralyzed](ZH-TW-UO-Topic-character-Part-4#uo-paralyzed) |
 | Frozen | [UO.Frozen](ZH-TW-UO-Topic-character#uo-frozen) |
 | Flying | [UO.Flying](ZH-TW-UO-Topic-character#uo-flying) |
-| 阻力 | [UO.GetResist](ZH-TW-UO-Topic-character-Part-2#uo-getresist) · [UO.GetPhysicalResist](ZH-TW-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.GetFireResist](ZH-TW-UO-Topic-character#uo-getfireresist) · [UO.GetColdResist](ZH-TW-UO-Topic-character#uo-getcoldresist) · [UO.GetPoisonResist](ZH-TW-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.GetEnergyResist](ZH-TW-UO-Topic-character#uo-getenergyresist) |
+| 阻力 | [UO.GetResist](ZH-TW-UO-Topic-character-Part-2#uo-getresist) · [UO.GetPhysicalResist](ZH-TW-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.GetFireResist](ZH-TW-UO-Topic-character-Part-2#uo-getfireresist) · [UO.GetColdResist](ZH-TW-UO-Topic-character#uo-getcoldresist) · [UO.GetPoisonResist](ZH-TW-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.GetEnergyResist](ZH-TW-UO-Topic-character#uo-getenergyresist) |
 
 <a id="все-команды-темы"></a>
 ## 所有主題命令
@@ -44,7 +44,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 
 ### UO.Paralyzed
 
-[參數、結果及所有場景](ZH-TW-UO-Topic-character-Part-3#uo-paralyzed)
+[參數、結果及所有場景](ZH-TW-UO-Topic-character-Part-4#uo-paralyzed)
 
 ```csharp
 var state = UO.Paralyzed();
@@ -135,8 +135,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - 大小反映了目前客戶端圖示。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var buffs = UO.GetBuffBarInfo();
     UO.Print(Convert.ToString(ArrayLength(buffs)));
@@ -184,3 +184,29 @@ class ScriptScenario
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getbuffbarinfo-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getbuffbarinfo-uogetbuffbarinfo--uogetbuffbarinfo"></a>
+#### `UO.GetBuffBarInfo()` — `UO.GetBuffBarInfo()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-02a5ab52bd6b37e4).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](ZH-TW-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetBuffBarInfo())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetBuffBarInfo`](ZH-TW-Runtime-Helpers-3#helper-37c73cf1b3760623): `bridge.GetBuffBarInfo()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getbuffbarinfo": return StringArray(bridge.GetBuffBarInfo());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

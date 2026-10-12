@@ -21,7 +21,7 @@ Wählen Sie, was Sie tun möchten. Der Katalog enthält echte Namen und Bedeutun
 - **Ich möchte die Fertigkeit auf einen Charakter übertragen:** [UseSkill](DE-UO-Topic-skills#uo-useskill) nimmt einen Namen an; Das Ziel bereitet WaitTargetObject separat vor.
 - **Ich möchte einen Bewegungszauber verwenden:** [Cast](DE-UO-Topic-magic#uo-cast) übernimmt den Namen aus [Zauberkatalog](DE-Spell-Catalog); Legen Sie für die Rune [Ziel](DE-UO-Topic-targeting#uo-waittargetobject) separat fest.
 - **Ich möchte den Flug überprüfen:** [Flying](DE-UO-Topic-character#uo-flying) liest den Status; [ToggleFly](DE-UO-Topic-character-Part-4#uo-togglefly) fordert den Wechsel an.
-- **Ich möchte mehrere Berühmtheiten gleichzeitig:** [FindNotoriety](DE-UO-Topic-search#uo-findnotoriety) erklärt die Maske 5|6; Cast akzeptiert solche Filter nicht.
+- **Ich möchte mehrere Berühmtheiten gleichzeitig:** [FindNotoriety](DE-UO-Topic-search-Part-2#uo-findnotoriety) erklärt die Maske 5|6; Cast akzeptiert solche Filter nicht.
 
 
 [Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [API](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes)

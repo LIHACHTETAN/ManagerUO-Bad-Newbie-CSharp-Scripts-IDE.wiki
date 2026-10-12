@@ -91,7 +91,7 @@ UO.Print(UO.GetArrayLength(abilities));
 ### Firmas de C#
 
 ```csharp
-void UO.Attack(object? arg0);
+void UO.Attack(object? objID);
 ```
 
 Dirige una solicitud de ataque a un serial específico. Adecuado cuando el objetivo ya ha sido seleccionado por el usuario o encontrado por otro equipo; Aquí no existe una búsqueda independiente por ropa/distancia.
@@ -99,8 +99,7 @@ Dirige una solicitud de ataque a un serial específico. Adecuado cuando el objet
 <a name="uo-attack-parámetros"></a>
 ### Parámetros
 
-- `id` — Serie mobile: int, cadena decimal/hexadecimal o nombre de objeto resoluble (por ejemplo, lasttarget o nombre AddObject). No graphic/type ni el nombre de la clase. Argumento requerido; 0 no es una orden para detener la pelea. Para seleccionar un objetivo sin su ID utilice el objetivo de búsqueda o de juego.
-- `ObjID` — Serie mobile: int, cadena decimal/hexadecimal o nombre de objeto resoluble (por ejemplo, lasttarget o nombre AddObject). No graphic/type ni el nombre de la clase. Argumento requerido; 0 no es una orden para detener la pelea. Para seleccionar un objetivo sin su ID utilice el objetivo de búsqueda o de juego.
+- `objID` — Serie mobile: int, cadena decimal/hexadecimal o nombre de objeto resoluble (por ejemplo, lasttarget o nombre AddObject). No graphic/type ni el nombre de la clase. Argumento requerido; 0 no es una orden para detener la pelea. Para seleccionar un objetivo sin su ID utilice el objetivo de búsqueda o de juego.
 
 <a name="uo-attack-valor-devuelto"></a>
 ### Valor devuelto
@@ -166,8 +165,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - FindMan devuelve serial y no ataca. La verificación IsDead se agrega por separado porque FindMan no tiene aliveOnly.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var enemy = UO.FindMan(5, 6, true, 4, -1, -1, false);
     if (Truth(enemy == 0))
@@ -195,7 +194,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - GetMobiles ya está ordenado por el =true más cercano. Si hay una pared delante del primer objetivo, se comprueba el siguiente; la presencia de visibleOnly no reemplaza por sí sola a CheckLOS. La verificación del servidor puede variar.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -212,7 +211,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var targets = UO.GetMobiles(8, 5, -1, 10, true, false, true, true);
         var i = 0;
@@ -236,6 +235,67 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-attack-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-attack-uoattackobjid--uoattackany"></a>
+#### `UO.Attack(objID)` — `UO.Attack(Any)`
+
+**Parámetros:** `objID` (Any/Integer/String)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-2#helper-2a86e37d17bcb40f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Attack`](ES-Runtime-Helpers-5#helper-518f157dcd908488): `bridge.Attack(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "attack": bridge.Attack(Arg(0)); return InjectionValue.Unit;
+```
+
+<a name="uo-attack-uoattackobjid--uoattackinteger"></a>
+#### `UO.Attack(objID)` — `UO.Attack(Integer)`
+
+**Parámetros:** `objID` (Any/Integer/String)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.Attack`](ES-Runtime-Helpers-9#helper-92d9eb895bcff1af).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Attack`](ES-Runtime-Helpers-5#helper-518f157dcd908488): `bridge.Attack(id)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public void Attack(int id) => bridge.Attack(id);
+```
+
+<a name="uo-attack-uoattackobjid--uoattackstring"></a>
+#### `UO.Attack(objID)` — `UO.Attack(String)`
+
+**Parámetros:** `objID` (Any/Integer/String)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.Attack`](ES-Runtime-Helpers-D#helper-d4ce478e011542e0).
+- [`InjectionScript.Runtime.InjectionApiUO.Attack`](ES-Runtime-Helpers-9#helper-92d9eb895bcff1af): `Attack(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ES-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public void Attack(string id) => Attack(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-attacknearest"></a>
@@ -247,15 +307,15 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-int UO.AttackNearest(object? arg0);
-int UO.AttackNearest(object? arg0, object? arg1);
-int UO.AttackNearest(object? arg0, object? arg1, object? arg2);
-int UO.AttackNearest(object? arg0, object? arg1, object? arg2, object? arg3);
-int UO.AttackNearest(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-int UO.AttackNearest(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-int UO.AttackNearest(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
-int UO.AttackNearest(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
-int UO.AttackNearest(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8);
+int UO.AttackNearest(object? notoriety);
+int UO.AttackNearest(object? notoriety, object? distance);
+int UO.AttackNearest(object? notoriety, object? distance, object? body);
+int UO.AttackNearest(object? notoriety, object? distance, object? body, object? maxZ);
+int UO.AttackNearest(object? notoriety, object? distance, object? body, object? maxZ, object? nearest);
+int UO.AttackNearest(object? notoriety, object? distance, object? body, object? maxZ, object? nearest, object? color);
+int UO.AttackNearest(object? notoriety, object? distance, object? body, object? maxZ, object? nearest, object? color, object? classMask);
+int UO.AttackNearest(object? notoriety, object? distance, object? body, object? maxZ, object? nearest, object? color, object? classMask, object? aliveOnly);
+int UO.AttackNearest(object? notoriety, object? distance, object? body, object? maxZ, object? nearest, object? color, object? classMask, object? aliveOnly, object? visibleOnly);
 ```
 
 Selecciona un objetivo de combate adecuado y se lo pasa al responsable del ataque. Los filtros limitan los caracteres aceptables; personalizado classMask establece la prioridad de equipo y clase, la opción más cercana dentro de una clase.
@@ -341,8 +401,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - maxZ=0 es útil para comparaciones estrictas de altura, pero puede cortar el objetivo en el escalón. visibleOnly no revisa la pared. Los nueve argumentos están firmados; devuelve ID, no true.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var status = "5|6";
     var radius = 8;
@@ -374,7 +434,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Gear es una función de usuario completamente reducida C#, no un comando separado UO. Las dos matrices en Gear (cuero, duelas) forman dos grupos requeridos. Agregar un tipo al cuero amplía las alternativas; No requiere usar dos prendas de cuero.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -391,7 +451,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var leather = Gear(0x13C4, 0x13C7);
         var staves = Gear(0x0DF0, 0x0E81);
@@ -457,8 +517,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Sólo cambia el orden de las etiquetas: no es necesario añadir nuevas tablas de ropa ni nombres al cliente. Para evitar recurrir a uno pesado, elimínelo de la prioridad.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var leather = Gear(0x13C4, 0x13C7);
     var staves = Gear(0x0DF0, 0x0E81);
@@ -485,6 +545,185 @@ dynamic Gear(params dynamic[] values)
 
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-attacknearest-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-attacknearest-uoattacknearestnotoriety--uoattacknearestany"></a>
+#### `UO.AttackNearest(notoriety)` — `UO.AttackNearest(Any)`
+
+**Parámetros:** `notoriety` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactAttackNearest(values))
+```
+
+<a name="uo-attacknearest-uoattacknearestnotoriety-distance--uoattacknearestanyany"></a>
+#### `UO.AttackNearest(notoriety, distance)` — `UO.AttackNearest(Any,Any)`
+
+**Parámetros:** `notoriety` (Any), `distance` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactAttackNearest(values))
+```
+
+<a name="uo-attacknearest-uoattacknearestnotoriety-distance-body--uoattacknearestanyanyany"></a>
+#### `UO.AttackNearest(notoriety, distance, body)` — `UO.AttackNearest(Any,Any,Any)`
+
+**Parámetros:** `notoriety` (Any), `distance` (Any), `body` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactAttackNearest(values))
+```
+
+<a name="uo-attacknearest-uoattacknearestnotoriety-distance-body-maxz--uoattacknearestanyanyanyany"></a>
+#### `UO.AttackNearest(notoriety, distance, body, maxZ)` — `UO.AttackNearest(Any,Any,Any,Any)`
+
+**Parámetros:** `notoriety` (Any), `distance` (Any), `body` (Any), `maxZ` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactAttackNearest(values))
+```
+
+<a name="uo-attacknearest-uoattacknearestnotoriety-distance-body-maxz-nearest--uoattacknearestanyanyanyanyany"></a>
+#### `UO.AttackNearest(notoriety, distance, body, maxZ, nearest)` — `UO.AttackNearest(Any,Any,Any,Any,Any)`
+
+**Parámetros:** `notoriety` (Any), `distance` (Any), `body` (Any), `maxZ` (Any), `nearest` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactAttackNearest(values))
+```
+
+<a name="uo-attacknearest-uoattacknearestnotoriety-distance-body-maxz-nearest-color--uoattacknearestanyanyanyanyanyany"></a>
+#### `UO.AttackNearest(notoriety, distance, body, maxZ, nearest, color)` — `UO.AttackNearest(Any,Any,Any,Any,Any,Any)`
+
+**Parámetros:** `notoriety` (Any), `distance` (Any), `body` (Any), `maxZ` (Any), `nearest` (Any), `color` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactAttackNearest(values))
+```
+
+<a name="uo-attacknearest-uoattacknearestnotoriety-distance-body-maxz-nearest-color-classmask--uoattacknearestanyanyanyanyanyanyany"></a>
+#### `UO.AttackNearest(notoriety, distance, body, maxZ, nearest, color, classMask)` — `UO.AttackNearest(Any,Any,Any,Any,Any,Any,Any)`
+
+**Parámetros:** `notoriety` (Any), `distance` (Any), `body` (Any), `maxZ` (Any), `nearest` (Any), `color` (Any), `classMask` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactAttackNearest(values))
+```
+
+<a name="uo-attacknearest-uoattacknearestnotoriety-distance-body-maxz-nearest-color-classmask-aliveonly--uoattacknearestanyanyanyanyanyanyanyany"></a>
+#### `UO.AttackNearest(notoriety, distance, body, maxZ, nearest, color, classMask, aliveOnly)` — `UO.AttackNearest(Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parámetros:** `notoriety` (Any), `distance` (Any), `body` (Any), `maxZ` (Any), `nearest` (Any), `color` (Any), `classMask` (Any), `aliveOnly` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactAttackNearest(values))
+```
+
+<a name="uo-attacknearest-uoattacknearestnotoriety-distance-body-maxz-nearest-color-classmask-aliveonly-visibleonly--uoattacknearestanyanyanyanyanyanyanyanyany"></a>
+#### `UO.AttackNearest(notoriety, distance, body, maxZ, nearest, color, classMask, aliveOnly, visibleOnly)` — `UO.AttackNearest(Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parámetros:** `notoriety` (Any), `distance` (Any), `body` (Any), `maxZ` (Any), `nearest` (Any), `color` (Any), `classMask` (Any), `aliveOnly` (Any), `visibleOnly` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactAttackNearest(values))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -553,8 +792,8 @@ UO.BandageSelf();
 - Primero verifique la conexión y luego envíe la acción; la llamada no espera al final del tratamiento.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Connected()))
     {
@@ -575,7 +814,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - El procedimiento sólo informa del uso del vendaje y no informa del éxito del tratamiento.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -592,7 +831,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyBandage();
         return null;
@@ -604,6 +843,54 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-bandageself-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-bandageself-uobandageself--uobandageself"></a>
+#### `UO.BandageSelf()` — `UO.BandageSelf()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.BandageSelf`](ES-Runtime-Helpers-2#helper-257a7a7130e3fa8e).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ES-Runtime-Helpers-8#helper-8060738c230a8785): `FindType(new InjectionValue(0x0e21), new InjectionValue(0), new InjectionValue("my"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetSelf`](ES-Runtime-Helpers-D#helper-d4c5fc651b84da08): `WaitTargetSelf()`.
+- [`InjectionScript.Runtime.InjectionApiUO.UseObject`](ES-Runtime-Helpers-6#helper-61f77dc98822ac2d): `UseObject(foundBandages)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ES-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("No bandages found.")`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public void BandageSelf()
+
+        {
+
+            var foundBandages = FindType(new InjectionValue(0x0e21), new InjectionValue(0), new InjectionValue("my"));
+
+            if (foundBandages != string.Empty)
+
+            {
+
+                WaitTargetSelf();
+
+                UseObject(foundBandages);
+
+            }
+
+            else
+
+                SystemMessage("No bandages found.");
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -617,7 +904,7 @@ class ScriptScenario
 
 ```csharp
 int UO.ClearClassMask();
-int UO.ClearClassMask(object? arg0);
+int UO.ClearClassMask(object? name);
 ```
 
 Elimina una regla de equipo personalizada o todas las reglas del tiempo de ejecución del script actual. Útil antes de reconfigurar conjuntos o deshabilitar la prioridad temporal.
@@ -684,8 +971,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - eliminado: número de reglas eliminadas. Se crea un nuevo conjunto en el mismo tiempo de ejecución, sin reiniciar el cliente.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetClassMask("старый_набор", 0x13B2);
     var removed = UO.ClearClassMask();
@@ -710,7 +997,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - No pase el nombre del control remoto: el resultado sería 0. -1 desactiva solo la ropa; Otros filtros siguen funcionando.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -727,7 +1014,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SetClassMask("по_одежде", 0x13C4);
         UO.ClearClassMask();
@@ -745,6 +1032,53 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearclassmask-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-clearclassmask-uoclearclassmask--uoclearclassmask"></a>
+#### `UO.ClearClassMask()` — `UO.ClearClassMask()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](ES-Runtime-Helpers-B#helper-b0630efda832f0ad).
+- [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](ES-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(null)`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+args => new InjectionValue(ClearClassMask(null))
+```
+
+<a name="uo-clearclassmask-uoclearclassmaskname--uoclearclassmaskany"></a>
+#### `UO.ClearClassMask(name)` — `UO.ClearClassMask(Any)`
+
+**Parámetros:** `name` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](ES-Runtime-Helpers-4#helper-40c20bfd791b7655).
+- [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](ES-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(ReadClassName(args[0]))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ReadClassName`](ES-Runtime-Helpers-F#helper-f745a2499208f808): `ReadClassName(args[0])`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+args => new InjectionValue(ClearClassMask(ReadClassName(args[0])))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getabilityid"></a>
@@ -756,7 +1090,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-int UO.GetAbilityID(object? arg0);
+int UO.GetAbilityID(object? abilityName);
 ```
 
 Resuelve el nombre de la habilidad del arma o la cadena numérica en el directorio del cliente ID.
@@ -813,8 +1147,8 @@ UO.Print(Convert.ToString(id));
 - La línea 1 atraviesa la ruta numérica del solucionador.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetAbilityID("1");
     UO.Print(Convert.ToString(id));
@@ -830,7 +1164,7 @@ async Task<object?> RunScenarioAsync()
 - Un nombre faltante devuelve 0.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -847,7 +1181,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.GetAbilityID("unknown-example-ability");
         UO.Print(Convert.ToString(id));
@@ -855,6 +1189,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getabilityid-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getabilityid-uogetabilityidabilityname--uogetabilityidstring"></a>
+#### `UO.GetAbilityID(abilityName)` — `UO.GetAbilityID(String)`
+
+**Parámetros:** `abilityName` (String)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetAbilityID`](ES-Runtime-Helpers-0#helper-0e5061fdd3cabbf7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveAbility`](ES-Runtime-Helpers-3#helper-3d375a1f8be97ca8): `bridge.ResolveAbility(abilityName)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetAbilityID(string abilityName) => bridge.ResolveAbility(abilityName);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -867,7 +1226,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-string UO.GetAbilityName(object? arg0);
+string UO.GetAbilityName(object? abilityId);
 ```
 
 Devuelve el nombre de la habilidad de un arma desde su directorio ID.
@@ -924,8 +1283,8 @@ UO.Print(name);
 - El nombre se devuelve según ID encontrado por el solucionador.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetAbilityID("Armor Ignore");
     if (Truth(id > 0))
@@ -947,7 +1306,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ID 0 devuelve una cadena de longitud 0.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -964,7 +1323,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var name = UO.GetAbilityName(0);
         UO.Print(Convert.ToString(Len(name)));
@@ -974,6 +1333,31 @@ class ScriptScenario
     int Len(object? value) => Convert.ToString(value)?.Length ?? 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getabilityname-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getabilityname-uogetabilitynameabilityid--uogetabilitynameinteger"></a>
+#### `UO.GetAbilityName(abilityId)` — `UO.GetAbilityName(Integer)`
+
+**Parámetros:** `abilityId` (Integer)
+
+**Resultado:** `string` / `String`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetAbilityName`](ES-Runtime-Helpers-9#helper-9002e05dbd940310).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetAbilityName`](ES-Runtime-Helpers-B#helper-b4d930f8bd468b22): `bridge.GetAbilityName(abilityId)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetAbilityName(int abilityId) => bridge.GetAbilityName(abilityId);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1046,8 +1430,8 @@ UO.Print(name);
 - Esta es una solicitud de activación, no una prueba de un ataque exitoso. La disponibilidad depende de las armas y las reglas del servidor.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetActiveAbility() == "0"))
     {
@@ -1069,7 +1453,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - La habilidad ID no es el arma o personaje serial. En primer lugar, se descarta la ausencia de una habilidad activa.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1086,7 +1470,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var name = UO.GetActiveAbility();
         if (Truth(name != "0"))
@@ -1101,6 +1485,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getactiveability-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getactiveability-uogetactiveability--uogetactiveability"></a>
+#### `UO.GetActiveAbility()` — `UO.GetActiveAbility()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-6#helper-6813cf6c5db7e5e1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetActiveAbility`](ES-Runtime-Helpers-5#helper-5f723db2a74adbab): `bridge.GetActiveAbility()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "getactiveability": return new InjectionValue(bridge.GetActiveAbility());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1171,8 +1580,8 @@ UO.Print(UO.GetArrayLength(abilities));
 - Bridge lee Player.Abilities, aplica el valor ((byte) y 0x7F), almacena ID positivo en el orden original. Devuelve el ID disponible, no el hecho del modo activo ni los nombres.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var abilities = UO.GetWeaponAbilities();
     if (Truth(UO.GetArrayLength(abilities) > 0))
@@ -1194,7 +1603,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Lee el estado local actual. No hay paquete, objetivo o actualización automática; las lecturas individuales pueden ver diferentes estados.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1211,7 +1620,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.GetWeaponAbilities();
         UO.Wait(500);
@@ -1222,6 +1631,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getweaponabilities-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getweaponabilities-uogetweaponabilities--uogetweaponabilities"></a>
+#### `UO.GetWeaponAbilities()` — `UO.GetWeaponAbilities()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetWeaponAbilities`](ES-Runtime-Helpers-A#helper-a8c34f17abe1edec).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWeaponAbilities`](ES-Runtime-Helpers-F#helper-f5a53279216a0ff4): `bridge.GetWeaponAbilities()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetWeaponAbilities() => new InjectionValue(
+
+            (bridge.GetWeaponAbilities() ?? Array.Empty<int>()).Select(value => new InjectionValue(value)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1234,7 +1670,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-int UO.IsWarMode(object? arg0);
+int UO.IsWarMode(object? objID);
 ```
 
 Comprueba la postura de lucha mobile.
@@ -1242,9 +1678,7 @@ Comprueba la postura de lucha mobile.
 <a name="uo-iswarmode-parámetros"></a>
 ### Parámetros
 
-- `id` — Obligatorio serial/ID de un objeto específico: int, cadena hexadecimal o alias self, backpack, lasttarget, lastobject, lastcontainer, último estado, elemento de búsqueda, último cadáver o nombre AddObject. Esto no es graphic/type. El nombre no especificado se resuelve en 0; el comando no abre ningún objetivo nuevo. El argumento es necesario; para usted, pase self.
-- `ObjID` — Obligatorio serial/ID de un objeto específico: int, cadena hexadecimal o alias self, backpack, lasttarget, lastobject, lastcontainer, último estado, elemento de búsqueda, último cadáver o nombre AddObject. Esto no es graphic/type. El nombre no especificado se resuelve en 0; el comando no abre ningún objetivo nuevo. El argumento es necesario; para usted, pase self.
-- `MobID` — Obligatorio serial/ID de un objeto específico: int, cadena hexadecimal o alias self, backpack, lasttarget, lastobject, lastcontainer, último estado, elemento de búsqueda, último cadáver o nombre AddObject. Esto no es graphic/type. El nombre no especificado se resuelve en 0; el comando no abre ningún objetivo nuevo. El argumento es necesario; para usted, pase self.
+- `objID` — Obligatorio serial/ID de un objeto específico: int, cadena hexadecimal o alias self, backpack, lasttarget, lastobject, lastcontainer, último estado, elemento de búsqueda, último cadáver o nombre AddObject. Esto no es graphic/type. El nombre no especificado se resuelve en 0; el comando no abre ningún objetivo nuevo. El argumento es necesario; para usted, pase self.
 
 <a name="uo-iswarmode-valor-devuelto"></a>
 ### Valor devuelto
@@ -1308,8 +1742,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - El resultado se refiere al campo InWarMode. Los datos se actualizan solo después de que el cliente recibe el estado apropiado.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.IsNPC(target)))
@@ -1383,6 +1817,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-iswarmode-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-iswarmode-uoiswarmodeobjid--uoiswarmodeany"></a>
+#### `UO.IsWarMode(objID)` — `UO.IsWarMode(Any)`
+
+**Parámetros:** `objID` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-9#helper-9a336a317d3ff622).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsWarMode`](ES-Runtime-Helpers-8#helper-873267b0dfd86703): `bridge.IsWarMode(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](ES-Runtime-Helpers-2#helper-2663962ee080d5f2): `WarMode()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "iswarmode": return new InjectionValue(arguments.Length > 0 ? bridge.IsWarMode(Arg(0)) : WarMode());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-lastattack"></a>
@@ -1454,8 +1915,8 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - Fuente de campo: puente.LastAttack. El comando no selecciona, usa ni ataca el objeto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.LastAttack();
     if (Truth(id != 0) && Truth(UO.Exists(id)))
@@ -1477,7 +1938,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Lee el estado local actual. No hay paquete, objetivo o actualización automática; las lecturas individuales pueden ver diferentes estados.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1494,7 +1955,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.LastAttack();
         UO.Wait(500);
@@ -1504,6 +1965,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lastattack-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-lastattack-uolastattack--uolastattack"></a>
+#### `UO.LastAttack()` — `UO.LastAttack()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-1#helper-14f65942d7eb6682).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](ES-Runtime-Helpers-5#helper-51dabedd8620f36b): `bridge.LastAttack`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "lastattack":
+
+                case "wartargetid": return new InjectionValue(bridge.LastAttack);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1516,8 +2004,8 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-int UO.SetClassMask(object? arg0, object? arg1);
-int UO.SetClassMask(object? arg0, object? arg1, object? arg2);
+int UO.SetClassMask(object? name, object? required);
+int UO.SetClassMask(object? name, object? required, object? forbidden);
 ```
 
 Crea o reemplaza una clase de equipo personalizada para classMask en UO.AttackNearest. Eliges un nombre y graphic/type cosas; No se requieren títulos de trabajo incorporados.
@@ -1596,8 +2084,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Gear es una función de usuario completamente reducida C#, no un comando separado UO. Las dos matrices en Gear (cuero, duelas) forman dos grupos requeridos. Agregar un tipo al cuero amplía las alternativas; No requiere usar dos prendas de cuero.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var leather = Gear(0x13C4, 0x13C7);
     var staves = Gear(0x0DF0, 0x0E81);
@@ -1643,7 +2131,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - declarar la variable requerida[1] crea dos elementos con índices 0 y 1. Los dos grupos anidados requieren torso Y arma; plano [torsoType,weaponType] significaría torso O arma.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1660,7 +2148,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         dynamic[] required = new dynamic[checked((int)(1) + 1)];
         dynamic[] torso = new dynamic[checked((int)(0) + 1)];
@@ -1705,6 +2193,52 @@ if (Truth(enemy != 0))
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setclassmask-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-setclassmask-uosetclassmaskname-required--uosetclassmaskanyany"></a>
+#### `UO.SetClassMask(name, required)` — `UO.SetClassMask(Any,Any)`
+
+**Parámetros:** `name` (Any), `required` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](ES-Runtime-Helpers-3#helper-301bc1ded0b9d173).
+- [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](ES-Runtime-Helpers-3#helper-3d406969f53fec95): `SetClassMask(args)`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+args => new InjectionValue(SetClassMask(args))
+```
+
+<a name="uo-setclassmask-uosetclassmaskname-required-forbidden--uosetclassmaskanyanyany"></a>
+#### `UO.SetClassMask(name, required, forbidden)` — `UO.SetClassMask(Any,Any,Any)`
+
+**Parámetros:** `name` (Any), `required` (Any), `forbidden` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](ES-Runtime-Helpers-3#helper-301bc1ded0b9d173).
+- [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](ES-Runtime-Helpers-3#helper-3d406969f53fec95): `SetClassMask(args)`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+args => new InjectionValue(SetClassMask(args))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setwarmode"></a>
@@ -1716,7 +2250,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### Firmas de C#
 
 ```csharp
-void UO.SetWarMode(object? arg0);
+void UO.SetWarMode(object? value);
 ```
 
 Solicita el modo combate o pacífico del personaje.
@@ -1724,7 +2258,7 @@ Solicita el modo combate o pacífico del personaje.
 <a name="uo-setwarmode-parámetros"></a>
 ### Parámetros
 
-- `Value` - 0 - modo pacífico; cualquier número entero distinto de cero es el modo de combate.
+- `value` - 0 - modo pacífico; cualquier número entero distinto de cero es el modo de combate.
 
 <a name="uo-setwarmode-valor-devuelto"></a>
 ### Valor devuelto
@@ -1773,8 +2307,8 @@ UO.SetWarMode(1);
 - WarMode pasa el modo a GameActions.ToggleWarMode: 0 lo deshabilita, cualquier valor distinto de cero lo habilita. Sin Jugador no hay acción.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetWarMode(0);
     return null;
@@ -1789,7 +2323,7 @@ async Task<object?> RunScenarioAsync()
 - Bridge envía la solicitud en la transmisión del juego. Se aplican las reglas del servidor; No hay espera de confirmación incorporada.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1806,7 +2340,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyMode(1);
         return null;
@@ -1819,6 +2353,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setwarmode-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-setwarmode-uosetwarmodevalue--uosetwarmodeany"></a>
+#### `UO.SetWarMode(value)` — `UO.SetWarMode(Any)`
+
+**Parámetros:** `value` (Any)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-6#helper-6ecae46e8bf2dcf7).
+- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](ES-Runtime-Helpers-5#helper-5d3d2d95f9f743bd): `WarMode(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "setwarmode": WarMode(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-specmove"></a>
@@ -1830,8 +2390,8 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-void UO.Specmove(object? arg0);
-void UO.Specmove(object? arg0, object? arg1);
+void UO.Specmove(object? direction);
+void UO.Specmove(object? direction, object? running);
 ```
 
 Envía una solicitud de un paso directamente al puente.
@@ -1890,8 +2450,8 @@ UO.Specmove(0);
 - ExecuteLegacyManualAlias llama a bridge.Step(dirección&7,ejecutando!=0), luego descarta el 1/0 devuelto. Este es un paso, no un camino hacia una coordenada.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Specmove(2, 1);
     return null;
@@ -1915,7 +2475,7 @@ Estos son límites de cliente estándar, no configuraciones definidas automátic
 Los pasos, las rutas, Follow, los controles del mouse/teclas y el mapa utilizan la cola compartida del personaje. Reemplazar la ruta, girar o ajustar la posición por parte del servidor no cancela la pausa restante después de la solicitud del paso. Después del retraso, no hay una ráfaga rápida para compensar los fotogramas perdidos. La espera de confirmación, los obstáculos y la mala comunicación pueden ralentizar el movimiento.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1932,7 +2492,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.GetX();
         UO.Specmove(2, 0);
@@ -1942,6 +2502,50 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-specmove-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-specmove-uospecmovedirection--uospecmoveany"></a>
+#### `UO.Specmove(direction)` — `UO.Specmove(Any)`
+
+**Parámetros:** `direction` (Any)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-B#helper-b8c13070340c2688).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Step`](ES-Runtime-Helpers-C#helper-c70034395d6b6275): `bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ES-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "specmove": bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0); break;
+```
+
+<a name="uo-specmove-uospecmovedirection-running--uospecmoveanyany"></a>
+#### `UO.Specmove(direction, running)` — `UO.Specmove(Any,Any)`
+
+**Parámetros:** `direction` (Any), `running` (Any)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-B#helper-b8c13070340c2688).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Step`](ES-Runtime-Helpers-C#helper-c70034395d6b6275): `bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ES-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "specmove": bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1954,7 +2558,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-int UO.UseAbility(object? arg0);
+int UO.UseAbility(object? abilityId);
 ```
 
 Solicita la habilidad disponible para el arma actual.
@@ -1962,7 +2566,6 @@ Solicita la habilidad disponible para el arma actual.
 <a name="uo-useability-parámetros"></a>
 ### Parámetros
 
-- `abilityName` — Nombre de la habilidad o int ID 1..AbilityData.Abilities.Length. Los nombres están normalizados: solo se almacenan y comparan letras/números en mayúsculas. El texto numérico significa ID.
 - `abilityId` — Nombre de la habilidad o int ID 1..AbilityData.Abilities.Length. Los nombres están normalizados: solo se almacenan y comparan letras/números en mayúsculas. El texto numérico significa ID.
 
 <a name="uo-useability-valor-devuelto"></a>
@@ -2013,8 +2616,8 @@ UO.Print(UO.UseAbility("Armor Ignore"));
 - La forma de cadena usa ResolveAbility; puente numérico inmediato.UseAbility. Enmascara a 0x80 de dos habilidades actuales y combina ID, luego llama a UsePrimaryAbility o UseSecondaryAbility.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var abilities = UO.GetWeaponAbilities();
     if (Truth(UO.GetArrayLength(abilities) > 0))
@@ -2036,7 +2639,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Esto es una aceptación de una solicitud local, no una confirmación de un golpe, gasto de maná o activación por parte del servidor. Los ID disponibles se leen GetWeaponAbilities, el nombre activo es GetActiveAbility.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2053,7 +2656,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.GetAbilityID("Armor Ignore");
         if (Truth(id > 0))
@@ -2069,6 +2672,57 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-useability-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-useability-uouseabilityabilityid--uouseabilityinteger"></a>
+#### `UO.UseAbility(abilityId)` — `UO.UseAbility(Integer)`
+
+**Parámetros:** `abilityId` (Integer/String)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](ES-Runtime-Helpers-4#helper-44a32e59a82edc3f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](ES-Runtime-Helpers-6#helper-64cbbf3b72112897): `bridge.UseAbility(abilityId)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int UseAbility(int abilityId) => bridge.UseAbility(abilityId);
+```
+
+<a name="uo-useability-uouseabilityabilityid--uouseabilitystring"></a>
+#### `UO.UseAbility(abilityId)` — `UO.UseAbility(String)`
+
+**Parámetros:** `abilityId` (Integer/String)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](ES-Runtime-Helpers-1#helper-1fe1ff4b641f859e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveAbility`](ES-Runtime-Helpers-3#helper-3d375a1f8be97ca8): `bridge.ResolveAbility(abilityName)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](ES-Runtime-Helpers-6#helper-64cbbf3b72112897): `bridge.UseAbility(abilityId)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int UseAbility(string abilityName)
+
+        {
+
+            int abilityId = bridge.ResolveAbility(abilityName);
+
+            return abilityId > 0 ? bridge.UseAbility(abilityId) : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2139,8 +2793,8 @@ UO.UsePrimaryAbility();
 - UsePrimaryAbility transmite GameActions.UsePrimaryAbility(_world) a través de Invoke. No se devuelve ningún cartel de aceptación; La capacidad activa se comprueba por separado.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.GetWeaponAbilities());
     UO.UsePrimaryAbility();
@@ -2156,7 +2810,7 @@ async Task<object?> RunScenarioAsync()
 - En los ejemplos, UO.Wait especifica solo una pausa del script; el final de la pausa no prueba que el servidor haya completado la solicitud.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2173,7 +2827,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.UsePrimaryAbility();
         UO.Print(UO.GetActiveAbility());
@@ -2181,6 +2835,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-useprimaryability-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-useprimaryability-uouseprimaryability--uouseprimaryability"></a>
+#### `UO.UsePrimaryAbility()` — `UO.UsePrimaryAbility()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-4#helper-47b70857e0a94d46).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UsePrimaryAbility`](ES-Runtime-Helpers-3#helper-300738f8b2e1d3f3): `bridge.UsePrimaryAbility()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "useprimaryability": bridge.UsePrimaryAbility(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2251,8 +2930,8 @@ UO.UseSecondaryAbility();
 - UseSecondaryAbility transmite GameActions.UseSecondaryAbility(_world) a través de Invoke. No se devuelve ningún cartel de aceptación; La capacidad activa se comprueba por separado.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.GetWeaponAbilities());
     UO.UseSecondaryAbility();
@@ -2268,7 +2947,7 @@ async Task<object?> RunScenarioAsync()
 - En los ejemplos, UO.Wait especifica solo una pausa del script; el final de la pausa no prueba que el servidor haya completado la solicitud.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2285,7 +2964,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.UseSecondaryAbility();
         UO.Print(UO.GetActiveAbility());
@@ -2293,6 +2972,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-usesecondaryability-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-usesecondaryability-uousesecondaryability--uousesecondaryability"></a>
+#### `UO.UseSecondaryAbility()` — `UO.UseSecondaryAbility()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-6#helper-6861951d616d7bd1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseSecondaryAbility`](ES-Runtime-Helpers-4#helper-4686b5dd3eb62057): `bridge.UseSecondaryAbility()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "usesecondaryability": bridge.UseSecondaryAbility(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2306,7 +3010,7 @@ class ScriptScenario
 
 ```csharp
 int UO.WarMode();
-void UO.WarMode(object? arg0);
+void UO.WarMode(object? mode);
 ```
 
 Lee o consulta el modo de combate del personaje.
@@ -2364,8 +3068,8 @@ UO.Print(active);
 - WarMode() lee Player.InWarMode localmente. WarMode(modo) llama a GameActions.ToggleWarMode con el modo seleccionado; sin Jugador la solicitud no se ejecuta.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.WarMode(1);
     UO.Wait(250);
@@ -2382,7 +3086,7 @@ async Task<object?> RunScenarioAsync()
 - No asigne el resultado de un formulario con un argumento a una variable. La relectura inmediata no es una confirmación en línea.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2399,7 +3103,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.WarMode();
         UO.WarMode(0);
@@ -2408,6 +3112,48 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-warmode-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-warmode-uowarmode--uowarmode"></a>
+#### `UO.WarMode()` — `UO.WarMode()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](ES-Runtime-Helpers-2#helper-2663962ee080d5f2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WarMode`](ES-Runtime-Helpers-0#helper-082bc053fa3c8409): `bridge.WarMode()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int WarMode() => bridge.WarMode();
+```
+
+<a name="uo-warmode-uowarmodemode--uowarmodeinteger"></a>
+#### `UO.WarMode(mode)` — `UO.WarMode(Integer)`
+
+**Parámetros:** `mode` (Integer)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](ES-Runtime-Helpers-5#helper-5d3d2d95f9f743bd).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WarMode`](ES-Runtime-Helpers-E#helper-e56382f78bba2379): `bridge.WarMode(mode)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public void WarMode(int mode) => bridge.WarMode(mode);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2480,8 +3226,8 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - Fuente de campo: puente.LastAttack. El comando no selecciona, usa ni ataca el objeto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.WarTargetID();
     if (Truth(id != 0) && Truth(UO.Exists(id)))
@@ -2503,7 +3249,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Lee el estado local actual. No hay paquete, objetivo o actualización automática; las lecturas individuales pueden ver diferentes estados.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2520,7 +3266,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.WarTargetID();
         UO.Wait(500);
@@ -2530,3 +3276,30 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-wartargetid-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-wartargetid-uowartargetid--uowartargetid"></a>
+#### `UO.WarTargetID()` — `UO.WarTargetID()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-2#helper-2c17583001bab319).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](ES-Runtime-Helpers-5#helper-51dabedd8620f36b): `bridge.LastAttack`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "lastattack":
+
+                case "wartargetid": return new InjectionValue(bridge.LastAttack);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

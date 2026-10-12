@@ -73,7 +73,7 @@ UO.WaitMenu("Craft", "Tools");
 ### C# 시그니처
 
 ```csharp
-void UO.AutoMenu(object? arg0, object? arg1);
+void UO.AutoMenu(object? prompt, object? choice);
 ```
 
 영구 메뉴 후크 등록: 적절한 캡션이 있는 서버 메뉴가 나타나면 클라이언트는 적절한 항목을 선택합니다. 호출은 메뉴를 열지 않으며 동기적으로 기다리지 않습니다.
@@ -130,8 +130,8 @@ UO.AutoMenu("Choose material", "Copper");
 - 하위 문자열은 대소문자를 구분하지 않고 비교됩니다. 후크는 후속 일치 메뉴에도 영향을 미칩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var menuCaption = "choose color";
     var itemCaption = "blue";
@@ -149,7 +149,7 @@ async Task<object?> RunScenarioAsync()
 - 메뉴가 나타나기 전에 다른 스크립트 작업을 수행할 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -166,7 +166,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AutoMenu("Choose material", "Iron");
         UO.CancelMenu();
@@ -174,6 +174,36 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-automenu-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-automenu-uoautomenuprompt-choice--uoautomenuanyany"></a>
+#### `UO.AutoMenu(prompt, choice)` — `UO.AutoMenu(Any,Any)`
+
+**매개변수:** `prompt` (Any), `choice` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-B#helper-b5a1aaeac4db1917).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddMenuHook`](KO-Runtime-Helpers-6#helper-62800ff204dc86e1): `bridge.AddMenuHook(arguments[0].ToString(), arguments[1].ToString(), true)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "automenu":
+
+                    if (arguments.Length >= 2) bridge.AddMenuHook(arguments[0].ToString(), arguments[1].ToString(), true);
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -242,8 +272,8 @@ UO.CancelAllMenuHooks();
 - 후크는 즉시 제거됩니다. 미래에 일치하는 메뉴는 더 이상 자동으로 선택되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AutoMenu("Choose material", "Iron");
     UO.CancelAllMenuHooks();
@@ -259,7 +289,7 @@ async Task<object?> RunScenarioAsync()
 - 첫 번째 명령은 후크를 제거합니다. 두 번째는 열려 있는 이전 메뉴를 별도로 취소합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -276,7 +306,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.CancelAllMenuHooks();
         UO.CloseMenu();
@@ -284,6 +314,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cancelallmenuhooks-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-cancelallmenuhooks-uocancelallmenuhooks--uocancelallmenuhooks"></a>
+#### `UO.CancelAllMenuHooks()` — `UO.CancelAllMenuHooks()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-5#helper-5d0fb477b04eb64e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMenuHooks`](KO-Runtime-Helpers-4#helper-4093f957f4a9f620): `bridge.ClearMenuHooks()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "cancelallmenuhooks": bridge.ClearMenuHooks(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -352,8 +407,8 @@ UO.CancelMenu();
 - 후크는 즉시 제거됩니다. 미래에 일치하는 메뉴는 더 이상 자동으로 선택되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AutoMenu("Choose material", "Iron");
     UO.CancelMenu();
@@ -369,7 +424,7 @@ async Task<object?> RunScenarioAsync()
 - 첫 번째 명령은 후크를 제거합니다. 두 번째는 열려 있는 이전 메뉴를 별도로 취소합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -386,7 +441,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.CancelMenu();
         UO.CloseMenu();
@@ -394,6 +449,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cancelmenu-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-cancelmenu-uocancelmenu--uocancelmenu"></a>
+#### `UO.CancelMenu()` — `UO.CancelMenu()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-6#helper-6b8a413e6e01e9de).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMenuHooks`](KO-Runtime-Helpers-4#helper-4093f957f4a9f620): `bridge.ClearMenuHooks()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "cancelmenu": bridge.ClearMenuHooks(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -462,8 +542,8 @@ UO.ClearContextMenu();
 - 스냅샷을 읽은 후 로컬 컨텍스트 메뉴를 제거합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var entries = UO.GetContextMenu();
     UO.ClearContextMenu();
@@ -479,7 +559,7 @@ async Task<object?> RunScenarioAsync()
 - 빈 세트를 지우는 것은 허용되며 새 설정을 생성하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -496,7 +576,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearContextMenu();
         UO.ClearContextMenu();
@@ -504,6 +584,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearcontextmenu-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-clearcontextmenu-uoclearcontextmenu--uoclearcontextmenu"></a>
+#### `UO.ClearContextMenu()` — `UO.ClearContextMenu()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-F#helper-fcfa5ca733504de5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearContextMenu`](KO-Runtime-Helpers-1#helper-1fe5ea627519f4a1): `bridge.ClearContextMenu()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearcontextmenu": bridge.ClearContextMenu(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -572,8 +677,8 @@ UO.CloseMenu();
 - 자동 선택과 메뉴 열기는 별도의 명령으로 처리됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.CancelAllMenuHooks();
     UO.CloseMenu();
@@ -589,7 +694,7 @@ async Task<object?> RunScenarioAsync()
 - 메뉴를 취소한 후에도 목록의 스냅샷은 항목에 저장됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -606,7 +711,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetLastMenuItems();
         UO.Print(Convert.ToString(ArrayLength(items)));
@@ -617,6 +722,31 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-closemenu-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-closemenu-uoclosemenu--uoclosemenu"></a>
+#### `UO.CloseMenu()` — `UO.CloseMenu()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-2#helper-2101e20177ad39a6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseMenu`](KO-Runtime-Helpers-7#helper-75da68b15225de74): `bridge.CloseMenu()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "closemenu": bridge.CloseMenu(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -629,7 +759,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.ConsoleEntryReply(object? arg0);
+void UO.ConsoleEntryReply(object? text);
 ```
 
 MessageManager.SendServerPromptResponse를 통해 활성 서버 프롬프트에 텍스트로 응답합니다.
@@ -637,7 +767,7 @@ MessageManager.SendServerPromptResponse를 통해 활성 서버 프롬프트에 
 <a name="uo-consoleentryreply-매개변수"></a>
 ### 매개변수
 
-- `Text` — 문자열로 변환할 값입니다. 빈 문자열이 빈 응답으로 전송됩니다.
+- `text` — 문자열로 변환할 값입니다. 빈 문자열이 빈 응답으로 전송됩니다.
 
 <a name="uo-consoleentryreply-반환값"></a>
 ### 반환값
@@ -685,8 +815,8 @@ UO.ConsoleEntryReply("reply");
 - 빈 텍스트는 빈 응답으로 관리자에게 전송됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ConsoleEntryReply("");
     return null;
@@ -701,7 +831,7 @@ async Task<object?> RunScenarioAsync()
 - 변수 이름은 선택한 서버 프롬프트 형식에 영향을 주지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -718,7 +848,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var reply = "New item name";
         UO.ConsoleEntryReply(reply);
@@ -726,6 +856,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-consoleentryreply-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-consoleentryreply-uoconsoleentryreplytext--uoconsoleentryreplyany"></a>
+#### `UO.ConsoleEntryReply(text)` — `UO.ConsoleEntryReply(Any)`
+
+**매개변수:** `text` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-B#helper-b4d790a925d5619c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ReplyServerPrompt`](KO-Runtime-Helpers-F#helper-fa1dd6bd15c9fbeb): `bridge.ReplyServerPrompt(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "consoleentryreply":
+
+                case "consoleentryunicodereply": bridge.ReplyServerPrompt(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -738,7 +896,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.ConsoleEntryUnicodeReply(object? arg0);
+void UO.ConsoleEntryUnicodeReply(object? text);
 ```
 
 MessageManager.SendServerPromptResponse를 통해 활성 서버 프롬프트에 텍스트로 응답합니다.
@@ -746,7 +904,7 @@ MessageManager.SendServerPromptResponse를 통해 활성 서버 프롬프트에 
 <a name="uo-consoleentryunicodereply-매개변수"></a>
 ### 매개변수
 
-- `Text` — 문자열로 변환할 값입니다. 빈 문자열이 빈 응답으로 전송됩니다.
+- `text` — 문자열로 변환할 값입니다. 빈 문자열이 빈 응답으로 전송됩니다.
 
 <a name="uo-consoleentryunicodereply-반환값"></a>
 ### 반환값
@@ -794,8 +952,8 @@ UO.ConsoleEntryUnicodeReply("reply");
 - 빈 텍스트는 빈 응답으로 관리자에게 전송됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ConsoleEntryUnicodeReply("");
     return null;
@@ -810,7 +968,7 @@ async Task<object?> RunScenarioAsync()
 - 변수 이름은 선택한 서버 프롬프트 형식에 영향을 주지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -827,7 +985,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var reply = "New item name";
         UO.ConsoleEntryUnicodeReply(reply);
@@ -835,6 +993,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-consoleentryunicodereply-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-consoleentryunicodereply-uoconsoleentryunicodereplytext--uoconsoleentryunicodereplyany"></a>
+#### `UO.ConsoleEntryUnicodeReply(text)` — `UO.ConsoleEntryUnicodeReply(Any)`
+
+**매개변수:** `text` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-C#helper-c42afa26aa1b7747).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ReplyServerPrompt`](KO-Runtime-Helpers-F#helper-fa1dd6bd15c9fbeb): `bridge.ReplyServerPrompt(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "consoleentryreply":
+
+                case "consoleentryunicodereply": bridge.ReplyServerPrompt(Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -931,7 +1117,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - 메뉴 모델을 지워도 저장된 배열은 사라지지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -948,7 +1134,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var entries = UO.GetContextMenu();
         UO.ClearContextMenu();
@@ -959,6 +1145,32 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getcontextmenu-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getcontextmenu-uogetcontextmenu--uogetcontextmenu"></a>
+#### `UO.GetContextMenu()` — `UO.GetContextMenu()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-5#helper-5b1e5fe065df28d0).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](KO-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetContextMenu())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetContextMenu`](KO-Runtime-Helpers-5#helper-5aa8284336e1c877): `bridge.GetContextMenu()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getcontextmenu": return StringArray(bridge.GetContextMenu());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1034,8 +1246,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - 인덱스 0는 크기를 확인한 후에만 읽습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var items = UO.GetLastMenuItems();
     if (Truth(ArrayLength(items) > 0))
@@ -1058,7 +1270,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 서버 메뉴를 취소한 후에도 어레이는 계속 사용 가능합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1075,7 +1287,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetLastMenuItems();
         UO.CloseMenu();
@@ -1086,6 +1298,32 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getlastmenuitems-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getlastmenuitems-uogetlastmenuitems--uogetlastmenuitems"></a>
+#### `UO.GetLastMenuItems()` — `UO.GetLastMenuItems()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-D#helper-d43a5d5e58f4574b).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](KO-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetLastMenuItems())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastMenuItems`](KO-Runtime-Helpers-E#helper-e9ab1447f350d576): `bridge.GetLastMenuItems()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getlastmenuitems": return StringArray(bridge.GetLastMenuItems());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1098,7 +1336,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-dynamic UO.GetMenuItems(object? arg0);
+dynamic UO.GetMenuItems(object? caption);
 ```
 
 이미 열려 있는 기존 서버 메뉴의 항목을 읽어옵니다.
@@ -1106,7 +1344,7 @@ dynamic UO.GetMenuItems(object? arg0);
 <a name="uo-getmenuitems-매개변수"></a>
 ### 매개변수
 
-- `Caption` — 이전 서버 메뉴 제목의 하위 문자열입니다. OrdinalIgnoreCase을 검색하세요. 빈 줄은 모든 헤더와 일치합니다.
+- `caption` — 이전 서버 메뉴 제목의 하위 문자열입니다. OrdinalIgnoreCase을 검색하세요. 빈 줄은 모든 헤더와 일치합니다.
 
 <a name="uo-getmenuitems-반환값"></a>
 ### 반환값
@@ -1161,8 +1399,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - 인덱스 0는 크기를 확인한 후에만 읽습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var items = UO.GetMenuItems("");
     if (Truth(ArrayLength(items) > 0))
@@ -1185,7 +1423,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 서버 메뉴를 취소한 후에도 어레이는 계속 사용 가능합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1202,7 +1440,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetMenuItems("");
         UO.CloseMenu();
@@ -1213,6 +1451,33 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmenuitems-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getmenuitems-uogetmenuitemscaption--uogetmenuitemsany"></a>
+#### `UO.GetMenuItems(caption)` — `UO.GetMenuItems(Any)`
+
+**매개변수:** `caption` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-6#helper-6d2cfed2c462cfe9).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](KO-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetMenuItems(Text(0), false))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMenuItems`](KO-Runtime-Helpers-0#helper-007451697e3063b0): `bridge.GetMenuItems(Text(0), false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getmenuitems": return StringArray(bridge.GetMenuItems(Text(0), false));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1225,7 +1490,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-dynamic UO.GetMenuItemsEx(object? arg0);
+dynamic UO.GetMenuItemsEx(object? caption);
 ```
 
 이미 열려 있는 기존 서버 메뉴의 항목을 읽어옵니다.
@@ -1233,7 +1498,7 @@ dynamic UO.GetMenuItemsEx(object? arg0);
 <a name="uo-getmenuitemsex-매개변수"></a>
 ### 매개변수
 
-- `Caption` — 이전 서버 메뉴 제목의 하위 문자열입니다. OrdinalIgnoreCase을 검색하세요. 빈 줄은 모든 헤더와 일치합니다.
+- `caption` — 이전 서버 메뉴 제목의 하위 문자열입니다. OrdinalIgnoreCase을 검색하세요. 빈 줄은 모든 헤더와 일치합니다.
 
 <a name="uo-getmenuitemsex-반환값"></a>
 ### 반환값
@@ -1288,8 +1553,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - 인덱스 0는 크기를 확인한 후에만 읽습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var items = UO.GetMenuItemsEx("");
     if (Truth(ArrayLength(items) > 0))
@@ -1312,7 +1577,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 서버 메뉴를 취소한 후에도 어레이는 계속 사용 가능합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1329,7 +1594,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetMenuItemsEx("");
         UO.CloseMenu();
@@ -1340,6 +1605,33 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getmenuitemsex-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-getmenuitemsex-uogetmenuitemsexcaption--uogetmenuitemsexany"></a>
+#### `UO.GetMenuItemsEx(caption)` — `UO.GetMenuItemsEx(Any)`
+
+**매개변수:** `caption` (Any)
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-F#helper-fba3d54c9d334e2a).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](KO-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetMenuItems(Text(0), true))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMenuItems`](KO-Runtime-Helpers-0#helper-007451697e3063b0): `bridge.GetMenuItems(Text(0), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "getmenuitemsex": return StringArray(bridge.GetMenuItems(Text(0), true));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1409,8 +1701,8 @@ UO.Print(UO.MenuHookPresent());
 - 등록된 메뉴 후크의 존재를 읽습니다. 메뉴를 기다리지 않고, 서버 검프를 확인하지 않으며, Hook을 소모하지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.WaitMenu("Craft", "Tools");
     UO.Print(UO.MenuHookPresent());
@@ -1426,7 +1718,7 @@ async Task<object?> RunScenarioAsync()
 - 현재 로컬 상태를 읽습니다. 패키지, 대상 또는 자동 업데이트가 없습니다. 개별 읽기에서는 다른 상태가 나타날 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1443,7 +1735,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.MenuHookPresent();
         UO.Wait(500);
@@ -1454,6 +1746,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-menuhookpresent-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-menuhookpresent-uomenuhookpresent--uomenuhookpresent"></a>
+#### `UO.MenuHookPresent()` — `UO.MenuHookPresent()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-0#helper-0f0f8a149464c280).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MenuHookPresent`](KO-Runtime-Helpers-5#helper-5cac47b67425f76b): `bridge.MenuHookPresent()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "menuhookpresent": return new InjectionValue(bridge.MenuHookPresent());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1523,8 +1840,8 @@ UO.Print(UO.MenuPresent());
 - MenuPresent가 WaitingMenu에게 직접 전화를 겁니다. GetGumpsCount, 컨텍스트 메뉴, 등록된 Hook을 확인하지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.MenuPresent()))
     {
@@ -1545,7 +1862,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 현재 로컬 상태를 읽습니다. 패키지, 대상 또는 자동 업데이트가 없습니다. 개별 읽기에서는 다른 상태가 나타날 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1562,7 +1879,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.MenuPresent();
         UO.Wait(500);
@@ -1573,6 +1890,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-menupresent-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-menupresent-uomenupresent--uomenupresent"></a>
+#### `UO.MenuPresent()` — `UO.MenuPresent()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-D#helper-d6f4fb62dbe5bb03).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MenuPresent`](KO-Runtime-Helpers-0#helper-076caedfd3dc2711): `bridge.MenuPresent()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "menupresent": return new InjectionValue(bridge.MenuPresent());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1585,7 +1927,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.RequestContextMenu(object? arg0);
+void UO.RequestContextMenu(object? objID);
 ```
 
 개체의 상황에 맞는 메뉴를 요청합니다.
@@ -1593,9 +1935,7 @@ void UO.RequestContextMenu(object? arg0);
 <a name="uo-requestcontextmenu-매개변수"></a>
 ### 매개변수
 
-- `id` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
-- `ObjID` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
-- `serialOrName` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `objID` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
 
 <a name="uo-requestcontextmenu-반환값"></a>
 ### 반환값
@@ -1650,8 +1990,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 브리지 통화 GameActions.OpenPopupMenu. 답변은 별도로 저장되어 GetContextMenu로 읽혀집니다. 이 명령은 메뉴 표시줄을 선택하지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("self");
     if (Truth(UO.Exists(id)))
@@ -1673,7 +2013,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1690,7 +2030,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyToLoaded(UO.GetSerial("lasttarget"));
         return null;
@@ -1708,6 +2048,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-requestcontextmenu-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-requestcontextmenu-uorequestcontextmenuobjid--uorequestcontextmenuany"></a>
+#### `UO.RequestContextMenu(objID)` — `UO.RequestContextMenu(Any)`
+
+**매개변수:** `objID` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-6#helper-64030c7faa9d8334).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestContextMenu`](KO-Runtime-Helpers-D#helper-d8aa8bddee0bd98d): `bridge.RequestContextMenu(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "requestcontextmenu": bridge.RequestContextMenu(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setcontextmenuhook"></a>
@@ -1719,7 +2085,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.SetContextMenuHook(object? arg0, object? arg1);
+void UO.SetContextMenuHook(object? menuID, object? entryNumber);
 ```
 
 상황에 맞는 메뉴 항목의 일회성 선택을 등록합니다.
@@ -1727,8 +2093,8 @@ void UO.SetContextMenuHook(object? arg0, object? arg1);
 <a name="uo-setcontextmenuhook-매개변수"></a>
 ### 매개변수
 
-- `MenuID` — 메뉴 개체의 일련 번호이며 uint로 축소되었습니다. 0는 어떤 serial에도 적합합니다. 이것은 서버 검프 ID가 아닙니다.
-- `EntryNumber` — 영점 인덱스; 음수 값은 보류 중인 컨텍스트 후크를 비활성화합니다. 0..GetArrayLength(UO.GetContextMenu())-1.
+- `menuID` — 메뉴 개체의 일련 번호이며 uint로 축소되었습니다. 0는 어떤 serial에도 적합합니다. 이것은 서버 검프 ID가 아닙니다.
+- `entryNumber` — 영점 인덱스; 음수 값은 보류 중인 컨텍스트 후크를 비활성화합니다. 0..GetArrayLength(UO.GetContextMenu())-1.
 
 <a name="uo-setcontextmenuhook-반환값"></a>
 ### 반환값
@@ -1777,8 +2143,8 @@ UO.SetContextMenuHook(0, 0);
 - Bridge는 데이터를 _manager.SetContextMenuHook로 전달하며, 여기에 _contextMenuSerial/_contextMenuEntry가 저장됩니다. ProcessMenuHooks 핸들러는 일치하는 기존 컨텍스트 메뉴를 기다립니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetSerial("lasttarget");
     UO.SetContextMenuHook(UO.Hex2Int(id), 0);
@@ -1795,7 +2161,7 @@ async Task<object?> RunScenarioAsync()
 - SelectYokoItem가 성공하면 필드가 0/-1로 지워집니다. 이 설정자는 메뉴를 요청하지 않습니다. RequestContextMenu만 사용하세요. 호출 자체는 서버 작업을 차단하거나 확인하지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1812,7 +2178,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SetContextMenuHook(0, -1);
         UO.Print(UO.GetContextMenu());
@@ -1820,6 +2186,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setcontextmenuhook-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-setcontextmenuhook-uosetcontextmenuhookmenuid-entrynumber--uosetcontextmenuhookanyany"></a>
+#### `UO.SetContextMenuHook(menuID, entryNumber)` — `UO.SetContextMenuHook(Any,Any)`
+
+**매개변수:** `menuID` (Any), `entryNumber` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#helper-74c7c5f8331e76b1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetContextMenuHook`](KO-Runtime-Helpers-2#helper-2cf5f101752a3007): `bridge.SetContextMenuHook(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "setcontextmenuhook": bridge.SetContextMenuHook(Arg(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1832,9 +2224,9 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.WaitMenu(object? arg0, object? arg1);
-void UO.WaitMenu(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.WaitMenu(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+void UO.WaitMenu(object? menuCaption, object? elementCaption);
+void UO.WaitMenu(object? prompt1, object? choice1, object? prompt2, object? choice2);
+void UO.WaitMenu(object? prompt1, object? choice1, object? prompt2, object? choice2, object? prompt3, object? choice3);
 ```
 
 일회성 메뉴 후크를 최대 3개까지 등록합니다.
@@ -1842,13 +2234,13 @@ void UO.WaitMenu(object? arg0, object? arg1, object? arg2, object? arg3, object?
 <a name="uo-waitmenu-매개변수"></a>
 ### 매개변수
 
-- `prompt` — 서버 메뉴 제목 템플릿 문자열. 쌍은 헤더, 요소 순서대로 전달됩니다.
-- `MenuCaption` — 서버 메뉴 제목 템플릿 문자열. 쌍은 헤더, 요소 순서대로 전달됩니다.
+- `menuCaption / prompt1 / prompt2 / prompt3` — 서버 메뉴 제목 템플릿 문자열. 쌍은 헤더, 요소 순서대로 전달됩니다.
+- `menuCaption` — 서버 메뉴 제목 템플릿 문자열. 쌍은 헤더, 요소 순서대로 전달됩니다.
 - `prompt1` — 서버 메뉴 제목 템플릿 문자열. 쌍은 헤더, 요소 순서대로 전달됩니다.
 - `prompt2` — 서버 메뉴 제목 템플릿 문자열. 쌍은 헤더, 요소 순서대로 전달됩니다.
 - `prompt3` — 서버 메뉴 제목 템플릿 문자열. 쌍은 헤더, 요소 순서대로 전달됩니다.
-- `choice` — 해당 헤더의 요소를 선택하는 라인입니다. ID 일반 검프 버튼이 아닙니다.
-- `ElementCaption` — 해당 헤더의 요소를 선택하는 라인입니다. ID 일반 검프 버튼이 아닙니다.
+- `elementCaption / choice1 / choice2 / choice3` — 해당 헤더의 요소를 선택하는 라인입니다. ID 일반 검프 버튼이 아닙니다.
+- `elementCaption` — 해당 헤더의 요소를 선택하는 라인입니다. ID 일반 검프 버튼이 아닙니다.
 - `choice1` — 해당 헤더의 요소를 선택하는 라인입니다. ID 일반 검프 버튼이 아닙니다.
 - `choice2` — 해당 헤더의 요소를 선택하는 라인입니다. ID 일반 검프 버튼이 아닙니다.
 - `choice3` — 해당 헤더의 요소를 선택하는 라인입니다. ID 일반 검프 버튼이 아닙니다.
@@ -1901,8 +2293,8 @@ UO.WaitMenu("Craft", "Tools");
 - 각 쌍은 _manager.AddMenuHook(프롬프트, 선택, false)로 전달됩니다. 등록된 양식은 2/4/6 인수입니다. false는 일회용 후크를 나타냅니다. AutoMenu/두 인수 VendorMenu 상수 후크를 사용합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.WaitMenu("Craft", "Tools", "Tools", "Shovel");
     return null;
@@ -1917,7 +2309,7 @@ async Task<object?> RunScenarioAsync()
 - 메뉴가 나타날 때까지 스크립트를 차단하지 않습니다. 메뉴가 적합할 경우 관리자가 Hook을 소비합니다. 서버의 실행 결과는 반환되지 않습니다. 메뉴의 경우 WaitingMenu를 사용하고 후크의 경우 - MenuHookPresent를 사용하세요.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1934,7 +2326,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitMenu("Craft", "Tools", "Tools", "Shovel", "Amount", "One");
         UO.Print(UO.MenuHookPresent());
@@ -1942,6 +2334,86 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitmenu-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-waitmenu-uowaitmenumenucaption-elementcaption--uowaitmenuanyany"></a>
+#### `UO.WaitMenu(menuCaption, elementCaption)` — `UO.WaitMenu(Any,Any)`
+
+**매개변수:** `menuCaption` (Any/String), `elementCaption` (Any/String)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-C#helper-ca2bf5c629352996).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitMenu`](KO-Runtime-Helpers-4#helper-4f492f6405e8fa07): `bridge.WaitMenu(arguments.Select(value => value.ToString()).ToArray())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "waitmenu": bridge.WaitMenu(arguments.Select(value => value.ToString()).ToArray()); return InjectionValue.Unit;
+```
+
+<a name="uo-waitmenu-uowaitmenumenucaption-elementcaption--uowaitmenustringstring"></a>
+#### `UO.WaitMenu(menuCaption, elementCaption)` — `UO.WaitMenu(String,String)`
+
+**매개변수:** `menuCaption` (Any/String), `elementCaption` (Any/String)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitMenu`](KO-Runtime-Helpers-1#helper-1dd638591e5553ef).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitMenu(string prompt, string choice)
+
+            => bridge.WaitMenu(prompt, choice);
+```
+
+<a name="uo-waitmenu-uowaitmenuprompt1-choice1-prompt2-choice2--uowaitmenustringstringstringstring"></a>
+#### `UO.WaitMenu(prompt1, choice1, prompt2, choice2)` — `UO.WaitMenu(String,String,String,String)`
+
+**매개변수:** `prompt1` (String), `choice1` (String), `prompt2` (String), `choice2` (String)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitMenu`](KO-Runtime-Helpers-2#helper-20cd9b71fe8a3996).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitMenu(string prompt1, string choice1, string prompt2, string choice2)
+
+            => bridge.WaitMenu(prompt1, choice1, prompt2, choice2);
+```
+
+<a name="uo-waitmenu-uowaitmenuprompt1-choice1-prompt2-choice2-prompt3-choice3--uowaitmenustringstringstringstringstringstring"></a>
+#### `UO.WaitMenu(prompt1, choice1, prompt2, choice2, prompt3, choice3)` — `UO.WaitMenu(String,String,String,String,String,String)`
+
+**매개변수:** `prompt1` (String), `choice1` (String), `prompt2` (String), `choice2` (String), `prompt3` (String), `choice3` (String)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitMenu`](KO-Runtime-Helpers-5#helper-54212fbd911f8ed9).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitMenu(string prompt1, string choice1, string prompt2, string choice2, string prompt3, string choice3)
+
+            => bridge.WaitMenu(prompt1, choice1, prompt2, choice2, prompt3, choice3);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1954,7 +2426,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.WaitTextEntry(object? arg0);
+void UO.WaitTextEntry(object? value);
 ```
 
 현재 검프의 텍스트 항목에 텍스트를 쓰려고 합니다.
@@ -1962,7 +2434,7 @@ void UO.WaitTextEntry(object? arg0);
 <a name="uo-waittextentry-매개변수"></a>
 ### 매개변수
 
-- `Value` — ToString을 통한 텍스트; 전송된 상태로 저장됩니다.
+- `value` — ToString을 통한 텍스트; 전송된 상태로 저장됩니다.
 
 <a name="uo-waittextentry-반환값"></a>
 ### 반환값
@@ -2011,8 +2483,8 @@ UO.WaitTextEntry("Example");
 - ExecuteClientApiCompatibility는 SetGumpValue(-1, "textentry", -1, Text(0))를 호출합니다. key=-1는 일반적인 null 인덱스가 아닙니다. 검프 구현에서 기존 필드가 ID에 매핑되는 경우에만 쓰기가 가능합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetGumpsCount() > 0))
     {
@@ -2033,7 +2505,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 향후 검프를 기다리지 않고 프롬프트를 열지 않으며 후크를 등록하지 않습니다. 일치하는 필드가 없으면 SetGumpValue 메시지가 표시됩니다. 알려진 필드의 경우 명시적인 ID/index와 함께 SetGump를 사용하세요.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2050,7 +2522,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitTextEntry("Example");
         UO.Print("Check the target field in the current gump");
@@ -2058,6 +2530,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittextentry-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-waittextentry-uowaittextentryvalue--uowaittextentryany"></a>
+#### `UO.WaitTextEntry(value)` — `UO.WaitTextEntry(Any)`
+
+**매개변수:** `value` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-B#helper-b7165142cbef3cf4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](KO-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "textentry", -1, Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "waittextentry": bridge.SetGumpValue(-1, "textentry", -1, Text(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2070,11 +2568,11 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-int UO.WaitingForMenu(object? arg0);
-int UO.WaitingForMenu(object? arg0, object? arg1);
-int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2);
-int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2, object? arg3);
-int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+int UO.WaitingForMenu(object? delay);
+int UO.WaitingForMenu(object? delay, object? menuCount);
+int UO.WaitingForMenu(object? delay, object? menuCount, object? blockMenu);
+int UO.WaitingForMenu(object? delay, object? menuCount, object? blockMenu, object? menuName);
+int UO.WaitingForMenu(object? delayValue, object? menuCountValue, object? blockMenuValue, object? menuNameValue, object? skillOrSerial);
 ```
 
 필요한 서버 메뉴 표시 횟수는 제한되어 있습니다.
@@ -2139,8 +2637,8 @@ UO.Print(UO.WaitingForMenu(3000));
 - TriggerWaitAction가 GetLastMenuIdentity을 읽은 후; 새로운 신원은 카운터를 증가시킵니다. 빈 ID는 이전 ID의 메모리를 재설정하므로 닫거나 다시 연 후에 동일한 메뉴를 다시 계산할 수 있습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.WaitingForMenu(3000, 1, 1, "Craft"));
     return null;
@@ -2155,7 +2653,7 @@ async Task<object?> RunScenarioAsync()
 - 개수 경계는 새 ID로만 확인됩니다. 와 일치하면 blockMenu 메뉴를 닫습니다. 확인 사이 UO.Wait ~ 25 ms; 헤더는 하위 문자열이 아닌 서수로 확인됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2172,7 +2670,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var found = UO.WaitingForMenu(3000, 1, 0, "Craft", "lasttarget");
         if (Truth(found))
@@ -2186,6 +2684,191 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitingformenu-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-waitingformenu-uowaitingformenudelay--uowaitingformenuany"></a>
+#### `UO.WaitingForMenu(delay)` — `UO.WaitingForMenu(Any)`
+
+**매개변수:** `delay` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](KO-Runtime-Helpers-C#helper-c266c0e309441c25).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](KO-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, InjectionValue.Zero, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingForMenu(InjectionValue delay) => WaitingForMenu(delay, InjectionValue.Zero, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero);
+```
+
+<a name="uo-waitingformenu-uowaitingformenudelay-menucount--uowaitingformenuanyany"></a>
+#### `UO.WaitingForMenu(delay, menuCount)` — `UO.WaitingForMenu(Any,Any)`
+
+**매개변수:** `delay` (Any), `menuCount` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](KO-Runtime-Helpers-1#helper-1d8ff5e268bceb82).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](KO-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, menuCount, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount) => WaitingForMenu(delay, menuCount, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero);
+```
+
+<a name="uo-waitingformenu-uowaitingformenudelay-menucount-blockmenu--uowaitingformenuanyanyany"></a>
+#### `UO.WaitingForMenu(delay, menuCount, blockMenu)` — `UO.WaitingForMenu(Any,Any,Any)`
+
+**매개변수:** `delay` (Any), `menuCount` (Any), `blockMenu` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](KO-Runtime-Helpers-4#helper-4e33d14c3de6e531).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](KO-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, menuCount, blockMenu, new InjectionValue(string.Empty), InjectionValue.Zero)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount, InjectionValue blockMenu) => WaitingForMenu(delay, menuCount, blockMenu, new InjectionValue(string.Empty), InjectionValue.Zero);
+```
+
+<a name="uo-waitingformenu-uowaitingformenudelay-menucount-blockmenu-menuname--uowaitingformenuanyanyanyany"></a>
+#### `UO.WaitingForMenu(delay, menuCount, blockMenu, menuName)` — `UO.WaitingForMenu(Any,Any,Any,Any)`
+
+**매개변수:** `delay` (Any), `menuCount` (Any), `blockMenu` (Any), `menuName` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](KO-Runtime-Helpers-1#helper-16bd62baa91c74d2).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](KO-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, menuCount, blockMenu, menuName, InjectionValue.Zero)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount, InjectionValue blockMenu, InjectionValue menuName) => WaitingForMenu(delay, menuCount, blockMenu, menuName, InjectionValue.Zero);
+```
+
+<a name="uo-waitingformenu-uowaitingformenudelayvalue-menucountvalue-blockmenuvalue-menunamevalue-skillorserial--uowaitingformenuanyanyanyanyany"></a>
+#### `UO.WaitingForMenu(delayValue, menuCountValue, blockMenuValue, menuNameValue, skillOrSerial)` — `UO.WaitingForMenu(Any,Any,Any,Any,Any)`
+
+**매개변수:** `delayValue` (Any), `menuCountValue` (Any), `blockMenuValue` (Any), `menuNameValue` (Any), `skillOrSerial` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](KO-Runtime-Helpers-6#helper-60bebe6b17e89fb4).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(delayValue)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `menuNameValue.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.TriggerWaitAction`](KO-Runtime-Helpers-4#helper-4b34b4cd7f79f627): `TriggerWaitAction(skillOrSerial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastMenuIdentity`](KO-Runtime-Helpers-B#helper-b1dc7714eb69ca02): `bridge.GetLastMenuIdentity()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastMenuCaption`](KO-Runtime-Helpers-D#helper-de73435894a0a88c): `bridge.GetLastMenuCaption()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseMenu`](KO-Runtime-Helpers-7#helper-75da68b15225de74): `bridge.CloseMenu()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](KO-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(Math.Min(25, Math.Max(1, delay)))`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingForMenu(InjectionValue delayValue, InjectionValue menuCountValue, InjectionValue blockMenuValue, InjectionValue menuNameValue, InjectionValue skillOrSerial)
+
+        {
+
+            int delay = Math.Max(0, NumberConversions.ToInt(delayValue));
+
+            int requiredMenuCount = Math.Max(1, NumberConversions.ToInt(menuCountValue));
+
+            bool blockMenu = NumberConversions.ToInt(blockMenuValue) != 0;
+
+            string expectedName = menuNameValue.ToString() ?? string.Empty;
+
+            DateTime deadline = timeSource.Now.AddMilliseconds(delay);
+
+            string previousIdentity = string.Empty;
+
+            int observedMenuCount = 0;
+
+
+
+            TriggerWaitAction(skillOrSerial);
+
+
+
+            do
+
+            {
+
+                string identity = bridge.GetLastMenuIdentity() ?? string.Empty;
+
+                if (identity.Length == 0)
+
+                {
+
+                    // Reset between server menus so an identical menu opened again
+
+                    // still counts as a new appearance.
+
+                    previousIdentity = string.Empty;
+
+                }
+
+                else if (!identity.Equals(previousIdentity, StringComparison.Ordinal))
+
+                {
+
+                    previousIdentity = identity;
+
+                    observedMenuCount++;
+
+                    string caption = bridge.GetLastMenuCaption() ?? string.Empty;
+
+                    bool nameMatches = expectedName.Length == 0
+
+                        || caption.Equals(expectedName, StringComparison.Ordinal);
+
+                    if (observedMenuCount >= requiredMenuCount && nameMatches)
+
+                    {
+
+                        if (blockMenu)
+
+                            bridge.CloseMenu();
+
+                        return 1;
+
+                    }
+
+                }
+
+
+
+                if (timeSource.Now >= deadline)
+
+                    break;
+
+                bridge.Wait(Math.Min(25, Math.Max(1, delay)));
+
+            }
+
+            while (true);
+
+
+
+            return 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2255,8 +2938,8 @@ UO.Print(UO.WaitingMenu());
 - _world.ServerMenus.Snapshot().Length != 0을 읽습니다. 레거시 서버 메뉴는 일반 서버 검프 및 상황에 맞는 메뉴와 별개입니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.WaitingMenu()))
     {
@@ -2277,7 +2960,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 현재 로컬 상태를 읽습니다. 패키지, 대상 또는 자동 업데이트가 없습니다. 개별 읽기에서는 다른 상태가 나타날 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2294,7 +2977,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.WaitingMenu();
         UO.Wait(500);
@@ -2305,3 +2988,28 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitingmenu-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-waitingmenu-uowaitingmenu--uowaitingmenu"></a>
+#### `UO.WaitingMenu()` — `UO.WaitingMenu()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingMenu`](KO-Runtime-Helpers-6#helper-65f2988ae4ec998c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitingMenu`](KO-Runtime-Helpers-A#helper-aaf35b54c1fdea1d): `bridge.WaitingMenu()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int WaitingMenu() => bridge.WaitingMenu();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

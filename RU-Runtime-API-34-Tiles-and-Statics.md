@@ -119,21 +119,21 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Без аргументов включает выбор земли или статического тайла и открывает информацию о выбранной клетке. Предмет или персонаж таким тайлом не считается. Форма с координатами выводит информацию о клетке текущей карты в журнал; без интерактивного выбора используются координаты персонажа.
 
 <a id="api-uo-isminetile"></a>
-### [UO.IsMineTile](RU-UO-Topic-world-geometry#uo-isminetile)
+### [UO.IsMineTile](RU-UO-Topic-world-geometry-Part-2#uo-isminetile)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-istreetile"></a>
-### [UO.IsTreeTile](RU-UO-Topic-world-geometry#uo-istreetile)
+### [UO.IsTreeTile](RU-UO-Topic-world-geometry-Part-2#uo-istreetile)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-iswatertile"></a>
-### [UO.IsWaterTile](RU-UO-Topic-world-geometry#uo-iswatertile)
+### [UO.IsWaterTile](RU-UO-Topic-world-geometry-Part-2#uo-iswatertile)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -147,14 +147,14 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-privategettile"></a>
-### [UO.PrivateGetTile](RU-UO-Topic-world-geometry#uo-privategettile)
+### [UO.PrivateGetTile](RU-UO-Topic-world-geometry-Part-2#uo-privategettile)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-readstaticsxy"></a>
-### [UO.ReadStaticsXY](RU-UO-Topic-world-geometry#uo-readstaticsxy)
+### [UO.ReadStaticsXY](RU-UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 

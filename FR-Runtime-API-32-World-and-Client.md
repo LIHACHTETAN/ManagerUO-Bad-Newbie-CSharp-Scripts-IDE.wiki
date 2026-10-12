@@ -42,14 +42,14 @@ Renvoie un tableau serial d'objets du monde chargés pour lesquels le client dé
 Renvoie un tableau d'enregistrements d'éléments du monde terrestres, statiques et chargés dans la cellule x, y. Sans carte, la carte actuelle est utilisée. Chaque entrée décrit le type de calque, les propriétés serial, graphic, les coordonnées, la couleur et les données de tuile ; c'est un tableau d'enregistrements, pas une chaîne serial.
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](FR-UO-Topic-search#uo-getworlditems)
+### [UO.GetWorldItems](FR-UO-Topic-search-Part-2#uo-getworlditems)
 
 [Rechercher](FR-UO-Topic-search)
 
 Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](FR-UO-Topic-world-geometry#uo-isworldcellpassable)
+### [UO.IsWorldCellPassable](FR-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 

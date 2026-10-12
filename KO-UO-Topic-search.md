@@ -10,20 +10,20 @@
 
 | 주제 | 명령 및 설명 |
 | --- | --- |
-| 항목 검색 | [UO.FindType](KO-UO-Topic-search#uo-findtype) · [UO.FindTypeEx](KO-UO-Topic-search#uo-findtypeex) · [UO.FindTypesArrayEx](KO-UO-Topic-search#uo-findtypesarrayex) · [UO.FindAnyType](KO-UO-Topic-search#uo-findanytype) |
-| 휴대폰 검색 | [UO.FindMobile](KO-UO-Topic-search#uo-findmobile) · [UO.FindType](KO-UO-Topic-search#uo-findtype) |
-| 플레이어 검색 | [UO.FindMobile](KO-UO-Topic-search#uo-findmobile) · [UO.FindType](KO-UO-Topic-search#uo-findtype) |
-| 검색 NPC | [UO.FindMobile](KO-UO-Topic-search#uo-findmobile) · [UO.FindType](KO-UO-Topic-search#uo-findtype) |
-| 몬스터 검색 | [UO.FindMobile](KO-UO-Topic-search#uo-findmobile) · [UO.FindType](KO-UO-Topic-search#uo-findtype) |
+| 항목 검색 | [UO.FindType](KO-UO-Topic-search-Part-2#uo-findtype) · [UO.FindTypeEx](KO-UO-Topic-search-Part-2#uo-findtypeex) · [UO.FindTypesArrayEx](KO-UO-Topic-search-Part-2#uo-findtypesarrayex) · [UO.FindAnyType](KO-UO-Topic-search#uo-findanytype) |
+| 휴대폰 검색 | [UO.FindMobile](KO-UO-Topic-search-Part-2#uo-findmobile) · [UO.FindType](KO-UO-Topic-search-Part-2#uo-findtype) |
+| 플레이어 검색 | [UO.FindMobile](KO-UO-Topic-search-Part-2#uo-findmobile) · [UO.FindType](KO-UO-Topic-search-Part-2#uo-findtype) |
+| 검색 NPC | [UO.FindMobile](KO-UO-Topic-search-Part-2#uo-findmobile) · [UO.FindType](KO-UO-Topic-search-Part-2#uo-findtype) |
+| 몬스터 검색 | [UO.FindMobile](KO-UO-Topic-search-Part-2#uo-findmobile) · [UO.FindType](KO-UO-Topic-search-Part-2#uo-findtype) |
 | 시리얼로 검색 | [UO.Exists](KO-UO-Topic-items#uo-exists) · [UO.GetSerial](KO-UO-Topic-items#uo-getserial) |
-| 유형으로 검색 | [UO.FindType](KO-UO-Topic-search#uo-findtype) · [UO.FindTypeEx](KO-UO-Topic-search#uo-findtypeex) · [UO.FindTypesArrayEx](KO-UO-Topic-search#uo-findtypesarrayex) |
-| Notoriety로 검색 | [UO.FindByNotoriety](KO-UO-Topic-search#uo-findbynotoriety) · [UO.FindNotoriety](KO-UO-Topic-search#uo-findnotoriety) |
-| 거리로 검색 | [UO.FindDistance](KO-UO-Topic-search#uo-finddistance) · [UO.FindType](KO-UO-Topic-search#uo-findtype) |
+| 유형으로 검색 | [UO.FindType](KO-UO-Topic-search-Part-2#uo-findtype) · [UO.FindTypeEx](KO-UO-Topic-search-Part-2#uo-findtypeex) · [UO.FindTypesArrayEx](KO-UO-Topic-search-Part-2#uo-findtypesarrayex) |
+| Notoriety로 검색 | [UO.FindByNotoriety](KO-UO-Topic-search#uo-findbynotoriety) · [UO.FindNotoriety](KO-UO-Topic-search-Part-2#uo-findnotoriety) |
+| 거리로 검색 | [UO.FindDistance](KO-UO-Topic-search#uo-finddistance) · [UO.FindType](KO-UO-Topic-search-Part-2#uo-findtype) |
 | 좌표로 검색 | [UO.FindAtCoord](KO-UO-Topic-search#uo-findatcoord) |
-| Z로 검색 | [UO.FindVertical](KO-UO-Topic-search#uo-findvertical) · [UO.FindType](KO-UO-Topic-search#uo-findtype) |
-| 검색 Ground | [UO.FindType](KO-UO-Topic-search#uo-findtype) · [UO.CountGround](KO-UO-Topic-search#uo-countground) |
-| 컨테이너 검색 | [UO.FindTypeEx](KO-UO-Topic-search#uo-findtypeex) · [UO.OpenContainer](KO-UO-Topic-containers#uo-opencontainer) |
-| FindList | [UO.AddFindList](KO-UO-Topic-search#uo-addfindlist) · [UO.FindList](KO-UO-Topic-search#uo-findlist) · [UO.GetFindedList](KO-UO-Topic-search#uo-getfindedlist) · [UO.GetFoundItems](KO-UO-Topic-search#uo-getfounditems) · [UO.FindItem](KO-UO-Topic-search#uo-finditem) · [UO.FindCount](KO-UO-Topic-search#uo-findcount) · [UO.FindQuantity](KO-UO-Topic-search#uo-findquantity) · [UO.FindFullQuantity](KO-UO-Topic-search#uo-findfullquantity) |
+| Z로 검색 | [UO.FindVertical](KO-UO-Topic-search-Part-2#uo-findvertical) · [UO.FindType](KO-UO-Topic-search-Part-2#uo-findtype) |
+| 검색 Ground | [UO.FindType](KO-UO-Topic-search-Part-2#uo-findtype) · [UO.CountGround](KO-UO-Topic-search#uo-countground) |
+| 컨테이너 검색 | [UO.FindTypeEx](KO-UO-Topic-search-Part-2#uo-findtypeex) · [UO.OpenContainer](KO-UO-Topic-containers#uo-opencontainer) |
+| FindList | [UO.AddFindList](KO-UO-Topic-search#uo-addfindlist) · [UO.FindList](KO-UO-Topic-search#uo-findlist) · [UO.GetFindedList](KO-UO-Topic-search-Part-2#uo-getfindedlist) · [UO.GetFoundItems](KO-UO-Topic-search-Part-2#uo-getfounditems) · [UO.FindItem](KO-UO-Topic-search#uo-finditem) · [UO.FindCount](KO-UO-Topic-search#uo-findcount) · [UO.FindQuantity](KO-UO-Topic-search-Part-2#uo-findquantity) · [UO.FindFullQuantity](KO-UO-Topic-search#uo-findfullquantity) |
 | Ignore Lists | [UO.Ignore](KO-UO-Topic-search-Part-2#uo-ignore) · [UO.IgnoreOff](KO-UO-Topic-search-Part-2#uo-ignoreoff) · [UO.IgnoreReset](KO-UO-Topic-search-Part-2#uo-ignorereset) · [UO.AddIgnoreList](KO-UO-Topic-search#uo-addignorelist) · [UO.SelectIgnoreList](KO-UO-Topic-search-Part-2#uo-selectignorelist) |
 | Bad Objects | [UO.SetBadObject](KO-UO-Topic-search-Part-2#uo-setbadobject) · [UO.ClearBadObjectList](KO-UO-Topic-search#uo-clearbadobjectlist) |
 | Bad Locations | [UO.SetBadLocation](KO-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.ClearBadLocationList](KO-UO-Topic-search#uo-clearbadlocationlist) |
@@ -33,15 +33,15 @@
 
 ### 항목 검색
 
-[UO.FindType](KO-UO-Topic-search#uo-findtype) · [UO.FindTypeEx](KO-UO-Topic-search#uo-findtypeex) · [UO.FindTypesArrayEx](KO-UO-Topic-search#uo-findtypesarrayex) · [UO.FindAnyType](KO-UO-Topic-search#uo-findanytype) · [UO.FindAtCoord](KO-UO-Topic-search#uo-findatcoord) · [UO.FindItem](KO-UO-Topic-search#uo-finditem) · [UO.FindCount](KO-UO-Topic-search#uo-findcount) · [UO.FindQuantity](KO-UO-Topic-search#uo-findquantity) · [UO.FindFullQuantity](KO-UO-Topic-search#uo-findfullquantity) · [UO.Count](KO-UO-Topic-search#uo-count) · [UO.CountEx](KO-UO-Topic-search#uo-countex) · [UO.CountGround](KO-UO-Topic-search#uo-countground) · [UO.GetWorldItems](KO-UO-Topic-search#uo-getworlditems) · [UO.GetFoundItems](KO-UO-Topic-search#uo-getfounditems) · [UO.GetFindedList](KO-UO-Topic-search#uo-getfindedlist)
+[UO.FindType](KO-UO-Topic-search-Part-2#uo-findtype) · [UO.FindTypeEx](KO-UO-Topic-search-Part-2#uo-findtypeex) · [UO.FindTypesArrayEx](KO-UO-Topic-search-Part-2#uo-findtypesarrayex) · [UO.FindAnyType](KO-UO-Topic-search#uo-findanytype) · [UO.FindAtCoord](KO-UO-Topic-search#uo-findatcoord) · [UO.FindItem](KO-UO-Topic-search#uo-finditem) · [UO.FindCount](KO-UO-Topic-search#uo-findcount) · [UO.FindQuantity](KO-UO-Topic-search-Part-2#uo-findquantity) · [UO.FindFullQuantity](KO-UO-Topic-search#uo-findfullquantity) · [UO.Count](KO-UO-Topic-search#uo-count) · [UO.CountEx](KO-UO-Topic-search#uo-countex) · [UO.CountGround](KO-UO-Topic-search#uo-countground) · [UO.GetWorldItems](KO-UO-Topic-search-Part-2#uo-getworlditems) · [UO.GetFoundItems](KO-UO-Topic-search-Part-2#uo-getfounditems) · [UO.GetFindedList](KO-UO-Topic-search-Part-2#uo-getfindedlist)
 
 ### 모바일 검색
 
-[UO.FindMobile](KO-UO-Topic-search#uo-findmobile) · [UO.FindMan](KO-UO-Topic-search#uo-findman) · [UO.FindByNotoriety](KO-UO-Topic-search#uo-findbynotoriety) · [UO.FindNotoriety](KO-UO-Topic-search#uo-findnotoriety)
+[UO.FindMobile](KO-UO-Topic-search-Part-2#uo-findmobile) · [UO.FindMan](KO-UO-Topic-search-Part-2#uo-findman) · [UO.FindByNotoriety](KO-UO-Topic-search#uo-findbynotoriety) · [UO.FindNotoriety](KO-UO-Topic-search-Part-2#uo-findnotoriety)
 
 ### 거리로 검색 / Z
 
-[UO.FindDistance](KO-UO-Topic-search#uo-finddistance) · [UO.FindVertical](KO-UO-Topic-search#uo-findvertical)
+[UO.FindDistance](KO-UO-Topic-search#uo-finddistance) · [UO.FindVertical](KO-UO-Topic-search-Part-2#uo-findvertical)
 
 ### FindList
 
@@ -49,7 +49,7 @@
 
 ### Ignore 목록
 
-[UO.Ignore](KO-UO-Topic-search-Part-2#uo-ignore) · [UO.IgnoreOff](KO-UO-Topic-search-Part-2#uo-ignoreoff) · [UO.IgnoreReset](KO-UO-Topic-search-Part-2#uo-ignorereset) · [UO.AddIgnoreList](KO-UO-Topic-search#uo-addignorelist) · [UO.ClearIgnoreList](KO-UO-Topic-search#uo-clearignorelist) · [UO.DeleteIgnoreList](KO-UO-Topic-search#uo-deleteignorelist) · [UO.SelectIgnoreList](KO-UO-Topic-search-Part-2#uo-selectignorelist) · [UO.GetIgnoreList](KO-UO-Topic-search#uo-getignorelist)
+[UO.Ignore](KO-UO-Topic-search-Part-2#uo-ignore) · [UO.IgnoreOff](KO-UO-Topic-search-Part-2#uo-ignoreoff) · [UO.IgnoreReset](KO-UO-Topic-search-Part-2#uo-ignorereset) · [UO.AddIgnoreList](KO-UO-Topic-search#uo-addignorelist) · [UO.ClearIgnoreList](KO-UO-Topic-search#uo-clearignorelist) · [UO.DeleteIgnoreList](KO-UO-Topic-search#uo-deleteignorelist) · [UO.SelectIgnoreList](KO-UO-Topic-search-Part-2#uo-selectignorelist) · [UO.GetIgnoreList](KO-UO-Topic-search-Part-2#uo-getignorelist)
 
 ### 잘못된 개체
 
@@ -65,7 +65,7 @@
 
 ### UO.FindType
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-search#uo-findtype)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-search-Part-2#uo-findtype)
 
 ```csharp
 var gold = UO.FindType(0x0EED, -1, "backpack");
@@ -109,8 +109,8 @@ UO.Print(Convert.ToString(value));
 ### C# 시그니처
 
 ```csharp
-void UO.AddFindList(object? arg0, object? arg1);
-void UO.AddFindList(object? arg0, object? arg1, object? arg2);
+void UO.AddFindList(object? list, object? @type);
+void UO.AddFindList(object? list, object? @type, object? color);
 ```
 
 UO.FindList의 명명된 집합에 type/hue 규칙을 추가합니다. 이 세트를 사용하면 여러 유형의 개체 또는 모바일을 반복적으로 검색할 수 있으며 추가된 순서에 따라 유형의 우선순위를 설정할 수 있습니다.
@@ -193,8 +193,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 0x0044 필터 hue; 이건 serial가 아닙니다. backpack 배낭의 내용물을 직접 검색합니다. AddObject는 이 런타임에서 선택한 개체를 이름으로 저장합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClearFindList("colored");
     UO.AddFindList("colored", 0x0EED, 0x0044);
@@ -218,7 +218,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 각 항목에서 누락된 색상은 hue을 의미합니다. "5|6" 줄에는 두 개의 악명 코드가 허용됩니다. 이 필터는 일반 품목을 제외합니다. 검색은 공격하거나 실행하지 않습니다 Follow.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -235,7 +235,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearFindList("watch");
         UO.AddFindList("watch", 0x0190);
@@ -253,6 +253,74 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addfindlist-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-addfindlist-uoaddfindlistlist-type--uoaddfindlistanyany"></a>
+#### `UO.AddFindList(list, type)` — `UO.AddFindList(Any,Any)`
+
+**매개변수:** `list` (Any), `type` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-B#helper-b41c58a2edb04908).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](KO-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "adddir":
+
+                case "addfindlist":
+
+                case "addgate":
+
+                case "addrecall":
+
+                case "addstep":
+
+                    LegacyList(name).Add(string.Join("|", arguments.Select(value => value.ToString())));
+
+                    break;
+```
+
+<a name="uo-addfindlist-uoaddfindlistlist-type-color--uoaddfindlistanyanyany"></a>
+#### `UO.AddFindList(list, type, color)` — `UO.AddFindList(Any,Any,Any)`
+
+**매개변수:** `list` (Any), `type` (Any), `color` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-B#helper-b41c58a2edb04908).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](KO-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "adddir":
+
+                case "addfindlist":
+
+                case "addgate":
+
+                case "addrecall":
+
+                case "addstep":
+
+                    LegacyList(name).Add(string.Join("|", arguments.Select(value => value.ToString())));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-addignorelist"></a>
@@ -264,8 +332,8 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.AddIgnoreList(object? arg0, object? arg1);
-void UO.AddIgnoreList(object? arg0, object? arg1, object? arg2);
+void UO.AddIgnoreList(object? list, object? @type);
+void UO.AddIgnoreList(object? list, object? @type, object? color);
 ```
 
 검색 시 건너뛰어야 하는 항목의 명명된 세트를 준비합니다. 예를 들어 금색을 선택하지 않거나 특정 색상의 항목을 선택하지 마세요. 규칙은 type 및 hue로 지정되므로 나중에 나타나는 개체를 포함하여 모든 적합한 개체에 적용됩니다. 설정 후 SelectIgnoreList를 통해 다이얼링을 활성화하세요.
@@ -339,8 +407,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 0x1F03 - graphic 로브; 0x0044는 보호된 색상의 예입니다. 또 다른 hue의 Robu 검색이 가능합니다. 이는 알려진 ID에 의한 직접적인 MoveItem가 아닌 필터링 검색을 통한 선택으로부터 보호됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddIgnoreList("keep_colored", 0x1F03, 0x0044);
     UO.SelectIgnoreList("keep_colored");
@@ -364,7 +432,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 규칙은 두 목록 모두에 저장됩니다. 금과 로브를 동시에 제외하려면 동일한 목록에 type를 모두 추가하세요.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -381,7 +449,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddIgnoreList("skip_gold", 0x0EED);
         UO.AddIgnoreList("skip_robes", 0x1F03);
@@ -391,6 +459,66 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addignorelist-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-addignorelist-uoaddignorelistlist-type--uoaddignorelistanyany"></a>
+#### `UO.AddIgnoreList(list, type)` — `UO.AddIgnoreList(Any,Any)`
+
+**매개변수:** `list` (Any), `type` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-5#helper-5c50aff578bce349).
+- [`InjectionScript.Runtime.State.NamedIgnoreLists.Add`](KO-Runtime-Helpers-5#helper-5ac2f359660a5324): `state.IgnoreTypeLists.Add(Text(0), ResolveType(arguments[1]), arguments.Length > 2 ? NumberConversions.ToInt(arguments[2]) : -1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[2])`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "addignorelist":
+
+                    state.IgnoreTypeLists.Add(Text(0), ResolveType(arguments[1]),
+
+                        arguments.Length > 2 ? NumberConversions.ToInt(arguments[2]) : -1);
+
+                    break;
+```
+
+<a name="uo-addignorelist-uoaddignorelistlist-type-color--uoaddignorelistanyanyany"></a>
+#### `UO.AddIgnoreList(list, type, color)` — `UO.AddIgnoreList(Any,Any,Any)`
+
+**매개변수:** `list` (Any), `type` (Any), `color` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-5#helper-5c50aff578bce349).
+- [`InjectionScript.Runtime.State.NamedIgnoreLists.Add`](KO-Runtime-Helpers-5#helper-5ac2f359660a5324): `state.IgnoreTypeLists.Add(Text(0), ResolveType(arguments[1]), arguments.Length > 2 ? NumberConversions.ToInt(arguments[2]) : -1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[2])`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "addignorelist":
+
+                    state.IgnoreTypeLists.Add(Text(0), ResolveType(arguments[1]),
+
+                        arguments.Length > 2 ? NumberConversions.ToInt(arguments[2]) : -1);
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -462,8 +590,8 @@ UO.ClearBadLocationList();
 - 이는 물리적 장애물이나 클라이언트 카드 변경이 아닙니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClearBadLocationList();
     UO.SetBadLocation(1445, 1690);
@@ -480,7 +608,7 @@ async Task<object?> RunScenarioAsync()
 - 삭제 후 빈 배열은 일반적인 장애물이나 검색 제한으로 인해 발생할 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -497,7 +625,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearBadLocationList();
         var path = UO.GetPathArray(UO.GetX() + 4, UO.GetY(), true, 0);
@@ -513,6 +641,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearbadlocationlist-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-clearbadlocationlist-uoclearbadlocationlist--uoclearbadlocationlist"></a>
+#### `UO.ClearBadLocationList()` — `UO.ClearBadLocationList()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-1#helper-14ef9787c740ea3e).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearbadlocationlist": state.BadLocations.Clear(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -584,8 +736,8 @@ UO.ClearBadObjectList();
 - Radius=2는 다음 경로에서 적합한 항목 주변의 5×5 사각형을 제외합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClearBadObjectList();
     UO.SetBadObject(0x398C, -1, 2);
@@ -602,7 +754,7 @@ async Task<object?> RunScenarioAsync()
 - 동쪽에 있는 세 개의 사각형은 표적의 예입니다. 지도 통행성, 고도 및 검색 제한은 유지됩니다. 빈 배열은 여전히 ​​유효한 결과입니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -619,7 +771,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearBadObjectList();
         UO.ClearBadLocationList();
@@ -631,6 +783,30 @@ class ScriptScenario
     int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearbadobjectlist-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-clearbadobjectlist-uoclearbadobjectlist--uoclearbadobjectlist"></a>
+#### `UO.ClearBadObjectList()` — `UO.ClearBadObjectList()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-8#helper-8c66bd14721298cc).
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearbadobjectlist": state.BadObjects.Clear(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -644,7 +820,7 @@ class ScriptScenario
 
 ```csharp
 void UO.ClearFindList();
-void UO.ClearFindList(object? arg0);
+void UO.ClearFindList(object? list);
 ```
 
 현재 런타임의 명명된 검색 세트 하나 또는 모든 세트 AddFindList의 정의를 제거합니다. 규칙이 쌓이는 것을 방지하기 위해 필터를 재구성하기 전에 사용됩니다.
@@ -713,8 +889,8 @@ void BuildLoot()
 - SEASON 레지스터는 중요하지 않습니다. 예비 잔액; 시즌에는 이제 새로운 type/hue만 있습니다. 정리 후 기록이 먼저 추가된 후 이름으로 검색이 허용됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddFindList("reserve", 0x0EED);
     UO.AddFindList("season", 0x0F7A);
@@ -733,7 +909,7 @@ async Task<object?> RunScenarioAsync()
 - ClearFindList()는 현재 런타임의 모든 정의에 영향을 미치므로 일반적으로 라이브러리 프로시저에는 자체 이름이 지정된 형식이 더 좋습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -750,7 +926,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddFindList("old_loot", 0x0EED);
         UO.AddFindList("old_watch", 0x0190);
@@ -770,6 +946,66 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearfindlist-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-clearfindlist-uoclearfindlist--uoclearfindlist"></a>
+#### `UO.ClearFindList()` — `UO.ClearFindList()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-6#helper-6a92903e09756c67).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](KO-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList("AddFindList")`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearfindlist":
+
+                    if (arguments.Length == 0) LegacyList("AddFindList").Clear();
+
+                    else LegacyList("AddFindList").RemoveAll(value => value.Split('|')[0]
+
+                        .Equals(Text(0), StringComparison.OrdinalIgnoreCase));
+
+                    break;
+```
+
+<a name="uo-clearfindlist-uoclearfindlistlist--uoclearfindlistany"></a>
+#### `UO.ClearFindList(list)` — `UO.ClearFindList(Any)`
+
+**매개변수:** `list` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-6#helper-6a92903e09756c67).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](KO-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList("AddFindList")`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearfindlist":
+
+                    if (arguments.Length == 0) LegacyList("AddFindList").Clear();
+
+                    else LegacyList("AddFindList").RemoveAll(value => value.Split('|')[0]
+
+                        .Equals(Text(0), StringComparison.OrdinalIgnoreCase));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-clearignorelist"></a>
@@ -782,7 +1018,7 @@ class ScriptScenario
 
 ```csharp
 void UO.ClearIgnoreList();
-void UO.ClearIgnoreList(object? arg0);
+void UO.ClearIgnoreList(object? list);
 ```
 
 검색 예외를 재설정합니다. 이름 포함 - 단 하나의 세트 type/hue. 인수 없음 - 모든 명명된 집합과 Ignore를 통해 추가된 모든 serial. 깨끗한 규칙으로 새로운 정렬을 시작하는 것이 유용합니다.
@@ -847,8 +1083,8 @@ UO.SelectIgnoreList("keep");
 - 인수가 없으면 두 가지 유형의 예외가 모두 발생합니다. 이전 변수/배열은 지워지지 않습니다. 새로운 FindType는 결과를 재생성합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClearIgnoreList();
     var item = UO.FindType(0x0EED, -1, "ground");
@@ -871,7 +1107,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 새로운 정렬 규칙이 추가되기 전에 이전 정렬 규칙이 제거되었습니다. 모든 금색과 로브의 0x0044 색상만 추가되었습니다. 별도의 명령 사이에서 다른 스크립트가 중간 상태를 볼 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -888,7 +1124,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearIgnoreList("sorting");
         UO.AddIgnoreList("sorting", 0x0EED);
@@ -898,6 +1134,86 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clearignorelist-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-clearignorelist-uoclearignorelist--uoclearignorelist"></a>
+#### `UO.ClearIgnoreList()` — `UO.ClearIgnoreList()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-4#helper-44f2ee4f5c0a76b4).
+- [`InjectionScript.Runtime.InjectionApiUO.IgnoreReset`](KO-Runtime-Helpers-5#helper-54efd6ebcecd42b1): `IgnoreReset()`.
+- [`InjectionScript.Runtime.State.NamedIgnoreLists.Clear`](KO-Runtime-Helpers-F#helper-f3810679ce130441): `state.IgnoreTypeLists.Clear()`.
+- [`InjectionScript.Runtime.State.NamedIgnoreLists.Remove`](KO-Runtime-Helpers-0#helper-01fdb791c0805bea): `state.IgnoreTypeLists.Remove(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearignorelist":
+
+                    if (arguments.Length == 0)
+
+                    {
+
+                        IgnoreReset();
+
+                        state.IgnoreTypeLists.Clear();
+
+                    }
+
+                    else
+
+                        state.IgnoreTypeLists.Remove(Text(0));
+
+                    break;
+```
+
+<a name="uo-clearignorelist-uoclearignorelistlist--uoclearignorelistany"></a>
+#### `UO.ClearIgnoreList(list)` — `UO.ClearIgnoreList(Any)`
+
+**매개변수:** `list` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-4#helper-44f2ee4f5c0a76b4).
+- [`InjectionScript.Runtime.InjectionApiUO.IgnoreReset`](KO-Runtime-Helpers-5#helper-54efd6ebcecd42b1): `IgnoreReset()`.
+- [`InjectionScript.Runtime.State.NamedIgnoreLists.Clear`](KO-Runtime-Helpers-F#helper-f3810679ce130441): `state.IgnoreTypeLists.Clear()`.
+- [`InjectionScript.Runtime.State.NamedIgnoreLists.Remove`](KO-Runtime-Helpers-0#helper-01fdb791c0805bea): `state.IgnoreTypeLists.Remove(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "clearignorelist":
+
+                    if (arguments.Length == 0)
+
+                    {
+
+                        IgnoreReset();
+
+                        state.IgnoreTypeLists.Clear();
+
+                    }
+
+                    else
+
+                        state.IgnoreTypeLists.Remove(Text(0));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -910,9 +1226,9 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-int UO.Count(object? arg0);
-int UO.Count(object? arg0, object? arg1);
-int UO.Count(object? arg0, object? arg1, object? arg2);
+int UO.Count(object? @type);
+int UO.Count(object? @type, object? color);
+int UO.Count(object? @type, object? color, object? container);
 ```
 
 검색을 수행하고 찾은 항목의 단위를 요약합니다.
@@ -921,11 +1237,8 @@ int UO.Count(object? arg0, object? arg1, object? arg2);
 ### 매개변수
 
 - `type` - 항목의 그래픽/type(예: 0x0EED), serial 아님. -1 또는 0xFFFF - 모든 type.
-- `ObjType` - 항목의 그래픽/type(예: 0x0EED), serial 아님. -1 또는 0xFFFF - 모든 type.
 - `color` — 항목의 색상; -1 또는 0xFFFF - 모든 색상. Count(type) 및 CountGround(type)에서 기본값은 1입니다.
-- `Color` — 항목의 색상; -1 또는 0xFFFF - 모든 색상. Count(type) 및 CountGround(type)에서 기본값은 1입니다.
 - `container` - Count(type,color,container): my 또는 숫자 -1 - 루트 소유자가 self인 모든 항목(장비 및 중첩 가방 포함) backpack/serial — 지정된 컨테이너의 콘텐츠가 재귀적입니다. UO.Ground(), 명시적 0/"0", ground 또는 1 - 지상에 있는 아이템과 모바일. CountEx에서 숫자 -1 및 0xFFFFFFFF도 지면을 의미하지만 콘크리트 serial는 직접적인 내용만 의미합니다. CountEx는 backpack을 취하고 이름은 AddObject로 지정합니다. 알 수 없는 이름으로 인해 스크립트 오류가 발생합니다. 호출하기 전에 결과 serial를 확인하세요. 명시적인 null은 누락된 컨테이너가 아닌 접지를 선택합니다.
-- `Container` - Count(type,color,container): my 또는 숫자 -1 - 루트 소유자가 self인 모든 항목(장비 및 중첩 가방 포함) backpack/serial — 지정된 컨테이너의 콘텐츠가 재귀적입니다. UO.Ground(), 명시적 0/"0", ground 또는 1 - 지상에 있는 아이템과 모바일. CountEx에서 숫자 -1 및 0xFFFFFFFF도 지면을 의미하지만 콘크리트 serial는 직접적인 내용만 의미합니다. CountEx는 backpack을 취하고 이름은 AddObject로 지정합니다. 알 수 없는 이름으로 인해 스크립트 오류가 발생합니다. 호출하기 전에 결과 serial를 확인하세요. 명시적인 null은 누락된 컨테이너가 아닌 접지를 선택합니다.
 
 <a name="uo-count-반환값"></a>
 ### 반환값
@@ -978,8 +1291,8 @@ UO.Print("Units: " + Convert.ToString(units));
 - 50 두 개의 스택은 2 아이템과 100 유닛을 생산합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var units = UO.Count(0x0EED, -1, "backpack");
     var items = UO.FindCount();
@@ -997,7 +1310,7 @@ async Task<object?> RunScenarioAsync()
 - 이는 상품 예약이 아닌 스냅샷 확인입니다. 검토 후 전송 사이에 수량은 변경될 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1014,7 +1327,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var units = UO.Count(0x0EED, -1, "backpack");
         if (Truth(units >= 100))
@@ -1033,6 +1346,77 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-count-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-count-uocounttype--uocountany"></a>
+#### `UO.Count(type)` — `UO.Count(Any)`
+
+**매개변수:** `type` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Count`](KO-Runtime-Helpers-6#helper-65026387df1d63d1).
+- [`InjectionScript.Runtime.InjectionApiUO.Count`](KO-Runtime-Helpers-7#helper-73a4608ab82c8f8d): `Count(ResolveType(type), -1, -1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int Count(InjectionValue type) 
+
+            => Count(ResolveType(type), -1, -1);
+```
+
+<a name="uo-count-uocounttype-color--uocountanyany"></a>
+#### `UO.Count(type, color)` — `UO.Count(Any,Any)`
+
+**매개변수:** `type` (Any), `color` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Count`](KO-Runtime-Helpers-8#helper-86286c7d9d442e61).
+- [`InjectionScript.Runtime.InjectionApiUO.Count`](KO-Runtime-Helpers-7#helper-73a4608ab82c8f8d): `Count(ResolveType(type), NumberConversions.ToInt(color), 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int Count(InjectionValue type, InjectionValue color) 
+
+            => Count(ResolveType(type), NumberConversions.ToInt(color), 0);
+```
+
+<a name="uo-count-uocounttype-color-container--uocountanyanyany"></a>
+#### `UO.Count(type, color, container)` — `UO.Count(Any,Any,Any)`
+
+**매개변수:** `type` (Any), `color` (Any), `container` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Count`](KO-Runtime-Helpers-3#helper-3a9452d01780895a).
+- [`InjectionScript.Runtime.InjectionApiUO.Count`](KO-Runtime-Helpers-7#helper-73a4608ab82c8f8d): `Count(ResolveType(type), NumberConversions.ToInt(color), ConvertContainer(container))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertContainer`](KO-Runtime-Helpers-E#helper-e8f71ea40db7e56e): `ConvertContainer(container)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int Count(InjectionValue type, InjectionValue color, InjectionValue container)
+
+            => Count(ResolveType(type), NumberConversions.ToInt(color), ConvertContainer(container));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-countex"></a>
@@ -1044,7 +1428,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-int UO.CountEx(object? arg0, object? arg1, object? arg2);
+int UO.CountEx(object? objType, object? color, object? container);
 ```
 
 검색을 수행하고 찾은 항목의 단위를 요약합니다.
@@ -1052,12 +1436,9 @@ int UO.CountEx(object? arg0, object? arg1, object? arg2);
 <a name="uo-countex-매개변수"></a>
 ### 매개변수
 
-- `type` - 항목의 그래픽/type(예: 0x0EED), serial 아님. -1 또는 0xFFFF - 모든 type.
-- `ObjType` - 항목의 그래픽/type(예: 0x0EED), serial 아님. -1 또는 0xFFFF - 모든 type.
+- `objType` - 항목의 그래픽/type(예: 0x0EED), serial 아님. -1 또는 0xFFFF - 모든 type.
 - `color` — 항목의 색상; -1 또는 0xFFFF - 모든 색상. Count(type) 및 CountGround(type)에서 기본값은 1입니다.
-- `Color` — 항목의 색상; -1 또는 0xFFFF - 모든 색상. Count(type) 및 CountGround(type)에서 기본값은 1입니다.
 - `container` - Count(type,color,container): my 또는 숫자 -1 - 루트 소유자가 self인 모든 항목(장비 및 중첩 가방 포함) backpack/serial — 지정된 컨테이너의 콘텐츠가 재귀적입니다. UO.Ground(), 명시적 0/"0", ground 또는 1 - 지상에 있는 아이템과 모바일. CountEx에서 숫자 -1 및 0xFFFFFFFF도 지면을 의미하지만 콘크리트 serial는 직접적인 내용만 의미합니다. CountEx는 backpack을 취하고 이름은 AddObject로 지정합니다. 알 수 없는 이름으로 인해 스크립트 오류가 발생합니다. 호출하기 전에 결과 serial를 확인하세요. 명시적인 null은 누락된 컨테이너가 아닌 접지를 선택합니다.
-- `Container` - Count(type,color,container): my 또는 숫자 -1 - 루트 소유자가 self인 모든 항목(장비 및 중첩 가방 포함) backpack/serial — 지정된 컨테이너의 콘텐츠가 재귀적입니다. UO.Ground(), 명시적 0/"0", ground 또는 1 - 지상에 있는 아이템과 모바일. CountEx에서 숫자 -1 및 0xFFFFFFFF도 지면을 의미하지만 콘크리트 serial는 직접적인 내용만 의미합니다. CountEx는 backpack을 취하고 이름은 AddObject로 지정합니다. 알 수 없는 이름으로 인해 스크립트 오류가 발생합니다. 호출하기 전에 결과 serial를 확인하세요. 명시적인 null은 누락된 컨테이너가 아닌 접지를 선택합니다.
 
 <a name="uo-countex-반환값"></a>
 ### 반환값
@@ -1110,8 +1491,8 @@ UO.Print("Units: " + Convert.ToString(units));
 - 50 두 개의 스택은 2 아이템과 100 유닛을 생산합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var units = UO.CountEx(0x0EED, -1, "backpack");
     var items = UO.FindCount();
@@ -1129,7 +1510,7 @@ async Task<object?> RunScenarioAsync()
 - 이는 상품 예약이 아닌 스냅샷 확인입니다. 검토 후 전송 사이에 수량은 변경될 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1146,7 +1527,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var units = UO.CountEx(0x0EED, -1, "backpack");
         if (Truth(units >= 100))
@@ -1165,6 +1546,39 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-countex-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-countex-uocountexobjtype-color-container--uocountexanyanyany"></a>
+#### `UO.CountEx(objType, color, container)` — `UO.CountEx(Any,Any,Any)`
+
+**매개변수:** `objType` (Any), `color` (Any), `container` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-F#helper-fcdccc334718ea55).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](KO-Runtime-Helpers-0#helper-045e1b40d9b8d484): `bridge.FindType(ResolveType(arguments[0]), Arg(1), StealthContainer(2), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::StealthContainer`](KO-Runtime-Helpers-0#helper-09b9a361f969b594): `StealthContainer(2)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindFullQuantity`](KO-Runtime-Helpers-E#helper-ed35e022d34774c5): `bridge.FindFullQuantity()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "countex":
+
+                    bridge.FindType(ResolveType(arguments[0]), Arg(1), StealthContainer(2), -1, false);
+
+                    return new InjectionValue(bridge.FindFullQuantity());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-countground"></a>
@@ -1176,8 +1590,8 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-int UO.CountGround(object? arg0);
-int UO.CountGround(object? arg0, object? arg1);
+int UO.CountGround(object? @type);
+int UO.CountGround(object? @type, object? color);
 ```
 
 검색을 수행하고 찾은 항목의 단위를 요약합니다.
@@ -1186,9 +1600,7 @@ int UO.CountGround(object? arg0, object? arg1);
 ### 매개변수
 
 - `type` - 항목의 그래픽/type(예: 0x0EED), serial 아님. -1 또는 0xFFFF - 모든 type.
-- `ObjType` - 항목의 그래픽/type(예: 0x0EED), serial 아님. -1 또는 0xFFFF - 모든 type.
 - `color` — 항목의 색상; -1 또는 0xFFFF - 모든 색상. Count(type) 및 CountGround(type)에서 기본값은 1입니다.
-- `Color` — 항목의 색상; -1 또는 0xFFFF - 모든 색상. Count(type) 및 CountGround(type)에서 기본값은 1입니다.
 
 <a name="uo-countground-반환값"></a>
 ### 반환값
@@ -1241,8 +1653,8 @@ UO.Print("Units: " + Convert.ToString(units));
 - 50 두 개의 스택은 2 아이템과 100 유닛을 생산합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var units = UO.CountGround(0x0EED, -1);
     var items = UO.FindCount();
@@ -1260,7 +1672,7 @@ async Task<object?> RunScenarioAsync()
 - 이는 상품 예약이 아닌 스냅샷 확인입니다. 검토 후 전송 사이에 수량은 변경될 수 있습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1277,7 +1689,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var units = UO.CountGround(0x0EED, -1);
         if (Truth(units >= 100))
@@ -1296,6 +1708,54 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-countground-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-countground-uocountgroundtype--uocountgroundany"></a>
+#### `UO.CountGround(type)` — `UO.CountGround(Any)`
+
+**매개변수:** `type` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.CountGround`](KO-Runtime-Helpers-E#helper-e0d32a58ab49360d).
+- [`InjectionScript.Runtime.InjectionApiUO.CountGround`](KO-Runtime-Helpers-E#helper-e87bdd60496176ca): `CountGround(type, new InjectionValue(-1))`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int CountGround(InjectionValue type)
+
+            => CountGround(type, new InjectionValue(-1));
+```
+
+<a name="uo-countground-uocountgroundtype-color--uocountgroundanyany"></a>
+#### `UO.CountGround(type, color)` — `UO.CountGround(Any,Any)`
+
+**매개변수:** `type` (Any), `color` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.CountGround`](KO-Runtime-Helpers-E#helper-e87bdd60496176ca).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Count`](KO-Runtime-Helpers-B#helper-b5c773b691289aa8): `bridge.Count(ResolveType(type), NumberConversions.ToInt(color), 1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int CountGround(InjectionValue type, InjectionValue color)
+
+            => bridge.Count(ResolveType(type), NumberConversions.ToInt(color), 1);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-deletefindlist"></a>
@@ -1307,9 +1767,9 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.DeleteFindList(object? arg0);
-void UO.DeleteFindList(object? arg0, object? arg1);
-void UO.DeleteFindList(object? arg0, object? arg1, object? arg2);
+void UO.DeleteFindList(object? list);
+void UO.DeleteFindList(object? list, object? @type);
+void UO.DeleteFindList(object? list, object? @type, object? color);
 ```
 
 지정된 목록, list/type 또는 list/type/color 접두사와 일치하는 모든 정의를 제거합니다. 설정된 규칙의 나머지 부분을 유지하면서 한 가지 유형의 항목 또는 특정 hue를 제거할 수 있습니다.
@@ -1383,8 +1843,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 세 가지 인수: 색상, graphic 금색, 특정 hue. 남은 것은 hue 0뿐입니다. 다른 세트에서는 이 graphic가 제거되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClearFindList("colors");
     UO.AddFindList("colors", 0x0EED, 0);
@@ -1403,7 +1863,7 @@ async Task<object?> RunScenarioAsync()
 - 하나의 인수는 모든 이전 항목을 제거합니다. 규칙이 "0x0190" 줄로 지정된 경우 동일한 줄로 삭제하거나 이름별로 세트를 삭제하세요.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1420,7 +1880,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddFindList("old", 0x0190);
         UO.AddFindList("old", 0x0191);
@@ -1433,6 +1893,86 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-deletefindlist-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-deletefindlist-uodeletefindlistlist--uodeletefindlistany"></a>
+#### `UO.DeleteFindList(list)` — `UO.DeleteFindList(Any)`
+
+**매개변수:** `list` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-7#helper-7ac371d6ed6165e8).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](KO-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList("AddFindList")`.
+- [`InjectionScript.Runtime.InjectionApiUO.LegacyListEntryMatches`](KO-Runtime-Helpers-5#helper-5f48c993d7580aa5): `LegacyListEntryMatches(value, arguments)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "deletefindlist":
+
+                    LegacyList("AddFindList").RemoveAll(value => LegacyListEntryMatches(value,
+
+                        arguments));
+
+                    break;
+```
+
+<a name="uo-deletefindlist-uodeletefindlistlist-type--uodeletefindlistanyany"></a>
+#### `UO.DeleteFindList(list, type)` — `UO.DeleteFindList(Any,Any)`
+
+**매개변수:** `list` (Any), `type` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-7#helper-7ac371d6ed6165e8).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](KO-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList("AddFindList")`.
+- [`InjectionScript.Runtime.InjectionApiUO.LegacyListEntryMatches`](KO-Runtime-Helpers-5#helper-5f48c993d7580aa5): `LegacyListEntryMatches(value, arguments)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "deletefindlist":
+
+                    LegacyList("AddFindList").RemoveAll(value => LegacyListEntryMatches(value,
+
+                        arguments));
+
+                    break;
+```
+
+<a name="uo-deletefindlist-uodeletefindlistlist-type-color--uodeletefindlistanyanyany"></a>
+#### `UO.DeleteFindList(list, type, color)` — `UO.DeleteFindList(Any,Any,Any)`
+
+**매개변수:** `list` (Any), `type` (Any), `color` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-7#helper-7ac371d6ed6165e8).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](KO-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList("AddFindList")`.
+- [`InjectionScript.Runtime.InjectionApiUO.LegacyListEntryMatches`](KO-Runtime-Helpers-5#helper-5f48c993d7580aa5): `LegacyListEntryMatches(value, arguments)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "deletefindlist":
+
+                    LegacyList("AddFindList").RemoveAll(value => LegacyListEntryMatches(value,
+
+                        arguments));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-deleteignorelist"></a>
@@ -1444,9 +1984,9 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-void UO.DeleteIgnoreList(object? arg0);
-void UO.DeleteIgnoreList(object? arg0, object? arg1);
-void UO.DeleteIgnoreList(object? arg0, object? arg1, object? arg2);
+void UO.DeleteIgnoreList(object? list);
+void UO.DeleteIgnoreList(object? list, object? @type);
+void UO.DeleteIgnoreList(object? list, object? @type, object? color);
 ```
 
 전체 명명된 필터 또는 그 안에 있는 선택된 규칙을 제거합니다. 다른 예외는 유지하면서 특정 type 또는 hue를 검색에 다시 허용해야 할 때 사용하세요.
@@ -1514,8 +2054,8 @@ var gold = UO.FindType(0x0EED, -1, "ground");
 - 두 로브 규칙이 모두 제거되었지만 황금 규칙은 그대로 유지됩니다. 일반 규칙 -1,type-다른 유형이 추가되더라도 자체적으로 제거되지는 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddIgnoreList("sort", 0x1F03, 0);
     UO.AddIgnoreList("sort", 0x1F03, 0x0044);
@@ -1534,7 +2074,7 @@ async Task<object?> RunScenarioAsync()
 - 68 = 0x0044: 숫자 형태는 동일합니다. 염색되지 않은 로브는 제외됩니다. hue=-1와 함께 type에 대한 규칙도 있는 경우 색상 68는 계속 제외됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1551,7 +2091,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddIgnoreList("robes", 0x1F03, 0);
         UO.AddIgnoreList("robes", 0x1F03, 0x0044);
@@ -1562,6 +2102,92 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-deleteignorelist-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-deleteignorelist-uodeleteignorelistlist--uodeleteignorelistany"></a>
+#### `UO.DeleteIgnoreList(list)` — `UO.DeleteIgnoreList(Any)`
+
+**매개변수:** `list` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-9#helper-9925f5907d19db9c).
+- [`InjectionScript.Runtime.State.NamedIgnoreLists.Remove`](KO-Runtime-Helpers-0#helper-01fdb791c0805bea): `state.IgnoreTypeLists.Remove(Text(0), arguments.Length > 1 ? ResolveType(arguments[1]) : (int?)null, arguments.Length > 2 ? NumberConversions.ToInt(arguments[2]) : (int?)null)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[2])`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "deleteignorelist":
+
+                    state.IgnoreTypeLists.Remove(Text(0), arguments.Length > 1 ? ResolveType(arguments[1]) : (int?)null,
+
+                        arguments.Length > 2 ? NumberConversions.ToInt(arguments[2]) : (int?)null);
+
+                    break;
+```
+
+<a name="uo-deleteignorelist-uodeleteignorelistlist-type--uodeleteignorelistanyany"></a>
+#### `UO.DeleteIgnoreList(list, type)` — `UO.DeleteIgnoreList(Any,Any)`
+
+**매개변수:** `list` (Any), `type` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-9#helper-9925f5907d19db9c).
+- [`InjectionScript.Runtime.State.NamedIgnoreLists.Remove`](KO-Runtime-Helpers-0#helper-01fdb791c0805bea): `state.IgnoreTypeLists.Remove(Text(0), arguments.Length > 1 ? ResolveType(arguments[1]) : (int?)null, arguments.Length > 2 ? NumberConversions.ToInt(arguments[2]) : (int?)null)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[2])`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "deleteignorelist":
+
+                    state.IgnoreTypeLists.Remove(Text(0), arguments.Length > 1 ? ResolveType(arguments[1]) : (int?)null,
+
+                        arguments.Length > 2 ? NumberConversions.ToInt(arguments[2]) : (int?)null);
+
+                    break;
+```
+
+<a name="uo-deleteignorelist-uodeleteignorelistlist-type-color--uodeleteignorelistanyanyany"></a>
+#### `UO.DeleteIgnoreList(list, type, color)` — `UO.DeleteIgnoreList(Any,Any,Any)`
+
+**매개변수:** `list` (Any), `type` (Any), `color` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-9#helper-9925f5907d19db9c).
+- [`InjectionScript.Runtime.State.NamedIgnoreLists.Remove`](KO-Runtime-Helpers-0#helper-01fdb791c0805bea): `state.IgnoreTypeLists.Remove(Text(0), arguments.Length > 1 ? ResolveType(arguments[1]) : (int?)null, arguments.Length > 2 ? NumberConversions.ToInt(arguments[2]) : (int?)null)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[2])`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "deleteignorelist":
+
+                    state.IgnoreTypeLists.Remove(Text(0), arguments.Length > 1 ? ResolveType(arguments[1]) : (int?)null,
+
+                        arguments.Length > 2 ? NumberConversions.ToInt(arguments[2]) : (int?)null);
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1574,37 +2200,37 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-int UO.FindAnyType(object? arg0, object? arg1);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23, object? arg24);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23, object? arg24, object? arg25);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23, object? arg24, object? arg25, object? arg26);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23, object? arg24, object? arg25, object? arg26, object? arg27);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23, object? arg24, object? arg25, object? arg26, object? arg27, object? arg28);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23, object? arg24, object? arg25, object? arg26, object? arg27, object? arg28, object? arg29);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23, object? arg24, object? arg25, object? arg26, object? arg27, object? arg28, object? arg29, object? arg30);
-int UO.FindAnyType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23, object? arg24, object? arg25, object? arg26, object? arg27, object? arg28, object? arg29, object? arg30, object? arg31);
+int UO.FindAnyType(object? distance, object? @type);
+int UO.FindAnyType(object? distance, object? @type, object? type2);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14, object? type15);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14, object? type15, object? type16);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14, object? type15, object? type16, object? type17);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14, object? type15, object? type16, object? type17, object? type18);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14, object? type15, object? type16, object? type17, object? type18, object? type19);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14, object? type15, object? type16, object? type17, object? type18, object? type19, object? type20);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14, object? type15, object? type16, object? type17, object? type18, object? type19, object? type20, object? type21);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14, object? type15, object? type16, object? type17, object? type18, object? type19, object? type20, object? type21, object? type22);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14, object? type15, object? type16, object? type17, object? type18, object? type19, object? type20, object? type21, object? type22, object? type23);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14, object? type15, object? type16, object? type17, object? type18, object? type19, object? type20, object? type21, object? type22, object? type23, object? type24);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14, object? type15, object? type16, object? type17, object? type18, object? type19, object? type20, object? type21, object? type22, object? type23, object? type24, object? type25);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14, object? type15, object? type16, object? type17, object? type18, object? type19, object? type20, object? type21, object? type22, object? type23, object? type24, object? type25, object? type26);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14, object? type15, object? type16, object? type17, object? type18, object? type19, object? type20, object? type21, object? type22, object? type23, object? type24, object? type25, object? type26, object? type27);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14, object? type15, object? type16, object? type17, object? type18, object? type19, object? type20, object? type21, object? type22, object? type23, object? type24, object? type25, object? type26, object? type27, object? type28);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14, object? type15, object? type16, object? type17, object? type18, object? type19, object? type20, object? type21, object? type22, object? type23, object? type24, object? type25, object? type26, object? type27, object? type28, object? type29);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14, object? type15, object? type16, object? type17, object? type18, object? type19, object? type20, object? type21, object? type22, object? type23, object? type24, object? type25, object? type26, object? type27, object? type28, object? type29, object? type30);
+int UO.FindAnyType(object? distance, object? @type, object? type2, object? type3, object? type4, object? type5, object? type6, object? type7, object? type8, object? type9, object? type10, object? type11, object? type12, object? type13, object? type14, object? type15, object? type16, object? type17, object? type18, object? type19, object? type20, object? type21, object? type22, object? type23, object? type24, object? type25, object? type26, object? type27, object? type28, object? type29, object? type30, object? type31);
 ```
 
 주어진 graphic 몸체 중 하나와 가장 가까운 로드된 mobile를 찾습니다. 특정 유형의 생물을 검색하는 데 사용됩니다. 이 팀은 상자나 땅에 있는 아이템을 찾지 않습니다. FindType/FindList가 필요합니다.
@@ -1704,8 +2330,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 본체와 별도의 0x000C가 결합됩니다. self이 발견되면 이 예에서는 해당 작업을 건너뜁니다. 그는 다음 후보자를 찾고 있지 않습니다. 쿼리 자체에서 self를 제외하려면 해당 필터 GetMobiles를 사용하세요.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] bodies = new dynamic[checked((int)(0) + 1)];
     bodies[0] = 0x003B;
@@ -1737,7 +2363,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - body - graphic, 반경 - 검색 제한 X/Y. 도우미는 거리 또는 자체 코드 -1를 반환합니다. UO.FindAnyType 자체는 serial 또는 0를 반환합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1754,7 +2380,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var distance = DistanceToBody(0x003B, 8);
         if (Truth(distance >= 0) && Truth(distance <= 3))
@@ -1780,6 +2406,634 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-findanytype-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-findanytype-uofindanytypedistance-type--uofindanytypeanyany"></a>
+#### `UO.FindAnyType(distance, type)` — `UO.FindAnyType(Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2--uofindanytypeanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2)` — `UO.FindAnyType(Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3--uofindanytypeanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3)` — `UO.FindAnyType(Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4--uofindanytypeanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4)` — `UO.FindAnyType(Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5--uofindanytypeanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6--uofindanytypeanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7--uofindanytypeanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8--uofindanytypeanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9--uofindanytypeanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10--uofindanytypeanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14-type15--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14, type15)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any), `type15` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14-type15-type16--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14, type15, type16)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any), `type15` (Any), `type16` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14-type15-type16-type17--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14, type15, type16, type17)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any), `type15` (Any), `type16` (Any), `type17` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14-type15-type16-type17-type18--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14, type15, type16, type17, type18)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any), `type15` (Any), `type16` (Any), `type17` (Any), `type18` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14-type15-type16-type17-type18-type19--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14, type15, type16, type17, type18, type19)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any), `type15` (Any), `type16` (Any), `type17` (Any), `type18` (Any), `type19` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14-type15-type16-type17-type18-type19-type20--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14, type15, type16, type17, type18, type19, type20)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any), `type15` (Any), `type16` (Any), `type17` (Any), `type18` (Any), `type19` (Any), `type20` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14-type15-type16-type17-type18-type19-type20-type21--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14, type15, type16, type17, type18, type19, type20, type21)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any), `type15` (Any), `type16` (Any), `type17` (Any), `type18` (Any), `type19` (Any), `type20` (Any), `type21` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14-type15-type16-type17-type18-type19-type20-type21-type22--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14, type15, type16, type17, type18, type19, type20, type21, type22)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any), `type15` (Any), `type16` (Any), `type17` (Any), `type18` (Any), `type19` (Any), `type20` (Any), `type21` (Any), `type22` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14-type15-type16-type17-type18-type19-type20-type21-type22-type23--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14, type15, type16, type17, type18, type19, type20, type21, type22, type23)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any), `type15` (Any), `type16` (Any), `type17` (Any), `type18` (Any), `type19` (Any), `type20` (Any), `type21` (Any), `type22` (Any), `type23` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14-type15-type16-type17-type18-type19-type20-type21-type22-type23-type24--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14, type15, type16, type17, type18, type19, type20, type21, type22, type23, type24)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any), `type15` (Any), `type16` (Any), `type17` (Any), `type18` (Any), `type19` (Any), `type20` (Any), `type21` (Any), `type22` (Any), `type23` (Any), `type24` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14-type15-type16-type17-type18-type19-type20-type21-type22-type23-type24-type25--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14, type15, type16, type17, type18, type19, type20, type21, type22, type23, type24, type25)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any), `type15` (Any), `type16` (Any), `type17` (Any), `type18` (Any), `type19` (Any), `type20` (Any), `type21` (Any), `type22` (Any), `type23` (Any), `type24` (Any), `type25` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14-type15-type16-type17-type18-type19-type20-type21-type22-type23-type24-type25-type26--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14, type15, type16, type17, type18, type19, type20, type21, type22, type23, type24, type25, type26)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any), `type15` (Any), `type16` (Any), `type17` (Any), `type18` (Any), `type19` (Any), `type20` (Any), `type21` (Any), `type22` (Any), `type23` (Any), `type24` (Any), `type25` (Any), `type26` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14-type15-type16-type17-type18-type19-type20-type21-type22-type23-type24-type25-type26-type27--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14, type15, type16, type17, type18, type19, type20, type21, type22, type23, type24, type25, type26, type27)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any), `type15` (Any), `type16` (Any), `type17` (Any), `type18` (Any), `type19` (Any), `type20` (Any), `type21` (Any), `type22` (Any), `type23` (Any), `type24` (Any), `type25` (Any), `type26` (Any), `type27` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14-type15-type16-type17-type18-type19-type20-type21-type22-type23-type24-type25-type26-type27-type28--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14, type15, type16, type17, type18, type19, type20, type21, type22, type23, type24, type25, type26, type27, type28)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any), `type15` (Any), `type16` (Any), `type17` (Any), `type18` (Any), `type19` (Any), `type20` (Any), `type21` (Any), `type22` (Any), `type23` (Any), `type24` (Any), `type25` (Any), `type26` (Any), `type27` (Any), `type28` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14-type15-type16-type17-type18-type19-type20-type21-type22-type23-type24-type25-type26-type27-type28-type29--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14, type15, type16, type17, type18, type19, type20, type21, type22, type23, type24, type25, type26, type27, type28, type29)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any), `type15` (Any), `type16` (Any), `type17` (Any), `type18` (Any), `type19` (Any), `type20` (Any), `type21` (Any), `type22` (Any), `type23` (Any), `type24` (Any), `type25` (Any), `type26` (Any), `type27` (Any), `type28` (Any), `type29` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14-type15-type16-type17-type18-type19-type20-type21-type22-type23-type24-type25-type26-type27-type28-type29-type30--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14, type15, type16, type17, type18, type19, type20, type21, type22, type23, type24, type25, type26, type27, type28, type29, type30)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any), `type15` (Any), `type16` (Any), `type17` (Any), `type18` (Any), `type19` (Any), `type20` (Any), `type21` (Any), `type22` (Any), `type23` (Any), `type24` (Any), `type25` (Any), `type26` (Any), `type27` (Any), `type28` (Any), `type29` (Any), `type30` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<a name="uo-findanytype-uofindanytypedistance-type-type2-type3-type4-type5-type6-type7-type8-type9-type10-type11-type12-type13-type14-type15-type16-type17-type18-type19-type20-type21-type22-type23-type24-type25-type26-type27-type28-type29-type30-type31--uofindanytypeanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindAnyType(distance, type, type2, type3, type4, type5, type6, type7, type8, type9, type10, type11, type12, type13, type14, type15, type16, type17, type18, type19, type20, type21, type22, type23, type24, type25, type26, type27, type28, type29, type30, type31)` — `UO.FindAnyType(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `type` (Any), `type2` (Any), `type3` (Any), `type4` (Any), `type5` (Any), `type6` (Any), `type7` (Any), `type8` (Any), `type9` (Any), `type10` (Any), `type11` (Any), `type12` (Any), `type13` (Any), `type14` (Any), `type15` (Any), `type16` (Any), `type17` (Any), `type18` (Any), `type19` (Any), `type20` (Any), `type21` (Any), `type22` (Any), `type23` (Any), `type24` (Any), `type25` (Any), `type26` (Any), `type27` (Any), `type28` (Any), `type29` (Any), `type30` (Any), `type31` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-findatcoord"></a>
@@ -1791,7 +3045,7 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-int UO.FindAtCoord(object? arg0, object? arg1);
+int UO.FindAtCoord(object? x, object? y);
 ```
 
 현재 지도의 정확한 X/Y 타일 하나에서 로드된 세계 객체를 검색합니다.
@@ -1799,8 +3053,8 @@ int UO.FindAtCoord(object? arg0, object? arg1);
 <a name="uo-findatcoord-매개변수"></a>
 ### 매개변수
 
-- `X` — 수평 세계 좌표, int 0..65535. 필수적인; 이는 컨테이너 창 픽셀이 아닙니다.
-- `Y`는 수직 세계 좌표, int 0..65535입니다. 필수의. Z, 지도, type 또는 반경에 대한 추가 옵션은 없습니다.
+- `x` — 수평 세계 좌표, int 0..65535. 필수적인; 이는 컨테이너 창 픽셀이 아닙니다.
+- `y`는 수직 세계 좌표, int 0..65535입니다. 필수의. Z, 지도, type 또는 반경에 대한 추가 옵션은 없습니다.
 
 <a name="uo-findatcoord-반환값"></a>
 ### 반환값
@@ -1862,8 +3116,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - x/y는 문자에서 읽혀집니다. ids는 현재 검색 목록을 저장합니다. 각 ID는 전체 스택을 포함하여 하나의 개체를 나타냅니다. GetType(id)는 graphic/body를 읽습니다. 항목이 선택되거나 사용되지 않습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = UO.GetX("self");
     var y = UO.GetY("self");
@@ -1888,7 +3142,7 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - CountGraphicAt(x, y, graphic)는 셀을 한 번 검색하고 저장된 ID를 반복하며 원하는 그래픽이 포함된 개체의 수를 셉니다. graphic=0x0EED – 금. true/false가 아닌 개체/스택의 개수가 반환됩니다. 개체/스택의 개수가 반환되지 않습니다. 하나의 스택이 하나를 만듭니다. 이 기능은 Main 다음에 완전히 정의됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1905,7 +3159,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var count = CountGraphicAt(1445, 1690, 0x0EED);
         UO.Print("Objects/stacks: " + Convert.ToString(count));
@@ -1932,6 +3186,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-findatcoord-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-findatcoord-uofindatcoordx-y--uofindatcoordanyany"></a>
+#### `UO.FindAtCoord(x, y)` — `UO.FindAtCoord(Any,Any)`
+
+**매개변수:** `x` (Any), `y` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-E#helper-ec71b0cf54547db2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindAtCoord`](KO-Runtime-Helpers-4#helper-43e7c07e39ca820d): `bridge.FindAtCoord(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "findatcoord": return new InjectionValue(bridge.FindAtCoord(Arg(0), Arg(1)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-findbynotoriety"></a>
@@ -1943,37 +3223,37 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-int UO.FindByNotoriety(object? arg0, object? arg1);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23, object? arg24);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23, object? arg24, object? arg25);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23, object? arg24, object? arg25, object? arg26);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23, object? arg24, object? arg25, object? arg26, object? arg27);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23, object? arg24, object? arg25, object? arg26, object? arg27, object? arg28);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23, object? arg24, object? arg25, object? arg26, object? arg27, object? arg28, object? arg29);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23, object? arg24, object? arg25, object? arg26, object? arg27, object? arg28, object? arg29, object? arg30);
-int UO.FindByNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15, object? arg16, object? arg17, object? arg18, object? arg19, object? arg20, object? arg21, object? arg22, object? arg23, object? arg24, object? arg25, object? arg26, object? arg27, object? arg28, object? arg29, object? arg30, object? arg31);
+int UO.FindByNotoriety(object? distance, object? notoriety);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14, object? notoriety15);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14, object? notoriety15, object? notoriety16);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14, object? notoriety15, object? notoriety16, object? notoriety17);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14, object? notoriety15, object? notoriety16, object? notoriety17, object? notoriety18);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14, object? notoriety15, object? notoriety16, object? notoriety17, object? notoriety18, object? notoriety19);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14, object? notoriety15, object? notoriety16, object? notoriety17, object? notoriety18, object? notoriety19, object? notoriety20);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14, object? notoriety15, object? notoriety16, object? notoriety17, object? notoriety18, object? notoriety19, object? notoriety20, object? notoriety21);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14, object? notoriety15, object? notoriety16, object? notoriety17, object? notoriety18, object? notoriety19, object? notoriety20, object? notoriety21, object? notoriety22);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14, object? notoriety15, object? notoriety16, object? notoriety17, object? notoriety18, object? notoriety19, object? notoriety20, object? notoriety21, object? notoriety22, object? notoriety23);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14, object? notoriety15, object? notoriety16, object? notoriety17, object? notoriety18, object? notoriety19, object? notoriety20, object? notoriety21, object? notoriety22, object? notoriety23, object? notoriety24);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14, object? notoriety15, object? notoriety16, object? notoriety17, object? notoriety18, object? notoriety19, object? notoriety20, object? notoriety21, object? notoriety22, object? notoriety23, object? notoriety24, object? notoriety25);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14, object? notoriety15, object? notoriety16, object? notoriety17, object? notoriety18, object? notoriety19, object? notoriety20, object? notoriety21, object? notoriety22, object? notoriety23, object? notoriety24, object? notoriety25, object? notoriety26);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14, object? notoriety15, object? notoriety16, object? notoriety17, object? notoriety18, object? notoriety19, object? notoriety20, object? notoriety21, object? notoriety22, object? notoriety23, object? notoriety24, object? notoriety25, object? notoriety26, object? notoriety27);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14, object? notoriety15, object? notoriety16, object? notoriety17, object? notoriety18, object? notoriety19, object? notoriety20, object? notoriety21, object? notoriety22, object? notoriety23, object? notoriety24, object? notoriety25, object? notoriety26, object? notoriety27, object? notoriety28);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14, object? notoriety15, object? notoriety16, object? notoriety17, object? notoriety18, object? notoriety19, object? notoriety20, object? notoriety21, object? notoriety22, object? notoriety23, object? notoriety24, object? notoriety25, object? notoriety26, object? notoriety27, object? notoriety28, object? notoriety29);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14, object? notoriety15, object? notoriety16, object? notoriety17, object? notoriety18, object? notoriety19, object? notoriety20, object? notoriety21, object? notoriety22, object? notoriety23, object? notoriety24, object? notoriety25, object? notoriety26, object? notoriety27, object? notoriety28, object? notoriety29, object? notoriety30);
+int UO.FindByNotoriety(object? distance, object? notoriety, object? notoriety2, object? notoriety3, object? notoriety4, object? notoriety5, object? notoriety6, object? notoriety7, object? notoriety8, object? notoriety9, object? notoriety10, object? notoriety11, object? notoriety12, object? notoriety13, object? notoriety14, object? notoriety15, object? notoriety16, object? notoriety17, object? notoriety18, object? notoriety19, object? notoriety20, object? notoriety21, object? notoriety22, object? notoriety23, object? notoriety24, object? notoriety25, object? notoriety26, object? notoriety27, object? notoriety28, object? notoriety29, object? notoriety30, object? notoriety31);
 ```
 
 지정된 악명 상태 중 하나와 가장 가까운 다른 문자/NPC를 찾습니다. 먼저 적, 아군 또는 관찰된 대상을 선택한 다음 공격할지 아니면 따라갈지 별도로 결정해야 할 때 유용합니다.
@@ -2072,8 +3352,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 허용되는 적에는 별도의 6가 살인자를 추가합니다. 상태는 우선순위별로 정렬되지 않고 결합됩니다. 이 예에서는 살아있는 채로 발견된 사람에 대한 공격을 요청합니다 mobile; 서버 규칙은 허용되는 사항을 결정합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     dynamic[] allowed = new dynamic[checked((int)(0) + 1)];
     allowed[0] = 5;
@@ -2097,7 +3377,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 반경 — 셀의 반경 X/Y. FindVertical(0)에는 동일한 Z가 필요합니다. 이것은 바닥이나 벽 검사가 아닙니다. 이 함수는 ID/0를 반환하고 마지막으로 스크립트의 다른 부분에 대한 설정을 저장합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2114,7 +3394,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var found = FindOpponentAtSameLevel(10);
         if (Truth(found != 0))
@@ -2143,6 +3423,758 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-findbynotoriety-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety--uofindbynotorietyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety)` — `UO.FindByNotoriety(Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2--uofindbynotorietyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2)` — `UO.FindByNotoriety(Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3--uofindbynotorietyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3)` — `UO.FindByNotoriety(Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4--uofindbynotorietyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5--uofindbynotorietyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6--uofindbynotorietyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7--uofindbynotorietyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8--uofindbynotorietyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9--uofindbynotorietyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14-notoriety15--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14, notoriety15)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any), `notoriety15` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14-notoriety15-notoriety16--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14, notoriety15, notoriety16)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any), `notoriety15` (Any), `notoriety16` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14-notoriety15-notoriety16-notoriety17--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14, notoriety15, notoriety16, notoriety17)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any), `notoriety15` (Any), `notoriety16` (Any), `notoriety17` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14-notoriety15-notoriety16-notoriety17-notoriety18--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14, notoriety15, notoriety16, notoriety17, notoriety18)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any), `notoriety15` (Any), `notoriety16` (Any), `notoriety17` (Any), `notoriety18` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14-notoriety15-notoriety16-notoriety17-notoriety18-notoriety19--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14, notoriety15, notoriety16, notoriety17, notoriety18, notoriety19)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any), `notoriety15` (Any), `notoriety16` (Any), `notoriety17` (Any), `notoriety18` (Any), `notoriety19` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14-notoriety15-notoriety16-notoriety17-notoriety18-notoriety19-notoriety20--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14, notoriety15, notoriety16, notoriety17, notoriety18, notoriety19, notoriety20)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any), `notoriety15` (Any), `notoriety16` (Any), `notoriety17` (Any), `notoriety18` (Any), `notoriety19` (Any), `notoriety20` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14-notoriety15-notoriety16-notoriety17-notoriety18-notoriety19-notoriety20-notoriety21--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14, notoriety15, notoriety16, notoriety17, notoriety18, notoriety19, notoriety20, notoriety21)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any), `notoriety15` (Any), `notoriety16` (Any), `notoriety17` (Any), `notoriety18` (Any), `notoriety19` (Any), `notoriety20` (Any), `notoriety21` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14-notoriety15-notoriety16-notoriety17-notoriety18-notoriety19-notoriety20-notoriety21-notoriety22--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14, notoriety15, notoriety16, notoriety17, notoriety18, notoriety19, notoriety20, notoriety21, notoriety22)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any), `notoriety15` (Any), `notoriety16` (Any), `notoriety17` (Any), `notoriety18` (Any), `notoriety19` (Any), `notoriety20` (Any), `notoriety21` (Any), `notoriety22` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14-notoriety15-notoriety16-notoriety17-notoriety18-notoriety19-notoriety20-notoriety21-notoriety22-notoriety23--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14, notoriety15, notoriety16, notoriety17, notoriety18, notoriety19, notoriety20, notoriety21, notoriety22, notoriety23)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any), `notoriety15` (Any), `notoriety16` (Any), `notoriety17` (Any), `notoriety18` (Any), `notoriety19` (Any), `notoriety20` (Any), `notoriety21` (Any), `notoriety22` (Any), `notoriety23` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14-notoriety15-notoriety16-notoriety17-notoriety18-notoriety19-notoriety20-notoriety21-notoriety22-notoriety23-notoriety24--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14, notoriety15, notoriety16, notoriety17, notoriety18, notoriety19, notoriety20, notoriety21, notoriety22, notoriety23, notoriety24)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any), `notoriety15` (Any), `notoriety16` (Any), `notoriety17` (Any), `notoriety18` (Any), `notoriety19` (Any), `notoriety20` (Any), `notoriety21` (Any), `notoriety22` (Any), `notoriety23` (Any), `notoriety24` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14-notoriety15-notoriety16-notoriety17-notoriety18-notoriety19-notoriety20-notoriety21-notoriety22-notoriety23-notoriety24-notoriety25--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14, notoriety15, notoriety16, notoriety17, notoriety18, notoriety19, notoriety20, notoriety21, notoriety22, notoriety23, notoriety24, notoriety25)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any), `notoriety15` (Any), `notoriety16` (Any), `notoriety17` (Any), `notoriety18` (Any), `notoriety19` (Any), `notoriety20` (Any), `notoriety21` (Any), `notoriety22` (Any), `notoriety23` (Any), `notoriety24` (Any), `notoriety25` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14-notoriety15-notoriety16-notoriety17-notoriety18-notoriety19-notoriety20-notoriety21-notoriety22-notoriety23-notoriety24-notoriety25-notoriety26--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14, notoriety15, notoriety16, notoriety17, notoriety18, notoriety19, notoriety20, notoriety21, notoriety22, notoriety23, notoriety24, notoriety25, notoriety26)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any), `notoriety15` (Any), `notoriety16` (Any), `notoriety17` (Any), `notoriety18` (Any), `notoriety19` (Any), `notoriety20` (Any), `notoriety21` (Any), `notoriety22` (Any), `notoriety23` (Any), `notoriety24` (Any), `notoriety25` (Any), `notoriety26` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14-notoriety15-notoriety16-notoriety17-notoriety18-notoriety19-notoriety20-notoriety21-notoriety22-notoriety23-notoriety24-notoriety25-notoriety26-notoriety27--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14, notoriety15, notoriety16, notoriety17, notoriety18, notoriety19, notoriety20, notoriety21, notoriety22, notoriety23, notoriety24, notoriety25, notoriety26, notoriety27)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any), `notoriety15` (Any), `notoriety16` (Any), `notoriety17` (Any), `notoriety18` (Any), `notoriety19` (Any), `notoriety20` (Any), `notoriety21` (Any), `notoriety22` (Any), `notoriety23` (Any), `notoriety24` (Any), `notoriety25` (Any), `notoriety26` (Any), `notoriety27` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14-notoriety15-notoriety16-notoriety17-notoriety18-notoriety19-notoriety20-notoriety21-notoriety22-notoriety23-notoriety24-notoriety25-notoriety26-notoriety27-notoriety28--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14, notoriety15, notoriety16, notoriety17, notoriety18, notoriety19, notoriety20, notoriety21, notoriety22, notoriety23, notoriety24, notoriety25, notoriety26, notoriety27, notoriety28)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any), `notoriety15` (Any), `notoriety16` (Any), `notoriety17` (Any), `notoriety18` (Any), `notoriety19` (Any), `notoriety20` (Any), `notoriety21` (Any), `notoriety22` (Any), `notoriety23` (Any), `notoriety24` (Any), `notoriety25` (Any), `notoriety26` (Any), `notoriety27` (Any), `notoriety28` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14-notoriety15-notoriety16-notoriety17-notoriety18-notoriety19-notoriety20-notoriety21-notoriety22-notoriety23-notoriety24-notoriety25-notoriety26-notoriety27-notoriety28-notoriety29--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14, notoriety15, notoriety16, notoriety17, notoriety18, notoriety19, notoriety20, notoriety21, notoriety22, notoriety23, notoriety24, notoriety25, notoriety26, notoriety27, notoriety28, notoriety29)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any), `notoriety15` (Any), `notoriety16` (Any), `notoriety17` (Any), `notoriety18` (Any), `notoriety19` (Any), `notoriety20` (Any), `notoriety21` (Any), `notoriety22` (Any), `notoriety23` (Any), `notoriety24` (Any), `notoriety25` (Any), `notoriety26` (Any), `notoriety27` (Any), `notoriety28` (Any), `notoriety29` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14-notoriety15-notoriety16-notoriety17-notoriety18-notoriety19-notoriety20-notoriety21-notoriety22-notoriety23-notoriety24-notoriety25-notoriety26-notoriety27-notoriety28-notoriety29-notoriety30--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14, notoriety15, notoriety16, notoriety17, notoriety18, notoriety19, notoriety20, notoriety21, notoriety22, notoriety23, notoriety24, notoriety25, notoriety26, notoriety27, notoriety28, notoriety29, notoriety30)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any), `notoriety15` (Any), `notoriety16` (Any), `notoriety17` (Any), `notoriety18` (Any), `notoriety19` (Any), `notoriety20` (Any), `notoriety21` (Any), `notoriety22` (Any), `notoriety23` (Any), `notoriety24` (Any), `notoriety25` (Any), `notoriety26` (Any), `notoriety27` (Any), `notoriety28` (Any), `notoriety29` (Any), `notoriety30` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<a name="uo-findbynotoriety-uofindbynotorietydistance-notoriety-notoriety2-notoriety3-notoriety4-notoriety5-notoriety6-notoriety7-notoriety8-notoriety9-notoriety10-notoriety11-notoriety12-notoriety13-notoriety14-notoriety15-notoriety16-notoriety17-notoriety18-notoriety19-notoriety20-notoriety21-notoriety22-notoriety23-notoriety24-notoriety25-notoriety26-notoriety27-notoriety28-notoriety29-notoriety30-notoriety31--uofindbynotorietyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.FindByNotoriety(distance, notoriety, notoriety2, notoriety3, notoriety4, notoriety5, notoriety6, notoriety7, notoriety8, notoriety9, notoriety10, notoriety11, notoriety12, notoriety13, notoriety14, notoriety15, notoriety16, notoriety17, notoriety18, notoriety19, notoriety20, notoriety21, notoriety22, notoriety23, notoriety24, notoriety25, notoriety26, notoriety27, notoriety28, notoriety29, notoriety30, notoriety31)` — `UO.FindByNotoriety(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `distance` (Any), `notoriety` (Any), `notoriety2` (Any), `notoriety3` (Any), `notoriety4` (Any), `notoriety5` (Any), `notoriety6` (Any), `notoriety7` (Any), `notoriety8` (Any), `notoriety9` (Any), `notoriety10` (Any), `notoriety11` (Any), `notoriety12` (Any), `notoriety13` (Any), `notoriety14` (Any), `notoriety15` (Any), `notoriety16` (Any), `notoriety17` (Any), `notoriety18` (Any), `notoriety19` (Any), `notoriety20` (Any), `notoriety21` (Any), `notoriety22` (Any), `notoriety23` (Any), `notoriety24` (Any), `notoriety25` (Any), `notoriety26` (Any), `notoriety27` (Any), `notoriety28` (Any), `notoriety29` (Any), `notoriety30` (Any), `notoriety31` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1),
+
+                        NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false))
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-findcount"></a>
@@ -2155,7 +4187,7 @@ class ScriptScenario
 
 ```csharp
 int UO.FindCount();
-int UO.FindCount(object? arg0);
+int UO.FindCount(object? id);
 ```
 
 ID가 전달되면 지정된 스택에 있는 1의 개수를 읽습니다. 인수가 없는 형식은 마지막 검색의 개체 수라는 별도의 의미를 유지합니다.
@@ -2219,8 +4251,8 @@ UO.Print("Units: " + Convert.ToString(amount));
 - 반환된 serial 항목은 FindCount로 전달됩니다. type 0x0EED 자체는 여기로 전송할 수 없습니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var item = UO.FindType(0x0EED, -1, "backpack");
     if (Truth(item != ""))
@@ -2244,7 +4276,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - FindCount는 이름을 ID로 확인하고 금액을 읽습니다. 문자 대상을 선택하면 0가 반환됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2261,7 +4293,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var item = UO.GetSerial("lasttarget");
         if (Truth(UO.Exists(item)))
@@ -2300,8 +4332,8 @@ UO.Print(Convert.ToString(value));
 - 예를 들어, 50 두 개의 스택: Items=2, 첫 번째 스택=50, 모든 유닛=100; 첫 번째 ID에는 한 스택의 고유한 ID이 포함됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var found = UO.FindType(0x0EED, -1, "backpack");
     UO.Print("Items: " + Convert.ToString(UO.FindCount()));
@@ -2323,7 +4355,7 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - 저장된 번호는 첫 번째 검색의 번호로 유지됩니다. 두 번째 판독값은 일치하는 것이 없더라도 시약에 적용됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2340,7 +4372,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var found = UO.FindType(0x0EED, -1, "backpack");
         var saved = UO.FindCount();
@@ -2351,6 +4383,49 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-findcount-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-findcount-uofindcount--uofindcount"></a>
+#### `UO.FindCount()` — `UO.FindCount()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.FindCount`](KO-Runtime-Helpers-4#helper-49efc3e18f25c476).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindCount`](KO-Runtime-Helpers-7#helper-79059a23d493a690): `bridge.FindCount()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int FindCount() => bridge.FindCount();
+```
+
+<a name="uo-findcount-uofindcountid--uofindcountany"></a>
+#### `UO.FindCount(id)` — `UO.FindCount(Any)`
+
+**매개변수:** `id` (Any)
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.FindCount`](KO-Runtime-Helpers-2#helper-2992e0807535c40d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetQuantity`](KO-Runtime-Helpers-0#helper-0d54b184a9e6f7a0): `bridge.GetQuantity(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+public int FindCount(InjectionValue id) => bridge.GetQuantity(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2364,7 +4439,7 @@ class ScriptScenario
 
 ```csharp
 int UO.FindDistance();
-void UO.FindDistance(object? arg0);
+void UO.FindDistance(object? value);
 ```
 
 기본 수평 검색 반경을 읽거나 수정합니다.
@@ -2434,8 +4509,8 @@ finally
 - 이전 호출 코드의 설정을 저장합니다. 5는 FindDistance만 변경됩니다. 두 번째 한도는 동일하게 유지됩니다. 0x0EED - 골드 그래픽, -1 - 모든 hue, Container=-1 - 월드, false - 컨테이너 재귀 없음. id - 하나 serial; != 0 가용성을 확인합니다. FindCount 전체 개체/스택 수를 계산합니다. 최종적으로 결과 목록이 아닌 설정을 복원합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var previous = UO.FindDistance();
     try
@@ -2471,7 +4546,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CountGroundInRange(graphic, radius, height)는 두 제한을 모두 저장하고, radius=5 및 height=10를 설정하고, graphic=0x0EED를 찾아 FindCount()를 반환합니다. 스택은 하나의 개체로 간주됩니다. 전체 기능은 Main 다음에 제공됩니다. 마지막으로 리턴을 통해 종료하는 경우에도 두 제한을 모두 복원합니다. 검색 결과는 계속 사용 가능합니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2488,7 +4563,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var count = CountGroundInRange(0x0EED, 5, 10);
         UO.Print(Convert.ToString(count));
@@ -2514,6 +4589,60 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-finddistance-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-finddistance-uofinddistance--uofinddistance"></a>
+#### `UO.FindDistance()` — `UO.FindDistance()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `int` / `Integer`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-2#helper-24336082f7e454b4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindDistance`](KO-Runtime-Helpers-9#helper-9e86f2c1751a8fb7): `bridge.SetFindDistance(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindDistance`](KO-Runtime-Helpers-1#helper-1ba1e391c6a41b97): `bridge.GetFindDistance()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "finddistance":
+
+                    if (arguments.Length > 0) { bridge.SetFindDistance(Arg(0)); return InjectionValue.Unit; }
+
+                    return new InjectionValue(bridge.GetFindDistance());
+```
+
+<a name="uo-finddistance-uofinddistancevalue--uofinddistanceany"></a>
+#### `UO.FindDistance(value)` — `UO.FindDistance(Any)`
+
+**매개변수:** `value` (Any)
+
+**결과:** `void` / `Unit`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-2#helper-24336082f7e454b4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindDistance`](KO-Runtime-Helpers-9#helper-9e86f2c1751a8fb7): `bridge.SetFindDistance(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindDistance`](KO-Runtime-Helpers-1#helper-1ba1e391c6a41b97): `bridge.GetFindDistance()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "finddistance":
+
+                    if (arguments.Length > 0) { bridge.SetFindDistance(Arg(0)); return InjectionValue.Unit; }
+
+                    return new InjectionValue(bridge.GetFindDistance());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2588,8 +4717,8 @@ UO.Print(Convert.ToString(value));
 - 예를 들어, 50 두 개의 스택: Items=2, 첫 번째 스택=50, 모든 유닛=100; 첫 번째 ID에는 한 스택의 고유한 ID이 포함됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var found = UO.FindType(0x0EED, -1, "backpack");
     UO.Print("Items: " + Convert.ToString(UO.FindCount()));
@@ -2611,7 +4740,7 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - 저장된 번호는 첫 번째 검색의 번호로 유지됩니다. 두 번째 판독값은 일치하는 것이 없더라도 시약에 적용됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2628,7 +4757,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var found = UO.FindType(0x0EED, -1, "backpack");
         var saved = UO.FindFullQuantity();
@@ -2639,6 +4768,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-findfullquantity-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-findfullquantity-uofindfullquantity--uofindfullquantity"></a>
+#### `UO.FindFullQuantity()` — `UO.FindFullQuantity()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-B#helper-ba1c72b51005fa6e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindFullQuantity`](KO-Runtime-Helpers-E#helper-ed35e022d34774c5): `bridge.FindFullQuantity()`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "findfullquantity": return new InjectionValue(bridge.FindFullQuantity());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2713,8 +4867,8 @@ UO.Print(Convert.ToString(value));
 - 예를 들어, 50 두 개의 스택: Items=2, 첫 번째 스택=50, 모든 유닛=100; 첫 번째 ID에는 한 스택의 고유한 ID이 포함됩니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var found = UO.FindType(0x0EED, -1, "backpack");
     UO.Print("Items: " + Convert.ToString(UO.FindCount()));
@@ -2736,7 +4890,7 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - 저장된 번호는 첫 번째 검색의 번호로 유지됩니다. 두 번째 판독값은 일치하는 것이 없더라도 시약에 적용됩니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2753,7 +4907,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var found = UO.FindType(0x0EED, -1, "backpack");
         var saved = UO.FindItem();
@@ -2764,6 +4918,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-finditem-명령-구현"></a>
+### 명령 구현
+
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
+
+<a name="uo-finditem-uofinditem--uofinditem"></a>
+#### `UO.FindItem()` — `UO.FindItem()`
+
+**매개변수:** 매개변수가 없습니다.
+
+**결과:** `dynamic` / `Any`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-0#helper-053f9cb9ebb8f14b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindItem`](KO-Runtime-Helpers-7#helper-7a3c45512ac91231): `bridge.FindItem`.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+case "finditem": return new InjectionValue(bridge.FindItem);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2776,13 +4955,13 @@ class ScriptScenario
 ### C# 시그니처
 
 ```csharp
-string UO.FindList(object? arg0);
-string UO.FindList(object? arg0, object? arg1);
-string UO.FindList(object? arg0, object? arg1, object? arg2);
-string UO.FindList(object? arg0, object? arg1, object? arg2, object? arg3);
-string UO.FindList(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-string UO.FindList(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-string UO.FindList(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+string UO.FindList(object? list);
+string UO.FindList(object? list, object? container);
+string UO.FindList(object? list, object? container, object? distance);
+string UO.FindList(object? list, object? container, object? distance, object? notoriety);
+string UO.FindList(object? list, object? container, object? distance, object? notoriety, object? nearest);
+string UO.FindList(object? list, object? container, object? distance, object? notoriety, object? nearest, object? maxZ);
+string UO.FindList(object? list, object? container, object? distance, object? notoriety, object? nearest, object? maxZ, object? includeIgnored);
 ```
 
 여러 type/hue에서 다운로드한 항목이나 모바일을 검색합니다. 첫 번째 serial를 문자열로 반환하고 FindItem, FindCount 및 GetFoundItems에 대해 정렬된 전체 결과를 저장합니다.
@@ -2871,8 +5050,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 7개의 매개변수: 2개의 body, 세계, 반경 12, 코드 5 또는 6, 가장 가까운 것부터, 차이 Z 10 이하, 무시 제외. 선택과 저장만 있습니다. 공격 스크립트는 적절한 조건을 별도로 확인해야 합니다.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.FindList("0x0190|0x0191", "ground", 12, "5|6", true, 10, false);
     if (Truth(target != ""))
@@ -2895,7 +5074,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 변수 유형[1]을 선언하면 이 엔진에서 인덱스 0 및 1가 생성됩니다. 스택 수가 아닌 두 유형의 단위를 합산합니다. backpack 직접 콘텐츠로 제한됩니다. 삽입된 가방은 여기에 포함되지 않습니다.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2912,7 +5091,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         dynamic[] types = new dynamic[checked((int)(1) + 1)];
         types[0] = 0x0EED;
@@ -2940,1976 +5119,143 @@ class ScriptScenario
 }
 ```
 
----
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-findlist-명령-구현"></a>
+### 명령 구현
 
-<a name="uo-findman"></a>
-## UO.FindMan
+C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
 
-[Українська](UO-Topic-search#uo-findman) · [Русский](RU-UO-Topic-search#uo-findman) · [English](EN-UO-Topic-search#uo-findman) · [Deutsch](DE-UO-Topic-search#uo-findman) · [Français](FR-UO-Topic-search#uo-findman) · [Italiano](IT-UO-Topic-search#uo-findman) · [Español](ES-UO-Topic-search#uo-findman) · [繁體中文](ZH-TW-UO-Topic-search#uo-findman) · [日本語](JA-UO-Topic-search#uo-findman) · [한국어](KO-UO-Topic-search#uo-findman)
+<a name="uo-findlist-uofindlistlist--uofindlistany"></a>
+#### `UO.FindList(list)` — `UO.FindList(Any)`
 
-<a name="uo-findman-c-시그니처"></a>
-### C# 시그니처
+**매개변수:** `list` (Any)
 
-```csharp
-void UO.FindMan();
-dynamic UO.FindMan(object? arg0);
-dynamic UO.FindMan(object? arg0, object? arg1);
-dynamic UO.FindMan(object? arg0, object? arg1, object? arg2);
-dynamic UO.FindMan(object? arg0, object? arg1, object? arg2, object? arg3);
-dynamic UO.FindMan(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-dynamic UO.FindMan(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-dynamic UO.FindMan(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+**결과:** `string` / `String`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](KO-Runtime-Helpers-0#helper-01fb22d147b142b3).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindList`](KO-Runtime-Helpers-5#helper-55ef4e16209080a1): `CompactFindList(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactFindList(values))
 ```
 
-악명, 거리, 키, 신체 및 hue를 기준으로 serial를 찾습니다. 자동 공격 없이 대상을 미리 선택하는 데 사용됩니다.
+<a name="uo-findlist-uofindlistlist-container--uofindlistanyany"></a>
+#### `UO.FindList(list, container)` — `UO.FindList(Any,Any)`
 
-<a name="uo-findman-매개변수"></a>
-### 매개변수
+**매개변수:** `list` (Any), `container` (Any)
 
-- `notoriety` — 서버에서 받은 캐릭터와의 관계 상태: 0 — 알 수 없음, 1 — 무죄, 2 — 동맹, 3 — 회색, 4 — 범죄, 5 — 적, 6 — 살인자, 7 - 무적입니다. 숫자는 하나의 상태를 의미합니다. "5|6" 또는 숫자 배열 - 위 항목 중 하나. 옷의 색깔이나 수업의 색깔이 아닙니다. 음수(보통 -1), 0xFFFF, "any", 빈 문자열 또는 빈 배열은 이 필터를 별도로 비활성화합니다. 유효한 숫자가 없는 잘못된 문자열은 누구도 찾을 수 없습니다. 상태 순서에 따라 우선순위가 설정되지 않습니다. 5 필터는 NPC/몬스터를 자동으로 선택하는 대신 적을 선택합니다. 실제 값은 서버에 따라 다릅니다.
-- `distance` — 셀을 포함한 수평 반경: 5는 거리 0..5를 허용합니다. 거리는 max(abs(dx),abs(dy))이므로 인접한 대각선도 1입니다. 기본적으로 숫자가 음수인 경우에는 무제한 검색이 아닌 UO.FindDistance()을 선택합니다. 0는 동일한 X/Y 셀을 남깁니다. 경로의 길이가 아닙니다. 장애물과 바닥은 이 매개변수로 확인되지 않습니다.
-- `nearest` - true/1 기본적으로 - 가장 가깝고 거리가 같을수록 더 작습니다 serial; false/0 - 클라이언트 목록에서 가장 먼 것이 아닌 첫 번째입니다.
-- `maxZ` — 최대 복근(Z 대상 - 캐릭터의 Z)을 포함하며, Z 세계 단위입니다. 이것은 층수나 셀수 X/Y가 아닙니다. maxZ=4 Z 플레이어 10는 Z 대상 6..14를 허용합니다. 0에는 정확히 동일한 높이가 필요합니다. 기본적으로/음수의 경우 UO.FindVertical()가 사용됩니다. 계단에서는 Z로 원하는 대상을 제거할 수 있습니다. 작은 차이 Z도 바닥의 접근성을 입증하지 못합니다.
-- `body` - 특정 캐릭터의 ID나 착용한 갑옷의 type가 아닌 캐릭터의 신체/NPC 그래픽입니다. 숫자, 16진수 문자열, 문자열 "0x0190|0x0191" 또는 숫자 배열. 0x0190 (400) - 인간 남성; 0x0191 (401) - 여성 인간. 마스크는 두 몸을 하나로 묶습니다. 목록에는 다른 종족, 유령 또는 변신이 자동으로 포함되지 않습니다. 표준 그래픽 신체 유형 표. 음수(기본적으로 -1), 0xFFFF, "any", 빈 문자열 또는 빈 배열만 - 모든 본문. 유효한 숫자가 없는 알 수 없는 텍스트는 빈 결과를 생성합니다.
-- `color` — mobile 자체의 색상: int 또는 숫자/16진수 문자열. 음수(기본적으로 -1) 및 0xFFFF - 모든 hue; 0은 정확히 hue 0이며 어떤 값도 아닙니다. 악명 높은 스트립의 색상이나 옷의 색상이 아닙니다. 이 파라미터는 착용 중인 아이템의 색상을 확인하지 않습니다.
-- `includeSelf` - true/1는 self에 다른 필터가 적용되도록 허용합니다. false/0는 기본적으로 제외됩니다. Ignore는 self에도 적용됩니다.
+**결과:** `string` / `String`.
 
-<a name="uo-findman-반환값"></a>
-### 반환값
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](KO-Runtime-Helpers-0#helper-01fb22d147b142b3).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindList`](KO-Runtime-Helpers-5#helper-55ef4e16209080a1): `CompactFindList(values)`.
 
-int serial 또는 0 결과가 없습니다. 아이디 확인 != 0; bool도 아니고 수량도 아닙니다. FindItem/FindCount/GetFoundItems를 변경하지 않으며 공격을 시작하지 않습니다.
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
-<a name="uo-findman-동작"></a>
-### 동작
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
-- 지역 검색: 이미 다운로드한 모바일에만 해당됩니다. Ignore이 고려됩니다. self는 지원하는 명령에서 명시적으로 includeSelf=true를 제외하고는 제외됩니다. 컨테이너와 아이템은 모바일이 아닙니다.
-- 조건이 함께 적용됩니다(AND). body/notoriety 내의 유효한 대안은 OR를 통해 결합됩니다. FindItem, FindCount 및 GetFoundItems에서는 검색이 변경되지 않습니다.
-- body/notoriety에서 유효한 숫자가 있는 마스크는 다음을 사용합니다. "any|5"는 여전히 5로 제한됩니다. 유효한 숫자 옆에 있는 공백/잘못된 요소는 무시됩니다. 제한이 없으면 -1를 별도로 전달하세요. 이 규칙을 classMask에 적용하지 마세요. 알 수 없는 클래스 이름은 전체 목록을 거부합니다.
-- 팀은 세계의 영역을 열지 않으며 목표를 향해 달리지 않으며 경로의 통과 가능성을 확인하지 않습니다. 선택과 서버 처리 사이에 세상의 상태가 바뀔 수 있습니다.
-- true 및 1의 전송은 플래그 false 및 0에도 동일합니다. 0이 아닌 다른 숫자도 true로 변환되지만 8/9는 별도의 모드가 아닙니다. 클리어 true/false를 사용하세요.
-- 정확한 순서: 악명, 거리, 가장 가까운, maxZ, body, 색상, includeSelf. AttackNearest 및 GetMobiles와 다릅니다.
-- 매개변수 classMask, aliveOnly 또는 visibleOnly가 없습니다. 필요한 경우 발견된 ID를 별도로 확인하세요. 모든 살아있는/눈에 보이는 것 중에서 선택하려면 가장 가까운 죽은 것이 다른 것을 가리지 않도록 GetMobiles를 사용하십시오.
-
-<a name="uo-findman-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-findman-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-object? result = UO.FindMan(2, 12);
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactFindList(values))
 ```
 
-<a name="uo-findman-1-가장-가까운-동맹국-찾기-및-저장---직접-스크립트"></a>
-#### 1. 가장 가까운 동맹국 찾기 및 저장 - 직접 스크립트
+<a name="uo-findlist-uofindlistlist-container-distance--uofindlistanyanyany"></a>
+#### `UO.FindList(list, container, distance)` — `UO.FindList(Any,Any,Any)`
 
-**매개변수와 실행 흐름:**
+**매개변수:** `list` (Any), `container` (Any), `distance` (Any)
 
-- 2 - 아군, 12 - 반경. 나머지: 가장 가까운=true, maxZ=FindVertical(), 모든 body/hue, self 제외. 팀은 목표물을 저장하기만 하고 공격하지는 않습니다.
+**결과:** `string` / `String`.
 
-```csharp
-var ally = UO.FindMan(2, 12);
-if (Truth(ally == 0))
-{
-    return null;
-}
-UO.AddObject("ally_nearby", ally);
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](KO-Runtime-Helpers-0#helper-01fb22d147b142b3).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindList`](KO-Runtime-Helpers-5#helper-55ef4e16209080a1): `CompactFindList(values)`.
 
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactFindList(values))
 ```
 
-<a name="uo-findman-2-추가-작업-전에-각-조건-지정---스크립트-기능"></a>
-#### 2. 추가 작업 전에 각 조건 지정 - 스크립트 기능
+<a name="uo-findlist-uofindlistlist-container-distance-notoriety--uofindlistanyanyanyany"></a>
+#### `UO.FindList(list, container, distance, notoriety)` — `UO.FindList(Any,Any,Any,Any)`
 
-**매개변수와 실행 흐름:**
+**매개변수:** `list` (Any), `container` (Any), `distance` (Any), `notoriety` (Any)
 
-- IsDead 확인은 별도로 수행되었습니다. body는 본문을 지정합니다. bodyHue=-1는 hue로 제한하지 않습니다. 이 팀은 의류로 분류하지 않습니다.
+**결과:** `string` / `String`.
 
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var status = 5;
-    var radius = 8;
-    dynamic nearest = true;
-    var height = 4;
-    var bodies = "0x0190|0x0191";
-    var bodyHue = -1;
-    dynamic includeMe = false;
-    var enemy = UO.FindMan(status, radius, nearest, height, bodies, bodyHue, includeMe);
-    if (Truth(enemy != 0))
-    {
-        if (Truth(UO.IsDead(enemy) == 0))
-        {
-            UO.Attack(enemy);
-        }
-    }
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](KO-Runtime-Helpers-0#helper-01fb22d147b142b3).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindList`](KO-Runtime-Helpers-5#helper-55ef4e16209080a1): `CompactFindList(values)`.
 
-    return null;
-}
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactFindList(values))
 ```
 
-<a name="uo-findman-3-특정-hue로-먼저-mobile-찾기---스크립트-클래스"></a>
-#### 3. 특정 hue로 먼저 mobile 찾기 - 스크립트 클래스
+<a name="uo-findlist-uofindlistlist-container-distance-notoriety-nearest--uofindlistanyanyanyanyany"></a>
+#### `UO.FindList(list, container, distance, notoriety, nearest)` — `UO.FindList(Any,Any,Any,Any,Any)`
 
-**매개변수와 실행 흐름:**
+**매개변수:** `list` (Any), `container` (Any), `distance` (Any), `notoriety` (Any), `nearest` (Any)
 
-- 첫 번째 -1는 악명을 비활성화하고, 두 번째 -1는 body를 비활성화합니다. false 세 번째 위치에서는 정렬 기능이 꺼집니다. 마지막 false는 self를 제외합니다. 의류의 색상은 확인되지 않습니다.
+**결과:** `string` / `String`.
 
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](KO-Runtime-Helpers-0#helper-01fb22d147b142b3).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindList`](KO-Runtime-Helpers-5#helper-55ef4e16209080a1): `CompactFindList(values)`.
 
-    async public Task<object?> RunScenarioAsync()
-    {
-        var chosenHue = 0x0455;
-        var mobile = UO.FindMan(-1, 10, false, 8, -1, chosenHue, false);
-        if (Truth(mobile == 0))
-        {
-            return null;
-        }
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
-        UO.AddObject("body_hue_match", mobile);
-        return null;
-    }
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactFindList(values))
 ```
 
----
+<a name="uo-findlist-uofindlistlist-container-distance-notoriety-nearest-maxz--uofindlistanyanyanyanyanyany"></a>
+#### `UO.FindList(list, container, distance, notoriety, nearest, maxZ)` — `UO.FindList(Any,Any,Any,Any,Any,Any)`
 
-<a name="uo-findmobile"></a>
-## UO.FindMobile
+**매개변수:** `list` (Any), `container` (Any), `distance` (Any), `notoriety` (Any), `nearest` (Any), `maxZ` (Any)
 
-[Українська](UO-Topic-search#uo-findmobile) · [Русский](RU-UO-Topic-search#uo-findmobile) · [English](EN-UO-Topic-search#uo-findmobile) · [Deutsch](DE-UO-Topic-search#uo-findmobile) · [Français](FR-UO-Topic-search#uo-findmobile) · [Italiano](IT-UO-Topic-search#uo-findmobile) · [Español](ES-UO-Topic-search#uo-findmobile) · [繁體中文](ZH-TW-UO-Topic-search#uo-findmobile) · [日本語](JA-UO-Topic-search#uo-findmobile) · [한국어](KO-UO-Topic-search#uo-findmobile)
+**결과:** `string` / `String`.
 
-<a name="uo-findmobile-c-시그니처"></a>
-### C# 시그니처
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](KO-Runtime-Helpers-0#helper-01fb22d147b142b3).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindList`](KO-Runtime-Helpers-5#helper-55ef4e16209080a1): `CompactFindList(values)`.
 
-```csharp
-int UO.FindMobile();
-int UO.FindMobile(object? arg0);
-int UO.FindMobile(object? arg0, object? arg1);
-int UO.FindMobile(object? arg0, object? arg1, object? arg2);
-int UO.FindMobile(object? arg0, object? arg1, object? arg2, object? arg3);
-int UO.FindMobile(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactFindList(values))
 ```
 
-결합 문자열 필터를 사용하여 가장 가까운 로드된 캐릭터/생물을 찾습니다. 플레이어 자신은 제외됩니다.
+<a name="uo-findlist-uofindlistlist-container-distance-notoriety-nearest-maxz-includeignored--uofindlistanyanyanyanyanyanyany"></a>
+#### `UO.FindList(list, container, distance, notoriety, nearest, maxZ, includeIgnored)` — `UO.FindList(Any,Any,Any,Any,Any,Any,Any)`
 
-<a name="uo-findmobile-매개변수"></a>
-### 매개변수
+**매개변수:** `list` (Any), `container` (Any), `distance` (Any), `notoriety` (Any), `nearest` (Any), `maxZ` (Any), `includeIgnored` (Any)
 
-- `stateFilter` - 보통 모두/살아있음/죽음; 선택 과목. 구현의 모든 인수는 필터 문자열이므로 하나의 인수에 여러 단어를 결합하는 것이 허용됩니다.
-- `rangeFilter` - 일반적으로 모두 / 근거리(0..4) / 중간(5..9) / 원거리(10에서 전체 반경까지). 이 위치에서는 숫자 반경이 허용되지 않습니다. 전체 한도는 UO.FindDistance(value)을 통해 변경됩니다.
-- `verticalFilter` - 모두/위/아래. 위: Candidate.Z > self.Z, 아래: Candidate.Z < self.Z. 이것은 바닥이나 Z 수치 공차가 아닙니다.
-- `directionOrKind` — 4개의 인수(모두, 북쪽/남쪽/동쪽/서쪽 또는 인간/npc/몹)가 있는 양식의 네 번째 위치입니다. 복합 문자열일 수 있습니다.
-- `directionFilter` — 5개의 인수가 있는 양식의 네 번째 위치: 모두 또는 비교 X/Y 북쪽/남쪽/동쪽/서쪽. 이는 보는 방향이 아닌 self를 기준으로 한 위치입니다.
-- `kindFilter` - 다섯 번째 위치: all/human/npc/mob. 인간에는 남성과 여성의 신체가 포함됩니다. 0x0190 - 남성 인간, 0x0191 - 여성 인간, 그리고 표준 엘프/가고일 및 유령 신체도 포함됩니다. 전체 목록: 인간. npc - IsNpc 및 인간; 폭도 - IsNpc 인간이 아닙니다. 괴물, 여성이라는 단어는 용납되지 않습니다.
+**결과:** `string` / `String`.
 
-<a name="uo-findmobile-반환값"></a>
-### 반환값
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](KO-Runtime-Helpers-0#helper-01fb22d147b142b3).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindList`](KO-Runtime-Helpers-5#helper-55ef4e16209080a1): `CompactFindList(values)`.
 
-int: 하나의 serial mobile 또는 일치하는 항목이 없는 경우 0. 수량도 아니고 배열도 아니고 type도 아니고 bool도 아닙니다. 확인 결과 != 0는 결과가 있음을 의미합니다. 비교 발견 == true는 C#에서 유효하지 않습니다. int는 bool와 비교할 수 없습니다.
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
-<a name="uo-findmobile-동작"></a>
-### 동작
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
-- UO.FindMobile: 0 ~ 5 인수에 적용됩니다. 누락된 꼬리 인수가 모두 있습니다. 각 인수에는 공백, 탭, 쉼표, 세미콜론, |로 구분된 한 단어 또는 여러 단어가 포함될 수 있습니다. or +. 모든 조건은 AND을 통해 결합됩니다. 기호 | 여기서는 OR를 의미하지 않습니다.
-- 검색은 다운로드된 모바일만 살펴보고 self을 제외하고 거리를 최대(1, UO.FindDistance())로 제한합니다. 거리는 max(abs(dx), abs(dy)) 규칙에 따라 측정됩니다. 대각선 정사각형은 1로 계산됩니다. 움직이는 물체의 경우 거리는 계단의 대기열을 고려할 수 있으며 X/Y/Z 비교는 현재 좌표를 읽습니다.
-- 적합한 것 중에서 가장 가까운 것이 선택됩니다. 같은 거리에서 - 더 작음 serial. true/false, 개수 또는 배열 대신 int serial 또는 0를 반환합니다.
-- UO.FindMobile는 변경되지 않으며 FindItem/FindCount/GetFoundItems는 Ignore 및 UO.FindVertical에 적용되지 않으며 가시성, 통행성 또는 시선을 확인하지 않습니다. 원격 개체를 이동하거나 대상으로 지정하거나 로드하지 않습니다.
-- 숫자 반경/Z/방향, 단어 몬스터, 북동쪽, 북서쪽, 남동쪽, 남서쪽은 필터가 아닙니다. 후보자 확인 시 알 수 없는 단어로 인해 오류가 발생합니다. 후보자가 없을 경우 이 섹션은 실행되지 않을 수 있습니다. 대각선 지역의 경우 북동쪽 등을 결합합니다. 수치 확인을 위해서는 발견된 객체의 속성 또는 UO.GetMobiles()를 사용하세요.
-
-<a name="uo-findmobile-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-findmobile-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-var result = UO.FindMobile("all", "all", "above");
-UO.Print("FindMobile: " + Convert.ToString(result));
+```csharp INTERNALIMPLEMENTATION
+values => new InjectionValue(CompactFindList(values))
 ```
 
-<a name="uo-findmobile-1-검색-및-결과-확인---직접-스크립트"></a>
-#### 1. 검색 및 결과 확인 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 모두, 모두, 위를 통과함: 개체의 높이가 문자의 Z보다 엄격하게 큽니다. Z과 같으면 적합하지 않습니다.
-- 0는 속성을 읽기 전에 처리됩니다. Print는 ID, 이름 및 높이를 표시합니다. 게임 작업이 실행되지 않습니다.
-
-```csharp
-var found = UO.FindMobile("all", "all", "above");
-if (Truth(found == 0))
-{
-    UO.Print("No matching mobile");
-    return null;
-}
-UO.Print("ID: " + Convert.ToString(found) + " | Name: " + UO.GetName(found));
-UO.Print("Z: " + Convert.ToString(UO.GetZ(found)) + " | Self Z: " + Convert.ToString(UO.GetZ("self")));
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-findmobile-2-조건과-시간-반경의-조합---스크립트-기능"></a>
-#### 2. 조건과 시간 반경의 조합 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 18—외부 한계; 살아있는, 가까운, 모든, 모든, 군중은 협력 조건을 설정합니다. 근처는 최대 4, 중간 - 5..9, 멀리는 10까지의 범위를 유지합니다.
-- 마지막으로 정상 완료 또는 처리된 오류 시 이전 반경을 반환합니다. 스크립트는 월드 로딩을 ​​확장하지 않습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var previous = UO.FindDistance();
-    try
-    {
-        UO.FindDistance(18);
-        var found = UO.FindMobile("alive", "near", "all", "all", "mob");
-        if (Truth(found != 0))
-        {
-            UO.Print("Match: " + Convert.ToString(found));
-            UO.Print("Distance: " + Convert.ToString(UO.GetDistance(found)));
-        }
-        else
-        {
-            UO.Print("No match in the loaded area");
-        }
-    }
-    finally
-    {
-        UO.FindDistance(previous);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-findmobile-3-복합-필터를-위한-완전한-기능---스크립트-클래스"></a>
-#### 3. 복합 필터를 위한 완전한 기능 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- 문자열 "north east"가 도우미에게 전달됩니다. 이는 하나의 요청에 대한 여러 조건이며 서로 다른 목표에 대한 순차적 검색이 아닙니다.
-- FindAndDescribe 전체가 선언됩니다. 대상이나 캐릭터를 변경하지 않고 ID/0를 반환합니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var id = FindAndDescribe("north east");
-        UO.Print("Returned ID: " + Convert.ToString(id));
-        return null;
-    }
-
-    dynamic FindAndDescribe(dynamic filters)
-    {
-        var id = UO.FindMobile(filters);
-        if (Truth(id == 0))
-        {
-            UO.Print("Nothing matched: " + filters);
-            return 0;
-        }
-
-        UO.Print(UO.GetName(id) + " | " + Convert.ToString(id));
-        return id;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<a name="uo-findmobile-4-생물을-찾아서-정확한-거리를-따로-확인하세요---다이렉트-스크립트"></a>
-#### 4. 생물을 찾아서 정확한 거리를 따로 확인하세요 - 다이렉트 스크립트
-
-**매개변수와 실행 흐름:**
-
-- Alive/all/all/all/mob - 5개의 지원 위치. 가장 가까운 결과를 얻은 후 거리 2를 확인합니다.
-- 이러한 스크립트는 생물의 경로를 확인하지 않으며 움직이지 않습니다.
-
-```csharp
-var found = UO.FindMobile("alive", "all", "all", "all", "mob");
-if (Truth(found == 0))
-{
-    UO.Print("No loaded creature");
-    return null;
-}
-if (Truth(UO.GetDistance(found) <= 2))
-{
-    UO.Print("Creature within two tiles: " + Convert.ToString(found));
-}
-else
-{
-    UO.Print("Nearest creature is farther away");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
----
-
-<a name="uo-findnotoriety"></a>
-## UO.FindNotoriety
-
-[Українська](UO-Topic-search#uo-findnotoriety) · [Русский](RU-UO-Topic-search#uo-findnotoriety) · [English](EN-UO-Topic-search#uo-findnotoriety) · [Deutsch](DE-UO-Topic-search#uo-findnotoriety) · [Français](FR-UO-Topic-search#uo-findnotoriety) · [Italiano](IT-UO-Topic-search#uo-findnotoriety) · [Español](ES-UO-Topic-search#uo-findnotoriety) · [繁體中文](ZH-TW-UO-Topic-search#uo-findnotoriety) · [日本語](JA-UO-Topic-search#uo-findnotoriety) · [한국어](KO-UO-Topic-search#uo-findnotoriety)
-
-<a name="uo-findnotoriety-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-dynamic UO.FindNotoriety(object? arg0, object? arg1);
-dynamic UO.FindNotoriety(object? arg0, object? arg1, object? arg2);
-dynamic UO.FindNotoriety(object? arg0, object? arg1, object? arg2, object? arg3);
-dynamic UO.FindNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-dynamic UO.FindNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-dynamic UO.FindNotoriety(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
-```
-
-또 다른 mobile를 하나씩 body/type 찾아 악명을 허용합니다. 올바른 태도를 지닌 특정 성격이 필요할 때 적합합니다. 고급 모양을 사용하면 반경, 높이 및 hue를 제한할 수 있습니다. 이것은 공격이 아닌 개체 선택일 뿐입니다.
-
-<a name="uo-findnotoriety-매개변수"></a>
-### 매개변수
-
-- `type` — 하나의 본문 숫자 graphic 또는 16진수 문자열; 착용한 아이템의 serial도, type도 아니고 배열도 아닙니다. 0x0190 (400) - 남성 인간, 0x0191 (401) - 여성 인간; 이들은 다른 정밀 필터입니다. 두 body는 별도의 호출이 필요하거나 마스크를 착용한 GetMobiles이 필요합니다. -1 또는 0xFFFF - 모든 신체.
-- `notoriety` — 서버에서 받은 캐릭터와의 관계 상태: 0 — 알 수 없음, 1 — 무죄, 2 — 동맹, 3 — 회색, 4 — 범죄, 5 — 적, 6 — 살인자, 7 - 무적입니다. 숫자는 하나의 상태를 의미합니다. "5|6" 또는 숫자 배열 - 위 항목 중 하나. 옷의 색깔이나 수업의 색깔이 아닙니다. 음수(보통 -1), 0xFFFF, "any", 빈 문자열 또는 빈 배열은 이 필터를 별도로 비활성화합니다. 유효한 숫자가 없는 잘못된 문자열은 누구도 찾을 수 없습니다. 상태 순서에 따라 우선순위가 설정되지 않습니다. 5 필터는 NPC/몬스터를 자동으로 선택하는 대신 적을 선택합니다. 실제 값은 서버에 따라 다릅니다. 여러 값은 OR(숫자 5, 문자열 "5|6") 또는 숫자/숫자 문자열의 단순 배열로 결합됩니다. 평면 배열과 개별 인수를 혼합할 수 있습니다. 값의 순서는 우선순위를 부여하지 않습니다. 숫자가 아닌 토큰은 제외됩니다. 완전히 잘못된 마스크는 아무것도 찾지 못합니다. 중첩 배열은 숫자가 아니며 잘못된 요소로 무시됩니다. 다차원 마스크는 지원되지 않습니다. 두 개의 인수로 구성된 숫자 형식의 특징: 음수 코드만 필터를 비활성화하고 숫자 0xFFFF는 리터럴 코드로 간주되며 일반적으로 누구도 찾지 않습니다.
-- `distance` — 셀을 포함한 수평 반경: 5는 거리 0..5를 허용합니다. 거리는 max(abs(dx),abs(dy))이므로 인접한 대각선도 1입니다. 기본적으로 숫자가 음수인 경우에는 무제한 검색이 아닌 UO.FindDistance()을 선택합니다. 0는 동일한 X/Y 셀을 남깁니다. 경로의 길이가 아닙니다. 장애물과 바닥은 이 매개변수로 확인되지 않습니다.
-- `nearest` - false/0 기본값: 세계 열거 순서에서 첫 번째 일치, 가장 가깝거나 작은 ID가 보장되지 않습니다. true/1: 가장 가깝고 같으면 더 작음 serial.
-- `maxZ` — 최대 복근(Z 대상 - 캐릭터의 Z)을 포함하며, Z 세계 단위입니다. 이것은 층수나 셀수 X/Y가 아닙니다. maxZ=4 Z 플레이어 10는 Z 대상 6..14를 허용합니다. 0에는 정확히 동일한 높이가 필요합니다. 기본적으로/음수의 경우 UO.FindVertical()가 사용됩니다. 계단에서는 Z로 원하는 대상을 제거할 수 있습니다. 작은 차이 Z도 바닥의 접근성을 입증하지 못합니다.
-- `color` — mobile 자체의 색상: int 또는 숫자/16진수 문자열. 음수(기본적으로 -1) 및 0xFFFF - 모든 hue; 0은 정확히 hue 0이며 어떤 값도 아닙니다. 악명 높은 스트립의 색상이나 옷의 색상이 아닙니다. 이 파라미터는 착용 중인 아이템의 색상을 확인하지 않습니다.
-- `container` - 기본적으로 없음: 세계. 지정된 경우 ground/"ground"/UO.Ground(), 숫자 0/1 및 -1/"my"가 이 특정 명령에서 호환되는 세계 지정으로 허용됩니다. 명시적인 serial 컨테이너 또는 "backpack"는 0을 반환합니다. 컨테이너 내부에는 모바일이 없습니다. 사물 검색을 추가하지 않습니다.
-
-<a name="uo-findnotoriety-반환값"></a>
-### 반환값
-
-int - 선택한 mobile의 serial 또는 적합한 항목이 없는 경우 0. 이는 graphic/type, 발견된 개체 수 또는 true/false가 아닌 ID입니다. if (found != 0) { ... }, notfound == true를 사용하세요. 발견된 ID는 UO.AddObject, UO.Attack 또는 UO.Follow로 전달될 수 있지만 각 게임 작업은 별도로 호출됩니다.
-
-<a name="uo-findnotoriety-동작"></a>
-### 동작
-
-- 검색에서는 클라이언트가 이미 다운로드한 모바일만 읽습니다. 파기된 기록과 Ignore는 제외됩니다. 호출 자체는 대상을 열지 않고, 공격하지 않으며, 대상으로 이동하지 않으며, 서버에 원격 개체를 요청하지 않습니다.
-- 거리는 경로 길이가 아닌 기하학적 max(abs(dx),abs(dy))입니다. 근접성이 있다고 해서 벽이 없거나 다른 층에 대한 접근성이 보장되는 것은 아닙니다. 반품 시 상태가 변경될 수 있습니다.
-- 생명, 스텔스, 시야는 자동으로 확인되지 않습니다. 중요하다면 GetMobiles를 aliveOnly/visibleOnly와 함께 사용하거나 직접 확인하세요. 적 상태의 서버가 있다고 해서 NPC를 사용할 수 있는 것은 아닙니다.
-- 2에서 7 인수. maxZ를 전송하려면 이전 거리와 가장 가까운 거리를 지정해야 합니다. 이 명령의 여러 악명을 얻으려면 두 번째 인수에 단일 마스크 "5|6" 또는 평면 배열을 사용하십시오. 세 번째 인수는 두 번째 상태가 아니라 거리입니다.
-- 형식의 중요한 차이점: NUMERIC 악명 호출 브리지.FindNotoriety를 사용하는 두 인수, 이전 FindItem/FindCount/GetFoundItems를 삭제하고 모든 일치 항목을 기록합니다. 두 개의 STRING/ARARY 인수와 3..7 인수가 있는 모든 양식은 동일한 Find* 필드를 유지하면서 ID만 반환합니다. 확장된 쿼리의 결과로 FindCount를 읽지 마세요.
-- 모든 양식에서는 self 및 Ignore를 제외하고 Z 제한을 사용합니다. 실시간/가시적 필터가 있으며 시야가 확보되지 않습니다. 일치하는 항목이 반환되지 않습니다 0. 읽을 수 없는 type/distance/maxZ/color로 인해 변환 오류가 발생합니다.
-
-<a name="uo-findnotoriety-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-findnotoriety-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-object? result = UO.FindNotoriety(0x0190, 5);
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
-
-<a name="uo-findnotoriety-1-적-평판을-가진-남성과-여성을-계산---직접-스크립트"></a>
-#### 1. 적 평판을 가진 남성과 여성을 계산 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 0x0190(400)는 남성 인체, 0x0191(401)는 여성 인체입니다. 5 - 적. 각 통화는 1개의 body를 수신합니다. 문자열 0x0190|0x0191는 이 위치에서 지원되지 않습니다. 현재 FindDistance/FindVertical가 사용됩니다.
-- 두 번째 호출 이후 FindItem/FindCount/GetFoundItems는 여성의 신체만을 나타냅니다. 첫 번째 수량은 menCount에 저장됩니다. 반환된 남자/여자는 번호가 아닌 첫 번째 serial 또는 0입니다. NPC 이러한 신체가 포함된 경우도 결과에 포함될 수 있습니다. 유령과 다른 종족은 이 두 body에 포함되지 않습니다.
-
-```csharp
-var man = UO.FindNotoriety(0x0190, 5);
-var menCount = UO.FindCount();
-var woman = UO.FindNotoriety(0x0191, 5);
-var womenCount = UO.FindCount();
-UO.Print("Male humans: " + Convert.ToString(menCount));
-UO.Print("Female humans: " + Convert.ToString(womenCount));
-UO.Print("Total humans: " + Convert.ToString(menCount + womenCount));
-```
-
-<a name="uo-findnotoriety-2-두-가지-높이-제한-상태-중-가장-가까운-상태---스크립트-기능"></a>
-#### 2. 두 가지 높이 제한 상태 중 가장 가까운 상태 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- -1 첫 번째 매개변수 — 모든 몸체; -6번째 1 - 모든 hue. ground - 평화. FindCount 이 양식 이후 업데이트되지 않았습니다. 사용이 발견되었습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var found = UO.FindNotoriety(-1, "5|6", 12, true, 4, -1, "ground");
-    if (Truth(found != 0))
-    {
-        UO.AddObject("near_enemy", found);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-findnotoriety-3-두-번째-매개변수의-상태-배열---시나리오-클래스"></a>
-#### 3. 두 번째 매개변수의 상태 배열 - 시나리오 클래스
-
-**매개변수와 실행 흐름:**
-
-- 배열에는 두 개의 코드가 포함되어 있습니다. 누락된 꼬리 인수는 현재 반경/Z, 가장 가까운=false 및 모든 hue을 의미합니다. 이것은 UO.FindNotoriety(type,5,6) 항목이 아닙니다. 6가 반경이 됩니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        dynamic[] allowed = new dynamic[checked((int)(1) + 1)];
-        allowed[0] = 5;
-        allowed[1] = 6;
-        var found = UO.FindNotoriety(0x0191, allowed);
-        if (Truth(found != 0))
-        {
-            UO.AddObject("allowed_mobile", found);
-            UO.Print("Selected ID: " + Convert.ToString(found));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-findquantity"></a>
-## UO.FindQuantity
-
-[Українська](UO-Topic-search#uo-findquantity) · [Русский](RU-UO-Topic-search#uo-findquantity) · [English](EN-UO-Topic-search#uo-findquantity) · [Deutsch](DE-UO-Topic-search#uo-findquantity) · [Français](FR-UO-Topic-search#uo-findquantity) · [Italiano](IT-UO-Topic-search#uo-findquantity) · [Español](ES-UO-Topic-search#uo-findquantity) · [繁體中文](ZH-TW-UO-Topic-search#uo-findquantity) · [日本語](JA-UO-Topic-search#uo-findquantity) · [한국어](KO-UO-Topic-search#uo-findquantity)
-
-<a name="uo-findquantity-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-dynamic UO.FindQuantity();
-```
-
-첫 번째 검색 결과에서 현재 수량을 읽습니다.
-
-<a name="uo-findquantity-매개변수"></a>
-### 매개변수
-
-매개변수가 없습니다.
-
-<a name="uo-findquantity-반환값"></a>
-### 반환값
-
-int - 기존 캐릭터의 경우 serial FindItem, 1, 누락/삭제된 개체의 경우 0인 항목의 현재 금액입니다. 발견된 다른 스택은 누적되지 않습니다. FindFullQuantity과 달리 호출 시 현재 객체에서 수량을 읽습니다.
-
-<a name="uo-findquantity-동작"></a>
-### 동작
-
-- 데이터는 이 스크립트의 마지막 일반 검색에 속합니다. FindType는 1–5 인수, FindTypeEx, Count/CountEx/CountGround로 결과를 바꿉니다. 이 스냅샷을 변경하는 데는 고급 필터링된 문자 명령이 필요하지 않습니다.
-- 일치하는 항목이 없는 새 검색에서는 FindItem, FindCount 및 FindFullQuantity가 지워지고 GetFoundItems가 지워집니다. 결과를 읽는 것만으로는 새로운 검색이 실행되지 않습니다.
-
-<a name="uo-findquantity-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-findquantity-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-UO.FindType(0x0EED, -1, "backpack");
-object? result = UO.FindQuantity();
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
-
-<a name="uo-findquantity-1-금-검색-결과-측정---직접-스크립트"></a>
-#### 1. 금 검색 결과 측정 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- type=0x0EED – 금; color=-1 — 모든 hue; backpack - 이 형식에는 배낭의 직접적인 내용만 FindType로 표시됩니다.
-- int - 기존 캐릭터의 경우 serial FindItem, 1, 누락/삭제된 개체의 경우 0인 항목의 현재 금액입니다. 발견된 다른 스택은 누적되지 않습니다. FindFullQuantity과 달리 호출 시 현재 객체에서 수량을 읽습니다.
-
-```csharp
-var found = UO.FindType(0x0EED, -1, "backpack");
-var value = UO.FindQuantity();
-UO.Print(Convert.ToString(value));
-```
-
-<a name="uo-findquantity-2-품목-및-단위-비교---스크립트-기능"></a>
-#### 2. 품목 및 단위 비교 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 4개의 읽기는 모두 다른 검색이 호출될 때까지 하나의 검색에 속합니다.
-- 예를 들어, 50 두 개의 스택: Items=2, 첫 번째 스택=50, 모든 유닛=100; 첫 번째 ID에는 한 스택의 고유한 ID이 포함됩니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var found = UO.FindType(0x0EED, -1, "backpack");
-    UO.Print("Items: " + Convert.ToString(UO.FindCount()));
-    UO.Print("First stack: " + Convert.ToString(UO.FindQuantity()));
-    UO.Print("All units: " + Convert.ToString(UO.FindFullQuantity()));
-    UO.Print("First ID: 0x" + Hex(UO.FindItem()));
-    return null;
-}
-
-string Hex(object? value) => Convert.ToInt64(value).ToString("X");
-```
-
-<a name="uo-findquantity-3-다음-검색까지-결과-저장---스크립트-클래스"></a>
-#### 3. 다음 검색까지 결과 저장 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- 첫 번째 type는 금이고, 두 번째 0x0F7A는 별도의 시약입니다. 새로운 팀은 전체적인 샷을 바꾼다.
-- 저장된 번호는 첫 번째 검색의 번호로 유지됩니다. 두 번째 판독값은 일치하는 것이 없더라도 시약에 적용됩니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var found = UO.FindType(0x0EED, -1, "backpack");
-        var saved = UO.FindQuantity();
-        found = UO.FindType(0x0F7A, -1, "backpack");
-        UO.Print("Saved: " + Convert.ToString(saved));
-        UO.Print("Current: " + Convert.ToString(UO.FindQuantity()));
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-findtype"></a>
-## UO.FindType
-
-[Українська](UO-Topic-search#uo-findtype) · [Русский](RU-UO-Topic-search#uo-findtype) · [English](EN-UO-Topic-search#uo-findtype) · [Deutsch](DE-UO-Topic-search#uo-findtype) · [Français](FR-UO-Topic-search#uo-findtype) · [Italiano](IT-UO-Topic-search#uo-findtype) · [Español](ES-UO-Topic-search#uo-findtype) · [繁體中文](ZH-TW-UO-Topic-search#uo-findtype) · [日本語](JA-UO-Topic-search#uo-findtype) · [한국어](KO-UO-Topic-search#uo-findtype)
-
-<a name="uo-findtype-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-string UO.FindType(object? arg0);
-string UO.FindType(object? arg0, object? arg1);
-string UO.FindType(object? arg0, object? arg1, object? arg2);
-string UO.FindType(object? arg0, object? arg1, object? arg2, object? arg3);
-string UO.FindType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-string UO.FindType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-string UO.FindType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
-string UO.FindType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
-string UO.FindType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8);
-string UO.FindType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9);
-string UO.FindType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10);
-string UO.FindType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11);
-string UO.FindType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12);
-string UO.FindType(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13);
-```
-
-클라이언트가 이미 다운로드한 아이템과 캐릭터를 검색합니다. 종류, 색상, 용기, 거리, 추가 필터로 검색할 수 있습니다. 결과는 선택한 개체의 16진수 문자열 serial입니다. 빈 문자열은 일치 항목이 없음을 의미합니다. 이 명령 자체는 컨테이너를 열지 않고, 아이템을 집지 않으며, 발견된 대상을 공격하지 않습니다.
-
-<a name="uo-findtype-매개변수"></a>
-### 매개변수
-
-- `type` - 하나의 graphic 항목 또는 body 문자: 정수 또는 숫자 문자열. 0x0EED - 금; 0x0190 (400) - 인간 남성; 0x0191 (401) - 여성 인간. 하나의 type 0x0190에는 0x0191이 포함되지 않습니다. 두 성별의 문자를 모두 나열하려면 body="0x0190|0x0191"와 함께 GetMobiles를 사용하세요. 마스크는 이 단일 인수 FindType로 전달되지 않습니다. 음수 값 또는 0xFFFF는 유형 필터를 지웁니다.
-- `color` - 색조/색상: 정수 또는 숫자 문자열. -1 또는 0xFFFF는 모든 색상을 의미합니다. 0 - 구체적으로 hue 0. 두 인수 형식의 특징: 두 번째 위치의 "ground", "backpack", "my" 줄은 색상 대신 검색 영역을 선택합니다. "my"를 사용하면 로드된 하위 컨테이너를 우회할 수 있습니다.
-- `container` - 검색 영역: "ground" - 세계, "backpack" - 배낭의 최상위 레벨, "my" - 짧은 형식의 하위 컨테이너가 로드된 배낭. 컨테이너의 serial 또는 객체의 저장된 이름을 전달할 수도 있습니다. 컨테이너는 자동으로 열리지 않습니다. 인수의 확장된 형식 7~14은 지정된 컨테이너의 직접 콘텐츠를 반복하며 재귀 플래그가 없습니다.
-- `range` — 4개 인수 형식의 네 번째 인수: 셀 내 거리. 음수 값은 일반 설정 FindDistance을 사용합니다. 0는 동일한 셀에 일치하는 항목만 남깁니다. 컨테이너에 있는 항목의 경우 세계에서 컨테이너의 위치가 고려됩니다.
-- `distance` — 5개 인수 형식의 4 위치에 있는 셀의 거리입니다. -1는 FindDistance을 사용합니다. 0 이상의 숫자는 명시적인 제한을 설정합니다. 이는 경로의 길이가 아닌 검색 반경입니다.
-- `recursive` - 5개 인수 형식의 다섯 번째 인수만: 1/true - 로드된 하위 컨테이너에서도 검색, 0/false - 최상위 수준만 검색합니다. 이것은 악명이 아닙니다. 6인수 형식으로 변경하면 위치 5의 의미가 변경됩니다.
-- `notoriety` — 인수 형식 6–14에서 5의 위치입니다. 캐릭터 평판: 0 알 수 없음, 1 무고함, 2 아군, 3 공격 가능, 4 범죄자, 5 적, 6 살인자, 7 무적. 숫자, 문자열 "3|6" 또는 값 배열을 전달할 수 있습니다. -1, 0xFFFF 또는 "any"는 필터를 비활성화합니다. 필터가 활성화되면 항목이 제외됩니다. 해당 항목에는 악명이 없습니다.
-- `nearest` - 위치 6: 1/true - 가장 가까운 적합한 문자를 선택하고 확장 형식으로 7–14 - 허용되는 유형 중 가장 가까운 후보; 거리가 같으면 serial가 사용됩니다. 0/false는 검색 순서를 유지합니다. 6인수 형식에서는 항목 찾기를 진행할 때 일반 항목 검색 순서를 사용합니다.
-- `maxZ` - 위치 7: 자신의 캐릭터와의 최대 절대 Z 높이 차이. 0 - 같은 높이; -1는 FindVertical을 차지합니다. 컨테이너 안에 있는 품목의 경우 컨테이너 높이를 확인합니다. 이것은 층 번호가 아닙니다.
-- `mobileOnly` — 위치 8: 1/true — 캐릭터와 몹만 남깁니다. 0/false - 아이템도 허용합니다. 인수가 없으면 false.
-- `itemOnly` — 위치 9: 1/true — 개체만 남겨둡니다. 0/false - 문자도 허용됩니다. 누락된 경우 false. 동시에 mobileOnly=true 및 itemOnly=true는 빈 결과를 제공합니다.
-- `includeIgnored` — 위치 10: 1/true — IgnoreList의 개체 허용; 0/false - 제외합니다. 기본값은 false입니다. IgnoreList 명령 자체는 변경되지 않습니다.
-- `includeSelf` — 위치 11: 1/true — 후보 중에서 자신만의 캐릭터를 허용 mobile; 0/false - 제외됩니다. 기본값은 false입니다. 아이템에는 영향을 미치지 않습니다.
-- `aliveOnly` - 위치 12: 1/true - 죽은 문자를 제외합니다. 0/false - 두 상태를 모두 허용합니다. 기본값은 false입니다. 이 필터는 항목 상태를 확인하지 않습니다.
-- `visibleOnly` - 위치 13: 1/true - 긍정적인 확인 필요 IsVisible; 0/false - 사용하지 마세요. 기본값은 false입니다. 이 명령은 여전히 ​​클라이언트에 알려진 개체에만 작동합니다.
-- `nameMask` — 위치 14: 이름의 텍스트 부분이며 대소문자를 구분하지 않습니다. 문자열 "orc|troll"은 두 가지 일치 중 하나를 허용합니다. 구분 기호는 쉼표나 세미콜론일 수도 있습니다. 빈 문자열("any" 또는 "-1")은 필터를 제거합니다. 이는 정규식이나 *가 포함된 마스크가 아닌 하위 문자열 검색입니다. 인수가 누락되면 필터가 비활성화됩니다.
-
-<a name="uo-findtype-반환값"></a>
-### 반환값
-
-string: 예를 들어 "0x40001234"입니다. 아무것도 발견되지 않은 경우 - "". 빈 문자열과 비교하여 결과를 확인합니다. 발견된 개체 수 또는 해당 개체에 대한 단계 수와 혼동하지 마십시오.
-
-<a name="uo-findtype-동작"></a>
-### 동작
-
-- 1~14 인수를 갖는 형식이 있지만 이는 임의로 매개변수를 생략한 하나의 긴 서명이 아닙니다. 정확한 구문 행을 선택하십시오. 인수는 위치적으로 전달됩니다.
-- 양식 1–5는 일반 검색을 사용하고 FindItem/FindCount/ 결과 목록을 업데이트합니다. 6~14 형식의 경우 반환된 문자열을 직접 사용하세요. 문자 필터링은 별도의 방식으로 수행되며 이러한 공유 값 업데이트를 약속하지 않습니다.
-- 짧은 형식의 경우 기본적으로 검색은 재귀 없이 전 세계, 모든 색상, 거리 FindDistance에서 수행됩니다. 문자열 "my"는 하위 컨테이너가 포함된 배낭을 나타내는 특별한 약칭 형태입니다.
-- 6개의 인수 형식은 먼저 일치하는 문자를 찾습니다. 악명 필터와 적합한 캐릭터가 없으면 개체 검색이 가능합니다. 7~14 형식은 해결된 후보를 결합하고 추가 필터를 적용합니다.
-- 인수 수를 5개에서 6개로 변경하는 것이 특히 중요합니다. 재귀는 악명으로 대체되고 가장 가까운 인수는 여섯 번째 인수가 됩니다. 5 위치의 1 값은 재귀 순회가 아닌 순회를 의미합니다.
-
-<a name="uo-findtype-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-findtype-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-var result = UO.FindType(0x0EED, -1, "backpack");
-UO.Print("FindType: " + Convert.ToString(result));
-```
-
-<a name="uo-findtype-1-배낭-최상층에서-골드를-찾아-부족한-결과를-처리---직접-스크립트"></a>
-#### 1. 배낭 최상층에서 골드를 찾아 부족한 결과를 처리 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 1: type=0x0EED - 금을 찾고 있습니다.
-- 2: 색상=-1 — 모든 hue.
-- 3: 컨테이너="backpack" - 배낭에 직접 담긴 내용물만.
-- gold는 문자열 serial을 받습니다. gold="" 확인은 누락된 항목과 찾은 항목을 구분합니다. Info(금색)은 정보를 표시합니다. 금은 움직이지 않습니다.
-
-```csharp
-var gold = UO.FindType(0x0EED, -1, "backpack");
-if (Truth(gold == ""))
-{
-    UO.Print("Gold was not found in the loaded backpack");
-}
-else
-{
-    UO.Print("Gold serial: " + gold);
-    UO.Info(gold);
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-findtype-2-배낭에-담긴-가방에서-항목을-재귀적으로-검색---스크립트-기능"></a>
-#### 2. 배낭에 담긴 가방에서 항목을 재귀적으로 검색 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 1: wantedType에는 graphic 0x0EED이 포함되어 있습니다.
-- 2: -1 컬러 필터를 제거합니다.
-- 3: "backpack"은 루트 컨테이너를 선택합니다.
-- 4: -1는 현재 FindDistance를 사용합니다.
-- 5: recursive=1는 하위 컨테이너 순회를 활성화합니다. 이것은 5개의 인수 형식입니다. 서버가 아직 보내지 않은 닫힌 가방의 내용물은 이 방식으로 로드되지 않습니다.
-- AddObject는 결과를 확인한 후에만 발견된 serial를found_gold라는 이름으로 저장합니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var wantedType = 0x0EED;
-    var recursive = 1;
-    var found = UO.FindType(wantedType, -1, "backpack", -1, recursive);
-    if (Truth(found != ""))
-    {
-        UO.AddObject("found_gold", found);
-        UO.Print("Saved object: " + found);
-    }
-    else
-    {
-        UO.Print("No matching item in loaded containers");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-findtype-3-두-가지-평판-중-하나를-가진-가장-가까운-캐릭터-찾기---시나리오-클래스"></a>
-#### 3. 두 가지 평판 중 하나를 가진 가장 가까운 캐릭터 찾기 - 시나리오 클래스
-
-**매개변수와 실행 흐름:**
-
-- 1: body=-1는 모든 body을 허용합니다.
-- 2: color=-1는 모든 색상을 허용합니다.
-- 3: "ground"는 로드된 월드 개체를 의미합니다.
-- 4: radius=10는 거리를 10개 셀로 제한합니다.
-- 5: 평판="3|6" - 공격 가능하거나 살인자. 재귀적인 것이 아니라 악명 높은 것입니다.
-- 6: Nearest=1 가장 가까운 것을 선택하라는 메시지가 표시됩니다. 평판 필터는 항목을 제외합니다. 예시에서는 정보만 표시할 뿐 대상을 공격하지는 않습니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var body = -1;
-        var radius = 10;
-        var reputation = "3|6";
-        var nearest = 1;
-        var found = UO.FindType(body, -1, "ground", radius, reputation, nearest);
-        if (Truth(found != ""))
-        {
-            UO.Print("Matching mobile: " + found);
-            UO.Info(found);
-        }
-        else
-        {
-            UO.Print("No matching mobile within the radius");
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<a name="uo-findtype-4-14개-매개변수-모두-적절한-이름을-가진-실시간으로-표시되는-몹---직접-스크립트"></a>
-#### 4. 14개 매개변수 모두: 적절한 이름을 가진 실시간으로 표시되는 몹 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 1 body=-1 및 2hue=-1는 종류와 색상을 제한하지 않습니다.
-- 3scope="ground" - 전 세계에서 검색합니다. 4 반경=5 - 5개 셀을 초과할 수 없습니다.
-- 5 평판=-1은 모든 악명을 허용합니다. 6 최근접=1 가장 가까운 것을 선택합니다.
-- 7 maxZ=16는 최대 16 단위의 절대 높이 차이를 허용합니다.
-- 8 mobileOnly=1 항목은 제외됩니다. 9 itemOnly=0는 몹을 금지하지 않습니다.
-- 10 includeIgnored=0는 IgnoreList의 효과를 유지합니다.
-- 11 includeSelf=0는 해당 캐릭터를 제외합니다.
-- 12 aliveOnly=1 및 13 visibleOnly=1 눈에 보이는 후보자를 살려둡니다.
-- 14 names="orc|troll"에는 클라이언트에 이미 알려진 이름에 orc 또는 troll 하위 문자열이 필요합니다. 모든 필터는 동시에 실행되어야 합니다.
-
-```csharp
-var body = -1;
-var hue = -1;
-var scope = "ground";
-var radius = 5;
-var reputation = -1;
-var nearest = 1;
-var maxZ = 16;
-var mobileOnly = 1;
-var itemOnly = 0;
-var includeIgnored = 0;
-var includeSelf = 0;
-var aliveOnly = 1;
-var visibleOnly = 1;
-var names = "orc|troll";
-var found = UO.FindType(body, hue, scope, radius, reputation, nearest, maxZ, mobileOnly, itemOnly, includeIgnored, includeSelf, aliveOnly, visibleOnly, names);
-if (Truth(found == ""))
-{
-    UO.Print("No loaded mobile satisfies every filter");
-}
-else
-{
-    UO.Print("Selected serial: " + found);
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-findtype-5-배낭-검색의-약식---스크립트-기능"></a>
-#### 5. 배낭 검색의 약식 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 1 wantedType=0x0EED는 금입니다.
-- 2 "my"는 두 인수 형식의 특수 문자열입니다. 배낭을 선택하고 재귀 및 모든 색상을 포함합니다. 여기서 두 번째 인수는 hue이 아닙니다.
-- 최상위 수준의 경우 "my" 대신 "backpack"를 전달합니다. 세계를 위해 - "ground". 반대로 두 번째 위치의 숫자는 컬러 필터가 됩니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var wantedType = 0x0EED;
-    var found = UO.FindType(wantedType, "my");
-    if (Truth(found != ""))
-    {
-        UO.Print("Found in backpack or a loaded subcontainer: " + found);
-    }
-    else
-    {
-        UO.Print("Nothing found");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
----
-
-<a name="uo-findtypeex"></a>
-## UO.FindTypeEx
-
-[Українська](UO-Topic-search#uo-findtypeex) · [Русский](RU-UO-Topic-search#uo-findtypeex) · [English](EN-UO-Topic-search#uo-findtypeex) · [Deutsch](DE-UO-Topic-search#uo-findtypeex) · [Français](FR-UO-Topic-search#uo-findtypeex) · [Italiano](IT-UO-Topic-search#uo-findtypeex) · [Español](ES-UO-Topic-search#uo-findtypeex) · [繁體中文](ZH-TW-UO-Topic-search#uo-findtypeex) · [日本語](JA-UO-Topic-search#uo-findtypeex) · [한국어](KO-UO-Topic-search#uo-findtypeex)
-
-<a name="uo-findtypeex-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-int UO.FindTypeEx(object? arg0, object? arg1, object? arg2, object? arg3);
-```
-
-컨테이너나 지면에서 하나의 그래픽과 색상을 검색하고 찾은 하나를 반환합니다 ID.
-
-<a name="uo-findtypeex-매개변수"></a>
-### 매개변수
-
-- `ObjType` - 그래픽/body, serial 항목 아님. 0..65534 - 특정 그래픽; -1 또는 0xFFFF - 모두. 이 클라이언트의 다른 부정적인 int도 필터를 제거합니다.
-- `Color` — 항목 개수가 아닌 색상입니다. 0 - 도색되지 않은 개체; -1 또는 0xFFFF - 모든 hue. 다른 네거티브 int도 컬러 필터를 제거합니다.
-- `Container` - 접지: UO.Ground(), 0, -1, 0xFFFFFFFF 또는 문자열 ground. 배낭: 문자열 backpack 또는 serial. 10진수/16진수 serial 및 이름 AddObject가 허용됩니다. my는 장비와 부착된 가방을 포함한 캐릭터의 전체 인벤토리를 선택합니다. 알 수 없는 이름으로 인해 스크립트 오류가 발생합니다. 결과 serial를 확인하세요. 명시적인 0는 지면을 선택합니다. 이름 ground/backpack은 명령군마다 다른 숫자 지정보다 더 명확합니다.
-- `InSub` - 필수 true/false (1/0). false - 특정 컨테이너의 직접적인 콘텐츠입니다. true – 중첩된 가방도 로드됩니다. 지구에 있어서 재귀는 아무것도 바꾸지 않습니다. my는 이미 캐릭터의 모든 장비를 선택하고 있습니다.
-
-<a name="uo-findtypeex-반환값"></a>
-### 반환값
-
-int: serial 로컬 순회 순서에서 첫 번째 일치; 0 일치하는 항목이 없는 경우. graphic, 개수, 배열 또는 bool가 아닙니다. 결과를 확인하세요 != 0, 결과가 아님 == true 또는 결과 == 1. 스택은 하나의 개체로 간주됩니다. 모바일 - 하나의 객체와 하나의 유닛. 순서는 근접성을 의미하지 않으며 검색 간에는 보장되지 않습니다.
-
-<a name="uo-findtypeex-동작"></a>
-### 동작
-
-- 네 가지 위치 인수가 모두 필요합니다. 선택적 인수가 없습니다.
-- 어스는 이 스크립트의 FindDistance 및 FindVertical를 사용하고 self를 제외하며 적절한 항목과 모바일을 포함합니다. 특정 컨테이너 내에서 검색하면 이러한 거리/높이 제한이 적용되지 않습니다. 두 경우 모두 Ignore 및 파괴된 객체는 제외됩니다.
-- 바이패스 전 FindItem, FindCount, FindFullQuantity, GetFoundItems가 클리어됩니다. 그런 다음 이 검색과 관련됩니다. 빈 검색은 0과 빈 배열을 남깁니다. FindFullQuantity는 최대 아이템(1, Amount)을 요약하고, 모바일의 경우 1로 요약합니다. FindQuantity는 현재 수량 FindItem을 읽습니다. 다시 검색한 후에도 이전 목록이 여전히 필요한 경우 GetFoundItems를 저장하세요.
-- Bridge는 로드된 항목을 한 번 통과한 다음 Land가 선택된 경우 Mobile을 통과합니다. 유형, 색상 및 하나 이상의 용기가 일치해야 합니다. 여러 조건을 충족하더라도 하나의 개체는 한 번 계산됩니다. 각 조합에 대해 반복되는 완전한 세계 순회는 없습니다.
-- 클라이언트가 받은 데이터만 읽습니다. 컨테이너가 열리지 않고, 맵 셀이 로드되지 않으며, 전송이 없습니다. 빈 결과는 서버의 상자가 비어 있다는 것을 증명하지 않습니다. 활성 링크가 필요한 경우 Connected를 확인하세요. 검색 자체가 로컬 상태를 읽습니다.
-- 첫 번째 로컬 일치 항목이 여기에 저장됩니다. 알 수 없는 이름은 검색을 배낭으로 전환하지 않습니다. Ground도 0를 허용합니다. FindDistance 기본값 18, 최대 255. 이것이 바로 이 클라이언트의 특징입니다.
-
-<a name="uo-findtypeex-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-findtypeex-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-var result = UO.FindTypeEx(0x0EED, -1, "backpack", false);
-UO.Print("FindTypeEx: " + Convert.ToString(result));
-```
-
-<a name="uo-findtypeex-1-다이렉트-백팩-컨텐츠---다이렉트-스크립트"></a>
-#### 1. 다이렉트 백팩 컨텐츠 - 다이렉트 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 0x0EED - 골드, -1 - 모든 hue; backpack/false 중첩된 백은 제외됩니다. 세 줄은 0x가 없는 16진수로 첫 번째 ID, 객체 수 및 객체의 합을 출력합니다. 20 및 50의 두 스택: 개체 2, 단위 70.
-
-```csharp
-var item = UO.FindTypeEx(0x0EED, -1, "backpack", false);
-UO.Print(Hex(item));
-UO.Print(Convert.ToString(UO.FindCount()));
-UO.Print(Convert.ToString(UO.FindFullQuantity()));
-
-string Hex(object? value) => Convert.ToInt64(value).ToString("X");
-```
-
-<a name="uo-findtypeex-2-풀타임-지상탐색-기능---스크립트-기능"></a>
-#### 2. 풀타임 지상탐색 기능 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 반경=5 및 높이=10는 FindGoldNearSelf 내부에서 작동합니다. 마지막으로 반환 또는 오류가 발생하더라도 두 가지 제한을 모두 복원합니다. 이 함수는 serial gold 또는 0를 반환합니다. 출력 전 주요 확인 != 0.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var item = FindGoldNearSelf(5, 10);
-    if (Truth(item != 0))
-    {
-        UO.Print(Hex(item));
-    }
-    else
-    {
-        UO.Print("Empty");
-    }
-
-    return null;
-}
-
-dynamic FindGoldNearSelf(dynamic radius, dynamic height)
-{
-    var oldDistance = UO.FindDistance();
-    var oldVertical = UO.FindVertical();
-    try
-    {
-        UO.FindDistance(radius);
-        UO.FindVertical(height);
-        return UO.FindTypeEx(0x0EED, -1, UO.Ground(), false);
-    }
-    finally
-    {
-        UO.FindDistance(oldDistance);
-        UO.FindVertical(oldVertical);
-    }
-}
-
-string Hex(object? value) => Convert.ToInt64(value).ToString("X");
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-findtypeex-3-컨테이너-이름-및-중첩된-가방---스크립트-클래스"></a>
-#### 3. 컨테이너 이름 및 중첩된 가방 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- GetSerial는 backpack을 허용합니다. 0을 확인하면 무작위 접지 선택이 방지됩니다. AddObject는 ID를 search_bag로 저장합니다. true에는 중첩된 가방이 포함됩니다. GetFoundItems는 별도의 배열을 저장합니다. IsObjectExists는 ID마다 다시 확인합니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var bag = UO.GetSerial("backpack");
-        if (Truth(bag != "0x00000000"))
-        {
-            UO.AddObject("search_bag", bag);
-            UO.FindTypeEx(0x0EED, -1, "search_bag", true);
-            var items = UO.GetFoundItems();
-            foreach (var item in items)
-            {
-                if (Truth(UO.IsObjectExists(item)))
-                {
-                    UO.Print(Hex(item));
-                }
-            }
-        }
-
-        return null;
-    }
-
-    string Hex(object? value) => Convert.ToInt64(value).ToString("X");
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-findtypesarrayex"></a>
-## UO.FindTypesArrayEx
-
-[Українська](UO-Topic-search#uo-findtypesarrayex) · [Русский](RU-UO-Topic-search#uo-findtypesarrayex) · [English](EN-UO-Topic-search#uo-findtypesarrayex) · [Deutsch](DE-UO-Topic-search#uo-findtypesarrayex) · [Français](FR-UO-Topic-search#uo-findtypesarrayex) · [Italiano](IT-UO-Topic-search#uo-findtypesarrayex) · [Español](ES-UO-Topic-search#uo-findtypesarrayex) · [繁體中文](ZH-TW-UO-Topic-search#uo-findtypesarrayex) · [日本語](JA-UO-Topic-search#uo-findtypesarrayex) · [한국어](KO-UO-Topic-search#uo-findtypesarrayex)
-
-<a name="uo-findtypesarrayex-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-int UO.FindTypesArrayEx(object? arg0, object? arg1, object? arg2, object? arg3);
-```
-
-한 번의 순회에서 다양한 그래픽, 색상 및 컨테이너를 검색하고 찾은 항목 ID을 반환합니다. 전체 목록은 GetFoundItems를 통해 읽습니다.
-
-<a name="uo-findtypesarrayex-매개변수"></a>
-### 매개변수
-
-- `ObjTypes` - 그래픽/body, serial 항목 아님. 0..65534 - 특정 그래픽; -1 또는 0xFFFF - 모두. 이 클라이언트의 다른 부정적인 int도 필터를 제거합니다.
-- `Colors` — 항목 개수가 아닌 색상입니다. 0 - 도색되지 않은 개체; -1 또는 0xFFFF - 모든 hue. 다른 네거티브 int도 컬러 필터를 제거합니다.
-- `Containers` - 접지: UO.Ground(), 0, -1, 0xFFFFFFFF 또는 문자열 ground. 배낭: 문자열 backpack 또는 serial. 10진수/16진수 serial 및 이름 AddObject가 허용됩니다. my는 장비와 부착된 가방을 포함한 캐릭터의 전체 인벤토리를 선택합니다. 알 수 없는 이름으로 인해 스크립트 오류가 발생합니다. 결과 serial를 확인하세요. 명시적인 0는 지면을 선택합니다. 이름 ground/backpack은 명령군마다 다른 숫자 지정보다 더 명확합니다.
-- `InSub` - 필수 true/false (1/0). false - 특정 컨테이너의 직접적인 콘텐츠입니다. true – 중첩된 가방도 로드됩니다. 지구에 있어서 재귀는 아무것도 바꾸지 않습니다. my는 이미 캐릭터의 모든 장비를 선택하고 있습니다.
-
-<a name="uo-findtypesarrayex-반환값"></a>
-### 반환값
-
-int: serial 로컬 순회 순서에서 첫 번째 일치; 0 일치하는 항목이 없는 경우. graphic, 개수, 배열 또는 bool가 아닙니다. 결과를 확인하세요 != 0, 결과가 아님 == true 또는 결과 == 1. 스택은 하나의 개체로 간주됩니다. 모바일 - 하나의 객체와 하나의 유닛. 순서는 근접성을 의미하지 않으며 검색 간에는 보장되지 않습니다.
-
-<a name="uo-findtypesarrayex-동작"></a>
-### 동작
-
-- 배열이 전달되었습니다. 단일 값은 하나의 요소로 구성된 배열로도 처리됩니다. 변수 값[1]을 선언하면 인덱스 0 및 1가 생성됩니다. 각각을 채웁니다. 종류와 색상은 색인별 쌍이 아닌 독립적인 옵션입니다. 임의의 위치에 있는 "모든" 마스크 또는 유형/색상의 빈 배열은 이 필터를 제거합니다. 빈 컨테이너 배열은 캐릭터의 인벤토리를 선택합니다. 컨테이너의 반복과 교차는 ID와 중복되지 않습니다.
-- 네 가지 위치 인수가 모두 필요합니다. 선택적 인수가 없습니다.
-- 어스는 이 스크립트의 FindDistance 및 FindVertical를 사용하고 self를 제외하며 적절한 항목과 모바일을 포함합니다. 특정 컨테이너 내에서 검색하면 이러한 거리/높이 제한이 적용되지 않습니다. 두 경우 모두 Ignore 및 파괴된 객체는 제외됩니다.
-- 바이패스 전 FindItem, FindCount, FindFullQuantity, GetFoundItems가 클리어됩니다. 그런 다음 이 검색과 관련됩니다. 빈 검색은 0과 빈 배열을 남깁니다. FindFullQuantity는 최대 아이템(1, Amount)을 요약하고, 모바일의 경우 1로 요약합니다. FindQuantity는 현재 수량 FindItem을 읽습니다. 다시 검색한 후에도 이전 목록이 여전히 필요한 경우 GetFoundItems를 저장하세요.
-- Bridge는 로드된 항목을 한 번 통과한 다음 Land가 선택된 경우 Mobile을 통과합니다. 유형, 색상 및 하나 이상의 용기가 일치해야 합니다. 여러 조건을 충족하더라도 하나의 개체는 한 번 계산됩니다. 각 조합에 대해 반복되는 완전한 세계 순회는 없습니다.
-- 클라이언트가 받은 데이터만 읽습니다. 컨테이너가 열리지 않고, 맵 셀이 로드되지 않으며, 전송이 없습니다. 빈 결과는 서버의 상자가 비어 있다는 것을 증명하지 않습니다. 활성 링크가 필요한 경우 Connected를 확인하세요. 검색 자체가 로컬 상태를 읽습니다.
-- 첫 번째 로컬 일치 항목이 여기에 저장됩니다. 알 수 없는 이름은 검색을 배낭으로 전환하지 않습니다. Ground도 0를 허용합니다. FindDistance 기본값 18, 최대 255. 이것이 바로 이 클라이언트의 특징입니다.
-
-<a name="uo-findtypesarrayex-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-findtypesarrayex-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-var result = UO.FindTypesArrayEx(new[] { 0x0EED }, new[] { -1 }, new[] { "backpack" }, false);
-UO.Print("FindTypesArrayEx: " + Convert.ToString(result));
-```
-
-<a name="uo-findtypesarrayex-1-지상에-있는-두-개의-그래프---직접-스크립트"></a>
-#### 1. 지상에 있는 두 개의 그래프 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 유형에는 금 0x0EED 및 흑진주 0x0F7A가 포함됩니다. 하나의 색상=-1 - 모든 hue, 하나의 Ground - 지구. false는 지구상에 아무것도 바꾸지 않습니다. 현재 검색 제한이 적용됩니다. ID, 개체 수와 단위의 합이 출력됩니다.
-
-```csharp
-dynamic[] types = new dynamic[checked((int)(1) + 1)];
-types[0] = 0x0EED;
-types[1] = 0x0F7A;
-dynamic[] colors = new dynamic[checked((int)(0) + 1)];
-colors[0] = -1;
-dynamic[] containers = new dynamic[checked((int)(0) + 1)];
-containers[0] = UO.Ground();
-var first = UO.FindTypesArrayEx(types, colors, containers, false);
-UO.Print(Hex(first));
-UO.Print(Convert.ToString(UO.FindCount()));
-UO.Print(Convert.ToString(UO.FindFullQuantity()));
-
-string Hex(object? value) => Convert.ToInt64(value).ToString("X");
-```
-
-<a name="uo-findtypesarrayex-2-배낭과-지상의-금---스크립트-기능"></a>
-#### 2. 배낭과 지상의 금 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 유형 - 금만; 색상 - 모든 hue. 컨테이너 - backpack 및 토지; true에는 중첩된 가방이 포함됩니다. 두 영역 모두의 개체/스택 및 단위가 출력되며 각 개체는 한 번씩 계산됩니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    dynamic[] types = new dynamic[checked((int)(0) + 1)];
-    types[0] = 0x0EED;
-    dynamic[] colors = new dynamic[checked((int)(0) + 1)];
-    colors[0] = -1;
-    dynamic[] containers = new dynamic[checked((int)(1) + 1)];
-    containers[0] = "backpack";
-    containers[1] = UO.Ground();
-    UO.FindTypesArrayEx(types, colors, containers, true);
-    UO.Print(Convert.ToString(UO.FindCount()));
-    UO.Print(Convert.ToString(UO.FindFullQuantity()));
-    return null;
-}
-```
-
-<a name="uo-findtypesarrayex-3-결과-목록이-포함된-완전한-함수---스크립트-클래스"></a>
-#### 3. 결과 목록이 포함된 완전한 함수 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- SearchTypesIn(container,firstType,secondType)는 Array<int>를 반환하는 반면, 내장 명령은 단일 int ID를 반환합니다. 위의 전체 함수는 배열을 채우고 재귀적으로 검색한 후 즉시 GetFoundItems를 복사합니다. 메인은 저장된 ID 각각을 확인하여 출력합니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var items = SearchTypesIn("backpack", 0x0EED, 0x0F7A);
-        foreach (var item in items)
-        {
-            if (Truth(UO.IsObjectExists(item)))
-            {
-                UO.Print(Hex(item));
-            }
-        }
-
-        return null;
-    }
-
-    dynamic SearchTypesIn(dynamic container, dynamic firstType, dynamic secondType)
-    {
-        dynamic[] types = new dynamic[checked((int)(1) + 1)];
-        types[0] = firstType;
-        types[1] = secondType;
-        dynamic[] colors = new dynamic[checked((int)(0) + 1)];
-        colors[0] = -1;
-        dynamic[] containers = new dynamic[checked((int)(0) + 1)];
-        containers[0] = container;
-        UO.FindTypesArrayEx(types, colors, containers, true);
-        return UO.GetFoundItems();
-    }
-
-    string Hex(object? value) => Convert.ToInt64(value).ToString("X");
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-findvertical"></a>
-## UO.FindVertical
-
-[Українська](UO-Topic-search#uo-findvertical) · [Русский](RU-UO-Topic-search#uo-findvertical) · [English](EN-UO-Topic-search#uo-findvertical) · [Deutsch](DE-UO-Topic-search#uo-findvertical) · [Français](FR-UO-Topic-search#uo-findvertical) · [Italiano](IT-UO-Topic-search#uo-findvertical) · [Español](ES-UO-Topic-search#uo-findvertical) · [繁體中文](ZH-TW-UO-Topic-search#uo-findvertical) · [日本語](JA-UO-Topic-search#uo-findvertical) · [한국어](KO-UO-Topic-search#uo-findvertical)
-
-<a name="uo-findvertical-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-int UO.FindVertical();
-void UO.FindVertical(object? arg0);
-```
-
-기본 검색에서 허용되는 높이 차이를 읽거나 수정합니다.
-
-<a name="uo-findvertical-매개변수"></a>
-### 매개변수
-
-- `value` - 선택사항 int. 논쟁 없이 - 읽기; 값 - 설정. 값은 0..120 범위로 제한됩니다. 음수는 무제한이 아닌 0가 됩니다. 새 런타임: 2; 복원된 상태에는 다른 값이 포함될 수 있습니다. 분수는 0으로 잘립니다. 숫자 문자열 double/0x도 허용됩니다. 암시적 변환을 피하려면 int를 사용하세요.
-
-<a name="uo-findvertical-반환값"></a>
-### 반환값
-
-인수 없음: int - 현재 제한(세계 단위의 차이 Z), 찾을 수 없음 ID, 객체 수 또는 bool. 0는 실패가 아닌 제로 한계를 의미합니다. 값 포함: void - 값 없음; 이것은 true/false 또는 이전 설정이 아닙니다. 설치가 완료되면 FindVertical()을 읽어 저장된 값을 알아보세요.
-
-<a name="uo-findvertical-동작"></a>
-### 동작
-
-- 높이: abs(object.Z - player.Z), 양방향, 테두리 포함. 0의 경우 동일한 Z만 적합합니다. 이것은 층수나 가로 셀의 개수가 아닙니다.
-- 설정은 현재 스크립트의 런타임에 저장됩니다. 해당 프로시저는 단일 값을 사용합니다. 독립 런타임에는 별도의 설정이 있습니다. 읽기 및 쓰기는 검색을 트리거하지 않으며, FindItem/FindCount/GetFoundItems를 지우고, 패킷을 보내고, 문자를 이동하거나, 멀리 있는 개체를 로드하지 않습니다.
-- FindTypeEx 및 FindTypesArrayEx 지상에서 검색할 때는 이러한 제한을 사용하지만 컨테이너 내부에서는 검색하지 않습니다. 나머지 필터는 type, hue, Ignore 및 로드된 객체의 존재 여부입니다. FindAtCoord는 두 가지 제한을 모두 무시합니다. 확장 명령에서는 명시적인 거리/maxZ가 설정을 재정의할 수 있습니다. -1 이러한 매개변수에서는 설정 자체를 -1로 설정하는 것이 아니라 설정을 사용한다는 의미입니다. FindList는 컨테이너를 검색할 때 Z도 필터링합니다. 지정된 컨테이너 예외가 적용되지 않습니다.
-- 임시로 검색하기 전에 해당 값을 저장하고 finally로 복원해 보세요. 설치가 자동으로 취소되지 않습니다. 마지막으로 정상적인 완료 및 잡힌 스크립트 오류에 대해 작동합니다. 비상 정지는 청소 장치로 사용할 수 없습니다.
-
-<a name="uo-findvertical-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-findvertical-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-var result = UO.FindVertical();
-UO.Print("FindVertical: " + Convert.ToString(result));
-```
-
-<a name="uo-findvertical-1-읽기-설정-및-범위-제한---직접-스크립트"></a>
-#### 1. 읽기, 설정 및 범위 제한 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 이전 실제 설정을 저장합니다. value:=10는 정상 한계를 설정합니다. 1000는 120까지의 한계를 나타냅니다. Print는 인수 없이 별도의 호출로 결과를 읽습니다. 마지막으로 이전을 복원합니다.
-
-```csharp
-var previous = UO.FindVertical();
-try
-{
-    UO.FindVertical(10);
-    UO.Print(Convert.ToString(UO.FindVertical()));
-    UO.FindVertical(1000);
-    UO.Print(Convert.ToString(UO.FindVertical()));
-}
-finally
-{
-    UO.FindVertical(previous);
-}
-```
-
-<a name="uo-findvertical-2-임시-지상-수색---스크립트-기능"></a>
-#### 2. 임시 지상 수색 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 이전 호출 코드의 설정을 저장합니다. 10는 FindVertical만 변경됩니다. 두 번째 한도는 동일하게 유지됩니다. 0x0EED - 골드 그래픽, -1 - 모든 hue, Container=-1 - 월드, false - 컨테이너 재귀 없음. id - 하나 serial; != 0 가용성을 확인합니다. FindCount 전체 개체/스택 수를 계산합니다. 최종적으로 결과 목록이 아닌 설정을 복원합니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var previous = UO.FindVertical();
-    try
-    {
-        UO.FindVertical(10);
-        var id = UO.FindTypeEx(0x0EED, -1, -1, false);
-        if (Truth(id != 0))
-        {
-            UO.Print(Hex(id) + ":" + Convert.ToString(UO.FindCount()));
-        }
-        else
-        {
-            UO.Print("0");
-        }
-    }
-    finally
-    {
-        UO.FindVertical(previous);
-    }
-
-    return null;
-}
-
-string Hex(object? value) => Convert.ToInt64(value).ToString("X");
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-findvertical-3-전체-기능-countgroundinrange---스크립트-클래스"></a>
-#### 3. 전체 기능 CountGroundInRange - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- CountGroundInRange(graphic, radius, height)는 두 제한을 모두 저장하고, radius=5 및 height=10를 설정하고, graphic=0x0EED를 찾아 FindCount()를 반환합니다. 스택은 하나의 개체로 간주됩니다. 전체 기능은 Main 다음에 제공됩니다. 마지막으로 리턴을 통해 종료하는 경우에도 두 제한을 모두 복원합니다. 검색 결과는 계속 사용 가능합니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var count = CountGroundInRange(0x0EED, 5, 10);
-        UO.Print(Convert.ToString(count));
-        return null;
-    }
-
-    dynamic CountGroundInRange(dynamic graphic, dynamic radius, dynamic height)
-    {
-        var oldDistance = UO.FindDistance();
-        var oldVertical = UO.FindVertical();
-        try
-        {
-            UO.FindDistance(radius);
-            UO.FindVertical(height);
-            UO.FindTypeEx(graphic, -1, -1, false);
-            return UO.FindCount();
-        }
-        finally
-        {
-            UO.FindDistance(oldDistance);
-            UO.FindVertical(oldVertical);
-        }
-    }
-}
-```
-
----
-
-<a name="uo-getfindedlist"></a>
-## UO.GetFindedList
-
-[Українська](UO-Topic-search#uo-getfindedlist) · [Русский](RU-UO-Topic-search#uo-getfindedlist) · [English](EN-UO-Topic-search#uo-getfindedlist) · [Deutsch](DE-UO-Topic-search#uo-getfindedlist) · [Français](FR-UO-Topic-search#uo-getfindedlist) · [Italiano](IT-UO-Topic-search#uo-getfindedlist) · [Español](ES-UO-Topic-search#uo-getfindedlist) · [繁體中文](ZH-TW-UO-Topic-search#uo-getfindedlist) · [日本語](JA-UO-Topic-search#uo-getfindedlist) · [한국어](KO-UO-Topic-search#uo-getfindedlist)
-
-<a name="uo-getfindedlist-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-dynamic UO.GetFindedList(object? arg0);
-```
-
-마지막 일반 검색 목록 ID의 복사본을 만듭니다.
-
-<a name="uo-getfindedlist-매개변수"></a>
-### 매개변수
-
-- `UserList` — 필수 호환성 인수입니다. 현재 구현에서는 채워지거나 수정되지 않습니다. 목록은 명령의 결과로 반환됩니다. 0를 통과할 수 있습니다. 인수가 없는 형식의 경우 GetFoundItems를 사용하세요.
-
-<a name="uo-getfindedlist-반환값"></a>
-### 반환값
-
-배열<int>은 마지막 검색 순서에서 별도의 배열 serial/ID입니다. 일치하는 항목이 없으면 빈 배열입니다. graphic, hue 또는 금액을 포함하지 않습니다. 반환된 배열을 변경해도 저장된 검색 목록은 편집되지 않습니다.
-
-<a name="uo-getfindedlist-동작"></a>
-### 동작
-
-- 클라이언트가 이미 다운로드한 데이터를 읽습니다. 이 명령은 전체 서버에서 컨테이너를 열거나 항목을 이동하거나 개체를 다운로드하지 않습니다.
-- 배열 - 0부터 시작하는 인덱스가 있는 배열입니다. var에 저장하고, ArrayLength를 확인한 후 접속하세요. 스냅샷을 찍은 후 요소가 세계에서 사라질 수 있습니다. 조치를 취하기 전에 Exists(serial)를 확인하세요.
-- 데이터는 이 스크립트의 마지막 일반 검색에 속합니다. FindType는 1–5 인수, FindTypeEx, Count/CountEx/CountGround로 결과를 바꿉니다. 이 스냅샷을 변경하는 데는 고급 필터링된 문자 명령이 필요하지 않습니다.
-- 일치하는 항목이 없는 새 검색에서는 FindItem, FindCount 및 FindFullQuantity가 지워지고 GetFoundItems가 지워집니다. 결과를 읽는 것만으로는 새로운 검색이 실행되지 않습니다.
-
-<a name="uo-getfindedlist-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-getfindedlist-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-UO.FindType(0x0EED, -1, "backpack");
-object? result = UO.GetFindedList(0);
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
-
-<a name="uo-getfindedlist-1-목록-크기-가져오기---직접-스크립트"></a>
-#### 1. 목록 크기 가져오기 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 배낭에 있는 금의 일반적인 FindType는 미리 만들어져 있습니다. UserList=0는 출력 매개변수가 아닙니다.
-- 길이 - 레코드 수/ID. 이것은 스택의 양이 아닙니다. 빈 목록은 0을 제공합니다.
-
-```csharp
-var found = UO.FindType(0x0EED, -1, "backpack");
-var items = UO.GetFindedList(0);
-UO.Print(Convert.ToString(ArrayLength(items)));
-
-int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-```
-
-<a name="uo-getfindedlist-2-발견된-모든-항목-탐색-id---스크립트-기능"></a>
-#### 2. 발견된 모든 항목 탐색 ID - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 배낭에 있는 금의 일반적인 FindType는 미리 만들어져 있습니다. UserList=0는 출력 매개변수가 아닙니다.
-- items[i] — 숫자 serial. 16진수는 출력에만 사용됩니다. 루프는 마지막 인덱스에 액세스하지 않습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var found = UO.FindType(0x0EED, -1, "backpack");
-    var items = UO.GetFindedList(0);
-    var i = 0;
-    while (Truth(i < ArrayLength(items)))
-    {
-        UO.Print("0x" + Hex(items[i]));
-        i = i + 1;
-    }
-
-    return null;
-}
-
-int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-string Hex(object? value) => Convert.ToInt64(value).ToString("X");
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-getfindedlist-3-읽기-전에-첫-번째-기록을-확인하세요---스크립트-수업"></a>
-#### 3. 읽기 전에 첫 번째 기록을 확인하세요 - 스크립트 수업
-
-**매개변수와 실행 흐름:**
-
-- 배낭에 있는 금의 일반적인 FindType는 미리 만들어져 있습니다. UserList=0는 출력 매개변수가 아닙니다.
-- 두 가지 다른 사항, 즉 스냅샷의 기록과 현재 개체의 존재 여부를 확인합니다. 명시적인 정렬이 없는 순서는 친밀함을 의미하지 않습니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var found = UO.FindType(0x0EED, -1, "backpack");
-        var items = UO.GetFindedList(0);
-        if (Truth(ArrayLength(items) > 0))
-        {
-            var first = items[0];
-            if (Truth(UO.Exists(first)))
-            {
-                UO.Print(UO.GetName(first));
-            }
-        }
-        else
-        {
-            UO.Print("Empty list");
-        }
-
-        return null;
-    }
-
-    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-getfounditems"></a>
-## UO.GetFoundItems
-
-[Українська](UO-Topic-search#uo-getfounditems) · [Русский](RU-UO-Topic-search#uo-getfounditems) · [English](EN-UO-Topic-search#uo-getfounditems) · [Deutsch](DE-UO-Topic-search#uo-getfounditems) · [Français](FR-UO-Topic-search#uo-getfounditems) · [Italiano](IT-UO-Topic-search#uo-getfounditems) · [Español](ES-UO-Topic-search#uo-getfounditems) · [繁體中文](ZH-TW-UO-Topic-search#uo-getfounditems) · [日本語](JA-UO-Topic-search#uo-getfounditems) · [한국어](KO-UO-Topic-search#uo-getfounditems)
-
-<a name="uo-getfounditems-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-dynamic UO.GetFoundItems();
-```
-
-마지막 일반 검색 목록 ID의 복사본을 만듭니다.
-
-<a name="uo-getfounditems-매개변수"></a>
-### 매개변수
-
-매개변수가 없습니다.
-
-<a name="uo-getfounditems-반환값"></a>
-### 반환값
-
-배열<int>은 마지막 검색 순서에서 별도의 배열 serial/ID입니다. 일치하는 항목이 없으면 빈 배열입니다. graphic, hue 또는 금액을 포함하지 않습니다. 반환된 배열을 변경해도 저장된 검색 목록은 편집되지 않습니다.
-
-<a name="uo-getfounditems-동작"></a>
-### 동작
-
-- 클라이언트가 이미 다운로드한 데이터를 읽습니다. 이 명령은 전체 서버에서 컨테이너를 열거나 항목을 이동하거나 개체를 다운로드하지 않습니다.
-- 배열 - 0부터 시작하는 인덱스가 있는 배열입니다. var에 저장하고, ArrayLength를 확인한 후 접속하세요. 스냅샷을 찍은 후 요소가 세계에서 사라질 수 있습니다. 조치를 취하기 전에 Exists(serial)를 확인하세요.
-- 데이터는 이 스크립트의 마지막 일반 검색에 속합니다. FindType는 1–5 인수, FindTypeEx, Count/CountEx/CountGround로 결과를 바꿉니다. 이 스냅샷을 변경하는 데는 고급 필터링된 문자 명령이 필요하지 않습니다.
-- 일치하는 항목이 없는 새 검색에서는 FindItem, FindCount 및 FindFullQuantity가 지워지고 GetFoundItems가 지워집니다. 결과를 읽는 것만으로는 새로운 검색이 실행되지 않습니다.
-
-<a name="uo-getfounditems-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-getfounditems-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-UO.FindType(0x0EED, -1, "backpack");
-object? result = UO.GetFoundItems();
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
-
-<a name="uo-getfounditems-1-목록-크기-가져오기---직접-스크립트"></a>
-#### 1. 목록 크기 가져오기 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 배낭에 있는 금의 일반적인 FindType는 미리 만들어져 있습니다. 매개변수가 없습니다.
-- 길이 - 레코드 수/ID. 이것은 스택의 양이 아닙니다. 빈 목록은 0을 제공합니다.
-
-```csharp
-var found = UO.FindType(0x0EED, -1, "backpack");
-var items = UO.GetFoundItems();
-UO.Print(Convert.ToString(ArrayLength(items)));
-
-int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-```
-
-<a name="uo-getfounditems-2-발견된-모든-항목-탐색-id---스크립트-기능"></a>
-#### 2. 발견된 모든 항목 탐색 ID - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 배낭에 있는 금의 일반적인 FindType는 미리 만들어져 있습니다. 매개변수가 없습니다.
-- items[i] — 숫자 serial. 16진수는 출력에만 사용됩니다. 루프는 마지막 인덱스에 액세스하지 않습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var found = UO.FindType(0x0EED, -1, "backpack");
-    var items = UO.GetFoundItems();
-    var i = 0;
-    while (Truth(i < ArrayLength(items)))
-    {
-        UO.Print("0x" + Hex(items[i]));
-        i = i + 1;
-    }
-
-    return null;
-}
-
-int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-string Hex(object? value) => Convert.ToInt64(value).ToString("X");
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-getfounditems-3-읽기-전에-첫-번째-기록을-확인하세요---스크립트-수업"></a>
-#### 3. 읽기 전에 첫 번째 기록을 확인하세요 - 스크립트 수업
-
-**매개변수와 실행 흐름:**
-
-- 배낭에 있는 금의 일반적인 FindType는 미리 만들어져 있습니다. 매개변수가 없습니다.
-- 두 가지 다른 사항, 즉 스냅샷의 기록과 현재 개체의 존재 여부를 확인합니다. 명시적인 정렬이 없는 순서는 친밀함을 의미하지 않습니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var found = UO.FindType(0x0EED, -1, "backpack");
-        var items = UO.GetFoundItems();
-        if (Truth(ArrayLength(items) > 0))
-        {
-            var first = items[0];
-            if (Truth(UO.Exists(first)))
-            {
-                UO.Print(UO.GetName(first));
-            }
-        }
-        else
-        {
-            UO.Print("Empty list");
-        }
-
-        return null;
-    }
-
-    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-getignorelist"></a>
-## UO.GetIgnoreList
-
-[Українська](UO-Topic-search#uo-getignorelist) · [Русский](RU-UO-Topic-search#uo-getignorelist) · [English](EN-UO-Topic-search#uo-getignorelist) · [Deutsch](DE-UO-Topic-search#uo-getignorelist) · [Français](FR-UO-Topic-search#uo-getignorelist) · [Italiano](IT-UO-Topic-search#uo-getignorelist) · [Español](ES-UO-Topic-search#uo-getignorelist) · [繁體中文](ZH-TW-UO-Topic-search#uo-getignorelist) · [日本語](JA-UO-Topic-search#uo-getignorelist) · [한국어](KO-UO-Topic-search#uo-getignorelist)
-
-<a name="uo-getignorelist-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-dynamic UO.GetIgnoreList();
-```
-
-Ignore를 통해 serial 필터에 추가된 특정 ID을 보여줍니다. 이미 처리되어 재검색에서 제외된 항목을 확인하는데 도움이 됩니다. AddIgnoreList의 명명된 규칙 type/hue은 이 배열에 포함되지 않습니다.
-
-<a name="uo-getignorelist-매개변수"></a>
-### 매개변수
-
-매개변수가 없습니다.
-
-<a name="uo-getignorelist-반환값"></a>
-### 반환값
-
-배열<int> - Ignore 목록의 serial(숫자 ID의 오름차순). 목록이 비어 있으면 배열이 비어 있습니다. ID은 세상에 더 이상 존재하지 않을 수도 있습니다. 이는 표시되는 항목 목록이 아닌 검색 규칙입니다.
-
-<a name="uo-getignorelist-동작"></a>
-### 동작
-
-- 클라이언트가 이미 다운로드한 데이터를 읽습니다. 이 명령은 전체 서버에서 컨테이너를 열거나 항목을 이동하거나 개체를 다운로드하지 않습니다.
-- 배열 - 0부터 시작하는 인덱스가 있는 배열입니다. var에 저장하고, ArrayLength를 확인한 후 접속하세요. 스냅샷을 찍은 후 요소가 세계에서 사라질 수 있습니다. 조치를 취하기 전에 Exists(serial)를 확인하세요.
-- 클라이언트에서 세트는 프로필 스크립트의 일반 상태에 속합니다. 배열은 복사본입니다. IgnoreOff(serial)는 하나의 예외를 지우고, IgnoreReset는 모든 serial를 지웁니다. 선택한 규칙 type/hue은 비활성화되지 않습니다. SelectIgnoreList, DeleteIgnoreList 또는 ClearIgnoreList가 필요합니다. 인수가 없는 GetContent/GetEquipment 및 GetWorldItems에는 이 필터 자체가 적용되지 않습니다.
-
-<a name="uo-getignorelist-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-getignorelist-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-object? result = UO.GetIgnoreList();
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
-
-<a name="uo-getignorelist-1-목록-크기-가져오기---직접-스크립트"></a>
-#### 1. 목록 크기 가져오기 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 매개변수가 없습니다. 명백한 serial 예외의 스냅샷을 읽습니다. 빈 배열이 명명된 규칙 type/hue이 누락되었음을 의미하지는 않습니다.
-- 길이 - 레코드 수/ID. 이것은 스택의 양이 아닙니다. 빈 목록은 0을 제공합니다.
-
-```csharp
-var items = UO.GetIgnoreList();
-UO.Print(Convert.ToString(ArrayLength(items)));
-
-int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-```
-
-<a name="uo-getignorelist-2-발견된-모든-항목-탐색-id---스크립트-기능"></a>
-#### 2. 발견된 모든 항목 탐색 ID - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 매개변수가 없습니다. 명백한 serial 예외의 스냅샷을 읽습니다. 빈 배열이 명명된 규칙 type/hue이 누락되었음을 의미하지는 않습니다.
-- items[i] — 숫자 serial. 16진수는 출력에만 사용됩니다. 루프는 마지막 인덱스에 액세스하지 않습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var items = UO.GetIgnoreList();
-    var i = 0;
-    while (Truth(i < ArrayLength(items)))
-    {
-        UO.Print("0x" + Hex(items[i]));
-        i = i + 1;
-    }
-
-    return null;
-}
-
-int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-string Hex(object? value) => Convert.ToInt64(value).ToString("X");
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-getignorelist-3-읽기-전에-첫-번째-기록을-확인하세요---스크립트-수업"></a>
-#### 3. 읽기 전에 첫 번째 기록을 확인하세요 - 스크립트 수업
-
-**매개변수와 실행 흐름:**
-
-- 매개변수가 없습니다. 명백한 serial 예외의 스냅샷을 읽습니다. 빈 배열이 명명된 규칙 type/hue이 누락되었음을 의미하지는 않습니다.
-- 두 가지 다른 사항, 즉 스냅샷의 기록과 현재 개체의 존재 여부를 확인합니다. 명시적인 정렬이 없는 순서는 친밀함을 의미하지 않습니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var items = UO.GetIgnoreList();
-        if (Truth(ArrayLength(items) > 0))
-        {
-            var first = items[0];
-            if (Truth(UO.Exists(first)))
-            {
-                UO.Print(UO.GetName(first));
-            }
-        }
-        else
-        {
-            UO.Print("Empty list");
-        }
-
-        return null;
-    }
-
-    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-getworlditems"></a>
-## UO.GetWorldItems
-
-[Українська](UO-Topic-search#uo-getworlditems) · [Русский](RU-UO-Topic-search#uo-getworlditems) · [English](EN-UO-Topic-search#uo-getworlditems) · [Deutsch](DE-UO-Topic-search#uo-getworlditems) · [Français](FR-UO-Topic-search#uo-getworlditems) · [Italiano](IT-UO-Topic-search#uo-getworlditems) · [Español](ES-UO-Topic-search#uo-getworlditems) · [繁體中文](ZH-TW-UO-Topic-search#uo-getworlditems) · [日本語](JA-UO-Topic-search#uo-getworlditems) · [한국어](KO-UO-Topic-search#uo-getworlditems)
-
-<a name="uo-getworlditems-c-시그니처"></a>
-### C# 시그니처
-
-```csharp
-dynamic UO.GetWorldItems();
-dynamic UO.GetWorldItems(object? arg0);
-dynamic UO.GetWorldItems(object? arg0, object? arg1);
-dynamic UO.GetWorldItems(object? arg0, object? arg1, object? arg2);
-dynamic UO.GetWorldItems(object? arg0, object? arg1, object? arg2, object? arg3);
-dynamic UO.GetWorldItems(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-dynamic UO.GetWorldItems(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-```
-
-월드 아이템 또는 선택한 컨테이너의 배열 ID을 반환합니다.
-
-<a name="uo-getworlditems-매개변수"></a>
-### 매개변수
-
-- `type` - 필터링된 형식의 첫 번째 인수: graphic/type, -1 또는 0xFFFF - 모두. 이것은 serial가 아닙니다. 모든 인수가 없으면 필터링하지 않고 별도의 형식을 사용합니다.
-- `color` - 색조; 기본값 - 1, 모든 색상. 0xFFFF는 hue도 허용합니다.
-- `distance` — X/Y를 따라 있는 셀의 반경입니다. 음수 또는 부재 사용 FindDistance; 0는 동일한 셀을 의미합니다. 컨테이너의 경우 내부 X/Y가 아닌 컨테이너까지의 거리가 확인됩니다.
-- `container` - 기본은 접지입니다. ground, 숫자 0/1 및 해당 문자열은 접지되어 있습니다. backpack, my 및 숫자 -1는 배낭의 직접적인 내용입니다. 컨테이너의 일련번호/16진수 문자열/별칭 - 직접적인 내용입니다. self는 부모가 캐릭터인 항목을 선택합니다. 알 수 없는 이름과 사라진 배낭은 땅이 아닌 빈 배열을 제공합니다.
-- `nearest` — 기본값 false. true는 거리를 기준으로 정렬한 다음 숫자 serial를 기준으로 정렬합니다. 하나의 컨테이너에 대해 모든 결과의 거리는 동일합니다.
-- `maxZ` — self를 기준으로 허용되는 높이 차이. 음수 또는 부재 사용 FindVertical; 0에는 동일한 높이가 필요합니다. 컨테이너에서는 컨테이너 자체의 높이를 사용합니다.
-
-<a name="uo-getworlditems-반환값"></a>
-### 반환값
-
-배열<int> - serial/ID 항목(type 아님, 좌표 또는 양). 일치하는 항목이 없는 빈 배열입니다. GetWorldItems()는 Ignore/범위/높이 없이 컨테이너 외부에 로드된 모든 항목을 반환합니다. GetWorldItems(type,...)는 나열된 필터와 Ignore를 사용합니다. NPC/players는 어떤 형태로도 포함되지 않습니다.
-
-<a name="uo-getworlditems-동작"></a>
-### 동작
-
-- 클라이언트가 이미 다운로드한 데이터를 읽습니다. 이 명령은 전체 서버에서 컨테이너를 열거나 항목을 이동하거나 개체를 다운로드하지 않습니다.
-- 배열 - 0부터 시작하는 인덱스가 있는 배열입니다. var에 저장하고, ArrayLength를 확인한 후 접속하세요. 스냅샷을 찍은 후 요소가 세계에서 사라질 수 있습니다. 조치를 취하기 전에 Exists(serial)를 확인하세요.
-- 사진 FindItem/FindCount/GetFoundItems는 변경되지 않습니다. 팀은 용기를 개봉하거나 동봉된 가방을 통과하지 않습니다.
-- 제한을 비활성화하려면 -1만으로는 충분하지 않습니다. 이는 무한 반경이 아닌 현재 설정의 선택입니다. 원하는 음수가 아닌 거리/maxZ를 지정하거나 로드된 모든 토지 항목에 대해 인수 없이 양식을 사용하십시오.
-
-<a name="uo-getworlditems-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
-<a name="uo-getworlditems-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-object? result = UO.GetWorldItems();
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
-
-<a name="uo-getworlditems-1-로드된-모든-토지-항목-수-계산---직접-스크립트"></a>
-#### 1. 로드된 모든 토지 항목 수 계산 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 매개변수 없음: 필터가 없는 특수 형식입니다.
-- 결과가 모든 맵이나 서버 항목을 의미하는 것은 아닙니다. Ignore는 여기에 적용되지 않습니다.
-
-```csharp
-var items = UO.GetWorldItems();
-UO.Print(Convert.ToString(ArrayLength(items)));
-
-int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-```
-
-<a name="uo-getworlditems-2-원하는-유형과-색상에-가장-가까운-스택-찾기---스크립트-기능"></a>
-#### 2. 원하는 유형과 색상에 가장 가까운 스택 찾기 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- type=0x0EED — 금색, 색상=-1 — 모두; 거리=5, 컨테이너=ground, 가장 가까운=true, maxZ=3.
-- 첫 번째 항목은 가장 가까운 무시할 수 없는 항목입니다. 거리는 벽을 확인하거나 접근성을 전달하지 않습니다.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var items = UO.GetWorldItems(0x0EED, -1, 5, "ground", true, 3);
-    if (Truth(ArrayLength(items) > 0))
-    {
-        var item = items[0];
-        if (Truth(UO.Exists(item)))
-        {
-            UO.Print("Nearest ID: 0x" + Hex(item));
-        }
-    }
-
-    return null;
-}
-
-int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-string Hex(object? value) => Convert.ToInt64(value).ToString("X");
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-getworlditems-3-배낭의-내용을-직접-계산---스크립트-클래스"></a>
-#### 3. 배낭의 내용을 직접 계산 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- 모든 type/색상; my은 배낭을 선택합니다. 거리 20와 차이 Z 255는 컨테이너를 나타냅니다. false는 원래 순서를 유지합니다.
-- 스택에 있는 단위나 중첩된 가방의 내용물이 아닌 직접 품목이 계산됩니다. 배낭이 없으면 빈 배열이 반환됩니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var items = UO.GetWorldItems(-1, -1, 20, "my", false, 255);
-        UO.Print(Convert.ToString(ArrayLength(items)));
-        return null;
-    }
-
-    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-}
-```
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

@@ -21,14 +21,14 @@ Devuelve la coordenada X de un objeto o móvil con el ObjID especificado.
 Devuelve la coordenada Y de un objeto o móvil con el ObjID especificado.
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](ES-UO-Topic-character-Part-2#uo-getyellowbar)
+### [UO.GetYellowBar](ES-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [Personaje](ES-UO-Topic-character)
 
 Devuelve 1 si el personaje cargado tiene una bandera amarilla en la barra de salud configurada (IsYellowHits), 0 en caso contrario. Esta es una señal del cliente y no una prueba independiente de la invulnerabilidad del servidor.
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](ES-UO-Topic-world-geometry#uo-getz)
+### [UO.GetZ](ES-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 

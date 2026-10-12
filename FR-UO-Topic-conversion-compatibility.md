@@ -116,8 +116,8 @@ UO.BoxHack();
 - La procédure de compatibilité ne change pas le monde du jeu.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     CompatibilityNotice();
     return null;
@@ -137,7 +137,7 @@ void CompatibilityNotice()
 - Après le message de diagnostic, l'exécution continue.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -154,7 +154,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.BoxHack();
         UO.Print("continued");
@@ -162,6 +162,39 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-boxhack-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-boxhack-uoboxhack--uoboxhack"></a>
+#### `UO.BoxHack()` — `UO.BoxHack()`
+
+**Paramètres:** Aucun paramètre.
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-4#helper-42d052e9ec1072e3).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](FR-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "boxhack":
+
+                case "fixtalk":
+
+                case "fixwalk":
+
+                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -174,7 +207,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-dynamic UO.EUO2ID(object? arg0);
+dynamic UO.EUO2ID(object? euo);
 ```
 
 Décode la notation littérale EasyUO en base 26 avec A=0.
@@ -182,7 +215,7 @@ Décode la notation littérale EasyUO en base 26 avec A=0.
 <a name="uo-euo2id-paramètres"></a>
 ### Paramètres
 
-- `EUO` — Chaîne/valeur EasyUO. Les lettres sont converties en majuscules ; les caractères autres que des lettres sont ignorés.
+- `euo` — Chaîne/valeur EasyUO. Les lettres sont converties en majuscules ; les caractères autres que des lettres sont ignorés.
 
 <a name="uo-euo2id-valeur-de-retour"></a>
 ### Valeur de retour
@@ -231,8 +264,8 @@ UO.Print(Convert.ToString(value));
 - Le cas n’est pas important ; Le trait d'union et le point d'exclamation sont ignorés.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.EUO2ID("b-!");
     UO.Print(Convert.ToString(value));
@@ -248,7 +281,7 @@ async Task<object?> RunScenarioAsync()
 - Un code zéro ; le résultat n'indique pas l'objet trouvé.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -265,7 +298,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.EUO2ID("A");
         UO.Print(Convert.ToString(value));
@@ -273,6 +306,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-euo2id-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-euo2id-uoeuo2ideuo--uoeuo2idany"></a>
+#### `UO.EUO2ID(euo)` — `UO.EUO2ID(Any)`
+
+**Paramètres:** `euo` (Any)
+
+**Résultat:** `dynamic` / `Any`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-B#helper-b32bf6513d81c2d9).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](FR-Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "euo2id":
+
+                case "euo2type": return new InjectionValue(DecodeEasyUoId(Text(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -285,7 +346,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-string UO.EUO2Inj(object? arg0);
+string UO.EUO2Inj(object? easyValue);
 ```
 
 Décode la notation littérale EasyUO en base 26 avec A=0.
@@ -342,8 +403,8 @@ UO.Print(Convert.ToString(value));
 - Le cas n’est pas important ; Le trait d'union et le point d'exclamation sont ignorés.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.EUO2Inj("b-!");
     UO.Print(Convert.ToString(value));
@@ -359,7 +420,7 @@ async Task<object?> RunScenarioAsync()
 - Un code zéro ; le résultat n'indique pas l'objet trouvé.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -376,7 +437,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.EUO2Inj("A");
         UO.Print(Convert.ToString(value));
@@ -384,6 +445,52 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-euo2inj-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-euo2inj-uoeuo2injeasyvalue--uoeuo2injany"></a>
+#### `UO.EUO2Inj(easyValue)` — `UO.EUO2Inj(Any)`
+
+**Paramètres:** `easyValue` (Any)
+
+**Résultat:** `string` / `String`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.EUO2Inj`](FR-Runtime-Helpers-7#helper-799f5b754d15a611).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](FR-Runtime-Helpers-6#helper-62aab63838058ca3): `easyValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](FR-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(unchecked((int)value))`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public string EUO2Inj(InjectionValue easyValue)
+
+        {
+
+            uint value = 0;
+
+            foreach (char c in easyValue.ToString().ToUpperInvariant())
+
+            {
+
+                if (c < 'A' || c > 'Z')
+
+                    continue;
+
+                value = unchecked(value * 26 + (uint)(c - 'A'));
+
+            }
+
+            return NumberConversions.ToHex(unchecked((int)value));
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -396,7 +503,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-dynamic UO.EUO2Type(object? arg0);
+dynamic UO.EUO2Type(object? euo);
 ```
 
 Décode la notation littérale EasyUO en base 26 avec A=0.
@@ -404,7 +511,7 @@ Décode la notation littérale EasyUO en base 26 avec A=0.
 <a name="uo-euo2type-paramètres"></a>
 ### Paramètres
 
-- `EUO` — Chaîne/valeur EasyUO. Les lettres sont converties en majuscules ; les caractères autres que des lettres sont ignorés.
+- `euo` — Chaîne/valeur EasyUO. Les lettres sont converties en majuscules ; les caractères autres que des lettres sont ignorés.
 
 <a name="uo-euo2type-valeur-de-retour"></a>
 ### Valeur de retour
@@ -453,8 +560,8 @@ UO.Print(Convert.ToString(value));
 - Le cas n’est pas important ; Le trait d'union et le point d'exclamation sont ignorés.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.EUO2Type("b-!");
     UO.Print(Convert.ToString(value));
@@ -470,7 +577,7 @@ async Task<object?> RunScenarioAsync()
 - Un code zéro ; le résultat n'indique pas l'objet trouvé.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -487,7 +594,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.EUO2Type("A");
         UO.Print(Convert.ToString(value));
@@ -495,6 +602,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-euo2type-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-euo2type-uoeuo2typeeuo--uoeuo2typeany"></a>
+#### `UO.EUO2Type(euo)` — `UO.EUO2Type(Any)`
+
+**Paramètres:** `euo` (Any)
+
+**Résultat:** `dynamic` / `Any`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-C#helper-ce33b78a55472106).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](FR-Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "euo2id":
+
+                case "euo2type": return new InjectionValue(DecodeEasyUoId(Text(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -507,7 +642,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-int UO.Hex2Int(object? arg0);
+int UO.Hex2Int(object? value);
 ```
 
 Convertit une valeur numérique ou un texte numérique en int.
@@ -564,8 +699,8 @@ UO.Print(UO.Hex2Int("0x40001234"));
 - Malgré le nom, le texte décimal est accepté. Un texte invalide donne FormatException, le type non pris en charge donne InvalidCastException ; double débordement : erreur de conversion.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.Hex2Int("255"));
     UO.Print(UO.Hex2Int("0xFFFFFFFF"));
@@ -581,7 +716,7 @@ async Task<object?> RunScenarioAsync()
 - Le formatage inversé est UO.Int2Hex. Une transformation ne prouve pas l'existence d'un objet.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -598,7 +733,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var number = UO.Hex2Int("0x000000FF");
         UO.Print(UO.Int2Hex(number));
@@ -606,6 +741,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-hex2int-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-hex2int-uohex2intvalue--uohex2intany"></a>
+#### `UO.Hex2Int(value)` — `UO.Hex2Int(Any)`
+
+**Paramètres:** `value` (Any)
+
+**Résultat:** `int` / `Integer`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Hex2Int`](FR-Runtime-Helpers-A#helper-a02791b3a003926a).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public int Hex2Int(InjectionValue value) => NumberConversions.ToInt(value);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -618,7 +778,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-string UO.Inj2EUO(object? arg0);
+string UO.Inj2EUO(object? serialValue);
 ```
 
 Encode le numéro de bit 32 serial avec les lettres A..Z pour EasyUO.
@@ -675,8 +835,8 @@ UO.Print(UO.Inj2EUO(0));
 - L'algorithme insère la lettre A + valeur % 26 à gauche et divise uint par 26 à zéro. Il s'agit de la propre conversion du projet, et non du numéro de colonne Excel A1.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.Inj2EUO(26));
     UO.Print(UO.Inj2EUO(25));
@@ -692,7 +852,7 @@ async Task<object?> RunScenarioAsync()
 - EUO2Inj effectue la conversion inverse en chaîne hexadécimale. L'encodage ne crée pas d'objet et ne le demande pas au client.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -709,7 +869,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = UO.Hex2Int("0x40001234");
         var encoded = UO.Inj2EUO(value);
@@ -719,6 +879,55 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-inj2euo-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-inj2euo-uoinj2euoserialvalue--uoinj2euoany"></a>
+#### `UO.Inj2EUO(serialValue)` — `UO.Inj2EUO(Any)`
+
+**Paramètres:** `serialValue` (Any)
+
+**Résultat:** `string` / `String`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Inj2EUO`](FR-Runtime-Helpers-7#helper-747d9022e3296b9e).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(serialValue)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public string Inj2EUO(InjectionValue serialValue)
+
+        {
+
+            uint value = unchecked((uint)NumberConversions.ToInt(serialValue));
+
+            if (value == 0)
+
+                return "A";
+
+            var result = new StringBuilder();
+
+            while (value > 0)
+
+            {
+
+                result.Insert(0, (char)('A' + value % 26));
+
+                value /= 26;
+
+            }
+
+            return result.ToString();
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -731,7 +940,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-string UO.Int2Hex(object? arg0);
+string UO.Int2Hex(object? value);
 ```
 
 Formate int sous forme de chaîne hexadécimale serial.
@@ -788,8 +997,8 @@ UO.Print(UO.Int2Hex(1073746484));
 - NumberConversions.ToInt effectue la conversion, puis ToHex utilise le format X8. Par exemple -1 donne "0xFFFFFFFF". Un texte numérique non valide provoque une erreur ; ce n'est pas un test pour l'existence de serial.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.Int2Hex(-1));
     return null;
@@ -804,7 +1013,7 @@ async Task<object?> RunScenarioAsync()
 - Pour représenter un nombre, la conversion suffit ; la présence de l'objet est vérifiée par UO.Exists séparément.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -821,7 +1030,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var encoded = UO.Int2Hex(255);
         UO.Print(encoded);
@@ -830,6 +1039,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-int2hex-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-int2hex-uoint2hexvalue--uoint2hexany"></a>
+#### `UO.Int2Hex(value)` — `UO.Int2Hex(Any)`
+
+**Paramètres:** `value` (Any)
+
+**Résultat:** `string` / `String`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Int2Hex`](FR-Runtime-Helpers-1#helper-19f8a4eace7437b6).
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](FR-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(NumberConversions.ToInt(value))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public string Int2Hex(InjectionValue value) => NumberConversions.ToHex(NumberConversions.ToInt(value));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -842,7 +1077,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-int UO.ScanInt(object? arg0, object? arg1);
+int UO.ScanInt(object? textValue, object? startValue);
 ```
 
 Recherche le premier nombre double/hex signé dans la chaîne, en commençant à la position.
@@ -900,8 +1135,8 @@ UO.Print(UO.ScanInt("gold=123", 0));
 - Regex.Match est appliqué à Substring (start). Si la première correspondance ne parvient pas à convertir TryStr2Int, les nombres suivants ne sont pas recherchés. La partie fractionnaire, telle que .5, n'est pas incluse dans le jeton numérique.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.ScanInt("-7 0xFF", 3));
     return null;
@@ -916,7 +1151,7 @@ async Task<object?> RunScenarioAsync()
 - Un début négatif devient 0, un début au-delà de la fin de la ligne devient text.Length et le résultat est 0. La ligne originale ne change pas.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -933,7 +1168,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var text = "count=0x20";
         var amount = UO.ScanInt(text, 6);
@@ -942,6 +1177,45 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-scanint-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-scanint-uoscaninttextvalue-startvalue--uoscanintanyany"></a>
+#### `UO.ScanInt(textValue, startValue)` — `UO.ScanInt(Any,Any)`
+
+**Paramètres:** `textValue` (Any), `startValue` (Any)
+
+**Résultat:** `int` / `Integer`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ScanInt`](FR-Runtime-Helpers-9#helper-93aa1a3abe2b81ca).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](FR-Runtime-Helpers-6#helper-62aab63838058ca3): `textValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(startValue)`.
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](FR-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(match.Value, out int value)`.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public int ScanInt(InjectionValue textValue, InjectionValue startValue)
+
+        {
+
+            string text = textValue.ToString() ?? string.Empty;
+
+            int start = Math.Max(0, Math.Min(text.Length, NumberConversions.ToInt(startValue)));
+
+            Match match = Regex.Match(text.Substring(start), @"[-+]?(?:0[xX][0-9A-Fa-f]+|\d+)", RegexOptions.CultureInvariant);
+
+            return match.Success && NumberConversions.TryStr2Int(match.Value, out int value) ? value : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -954,7 +1228,7 @@ class ScriptScenario
 ### Signatures C#
 
 ```csharp
-void UO.ShutdownWindows(object? arg0);
+void UO.ShutdownWindows(object? state);
 ```
 
 Rejette toujours une tentative d’arrêt de Windows à partir d’un script.
@@ -1009,8 +1283,8 @@ UO.ShutdownWindows(0);
 - ExecuteLegacyManualAlias lève immédiatement une exception. Aucun arrêt, redémarrage ou lancement d'un processus externe n'est effectué.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ShutdownWindows(1);
     return null;
@@ -1025,7 +1299,7 @@ async Task<object?> RunScenarioAsync()
 - Les trois exemples montrent délibérément des appels interdits et échouent lors de leur exécution. Ils ne peuvent pas être utilisés comme condition d’un arrêt réussi.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1042,7 +1316,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print("The next command is expected to fail");
         UO.ShutdownWindows(0);
@@ -1050,3 +1324,29 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-shutdownwindows-implémentation-de-la-commande"></a>
+### Implémentation de la commande
+
+C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+
+<a name="uo-shutdownwindows-uoshutdownwindowsstate--uoshutdownwindowsany"></a>
+#### `UO.ShutdownWindows(state)` — `UO.ShutdownWindows(Any)`
+
+**Paramètres:** `state` (Any)
+
+**Résultat:** `void` / `Unit`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-1#helper-1a75130fcbd459ed).
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+case "shutdownwindows":
+
+                    throw new NativeSubrutineException("shutdownwindows is intentionally blocked: scripts may not shut down Windows.");
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

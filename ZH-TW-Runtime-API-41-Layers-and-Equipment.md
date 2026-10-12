@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-mount"></a>
-### [UO.Mount](ZH-TW-UO-Topic-character-Part-3#uo-mount)
+### [UO.Mount](ZH-TW-UO-Topic-character-Part-4#uo-mount)
 
 [人物](ZH-TW-UO-Topic-character)
 

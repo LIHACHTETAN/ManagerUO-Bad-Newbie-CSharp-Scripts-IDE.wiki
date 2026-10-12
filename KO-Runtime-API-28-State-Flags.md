@@ -49,7 +49,7 @@
 현재 캐릭터/클라이언트 상태 또는 런타임의 등록된 값을 읽습니다. 유형은 서명에 지정됩니다. 쓰려면 등록된 경우 적절한 Set 메서드를 사용하세요.
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](KO-UO-Topic-character-Part-2#uo-hidden)
+### [UO.Hidden](KO-UO-Topic-character-Part-3#uo-hidden)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -84,14 +84,14 @@
 모바일이 중독되었습니다. 그렇지 않으면 false.
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](KO-UO-Topic-character-Part-3#uo-poison)
+### [UO.Poison](KO-UO-Topic-character-Part-4#uo-poison)
 
 [캐릭터](KO-UO-Topic-character)
 
 독병과 물체에 스킬 중독을 적용합니다.
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](KO-UO-Topic-character-Part-3#uo-poisoned)
+### [UO.Poisoned](KO-UO-Topic-character-Part-4#uo-poisoned)
 
 [캐릭터](KO-UO-Topic-character)
 

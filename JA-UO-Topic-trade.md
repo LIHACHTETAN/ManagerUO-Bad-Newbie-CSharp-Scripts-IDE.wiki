@@ -65,7 +65,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C# のシグネチャ
 
 ```csharp
-dynamic UO.CancelTrade(object? arg0);
+dynamic UO.CancelTrade(object? tradeNum);
 ```
 
 選択した交換をキャンセルし、そのウィンドウを閉じます。
@@ -73,7 +73,7 @@ dynamic UO.CancelTrade(object? arg0);
 <a name="uo-canceltrade-引数"></a>
 ### 引数
 
-- `TradeNum` — 整数: 1 から TradeCount() までの現在のウィンドウ番号。 0 および負の値は許可されません。ここはserialではありません。
+- `tradeNum` — 整数: 1 から TradeCount() までの現在のウィンドウ番号。 0 および負の値は許可されません。ここはserialではありません。
 
 <a name="uo-canceltrade-戻り値"></a>
 ### 戻り値
@@ -131,8 +131,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ConfirmTrade とその TradeCheck レコードは、同意が変更された場合にのみパケットを送信します。他の人の同意はサーバーによって決定されます。 CancelTradeは一度キャンセルを送信します。 1/true はローカルの状態/処理であり、交換の完了を保証するものではありません。名前と両方の契約は、品目の構成が変わっていないことを証明するものではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var tradeNumber = 2;
     if (Truth(UO.TradeCount() >= tradeNumber))
@@ -155,7 +155,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ヘルパーは完全に指定されており、実際には Main から呼び出されます。範囲/ID チェックはエラーのリスクを軽減しますが、複数の呼び出しはアトミックではありません。呼び出し間でウィンドウが変更される可能性があります。アクション expectedPartner — 保存された serial キャラクター。これは交換の価格や内容をレビューするものではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -172,7 +172,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var expectedPartner = UO.GetTradeOpponent(1);
         var result = ApplyToPartner(1, expectedPartner);
@@ -199,6 +199,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-canceltrade-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-canceltrade-uocanceltradetradenum--uocanceltradeany"></a>
+#### `UO.CancelTrade(tradeNum)` — `UO.CancelTrade(Any)`
+
+**引数:** `tradeNum` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-6#helper-6adf0f3d34b02c99).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelTrade`](JA-Runtime-Helpers-4#helper-475068583e9a6c9f): `bridge.CancelTrade(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "canceltrade": return new InjectionValue(bridge.CancelTrade(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-confirmtrade"></a>
@@ -210,7 +236,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-dynamic UO.ConfirmTrade(object? arg0);
+dynamic UO.ConfirmTrade(object? tradeNum);
 ```
 
 選択した取引所にカスタム同意フラグを設定します。
@@ -218,7 +244,7 @@ dynamic UO.ConfirmTrade(object? arg0);
 <a name="uo-confirmtrade-引数"></a>
 ### 引数
 
-- `TradeNum` — 整数: 1 から TradeCount() までの現在のウィンドウ番号。 0 および負の値は許可されません。ここはserialではありません。
+- `tradeNum` — 整数: 1 から TradeCount() までの現在のウィンドウ番号。 0 および負の値は許可されません。ここはserialではありません。
 
 <a name="uo-confirmtrade-戻り値"></a>
 ### 戻り値
@@ -276,8 +302,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ConfirmTrade とその TradeCheck レコードは、同意が変更された場合にのみパケットを送信します。他の人の同意はサーバーによって決定されます。 CancelTradeは一度キャンセルを送信します。 1/true はローカルの状態/処理であり、交換の完了を保証するものではありません。名前と両方の契約は、品目の構成が変わっていないことを証明するものではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var tradeNumber = 2;
     if (Truth(UO.TradeCount() >= tradeNumber))
@@ -300,7 +326,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ヘルパーは完全に指定されており、実際には Main から呼び出されます。範囲/ID チェックはエラーのリスクを軽減しますが、複数の呼び出しはアトミックではありません。呼び出し間でウィンドウが変更される可能性があります。アクション expectedPartner — 保存された serial キャラクター。これは交換の価格や内容をレビューするものではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -317,7 +343,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var expectedPartner = UO.GetTradeOpponent(1);
         var result = ApplyToPartner(1, expectedPartner);
@@ -344,6 +370,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-confirmtrade-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-confirmtrade-uoconfirmtradetradenum--uoconfirmtradeany"></a>
+#### `UO.ConfirmTrade(tradeNum)` — `UO.ConfirmTrade(Any)`
+
+**引数:** `tradeNum` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-0#helper-0fe7128190519bb8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ConfirmTrade`](JA-Runtime-Helpers-6#helper-62e3ccc8649eaeef): `bridge.ConfirmTrade(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "confirmtrade": return new InjectionValue(bridge.ConfirmTrade(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gettradecontainer"></a>
@@ -355,7 +407,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-dynamic UO.GetTradeContainer(object? arg0, object? arg1);
+dynamic UO.GetTradeContainer(object? tradeNum, object? num);
 ```
 
 2 つの交換コンテナのうちの 1 つの数値 serial を返します。
@@ -363,8 +415,8 @@ dynamic UO.GetTradeContainer(object? arg0, object? arg1);
 <a name="uo-gettradecontainer-引数"></a>
 ### 引数
 
-- `TradeNum` — 整数: 1 から TradeCount() までの現在のウィンドウ番号。 0 および負の値は許可されません。ここはserialではありません。
-- `Num` - 1 - 自身のコンテナ、2 - パートナーのコンテナ。残りの値は 0 を返します。
+- `tradeNum` — 整数: 1 から TradeCount() までの現在のウィンドウ番号。 0 および負の値は許可されません。ここはserialではありません。
+- `num` - 1 - 自身のコンテナ、2 - パートナーのコンテナ。残りの値は 0 を返します。
 
 <a name="uo-gettradecontainer-戻り値"></a>
 ### 戻り値
@@ -417,8 +469,8 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - 合計 — ウィンドウ数のスナップショット。 Index - 現在のインデックス/番号。列挙例では何も確認できません。 GetTradeContainer では、2 つの呼び出しが最初のウィンドウ (1) の自分のコンテナー (1) ​​と他の人のコンテナー (2) を読み取ります。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ours = UO.GetTradeContainer(1, 1);
     var theirs = UO.GetTradeContainer(1, 2);
@@ -437,7 +489,7 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - ヘルパーは完全に指定されており、実際には Main から呼び出されます。範囲/ID チェックはエラーのリスクを軽減しますが、複数の呼び出しはアトミックではありません。呼び出し間でウィンドウが変更される可能性があります。アクション expectedPartner — 保存された serial キャラクター。これは交換の価格や内容をレビューするものではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -454,7 +506,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTradeValue(1);
         UO.Print(Hex(value));
@@ -477,6 +529,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gettradecontainer-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-gettradecontainer-uogettradecontainertradenum-num--uogettradecontaineranyany"></a>
+#### `UO.GetTradeContainer(tradeNum, num)` — `UO.GetTradeContainer(Any,Any)`
+
+**引数:** `tradeNum` (Any), `num` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#helper-a9168436bca9384f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTradeContainer`](JA-Runtime-Helpers-4#helper-4f25c3323732446c): `bridge.GetTradeContainer(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "gettradecontainer": return new InjectionValue(bridge.GetTradeContainer(Arg(0), Arg(1)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gettradeopponent"></a>
@@ -488,7 +566,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-dynamic UO.GetTradeOpponent(object? arg0);
+dynamic UO.GetTradeOpponent(object? tradeNum);
 ```
 
 パートナーキャラクターの数値serialを返します。
@@ -496,7 +574,7 @@ dynamic UO.GetTradeOpponent(object? arg0);
 <a name="uo-gettradeopponent-引数"></a>
 ### 引数
 
-- `TradeNum` — 整数: 1 から TradeCount() までの現在のウィンドウ番号。 0 および負の値は許可されません。ここはserialではありません。
+- `tradeNum` — 整数: 1 から TradeCount() までの現在のウィンドウ番号。 0 および負の値は許可されません。ここはserialではありません。
 
 <a name="uo-gettradeopponent-戻り値"></a>
 ### 戻り値
@@ -549,8 +627,8 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - 合計 — ウィンドウ数のスナップショット。 Index - 現在のインデックス/番号。列挙例では何も確認できません。 GetTradeContainer では、2 つの呼び出しが最初のウィンドウ (1) の自分のコンテナー (1) ​​と他の人のコンテナー (2) を読み取ります。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var total = UO.TradeCount();
     for (int index = (int)(1); index <= total - 0; index += (int)(1))
@@ -573,7 +651,7 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - ヘルパーは完全に指定されており、実際には Main から呼び出されます。範囲/ID チェックはエラーのリスクを軽減しますが、複数の呼び出しはアトミックではありません。呼び出し間でウィンドウが変更される可能性があります。アクション expectedPartner — 保存された serial キャラクター。これは交換の価格や内容をレビューするものではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -590,7 +668,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTradeValue(1);
         UO.Print(Hex(value));
@@ -613,6 +691,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gettradeopponent-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-gettradeopponent-uogettradeopponenttradenum--uogettradeopponentany"></a>
+#### `UO.GetTradeOpponent(tradeNum)` — `UO.GetTradeOpponent(Any)`
+
+**引数:** `tradeNum` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#helper-fef7d3a8ed043652).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTradeOpponent`](JA-Runtime-Helpers-0#helper-0a6d6b7119f461ab): `bridge.GetTradeOpponent(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "gettradeopponent": return new InjectionValue(bridge.GetTradeOpponent(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gettradeopponentname"></a>
@@ -624,7 +728,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-dynamic UO.GetTradeOpponentName(object? arg0);
+dynamic UO.GetTradeOpponentName(object? tradeNum);
 ```
 
 交換ウィンドウとともに受け取ったパートナー名を返します。
@@ -632,7 +736,7 @@ dynamic UO.GetTradeOpponentName(object? arg0);
 <a name="uo-gettradeopponentname-引数"></a>
 ### 引数
 
-- `TradeNum` — 整数: 1 から TradeCount() までの現在のウィンドウ番号。 0 および負の値は許可されません。ここはserialではありません。
+- `tradeNum` — 整数: 1 から TradeCount() までの現在のウィンドウ番号。 0 および負の値は許可されません。ここはserialではありません。
 
 <a name="uo-gettradeopponentname-戻り値"></a>
 ### 戻り値
@@ -683,8 +787,8 @@ UO.Print(Convert.ToString(value));
 - 合計 — ウィンドウ数のスナップショット。 Index - 現在のインデックス/番号。列挙例では何も確認できません。 GetTradeContainer では、2 つの呼び出しが最初のウィンドウ (1) の自分のコンテナー (1) ​​と他の人のコンテナー (2) を読み取ります。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var total = UO.TradeCount();
     for (int index = (int)(1); index <= total - 0; index += (int)(1))
@@ -705,7 +809,7 @@ async Task<object?> RunScenarioAsync()
 - ヘルパーは完全に指定されており、実際には Main から呼び出されます。範囲/ID チェックはエラーのリスクを軽減しますが、複数の呼び出しはアトミックではありません。呼び出し間でウィンドウが変更される可能性があります。アクション expectedPartner — 保存された serial キャラクター。これは交換の価格や内容をレビューするものではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -722,7 +826,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTradeValue(1);
         UO.Print(Convert.ToString(value));
@@ -743,6 +847,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gettradeopponentname-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-gettradeopponentname-uogettradeopponentnametradenum--uogettradeopponentnameany"></a>
+#### `UO.GetTradeOpponentName(tradeNum)` — `UO.GetTradeOpponentName(Any)`
+
+**引数:** `tradeNum` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#helper-a422fc033dd56d44).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTradeOpponentName`](JA-Runtime-Helpers-7#helper-7448292fe0f6224a): `bridge.GetTradeOpponentName(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "gettradeopponentname": return new InjectionValue(bridge.GetTradeOpponentName(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -837,7 +967,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - ヘルパーは完全に指定されており、実際には Main から呼び出されます。範囲/ID チェックはエラーのリスクを軽減しますが、複数の呼び出しはアトミックではありません。呼び出し間でウィンドウが変更される可能性があります。アクション expectedPartner — 保存された serial キャラクター。これは交換の価格や内容をレビューするものではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -854,7 +984,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTradeState();
         UO.Print(Convert.ToString(value));
@@ -868,6 +998,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-istrade-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-istrade-uoistrade--uoistrade"></a>
+#### `UO.IsTrade()` — `UO.IsTrade()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-0#helper-0ccdc1949a57d12c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsTrade`](JA-Runtime-Helpers-E#helper-eff247e972bae18d): `bridge.IsTrade()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "istrade": return new InjectionValue(bridge.IsTrade());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-tradecheck"></a>
@@ -879,9 +1034,9 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-int UO.TradeCheck(object? arg0);
-dynamic UO.TradeCheck(object? arg0, object? arg1);
-int UO.TradeCheck(object? arg0, object? arg1, object? arg2);
+int UO.TradeCheck(object? windowIndex);
+dynamic UO.TradeCheck(object? tradeNum, object? num);
+int UO.TradeCheck(object? windowIndex, object? checkbox, object? stateValue);
 ```
 
 同意フラグを読み取ります。 3 つのパラメータのフォームでは、独自のチェックボックスも変更されます。
@@ -890,8 +1045,8 @@ int UO.TradeCheck(object? arg0, object? arg1, object? arg2);
 ### 引数
 
 - `windowIndex` — 整数: 0 から TradeCount()-1 までの現在のウィンドウ インデックス。負のインデックスまたは欠落したインデックスを指定すると、空の結果が生成されます。ここはserialではありません。
-- `TradeNum` — 整数: 0 から TradeCount()-1 までの現在のウィンドウ インデックス。負のインデックスまたは欠落したインデックスを指定すると、空の結果が生成されます。ここはserialではありません。
-- `Num` — 2 つのパラメータ形式のみ: 1 — 自身のフラグ、2 — パートナーのフラグ。他の意味は 0 になります。ここのTradeNumは0から始まります。
+- `tradeNum` — 整数: 0 から TradeCount()-1 までの現在のウィンドウ インデックス。負のインデックスまたは欠落したインデックスを指定すると、空の結果が生成されます。ここはserialではありません。
+- `num` — 2 つのパラメータ形式のみ: 1 — 自身のフラグ、2 — パートナーのフラグ。他の意味は 0 になります。ここのTradeNumは0から始まります。
 - `checkbox` — 3 つのパラメータ形式のみ: 0 — 自分のフラグ、1 — パートナーのフラグ。他の人のフラグは読み取られるだけです。別の意味は0によって与えられます。
 - `stateValue` — チェックボックス = 0 を使用した場合のみ: 0/false は、ゼロ以外の数値/true を含む同意を削除します。 checkbox=1 の場合、値は無視されます。
 
@@ -948,8 +1103,8 @@ UO.Print(Convert.ToString(own) + "/" + Convert.ToString(sameOwn) + "/" + Convert
 - UO.TradeCheck(0,0,false) は同意を撤回します。 UO.TradeCheck(0,1,false) はパートナーの同意のみを読み取ります。 false は他の人の側を変更できません。撤退後の結果0を期待します。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var cleared = UO.TradeCheck(0, 0, false);
     var other = UO.TradeCheck(0, 1, false);
@@ -966,7 +1121,7 @@ async Task<object?> RunScenarioAsync()
 - ヘルパーは完全に指定されており、実際には Main から呼び出されます。範囲/ID チェックはエラーのリスクを軽減しますが、複数の呼び出しはアトミックではありません。呼び出し間でウィンドウが変更される可能性があります。アクション expectedPartner — 保存された serial キャラクター。これは交換の価格や内容をレビューするものではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -983,7 +1138,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var accepted = BothAccepted(0);
         if (Truth(Truth(accepted) == true))
@@ -1010,6 +1165,82 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-tradecheck-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-tradecheck-uotradecheckwindowindex--uotradecheckany"></a>
+#### `UO.TradeCheck(windowIndex)` — `UO.TradeCheck(Any)`
+
+**引数:** `windowIndex` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.TradeCheck`](JA-Runtime-Helpers-3#helper-3de91eb0fe7f52a4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TradeCheck`](JA-Runtime-Helpers-F#helper-fb1485e00b69450c): `bridge.TradeCheck(NumberConversions.ToInt(windowIndex), 0, 0, false)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(windowIndex)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int TradeCheck(InjectionValue windowIndex)
+
+            => bridge.TradeCheck(NumberConversions.ToInt(windowIndex), 0, 0, false);
+```
+
+<a name="uo-tradecheck-uotradechecktradenum-num--uotradecheckanyany"></a>
+#### `UO.TradeCheck(tradeNum, num)` — `UO.TradeCheck(Any,Any)`
+
+**引数:** `tradeNum` (Any), `num` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-1#helper-1432cb2754bd1f7b).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TradeCheck`](JA-Runtime-Helpers-F#helper-fb1485e00b69450c): `bridge.TradeCheck(Arg(0), tradeSide - 1, 0, false)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "tradecheck":
+
+                    // The compatibility reader uses participants 1/2; the legacy
+
+                    // one/three-argument forms use checkbox indices 0/1.
+
+                    int tradeSide = Arg(1);
+
+                    return new InjectionValue(tradeSide is 1 or 2
+
+                        ? bridge.TradeCheck(Arg(0), tradeSide - 1, 0, false) : 0);
+```
+
+<a name="uo-tradecheck-uotradecheckwindowindex-checkbox-statevalue--uotradecheckanyanyany"></a>
+#### `UO.TradeCheck(windowIndex, checkbox, stateValue)` — `UO.TradeCheck(Any,Any,Any)`
+
+**引数:** `windowIndex` (Any), `checkbox` (Any), `stateValue` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.TradeCheck`](JA-Runtime-Helpers-6#helper-66b335b0beda9251).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TradeCheck`](JA-Runtime-Helpers-F#helper-fb1485e00b69450c): `bridge.TradeCheck(NumberConversions.ToInt(windowIndex), NumberConversions.ToInt(checkbox), NumberConversions.ToInt(stateValue), true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(windowIndex)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int TradeCheck(InjectionValue windowIndex, InjectionValue checkbox, InjectionValue stateValue)
+
+            => bridge.TradeCheck(NumberConversions.ToInt(windowIndex), NumberConversions.ToInt(checkbox), NumberConversions.ToInt(stateValue), true);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-tradecontainer"></a>
@@ -1021,7 +1252,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-string UO.TradeContainer(object? arg0);
+string UO.TradeContainer(object? windowIndex);
 ```
 
 交換コンテナの serial を 16 進文字列として返します。
@@ -1080,8 +1311,8 @@ UO.Print(Convert.ToString(value));
 - 合計 — ウィンドウ数のスナップショット。 Index - 現在のインデックス/番号。列挙例では何も確認できません。 GetTradeContainer では、2 つの呼び出しが最初のウィンドウ (1) の自分のコンテナー (1) ​​と他の人のコンテナー (2) を読み取ります。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var total = UO.TradeCount();
     for (int index = (int)(0); index <= total - 1; index += (int)(1))
@@ -1102,7 +1333,7 @@ async Task<object?> RunScenarioAsync()
 - ヘルパーは完全に指定されており、実際には Main から呼び出されます。範囲/ID チェックはエラーのリスクを軽減しますが、複数の呼び出しはアトミックではありません。呼び出し間でウィンドウが変更される可能性があります。アクション expectedPartner — 保存された serial キャラクター。これは交換の価格や内容をレビューするものではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1119,7 +1350,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTradeValue(0);
         UO.Print(Convert.ToString(value));
@@ -1140,6 +1371,33 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-tradecontainer-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-tradecontainer-uotradecontainerwindowindex--uotradecontainerany"></a>
+#### `UO.TradeContainer(windowIndex)` — `UO.TradeContainer(Any)`
+
+**引数:** `windowIndex` (Any)
+
+**結果:** `string` / `String`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.TradeContainer`](JA-Runtime-Helpers-3#helper-3e1aa8178a082c81).
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](JA-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(bridge.TradeContainer(NumberConversions.ToInt(windowIndex)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TradeContainer`](JA-Runtime-Helpers-2#helper-278d1f2efa1df76b): `bridge.TradeContainer(NumberConversions.ToInt(windowIndex))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(windowIndex)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public string TradeContainer(InjectionValue windowIndex) => NumberConversions.ToHex(bridge.TradeContainer(NumberConversions.ToInt(windowIndex)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1232,7 +1490,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - ヘルパーは完全に指定されており、実際には Main から呼び出されます。範囲/ID チェックはエラーのリスクを軽減しますが、複数の呼び出しはアトミックではありません。呼び出し間でウィンドウが変更される可能性があります。アクション expectedPartner — 保存された serial キャラクター。これは交換の価格や内容をレビューするものではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1249,7 +1507,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTradeState();
         UO.Print(Convert.ToString(value));
@@ -1263,6 +1521,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-tradecount-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-tradecount-uotradecount--uotradecount"></a>
+#### `UO.TradeCount()` — `UO.TradeCount()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.TradeCount`](JA-Runtime-Helpers-4#helper-4e892098d58c7d3b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TradeCount`](JA-Runtime-Helpers-0#helper-097b3d17d421b097): `bridge.TradeCount()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int TradeCount() => bridge.TradeCount();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-tradename"></a>
@@ -1274,7 +1557,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-string UO.TradeName(object? arg0);
+string UO.TradeName(object? windowIndex);
 ```
 
 交換ウィンドウからパートナーの名前をゼロからのインデックスで返します。
@@ -1333,8 +1616,8 @@ UO.Print(Convert.ToString(value));
 - 合計 — ウィンドウ数のスナップショット。 Index - 現在のインデックス/番号。列挙例では何も確認できません。 GetTradeContainer では、2 つの呼び出しが最初のウィンドウ (1) の自分のコンテナー (1) ​​と他の人のコンテナー (2) を読み取ります。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var total = UO.TradeCount();
     for (int index = (int)(0); index <= total - 1; index += (int)(1))
@@ -1355,7 +1638,7 @@ async Task<object?> RunScenarioAsync()
 - ヘルパーは完全に指定されており、実際には Main から呼び出されます。範囲/ID チェックはエラーのリスクを軽減しますが、複数の呼び出しはアトミックではありません。呼び出し間でウィンドウが変更される可能性があります。アクション expectedPartner — 保存された serial キャラクター。これは交換の価格や内容をレビューするものではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1372,7 +1655,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTradeValue(0);
         UO.Print(Convert.ToString(value));
@@ -1394,6 +1677,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-tradename-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-tradename-uotradenamewindowindex--uotradenameany"></a>
+#### `UO.TradeName(windowIndex)` — `UO.TradeName(Any)`
+
+**引数:** `windowIndex` (Any)
+
+**結果:** `string` / `String`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.TradeName`](JA-Runtime-Helpers-A#helper-a38dd701b305e764).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TradeName`](JA-Runtime-Helpers-3#helper-30d163f0a3f82410): `bridge.TradeName(NumberConversions.ToInt(windowIndex))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(windowIndex)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public string TradeName(InjectionValue windowIndex) => bridge.TradeName(NumberConversions.ToInt(windowIndex));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-tradeopponent"></a>
@@ -1405,7 +1714,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-string UO.TradeOpponent(object? arg0);
+string UO.TradeOpponent(object? windowIndex);
 ```
 
 パートナーコンテナの serial を 16 進文字列として返します。これは ID キャラクターではありません。
@@ -1464,8 +1773,8 @@ UO.Print(Convert.ToString(value));
 - 合計 — ウィンドウ数のスナップショット。 Index - 現在のインデックス/番号。列挙例では何も確認できません。 GetTradeContainer では、2 つの呼び出しが最初のウィンドウ (1) の自分のコンテナー (1) ​​と他の人のコンテナー (2) を読み取ります。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var total = UO.TradeCount();
     for (int index = (int)(0); index <= total - 1; index += (int)(1))
@@ -1486,7 +1795,7 @@ async Task<object?> RunScenarioAsync()
 - ヘルパーは完全に指定されており、実際には Main から呼び出されます。範囲/ID チェックはエラーのリスクを軽減しますが、複数の呼び出しはアトミックではありません。呼び出し間でウィンドウが変更される可能性があります。アクション expectedPartner — 保存された serial キャラクター。これは交換の価格や内容をレビューするものではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1503,7 +1812,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTradeValue(0);
         UO.Print(Convert.ToString(value));
@@ -1524,3 +1833,30 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-tradeopponent-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-tradeopponent-uotradeopponentwindowindex--uotradeopponentany"></a>
+#### `UO.TradeOpponent(windowIndex)` — `UO.TradeOpponent(Any)`
+
+**引数:** `windowIndex` (Any)
+
+**結果:** `string` / `String`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.TradeOpponent`](JA-Runtime-Helpers-E#helper-e3e25cb332a4d5d1).
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](JA-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(bridge.TradeOpponent(NumberConversions.ToInt(windowIndex)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TradeOpponent`](JA-Runtime-Helpers-F#helper-fdd0547985e4bde3): `bridge.TradeOpponent(NumberConversions.ToInt(windowIndex))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(windowIndex)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public string TradeOpponent(InjectionValue windowIndex) => NumberConversions.ToHex(bridge.TradeOpponent(NumberConversions.ToInt(windowIndex)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

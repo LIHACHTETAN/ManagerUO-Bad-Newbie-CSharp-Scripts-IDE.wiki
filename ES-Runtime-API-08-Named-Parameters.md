@@ -70,7 +70,7 @@ Lee el valor registrado del carácter/estado del cliente actual o del tiempo de 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](ES-UO-Topic-character#uo-getgold)
+### [UO.GetGold](ES-UO-Topic-character-Part-2#uo-getgold)
 
 [Personaje](ES-UO-Topic-character)
 
@@ -98,7 +98,7 @@ Lee el valor registrado del carácter/estado del cliente actual o del tiempo de 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](ES-UO-Topic-character-Part-2#uo-gold)
+### [UO.Gold](ES-UO-Topic-character-Part-3#uo-gold)
 
 [Personaje](ES-UO-Topic-character)
 
@@ -140,7 +140,7 @@ Devuelve el número de serie (ID) del último objeto o móvil al que se dirigió
 Lee el estado de movimiento del personaje actual: 1 - en movimiento, 0 - sin moverse. La lectura por sí sola no provoca movimiento.
 
 <a id="api-uo-name"></a>
-### [UO.Name](ES-UO-Topic-items#uo-name)
+### [UO.Name](ES-UO-Topic-items-Part-2#uo-name)
 
 [Objetos](ES-UO-Topic-items)
 

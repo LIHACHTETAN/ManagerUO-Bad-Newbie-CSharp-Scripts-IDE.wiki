@@ -11,15 +11,15 @@
 |トピック |コマンドと説明 |
 | --- | --- |
 | Backpack | [UO.Backpack](JA-UO-Topic-containers#uo-backpack) |
-| Bank | [UO.ObjAtLayerEx](JA-UO-Topic-character-Part-3#uo-objatlayerex) · [UO.OpenContainer](JA-UO-Topic-containers#uo-opencontainer) |
+| Bank | [UO.ObjAtLayerEx](JA-UO-Topic-character-Part-4#uo-objatlayerex) · [UO.OpenContainer](JA-UO-Topic-containers#uo-opencontainer) |
 | OpenContainer | [UO.OpenContainer](JA-UO-Topic-containers#uo-opencontainer) |
 | LastContainer | [UO.LastContainer](JA-UO-Topic-containers#uo-lastcontainer) |
 | ContainerOf | [UO.ContainerOf](JA-UO-Topic-containers#uo-containerof) · [UO.GetParent](JA-UO-Topic-containers#uo-getparent) |
 | IsContainer | [UO.IsContainer](JA-UO-Topic-containers#uo-iscontainer) |
-|ネストされたコンテナ | [UO.GetContent](JA-UO-Topic-containers#uo-getcontent) · [UO.FindTypeEx](JA-UO-Topic-search#uo-findtypeex) ​​· [UO.FindTypesArrayEx](JA-UO-Topic-search#uo-findtypesarrayex) |
+|ネストされたコンテナ | [UO.GetContent](JA-UO-Topic-containers#uo-getcontent) · [UO.FindTypeEx](JA-UO-Topic-search-Part-2#uo-findtypeex) ​​· [UO.FindTypesArrayEx](JA-UO-Topic-search-Part-2#uo-findtypesarrayex) |
 | Receiving Container | [UO.SetReceivingContainer](JA-UO-Topic-containers#uo-setreceivingcontainer) · [UO.UnsetReceivingContainer](JA-UO-Topic-containers#uo-unsetreceivingcontainer) |
 | Catch Bag | [UO.SetCatchBag](JA-UO-Topic-containers#uo-setcatchbag) · [UO.UnsetCatchBag](JA-UO-Topic-containers#uo-unsetcatchbag) |
-| Container Transfers | [UO.MoveItem](JA-UO-Topic-items#uo-moveitem) · [UO.MoveItems](JA-UO-Topic-items#uo-moveitems) · [UO.MassMove](JA-UO-Topic-items#uo-massmove) · [UO.EmptyContainer](JA-UO-Topic-items#uo-emptycontainer) |
+| Container Transfers | [UO.MoveItem](JA-UO-Topic-items-Part-2#uo-moveitem) · [UO.MoveItems](JA-UO-Topic-items-Part-2#uo-moveitems) · [UO.MassMove](JA-UO-Topic-items#uo-massmove) · [UO.EmptyContainer](JA-UO-Topic-items#uo-emptycontainer) |
 
 <a id="все-команды-темы"></a>
 ## すべてのテーマコマンド
@@ -184,7 +184,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 候補者 - ID LastTarget が保存されました。 IsOwnSerial(候補)は 1 つの serial を受け取り、bool: true を現在の非ゼロの自身の ID に対して、それ以外の場合は false を返します。関数定義は完全に示されています。目標は変わりません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -201,7 +201,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var candidate = UO.LastTarget();
         if (Truth(Truth(IsOwnSerial(candidate)) == true))
@@ -226,6 +226,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-backpack-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-backpack-uobackpack--uobackpack"></a>
+#### `UO.Backpack()` — `UO.Backpack()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#helper-a66c65e9431dafe7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Backpack`](JA-Runtime-Helpers-8#helper-81fd871a61dae74c): `bridge.Backpack`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "backpack": return new InjectionValue(bridge.Backpack);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-containerof"></a>
@@ -237,7 +262,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-string UO.ContainerOf(object? arg0);
+string UO.ContainerOf(object? name);
 ```
 
 項目の直接の親を読み取ります。
@@ -302,8 +327,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 装備したバックパックの親はキャラクターのserialとなります。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var bag = UO.GetSerial("backpack");
     if (Truth(UO.Exists(bag)))
@@ -326,7 +351,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 土地の表現は両方とも有効です。 Exists のない 1 つの null 親だけでは、項目の位置を推測するには十分ではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -343,7 +368,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetContent("ground");
         if (Truth(ArrayLength(items) > 0))
@@ -362,6 +387,56 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-containerof-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-containerof-uocontainerofname--uocontainerofany"></a>
+#### `UO.ContainerOf(name)` — `UO.ContainerOf(Any)`
+
+**引数:** `name` (Any)
+
+**結果:** `string` / `String`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ContainerOf`](JA-Runtime-Helpers-4#helper-41e73c232bfdd3f0).
+- [`InjectionScript.Runtime.InjectionApiUO.TryGetObject`](JA-Runtime-Helpers-F#helper-f5c47458d1e7c6ae): `TryGetObject(name, out int id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ContainerOf`](JA-Runtime-Helpers-6#helper-63d13feedcdef39f): `bridge.ContainerOf(id)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public string ContainerOf(InjectionValue name)
+
+        {
+
+            if (TryGetObject(name, out int id))
+
+            {
+
+                var containerId = bridge.ContainerOf(id);
+
+                if (containerId < 0)
+
+                    return "0xFFFFFFFF";
+
+
+
+                return $"0x{containerId:X8}";
+
+            }
+
+
+
+            return "0x00000000";
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -430,8 +505,8 @@ UO.ContainerOff();
 - 割り当てはクリアされます。このアクションによってコンテンツは移動されません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetReceivingContainer("backpack");
     UO.ContainerOff();
@@ -447,7 +522,7 @@ async Task<object?> RunScenarioAsync()
 - ヌル状態では、繰り返しリセットできます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -464,7 +539,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ContainerOff();
         UO.ContainerOff();
@@ -472,6 +547,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-containeroff-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-containeroff-uocontaineroff--uocontaineroff"></a>
+#### `UO.ContainerOff()` — `UO.ContainerOff()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.UnsetReceivingContainer`](JA-Runtime-Helpers-6#helper-6e1579df57826268).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UnsetReceivingContainer`](JA-Runtime-Helpers-7#helper-77f7bed12f84aed1): `bridge.UnsetReceivingContainer()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void UnsetReceivingContainer() => bridge.UnsetReceivingContainer();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -484,7 +584,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-dynamic UO.GetContent(object? arg0);
+dynamic UO.GetContent(object? id);
 ```
 
 コンテナまたは地上に積まれているアイテムの内容を直接読み取ります。
@@ -492,7 +592,7 @@ dynamic UO.GetContent(object? arg0);
 <a name="uo-getcontent-引数"></a>
 ### 引数
 
-- `ID` — 特定のオブジェクトのシリアル/ID: int、10 進数/16 進数の文字列、またはセットエイリアス self、backpack、lasttarget、lastobject または名前 AddObject。これはgraphic/typeではありません。 my/backpack 行はバックパックを選択します。明示的な 0、「0」、または「ground」のみが土地を選択します。不明なエイリアス、バックパックの欠落、負の ID、または不適切な値の型の場合は、空の配列になります。
+- `id` — 特定のオブジェクトのシリアル/ID: int、10 進数/16 進数の文字列、またはセットエイリアス self、backpack、lasttarget、lastobject または名前 AddObject。これはgraphic/typeではありません。 my/backpack 行はバックパックを選択します。明示的な 0、「0」、または「ground」のみが土地を選択します。不明なエイリアス、バックパックの欠落、負の ID、または不適切な値の型の場合は、空の配列になります。
 
 <a name="uo-getcontent-戻り値"></a>
 ### 戻り値
@@ -548,8 +648,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - items[i] — 数値 serial。 16 進数は出力のみに使用されます。ループは最後のインデックスにはアクセスしません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var items = UO.GetContent("backpack");
     var i = 0;
@@ -576,7 +676,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - スナップショット内のレコードと現在のオブジェクトの存在という 2 つの異なることがチェックされます。明示的な並べ替えのない順序は、近いことを意味しません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -593,7 +693,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetContent("backpack");
         if (Truth(ArrayLength(items) > 0))
@@ -632,6 +732,95 @@ UO.Print(Convert.ToString(ArrayLength(groundItems)));
 int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getcontent-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getcontent-uogetcontentid--uogetcontentany"></a>
+#### `UO.GetContent(id)` — `UO.GetContent(Any)`
+
+**引数:** `id` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-B#helper-b1d6f5673537865d).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](JA-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(text, out int literal)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(text)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetEquipment`](JA-Runtime-Helpers-9#helper-9b12cbe8922ba590): `bridge.GetEquipment(container)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetContent`](JA-Runtime-Helpers-2#helper-27a18aa011b7f9f7): `bridge.GetContent(container)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Backpack`](JA-Runtime-Helpers-8#helper-81fd871a61dae74c): `bridge.Backpack`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "getcontent":
+
+                case "getequipment":
+
+                {
+
+                    InjectionValue selection = arguments[0];
+
+                    bool ground = false, explicitZero;
+
+                    int container;
+
+                    if (selection.Kind == InjectionValueKind.String)
+
+                    {
+
+                        string text = Text(0).Trim();
+
+                        ground = text.Equals("ground", StringComparison.OrdinalIgnoreCase);
+
+                        explicitZero = NumberConversions.TryStr2Int(text, out int literal) && literal == 0;
+
+                        container = ground ? 0 : text.Equals("my", StringComparison.OrdinalIgnoreCase)
+
+                            ? bridge.Backpack : GetObject(text);
+
+                    }
+
+                    else
+
+                    {
+
+                        if (selection.Kind != InjectionValueKind.Integer && selection.Kind != InjectionValueKind.Decimal)
+
+                            return new InjectionValue(Array.Empty<InjectionValue>());
+
+                        container = Arg(0);
+
+                        explicitZero = selection.Kind == InjectionValueKind.Integer ? selection.Integer == 0 : selection.Decimal == 0d;
+
+                    }
+
+                    // Only an explicit ground/zero selector may query world items.
+
+                    if (container < 0 || container == 0 && !ground && !explicitZero)
+
+                        return new InjectionValue(Array.Empty<InjectionValue>());
+
+                    bool equipment = name.Equals("GetEquipment", StringComparison.OrdinalIgnoreCase);
+
+                    int[] items = equipment
+
+                        ? container == 0 ? Array.Empty<int>() : bridge.GetEquipment(container)
+
+                        : bridge.GetContent(container);
+
+                    return new InjectionValue(items.Select(serial => new InjectionValue(serial)).ToArray());
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getparent"></a>
@@ -643,7 +832,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 ### C# のシグネチャ
 
 ```csharp
-dynamic UO.GetParent(object? arg0);
+dynamic UO.GetParent(object? objID);
 ```
 
 項目の直接の親を読み取ります。
@@ -651,7 +840,7 @@ dynamic UO.GetParent(object? arg0);
 <a name="uo-getparent-引数"></a>
 ### 引数
 
-- `ObjID` — 特定のオブジェクトのシリアル/ID: int、10 進数/16 進数の文字列、またはセットエイリアス self、backpack、lasttarget、lastobject または名前 AddObject。これはgraphic/typeではありません。
+- `objID` — 特定のオブジェクトのシリアル/ID: int、10 進数/16 進数の文字列、またはセットエイリアス self、backpack、lasttarget、lastobject または名前 AddObject。これはgraphic/typeではありません。
 
 <a name="uo-getparent-戻り値"></a>
 ### 戻り値
@@ -708,8 +897,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 装備したバックパックの親はキャラクターのserialとなります。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var bag = UO.GetSerial("backpack");
     if (Truth(UO.Exists(bag)))
@@ -732,7 +921,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 土地の表現は両方とも有効です。 Exists のない 1 つの null 親だけでは、項目の位置を推測するには十分ではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -749,7 +938,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var items = UO.GetContent("ground");
         if (Truth(ArrayLength(items) > 0))
@@ -768,6 +957,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getparent-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getparent-uogetparentobjid--uogetparentany"></a>
+#### `UO.GetParent(objID)` — `UO.GetParent(Any)`
+
+**引数:** `objID` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-C#helper-cdfc110d7103dbb3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ContainerOf`](JA-Runtime-Helpers-6#helper-63d13feedcdef39f): `bridge.ContainerOf(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "getparent": return new InjectionValue(bridge.ContainerOf(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -840,8 +1055,8 @@ UO.Print(Convert.ToString(destination));
 - 0x0EED - ゴールドのグラフィック。 2 番目の -1 は、任意の hue を意味します。 Ground() はワールド内の検索を設定し、false はコンテナーの再帰を無効にします。結果がない場合、FindTypeEx は 1 つの serial または 0 を返します。 != 0 は、この serial をチェックします。現在の FindDistance/FindVertical とリスト Ignore が使用されます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.FindTypeEx(0x0EED, -1, UO.Ground(), false);
     if (Truth(id != 0))
@@ -868,7 +1083,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - FindGroundTypes(firstType, secondType, 半径, 高さ) は、半径=5、高さ=10で金0x0EEDと黒真珠0x0F7Aを検索します。変数 type[1] を宣言すると 2 つのセルが作成されます。カラー[0]とコンテナ[0] - 各1つ。スタック全体が 1 つの結果としてカウントされます。タイプ/色は代替であり、交差するコンテナは ID と重複しません。この関数は保存された配列 serial を返します。最後に両方の制限を復元します。メイン出力はIDごとに出力されます。機能コードは完全に記載されています。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -885,7 +1100,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var ids = FindGroundTypes(0x0EED, 0x0F7A, 5, 10);
         foreach (var id in ids)
@@ -942,6 +1157,30 @@ if (Truth(UO.IsObjectExists(item)))
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ground-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-ground-uoground--uoground"></a>
+#### `UO.Ground()` — `UO.Ground()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-1#helper-1da3669ea6f4da62).
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "ground": return new InjectionValue(0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-iscontainer"></a>
@@ -953,7 +1192,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 ### C# のシグネチャ
 
 ```csharp
-int UO.IsContainer(object? arg0);
+int UO.IsContainer(object? objID);
 ```
 
 ロードされたアイテムのグラフィック タイプのタイルデータ内のコンテナ フラグを確認します。
@@ -961,7 +1200,7 @@ int UO.IsContainer(object? arg0);
 <a name="uo-iscontainer-引数"></a>
 ### 引数
 
-- `ObjID` — 特定のオブジェクトの必須 serial/ID: int、16 進文字列またはエイリアス self、backpack、lasttarget、lastobject、lastcontainer、laststatus、finditem、lastcorpse または name AddObject。これはgraphic/typeではありません。指定されていない名前は 0 に解決されます。このコマンドは新しいターゲットを開きません。
+- `objID` — 特定のオブジェクトの必須 serial/ID: int、16 進文字列またはエイリアス self、backpack、lasttarget、lastobject、lastcontainer、laststatus、finditem、lastcorpse または name AddObject。これはgraphic/typeではありません。指定されていない名前は 0 に解決されます。このコマンドは新しいターゲットを開きません。
 
 <a name="uo-iscontainer-戻り値"></a>
 ### 戻り値
@@ -1024,8 +1263,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - FindType は、type ゴールド、任意の hue および serial コンテナを受け取ります。結果が空であっても、サーバー コンテナが空であることは証明されません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var bag = UO.GetSerial("lasttarget");
     if (Truth(UO.IsContainer(bag)))
@@ -1049,7 +1288,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - tiledata が不適切であるか、まだ利用できない場合、分類は予期されたものと異なる可能性があります。胸の権利を確認するためにそれを使用しないでください。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1066,7 +1305,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var bag = UO.GetSerial("backpack");
         var exists = UO.Exists(bag);
@@ -1077,6 +1316,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-iscontainer-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-iscontainer-uoiscontainerobjid--uoiscontainerany"></a>
+#### `UO.IsContainer(objID)` — `UO.IsContainer(Any)`
+
+**引数:** `objID` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#helper-f9cab30a51909ffd).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsContainer`](JA-Runtime-Helpers-8#helper-88b67d2b832dbfba): `bridge.IsContainer(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "iscontainer": return new InjectionValue(bridge.IsContainer(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1149,8 +1414,8 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - フィールドソース: _world.LastContainer。このコマンドはオブジェクトを選択、使用、または攻撃しません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.LastContainer();
     if (Truth(id != 0) && Truth(UO.Exists(id)))
@@ -1172,7 +1437,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1189,7 +1454,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.LastContainer();
         UO.Wait(500);
@@ -1199,6 +1464,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lastcontainer-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-lastcontainer-uolastcontainer--uolastcontainer"></a>
+#### `UO.LastContainer()` — `UO.LastContainer()`
+
+**引数:** 引数はありません。
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-0#helper-02bd12984c988caf).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastContainer`](JA-Runtime-Helpers-8#helper-812b8fce4650610a): `bridge.GetLastContainer()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "lastcontainer": return new InjectionValue(bridge.GetLastContainer());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1211,8 +1501,8 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.OpenContainer(object? arg0);
-void UO.OpenContainer(object? arg0, object? arg1);
+void UO.OpenContainer(object? id);
+void UO.OpenContainer(object? id, object? timeout);
 ```
 
 コンテナを開くリクエスト。
@@ -1270,8 +1560,8 @@ UO.OpenContainer("lasttarget");
 - Bridge.OpenContainer は、タイムアウト > 0 の場合にのみ、UseObject(id) を呼び出し、次に UO.Wait(timeout) を呼び出します。一時停止は固定されています。コンテナの存在/内容はチェックされません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("lasttarget")))
     {
@@ -1292,7 +1582,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - タイムアウトがなければ、一時停止はありません。一時停止の終了は、コンテンツが開かれた、または完全にロードされたという証拠とみなされるべきではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1309,7 +1599,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.GetSerial("lasttarget");
         if (Truth(UO.Exists(id)))
@@ -1325,6 +1615,51 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-opencontainer-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-opencontainer-uoopencontainerid--uoopencontainerany"></a>
+#### `UO.OpenContainer(id)` — `UO.OpenContainer(Any)`
+
+**引数:** `id` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.OpenContainer`](JA-Runtime-Helpers-1#helper-16d312481b015d81).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenContainer`](JA-Runtime-Helpers-8#helper-84a5017954c13902): `bridge.OpenContainer(GetObject(id), 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void OpenContainer(InjectionValue id) => bridge.OpenContainer(GetObject(id), 0);
+```
+
+<a name="uo-opencontainer-uoopencontainerid-timeout--uoopencontaineranyany"></a>
+#### `UO.OpenContainer(id, timeout)` — `UO.OpenContainer(Any,Any)`
+
+**引数:** `id` (Any), `timeout` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.OpenContainer`](JA-Runtime-Helpers-4#helper-420f7647ab5de84e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenContainer`](JA-Runtime-Helpers-8#helper-84a5017954c13902): `bridge.OpenContainer(GetObject(id), NumberConversions.ToInt(timeout))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(timeout)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void OpenContainer(InjectionValue id, InjectionValue timeout) => bridge.OpenContainer(GetObject(id), NumberConversions.ToInt(timeout));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setcatchbag"></a>
@@ -1337,7 +1672,7 @@ class ScriptScenario
 
 ```csharp
 void UO.SetCatchBag();
-void UO.SetCatchBag(object? arg0);
+void UO.SetCatchBag(object? container);
 ```
 
 <a name="uo-setcatchbag-引数"></a>
@@ -1398,8 +1733,8 @@ UO.Print("Receiving container: own backpack");
 - 空の括弧はリセットを意味しません。ダブルクリックするだけで、適切なコンテナを事前に選択できます。実際のキャリーバッグが利用できるかどうかは、ゲームの現在の状況によって異なります。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetCatchBag();
     UO.Print("Destination taken from lastobject");
@@ -1417,7 +1752,7 @@ async Task<object?> RunScenarioAsync()
 - リセットは、意図したキャリー ブロックの後に配置されます。セットとリセットは結果を返さず、項目を独自に移動しません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1434,7 +1769,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var bag = "0x40001234";
         UO.SetCatchBag(bag);
@@ -1445,6 +1780,58 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setcatchbag-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-setcatchbag-uosetcatchbag--uosetcatchbag"></a>
+#### `UO.SetCatchBag()` — `UO.SetCatchBag()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-5#helper-500e871f74be673c).
+- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](JA-Runtime-Helpers-9#helper-9e425a6d23b4daea): `SetReceivingContainer(arguments.Length > 0 ? arguments[0].ToString() : "lastobject")`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "setcatchbag":
+
+                    SetReceivingContainer(arguments.Length > 0 ? arguments[0].ToString() : "lastobject");
+
+                    break;
+```
+
+<a name="uo-setcatchbag-uosetcatchbagcontainer--uosetcatchbagany"></a>
+#### `UO.SetCatchBag(container)` — `UO.SetCatchBag(Any)`
+
+**引数:** `container` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-5#helper-500e871f74be673c).
+- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](JA-Runtime-Helpers-9#helper-9e425a6d23b4daea): `SetReceivingContainer(arguments.Length > 0 ? arguments[0].ToString() : "lastobject")`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "setcatchbag":
+
+                    SetReceivingContainer(arguments.Length > 0 ? arguments[0].ToString() : "lastobject");
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1458,7 +1845,7 @@ class ScriptScenario
 
 ```csharp
 void UO.SetReceivingContainer();
-void UO.SetReceivingContainer(object? arg0);
+void UO.SetReceivingContainer(object? id);
 ```
 
 今後の Grab の受信コンテナを設定します。
@@ -1516,8 +1903,8 @@ UO.SetReceivingContainer("backpack");
 - 特別な my/backpack を除き、文字列は GetObject に解決されます。 Bridge.SetReceivingContainer は State.ReceivingContainer を割り当てます。この呼び出しではアイテムは転送されません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetReceivingContainer();
     return null;
@@ -1532,7 +1919,7 @@ async Task<object?> RunScenarioAsync()
 - クリア後​​、Grabは明確な目的もなくバックパックを使用します。肯定的な ID だけでは、コンテナーがロードされているか、サーバーにアクセスできるかどうかは確認されません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1549,7 +1936,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var bag = UO.GetSerial("lastcontainer");
         if (Truth(UO.IsContainer(bag)))
@@ -1563,6 +1950,100 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setreceivingcontainer-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-setreceivingcontainer-uosetreceivingcontainer--uosetreceivingcontainer"></a>
+#### `UO.SetReceivingContainer()` — `UO.SetReceivingContainer()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](JA-Runtime-Helpers-8#helper-89796c5f99edc758).
+- [`InjectionScript.Runtime.InjectionApiUO.UnsetReceivingContainer`](JA-Runtime-Helpers-6#helper-6e1579df57826268): `UnsetReceivingContainer()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void SetReceivingContainer() => UnsetReceivingContainer();
+```
+
+<a name="uo-setreceivingcontainer-uosetreceivingcontainerid--uosetreceivingcontainerinteger"></a>
+#### `UO.SetReceivingContainer(id)` — `UO.SetReceivingContainer(Integer)`
+
+**引数:** `id` (Integer/String)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](JA-Runtime-Helpers-3#helper-3d8a5f52e74cacb2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UnsetReceivingContainer`](JA-Runtime-Helpers-7#helper-77f7bed12f84aed1): `bridge.UnsetReceivingContainer()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetReceivingContainer`](JA-Runtime-Helpers-D#helper-dea455047ce3c896): `bridge.SetReceivingContainer(id)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void SetReceivingContainer(int id)
+
+        {
+
+            if (id <= 0)
+
+                bridge.UnsetReceivingContainer();
+
+            else
+
+                bridge.SetReceivingContainer(id);
+
+        }
+```
+
+<a name="uo-setreceivingcontainer-uosetreceivingcontainerid--uosetreceivingcontainerstring"></a>
+#### `UO.SetReceivingContainer(id)` — `UO.SetReceivingContainer(String)`
+
+**引数:** `id` (Integer/String)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](JA-Runtime-Helpers-9#helper-9e425a6d23b4daea).
+- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](JA-Runtime-Helpers-3#helper-3d8a5f52e74cacb2): `SetReceivingContainer(bridge.Backpack)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Backpack`](JA-Runtime-Helpers-8#helper-81fd871a61dae74c): `bridge.Backpack`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void SetReceivingContainer(string id)
+
+        {
+
+            string name = (id ?? string.Empty).Trim();
+
+            if (name.Equals("my", StringComparison.OrdinalIgnoreCase)
+
+                || name.Equals("backpack", StringComparison.OrdinalIgnoreCase))
+
+            {
+
+                SetReceivingContainer(bridge.Backpack);
+
+                return;
+
+            }
+
+            SetReceivingContainer(GetObject(id));
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1633,8 +2114,8 @@ UO.UnsetCatchBag();
 - ExecuteLegacyManualAlias は UnsetReceivingContainer を呼び出します。ブリッジは ReceivingContainer=0 を割り当てます。続くGrabではバックパックを使用。これはバッグの取り外しではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetCatchBag("backpack");
     UO.UnsetCatchBag();
@@ -1650,7 +2131,7 @@ async Task<object?> RunScenarioAsync()
 - 指定されたローカル データのみを変更または表示します。このコマンドにはサーバーの確認はありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1667,7 +2148,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.UnsetCatchBag();
         UO.Print(UO.Backpack());
@@ -1675,6 +2156,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-unsetcatchbag-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-unsetcatchbag-uounsetcatchbag--uounsetcatchbag"></a>
+#### `UO.UnsetCatchBag()` — `UO.UnsetCatchBag()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-1#helper-19d7a64d56d60a30).
+- [`InjectionScript.Runtime.InjectionApiUO.UnsetReceivingContainer`](JA-Runtime-Helpers-6#helper-6e1579df57826268): `UnsetReceivingContainer()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "unsetcatchbag": UnsetReceivingContainer(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1745,8 +2251,8 @@ UO.UnsetReceivingContainer();
 - UnsetReceivingContainer は ReceivingContainer=0 を割り当てます。続くGrabでは、明確な目的もなくバックパックを使用します。アイテムは転送されません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetReceivingContainer("backpack");
     UO.UnsetReceivingContainer();
@@ -1762,7 +2268,7 @@ async Task<object?> RunScenarioAsync()
 - 指定されたローカル データのみを変更または表示します。このコマンドにはサーバーの確認はありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1779,7 +2285,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.UnsetReceivingContainer();
         UO.Print(UO.Backpack());
@@ -1787,3 +2293,28 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-unsetreceivingcontainer-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-unsetreceivingcontainer-uounsetreceivingcontainer--uounsetreceivingcontainer"></a>
+#### `UO.UnsetReceivingContainer()` — `UO.UnsetReceivingContainer()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.UnsetReceivingContainer`](JA-Runtime-Helpers-6#helper-6e1579df57826268).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UnsetReceivingContainer`](JA-Runtime-Helpers-7#helper-77f7bed12f84aed1): `bridge.UnsetReceivingContainer()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void UnsetReceivingContainer() => bridge.UnsetReceivingContainer();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

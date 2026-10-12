@@ -11,11 +11,11 @@
 |トピック |コマンドと説明 |
 | --- | --- |
 | Buff Bar | [UO.GetBuffBarInfo](JA-UO-Topic-buffs-effects#uo-getbuffbarinfo) |
-| Poison | [UO.Poisoned](JA-UO-Topic-character-Part-3#uo-poisoned) |
-| Paralyze | [UO.Paralyzed](JA-UO-Topic-character-Part-3#uo-paralyzed) |
+| Poison | [UO.Poisoned](JA-UO-Topic-character-Part-4#uo-poisoned) |
+| Paralyze | [UO.Paralyzed](JA-UO-Topic-character-Part-4#uo-paralyzed) |
 | Frozen | [UO.Frozen](JA-UO-Topic-character#uo-frozen) |
 | Flying | [UO.Flying](JA-UO-Topic-character#uo-flying) |
-|抵抗 | [UO.GetResist](JA-UO-Topic-character-Part-2#uo-getresist) · [UO.GetPhysicalResist](JA-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.GetFireResist](JA-UO-Topic-character#uo-getfireresist) · [UO.GetColdResist](JA-UO-Topic-character#uo-getcoldresist) · [UO.GetPoisonResist](JA-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.GetEnergyResist](JA-UO-Topic-character#uo-getenergyresist) |
+|抵抗 | [UO.GetResist](JA-UO-Topic-character-Part-2#uo-getresist) · [UO.GetPhysicalResist](JA-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.GetFireResist](JA-UO-Topic-character-Part-2#uo-getfireresist) · [UO.GetColdResist](JA-UO-Topic-character#uo-getcoldresist) · [UO.GetPoisonResist](JA-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.GetEnergyResist](JA-UO-Topic-character#uo-getenergyresist) |
 
 <a id="все-команды-темы"></a>
 ## すべてのテーマコマンド
@@ -44,7 +44,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 
 ### UO.Paralyzed
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-character-Part-3#uo-paralyzed)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-character-Part-4#uo-paralyzed)
 
 ```csharp
 var state = UO.Paralyzed();
@@ -135,8 +135,8 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 - サイズは現在のクライアント アイコンを反映しています。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var buffs = UO.GetBuffBarInfo();
     UO.Print(Convert.ToString(ArrayLength(buffs)));
@@ -184,3 +184,29 @@ class ScriptScenario
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getbuffbarinfo-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-getbuffbarinfo-uogetbuffbarinfo--uogetbuffbarinfo"></a>
+#### `UO.GetBuffBarInfo()` — `UO.GetBuffBarInfo()`
+
+**引数:** 引数はありません。
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-0#helper-02a5ab52bd6b37e4).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](JA-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetBuffBarInfo())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetBuffBarInfo`](JA-Runtime-Helpers-3#helper-37c73cf1b3760623): `bridge.GetBuffBarInfo()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "getbuffbarinfo": return StringArray(bridge.GetBuffBarInfo());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

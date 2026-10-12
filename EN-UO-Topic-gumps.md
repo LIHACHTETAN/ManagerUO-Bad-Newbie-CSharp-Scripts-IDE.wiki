@@ -82,7 +82,7 @@ UO.UseObject("0x40001234");
 ### C# signatures
 
 ```csharp
-void UO.AddGumpIgnoreByID(object? arg0);
+void UO.AddGumpIgnoreByID(object? id);
 ```
 
 Adds the numeric ID gump to the local exception list used by `UO.GetGumpInfo`.
@@ -90,7 +90,7 @@ Adds the numeric ID gump to the local exception list used by `UO.GetGumpInfo`.
 <a name="uo-addgumpignorebyid-parameters"></a>
 ### Parameters
 
-- `ID` is a numeric ID gump that returns `UO.GetGumpInfo`.
+- `id` is a numeric ID gump that returns `UO.GetGumpInfo`.
 
 <a name="uo-addgumpignorebyid-return-value"></a>
 ### Return value
@@ -136,8 +136,8 @@ UO.AddGumpIgnoreByID(123);
 - Store ID in a variable before throwing the exception.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ignoredId = 123;
     UO.AddGumpIgnoreByID(ignoredId);
@@ -153,7 +153,7 @@ async Task<object?> RunScenarioAsync()
 - Add some ID; each exception affects GetGumpInfo.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -170,7 +170,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddGumpIgnoreByID(123);
         UO.AddGumpIgnoreByID(456);
@@ -178,6 +178,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addgumpignorebyid-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-addgumpignorebyid-uoaddgumpignorebyidid--uoaddgumpignorebyidany"></a>
+#### `UO.AddGumpIgnoreByID(id)` — `UO.AddGumpIgnoreByID(Any)`
+
+**Parameters:** `id` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-2#helper-2a3188f0d83c8372).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "addgumpignorebyid": state.IgnoredGumpIds.Add(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -190,7 +215,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-void UO.AddGumpIgnoreBySerial(object? arg0);
+void UO.AddGumpIgnoreBySerial(object? serial);
 ```
 
 Adds serial gump to the local exception list used by `UO.GetGumpInfo`.
@@ -198,7 +223,7 @@ Adds serial gump to the local exception list used by `UO.GetGumpInfo`.
 <a name="uo-addgumpignorebyserial-parameters"></a>
 ### Parameters
 
-- `Serial` is a numeric serial gump that returns `UO.GetGumpInfo`.
+- `serial` is a numeric serial gump that returns `UO.GetGumpInfo`.
 
 <a name="uo-addgumpignorebyserial-return-value"></a>
 ### Return value
@@ -244,8 +269,8 @@ UO.AddGumpIgnoreBySerial(1073741824);
 - Pass serial from a variable.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ignoredSerial = 1073741824;
     UO.AddGumpIgnoreBySerial(ignoredSerial);
@@ -261,7 +286,7 @@ async Task<object?> RunScenarioAsync()
 - Exclude two serial gumps from GetGumpInfo output.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -278,7 +303,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.AddGumpIgnoreBySerial(1073741824);
         UO.AddGumpIgnoreBySerial(1073741825);
@@ -286,6 +311,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-addgumpignorebyserial-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-addgumpignorebyserial-uoaddgumpignorebyserialserial--uoaddgumpignorebyserialany"></a>
+#### `UO.AddGumpIgnoreBySerial(serial)` — `UO.AddGumpIgnoreBySerial(Any)`
+
+**Parameters:** `serial` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-7#helper-7f1675c567b2c112).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "addgumpignorebyserial": state.IgnoredGumpSerials.Add(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -299,7 +349,7 @@ class ScriptScenario
 
 ```csharp
 void UO.CancelGump();
-void UO.CancelGump(object? arg0);
+void UO.CancelGump(object? gumpId);
 ```
 
 Closes the selected server gump via a compatible resolver CloseSimpleGump.
@@ -355,8 +405,8 @@ UO.CancelGump();
 - The actual ID of the first gump is used; the list may change between calls.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.GetGumpID(0);
     if (Truth(id != 0))
@@ -378,7 +428,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - The value -1 explicitly selects the last gump in the resolver.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -395,13 +445,57 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.CancelGump(-1);
         return null;
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cancelgump-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-cancelgump-uocancelgump--uocancelgump"></a>
+#### `UO.CancelGump()` — `UO.CancelGump()`
+
+**Parameters:** No parameters.
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-9#helper-90d06d1767bfe638).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseSimpleGump`](EN-Runtime-Helpers-5#helper-54e26b70a29761a4): `bridge.CloseSimpleGump(arguments.Length > 0 ? Arg(0) : -1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "cancelgump": bridge.CloseSimpleGump(arguments.Length > 0 ? Arg(0) : -1); break;
+```
+
+<a name="uo-cancelgump-uocancelgumpgumpid--uocancelgumpany"></a>
+#### `UO.CancelGump(gumpId)` — `UO.CancelGump(Any)`
+
+**Parameters:** `gumpId` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-9#helper-90d06d1767bfe638).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseSimpleGump`](EN-Runtime-Helpers-5#helper-54e26b70a29761a4): `bridge.CloseSimpleGump(arguments.Length > 0 ? Arg(0) : -1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "cancelgump": bridge.CloseSimpleGump(arguments.Length > 0 ? Arg(0) : -1); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -470,8 +564,8 @@ UO.ClearGumpsIgnore();
 - Remove the added ignore rule.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.AddGumpIgnoreByID(0x1234);
     UO.ClearGumpsIgnore();
@@ -487,7 +581,7 @@ async Task<object?> RunScenarioAsync()
 - Clearing an empty set is acceptable and does not create a new setting.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -504,7 +598,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClearGumpsIgnore();
         UO.ClearGumpsIgnore();
@@ -512,6 +606,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cleargumpsignore-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-cleargumpsignore-uocleargumpsignore--uocleargumpsignore"></a>
+#### `UO.ClearGumpsIgnore()` — `UO.ClearGumpsIgnore()`
+
+**Parameters:** No parameters.
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-C#helper-cf53488cc8e74306).
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "cleargumpsignore":
+
+                    state.IgnoredGumpIds.Clear(); state.IgnoredGumpSerials.Clear(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -524,7 +644,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-void UO.CloseClientGump(object? arg0);
+void UO.CloseClientGump(object? id);
 ```
 
 Removes local server gumps whose ServerSerial matches the passed ID.
@@ -532,7 +652,7 @@ Removes local server gumps whose ServerSerial matches the passed ID.
 <a name="uo-closeclientgump-parameters"></a>
 ### Parameters
 
-- `ID` is an int/numeric ID gump compared to ServerSerial. This is not a list index and not a local serial.
+- `id` is an int/numeric ID gump compared to ServerSerial. This is not a list index and not a local serial.
 
 <a name="uo-closeclientgump-return-value"></a>
 ### Return value
@@ -586,8 +706,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Specify ID of the desired server gump; no matches are acceptable.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = 0x12345678;
     UO.CloseClientGump(id);
@@ -603,7 +723,7 @@ async Task<object?> RunScenarioAsync()
 - After the first Dispose, the second close usually no longer finds the window.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -620,7 +740,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.GetGumpID(0);
         if (Truth(id != 0))
@@ -636,6 +756,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-closeclientgump-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-closeclientgump-uocloseclientgumpid--uocloseclientgumpany"></a>
+#### `UO.CloseClientGump(id)` — `UO.CloseClientGump(Any)`
+
+**Parameters:** `id` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-8#helper-85822abf6387f354).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseClientGump`](EN-Runtime-Helpers-F#helper-fe5fbb7fdda432f9): `bridge.CloseClientGump(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "closeclientgump": bridge.CloseClientGump(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getgump"></a>
@@ -647,9 +793,9 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-dynamic UO.GetGump(object? arg0);
-dynamic UO.GetGump(object? arg0, object? arg1);
-dynamic UO.GetGump(object? arg0, object? arg1, object? arg2);
+dynamic UO.GetGump(object? identifier);
+dynamic UO.GetGump(object? gumpId, object? identifier);
+dynamic UO.GetGump(object? gumpId, object? identifier, object? key);
 ```
 
 Reads one field of the selected server gump. Allows you to explicitly set the window selector.
@@ -712,8 +858,8 @@ UO.Print(id + " / " + serial);
 - buttonlen — number of buttons; i is the index of the row from 0 to count-1. button - ID for answer, not graphics or index. When changing windows, re-read the list.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var count = UO.GetGump("buttonlen");
     var i = 0;
@@ -739,7 +885,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - SelectGump reports the absence of the specified window, but does not block subsequent reading: check the returned gumpid separately if necessary.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -756,7 +902,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SelectGump(0x12345678);
         if (Truth(UO.GetGump("inclient")))
@@ -775,6 +921,85 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgump-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-getgump-uogetgumpidentifier--uogetgumpstring"></a>
+#### `UO.GetGump(identifier)` — `UO.GetGump(String)`
+
+**Parameters:** `identifier` (String)
+
+**Result:** `dynamic` / `Any`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetGump`](EN-Runtime-Helpers-8#helper-8899db8da108f8f7).
+- [`InjectionScript.Runtime.InjectionApiUO.LastGump`](EN-Runtime-Helpers-7#helper-7961ca739090ec56): `LastGump(identifier, -1)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetGump(string identifier) => LastGump(identifier, -1);
+```
+
+<a name="uo-getgump-uogetgumpgumpid-identifier--uogetgumpintegerstring"></a>
+#### `UO.GetGump(gumpId, identifier)` — `UO.GetGump(Integer,String)`
+
+**Parameters:** `gumpId` (Integer/String), `identifier` (String/Integer)
+
+**Result:** `dynamic` / `Any`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetGump`](EN-Runtime-Helpers-4#helper-40b8dec6b6ee1ad5).
+- [`InjectionScript.Runtime.InjectionApiUO.GetGump`](EN-Runtime-Helpers-9#helper-99db0597cb789c7d): `GetGump(gumpId, identifier, -1)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetGump(int gumpId, string identifier) => GetGump(gumpId, identifier, -1);
+```
+
+<a name="uo-getgump-uogetgumpgumpid-identifier--uogetgumpstringinteger"></a>
+#### `UO.GetGump(gumpId, identifier)` — `UO.GetGump(String,Integer)`
+
+**Parameters:** `gumpId` (Integer/String), `identifier` (String/Integer)
+
+**Result:** `dynamic` / `Any`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetGump`](EN-Runtime-Helpers-7#helper-7472c7736b7b8a35).
+- [`InjectionScript.Runtime.InjectionApiUO.LastGump`](EN-Runtime-Helpers-7#helper-7961ca739090ec56): `LastGump(identifier, key)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetGump(string identifier, int key) => LastGump(identifier, key);
+```
+
+<a name="uo-getgump-uogetgumpgumpid-identifier-key--uogetgumpintegerstringinteger"></a>
+#### `UO.GetGump(gumpId, identifier, key)` — `UO.GetGump(Integer,String,Integer)`
+
+**Parameters:** `gumpId` (Integer), `identifier` (String), `key` (Integer)
+
+**Result:** `dynamic` / `Any`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetGump`](EN-Runtime-Helpers-9#helper-99db0597cb789c7d).
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertGumpValue`](EN-Runtime-Helpers-B#helper-b45c2c620d345f06): `ConvertGumpValue(identifier, bridge.GetGumpValue(gumpId, identifier, key))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpValue`](EN-Runtime-Helpers-1#helper-194482a749b7eca4): `bridge.GetGumpValue(gumpId, identifier, key)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GetGump(int gumpId, string identifier, int key)
+
+            => ConvertGumpValue(identifier, bridge.GetGumpValue(gumpId, identifier, key));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getgumpbuttonsdescription"></a>
@@ -786,7 +1011,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-dynamic UO.GetGumpButtonsDescription(object? arg0);
+dynamic UO.GetGumpButtonsDescription(object? gumpIndex);
 ```
 
 Returns descriptions of regular server gump buttons.
@@ -794,7 +1019,7 @@ Returns descriptions of regular server gump buttons.
 <a name="uo-getgumpbuttonsdescription-parameters"></a>
 ### Parameters
 
-- `GumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
+- `gumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
 
 <a name="uo-getgumpbuttonsdescription-return-value"></a>
 ### Return value
@@ -852,8 +1077,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - i is the array index; Take ID of the desired button/switch from the corresponding description.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetSilentMode(1);
     var lines = UO.GetGumpButtonsDescription(0);
@@ -879,7 +1104,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - The count is converted to the index of the last window. The data is read from the loaded server gump; local windows are not included here.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -896,7 +1121,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int count = UO.GetGumpsCount();
         if (count == 0)
@@ -909,6 +1134,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumpbuttonsdescription-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-getgumpbuttonsdescription-uogetgumpbuttonsdescriptiongumpindex--uogetgumpbuttonsdescriptionany"></a>
+#### `UO.GetGumpButtonsDescription(gumpIndex)` — `UO.GetGumpButtonsDescription(Any)`
+
+**Parameters:** `gumpIndex` (Any)
+
+**Result:** `dynamic` / `Array`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-E#helper-efc928b1f1a7bcd8).
+- [`InjectionScript.Runtime.InjectionApiUO.GumpLinesResult`](EN-Runtime-Helpers-0#helper-0ffacfc2b4f045e4): `GumpLinesResult(bridge.GetGumpButtonsDescription(Arg(0)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpButtonsDescription`](EN-Runtime-Helpers-3#helper-352001114b04db6b): `bridge.GetGumpButtonsDescription(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "getgumpbuttonsdescription": return GumpLinesResult(bridge.GetGumpButtonsDescription(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -978,8 +1230,8 @@ UO.Print($"Active server gumps: {count}");
 - Indexes start from zero. The list may change between calls, so the current quantity is checked before reading.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     int count = UO.GetGumpCount();
     for (int index = 0; index < count; index++)
@@ -1040,6 +1292,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumpcount-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-getgumpcount-uogetgumpcount--uogetgumpcount"></a>
+#### `UO.GetGumpCount()` — `UO.GetGumpCount()`
+
+**Parameters:** No parameters.
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetGumpCount`](EN-Runtime-Helpers-A#helper-a606847703f4d62d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpCount`](EN-Runtime-Helpers-6#helper-64621b9650b3e924): `bridge.GetGumpCount()`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetGumpCount() => bridge.GetGumpCount();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getgumpfulllines"></a>
@@ -1051,7 +1328,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-dynamic UO.GetGumpFullLines(object? arg0);
+dynamic UO.GetGumpFullLines(object? gumpIndex);
 ```
 
 Returns descriptions of all living elements, including nested server gumps.
@@ -1059,7 +1336,7 @@ Returns descriptions of all living elements, including nested server gumps.
 <a name="uo-getgumpfulllines-parameters"></a>
 ### Parameters
 
-- `GumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
+- `gumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
 
 <a name="uo-getgumpfulllines-return-value"></a>
 ### Return value
@@ -1117,8 +1394,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - i is the array index; Take ID of the desired button/switch from the corresponding description.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetSilentMode(1);
     var lines = UO.GetGumpFullLines(0);
@@ -1144,7 +1421,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - The count is converted to the index of the last window. The data is read from the loaded server gump; local windows are not included here.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1161,7 +1438,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int count = UO.GetGumpsCount();
         if (count == 0)
@@ -1175,6 +1452,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumpfulllines-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-getgumpfulllines-uogetgumpfulllinesgumpindex--uogetgumpfulllinesany"></a>
+#### `UO.GetGumpFullLines(gumpIndex)` — `UO.GetGumpFullLines(Any)`
+
+**Parameters:** `gumpIndex` (Any)
+
+**Result:** `dynamic` / `Array`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-9#helper-98563d7c34c76b81).
+- [`InjectionScript.Runtime.InjectionApiUO.GumpLinesResult`](EN-Runtime-Helpers-0#helper-0ffacfc2b4f045e4): `GumpLinesResult(bridge.GetGumpFullLines(Arg(0)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpFullLines`](EN-Runtime-Helpers-B#helper-b325a22fb70e6175): `bridge.GetGumpFullLines(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "getgumpfulllines": return GumpLinesResult(bridge.GetGumpFullLines(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getgumpid"></a>
@@ -1186,7 +1490,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-int UO.GetGumpID(object? arg0);
+int UO.GetGumpID(object? gumpIndex);
 ```
 
 Reads the GumpID window type ID from the server gump index.
@@ -1194,7 +1498,7 @@ Reads the GumpID window type ID from the server gump index.
 <a name="uo-getgumpid-parameters"></a>
 ### Parameters
 
-- `GumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
+- `gumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
 
 <a name="uo-getgumpid-return-value"></a>
 ### Return value
@@ -1246,8 +1550,8 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - With an immutable list, count is after the last index, so missing=0. The last valid index is count-1.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var count = UO.GetGumpsCount();
     var missing = UO.GetGumpID(count);
@@ -1266,7 +1570,7 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - 0x999 is an example of ID; replace it with the real ID of the desired window. Index, ID and owner serial are different values.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1283,7 +1587,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int wantedId = 0x00000999;
         int count = UO.GetGumpsCount();
@@ -1304,6 +1608,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumpid-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-getgumpid-uogetgumpidgumpindex--uogetgumpidany"></a>
+#### `UO.GetGumpID(gumpIndex)` — `UO.GetGumpID(Any)`
+
+**Parameters:** `gumpIndex` (Any)
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-9#helper-928dbd5956640094).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpId`](EN-Runtime-Helpers-F#helper-f0d69cebbaf39a63): `bridge.GetGumpId(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "getgumpid": return new InjectionValue(bridge.GetGumpId(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getgumpinfo"></a>
@@ -1315,7 +1645,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-dynamic UO.GetGumpInfo(object? arg0);
+dynamic UO.GetGumpInfo(object? gumpIndex);
 ```
 
 Returns a consistent snapshot of the identifiers and elements of a single server gump.
@@ -1323,7 +1653,7 @@ Returns a consistent snapshot of the identifiers and elements of a single server
 <a name="uo-getgumpinfo-parameters"></a>
 ### Parameters
 
-- `GumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
+- `gumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
 
 <a name="uo-getgumpinfo-return-value"></a>
 ### Return value
@@ -1385,8 +1715,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Radio buttons are radio buttons and appear in info[4], not in the list of regular buttons.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var info = UO.GetGumpInfo(0);
     if (Truth(ArrayLength(info) == 5))
@@ -1416,7 +1746,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Closing does not clear saved texts; An empty array of texts is also acceptable for an existing window.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1433,7 +1763,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var info = UO.GetGumpInfo(0);
         if (Truth(ArrayLength(info) == 5))
@@ -1454,6 +1784,77 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumpinfo-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-getgumpinfo-uogetgumpinfogumpindex--uogetgumpinfoany"></a>
+#### `UO.GetGumpInfo(gumpIndex)` — `UO.GetGumpInfo(Any)`
+
+**Parameters:** `gumpIndex` (Any)
+
+**Result:** `dynamic` / `Array`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-8#helper-8eba7024948fb4b2).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpId`](EN-Runtime-Helpers-F#helper-f0d69cebbaf39a63): `bridge.GetGumpId(index)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpSerial`](EN-Runtime-Helpers-6#helper-6fdb3556f671bdc9): `bridge.GetGumpSerial(index)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpTextLines`](EN-Runtime-Helpers-B#helper-be77d177108fe6c2): `bridge.GetGumpTextLines(index)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpButtonsDescription`](EN-Runtime-Helpers-3#helper-352001114b04db6b): `bridge.GetGumpButtonsDescription(index)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpFullLines`](EN-Runtime-Helpers-B#helper-b325a22fb70e6175): `bridge.GetGumpFullLines(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](EN-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(snapshot.Text)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "getgumpinfo":
+
+                {
+
+                    int index = Arg(0);
+
+                    GumpSnapshot snapshot;
+
+                    if (bridge is IApiGumpAccess reader)
+
+                        snapshot = reader.ReadGump(index);
+
+                    else
+
+                    {
+
+                        int id = bridge.GetGumpId(index);
+
+                        snapshot = id == 0 ? null : new GumpSnapshot(bridge.GetGumpSerial(index), id,
+
+                            bridge.GetGumpTextLines(index), bridge.GetGumpButtonsDescription(index), bridge.GetGumpFullLines(index));
+
+                    }
+
+                    if (snapshot == null || state.IgnoredGumpIds.Contains(snapshot.Id)
+
+                        || state.IgnoredGumpSerials.Contains(snapshot.Serial))
+
+                        return new InjectionValue(Array.Empty<InjectionValue>());
+
+                    return new InjectionValue(new[]
+
+                    {
+
+                        new InjectionValue(snapshot.Serial), new InjectionValue(snapshot.Id), StringArray(snapshot.Text),
+
+                        StringArray(snapshot.Buttons), StringArray(snapshot.Controls)
+
+                    });
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getgumpserial"></a>
@@ -1465,7 +1866,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-int UO.GetGumpSerial(object? arg0);
+int UO.GetGumpSerial(object? gumpIndex);
 ```
 
 Reads the serial of the window instance/owner by the server gump index.
@@ -1473,7 +1874,7 @@ Reads the serial of the window instance/owner by the server gump index.
 <a name="uo-getgumpserial-parameters"></a>
 ### Parameters
 
-- `GumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
+- `gumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
 
 <a name="uo-getgumpserial-return-value"></a>
 ### Return value
@@ -1525,8 +1926,8 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - With an immutable list, count is after the last index, so missing=0. The last valid index is count-1.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var count = UO.GetGumpsCount();
     var missing = UO.GetGumpSerial(count);
@@ -1545,7 +1946,7 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - Serial is owned by the server window or its owner under the command contract. It cannot be used instead of the gump index.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1562,7 +1963,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int count = UO.GetGumpsCount();
         for (int index = 0; index < count; index++)
@@ -1578,6 +1979,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumpserial-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-getgumpserial-uogetgumpserialgumpindex--uogetgumpserialany"></a>
+#### `UO.GetGumpSerial(gumpIndex)` — `UO.GetGumpSerial(Any)`
+
+**Parameters:** `gumpIndex` (Any)
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-2#helper-28cf92173b32bd1e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpSerial`](EN-Runtime-Helpers-6#helper-6fdb3556f671bdc9): `bridge.GetGumpSerial(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "getgumpserial": return new InjectionValue(bridge.GetGumpSerial(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getgumpshortlines"></a>
@@ -1589,7 +2016,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-dynamic UO.GetGumpShortLines(object? arg0);
+dynamic UO.GetGumpShortLines(object? gumpIndex);
 ```
 
 Returns descriptions of text elements and buttons of the server gump.
@@ -1597,7 +2024,7 @@ Returns descriptions of text elements and buttons of the server gump.
 <a name="uo-getgumpshortlines-parameters"></a>
 ### Parameters
 
-- `GumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
+- `gumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
 
 <a name="uo-getgumpshortlines-return-value"></a>
 ### Return value
@@ -1655,8 +2082,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - i is the array index; Take ID of the desired button/switch from the corresponding description.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetSilentMode(1);
     var lines = UO.GetGumpShortLines(0);
@@ -1682,7 +2109,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - The count is converted to the index of the last window. The data is read from the loaded server gump; local windows are not included here.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1699,7 +2126,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int count = UO.GetGumpsCount();
         if (count == 0)
@@ -1713,6 +2140,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumpshortlines-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-getgumpshortlines-uogetgumpshortlinesgumpindex--uogetgumpshortlinesany"></a>
+#### `UO.GetGumpShortLines(gumpIndex)` — `UO.GetGumpShortLines(Any)`
+
+**Parameters:** `gumpIndex` (Any)
+
+**Result:** `dynamic` / `Array`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-E#helper-e6c24ae8d103f910).
+- [`InjectionScript.Runtime.InjectionApiUO.GumpLinesResult`](EN-Runtime-Helpers-0#helper-0ffacfc2b4f045e4): `GumpLinesResult(bridge.GetGumpShortLines(Arg(0)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpShortLines`](EN-Runtime-Helpers-C#helper-c945c64a1da5990f): `bridge.GetGumpShortLines(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "getgumpshortlines": return GumpLinesResult(bridge.GetGumpShortLines(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getgumptextlines"></a>
@@ -1724,7 +2178,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-dynamic UO.GetGumpTextLines(object? arg0);
+dynamic UO.GetGumpTextLines(object? gumpIndex);
 ```
 
 Returns non-empty texts of labels, HTML, input fields and labels of server gump switches.
@@ -1732,7 +2186,7 @@ Returns non-empty texts of labels, HTML, input fields and labels of server gump 
 <a name="uo-getgumptextlines-parameters"></a>
 ### Parameters
 
-- `GumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
+- `gumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
 
 <a name="uo-getgumptextlines-return-value"></a>
 ### Return value
@@ -1790,8 +2244,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - i is the array index; Take ID of the desired button/switch from the corresponding description.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetSilentMode(1);
     var lines = UO.GetGumpTextLines(0);
@@ -1817,7 +2271,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - The count is converted to the index of the last window. The data is read from the loaded server gump; local windows are not included here.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1834,7 +2288,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         int count = UO.GetGumpsCount();
         if (count == 0)
@@ -1847,6 +2301,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumptextlines-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-getgumptextlines-uogetgumptextlinesgumpindex--uogetgumptextlinesany"></a>
+#### `UO.GetGumpTextLines(gumpIndex)` — `UO.GetGumpTextLines(Any)`
+
+**Parameters:** `gumpIndex` (Any)
+
+**Result:** `dynamic` / `Array`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-E#helper-e929db72c8b3576f).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](EN-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetGumpTextLines(Arg(0)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpTextLines`](EN-Runtime-Helpers-B#helper-be77d177108fe6c2): `bridge.GetGumpTextLines(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "getgumptextlines": return StringArray(bridge.GetGumpTextLines(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1922,8 +2403,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - If windows change during the walk, the list needs to be re-read; count does not block the interface.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var count = UO.GetGumpsCount();
     var i = 0;
@@ -1948,7 +2429,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - count-1 is the last index of the current list, not a guarantee of the newest window. info is empty if the window disappeared before reading.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1965,7 +2446,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var count = UO.GetGumpsCount();
         if (Truth(count > 0))
@@ -1982,6 +2463,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getgumpscount-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-getgumpscount-uogetgumpscount--uogetgumpscount"></a>
+#### `UO.GetGumpsCount()` — `UO.GetGumpsCount()`
+
+**Parameters:** No parameters.
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-3#helper-3787d50e993604b3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpCount`](EN-Runtime-Helpers-6#helper-64621b9650b3e924): `bridge.GetGumpCount()`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "getgumpscount": return new InjectionValue(bridge.GetGumpCount());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gumpautocheckbox"></a>
@@ -1993,7 +2499,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-void UO.GumpAutoCheckBox(object? arg0, object? arg1);
+void UO.GumpAutoCheckBox(object? checkBoxID, object? value);
 ```
 
 Sets the value of the element once in the first suitable server gump; if the element does not exist yet, saves the wait.
@@ -2001,8 +2507,8 @@ Sets the value of the element once in the first suitable server gump; if the ele
 <a name="uo-gumpautocheckbox-parameters"></a>
 ### Parameters
 
-- `CheckBoxID` - int - exact ID of the element of the corresponding type. This is not an index, not a GumpID, and not a serial window; 0 is the usual ID, without substitution of the first element.
-- `Value` - int - 1 enable, 0 disable. Non-zero numeric values ​​also include; 0/1 are recommended. Selecting a radio button deselects the neighboring radio buttons of its group.
+- `checkBoxID` - int - exact ID of the element of the corresponding type. This is not an index, not a GumpID, and not a serial window; 0 is the usual ID, without substitution of the first element.
+- `value` - int - 1 enable, 0 disable. Non-zero numeric values ​​also include; 0/1 are recommended. Selecting a radio button deselects the neighboring radio buttons of its group.
 
 <a name="uo-gumpautocheckbox-return-value"></a>
 ### Return value
@@ -2052,8 +2558,8 @@ UO.GumpAutoCheckBox(33, 1);
 - 33 — ID of the element, 100 — example of ButtonID confirmation, 0x40001234 — serial of the object that opens the form. Replace all three values ​​with your own. The field will be filled before the answer, even if the window arrived later.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GumpAutoCheckBox(33, 1);
     UO.WaitGump(100);
@@ -2070,7 +2576,7 @@ async Task<object?> RunScenarioAsync()
 - Both calls use ID 33. If the element has not yet appeared, the last value applies. If the window is already open, both changes are performed immediately in order.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2087,7 +2593,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GumpAutoCheckBox(33, 1);
         UO.GumpAutoCheckBox(33, 0);
@@ -2095,6 +2601,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gumpautocheckbox-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-gumpautocheckbox-uogumpautocheckboxcheckboxid-value--uogumpautocheckboxanyany"></a>
+#### `UO.GumpAutoCheckBox(checkBoxID, value)` — `UO.GumpAutoCheckBox(Any,Any)`
+
+**Parameters:** `checkBoxID` (Any), `value` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-2#helper-28cfda0722e95f0b).
+- [`InjectionScript.Runtime.InjectionApiUO.QueueGumpControl`](EN-Runtime-Helpers-D#helper-dd5498a9e1de6347): `QueueGumpControl("checkbox", Arg(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "gumpautocheckbox": QueueGumpControl("checkbox", Arg(0), Text(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2107,7 +2640,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-void UO.GumpAutoRadiobutton(object? arg0, object? arg1);
+void UO.GumpAutoRadiobutton(object? radiobuttonID, object? value);
 ```
 
 Sets the value of the element once in the first suitable server gump; if the element does not exist yet, saves the wait.
@@ -2115,8 +2648,8 @@ Sets the value of the element once in the first suitable server gump; if the ele
 <a name="uo-gumpautoradiobutton-parameters"></a>
 ### Parameters
 
-- `RadiobuttonID` - int - exact ID of the element of the corresponding type. This is not an index, not a GumpID, and not a serial window; 0 is the usual ID, without substitution of the first element.
-- `Value` - int - 1 enable, 0 disable. Non-zero numeric values ​​also include; 0/1 are recommended. Selecting a radio button deselects the neighboring radio buttons of its group.
+- `radiobuttonID` - int - exact ID of the element of the corresponding type. This is not an index, not a GumpID, and not a serial window; 0 is the usual ID, without substitution of the first element.
+- `value` - int - 1 enable, 0 disable. Non-zero numeric values ​​also include; 0/1 are recommended. Selecting a radio button deselects the neighboring radio buttons of its group.
 
 <a name="uo-gumpautoradiobutton-return-value"></a>
 ### Return value
@@ -2166,8 +2699,8 @@ UO.GumpAutoRadiobutton(33, 1);
 - 33 — ID of the element, 100 — example of ButtonID confirmation, 0x40001234 — serial of the object that opens the form. Replace all three values ​​with your own. The field will be filled before the answer, even if the window arrived later.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GumpAutoRadiobutton(33, 1);
     UO.WaitGump(100);
@@ -2184,7 +2717,7 @@ async Task<object?> RunScenarioAsync()
 - Both calls use ID 33. If the element has not yet appeared, the last value applies. If the window is already open, both changes are performed immediately in order.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2201,7 +2734,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GumpAutoRadiobutton(33, 1);
         UO.GumpAutoRadiobutton(33, 0);
@@ -2209,6 +2742,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gumpautoradiobutton-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-gumpautoradiobutton-uogumpautoradiobuttonradiobuttonid-value--uogumpautoradiobuttonanyany"></a>
+#### `UO.GumpAutoRadiobutton(radiobuttonID, value)` — `UO.GumpAutoRadiobutton(Any,Any)`
+
+**Parameters:** `radiobuttonID` (Any), `value` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-F#helper-fd308f0d26dad287).
+- [`InjectionScript.Runtime.InjectionApiUO.QueueGumpControl`](EN-Runtime-Helpers-D#helper-dd5498a9e1de6347): `QueueGumpControl("radio", Arg(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "gumpautoradiobutton": QueueGumpControl("radio", Arg(0), Text(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2221,7 +2781,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-void UO.GumpAutoTextEntry(object? arg0, object? arg1);
+void UO.GumpAutoTextEntry(object? textEntryID, object? value);
 ```
 
 Sets the value of the element once in the first suitable server gump; if the element does not exist yet, saves the wait.
@@ -2229,8 +2789,8 @@ Sets the value of the element once in the first suitable server gump; if the ele
 <a name="uo-gumpautotextentry-parameters"></a>
 ### Parameters
 
-- `TextEntryID` - int - exact ID of the element of the corresponding type. This is not an index, not a GumpID, and not a serial window; 0 is the usual ID, without substitution of the first element.
-- `Value` — string — field text, including an empty line for clearing. Restrictions on the length and allowed characters of the field itself are preserved.
+- `textEntryID` - int - exact ID of the element of the corresponding type. This is not an index, not a GumpID, and not a serial window; 0 is the usual ID, without substitution of the first element.
+- `value` — string — field text, including an empty line for clearing. Restrictions on the length and allowed characters of the field itself are preserved.
 
 <a name="uo-gumpautotextentry-return-value"></a>
 ### Return value
@@ -2281,8 +2841,8 @@ UO.GumpAutoTextEntry(33, "500");
 - 33 — ID of the element, 100 — example of ButtonID confirmation, 0x40001234 — serial of the object that opens the form. Replace all three values ​​with your own. The field will be filled before the answer, even if the window arrived later.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GumpAutoTextEntry(33, "500");
     UO.WaitGump(100);
@@ -2299,7 +2859,7 @@ async Task<object?> RunScenarioAsync()
 - Both calls use ID 33. If the element has not yet appeared, the last value applies. If the window is already open, both changes are performed immediately in order.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2316,7 +2876,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GumpAutoTextEntry(33, "500");
         UO.GumpAutoTextEntry(33, "");
@@ -2324,6 +2884,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gumpautotextentry-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-gumpautotextentry-uogumpautotextentrytextentryid-value--uogumpautotextentryanyany"></a>
+#### `UO.GumpAutoTextEntry(textEntryID, value)` — `UO.GumpAutoTextEntry(Any,Any)`
+
+**Parameters:** `textEntryID` (Any), `value` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-B#helper-b811916c34614a7a).
+- [`InjectionScript.Runtime.InjectionApiUO.QueueGumpControl`](EN-Runtime-Helpers-D#helper-dd5498a9e1de6347): `QueueGumpControl("textentry", Arg(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "gumpautotextentry": QueueGumpControl("textentry", Arg(0), Text(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2336,8 +2923,8 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-int UO.GumpExists(object? arg0);
-int UO.GumpExists(object? arg0, object? arg1);
+int UO.GumpExists(object? id);
+int UO.GumpExists(object? firstId, object? secondId);
 ```
 
 Checks for the presence of a server gump using one selector or an exact serial/GumpID pair.
@@ -2397,8 +2984,8 @@ UO.Print(Convert.ToString(exists));
 - The first number is serial, the second is GumpID. Both are negative in a signed int, but the comparison preserves all 32 bits.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var exists = UO.GumpExists(0x87654321, 0x98765432);
     if (Truth(exists))
@@ -2420,7 +3007,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - info[0]/info[1] belong to the same image. exists=1 means the pair exists now; a re-opened window with the same pair is no different from the previous one.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2437,7 +3024,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var info = UO.GetGumpInfo(0);
         if (Truth(ArrayLength(info) == 5))
@@ -2454,6 +3041,52 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gumpexists-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-gumpexists-uogumpexistsid--uogumpexistsany"></a>
+#### `UO.GumpExists(id)` — `UO.GumpExists(Any)`
+
+**Parameters:** `id` (Any)
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.GumpExists`](EN-Runtime-Helpers-D#helper-d270ddca2ddf12db).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GumpExists`](EN-Runtime-Helpers-E#helper-e77a925469838189): `bridge.GumpExists(NumberConversions.ToInt(id), -1)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(id)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public int GumpExists(InjectionValue id) => bridge.GumpExists(NumberConversions.ToInt(id), -1);
+```
+
+<a name="uo-gumpexists-uogumpexistsfirstid-secondid--uogumpexistsanyany"></a>
+#### `UO.GumpExists(firstId, secondId)` — `UO.GumpExists(Any,Any)`
+
+**Parameters:** `firstId` (Any), `secondId` (Any)
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.GumpExists`](EN-Runtime-Helpers-7#helper-77759895f17add8d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GumpExists`](EN-Runtime-Helpers-E#helper-e77a925469838189): `bridge.GumpExists(NumberConversions.ToInt(firstId), NumberConversions.ToInt(secondId))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(firstId)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public int GumpExists(InjectionValue firstId, InjectionValue secondId)
+
+            => bridge.GumpExists(NumberConversions.ToInt(firstId), NumberConversions.ToInt(secondId));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-gumpobject"></a>
@@ -2465,7 +3098,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-void UO.GumpObject(object? arg0);
+void UO.GumpObject(object? gumpId);
 ```
 
 Selects an existing server gump for subsequent calls.
@@ -2473,7 +3106,6 @@ Selects an existing server gump for subsequent calls.
 <a name="uo-gumpobject-parameters"></a>
 ### Parameters
 
-- `id` - int: Matches LocalSerial or ServerSerial first, then index zero in the current gumps list. These are not ID buttons.
 - `gumpId` - int: Matches LocalSerial or ServerSerial first, then index zero in the current gumps list. These are not ID buttons.
 
 <a name="uo-gumpobject-return-value"></a>
@@ -2528,8 +3160,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge.SelectGump saves _selectedServerGump. If serial does not match, takes the index 0..count-1. Not found - the selected gump becomes null and a message is displayed.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetGumpsCount() > 0))
     {
@@ -2551,7 +3183,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Gump does not open and no response is sent to the server. Indexes change when windows are opened/closed; to select stable, use the current serial/id.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2568,7 +3200,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.GetGumpsCount() > 0))
         {
@@ -2582,6 +3214,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gumpobject-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-gumpobject-uogumpobjectgumpid--uogumpobjectany"></a>
+#### `UO.GumpObject(gumpId)` — `UO.GumpObject(Any)`
+
+**Parameters:** `gumpId` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-7#helper-7332653f8ee70df2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SelectGump`](EN-Runtime-Helpers-7#helper-75060c8b443810f6): `bridge.SelectGump(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "gumpobject": bridge.SelectGump(Arg(0)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2657,8 +3315,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - With three stable windows present=1, count=3.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var present = UO.IsGump();
     var count = UO.GetGumpsCount();
@@ -2710,6 +3368,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isgump-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-isgump-uoisgump--uoisgump"></a>
+#### `UO.IsGump()` — `UO.IsGump()`
+
+**Parameters:** No parameters.
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-1#helper-1cbb65a27becb975).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpCount`](EN-Runtime-Helpers-6#helper-64621b9650b3e924): `bridge.GetGumpCount()`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "isgump": return new InjectionValue(bridge.GetGumpCount() > 0 ? 1 : 0);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isgumpcanbeclosed"></a>
@@ -2721,7 +3404,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-int UO.IsGumpCanBeClosed(object? arg0);
+int UO.IsGumpCanBeClosed(object? gumpIndex);
 ```
 
 Checks whether local right-click closing of server gump is allowed.
@@ -2729,7 +3412,7 @@ Checks whether local right-click closing of server gump is allowed.
 <a name="uo-isgumpcanbeclosed-parameters"></a>
 ### Parameters
 
-- `GumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
+- `gumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
 
 <a name="uo-isgumpcanbeclosed-return-value"></a>
 ### Return value
@@ -2783,8 +3466,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - closable=0 on an existing window means the window cannot be closed, not the absence of the window.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetGumpsCount() > 0))
     {
@@ -2806,7 +3489,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - -1 is not valid for this index command and gives 0; this is not the last window selection.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2823,7 +3506,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var result = UO.IsGumpCanBeClosed(-1);
         UO.Print(Convert.ToString(result));
@@ -2831,6 +3514,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isgumpcanbeclosed-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-isgumpcanbeclosed-uoisgumpcanbeclosedgumpindex--uoisgumpcanbeclosedany"></a>
+#### `UO.IsGumpCanBeClosed(gumpIndex)` — `UO.IsGumpCanBeClosed(Any)`
+
+**Parameters:** `gumpIndex` (Any)
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-0#helper-0852acc1d32907ac).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsGumpCanBeClosed`](EN-Runtime-Helpers-0#helper-0593190361cf805b): `bridge.IsGumpCanBeClosed(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "isgumpcanbeclosed": return new InjectionValue(bridge.IsGumpCanBeClosed(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2843,8 +3552,8 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-dynamic UO.LastGump(object? arg0);
-dynamic UO.LastGump(object? arg0, object? arg1);
+dynamic UO.LastGump(object? identifier);
+dynamic UO.LastGump(object? identifier, object? key);
 ```
 
 Reads one field of the selected server gump. Uses the window selected by this script or the last element of the current list.
@@ -2906,8 +3615,8 @@ UO.Print(id + " / " + serial);
 - buttonlen — number of buttons; i is the index of the row from 0 to count-1. button - ID for answer, not graphics or index. When changing windows, re-read the list.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var count = UO.LastGump("buttonlen");
     var i = 0;
@@ -2933,7 +3642,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - SelectGump reports the absence of the specified window, but does not block subsequent reading: check the returned gumpid separately if necessary.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2950,7 +3659,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SelectGump(0x12345678);
         if (Truth(UO.LastGump("inclient")))
@@ -2969,6 +3678,49 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lastgump-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-lastgump-uolastgumpidentifier--uolastgumpstring"></a>
+#### `UO.LastGump(identifier)` — `UO.LastGump(String)`
+
+**Parameters:** `identifier` (String)
+
+**Result:** `dynamic` / `Any`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.LastGump`](EN-Runtime-Helpers-4#helper-401e20bd202fb9a7).
+- [`InjectionScript.Runtime.InjectionApiUO.LastGump`](EN-Runtime-Helpers-7#helper-7961ca739090ec56): `LastGump(identifier, -1)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue LastGump(string identifier) => LastGump(identifier, -1);
+```
+
+<a name="uo-lastgump-uolastgumpidentifier-key--uolastgumpstringinteger"></a>
+#### `UO.LastGump(identifier, key)` — `UO.LastGump(String,Integer)`
+
+**Parameters:** `identifier` (String), `key` (Integer)
+
+**Result:** `dynamic` / `Any`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.LastGump`](EN-Runtime-Helpers-7#helper-7961ca739090ec56).
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertGumpValue`](EN-Runtime-Helpers-B#helper-b45c2c620d345f06): `ConvertGumpValue(identifier, bridge.GetGumpValue(-1, identifier, key))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpValue`](EN-Runtime-Helpers-1#helper-194482a749b7eca4): `bridge.GetGumpValue(-1, identifier, key)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue LastGump(string identifier, int key) => ConvertGumpValue(identifier, bridge.GetGumpValue(-1, identifier, key));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-numgumpbutton"></a>
@@ -2980,7 +3732,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-int UO.NumGumpButton(object? arg0, object? arg1);
+int UO.NumGumpButton(object? gumpIndex, object? value);
 ```
 
 Activates an existing server gump button based on the strict window index and exact ButtonID.
@@ -2988,8 +3740,8 @@ Activates an existing server gump button based on the strict window index and ex
 <a name="uo-numgumpbutton-parameters"></a>
 ### Parameters
 
-- `GumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
-- `Value` - int - ButtonID from the description of a regular button. Not a line number, not a graphic button, not a GumpID.
+- `gumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
+- `value` - int - ButtonID from the description of a regular button. Not a line number, not a graphic button, not a GumpID.
 
 <a name="uo-numgumpbutton-return-value"></a>
 ### Return value
@@ -3046,8 +3798,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 0x12345678 is the expected GumpID, 100 is the ButtonID. These two numbers belong to different spaces ID.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetGumpID(0) == 0x12345678))
     {
@@ -3068,7 +3820,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 33 - ID checkbox, 1 - enable, 100 - ID button. The checkbox state will be included in the response only for the Activate button.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3085,7 +3837,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.NumGumpCheckBox(0, 33, 1)))
         {
@@ -3099,6 +3851,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-numgumpbutton-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-numgumpbutton-uonumgumpbuttongumpindex-value--uonumgumpbuttonanyany"></a>
+#### `UO.NumGumpButton(gumpIndex, value)` — `UO.NumGumpButton(Any,Any)`
+
+**Parameters:** `gumpIndex` (Any), `value` (Any)
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-3#helper-3eee58472c3d56a3).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ActivateGumpButton`](EN-Runtime-Helpers-B#helper-b514c45414447071): `bridge.ActivateGumpButton(Arg(0), Arg(1))`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "numgumpbutton": return (bridge is IApiGumpAccess buttons
+
+                    ? buttons.ActivateGumpButtonAtIndex(Arg(0), Arg(1)) : bridge.ActivateGumpButton(Arg(0), Arg(1))) != 0 ? InjectionValue.True : InjectionValue.False;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-numgumpcheckbox"></a>
@@ -3110,7 +3890,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-int UO.NumGumpCheckBox(object? arg0, object? arg1, object? arg2);
+int UO.NumGumpCheckBox(object? gumpIndex, object? cbid, object? value);
 ```
 
 Sets the state of the flag in the server gump by index.
@@ -3118,9 +3898,9 @@ Sets the state of the flag in the server gump by index.
 <a name="uo-numgumpcheckbox-parameters"></a>
 ### Parameters
 
-- `GumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
-- `CBID` - int - the exact ID element from the gump description. This is not the element's serial number; the missing ID is not replaced with an index.
-- `Value` — int — 1 enable/select, 0 disable. Numeric non-zero values, true and checked are also recognized. 0 and 1 are recommended.
+- `gumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
+- `cbid` - int - the exact ID element from the gump description. This is not the element's serial number; the missing ID is not replaced with an index.
+- `value` — int — 1 enable/select, 0 disable. Numeric non-zero values, true and checked are also recognized. 0 and 1 are recommended.
 
 <a name="uo-numgumpcheckbox-return-value"></a>
 ### Return value
@@ -3178,8 +3958,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 0 clears the field or unchecks it. The success of the change is returned, not the new value of the field.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ok = UO.NumGumpCheckBox(0, 33, 0);
     UO.Print(Convert.ToString(ok));
@@ -3196,7 +3976,7 @@ async Task<object?> RunScenarioAsync()
 - The answer can close the gump and change the indexes. sent means local sending, the result of an operation not confirmed by the server.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3213,7 +3993,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.NumGumpCheckBox(0, 33, 1)))
         {
@@ -3228,6 +4008,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-numgumpcheckbox-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-numgumpcheckbox-uonumgumpcheckboxgumpindex-cbid-value--uonumgumpcheckboxanyanyany"></a>
+#### `UO.NumGumpCheckBox(gumpIndex, cbid, value)` — `UO.NumGumpCheckBox(Any,Any,Any)`
+
+**Parameters:** `gumpIndex` (Any), `cbid` (Any), `value` (Any)
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-7#helper-7784e001c8ba1ba0).
+- [`InjectionScript.Runtime.InjectionApiUO.SetIndexedGumpValue`](EN-Runtime-Helpers-4#helper-4a1554e8782dbe71): `SetIndexedGumpValue(Arg(0), "checkbox", Arg(1), Text(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(2)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "numgumpcheckbox": return SetIndexedGumpValue(Arg(0), "checkbox", Arg(1), Text(2));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-numgumpradiobutton"></a>
@@ -3239,7 +4046,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-int UO.NumGumpRadiobutton(object? arg0, object? arg1, object? arg2);
+int UO.NumGumpRadiobutton(object? gumpIndex, object? radiobuttonID, object? value);
 ```
 
 Sets the state of a radio button in a server gump by index.
@@ -3247,9 +4054,9 @@ Sets the state of a radio button in a server gump by index.
 <a name="uo-numgumpradiobutton-parameters"></a>
 ### Parameters
 
-- `GumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
-- `RadiobuttonID` - int - the exact ID element from the gump description. This is not the element's serial number; the missing ID is not replaced with an index.
-- `Value` — int — 1 enable/select, 0 disable. Numeric non-zero values, true and checked are also recognized. 0 and 1 are recommended.
+- `gumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
+- `radiobuttonID` - int - the exact ID element from the gump description. This is not the element's serial number; the missing ID is not replaced with an index.
+- `value` — int — 1 enable/select, 0 disable. Numeric non-zero values, true and checked are also recognized. 0 and 1 are recommended.
 
 <a name="uo-numgumpradiobutton-return-value"></a>
 ### Return value
@@ -3307,8 +4114,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 0 clears the field or unchecks it. The success of the change is returned, not the new value of the field.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ok = UO.NumGumpRadiobutton(0, 33, 0);
     UO.Print(Convert.ToString(ok));
@@ -3325,7 +4132,7 @@ async Task<object?> RunScenarioAsync()
 - The answer can close the gump and change the indexes. sent means local sending, the result of an operation not confirmed by the server.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3342,7 +4149,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.NumGumpRadiobutton(0, 33, 1)))
         {
@@ -3357,6 +4164,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-numgumpradiobutton-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-numgumpradiobutton-uonumgumpradiobuttongumpindex-radiobuttonid-value--uonumgumpradiobuttonanyanyany"></a>
+#### `UO.NumGumpRadiobutton(gumpIndex, radiobuttonID, value)` — `UO.NumGumpRadiobutton(Any,Any,Any)`
+
+**Parameters:** `gumpIndex` (Any), `radiobuttonID` (Any), `value` (Any)
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-F#helper-f7b8d2ff632f4086).
+- [`InjectionScript.Runtime.InjectionApiUO.SetIndexedGumpValue`](EN-Runtime-Helpers-4#helper-4a1554e8782dbe71): `SetIndexedGumpValue(Arg(0), "radio", Arg(1), Text(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(2)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "numgumpradiobutton": return SetIndexedGumpValue(Arg(0), "radio", Arg(1), Text(2));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-numgumptextentry"></a>
@@ -3368,7 +4202,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-int UO.NumGumpTextEntry(object? arg0, object? arg1, object? arg2);
+int UO.NumGumpTextEntry(object? gumpIndex, object? textEntryID, object? value);
 ```
 
 Sets the text of the input field in the server gump by index.
@@ -3376,9 +4210,9 @@ Sets the text of the input field in the server gump by index.
 <a name="uo-numgumptextentry-parameters"></a>
 ### Parameters
 
-- `GumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
-- `TextEntryID` - int - the exact ID element from the gump description. This is not the element's serial number; the missing ID is not replaced with an index.
-- `Value` - string - new text. An empty string clears the field; length/character restrictions on the field itself are preserved.
+- `gumpIndex` — Mandatory int — index of the active server gump, from 0 to GetGumpsCount()-1. This is not GumpID/serial. Negative number and index outside the list are invalid. Opening, closing, and reordering windows can change the index; check GetGumpID/GetGumpSerial before acting.
+- `textEntryID` - int - the exact ID element from the gump description. This is not the element's serial number; the missing ID is not replaced with an index.
+- `value` - string - new text. An empty string clears the field; length/character restrictions on the field itself are preserved.
 
 <a name="uo-numgumptextentry-return-value"></a>
 ### Return value
@@ -3436,8 +4270,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - '' clears the field or unchecks it. The success of the change is returned, not the new value of the field.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ok = UO.NumGumpTextEntry(0, 33, "");
     UO.Print(Convert.ToString(ok));
@@ -3454,7 +4288,7 @@ async Task<object?> RunScenarioAsync()
 - The answer can close the gump and change the indexes. sent means local sending, the result of an operation not confirmed by the server.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3471,7 +4305,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.NumGumpTextEntry(0, 33, "500")))
         {
@@ -3486,6 +4320,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-numgumptextentry-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-numgumptextentry-uonumgumptextentrygumpindex-textentryid-value--uonumgumptextentryanyanyany"></a>
+#### `UO.NumGumpTextEntry(gumpIndex, textEntryID, value)` — `UO.NumGumpTextEntry(Any,Any,Any)`
+
+**Parameters:** `gumpIndex` (Any), `textEntryID` (Any), `value` (Any)
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-5#helper-52edb019b57501d2).
+- [`InjectionScript.Runtime.InjectionApiUO.SetIndexedGumpValue`](EN-Runtime-Helpers-4#helper-4a1554e8782dbe71): `SetIndexedGumpValue(Arg(0), "textentry", Arg(1), Text(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(2)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "numgumptextentry": return SetIndexedGumpValue(Arg(0), "textentry", Arg(1), Text(2));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-selectgump"></a>
@@ -3497,7 +4358,7 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-void UO.SelectGump(object? arg0);
+void UO.SelectGump(object? id);
 ```
 
 Selects an existing server gump for subsequent calls.
@@ -3506,7 +4367,6 @@ Selects an existing server gump for subsequent calls.
 ### Parameters
 
 - `id` - int: Matches LocalSerial or ServerSerial first, then index zero in the current gumps list. These are not ID buttons.
-- `gumpId` - int: Matches LocalSerial or ServerSerial first, then index zero in the current gumps list. These are not ID buttons.
 
 <a name="uo-selectgump-return-value"></a>
 ### Return value
@@ -3560,8 +4420,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge.SelectGump saves _selectedServerGump. If serial does not match, takes the index 0..count-1. Not found - the selected gump becomes null and a message is displayed.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetGumpsCount() > 0))
     {
@@ -3583,7 +4443,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Gump does not open and no response is sent to the server. Indexes change when windows are opened/closed; to select stable, use the current serial/id.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3600,7 +4460,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.GetGumpsCount() > 0))
         {
@@ -3615,6 +4475,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-selectgump-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-selectgump-uoselectgumpid--uoselectgumpany"></a>
+#### `UO.SelectGump(id)` — `UO.SelectGump(Any)`
+
+**Parameters:** `id` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.SelectGump`](EN-Runtime-Helpers-0#helper-00f440995d134e92).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SelectGump`](EN-Runtime-Helpers-7#helper-75060c8b443810f6): `bridge.SelectGump(NumberConversions.ToInt(id))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(id)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public void SelectGump(InjectionValue id) => bridge.SelectGump(NumberConversions.ToInt(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-sendgumpselect"></a>
@@ -3626,10 +4512,10 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-int UO.SendGumpSelect(object? arg0);
-int UO.SendGumpSelect(object? arg0, object? arg1);
-int UO.SendGumpSelect(object? arg0, object? arg1, object? arg2);
-int UO.SendGumpSelect(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.SendGumpSelect(object? triggerId);
+int UO.SendGumpSelect(object? gumpIndex, object? triggerId);
+int UO.SendGumpSelect(object? serial, object? gumpId, object? triggerId);
+int UO.SendGumpSelect(object? serial, object? gumpId, object? triggerId, object? timeout);
 ```
 
 Sends the ButtonID for the selected server gump.
@@ -3694,8 +4580,8 @@ UO.Print(Convert.ToString(sent));
 - 0 — index, 100 — ButtonID. This is not serial=0 and not GumpID=100.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var sent = UO.SendGumpSelect(0, 100);
     if (Truth(sent == 0))
@@ -3718,7 +4604,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Serial/GumpID values ​​0/-1 are unconstrained filters; identical pairs do not distinguish reopened instances.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3735,7 +4621,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var info = UO.GetGumpInfo(0);
         if (Truth(ArrayLength(info) == 5))
@@ -3763,6 +4649,111 @@ var sent = UO.SendGumpSelect(0, 0x87654321, 100, 2000);
 UO.Print(Convert.ToString(sent));
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-sendgumpselect-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-sendgumpselect-uosendgumpselecttriggerid--uosendgumpselectinteger"></a>
+#### `UO.SendGumpSelect(triggerId)` — `UO.SendGumpSelect(Integer)`
+
+**Parameters:** `triggerId` (Integer/String)
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.SendGumpSelect`](EN-Runtime-Helpers-9#helper-9c12b0ec9806a1ed).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SendGumpSelect`](EN-Runtime-Helpers-8#helper-8489c61cbb8d66e4): `bridge.SendGumpSelect(triggerId)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public int SendGumpSelect(int triggerId) => bridge.SendGumpSelect(triggerId);
+```
+
+<a name="uo-sendgumpselect-uosendgumpselecttriggerid--uosendgumpselectstring"></a>
+#### `UO.SendGumpSelect(triggerId)` — `UO.SendGumpSelect(String)`
+
+**Parameters:** `triggerId` (Integer/String)
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.SendGumpSelect`](EN-Runtime-Helpers-E#helper-ec27a642e69c34a0).
+- [`InjectionScript.Runtime.InjectionApiUO.SendGumpSelect`](EN-Runtime-Helpers-9#helper-9c12b0ec9806a1ed): `SendGumpSelect(NumberConversions.ToInt(triggerId))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-9#helper-9b3e2faa64b683f5): `NumberConversions.ToInt(triggerId)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public int SendGumpSelect(string triggerId) => SendGumpSelect(NumberConversions.ToInt(triggerId));
+```
+
+<a name="uo-sendgumpselect-uosendgumpselectgumpindex-triggerid--uosendgumpselectanyany"></a>
+#### `UO.SendGumpSelect(gumpIndex, triggerId)` — `UO.SendGumpSelect(Any,Any)`
+
+**Parameters:** `gumpIndex` (Any), `triggerId` (Any)
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.SendGumpSelect`](EN-Runtime-Helpers-8#helper-8f96978554de3410).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SendGumpSelect`](EN-Runtime-Helpers-7#helper-7f6262f238ee69ed): `bridge.SendGumpSelect(NumberConversions.ToInt(gumpIndex), NumberConversions.ToInt(triggerId))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(gumpIndex)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public int SendGumpSelect(InjectionValue gumpIndex, InjectionValue triggerId)
+
+            => bridge.SendGumpSelect(NumberConversions.ToInt(gumpIndex), NumberConversions.ToInt(triggerId));
+```
+
+<a name="uo-sendgumpselect-uosendgumpselectserial-gumpid-triggerid--uosendgumpselectanyanyany"></a>
+#### `UO.SendGumpSelect(serial, gumpId, triggerId)` — `UO.SendGumpSelect(Any,Any,Any)`
+
+**Parameters:** `serial` (Any), `gumpId` (Any), `triggerId` (Any)
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.SendGumpSelect`](EN-Runtime-Helpers-0#helper-0a794b39fdce483e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SendGumpSelect`](EN-Runtime-Helpers-1#helper-1e8f154c5b817182): `bridge.SendGumpSelect(NumberConversions.ToInt(serial), NumberConversions.ToInt(gumpId), NumberConversions.ToInt(triggerId))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(serial)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public int SendGumpSelect(InjectionValue serial, InjectionValue gumpId, InjectionValue triggerId)
+
+            => bridge.SendGumpSelect(NumberConversions.ToInt(serial), NumberConversions.ToInt(gumpId), NumberConversions.ToInt(triggerId));
+```
+
+<a name="uo-sendgumpselect-uosendgumpselectserial-gumpid-triggerid-timeout--uosendgumpselectanyanyanyany"></a>
+#### `UO.SendGumpSelect(serial, gumpId, triggerId, timeout)` — `UO.SendGumpSelect(Any,Any,Any,Any)`
+
+**Parameters:** `serial` (Any), `gumpId` (Any), `triggerId` (Any), `timeout` (Any)
+
+**Result:** `int` / `Integer`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.SendGumpSelect`](EN-Runtime-Helpers-3#helper-31e45ff9f13dd58b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SendGumpSelect`](EN-Runtime-Helpers-9#helper-9cd4f4dd5e0d5de4): `bridge.SendGumpSelect(NumberConversions.ToInt(serial), NumberConversions.ToInt(gumpId), NumberConversions.ToInt(triggerId), Math.Max(0, NumberConversions.ToInt(timeout)))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(serial)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public int SendGumpSelect(InjectionValue serial, InjectionValue gumpId, InjectionValue triggerId, InjectionValue timeout)
+
+            => bridge.SendGumpSelect(NumberConversions.ToInt(serial), NumberConversions.ToInt(gumpId),
+
+                NumberConversions.ToInt(triggerId), Math.Max(0, NumberConversions.ToInt(timeout)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setgump"></a>
@@ -3774,8 +4765,8 @@ UO.Print(Convert.ToString(sent));
 ### C# signatures
 
 ```csharp
-void UO.SetGump(object? arg0, object? arg1, object? arg2);
-void UO.SetGump(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.SetGump(object? identifier, object? key, object? stateValue);
+void UO.SetGump(object? gumpId, object? identifier, object? key, object? stateValue);
 ```
 
 Changes the field of an existing server gump.
@@ -3840,8 +4831,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - SetGumpValue calls TrySetGumpValue; with 0 displays a message. Changes the local field of an already existing gump and does not register a hook waiting for a new window.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetGumpsCount() > 0))
     {
@@ -3862,7 +4853,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Changing checkbox/textentry does not send a response to the server by itself. To answer, select the button via SendGumpSelect/WaitGump; Radio buttons are processed in a separate view.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3879,7 +4870,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.GetGumpsCount() > 0))
         {
@@ -3894,6 +4885,56 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setgump-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-setgump-uosetgumpidentifier-key-statevalue--uosetgumpanyanyany"></a>
+#### `UO.SetGump(identifier, key, stateValue)` — `UO.SetGump(Any,Any,Any)`
+
+**Parameters:** `identifier` (Any), `key` (Any), `stateValue` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetGump`](EN-Runtime-Helpers-F#helper-f593fce9237202cf).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](EN-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, identifier.ToString(), NumberConversions.ToInt(key), stateValue.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#helper-62aab63838058ca3): `identifier.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(key)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetGump(InjectionValue identifier, InjectionValue key, InjectionValue stateValue)
+
+            => bridge.SetGumpValue(-1, identifier.ToString(), NumberConversions.ToInt(key), stateValue.ToString());
+```
+
+<a name="uo-setgump-uosetgumpgumpid-identifier-key-statevalue--uosetgumpanyanyanyany"></a>
+#### `UO.SetGump(gumpId, identifier, key, stateValue)` — `UO.SetGump(Any,Any,Any,Any)`
+
+**Parameters:** `gumpId` (Any), `identifier` (Any), `key` (Any), `stateValue` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetGump`](EN-Runtime-Helpers-A#helper-ac989b0985111711).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](EN-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(NumberConversions.ToInt(gumpId), identifier.ToString(), NumberConversions.ToInt(key), stateValue.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(gumpId)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#helper-62aab63838058ca3): `identifier.ToString()`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetGump(InjectionValue gumpId, InjectionValue identifier, InjectionValue key, InjectionValue stateValue)
+
+            => bridge.SetGumpValue(NumberConversions.ToInt(gumpId), identifier.ToString(), NumberConversions.ToInt(key), stateValue.ToString());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-waitgump"></a>
@@ -3905,22 +4946,22 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-void UO.WaitGump(object? arg0);
-void UO.WaitGump(object? arg0, object? arg1);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14);
-void UO.WaitGump(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8, object? arg9, object? arg10, object? arg11, object? arg12, object? arg13, object? arg14, object? arg15);
+void UO.WaitGump(object? value);
+void UO.WaitGump(object? trigger1, object? trigger2);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8, object? trigger9);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8, object? trigger9, object? trigger10);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8, object? trigger9, object? trigger10, object? trigger11);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8, object? trigger9, object? trigger10, object? trigger11, object? trigger12);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8, object? trigger9, object? trigger10, object? trigger11, object? trigger12, object? trigger13);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8, object? trigger9, object? trigger10, object? trigger11, object? trigger12, object? trigger13, object? trigger14);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8, object? trigger9, object? trigger10, object? trigger11, object? trigger12, object? trigger13, object? trigger14, object? trigger15);
+void UO.WaitGump(object? trigger1, object? trigger2, object? trigger3, object? trigger4, object? trigger5, object? trigger6, object? trigger7, object? trigger8, object? trigger9, object? trigger10, object? trigger11, object? trigger12, object? trigger13, object? trigger14, object? trigger15, object? trigger16);
 ```
 
 Registers a sequence of one-time responses to buttons. The script continues running immediately; the absence of a window does not cause a 30-second delay.
@@ -3928,8 +4969,7 @@ Registers a sequence of one-time responses to buttons. The script continues runn
 <a name="uo-waitgump-parameters"></a>
 ### Parameters
 
-- `triggerId` — int ButtonID or numeric string. One line can contain a sequence through | or a comma. Forms with 2..16 arguments take a sequence; they also allow arrays and nested sequences. All ID are sorted out before registration. An empty sequence, more than 256 of pending client buttons, or nesting of more than 32 levels will cause an error without partial registration.
-- `Value` — Sequence element: int ButtonID, numeric string, string with |/comma, or Array of such elements. The order is from left to right. General boundaries and rules triggerId apply. Value is the name of the only parameter of the form object?, which also accepts an array.
+- `value` — Sequence element: int ButtonID, numeric string, string with |/comma, or Array of such elements. The order is from left to right. General boundaries and rules triggerId apply. Value is the name of the only parameter of the form object?, which also accepts an array.
 - `trigger1` — Sequence element: int ButtonID, numeric string, string with |/comma, or Array of such elements. The order is from left to right. General boundaries and rules triggerId apply. Value is the name of the only parameter of the form object?, which also accepts an array.
 - `trigger2` — Sequence element: int ButtonID, numeric string, string with |/comma, or Array of such elements. The order is from left to right. General boundaries and rules triggerId apply. Value is the name of the only parameter of the form object?, which also accepts an array.
 - `trigger3` — Sequence element: int ButtonID, numeric string, string with |/comma, or Array of such elements. The order is from left to right. General boundaries and rules triggerId apply. Value is the name of the only parameter of the form object?, which also accepts an array.
@@ -3996,8 +5036,8 @@ UO.UseObject("0x40001234");
 - 7, 22 and 1 are the ButtonIDs of the sequential forms. These ID are checked in order. The number of arguments does not specify the delay; the call logs the entire sequence.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.WaitGump(7, 22, 1);
     UO.UseObject("0x40001234");
@@ -4013,7 +5053,7 @@ async Task<object?> RunScenarioAsync()
 - The line 7|22|1 specifies the same sequence. TerminateAll then clears all pending gumps and stops all procedures; this is a global action.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4030,7 +5070,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitGump("7|22|1");
         UO.TerminateAll();
@@ -4038,6 +5078,502 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitgump-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-waitgump-uowaitgumpvalue--uowaitgumpany"></a>
+#### `UO.WaitGump(value)` — `UO.WaitGump(Any)`
+
+**Parameters:** `value` (Any/Integer/String)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-8#helper-867410bb7b937c11).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](EN-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(arguments)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "waitgump": CompactWaitGump(arguments); return InjectionValue.Unit;
+```
+
+<a name="uo-waitgump-uowaitgumpvalue--uowaitgumpinteger"></a>
+#### `UO.WaitGump(value)` — `UO.WaitGump(Integer)`
+
+**Parameters:** `value` (Any/Integer/String)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitGump`](EN-Runtime-Helpers-2#helper-2405752653d8f98a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitGumpSelect`](EN-Runtime-Helpers-D#helper-d350bc2bf683581e): `bridge.WaitGumpSelect(triggerId, 30_000)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitGump(int triggerId)
+
+        {
+
+            if (bridge is IApiGumpAutomation automation) automation.QueueGumpButtons(new[] { triggerId });
+
+            else bridge.WaitGumpSelect(triggerId, 30_000);
+
+        }
+```
+
+<a name="uo-waitgump-uowaitgumpvalue--uowaitgumpstring"></a>
+#### `UO.WaitGump(value)` — `UO.WaitGump(String)`
+
+**Parameters:** `value` (Any/Integer/String)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitGump`](EN-Runtime-Helpers-D#helper-df4f6aff12c81042).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](EN-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(chain)`.
+- [`InjectionScript.Runtime.InjectionApiUO.WaitGump`](EN-Runtime-Helpers-2#helper-2405752653d8f98a): `WaitGump(NumberConversions.ToInt(triggerId))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-9#helper-9b3e2faa64b683f5): `NumberConversions.ToInt(triggerId)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitGump(string triggerId)
+
+        {
+
+            string text = (triggerId ?? string.Empty).Trim();
+
+            if (text.Contains('|') || text.Contains(','))
+
+            {
+
+                InjectionValue[] chain = text.Split(new[] { '|', ',' }, StringSplitOptions.RemoveEmptyEntries)
+
+                    .Select(value => new InjectionValue(value.Trim())).ToArray();
+
+                CompactWaitGump(chain);
+
+                return;
+
+            }
+
+            WaitGump(NumberConversions.ToInt(triggerId));
+
+        }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2--uowaitgumpanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2)` — `UO.WaitGump(Any,Any)`
+
+**Parameters:** `trigger1` (Any), `trigger2` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](EN-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](EN-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+The call executes the stored handler delegate. The registration method creates this delegate while building the API.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3--uowaitgumpanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3)` — `UO.WaitGump(Any,Any,Any)`
+
+**Parameters:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](EN-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](EN-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+The call executes the stored handler delegate. The registration method creates this delegate while building the API.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4--uowaitgumpanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4)` — `UO.WaitGump(Any,Any,Any,Any)`
+
+**Parameters:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](EN-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](EN-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+The call executes the stored handler delegate. The registration method creates this delegate while building the API.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5--uowaitgumpanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5)` — `UO.WaitGump(Any,Any,Any,Any,Any)`
+
+**Parameters:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](EN-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](EN-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+The call executes the stored handler delegate. The registration method creates this delegate while building the API.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6--uowaitgumpanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any)`
+
+**Parameters:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](EN-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](EN-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+The call executes the stored handler delegate. The registration method creates this delegate while building the API.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7--uowaitgumpanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameters:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](EN-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](EN-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+The call executes the stored handler delegate. The registration method creates this delegate while building the API.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8--uowaitgumpanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameters:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](EN-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](EN-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+The call executes the stored handler delegate. The registration method creates this delegate while building the API.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8-trigger9--uowaitgumpanyanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8, trigger9)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameters:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any), `trigger9` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](EN-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](EN-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+The call executes the stored handler delegate. The registration method creates this delegate while building the API.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8-trigger9-trigger10--uowaitgumpanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8, trigger9, trigger10)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameters:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any), `trigger9` (Any), `trigger10` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](EN-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](EN-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+The call executes the stored handler delegate. The registration method creates this delegate while building the API.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8-trigger9-trigger10-trigger11--uowaitgumpanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8, trigger9, trigger10, trigger11)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameters:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any), `trigger9` (Any), `trigger10` (Any), `trigger11` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](EN-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](EN-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+The call executes the stored handler delegate. The registration method creates this delegate while building the API.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8-trigger9-trigger10-trigger11-trigger12--uowaitgumpanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8, trigger9, trigger10, trigger11, trigger12)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameters:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any), `trigger9` (Any), `trigger10` (Any), `trigger11` (Any), `trigger12` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](EN-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](EN-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+The call executes the stored handler delegate. The registration method creates this delegate while building the API.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8-trigger9-trigger10-trigger11-trigger12-trigger13--uowaitgumpanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8, trigger9, trigger10, trigger11, trigger12, trigger13)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameters:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any), `trigger9` (Any), `trigger10` (Any), `trigger11` (Any), `trigger12` (Any), `trigger13` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](EN-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](EN-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+The call executes the stored handler delegate. The registration method creates this delegate while building the API.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8-trigger9-trigger10-trigger11-trigger12-trigger13-trigger14--uowaitgumpanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8, trigger9, trigger10, trigger11, trigger12, trigger13, trigger14)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameters:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any), `trigger9` (Any), `trigger10` (Any), `trigger11` (Any), `trigger12` (Any), `trigger13` (Any), `trigger14` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](EN-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](EN-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+The call executes the stored handler delegate. The registration method creates this delegate while building the API.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8-trigger9-trigger10-trigger11-trigger12-trigger13-trigger14-trigger15--uowaitgumpanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8, trigger9, trigger10, trigger11, trigger12, trigger13, trigger14, trigger15)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameters:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any), `trigger9` (Any), `trigger10` (Any), `trigger11` (Any), `trigger12` (Any), `trigger13` (Any), `trigger14` (Any), `trigger15` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](EN-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](EN-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+The call executes the stored handler delegate. The registration method creates this delegate while building the API.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waitgump-uowaitgumptrigger1-trigger2-trigger3-trigger4-trigger5-trigger6-trigger7-trigger8-trigger9-trigger10-trigger11-trigger12-trigger13-trigger14-trigger15-trigger16--uowaitgumpanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
+#### `UO.WaitGump(trigger1, trigger2, trigger3, trigger4, trigger5, trigger6, trigger7, trigger8, trigger9, trigger10, trigger11, trigger12, trigger13, trigger14, trigger15, trigger16)` — `UO.WaitGump(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parameters:** `trigger1` (Any), `trigger2` (Any), `trigger3` (Any), `trigger4` (Any), `trigger5` (Any), `trigger6` (Any), `trigger7` (Any), `trigger8` (Any), `trigger9` (Any), `trigger10` (Any), `trigger11` (Any), `trigger12` (Any), `trigger13` (Any), `trigger14` (Any), `trigger15` (Any), `trigger16` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](EN-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](EN-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+
+The call executes the stored handler delegate. The registration method creates this delegate while building the API.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitGump(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4050,9 +5586,9 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-void UO.WaitGumpCheck(object? arg0, object? arg1);
-void UO.WaitGumpCheck(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.WaitGumpCheck(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+void UO.WaitGumpCheck(object? index, object? state);
+void UO.WaitGumpCheck(object? index, object? state, object? index2, object? state2);
+void UO.WaitGumpCheck(object? index, object? state, object? index2, object? state2, object? index3, object? state3);
 ```
 
 Changes up to three checkbox fields of the current gump.
@@ -4064,11 +5600,8 @@ Changes up to three checkbox fields of the current gump.
 - `index2` — int ID element or zero index, like SetGump. The arguments come in pairs: selector, value.
 - `index3` — int ID element or zero index, like SetGump. The arguments come in pairs: selector, value.
 - `state` — Field value through ToString. Checkbox includes "checked"/"true"/non-zero number; textentry accepts text.
-- `text` — Field value through ToString. Checkbox includes "checked"/"true"/non-zero number; textentry accepts text.
 - `state2` — Field value through ToString. Checkbox includes "checked"/"true"/non-zero number; textentry accepts text.
-- `text2` — Field value through ToString. Checkbox includes "checked"/"true"/non-zero number; textentry accepts text.
 - `state3` — Field value through ToString. Checkbox includes "checked"/"true"/non-zero number; textentry accepts text.
-- `text3` — Field value through ToString. Checkbox includes "checked"/"true"/non-zero number; textentry accepts text.
 
 <a name="uo-waitgumpcheck-return-value"></a>
 ### Return value
@@ -4122,8 +5655,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ExecuteLegacyManualAlias goes through the arguments in pairs and calls SetGumpValue(-1, "checkbox", selector, value) for each one. All registered forms are 2, 4 or 6 arguments.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetGumpsCount() > 0))
     {
@@ -4144,7 +5677,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - The name UO.Wait does not mean waiting: there is no blocking and no queue for future gump. If the field is missing, an error is displayed. The button response is not sent.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4161,7 +5694,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.GetGumpsCount() > 0))
         {
@@ -4175,6 +5708,89 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitgumpcheck-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-waitgumpcheck-uowaitgumpcheckindex-state--uowaitgumpcheckanyany"></a>
+#### `UO.WaitGumpCheck(index, state)` — `UO.WaitGumpCheck(Any,Any)`
+
+**Parameters:** `index` (Any), `state` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-B#helper-b7ec0a930ff0afa7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](EN-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "checkbox", Arg(index), Text(index + 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](EN-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(index + 1)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "waitgumpcheck":
+
+                    for (int index = 0; index + 1 < arguments.Length; index += 2)
+
+                        bridge.SetGumpValue(-1, "checkbox", Arg(index), Text(index + 1));
+
+                    break;
+```
+
+<a name="uo-waitgumpcheck-uowaitgumpcheckindex-state-index2-state2--uowaitgumpcheckanyanyanyany"></a>
+#### `UO.WaitGumpCheck(index, state, index2, state2)` — `UO.WaitGumpCheck(Any,Any,Any,Any)`
+
+**Parameters:** `index` (Any), `state` (Any), `index2` (Any), `state2` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-B#helper-b7ec0a930ff0afa7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](EN-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "checkbox", Arg(index), Text(index + 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](EN-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(index + 1)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "waitgumpcheck":
+
+                    for (int index = 0; index + 1 < arguments.Length; index += 2)
+
+                        bridge.SetGumpValue(-1, "checkbox", Arg(index), Text(index + 1));
+
+                    break;
+```
+
+<a name="uo-waitgumpcheck-uowaitgumpcheckindex-state-index2-state2-index3-state3--uowaitgumpcheckanyanyanyanyanyany"></a>
+#### `UO.WaitGumpCheck(index, state, index2, state2, index3, state3)` — `UO.WaitGumpCheck(Any,Any,Any,Any,Any,Any)`
+
+**Parameters:** `index` (Any), `state` (Any), `index2` (Any), `state2` (Any), `index3` (Any), `state3` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-B#helper-b7ec0a930ff0afa7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](EN-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "checkbox", Arg(index), Text(index + 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](EN-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(index + 1)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "waitgumpcheck":
+
+                    for (int index = 0; index + 1 < arguments.Length; index += 2)
+
+                        bridge.SetGumpValue(-1, "checkbox", Arg(index), Text(index + 1));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-waitgumpentry"></a>
@@ -4186,9 +5802,9 @@ class ScriptScenario
 ### C# signatures
 
 ```csharp
-void UO.WaitGumpEntry(object? arg0, object? arg1);
-void UO.WaitGumpEntry(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.WaitGumpEntry(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+void UO.WaitGumpEntry(object? index, object? text);
+void UO.WaitGumpEntry(object? index, object? text, object? index2, object? text2);
+void UO.WaitGumpEntry(object? index, object? text, object? index2, object? text2, object? index3, object? text3);
 ```
 
 Changes up to three textentry fields of the current gump.
@@ -4199,11 +5815,8 @@ Changes up to three textentry fields of the current gump.
 - `index` — int ID element or zero index, like SetGump. The arguments come in pairs: selector, value.
 - `index2` — int ID element or zero index, like SetGump. The arguments come in pairs: selector, value.
 - `index3` — int ID element or zero index, like SetGump. The arguments come in pairs: selector, value.
-- `state` — Field value through ToString. Checkbox includes "checked"/"true"/non-zero number; textentry accepts text.
 - `text` — Field value through ToString. Checkbox includes "checked"/"true"/non-zero number; textentry accepts text.
-- `state2` — Field value through ToString. Checkbox includes "checked"/"true"/non-zero number; textentry accepts text.
 - `text2` — Field value through ToString. Checkbox includes "checked"/"true"/non-zero number; textentry accepts text.
-- `state3` — Field value through ToString. Checkbox includes "checked"/"true"/non-zero number; textentry accepts text.
 - `text3` — Field value through ToString. Checkbox includes "checked"/"true"/non-zero number; textentry accepts text.
 
 <a name="uo-waitgumpentry-return-value"></a>
@@ -4258,8 +5871,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ExecuteLegacyManualAlias goes through the arguments in pairs and calls SetGumpValue(-1, "textentry", selector, value) for each. All registered forms are 2, 4 or 6 arguments.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.GetGumpsCount() > 0))
     {
@@ -4280,7 +5893,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - The name UO.Wait does not mean waiting: there is no blocking and no queue for future gump. If the field is missing, an error is displayed. The button response is not sent.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4297,7 +5910,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.GetGumpsCount() > 0))
         {
@@ -4310,3 +5923,86 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitgumpentry-command-implementation"></a>
+### Command implementation
+
+C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
+
+<a name="uo-waitgumpentry-uowaitgumpentryindex-text--uowaitgumpentryanyany"></a>
+#### `UO.WaitGumpEntry(index, text)` — `UO.WaitGumpEntry(Any,Any)`
+
+**Parameters:** `index` (Any), `text` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-1#helper-13f003c9fc271734).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](EN-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "textentry", Arg(index), Text(index + 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](EN-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(index + 1)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "waitgumpentry":
+
+                    for (int index = 0; index + 1 < arguments.Length; index += 2)
+
+                        bridge.SetGumpValue(-1, "textentry", Arg(index), Text(index + 1));
+
+                    break;
+```
+
+<a name="uo-waitgumpentry-uowaitgumpentryindex-text-index2-text2--uowaitgumpentryanyanyanyany"></a>
+#### `UO.WaitGumpEntry(index, text, index2, text2)` — `UO.WaitGumpEntry(Any,Any,Any,Any)`
+
+**Parameters:** `index` (Any), `text` (Any), `index2` (Any), `text2` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-1#helper-13f003c9fc271734).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](EN-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "textentry", Arg(index), Text(index + 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](EN-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(index + 1)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "waitgumpentry":
+
+                    for (int index = 0; index + 1 < arguments.Length; index += 2)
+
+                        bridge.SetGumpValue(-1, "textentry", Arg(index), Text(index + 1));
+
+                    break;
+```
+
+<a name="uo-waitgumpentry-uowaitgumpentryindex-text-index2-text2-index3-text3--uowaitgumpentryanyanyanyanyanyany"></a>
+#### `UO.WaitGumpEntry(index, text, index2, text2, index3, text3)` — `UO.WaitGumpEntry(Any,Any,Any,Any,Any,Any)`
+
+**Parameters:** `index` (Any), `text` (Any), `index2` (Any), `text2` (Any), `index3` (Any), `text3` (Any)
+
+**Result:** `void` / `Unit`.
+
+**During a call:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-1#helper-13f003c9fc271734).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](EN-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "textentry", Arg(index), Text(index + 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](EN-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(index + 1)`.
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+case "waitgumpentry":
+
+                    for (int index = 0; index + 1 < arguments.Length; index += 2)
+
+                        bridge.SetGumpValue(-1, "textentry", Arg(index), Text(index + 1));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

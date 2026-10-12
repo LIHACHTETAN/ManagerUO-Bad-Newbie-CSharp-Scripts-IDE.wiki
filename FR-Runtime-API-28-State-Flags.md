@@ -49,7 +49,7 @@ Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime.
 Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](FR-UO-Topic-character-Part-2#uo-hidden)
+### [UO.Hidden](FR-UO-Topic-character-Part-3#uo-hidden)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -84,14 +84,14 @@ le mobile est masqué (invisible), false sinon.
 le mobile est empoisonné, false sinon.
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](FR-UO-Topic-character-Part-3#uo-poison)
+### [UO.Poison](FR-UO-Topic-character-Part-4#uo-poison)
 
 [Personnage](FR-UO-Topic-character)
 
 Applique la compétence Empoisonnement à la bouteille de poison et à l'objet.
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](FR-UO-Topic-character-Part-3#uo-poisoned)
+### [UO.Poisoned](FR-UO-Topic-character-Part-4#uo-poisoned)
 
 [Personnage](FR-UO-Topic-character)
 

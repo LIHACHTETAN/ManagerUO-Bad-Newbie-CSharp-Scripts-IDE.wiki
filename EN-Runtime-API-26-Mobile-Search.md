@@ -14,7 +14,7 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 Searches for a loaded character by distance and notoriety mask. Returns serial or 0. Accepts 2 to 32 arguments: distance and up to 31 notoriety values. The mask can also be passed as a string or an array; General search filters are applied.
 
 <a id="api-uo-findmobile"></a>
-### [UO.FindMobile](EN-UO-Topic-search#uo-findmobile)
+### [UO.FindMobile](EN-UO-Topic-search-Part-2#uo-findmobile)
 
 Finds one closest loaded character/creature using joint string filters. The player himself is excluded.
 

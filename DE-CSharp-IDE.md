@@ -37,3 +37,13 @@ Die Editordatei und das Autorun-Set werden separat verwaltet. Um das nächste Ma
 <!-- CSharp-ENTRY-START -->
 In gewöhnlichem `.cs`- oder `.csproj`-Code hat `Main` beziehungsweise der Code auf oberster Ebene Vorrang, auch wenn die Assembly `ICSharpScript` enthält. Ohne ausführbaren Einstiegspunkt ist genau eine öffentliche, nicht abstrakte `ICSharpScript`-Klasse mit öffentlichem parameterlosem Konstruktor erforderlich. Auf die Spiel-API greifen Sie über einen übergebenen Kontext oder `CSharpScriptContext.Current` zu; eine nicht deklarierte globale Variable `UO` ist nicht verfügbar.
 <!-- CSharp-ENTRY-END -->
+
+<!-- CSHARP-ARTIFACT-GUIDES -->
+
+- [C# kompilieren und dekompilieren](DE-CSharp-Compile-and-Decompile)
+- [Geschützte C# Skripte und Passwort](DE-CSharp-Protected-Scripts)
+
+
+<!-- SHARED_CSHARP_SESSION -->
+
+Client und Full_Client enthalten C#-Skripte und AutoLoad und verwenden mit Manager eine gemeinsame Sitzung. Beim Schließen und erneuten Öffnen des Spielfensters bleiben Verbindung und laufende Skripte erhalten. Die integrierte C# Scripts IDE ist in Full_Client verfügbar. Im normalen Client steuern Sie Skripte über Manager und Macros; C# und AutoLoad lassen sich in Bad Newbie ein- und ausschalten.

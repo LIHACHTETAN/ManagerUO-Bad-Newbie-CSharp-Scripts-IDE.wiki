@@ -42,14 +42,14 @@ Restituisce un array serial di oggetti del mondo caricati per i quali il client 
 Restituisce una serie di record di oggetti del mondo terrestri, statici e caricati nella cella x,y. Senza mappa, viene utilizzata la mappa corrente. Ogni voce descrive il tipo di layer, serial, graphic, coordinate, colore e proprietà dei dati delle tessere; è un array di record, non una stringa serial.
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](IT-UO-Topic-search#uo-getworlditems)
+### [UO.GetWorldItems](IT-UO-Topic-search-Part-2#uo-getworlditems)
 
 [Cerca](IT-UO-Topic-search)
 
 Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](IT-UO-Topic-world-geometry#uo-isworldcellpassable)
+### [UO.IsWorldCellPassable](IT-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 

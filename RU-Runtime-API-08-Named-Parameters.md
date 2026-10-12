@@ -70,7 +70,7 @@ Operates on the active C#/ClassicUO runtime, network or profile state through th
 Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](RU-UO-Topic-character#uo-getgold)
+### [UO.GetGold](RU-UO-Topic-character-Part-2#uo-getgold)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -98,7 +98,7 @@ Operates on the active C#/ClassicUO runtime, network or profile state through th
 Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](RU-UO-Topic-character-Part-2#uo-gold)
+### [UO.Gold](RU-UO-Topic-character-Part-3#uo-gold)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -140,7 +140,7 @@ Operates on the active C#/ClassicUO runtime, network or profile state through th
 Читает состояние движения текущего персонажа: 1 — движется, 0 — не движется. Само чтение не запускает движение.
 
 <a id="api-uo-name"></a>
-### [UO.Name](RU-UO-Topic-items#uo-name)
+### [UO.Name](RU-UO-Topic-items-Part-2#uo-name)
 
 [Предметы](RU-UO-Topic-items)
 

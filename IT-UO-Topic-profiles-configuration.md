@@ -95,7 +95,7 @@ double Val(object? value) => double.TryParse(Convert.ToString(value), System.Glo
 ### Firme C#
 
 ```csharp
-dynamic UO.ChangeProfile(object? arg0);
+dynamic UO.ChangeProfile(object? name);
 ```
 
 Modifica il profilo selezionato per la successiva connessione self-client quando la sessione viene disconnessa.
@@ -103,8 +103,7 @@ Modifica il profilo selezionato per la successiva connessione self-client quando
 <a name="uo-changeprofile-parametri"></a>
 ### Parametri
 
-- `ProfileName` — Nome del profilo/personaggio salvato risolto da TryResolveProfileCharacter per il frammento selezionato. Un nome vuoto/sconosciuto dà -4.
-- `Name` — Nome del profilo/personaggio salvato risolto da TryResolveProfileCharacter per il frammento selezionato. Un nome vuoto/sconosciuto dà -4.
+- `name` — Nome del profilo/personaggio salvato risolto da TryResolveProfileCharacter per il frammento selezionato. Un nome vuoto/sconosciuto dà -4.
 
 <a name="uo-changeprofile-valore-restituito"></a>
 ### Valore restituito
@@ -154,8 +153,8 @@ UO.Print(Convert.ToString(status));
 - Un client autonomo disabilitato senza altre violazioni restituisce -4 per un nome vuoto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var status = UO.ChangeProfile("");
     UO.Print(Convert.ToString(status));
@@ -171,7 +170,7 @@ async Task<object?> RunScenarioAsync()
 - Connect viene chiamato solo dopo il codice 0; La risposta del server non è stata ancora confermata.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -188,7 +187,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var status = UO.ChangeProfile("ExampleProfile");
         if (Truth(status == 0))
@@ -202,6 +201,34 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-changeprofile-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-changeprofile-uochangeprofilename--uochangeprofileany"></a>
+#### `UO.ChangeProfile(name)` — `UO.ChangeProfile(Any)`
+
+**Parametri:** `name` (Any)
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-4#helper-48e2e9ffdaced83c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](IT-Runtime-Helpers-8#helper-8cd1cf66093f5349): `bridge.ChangeProfileSelection(Text(0), string.Empty, string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "changeprofile":
+
+                    return new InjectionValue(bridge.ChangeProfileSelection(Text(0), string.Empty, string.Empty));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -280,8 +307,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Queste cartelle hanno scopi diversi. Lo script restituisce entrambe le righe senza modificare la configurazione o il profilo.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var client = UO.ClientPath();
     var profile = UO.ClientProfilePath();
@@ -310,7 +337,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il file non viene creato né letto; Per prima cosa puoi controllare la stringa risultante.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -327,7 +354,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var folder = UO.ClientPath();
         var filePath = ChildPath(folder, "sample.json");
@@ -364,6 +391,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clientpath-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-clientpath-uoclientpath--uoclientpath"></a>
+#### `UO.ClientPath()` — `UO.ClientPath()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-C#helper-cd6115196f08b7e0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientPath`](IT-Runtime-Helpers-3#helper-3422af6b90270cdd): `bridge.ClientPath`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "clientpath": return new InjectionValue(bridge.ClientPath);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -442,8 +494,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Queste cartelle hanno scopi diversi. Lo script restituisce entrambe le righe senza modificare la configurazione o il profilo.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var client = UO.ClientPath();
     var profile = UO.ClientProfilePath();
@@ -472,7 +524,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il file non viene creato né letto; Per prima cosa puoi controllare la stringa risultante.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -489,7 +541,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var folder = UO.ClientProfilePath();
         var filePath = ChildPath(folder, "sample.json");
@@ -527,6 +579,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clientprofilepath-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-clientprofilepath-uoclientprofilepath--uoclientprofilepath"></a>
+#### `UO.ClientProfilePath()` — `UO.ClientProfilePath()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-A#helper-a7ddadfc918f28b2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CurrentProfilePath`](IT-Runtime-Helpers-0#helper-03791d9cd245078e): `bridge.CurrentProfilePath`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "shardpath":
+
+                case "clientprofilepath": return new InjectionValue(bridge.CurrentProfilePath);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-extchangeprofile"></a>
@@ -538,9 +617,9 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-dynamic UO.ExtChangeProfile(object? arg0);
-dynamic UO.ExtChangeProfile(object? arg0, object? arg1);
-dynamic UO.ExtChangeProfile(object? arg0, object? arg1, object? arg2);
+dynamic UO.ExtChangeProfile(object? profileName);
+dynamic UO.ExtChangeProfile(object? profileName, object? shardName);
+dynamic UO.ExtChangeProfile(object? profileName, object? shardName, object? charName);
 ```
 
 Modifica il profilo selezionato per la successiva connessione self-client quando la sessione viene disconnessa.
@@ -548,9 +627,9 @@ Modifica il profilo selezionato per la successiva connessione self-client quando
 <a name="uo-extchangeprofile-parametri"></a>
 ### Parametri
 
-- `ProfileName` — Nome del profilo/personaggio salvato risolto da TryResolveProfileCharacter per il frammento selezionato. Un nome vuoto/sconosciuto dà -4.
-- `ShardName` — Nome del frammento opzionale. Un valore vuoto utilizza CurrentProfile.ServerName, World.ServerName o LastServerName.
-- `CharName` - Nome del carattere opzionale. Un valore vuoto utilizza il nome del profilo salvato.
+- `profileName` — Nome del profilo/personaggio salvato risolto da TryResolveProfileCharacter per il frammento selezionato. Un nome vuoto/sconosciuto dà -4.
+- `shardName` — Nome del frammento opzionale. Un valore vuoto utilizza CurrentProfile.ServerName, World.ServerName o LastServerName.
+- `charName` - Nome del carattere opzionale. Un valore vuoto utilizza il nome del profilo salvato.
 
 <a name="uo-extchangeprofile-valore-restituito"></a>
 ### Valore restituito
@@ -600,8 +679,8 @@ UO.Print(Convert.ToString(status));
 - Un client autonomo disabilitato senza altre violazioni restituisce -4 per un nome vuoto.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var status = UO.ExtChangeProfile("");
     UO.Print(Convert.ToString(status));
@@ -617,7 +696,7 @@ async Task<object?> RunScenarioAsync()
 - Connect viene chiamato solo dopo il codice 0; La risposta del server non è stata ancora confermata.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -634,7 +713,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var status = UO.ExtChangeProfile("ExampleProfile");
         if (Truth(status == 0))
@@ -648,6 +727,104 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-extchangeprofile-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-extchangeprofile-uoextchangeprofileprofilename--uoextchangeprofileany"></a>
+#### `UO.ExtChangeProfile(profileName)` — `UO.ExtChangeProfile(Any)`
+
+**Parametri:** `profileName` (Any)
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-0#helper-01a1be0f4a8d445a).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](IT-Runtime-Helpers-8#helper-8cd1cf66093f5349): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "extchangeprofile":
+
+                {
+
+                    string requestedProfile = Text(0);
+
+                    string requestedShard = arguments.Length > 1 ? Text(1) : string.Empty;
+
+                    string requestedCharacter = arguments.Length > 2 ? Text(2) : string.Empty;
+
+                    return new InjectionValue(bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter));
+
+                }
+```
+
+<a name="uo-extchangeprofile-uoextchangeprofileprofilename-shardname--uoextchangeprofileanyany"></a>
+#### `UO.ExtChangeProfile(profileName, shardName)` — `UO.ExtChangeProfile(Any,Any)`
+
+**Parametri:** `profileName` (Any), `shardName` (Any)
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-0#helper-01a1be0f4a8d445a).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](IT-Runtime-Helpers-8#helper-8cd1cf66093f5349): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "extchangeprofile":
+
+                {
+
+                    string requestedProfile = Text(0);
+
+                    string requestedShard = arguments.Length > 1 ? Text(1) : string.Empty;
+
+                    string requestedCharacter = arguments.Length > 2 ? Text(2) : string.Empty;
+
+                    return new InjectionValue(bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter));
+
+                }
+```
+
+<a name="uo-extchangeprofile-uoextchangeprofileprofilename-shardname-charname--uoextchangeprofileanyanyany"></a>
+#### `UO.ExtChangeProfile(profileName, shardName, charName)` — `UO.ExtChangeProfile(Any,Any,Any)`
+
+**Parametri:** `profileName` (Any), `shardName` (Any), `charName` (Any)
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-0#helper-01a1be0f4a8d445a).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](IT-Runtime-Helpers-8#helper-8cd1cf66093f5349): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "extchangeprofile":
+
+                {
+
+                    string requestedProfile = Text(0);
+
+                    string requestedShard = arguments.Length > 1 ? Text(1) : string.Empty;
+
+                    string requestedCharacter = arguments.Length > 2 ? Text(2) : string.Empty;
+
+                    return new InjectionValue(bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter));
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -727,8 +904,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Le vecchie regole vengono rimosse prima che venga aggiunto il minerale; la ricerca mostra solo la nuova regola con graphic 0x19B9.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GListClear();
     UO.GListSet("bandage", 0x0E21);
@@ -758,7 +935,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Un numero precedentemente letto e mantenuto rimane disponibile dopo che l'elenco viene cancellato. L'elenco contiene già voci 0.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -775,7 +952,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GListClear();
         UO.GListSet("bandage", 0x0E21);
@@ -789,6 +966,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-glistclear-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-glistclear-uoglistclear--uoglistclear"></a>
+#### `UO.GListClear()` — `UO.GListClear()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.GListClear`](IT-Runtime-Helpers-0#helper-0185522eca3ac0ef).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public void GListClear() => globalList.Clear();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-glistget"></a>
@@ -800,7 +1001,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-dynamic UO.GListGet(object? arg0);
+dynamic UO.GListGet(object? nameValue);
 ```
 
 Legge un valore da un elenco temporaneo in base al nome della regola o del contatore.
@@ -868,8 +1069,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - La funzione completa HasEntry scorre i nomi; quindi 0 in elaborato è diverso da mancante. Per le chiavi proprie, qui vengono utilizzati i nomi ASCII.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GListClear();
     UO.GListSet("processed", 0);
@@ -953,6 +1154,41 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-glistget-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-glistget-uoglistgetnamevalue--uoglistgetany"></a>
+#### `UO.GListGet(nameValue)` — `UO.GListGet(Any)`
+
+**Parametri:** `nameValue` (Any)
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.GListGet`](IT-Runtime-Helpers-0#helper-07e0ea2a2ee1cbee).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](IT-Runtime-Helpers-6#helper-62aab63838058ca3): `nameValue.ToString()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GListGet(InjectionValue nameValue)
+
+        {
+
+            string name = nameValue.ToString();
+
+            int index = globalList.FindIndex(pair => pair.Key.Equals(name, StringComparison.OrdinalIgnoreCase));
+
+            return index >= 0 ? globalList[index].Value : InjectionValue.Zero;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-glistposname"></a>
@@ -964,7 +1200,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-string UO.GListPosName(object? arg0);
+string UO.GListPosName(object? index);
 ```
 
 Legge il nome del record in base alla sua posizione per enumerare le regole.
@@ -1033,8 +1269,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - HasEntry restituisce true per un contatore zero registrato e false per un nome mancante.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GListClear();
     UO.GListSet("processed", 0);
@@ -1079,7 +1315,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Ripetendo BANDAGE si modifica l'ortografia del nome in prima posizione; l'oro rimane secondo.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1096,7 +1332,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GListClear();
         UO.GListSet("bandage", 0x0E21);
@@ -1118,6 +1354,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-glistposname-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-glistposname-uoglistposnameindex--uoglistposnameinteger"></a>
+#### `UO.GListPosName(index)` — `UO.GListPosName(Integer)`
+
+**Parametri:** `index` (Integer)
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.GListPosName`](IT-Runtime-Helpers-1#helper-149313f30e67ae7e).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public string GListPosName(int index) => index >= 0 && index < globalList.Count ? globalList[index].Key : string.Empty;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-glistposvalue"></a>
@@ -1129,7 +1389,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-dynamic UO.GListPosValue(object? arg0);
+dynamic UO.GListPosValue(object? index);
 ```
 
 Legge il valore di una voce per posizione, ad esempio graphic, da un elenco precompilato.
@@ -1199,8 +1459,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - La forza bruta cerca la benda graphic nelle regole, non l'oggetto nel mondo; non vengono inviate richieste di gioco.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GListClear();
     UO.GListSet("bandage", 0x0E21);
@@ -1232,7 +1492,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - L'indice 0 esiste, quindi il valore 0 è un contatore valido; controllare il valore per non null sarebbe un errore qui.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1249,7 +1509,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GListClear();
         UO.GListSet("processed", 0);
@@ -1267,6 +1527,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-glistposvalue-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-glistposvalue-uoglistposvalueindex--uoglistposvalueinteger"></a>
+#### `UO.GListPosValue(index)` — `UO.GListPosValue(Integer)`
+
+**Parametri:** `index` (Integer)
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.GListPosValue`](IT-Runtime-Helpers-A#helper-ae7ded435b32a801).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue GListPosValue(int index) => index >= 0 && index < globalList.Count ? globalList[index].Value : InjectionValue.Zero;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-glistset"></a>
@@ -1278,7 +1562,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.GListSet(object? arg0, object? arg1);
+void UO.GListSet(object? nameValue, object? value);
 ```
 
 Scrive un valore denominato in un elenco temporaneo: ad esempio, graphic regole di bottino o contatore di oggetti elaborati.
@@ -1349,8 +1633,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - elaborato inizia con 0. Tre passi incrementano il contatore memorizzato a 3; gli oggetti del gioco non si spostano qui.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GListClear();
     UO.GListSet("processed", 0);
@@ -1372,7 +1656,7 @@ async Task<object?> RunScenarioAsync()
 - modalità - stringa, limite - numero 2. La modalità seleziona il ramo, il numero limita l'elaborazione a due passaggi.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1389,7 +1673,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GListClear();
         UO.GListSet("mode", "inspect");
@@ -1408,6 +1692,49 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-glistset-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-glistset-uoglistsetnamevalue-value--uoglistsetanyany"></a>
+#### `UO.GListSet(nameValue, value)` — `UO.GListSet(Any,Any)`
+
+**Parametri:** `nameValue` (Any), `value` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.GListSet`](IT-Runtime-Helpers-C#helper-c6196ee8d35de5e7).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](IT-Runtime-Helpers-6#helper-62aab63838058ca3): `nameValue.ToString()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public void GListSet(InjectionValue nameValue, InjectionValue value)
+
+        {
+
+            string name = nameValue.ToString();
+
+            int index = globalList.FindIndex(pair => pair.Key.Equals(name, StringComparison.OrdinalIgnoreCase));
+
+            var entry = new KeyValuePair<string, InjectionValue>(name, value);
+
+            if (index >= 0)
+
+                globalList[index] = entry;
+
+            else
+
+                globalList.Add(entry);
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1485,8 +1812,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Le due regole vengono iterate sugli indici 0 e 1; la condizione i < Size non consente l'accesso all'indice 2.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.GListClear();
     UO.GListSet("bandage", 0x0E21);
@@ -1514,7 +1841,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - La sostituzione BANDAGE non aumenta il numero di nomi; prima e dopo La dimensione è 2.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1531,7 +1858,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.GListClear();
         UO.GListSet("bandage", 0x0E21);
@@ -1550,6 +1877,30 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-glistsize-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-glistsize-uoglistsize--uoglistsize"></a>
+#### `UO.GListSize()` — `UO.GListSize()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `int` / `Integer`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.GListSize`](IT-Runtime-Helpers-D#helper-d377d3de4a07781d).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public int GListSize() => globalList.Count;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-geteasyuo"></a>
@@ -1561,7 +1912,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-string UO.GetEasyUO(object? arg0);
+string UO.GetEasyUO(object? number);
 ```
 
 Legge una stringa dal registro Windows dell'utente EasyUO.
@@ -1618,8 +1969,8 @@ UO.Print(value);
 - Una stringa vuota non può contenere alcun valore o contenere testo vuoto memorizzato.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.GetEasyUO(999);
     if (Truth(Len(value) == 0))
@@ -1642,7 +1993,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Il numero definisce il valore del registro, non il serial dell'oggetto.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1659,7 +2010,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var number = 2;
         var value = UO.GetEasyUO(number);
@@ -1668,6 +2019,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-geteasyuo-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-geteasyuo-uogeteasyuonumber--uogeteasyuoany"></a>
+#### `UO.GetEasyUO(number)` — `UO.GetEasyUO(Any)`
+
+**Parametri:** `number` (Any)
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetEasyUO`](IT-Runtime-Helpers-2#helper-205e7a43f3e4400d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetEasyUO`](IT-Runtime-Helpers-8#helper-8487d2f608321491): `bridge.GetEasyUO(NumberConversions.ToInt(number))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(number)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetEasyUO(InjectionValue number) => bridge.GetEasyUO(NumberConversions.ToInt(number));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1680,16 +2057,16 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-string UO.GetGlobal(object? arg0);
-dynamic UO.GetGlobal(object? arg0, object? arg1);
+string UO.GetGlobal(object? name);
+dynamic UO.GetGlobal(object? globalRegion, object? varName);
 ```
 
 <a name="uo-getglobal-parametri"></a>
 ### Parametri
 
 - `name` - Nome in forma abbreviata. Il caso è importante: "Bottino" e "bottino" sono chiavi diverse. Questo non è un percorso di file.
-- `GlobalRegion` - GlobalRegion - etichetta dell'area personalizzata, VarName - nome al suo interno; entrambi vengono convertiti in stringhe. In questa forma, il caso di entrambe le parti non è importante. Le etichette 0 e 1 sono valide, ma NON abilitano la condivisione tra profili e NON selezionano l'archiviazione del server. Non utilizzare il delimitatore di controllo U+001F in questi nomi.
-- `VarName` - GlobalRegion - etichetta dell'area personalizzata, VarName - nome al suo interno; entrambi vengono convertiti in stringhe. In questa forma, il caso di entrambe le parti non è importante. Le etichette 0 e 1 sono valide, ma NON abilitano la condivisione tra profili e NON selezionano l'archiviazione del server. Non utilizzare il delimitatore di controllo U+001F in questi nomi.
+- `globalRegion` - GlobalRegion - etichetta dell'area personalizzata, VarName - nome al suo interno; entrambi vengono convertiti in stringhe. In questa forma, il caso di entrambe le parti non è importante. Le etichette 0 e 1 sono valide, ma NON abilitano la condivisione tra profili e NON selezionano l'archiviazione del server. Non utilizzare il delimitatore di controllo U+001F in questi nomi.
+- `varName` - GlobalRegion - etichetta dell'area personalizzata, VarName - nome al suo interno; entrambi vengono convertiti in stringhe. In questa forma, il caso di entrambe le parti non è importante. Le etichette 0 e 1 sono valide, ma NON abilitano la condivisione tra profili e NON selezionano l'archiviazione del server. Non utilizzare il delimitatore di controllo U+001F in questi nomi.
 
 <a name="uo-getglobal-valore-restituito"></a>
 ### Valore restituito
@@ -1754,8 +2131,8 @@ double Val(object? value) => double.TryParse(Convert.ToString(value), System.Glo
 - Modalità: manuale e raccolta - etichette di aree diverse; modalità - chiave. Leggendo MANUAL/MODE si trova la modalità manuale/modalità. Solo la modalità Nascondi attiva l'abilità Nascondersi; SetGlobal stesso non fa nulla nel gioco.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetGlobal("manual", "mode", "hide");
     UO.SetGlobal("gather", "mode", "idle");
@@ -1835,6 +2212,55 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getglobal-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-getglobal-uogetglobalname--uogetglobalstring"></a>
+#### `UO.GetGlobal(name)` — `UO.GetGlobal(String)`
+
+**Parametri:** `name` (String)
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.State.Globals.GetGlobal`](IT-Runtime-Helpers-6#helper-61d113cb989c02d8).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetGlobal(string name)
+        {
+            lock (globalsLock)
+                return globals.TryGetValue(name, out var value) ? value : "N/A";
+        }
+```
+
+<a name="uo-getglobal-uogetglobalglobalregion-varname--uogetglobalanyany"></a>
+#### `UO.GetGlobal(globalRegion, varName)` — `UO.GetGlobal(Any,Any)`
+
+**Parametri:** `globalRegion` (Any), `varName` (Any)
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-A#helper-a666d9f923c5829a).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "getglobal":
+
+                    return new InjectionValue(state.GlobalVariables.TryGetValue(Text(0) + "\u001F" + Text(1), out string globalValue)
+
+                        ? globalValue : string.Empty);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getprofile"></a>
@@ -1846,7 +2272,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-string UO.GetProfile(object? arg0);
+string UO.GetProfile(object? serial);
 ```
 
 Legge la descrizione del carattere pubblico che il server invia per la finestra Profilo. Utile per leggere note o cercare testo nella descrizione del carattere selezionato. Queste non sono impostazioni del profilo manager.
@@ -1908,8 +2334,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Richiede lasttarget esistente. FindText cerca la parola "Guaritore" con distinzione tra maiuscole e minuscole nel testo libero. Se c'è una corrispondenza, AddObject salva il serial selezionato sotto il nome healerNote. Questa è una nota dell'utente, non una prova della professione NPC.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (!(Truth(UO.Exists("lasttarget"))))
     {
@@ -1942,7 +2368,7 @@ int FindText(int start, object? text, object? value)
 - L'intera funzione HasPublicNote è riportata di seguito. Verifica l'esistenza di un oggetto e di una sottostringa, restituendo true/false. "Gilda" - testo dimostrativo; una risposta vuota non conferma l'assenza di tale record sul server.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1959,7 +2385,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(HasPublicNote("lasttarget", "Guild")))
         {
@@ -1988,6 +2414,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getprofile-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-getprofile-uogetprofileserial--uogetprofileany"></a>
+#### `UO.GetProfile(serial)` — `UO.GetProfile(Any)`
+
+**Parametri:** `serial` (Any)
+
+**Risultato:** `string` / `String`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](IT-Runtime-Helpers-B#helper-b2188aa159bbcf8f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetProfile`](IT-Runtime-Helpers-5#helper-5990082e102ee666): `bridge.GetProfile(GetObject(serial))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(serial)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public string GetProfile(InjectionValue serial) => bridge.GetProfile(GetObject(serial));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2057,8 +2509,8 @@ UO.LoadHotkeys();
 - LoadHotkeys chiama _world.Macros.Load tramite Invoke. La tabella macro corrente viene sostituita con i dati del profilo locale.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.ProfileName());
     UO.LoadHotkeys();
@@ -2074,7 +2526,7 @@ async Task<object?> RunScenarioAsync()
 - Modifica o visualizza solo i dati locali specificati. Questo comando non ha la conferma del server.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2091,7 +2543,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.LoadHotkeys();
         UO.Print("Macros loaded");
@@ -2099,6 +2551,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-loadhotkeys-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-loadhotkeys-uoloadhotkeys--uoloadhotkeys"></a>
+#### `UO.LoadHotkeys()` — `UO.LoadHotkeys()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-2#helper-28cf5f8d3d289284).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LoadHotkeys`](IT-Runtime-Helpers-F#helper-f64758d6b573bfc5): `bridge.LoadHotkeys()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "loadhotkeys": bridge.LoadHotkeys(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2169,8 +2646,8 @@ UO.Print(value);
 - ExecuteClientApiCompatibility restituisce bridge.ProfileName senza modificare la selezione del profilo o del server.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.ProfileName();
     if (Truth(Len(value) > 0))
@@ -2193,7 +2670,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Legge lo stato locale attuale. Non esiste alcun pacchetto, destinazione o aggiornamento automatico; le singole letture possono vedere stati diversi.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2210,7 +2687,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.ProfileName();
         UO.Wait(500);
@@ -2220,6 +2697,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-profilename-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-profilename-uoprofilename--uoprofilename"></a>
+#### `UO.ProfileName()` — `UO.ProfileName()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-F#helper-f388616b2852ce1d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ProfileName`](IT-Runtime-Helpers-A#helper-afe83dff6caaf76f): `bridge.ProfileName`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "profilename": return new InjectionValue(bridge.ProfileName);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2290,8 +2792,8 @@ UO.Print(value);
 - ExecuteClientApiCompatibility restituisce bridge.ShardName senza modificare la selezione del profilo o del server.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.ProfileShardName();
     if (Truth(Len(value) > 0))
@@ -2314,7 +2816,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Legge lo stato locale attuale. Non esiste alcun pacchetto, destinazione o aggiornamento automatico; le singole letture possono vedere stati diversi.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2331,7 +2833,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.ProfileShardName();
         UO.Wait(500);
@@ -2341,6 +2843,33 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-profileshardname-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-profileshardname-uoprofileshardname--uoprofileshardname"></a>
+#### `UO.ProfileShardName()` — `UO.ProfileShardName()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `dynamic` / `Any`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-A#helper-af6cc269e52fb6a8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](IT-Runtime-Helpers-5#helper-5684d2f5dc1b72c2): `bridge.ShardName`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "shardname":
+
+                case "profileshardname": return new InjectionValue(bridge.ShardName);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2354,7 +2883,7 @@ class ScriptScenario
 
 ```csharp
 void UO.ReqProfile();
-void UO.ReqProfile(object? arg0);
+void UO.ReqProfile(object? mobile);
 ```
 
 Stampa il testo del profilo conosciuto del personaggio.
@@ -2411,8 +2940,8 @@ UO.ReqProfile();
 - ExecuteLegacyManualAlias chiama GetProfile, quindi SystemMessage. Bridge.GetProfile invia RequestProfile, quindi fino a 3 secondi controlla CharacterPanels.Profile.CurrentText con pause 25 ms. Il testo già esistente può essere restituito immediatamente; con timeout visualizza un messaggio e fornisce una riga vuota. Questo comando stampa il testo ma non lo restituisce.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ReqProfile("self");
     return null;
@@ -2427,7 +2956,7 @@ async Task<object?> RunScenarioAsync()
 - Per il valore string utilizzare UO.GetProfile. La presenza di testo non è una prova dell'avvenuta ridenominazione o dello stato del personaggio.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2444,7 +2973,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.GetSerial("lasttarget");
         if (Truth(UO.Exists(id)))
@@ -2458,6 +2987,58 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-reqprofile-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-reqprofile-uoreqprofile--uoreqprofile"></a>
+#### `UO.ReqProfile()` — `UO.ReqProfile()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-0#helper-0e597eef8a2f6657).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](IT-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget")))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](IT-Runtime-Helpers-B#helper-b2188aa159bbcf8f): `GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget"))`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "reqprofile":
+
+                    SystemMessage(GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget")));
+
+                    break;
+```
+
+<a name="uo-reqprofile-uoreqprofilemobile--uoreqprofileany"></a>
+#### `UO.ReqProfile(mobile)` — `UO.ReqProfile(Any)`
+
+**Parametri:** `mobile` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-0#helper-0e597eef8a2f6657).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](IT-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget")))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](IT-Runtime-Helpers-B#helper-b2188aa159bbcf8f): `GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget"))`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "reqprofile":
+
+                    SystemMessage(GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget")));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2527,8 +3108,8 @@ UO.ResetProfile();
 - ResetProfile chiama ProfileManager.ResetCurrentProfileToDefault; se non c'è nessun profilo attivo, viene visualizzato un errore. Modifica le impostazioni locali, pertanto i valori utente salvati potrebbero andare persi.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.ProfileName());
     UO.ResetProfile();
@@ -2544,7 +3125,7 @@ async Task<object?> RunScenarioAsync()
 - Modifica o visualizza solo i dati locali specificati. Questo comando non ha la conferma del server.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2561,7 +3142,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ResetProfile();
         UO.SaveConfig();
@@ -2569,6 +3150,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-resetprofile-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-resetprofile-uoresetprofile--uoresetprofile"></a>
+#### `UO.ResetProfile()` — `UO.ResetProfile()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-C#helper-c9cec2dc5efa45f3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResetProfile`](IT-Runtime-Helpers-0#helper-0b4cbedf06f0c46b): `bridge.ResetProfile()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "resetprofile": bridge.ResetProfile(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2638,8 +3244,8 @@ UO.SaveConfig();
 - SaveConfig chiama ProfileManager.SaveCurrentProfile tramite Invoke. Il comando scrive le impostazioni del profilo locale; il sentiero si prende da ProfileManager.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.ProfileName());
     UO.SaveConfig();
@@ -2655,7 +3261,7 @@ async Task<object?> RunScenarioAsync()
 - Modifica o visualizza solo i dati locali specificati. Questo comando non ha la conferma del server.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2672,7 +3278,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SaveConfig();
         UO.Print(UO.ShardPath());
@@ -2680,6 +3286,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-saveconfig-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-saveconfig-uosaveconfig--uosaveconfig"></a>
+#### `UO.SaveConfig()` — `UO.SaveConfig()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.SaveConfig`](IT-Runtime-Helpers-D#helper-d550dc34614cab80).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SaveConfig`](IT-Runtime-Helpers-5#helper-5a556197256f5342): `bridge.SaveConfig()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public void SaveConfig() => bridge.SaveConfig();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2749,8 +3380,8 @@ UO.SaveHotkeys();
 - SaveHotkeys chiama _world.Macros.Save tramite Invoke. Viene salvata la tabella macro locale del profilo corrente.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.ProfileName());
     UO.SaveHotkeys();
@@ -2766,7 +3397,7 @@ async Task<object?> RunScenarioAsync()
 - Modifica o visualizza solo i dati locali specificati. Questo comando non ha la conferma del server.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2783,7 +3414,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SaveHotkeys();
         UO.LoadHotkeys();
@@ -2791,6 +3422,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-savehotkeys-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-savehotkeys-uosavehotkeys--uosavehotkeys"></a>
+#### `UO.SaveHotkeys()` — `UO.SaveHotkeys()`
+
+**Parametri:** Nessun parametro.
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-3#helper-3a60414d2527c7fc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SaveHotkeys`](IT-Runtime-Helpers-A#helper-a3639fbb024ad35f): `bridge.SaveHotkeys()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "savehotkeys": bridge.SaveHotkeys(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2803,7 +3459,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.Set(object? arg0, object? arg1);
+void UO.Set(object? name, object? value);
 ```
 
 Modifica una delle tre impostazioni legacy.
@@ -2813,7 +3469,6 @@ Modifica una delle tre impostazioni legacy.
 
 - `name` — Stringa senza distinzione tra maiuscole e minuscole: "finddistance", "grabdelay" o "equipfordress". Il nome sconosciuto viene silenziosamente ignorato.
 - `value` - int o double/0x-testo. Per la stringa forma TryStr2Int; il testo errato diventa 0, non un errore.
-- `valueStr` - int o double/0x-testo. Per la stringa forma TryStr2Int; il testo errato diventa 0, non un errore.
 
 <a name="uo-set-valore-restituito"></a>
 ### Valore restituito
@@ -2862,8 +3517,8 @@ UO.Set("finddistance", 10);
 - finddistance chiama bridge.SetFindDistance, grabdelay chiama bridge.SetGrabDelay, equipfordress assegna state.UseEquipForDress. Queste sono tre impostazioni separate; Non esiste un setter universale per proprietà arbitrarie.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Set("grabdelay", "250");
     return null;
@@ -2878,7 +3533,7 @@ async Task<object?> RunScenarioAsync()
 - Il valore della stringa viene prima convertito TryStr2Int con fallback=0. Pertanto, un errore di battitura potrebbe scrivere 0 nell'impostazione riconosciuta. Set stesso non cerca oggetti e non cambia vestiti.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2895,7 +3550,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Set("equipfordress", 1);
         UO.Print(UO.FindDistance());
@@ -2903,6 +3558,86 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-set-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-set-uosetname-value--uosetstringinteger"></a>
+#### `UO.Set(name, value)` — `UO.Set(String,Integer)`
+
+**Parametri:** `name` (String), `value` (Integer/String)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.Set`](IT-Runtime-Helpers-4#helper-4024f7cce074d2cc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindDistance`](IT-Runtime-Helpers-9#helper-9e86f2c1751a8fb7): `bridge.SetFindDistance(value)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGrabDelay`](IT-Runtime-Helpers-9#helper-99c1232bc8992938): `bridge.SetGrabDelay(value)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public void Set(string name, int value)
+
+        {
+
+            if (name.Equals("finddistance", StringComparison.OrdinalIgnoreCase))
+
+            {
+
+                bridge.SetFindDistance(value);
+
+            }
+
+            else if (name.Equals("grabdelay", StringComparison.OrdinalIgnoreCase))
+
+            {
+
+                bridge.SetGrabDelay(value);
+
+            }
+
+            else if (name.Equals("equipfordress", StringComparison.OrdinalIgnoreCase))
+
+            {
+
+                state.UseEquipForDress = value;
+
+            }
+
+        }
+```
+
+<a name="uo-set-uosetname-value--uosetstringstring"></a>
+#### `UO.Set(name, value)` — `UO.Set(String,String)`
+
+**Parametri:** `name` (String), `value` (Integer/String)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.Set`](IT-Runtime-Helpers-A#helper-ae035b8db8f18f06).
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](IT-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(valueStr, out var value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Set`](IT-Runtime-Helpers-4#helper-4024f7cce074d2cc): `Set(name, valueInt)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public void Set(string name, string valueStr)
+
+        {
+
+            int valueInt = NumberConversions.TryStr2Int(valueStr, out var value) ? value : 0;
+
+            Set(name, valueInt);
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2915,7 +3650,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.SetDefault(object? arg0, object? arg1);
+void UO.SetDefault(object? name, object? @object);
 ```
 
 Salva l'alias denominato serial nello stato di runtime.
@@ -2974,8 +3709,8 @@ UO.SetDefault("manualObject", UO.Self());
 - ExecuteLegacyManualAlias chiama state.Objects.Set(Text(0),Arg(1)). Non esiste una scelta interattiva; l'esistenza di serial non è verificata.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetDefault("manualBag", UO.Backpack());
     UO.Print(UO.GetSerial("manualBag"));
@@ -2991,7 +3726,7 @@ async Task<object?> RunScenarioAsync()
 - Si tratta della registrazione del nome dell'oggetto, non del ripristino del profilo o della modifica di tutte le impostazioni sui valori predefiniti. Nelle chiamate successive l'alias viene nuovamente risolto.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3008,7 +3743,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var id = UO.GetSerial("lasttarget");
         if (Truth(UO.Exists(id)))
@@ -3024,6 +3759,37 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setdefault-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-setdefault-uosetdefaultname-object--uosetdefaultanyany"></a>
+#### `UO.SetDefault(name, object)` — `UO.SetDefault(Any,Any)`
+
+**Parametri:** `name` (Any), `object` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-1#helper-1d212f3bf5c64e7c).
+- [`InjectionScript.Runtime.State.RuntimeDictionary.Set`](IT-Runtime-Helpers-7#helper-7a1287893d4f497e): `state.Objects.Set(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](IT-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(1)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "setdefault":
+
+                    if (arguments.Length > 1) state.Objects.Set(Text(0), Arg(1));
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-seteasyuo"></a>
@@ -3035,7 +3801,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.SetEasyUO(object? arg0, object? arg1);
+void UO.SetEasyUO(object? number, object? value);
 ```
 
 Scrive un valore stringa nel registro di Windows EasyUO.
@@ -3093,8 +3859,8 @@ UO.SetEasyUO(9001, "manual-example");
 - Su Windows, apre/crea HKCU\Software\EasyUO con permesso di scrittura, SetValue(decimalNumber,valore,RegistryValueKind.String). Su altri sistemi operativi visualizza un messaggio e non lo registra.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetEasyUO(9001, "");
     return null;
@@ -3109,7 +3875,7 @@ async Task<object?> RunScenarioAsync()
 - Si tratta di una voce permanente esterna nel registro dell'utente corrente, senza ambito runtime globale e non con il gioco serial. Gli errori di accesso al registro non vengono nascosti da questa funzione.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3126,7 +3892,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SetEasyUO(9001, "manual-example");
         UO.Print(UO.GetEasyUO(9001));
@@ -3134,6 +3900,35 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-seteasyuo-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-seteasyuo-uoseteasyuonumber-value--uoseteasyuoanyany"></a>
+#### `UO.SetEasyUO(number, value)` — `UO.SetEasyUO(Any,Any)`
+
+**Parametri:** `number` (Any), `value` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetEasyUO`](IT-Runtime-Helpers-A#helper-a3c6ad4e4efe6b33).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetEasyUO`](IT-Runtime-Helpers-5#helper-52a91cc86def7a37): `bridge.SetEasyUO(NumberConversions.ToInt(number), value.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(number)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](IT-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetEasyUO(InjectionValue number, InjectionValue value)
+
+            => bridge.SetEasyUO(NumberConversions.ToInt(number), value.ToString());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3146,8 +3941,8 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.SetGlobal(object? arg0, object? arg1);
-void UO.SetGlobal(object? arg0, object? arg1, object? arg2);
+void UO.SetGlobal(object? name, object? value);
+void UO.SetGlobal(object? globalRegion, object? varName, object? varValue);
 ```
 
 Scrive un'impostazione dello script con nome per la lettura successiva tramite UO.GetGlobal. Una voce ripetuta sostituisce il valore della stessa chiave.
@@ -3156,8 +3951,8 @@ Scrive un'impostazione dello script con nome per la lettura successiva tramite U
 ### Parametri
 
 - `name` - Nome in forma abbreviata. Il caso è importante: "Bottino" e "bottino" sono chiavi diverse. Questo non è un percorso di file.
-- `GlobalRegion` - GlobalRegion - etichetta dell'area personalizzata, VarName - nome al suo interno; entrambi vengono convertiti in stringhe. In questa forma, il caso di entrambe le parti non è importante. Le etichette 0 e 1 sono valide, ma NON abilitano la condivisione tra profili e NON selezionano l'archiviazione del server. Non utilizzare il delimitatore di controllo U+001F in questi nomi.
-- `VarName` - GlobalRegion - etichetta dell'area personalizzata, VarName - nome al suo interno; entrambi vengono convertiti in stringhe. In questa forma, il caso di entrambe le parti non è importante. Le etichette 0 e 1 sono valide, ma NON abilitano la condivisione tra profili e NON selezionano l'archiviazione del server. Non utilizzare il delimitatore di controllo U+001F in questi nomi.
+- `globalRegion` - GlobalRegion - etichetta dell'area personalizzata, VarName - nome al suo interno; entrambi vengono convertiti in stringhe. In questa forma, il caso di entrambe le parti non è importante. Le etichette 0 e 1 sono valide, ma NON abilitano la condivisione tra profili e NON selezionano l'archiviazione del server. Non utilizzare il delimitatore di controllo U+001F in questi nomi.
+- `varName` - GlobalRegion - etichetta dell'area personalizzata, VarName - nome al suo interno; entrambi vengono convertiti in stringhe. In questa forma, il caso di entrambe le parti non è importante. Le etichette 0 e 1 sono valide, ma NON abilitano la condivisione tra profili e NON selezionano l'archiviazione del server. Non utilizzare il delimitatore di controllo U+001F in questi nomi.
 
 <a name="uo-setglobal-valore-restituito"></a>
 ### Valore restituito
@@ -3219,8 +4014,8 @@ double Val(object? value) => double.TryParse(Convert.ToString(value), System.Glo
 - Modalità: manuale e raccolta - etichette di aree diverse; modalità - chiave. Leggendo MANUAL/MODE si trova la modalità manuale/modalità. Solo la modalità Nascondi attiva l'abilità Nascondersi; SetGlobal stesso non fa nulla nel gioco.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetGlobal("manual", "mode", "idle");
     UO.SetGlobal("gather", "mode", "hide");
@@ -3301,6 +4096,89 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setglobal-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-setglobal-uosetglobalname-value--uosetglobalstringdecimal"></a>
+#### `UO.SetGlobal(name, value)` — `UO.SetGlobal(String,Decimal)`
+
+**Parametri:** `name` (String), `value` (Decimal/Integer/String)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.State.Globals.SetGlobal`](IT-Runtime-Helpers-9#helper-98cdec48a161e9fc).
+- [`InjectionScript.Runtime.State.Globals.SetGlobal`](IT-Runtime-Helpers-E#helper-e96b85587a5d39f9): `SetGlobal(name, value.ToString())`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetGlobal(string name, double value) => SetGlobal(name, value.ToString());
+```
+
+<a name="uo-setglobal-uosetglobalname-value--uosetglobalstringinteger"></a>
+#### `UO.SetGlobal(name, value)` — `UO.SetGlobal(String,Integer)`
+
+**Parametri:** `name` (String), `value` (Decimal/Integer/String)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.State.Globals.SetGlobal`](IT-Runtime-Helpers-8#helper-8e4e8203568b126e).
+- [`InjectionScript.Runtime.State.Globals.SetGlobal`](IT-Runtime-Helpers-E#helper-e96b85587a5d39f9): `SetGlobal(name, value.ToString())`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetGlobal(string name, int value) => SetGlobal(name, value.ToString());
+```
+
+<a name="uo-setglobal-uosetglobalname-value--uosetglobalstringstring"></a>
+#### `UO.SetGlobal(name, value)` — `UO.SetGlobal(String,String)`
+
+**Parametri:** `name` (String), `value` (Decimal/Integer/String)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.State.Globals.SetGlobal`](IT-Runtime-Helpers-E#helper-e96b85587a5d39f9).
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetGlobal(string name, string value)
+        {
+            lock (globalsLock)
+                globals[name] = value;
+        }
+```
+
+<a name="uo-setglobal-uosetglobalglobalregion-varname-varvalue--uosetglobalanyanyany"></a>
+#### `UO.SetGlobal(globalRegion, varName, varValue)` — `UO.SetGlobal(Any,Any,Any)`
+
+**Parametri:** `globalRegion` (Any), `varName` (Any), `varValue` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-F#helper-fdb48d3c8e2796ee).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+case "setglobal":
+
+                    state.GlobalVariables[Text(0) + "\u001F" + Text(1)] = Text(2);
+
+                    return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setmulpath"></a>
@@ -3312,7 +4190,7 @@ class ScriptScenario
 ### Firme C#
 
 ```csharp
-void UO.SetMulPath(object? arg0);
+void UO.SetMulPath(object? pathValue);
 ```
 
 Salva la stringa del percorso mulPath in fase di esecuzione.
@@ -3369,8 +4247,8 @@ UO.SetMulPath("C:\\Ultima Online");
 - Assegna mulPath = ToString o la stringa vuota. Il file non si apre, i dati della mappa non vengono ricaricati e la disponibilità del percorso non viene verificata da questa funzione.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetMulPath("");
     return null;
@@ -3385,7 +4263,7 @@ async Task<object?> RunScenarioAsync()
 - Questo è l'archivio di compatibilità del runtime corrente. Non sono presenti consumatori nel progetto privato mulPath/showZ; la modifica non ricarica le risorse né modifica la visualizzazione dell'altezza.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3402,7 +4280,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyValue("C:\\Ultima Online");
         return null;
@@ -3414,3 +4292,28 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setmulpath-implementazione-del-comando"></a>
+### Implementazione del comando
+
+C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
+
+<a name="uo-setmulpath-uosetmulpathpathvalue--uosetmulpathany"></a>
+#### `UO.SetMulPath(pathValue)` — `UO.SetMulPath(Any)`
+
+**Parametri:** `pathValue` (Any)
+
+**Risultato:** `void` / `Unit`.
+
+**Durante la chiamata:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetMulPath`](IT-Runtime-Helpers-4#helper-4dc7a96757270342).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](IT-Runtime-Helpers-6#helper-62aab63838058ca3): `pathValue.ToString()`.
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public void SetMulPath(InjectionValue pathValue) => mulPath = pathValue.ToString() ?? string.Empty;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

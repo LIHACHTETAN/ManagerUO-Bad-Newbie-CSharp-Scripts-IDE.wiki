@@ -142,8 +142,8 @@ UO.CancelTarget();
 - 在設定新目標之前，舊的答案將會被刪除。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.CancelTarget();
     UO.WaitTargetXYZ(1445, 1690, 0);
@@ -194,6 +194,54 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-canceltarget-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-canceltarget-uocanceltarget--uocanceltarget"></a>
+#### `UO.CancelTarget()` — `UO.CancelTarget()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.CancelTarget`](ZH-TW-Runtime-Helpers-1#helper-114c01138961e82b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWaitTargetQueue`](ZH-TW-Runtime-Helpers-6#helper-645bfb722a27829f): `bridge.GetWaitTargetQueue()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsTargeting`](ZH-TW-Runtime-Helpers-A#helper-a46e9004df627c9d): `bridge.IsTargeting()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelTarget`](ZH-TW-Runtime-Helpers-9#helper-9022a5fcc749b807): `bridge.CancelTarget()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("Targeting cancelled")`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void CancelTarget()
+
+        {
+
+            var waitTargetQueue = bridge.GetWaitTargetQueue();
+
+            if (waitTargetQueue.Length > 0 || bridge.IsTargeting() != 0)
+
+            {
+
+                bridge.CancelTarget();
+
+                SystemMessage("Targeting cancelled");
+
+            }
+
+            else
+
+                SystemMessage("Error: no target to cancel");
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -267,8 +315,8 @@ UO.CancelWaitTarget();
 - 在設定新目標之前，舊的答案將會被刪除。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.CancelWaitTarget();
     UO.WaitTargetXYZ(1445, 1690, 0);
@@ -319,6 +367,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-cancelwaittarget-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-cancelwaittarget-uocancelwaittarget--uocancelwaittarget"></a>
+#### `UO.CancelWaitTarget()` — `UO.CancelWaitTarget()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-8#helper-8a41c22f02754ec9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelWaitTarget`](ZH-TW-Runtime-Helpers-D#helper-d2b93e82972cdefd): `bridge.CancelWaitTarget()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "cancelwaittarget": bridge.CancelWaitTarget(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -407,8 +480,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ClientTargetResponsePresent 給出1，但陣列的長度為0。在未檢查長度的情況下請勿訪問結果[0]。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClientRequestObjectTarget();
     UO.CancelTarget();
@@ -433,7 +506,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 回應包含五個欄位；serial 在結果[0]中。超时和取消不会产生可用的serial。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -450,7 +523,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClientRequestObjectTarget();
         if (UO.WaitForClientTargetResponse(5000) == 0)
@@ -465,6 +538,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clientrequestobjecttarget-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-clientrequestobjecttarget-uoclientrequestobjecttarget--uoclientrequestobjecttarget"></a>
+#### `UO.ClientRequestObjectTarget()` — `UO.ClientRequestObjectTarget()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-8#helper-80310dd9ab0dcfee).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestClientTarget`](ZH-TW-Runtime-Helpers-2#helper-2468e7f368bf3a7c): `bridge.RequestClientTarget(false)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "clientrequestobjecttarget": bridge.RequestClientTarget(false); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -549,8 +647,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 對於單元格，X/Y/Z 位於字段2/3/4 中。全球商店字串； graphic 和 serial 不取代此處的座標。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClientRequestTileTarget();
     if (UO.WaitForClientTargetResponse(5000) == 0)
@@ -606,6 +704,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clientrequesttiletarget-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-clientrequesttiletarget-uoclientrequesttiletarget--uoclientrequesttiletarget"></a>
+#### `UO.ClientRequestTileTarget()` — `UO.ClientRequestTileTarget()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-D#helper-d4ab0f2e13bebcc3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestClientTarget`](ZH-TW-Runtime-Helpers-2#helper-2468e7f368bf3a7c): `bridge.RequestClientTarget(true)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "clientrequesttiletarget": bridge.RequestClientTarget(true); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -692,8 +815,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 類型、座標和 serial 是單獨的字段。該數組中沒有靜態層索引。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClientRequestTileTarget();
     if (Truth(UO.WaitForClientTargetResponse(5000)))
@@ -722,7 +845,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ClientTargetResponsePresent 給出1，但陣列的長度為0。在未檢查長度的情況下請勿訪問結果[0]。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -739,7 +862,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClientRequestObjectTarget();
         UO.CancelTarget();
@@ -756,6 +879,33 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clienttargetresponse-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-clienttargetresponse-uoclienttargetresponse--uoclienttargetresponse"></a>
+#### `UO.ClientTargetResponse()` — `UO.ClientTargetResponse()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-3#helper-3c581e99cee5b27f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientTargetResponse`](ZH-TW-Runtime-Helpers-D#helper-d974c43074e2aa90): `bridge.ClientTargetResponse()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "clienttargetresponse":
+
+                    return new InjectionValue(bridge.ClientTargetResponse().Select(value => new InjectionValue(value)).ToArray());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -837,8 +987,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 檢查響應的準備及其內容。屬性 1 不是 serial 物件。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClientRequestObjectTarget();
     if (UO.WaitForClientTargetResponse(5000) == 0)
@@ -898,6 +1048,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-clienttargetresponsepresent-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-clienttargetresponsepresent-uoclienttargetresponsepresent--uoclienttargetresponsepresent"></a>
+#### `UO.ClientTargetResponsePresent()` — `UO.ClientTargetResponsePresent()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-03a6165886209873).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientTargetResponsePresent`](ZH-TW-Runtime-Helpers-8#helper-8f06eadea671866c): `bridge.ClientTargetResponsePresent()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "clienttargetresponsepresent": return new InjectionValue(bridge.ClientTargetResponsePresent());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1004,7 +1179,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 沒有遊標的佇列和沒有佇列的遊標都是可以的；這些值不可互換。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1021,7 +1196,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.Print("Queued: " + Convert.ToString(UO.IsWaitTargetActive()));
         UO.Print("Cursor: " + Convert.ToString(UO.TargetPresent()));
@@ -1029,6 +1204,31 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-iswaittargetactive-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-iswaittargetactive-uoiswaittargetactive--uoiswaittargetactive"></a>
+#### `UO.IsWaitTargetActive()` — `UO.IsWaitTargetActive()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-7#helper-78ff6b4281589647).
+- [`InjectionScript.Runtime.InjectionApiUO.Waiting`](ZH-TW-Runtime-Helpers-E#helper-e1bada92fcb5c152): `Waiting()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "iswaittargetactive": return new InjectionValue(Waiting());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1104,8 +1304,8 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 - id — 已儲存serial。 Exists 檢查GetX/GetY 之前是否存在物件。保存的座標和當前座標可能有所不同。使用serial=0，範例會列印所選點，但0本身並不證明該點已被選擇。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.LastTarget();
     var x = UO.LastTargetX();
@@ -1130,7 +1330,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 最小值/最大值指定助手結果的可接受範圍，而不是API參數。助手已完全定義； -1是它自己超出範圍的標誌。對於 ID，檢查儲存任何非零 serial，包括最高有效位，而不是範圍。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1147,7 +1347,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTargetValue();
         UO.Print("Checked value: " + Convert.ToString(value));
@@ -1168,6 +1368,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lasttarget-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-lasttarget-uolasttarget--uolasttarget"></a>
+#### `UO.LastTarget()` — `UO.LastTarget()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#helper-943919f6cf2f615d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](ZH-TW-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "lasttarget": return new InjectionValue(bridge.LastTarget);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1241,8 +1466,8 @@ UO.Print("Saved value: " + Convert.ToString(value));
 - id — 已儲存serial。 Exists 檢查GetX/GetY 之前是否存在物件。保存的座標和當前座標可能有所不同。使用serial=0，範例會列印所選點，但0本身並不證明該點已被選擇。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.LastTarget();
     var x = UO.LastTargetX();
@@ -1267,7 +1492,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 最小值/最大值指定助手結果的可接受範圍，而不是API參數。助手已完全定義； -1是它自己超出範圍的標誌。對於 ID，檢查儲存任何非零 serial，包括最高有效位，而不是範圍。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1284,7 +1509,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTargetValue(0, 65535);
         UO.Print("Checked value: " + Convert.ToString(value));
@@ -1305,6 +1530,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lasttargetx-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-lasttargetx-uolasttargetx--uolasttargetx"></a>
+#### `UO.LastTargetX()` — `UO.LastTargetX()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.LastTargetX`](ZH-TW-Runtime-Helpers-A#helper-a7aa0244cda16d72).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](ZH-TW-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](ZH-TW-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int LastTargetX() => bridge is ITargetSnapshotBridge snapshot ? snapshot.LastTargetX : bridge.GetX(bridge.LastTarget);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1378,8 +1629,8 @@ UO.Print("Saved value: " + Convert.ToString(value));
 - id — 已儲存serial。 Exists 檢查GetX/GetY 之前是否存在物件。保存的座標和當前座標可能有所不同。使用serial=0，範例會列印所選點，但0本身並不證明該點已被選擇。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var id = UO.LastTarget();
     var x = UO.LastTargetX();
@@ -1404,7 +1655,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 最小值/最大值指定助手結果的可接受範圍，而不是API參數。助手已完全定義； -1是它自己超出範圍的標誌。對於 ID，檢查儲存任何非零 serial，包括最高有效位，而不是範圍。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1421,7 +1672,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var value = ReadTargetValue(0, 65535);
         UO.Print("Checked value: " + Convert.ToString(value));
@@ -1443,6 +1694,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lasttargety-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-lasttargety-uolasttargety--uolasttargety"></a>
+#### `UO.LastTargetY()` — `UO.LastTargetY()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.LastTargetY`](ZH-TW-Runtime-Helpers-1#helper-15518b60f8a79430).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](ZH-TW-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](ZH-TW-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int LastTargetY() => bridge is ITargetSnapshotBridge snapshot ? snapshot.LastTargetY : bridge.GetY(bridge.LastTarget);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-lasttile"></a>
@@ -1455,7 +1732,7 @@ class ScriptScenario
 
 ```csharp
 string UO.LastTile();
-int UO.LastTile(object? arg0);
+int UO.LastTile(object? index);
 ```
 
 讀取最後儲存的圖塊目標。
@@ -1512,8 +1789,8 @@ UO.Print(UO.LastTile());
 - NormalizeLastTile 將缺少的欄位補充為四個。該行不包含map/hue/serial。值 0 可以表示真實的 graphic/座標或無字段。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Print(UO.LastTile(1));
     UO.Print(UO.LastTile(2));
@@ -1530,7 +1807,7 @@ async Task<object?> RunScenarioAsync()
 - 此指令僅讀取已儲存的圖塊目標；不建立目標或選擇新儲存格。 WaitTargetTile("lasttile") 使用單獨的記錄存在檢查。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1547,7 +1824,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var graphic = UO.LastTile(0);
         var x = UO.LastTile(1);
@@ -1558,6 +1835,76 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-lasttile-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-lasttile-uolasttile--uolasttile"></a>
+#### `UO.LastTile()` — `UO.LastTile()`
+
+**參數:** 沒有參數。
+
+**結果:** `string` / `String`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.LastTile`](ZH-TW-Runtime-Helpers-E#helper-ef038c5ed03de882).
+- [`InjectionScript.Runtime.InjectionApiUO.NormalizeLastTile`](ZH-TW-Runtime-Helpers-9#helper-9d362ea67928a55f): `NormalizeLastTile(bridge.LastTile())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTile`](ZH-TW-Runtime-Helpers-6#helper-6b1024548571bd2e): `bridge.LastTile()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public string LastTile()
+
+        {
+
+            int[] tileInfo = NormalizeLastTile(bridge.LastTile());
+
+
+
+            return $"{tileInfo[0]} {tileInfo[1]} {tileInfo[2]} {tileInfo[3]}";
+
+        }
+```
+
+<a name="uo-lasttile-uolasttileindex--uolasttileany"></a>
+#### `UO.LastTile(index)` — `UO.LastTile(Any)`
+
+**參數:** `index` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.LastTile`](ZH-TW-Runtime-Helpers-A#helper-a1e741a1e7ef9294).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.NormalizeLastTile`](ZH-TW-Runtime-Helpers-9#helper-9d362ea67928a55f): `NormalizeLastTile(bridge?.LastTile())`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int LastTile(InjectionValue index)
+
+        {
+
+            var i = NumberConversions.ToInt(index);
+
+            if (i < 0 || i > 3)
+
+                return 0;
+
+
+
+            return NormalizeLastTile(bridge?.LastTile())[i];
+
+
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1571,9 +1918,9 @@ class ScriptScenario
 
 ```csharp
 void UO.Target();
-void UO.Target(object? arg0);
-void UO.Target(object? arg0, object? arg1);
-void UO.Target(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+void UO.Target(object? @object);
+void UO.Target(object? targetKey, object? target);
+void UO.Target(object? targetKey, object? target, object? targetType, object? @type, object? x, object? y, object? z);
 ```
 
 取消/設定預期目標或發送明確的目標資料包。
@@ -1641,8 +1988,8 @@ UO.Target();
 - 沒有/只有一個參數的表單沿著 ExecuteLegacyManualAlias 並控制佇列。 2/7 形式直接呼叫Target 並發送一個Send_TargetObject，而不是下一個目標的佇列。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.TargetPresent()))
     {
@@ -1663,7 +2010,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - Bridge.Target 不檢查活動遊標/匹配targetKey；透過當前ID。不要使用先前請求中的舊密鑰。該調用不會等待伺服器接受。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1680,7 +2027,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.TargetPresent()))
         {
@@ -1694,6 +2041,199 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-target-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-target-uotarget--uotarget"></a>
+#### `UO.Target()` — `UO.Target()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-4#helper-42d2b3d13c72f52c).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](ZH-TW-Runtime-Helpers-2#helper-2ffb92e92dd69aeb): `WaitTargetObject(arguments[0].ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.CancelTarget`](ZH-TW-Runtime-Helpers-1#helper-114c01138961e82b): `CancelTarget()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "target":
+
+                    if (arguments.Length > 0) WaitTargetObject(arguments[0].ToString());
+
+                    else CancelTarget();
+
+                    break;
+```
+
+<a name="uo-target-uotargetobject--uotargetany"></a>
+#### `UO.Target(object)` — `UO.Target(Any)`
+
+**參數:** `object` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-4#helper-42d2b3d13c72f52c).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](ZH-TW-Runtime-Helpers-2#helper-2ffb92e92dd69aeb): `WaitTargetObject(arguments[0].ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.CancelTarget`](ZH-TW-Runtime-Helpers-1#helper-114c01138961e82b): `CancelTarget()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "target":
+
+                    if (arguments.Length > 0) WaitTargetObject(arguments[0].ToString());
+
+                    else CancelTarget();
+
+                    break;
+```
+
+<a name="uo-target-uotargettargetkey-target--uotargetanyany"></a>
+#### `UO.Target(targetKey, target)` — `UO.Target(Any,Any)`
+
+**參數:** `targetKey` (Any), `target` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Target`](ZH-TW-Runtime-Helpers-B#helper-b83d8e306a5bf074).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(targetKey)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTile`](ZH-TW-Runtime-Helpers-6#helper-6b1024548571bd2e): `bridge.LastTile()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Target`](ZH-TW-Runtime-Helpers-A#helper-a8684079cf6de9b7): `bridge.Target(key, 0, 1, tile[0], tile[1], tile[2], tile[3])`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("UO.Target: lasttile is unavailable")`.
+- [`InjectionScript.Runtime.InjectionApiUO.TryGetObject`](ZH-TW-Runtime-Helpers-F#helper-f5c47458d1e7c6ae): `TryGetObject(target, out int serial)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void Target(InjectionValue targetKey, InjectionValue target)
+
+        {
+
+            int key = NumberConversions.ToInt(targetKey);
+
+            string selector = target.Kind == InjectionValueKind.String ? target.String : string.Empty;
+
+
+
+            if (selector.Equals("lasttile", StringComparison.OrdinalIgnoreCase))
+
+            {
+
+                int[] tile = bridge.LastTile() ?? Array.Empty<int>();
+
+                if (tile.Length >= 4)
+
+                    bridge.Target(key, 0, 1, tile[0], tile[1], tile[2], tile[3]);
+
+                else
+
+                    SystemMessage("UO.Target: lasttile is unavailable");
+
+                return;
+
+            }
+
+
+
+            if (TryGetObject(target, out int serial))
+
+                bridge.Target(key, serial, 0, 0, 0, 0, 0);
+
+            else
+
+                SystemMessage($"UO.Target: invalid target '{selector}'");
+
+        }
+```
+
+<a name="uo-target-uotargettargetkey-target-targettype-type-x-y-z--uotargetanyanyanyanyanyanyany"></a>
+#### `UO.Target(targetKey, target, targetType, type, x, y, z)` — `UO.Target(Any,Any,Any,Any,Any,Any,Any)`
+
+**參數:** `targetKey` (Any), `target` (Any), `targetType` (Any), `type` (Any), `x` (Any), `y` (Any), `z` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Target`](ZH-TW-Runtime-Helpers-0#helper-0b33b8a261f4e332).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(targetType)`.
+- [`InjectionScript.Runtime.InjectionApiUO.TryGetObject`](ZH-TW-Runtime-Helpers-F#helper-f5c47458d1e7c6ae): `TryGetObject(target, out serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Target`](ZH-TW-Runtime-Helpers-A#helper-a8684079cf6de9b7): `bridge.Target ( NumberConversions.ToInt(targetKey), serial, targetTypeValue, ResolveType(type), NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(z) )`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void Target
+
+        (
+
+            InjectionValue targetKey,
+
+            InjectionValue target,
+
+            InjectionValue targetType,
+
+            InjectionValue type,
+
+            InjectionValue x,
+
+            InjectionValue y,
+
+            InjectionValue z
+
+        )
+
+        {
+
+            int targetTypeValue = NumberConversions.ToInt(targetType);
+
+            string selector = target.Kind == InjectionValueKind.String ? target.String : string.Empty;
+
+            int serial = 0;
+
+
+
+            if (targetTypeValue == 0 && !selector.Equals("ground", StringComparison.OrdinalIgnoreCase))
+
+                TryGetObject(target, out serial);
+
+
+
+            bridge.Target
+
+            (
+
+                NumberConversions.ToInt(targetKey),
+
+                serial,
+
+                targetTypeValue,
+
+                ResolveType(type),
+
+                NumberConversions.ToInt(x),
+
+                NumberConversions.ToInt(y),
+
+                NumberConversions.ToInt(z)
+
+            );
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-targetbyresource"></a>
@@ -1705,7 +2245,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.TargetByResource(object? arg0, object? arg1);
+void UO.TargetByResource(object? objID, object? resource);
 ```
 
 在 graphic 搜尋項目，準備給定目標並使用找到的項目。
@@ -1713,8 +2253,8 @@ void UO.TargetByResource(object? arg0, object? arg1);
 <a name="uo-targetbyresource-參數"></a>
 ### 參數
 
-- `ObjID` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
-- `Resource` — 圖形/type 要搜尋的項目，ResolveType 允許；這不是 Pascal API 中的資源欄位編號。
+- `objID` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
+- `resource` — 圖形/type 要搜尋的項目，ResolveType 允許；這不是 Pascal API 中的資源欄位編號。
 
 <a name="uo-targetbyresource-傳回值"></a>
 ### 傳回值
@@ -1763,8 +2303,8 @@ UO.TargetByResource("self", "0x0E21");
 - 在此實作中，FindType(ResolveType(Resource), -1, 0, -1, true) 搜尋項目。如果找到！ = 0，則先橋接.WaitTargetObject(ObjID)，然後橋接.UseObject(找到)。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("lasttarget")))
     {
@@ -1785,7 +2325,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 未發現任何內容 - 未安裝或使用任何內容。該命令不發送單獨的資源目標資料包；範圍=0 從以下位置選擇項目 RootContainer=Player.Serial，包括庫存內容/設備； recursive=true 被傳遞給bridge，但是這個scope0分支本身使用 RootContainer.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1802,7 +2342,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.TargetByResource("self", "0x0E21");
         UO.Print(UO.Waiting());
@@ -1811,6 +2351,45 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-targetbyresource-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-targetbyresource-uotargetbyresourceobjid-resource--uotargetbyresourceanyany"></a>
+#### `UO.TargetByResource(objID, resource)` — `UO.TargetByResource(Any,Any)`
+
+**參數:** `objID` (Any), `resource` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-B#helper-b581b36419b1652e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](ZH-TW-Runtime-Helpers-0#helper-045e1b40d9b8d484): `bridge.FindType(ResolveType(arguments[1]), -1, 0, -1, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitTargetObject`](ZH-TW-Runtime-Helpers-8#helper-8632242dbf20d835): `bridge.WaitTargetObject(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](ZH-TW-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(found)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "targetbyresource":
+
+                {
+
+                    int found = bridge.FindType(ResolveType(arguments[1]), -1, 0, -1, true);
+
+                    if (found != 0) { bridge.WaitTargetObject(Arg(0)); bridge.UseObject(found); }
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1886,8 +2465,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 在TargetToObject中，傳遞的是object，而不是遊標。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var cursor = UO.TargetID();
     var targetSerial = UO.GetSerial("lasttarget");
@@ -1906,7 +2485,7 @@ async Task<object?> RunScenarioAsync()
 - 發生的符號就是結果WaitForTarget；不檢查遊標符號。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1923,7 +2502,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.WaitForTarget(1000)))
         {
@@ -1941,6 +2520,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-targetid-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-targetid-uotargetid--uotargetid"></a>
+#### `UO.TargetID()` — `UO.TargetID()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-6#helper-6111d2cfd43a168b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTargetCursorId`](ZH-TW-Runtime-Helpers-C#helper-c3c0278903ac764d): `bridge.GetTargetCursorId()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "targetid": return new InjectionValue(bridge.GetTargetCursorId());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2014,8 +2618,8 @@ UO.Print(Convert.ToString(UO.TargetPresent()));
 - 該客戶端中的CancelTarget也會清除準備好的回應。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.TargetPresent()))
     {
@@ -2037,7 +2641,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - TargetToObject 僅回應活動伺服器目標；如果逾時，則不會執行該分支。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2054,7 +2658,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.UseSkill("Anatomy");
         if (Truth(UO.WaitForTarget(3000)))
@@ -2072,6 +2676,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-targetpresent-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-targetpresent-uotargetpresent--uotargetpresent"></a>
+#### `UO.TargetPresent()` — `UO.TargetPresent()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-08fc82ffa4885afa).
+- [`InjectionScript.Runtime.InjectionApiUO.IsTargeting`](ZH-TW-Runtime-Helpers-9#helper-9b373f1db195c12b): `IsTargeting()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "targetpresent": return new InjectionValue(IsTargeting());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-targettoobject"></a>
@@ -2083,7 +2712,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.TargetToObject(object? arg0);
+void UO.TargetToObject(object? objID);
 ```
 
 立即回應已經活動的伺服器目標serial物件。
@@ -2091,7 +2720,7 @@ void UO.TargetToObject(object? arg0);
 <a name="uo-targettoobject-參數"></a>
 ### 參數
 
-- `ObjID` — Serial/ID 項目或字元、數字或十六進位/十進位字串， self/backpack/lasttarget/lastobject 或已儲存的名稱 AddObject。這不是 type。在對命名物件進行操作之前，請檢查 Exists;未解析的別名給出 serial 0.
+- `objID` — Serial/ID 項目或字元、數字或十六進位/十進位字串， self/backpack/lasttarget/lastobject 或已儲存的名稱 AddObject。這不是 type。在對命名物件進行操作之前，請檢查 Exists;未解析的別名給出 serial 0.
 
 <a name="uo-targettoobject-傳回值"></a>
 ### 傳回值
@@ -2148,8 +2777,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 僅在視線出現後才呼叫命令；遊戲操作可能會因伺服器故障而結束。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.WaitForTarget(3000)))
     {
@@ -2175,7 +2804,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 如果沒有新的範圍，挑戰就不會產生預期。隊列輸出保持0，除非另一個腳本已更改它。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2192,7 +2821,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.CancelTarget();
         UO.TargetToObject("self");
@@ -2201,6 +2830,32 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-targettoobject-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-targettoobject-uotargettoobjectobjid--uotargettoobjectany"></a>
+#### `UO.TargetToObject(objID)` — `UO.TargetToObject(Any)`
+
+**參數:** `objID` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-A#helper-a5d9c9fbd6ef904b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TargetToObject`](ZH-TW-Runtime-Helpers-A#helper-a85a2a8befb4e862): `bridge.TargetToObject(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "targettoobject": bridge.TargetToObject(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2213,7 +2868,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.TargetToTile(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.TargetToTile(object? tile, object? x, object? y, object? z);
 ```
 
 立即使用圖塊座標回應已活動的伺服器目標。
@@ -2221,12 +2876,9 @@ void UO.TargetToTile(object? arg0, object? arg1, object? arg2, object? arg3);
 <a name="uo-targettotile-參數"></a>
 ### 參數
 
-- `Tile` - 图形/type 平铺，0..65535，而不是 serial。零表示沒有指定圖形的座標目標。
-- `X` — 目前地圖上的世界 X 座標，0..65535。這不是螢幕像素或阿甘座標。
+- `tile` - 图形/type 平铺，0..65535，而不是 serial。零表示沒有指定圖形的座標目標。
 - `x` — 目前地圖上的世界 X 座標，0..65535。這不是螢幕像素或阿甘座標。
-- `Y` — 目前地圖上的世界 Y 座標，0..65535。
 - `y` — 目前地圖上的世界 Y 座標，0..65535。
-- `Z` - 遊戲點的高度，用於網路目標使用 -128..127。這不是地板或設備層。
 - `z` - 遊戲點的高度，用於網路目標使用 -128..127。這不是地板或設備層。
 
 <a name="uo-targettotile-傳回值"></a>
@@ -2284,8 +2936,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 僅在視線出現後才呼叫命令；遊戲操作可能會因伺服器故障而結束。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.WaitForTarget(3000)))
     {
@@ -2311,7 +2963,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 如果沒有新的範圍，挑戰就不會產生預期。隊列輸出保持0，除非另一個腳本已更改它。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2328,7 +2980,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.CancelTarget();
         UO.TargetToTile(0x0CCA, 1445, 1690, 0);
@@ -2337,6 +2989,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-targettotile-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-targettotile-uotargettotiletile-x-y-z--uotargettotileanyanyanyany"></a>
+#### `UO.TargetToTile(tile, x, y, z)` — `UO.TargetToTile(Any,Any,Any,Any)`
+
+**參數:** `tile` (Any), `x` (Any), `y` (Any), `z` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-2#helper-24ad0fd53c70d6a9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TargetToTile`](ZH-TW-Runtime-Helpers-7#helper-78aa6e9faffa305f): `bridge.TargetToTile(Arg(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "targettotile":
+
+                    bridge.TargetToTile(Arg(0), Arg(1), Arg(2), Arg(3)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2349,7 +3029,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.TargetToXYZ(object? arg0, object? arg1, object? arg2);
+void UO.TargetToXYZ(object? x, object? y, object? z);
 ```
 
 立即使用圖塊座標回應已活動的伺服器目標。
@@ -2357,11 +3037,8 @@ void UO.TargetToXYZ(object? arg0, object? arg1, object? arg2);
 <a name="uo-targettoxyz-參數"></a>
 ### 參數
 
-- `X` — 目前地圖上的世界 X 座標，0..65535。這不是螢幕像素或阿甘座標。
 - `x` — 目前地圖上的世界 X 座標，0..65535。這不是螢幕像素或阿甘座標。
-- `Y` — 目前地圖上的世界 Y 座標，0..65535。
 - `y` — 目前地圖上的世界 Y 座標，0..65535。
-- `Z` - 遊戲點的高度，用於網路目標使用 -128..127。這不是地板或設備層。
 - `z` - 遊戲點的高度，用於網路目標使用 -128..127。這不是地板或設備層。
 
 <a name="uo-targettoxyz-傳回值"></a>
@@ -2419,8 +3096,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 僅在視線出現後才呼叫命令；遊戲操作可能會因伺服器故障而結束。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.WaitForTarget(3000)))
     {
@@ -2446,7 +3123,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 如果沒有新的範圍，挑戰就不會產生預期。隊列輸出保持0，除非另一個腳本已更改它。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2463,7 +3140,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.CancelTarget();
         UO.TargetToXYZ(1445, 1690, 0);
@@ -2472,6 +3149,34 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-targettoxyz-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-targettoxyz-uotargettoxyzx-y-z--uotargettoxyzanyanyany"></a>
+#### `UO.TargetToXYZ(x, y, z)` — `UO.TargetToXYZ(Any,Any,Any)`
+
+**參數:** `x` (Any), `y` (Any), `z` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-8#helper-8c27fea0507cb4b8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TargetToTile`](ZH-TW-Runtime-Helpers-7#helper-78aa6e9faffa305f): `bridge.TargetToTile(0, Arg(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "targettoxyz":
+
+                    bridge.TargetToTile(0, Arg(0), Arg(1), Arg(2)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2545,8 +3250,8 @@ UO.Print(Convert.ToString(UO.Targeting()));
 - 該客戶端中的CancelTarget也會清除準備好的回應。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Targeting()))
     {
@@ -2568,7 +3273,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - TargetToObject 僅回應活動伺服器目標；如果逾時，則不會執行該分支。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2585,7 +3290,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.UseSkill("Anatomy");
         if (Truth(UO.WaitForTarget(3000)))
@@ -2602,6 +3307,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-targeting-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-targeting-uotargeting--uotargeting"></a>
+#### `UO.Targeting()` — `UO.Targeting()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.IsTargeting`](ZH-TW-Runtime-Helpers-9#helper-9b373f1db195c12b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsTargeting`](ZH-TW-Runtime-Helpers-A#helper-a46e9004df627c9d): `bridge.IsTargeting()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int IsTargeting() => bridge.IsTargeting();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2699,7 +3429,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - 數字形式與字串形式一樣更新標記； TicksTarget沒有參數。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2716,7 +3446,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var selfId = UO.Hex2Int(UO.GetSerial("self"));
         UO.WaitTargetObject(selfId);
@@ -2726,6 +3456,30 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-tickstarget-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-tickstarget-uotickstarget--uotickstarget"></a>
+#### `UO.TicksTarget()` — `UO.TicksTarget()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.TicksTarget`](ZH-TW-Runtime-Helpers-1#helper-1b7ec99ebaac6a6e).
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int TicksTarget() => ticksTarget;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2738,7 +3492,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-dynamic UO.WaitForClientTargetResponse(object? arg0);
+dynamic UO.WaitForClientTargetResponse(object? maxWaitTimeMS);
 ```
 
 等待本地選擇ClientRequestObjectTarget/ClientRequestTileTarget完成。
@@ -2746,7 +3500,7 @@ dynamic UO.WaitForClientTargetResponse(object? arg0);
 <a name="uo-waitforclienttargetresponse-參數"></a>
 ### 參數
 
-- `MaxWaitTimeMS` — 最長時間（以毫秒為單位）。 0和負值給予一次檢查，無需無限期等待。
+- `maxWaitTimeMS` — 最長時間（以毫秒為單位）。 0和負值給予一次檢查，無需無限期等待。
 
 <a name="uo-waitforclienttargetresponse-傳回值"></a>
 ### 傳回值
@@ -2814,8 +3568,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 類型、座標和 serial 是單獨的字段。該數組中沒有靜態層索引。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.ClientRequestTileTarget();
     if (Truth(UO.WaitForClientTargetResponse(5000)))
@@ -2843,7 +3597,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 超時以毫秒為單位指定。成功的等待意味著回應，必須單獨檢查回應的內容。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2860,7 +3614,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.ClientRequestTileTarget();
         int ready = UO.WaitForClientTargetResponse(3000);
@@ -2881,6 +3635,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitforclienttargetresponse-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-waitforclienttargetresponse-uowaitforclienttargetresponsemaxwaittimems--uowaitforclienttargetresponseany"></a>
+#### `UO.WaitForClientTargetResponse(maxWaitTimeMS)` — `UO.WaitForClientTargetResponse(Any)`
+
+**參數:** `maxWaitTimeMS` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-2#helper-20001757852bc73e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitForClientTargetResponse`](ZH-TW-Runtime-Helpers-A#helper-a69013b2bfee3b54): `bridge.WaitForClientTargetResponse(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "waitforclienttargetresponse": return new InjectionValue(bridge.WaitForClientTargetResponse(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-waitfortarget"></a>
@@ -2892,7 +3672,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-dynamic UO.WaitForTarget(object? arg0);
+dynamic UO.WaitForTarget(object? maxWaitTimeMS);
 ```
 
 等待活動目標遊標在超時時間內出現。
@@ -2900,7 +3680,7 @@ dynamic UO.WaitForTarget(object? arg0);
 <a name="uo-waitfortarget-參數"></a>
 ### 參數
 
-- `MaxWaitTimeMS` — 最長等待時間（以毫秒為單位）。零和負值會立即進行檢查；這不是無休止的等待。
+- `maxWaitTimeMS` — 最長等待時間（以毫秒為單位）。零和負值會立即進行檢查；這不是無休止的等待。
 
 <a name="uo-waitfortarget-傳回值"></a>
 ### 傳回值
@@ -2959,8 +3739,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 準備好 - 1 或 0；沒有長時間的停頓。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ready = UO.WaitForTarget(0);
     UO.Print(Convert.ToString(ready));
@@ -2977,7 +3757,7 @@ async Task<object?> RunScenarioAsync()
 - 沒有視線可能意味著操作失敗或正在自動處理：檢查遊戲日誌。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2994,7 +3774,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.WaitForTarget(500) == 0))
         {
@@ -3009,6 +3789,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waitfortarget-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-waitfortarget-uowaitfortargetmaxwaittimems--uowaitfortargetany"></a>
+#### `UO.WaitForTarget(maxWaitTimeMS)` — `UO.WaitForTarget(Any)`
+
+**參數:** `maxWaitTimeMS` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-6#helper-65df593943a129e2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitUntilTargeting`](ZH-TW-Runtime-Helpers-A#helper-ace2f0e0c4f1f2b4): `bridge.WaitUntilTargeting(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "waitfortarget": return new InjectionValue(bridge.WaitUntilTargeting(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-waittarget"></a>
@@ -3020,13 +3826,13 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.WaitTarget(object? arg0);
-void UO.WaitTarget(object? arg0, object? arg1);
-void UO.WaitTarget(object? arg0, object? arg1, object? arg2);
-void UO.WaitTarget(object? arg0, object? arg1, object? arg2, object? arg3);
-void UO.WaitTarget(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
-void UO.WaitTarget(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
-void UO.WaitTarget(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+void UO.WaitTarget(object? target);
+void UO.WaitTarget(object? target, object? @type);
+void UO.WaitTarget(object? target, object? @type, object? color);
+void UO.WaitTarget(object? target, object? @type, object? color, object? distance);
+void UO.WaitTarget(object? target, object? @type, object? color, object? distance, object? notoriety);
+void UO.WaitTarget(object? target, object? @type, object? color, object? distance, object? notoriety, object? nearest);
+void UO.WaitTarget(object? target, object? @type, object? color, object? distance, object? notoriety, object? nearest, object? maxZ);
 ```
 
 將serial放入下一個目標請求的佇列中，或使用過濾器選擇目標。
@@ -3089,8 +3895,8 @@ UO.WaitTarget("self");
 - 搜尋時，排除self、serial=0、常規忽略清單和選定的命名type過濾器；重複項被刪除。直接正值serial不會通過這些過濾器。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.WaitTarget(0, -1, -1, 10, 3, true, 20);
     return null;
@@ -3105,7 +3911,7 @@ async Task<object?> RunScenarioAsync()
 - 搜尋僅讀取載入的物件。沒有匹配/無效哨兵 - 訊息和 CancelNextTarget。成功的選擇呼叫WaitTargetObject並更新TicksTarget。 WaitTarget本身不使用該物品，不打開目標，也不等待伺服器處理它。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3122,7 +3928,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitTarget("lasttarget");
         UO.Print(UO.Waiting());
@@ -3131,6 +3937,203 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittarget-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-waittarget-uowaittargettarget--uowaittargetany"></a>
+#### `UO.WaitTarget(target)` — `UO.WaitTarget(Any)`
+
+**參數:** `target` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ZH-TW-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ZH-TW-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitTarget(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waittarget-uowaittargettarget-type--uowaittargetanyany"></a>
+#### `UO.WaitTarget(target, type)` — `UO.WaitTarget(Any,Any)`
+
+**參數:** `target` (Any), `type` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ZH-TW-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ZH-TW-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitTarget(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waittarget-uowaittargettarget-type-color--uowaittargetanyanyany"></a>
+#### `UO.WaitTarget(target, type, color)` — `UO.WaitTarget(Any,Any,Any)`
+
+**參數:** `target` (Any), `type` (Any), `color` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ZH-TW-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ZH-TW-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitTarget(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waittarget-uowaittargettarget-type-color-distance--uowaittargetanyanyanyany"></a>
+#### `UO.WaitTarget(target, type, color, distance)` — `UO.WaitTarget(Any,Any,Any,Any)`
+
+**參數:** `target` (Any), `type` (Any), `color` (Any), `distance` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ZH-TW-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ZH-TW-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitTarget(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waittarget-uowaittargettarget-type-color-distance-notoriety--uowaittargetanyanyanyanyany"></a>
+#### `UO.WaitTarget(target, type, color, distance, notoriety)` — `UO.WaitTarget(Any,Any,Any,Any,Any)`
+
+**參數:** `target` (Any), `type` (Any), `color` (Any), `distance` (Any), `notoriety` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ZH-TW-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ZH-TW-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitTarget(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waittarget-uowaittargettarget-type-color-distance-notoriety-nearest--uowaittargetanyanyanyanyanyany"></a>
+#### `UO.WaitTarget(target, type, color, distance, notoriety, nearest)` — `UO.WaitTarget(Any,Any,Any,Any,Any,Any)`
+
+**參數:** `target` (Any), `type` (Any), `color` (Any), `distance` (Any), `notoriety` (Any), `nearest` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ZH-TW-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ZH-TW-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitTarget(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<a name="uo-waittarget-uowaittargettarget-type-color-distance-notoriety-nearest-maxz--uowaittargetanyanyanyanyanyanyany"></a>
+#### `UO.WaitTarget(target, type, color, distance, notoriety, nearest, maxZ)` — `UO.WaitTarget(Any,Any,Any,Any,Any,Any,Any)`
+
+**參數:** `target` (Any), `type` (Any), `color` (Any), `distance` (Any), `notoriety` (Any), `nearest` (Any), `maxZ` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ZH-TW-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ZH-TW-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values =>
+
+                    {
+
+                        CompactWaitTarget(values);
+
+                        return InjectionValue.Unit;
+
+                    }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3143,8 +4146,8 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.WaitTargetGround(object? arg0);
-void UO.WaitTargetGround(object? arg0, object? arg1);
+void UO.WaitTargetGround(object? @type);
+void UO.WaitTargetGround(object? @type, object? color);
 ```
 
 在 graphic/hue 搜尋項目並將其放入下一個目標的隊列中。
@@ -3202,8 +4205,8 @@ UO.WaitTargetGround("0x0E21");
 - 範圍：ground/容器選擇器1，無遞歸搜尋。 Bridge.FindType回傳找到的serial；當serial>0bridge.WaitTargetObject被呼叫時。這些方法不會直接更新運行時TicksTarget。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.WaitTargetGround("0x0E21", -1);
     return null;
@@ -3218,7 +4221,7 @@ async Task<object?> RunScenarioAsync()
 - 沒有項目 - 訊息和 CancelNextTarget。搜尋可能會改變一般FindItem/FoundItems；該指令不使用找到的項目，也不等待遊標。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3235,7 +4238,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitTargetGround("0x0E21", -1);
         UO.Print(UO.Waiting());
@@ -3244,6 +4247,73 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittargetground-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-waittargetground-uowaittargetgroundtype--uowaittargetgroundany"></a>
+#### `UO.WaitTargetGround(type)` — `UO.WaitTargetGround(Any)`
+
+**參數:** `type` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetGround`](ZH-TW-Runtime-Helpers-2#helper-2b069287c7aaf367).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetGround`](ZH-TW-Runtime-Helpers-C#helper-c58b187a00fd3fc5): `WaitTargetGround(type, new InjectionValue(-1))`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetGround(InjectionValue type) => WaitTargetGround(type, new InjectionValue(-1));
+```
+
+<a name="uo-waittargetground-uowaittargetgroundtype-color--uowaittargetgroundanyany"></a>
+#### `UO.WaitTargetGround(type, color)` — `UO.WaitTargetGround(Any,Any)`
+
+**參數:** `type` (Any), `color` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetGround`](ZH-TW-Runtime-Helpers-C#helper-c58b187a00fd3fc5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](ZH-TW-Runtime-Helpers-0#helper-045e1b40d9b8d484): `bridge.FindType(ResolveType(type), NumberConversions.ToInt(color), 1, -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("No ground item found. Next target request will be canceled")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelNextTarget`](ZH-TW-Runtime-Helpers-1#helper-144c9f8a441eb698): `bridge.CancelNextTarget()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitTargetObject`](ZH-TW-Runtime-Helpers-8#helper-8632242dbf20d835): `bridge.WaitTargetObject(item)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetGround(InjectionValue type, InjectionValue color)
+
+        {
+
+            int item = bridge.FindType(ResolveType(type), NumberConversions.ToInt(color), 1, -1, false);
+
+            if (item <= 0)
+
+            {
+
+                SystemMessage("No ground item found. Next target request will be canceled");
+
+                bridge.CancelNextTarget();
+
+            }
+
+            else
+
+                bridge.WaitTargetObject(item);
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3317,8 +4387,8 @@ UO.WaitTargetLast();
 - Exists檢查消除未知物體；物件類型和技能有效性的選擇仍然是腳本條件。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("lasttarget")))
     {
@@ -3342,7 +4412,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CancelWaitTarget 取消準備而不關閉已開啟的自訂十字準線。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3359,7 +4429,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitTargetLast();
         if (Truth(UO.IsWaitTargetActive()))
@@ -3374,6 +4444,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittargetlast-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-waittargetlast-uowaittargetlast--uowaittargetlast"></a>
+#### `UO.WaitTargetLast()` — `UO.WaitTargetLast()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetLast`](ZH-TW-Runtime-Helpers-9#helper-9343a34c9dfd2c69).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](ZH-TW-Runtime-Helpers-2#helper-2ffb92e92dd69aeb): `WaitTargetObject("lasttarget")`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetLast() => WaitTargetObject("lasttarget");
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-waittargetobject"></a>
@@ -3385,8 +4480,8 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.WaitTargetObject(object? arg0);
-void UO.WaitTargetObject(object? arg0, object? arg1);
+void UO.WaitTargetObject(object? objID);
+void UO.WaitTargetObject(object? id1, object? id2);
 ```
 
 準備一個或兩個連續的 serial 對伺服器目標的回應。
@@ -3394,8 +4489,8 @@ void UO.WaitTargetObject(object? arg0, object? arg1);
 <a name="uo-waittargetobject-參數"></a>
 ### 參數
 
-- `id` — 項目或字元、數字或十六進位/十進位字串的序號/ID、self/backpack/lasttarget/lastobject 或儲存的名稱AddObject。這不是type。在對命名物件進行操作之前，請檢查Exists；未解析的別名給出 serial 0。單一參數指定一個目標。數字和字串形式以相同的方式更新TicksTarget。
-- `ObjID` — 項目或字元、數字或十六進位/十進位字串的序號/ID、self/backpack/lasttarget/lastobject 或儲存的名稱AddObject。這不是type。在對命名物件進行操作之前，請檢查Exists；未解析的別名給出 serial 0。單一參數指定一個目標。數字和字串形式以相同的方式更新TicksTarget。
+- `objID / id1 / id2` — 項目或字元、數字或十六進位/十進位字串的序號/ID、self/backpack/lasttarget/lastobject 或儲存的名稱AddObject。這不是type。在對命名物件進行操作之前，請檢查Exists；未解析的別名給出 serial 0。單一參數指定一個目標。數字和字串形式以相同的方式更新TicksTarget。
+- `objID` — 項目或字元、數字或十六進位/十進位字串的序號/ID、self/backpack/lasttarget/lastobject 或儲存的名稱AddObject。這不是type。在對命名物件進行操作之前，請檢查Exists；未解析的別名給出 serial 0。單一參數指定一個目標。數字和字串形式以相同的方式更新TicksTarget。
 - `id1` — Serial/ID 項目或字元、數字或十六進位/十進位字串， self/backpack/lasttarget/lastobject 或已儲存的名稱 AddObject。這不是 type。在對命名物件進行操作之前，請檢查 Exists;未解析的別名給出 serial 0。形式的第一個目標是兩條線。
 - `id2` — Serial/ID 項目或字元、數字或十六進位/十進位字串， self/backpack/lasttarget/lastobject 或已儲存的名稱 AddObject。這不是 type。在對命名物件進行操作之前，請檢查 Exists;未解析的別名給出 serial 0。表格的第二個目的是使用兩條線；適用於下一個單獨的範圍。
 
@@ -3452,8 +4547,8 @@ UO.UseSkill("Anatomy");
 - 這裡目標剛剛準備好。腳本的下一步應該調用實際期望目標的操作。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var objectId = 0x40001234;
     if (Truth(UO.Exists(objectId)))
@@ -3477,7 +4572,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 第一個伺服器瞄準器使用第一，第二個瞄準器使用第二。僅適用於具有兩個連續瞄準鏡的動作；在採取另一個行動之前清除不必要的第二個目標。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3494,7 +4589,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var first = UO.GetSerial("source");
         var second = UO.GetSerial("destination");
@@ -3511,6 +4606,68 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittargetobject-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-waittargetobject-uowaittargetobjectobjid--uowaittargetobjectany"></a>
+#### `UO.WaitTargetObject(objID)` — `UO.WaitTargetObject(Any)`
+
+**參數:** `objID` (Any/String)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-8#helper-87940edd095a8ce0).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](ZH-TW-Runtime-Helpers-0#helper-07761552562c6d2e): `WaitTargetObject(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "waittargetobject": WaitTargetObject(Arg(0)); return InjectionValue.Unit;
+```
+
+<a name="uo-waittargetobject-uowaittargetobjectobjid--uowaittargetobjectstring"></a>
+#### `UO.WaitTargetObject(objID)` — `UO.WaitTargetObject(String)`
+
+**參數:** `objID` (Any/String)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](ZH-TW-Runtime-Helpers-2#helper-2ffb92e92dd69aeb).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](ZH-TW-Runtime-Helpers-0#helper-07761552562c6d2e): `WaitTargetObject(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetObject(string id) => WaitTargetObject(GetObject(id));
+```
+
+<a name="uo-waittargetobject-uowaittargetobjectid1-id2--uowaittargetobjectstringstring"></a>
+#### `UO.WaitTargetObject(id1, id2)` — `UO.WaitTargetObject(String,String)`
+
+**參數:** `id1` (String), `id2` (String)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](ZH-TW-Runtime-Helpers-B#helper-bc82b8d5576134d1).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](ZH-TW-Runtime-Helpers-7#helper-781ec0078ea6e9dd): `WaitTargetObject(GetObject(id1), GetObject(id2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id1)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetObject(string id1, string id2) => WaitTargetObject(GetObject(id1), GetObject(id2));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-waittargetobjecttype"></a>
@@ -3522,8 +4679,8 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.WaitTargetObjectType(object? arg0, object? arg1);
-void UO.WaitTargetObjectType(object? arg0, object? arg1, object? arg2);
+void UO.WaitTargetObjectType(object? id, object? @type);
+void UO.WaitTargetObjectType(object? id, object? @type, object? color);
 ```
 
 準備兩個連續的目標：一個給定的物件和一個在地面上找到的物件。
@@ -3582,8 +4739,8 @@ UO.WaitTargetObjectType("self", "0x0E21");
 - 允許第一個 serial 到 GetObject；第二個查找FindType(type,顏色,1,-1,false)。如果兩者都是正數，則呼叫bridge.WaitTargetObject(first,second)。目標的順序保持不變。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.WaitTargetObjectType("lasttarget", "0x0E21", -1);
     return null;
@@ -3598,7 +4755,7 @@ async Task<object?> RunScenarioAsync()
 - 如果至少有一個目標缺失/非積極 - 訊息和 CancelNextTarget，則兩個目標均未設定。該分支不更新TicksTarget，也不使用該項目。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3615,7 +4772,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitTargetObjectType("self", "0x0E21", -1);
         UO.Print(UO.Waiting());
@@ -3624,6 +4781,78 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittargetobjecttype-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-waittargetobjecttype-uowaittargetobjecttypeid-type--uowaittargetobjecttypeanyany"></a>
+#### `UO.WaitTargetObjectType(id, type)` — `UO.WaitTargetObjectType(Any,Any)`
+
+**參數:** `id` (Any), `type` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObjectType`](ZH-TW-Runtime-Helpers-4#helper-4765b1a464e17a90).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObjectType`](ZH-TW-Runtime-Helpers-8#helper-8cc3fe90ea182ad3): `WaitTargetObjectType(id, type, new InjectionValue(-1))`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetObjectType(InjectionValue id, InjectionValue type)
+
+            => WaitTargetObjectType(id, type, new InjectionValue(-1));
+```
+
+<a name="uo-waittargetobjecttype-uowaittargetobjecttypeid-type-color--uowaittargetobjecttypeanyanyany"></a>
+#### `UO.WaitTargetObjectType(id, type, color)` — `UO.WaitTargetObjectType(Any,Any,Any)`
+
+**參數:** `id` (Any), `type` (Any), `color` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObjectType`](ZH-TW-Runtime-Helpers-8#helper-8cc3fe90ea182ad3).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](ZH-TW-Runtime-Helpers-0#helper-045e1b40d9b8d484): `bridge.FindType(ResolveType(type), NumberConversions.ToInt(color), 1, -1, false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("UO.WaitTargetObjectType: object or ground item not found")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelNextTarget`](ZH-TW-Runtime-Helpers-1#helper-144c9f8a441eb698): `bridge.CancelNextTarget()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitTargetObject`](ZH-TW-Runtime-Helpers-F#helper-f8090edc466b00b8): `bridge.WaitTargetObject(first, second)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetObjectType(InjectionValue id, InjectionValue type, InjectionValue color)
+
+        {
+
+            int first = GetObject(id);
+
+            int second = bridge.FindType(ResolveType(type), NumberConversions.ToInt(color), 1, -1, false);
+
+            if (first <= 0 || second <= 0)
+
+            {
+
+                SystemMessage("UO.WaitTargetObjectType: object or ground item not found");
+
+                bridge.CancelNextTarget();
+
+                return;
+
+            }
+
+            bridge.WaitTargetObject(first, second);
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3697,8 +4926,8 @@ UO.WaitTargetSelf();
 - Exists檢查消除未知物體；物件類型和技能有效性的選擇仍然是腳本條件。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("self")))
     {
@@ -3722,7 +4951,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - CancelWaitTarget 取消準備而不關閉已開啟的自訂十字準線。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3739,7 +4968,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitTargetSelf();
         if (Truth(UO.IsWaitTargetActive()))
@@ -3754,6 +4983,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittargetself-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-waittargetself-uowaittargetself--uowaittargetself"></a>
+#### `UO.WaitTargetSelf()` — `UO.WaitTargetSelf()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetSelf`](ZH-TW-Runtime-Helpers-D#helper-d4c5fc651b84da08).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](ZH-TW-Runtime-Helpers-2#helper-2ffb92e92dd69aeb): `WaitTargetObject("self")`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetSelf() => WaitTargetObject("self");
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-waittargettile"></a>
@@ -3765,9 +5019,9 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.WaitTargetTile(object? arg0);
-void UO.WaitTargetTile(object? arg0, object? arg1, object? arg2);
-void UO.WaitTargetTile(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.WaitTargetTile(object? selector);
+void UO.WaitTargetTile(object? x, object? y, object? z);
+void UO.WaitTargetTile(object? @type, object? x, object? y, object? z);
 ```
 
 準備帶有可選圖塊圖形的座標目標。
@@ -3777,11 +5031,8 @@ void UO.WaitTargetTile(object? arg0, object? arg1, object? arg2, object? arg3);
 
 - `selector` - 僅以單一參數形式：字串「lasttile」重複儲存的點。
 - `type` - 圖形/type 平鋪，0..65535，而非 serial。零表示沒有指定圖形的座標目標。以四個參數的形式出現； x/y/z 形式等於 0。
-- `X` — 目前地圖上的世界 X 座標，0..65535。這不是螢幕像素或阿甘座標。
 - `x` — 目前地圖上的世界 X 座標，0..65535。這不是螢幕像素或阿甘座標。
-- `Y` — 目前地圖上的世界 Y 座標，0..65535。
 - `y` — 目前地圖上的世界 Y 座標，0..65535。
-- `Z` - 遊戲點的高度，用於網路目標使用 -128..127。這不是地板或設備層。
 - `z` - 遊戲點的高度，用於網路目標使用 -128..127。這不是地板或設備層。
 
 <a name="uo-waittargettile-傳回值"></a>
@@ -3836,8 +5087,8 @@ UO.WaitTargetTile(1445, 1690, 0);
 - 圖形和座標必須描述所需的地圖物件；伺服器檢查目標的有效性。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.CancelWaitTarget();
     UO.WaitTargetTile(0x0CCA, 1445, 1690, 0);
@@ -3854,7 +5105,7 @@ async Task<object?> RunScenarioAsync()
 - 使用 TargetManager 中圖塊的最後欄位。在第一次選擇之前，它們可以為零：首先在遊戲中選擇所需的點。三個或四個參數允許您明確設定它。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3871,13 +5122,123 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitTargetTile("lasttile");
         return null;
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittargettile-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-waittargettile-uowaittargettileselector--uowaittargettileany"></a>
+#### `UO.WaitTargetTile(selector)` — `UO.WaitTargetTile(Any)`
+
+**參數:** `selector` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetTile`](ZH-TW-Runtime-Helpers-8#helper-8ab9f78c6f8a4f9f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTile`](ZH-TW-Runtime-Helpers-6#helper-6b1024548571bd2e): `bridge.LastTile()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("UO.WaitTargetTile: lasttile is unavailable; next target request canceled.")`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelNextTarget`](ZH-TW-Runtime-Helpers-1#helper-144c9f8a441eb698): `bridge.CancelNextTarget()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitTargetTile`](ZH-TW-Runtime-Helpers-0#helper-0272bb374f8ce9dc): `bridge.WaitTargetTile(tile[0], tile[1], tile[2], tile[3])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](ZH-TW-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetTile(InjectionValue selector)
+
+        {
+
+            string name = selector.Kind == InjectionValueKind.String
+
+                ? (selector.String ?? string.Empty).Trim()
+
+                : string.Empty;
+
+            if (!name.Equals("lasttile", StringComparison.OrdinalIgnoreCase))
+
+                throw new NativeSubrutineException("UO.WaitTargetTile(one argument) accepts only 'lasttile'.");
+
+
+
+            int[] tile = bridge.LastTile() ?? Array.Empty<int>();
+
+            if (tile.Length < 4)
+
+            {
+
+                SystemMessage("UO.WaitTargetTile: lasttile is unavailable; next target request canceled.");
+
+                bridge.CancelNextTarget();
+
+                return;
+
+            }
+
+            bridge.WaitTargetTile(tile[0], tile[1], tile[2], tile[3]);
+
+            ticksTarget = Timer();
+
+        }
+```
+
+<a name="uo-waittargettile-uowaittargettilex-y-z--uowaittargettileanyanyany"></a>
+#### `UO.WaitTargetTile(x, y, z)` — `UO.WaitTargetTile(Any,Any,Any)`
+
+**參數:** `x` (Any), `y` (Any), `z` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetTile`](ZH-TW-Runtime-Helpers-C#helper-cbbadbdf9fb639ac).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetTile`](ZH-TW-Runtime-Helpers-A#helper-a9bda87af54bd258): `WaitTargetTile(new InjectionValue(0), x, y, z)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetTile(InjectionValue x, InjectionValue y, InjectionValue z)
+
+            => WaitTargetTile(new InjectionValue(0), x, y, z);
+```
+
+<a name="uo-waittargettile-uowaittargettiletype-x-y-z--uowaittargettileanyanyanyany"></a>
+#### `UO.WaitTargetTile(type, x, y, z)` — `UO.WaitTargetTile(Any,Any,Any,Any)`
+
+**參數:** `type` (Any), `x` (Any), `y` (Any), `z` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetTile`](ZH-TW-Runtime-Helpers-A#helper-a9bda87af54bd258).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitTargetTile`](ZH-TW-Runtime-Helpers-0#helper-0272bb374f8ce9dc): `bridge.WaitTargetTile(ResolveType(type), NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(z))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](ZH-TW-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetTile(InjectionValue type, InjectionValue x, InjectionValue y, InjectionValue z)
+
+        {
+
+            bridge.WaitTargetTile(ResolveType(type), NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(z));
+
+            ticksTarget = Timer();
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3890,8 +5251,8 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.WaitTargetType(object? arg0);
-void UO.WaitTargetType(object? arg0, object? arg1);
+void UO.WaitTargetType(object? @type);
+void UO.WaitTargetType(object? @type, object? color);
 ```
 
 在 graphic/hue 搜尋項目並將其放入下一個目標的隊列中。
@@ -3949,8 +5310,8 @@ UO.WaitTargetType("0x0E21");
 - 範圍：帶有遞歸搜尋的背包。 Bridge.FindType回傳找到的serial；當serial>0bridge.WaitTargetObject被呼叫時。這些方法不會直接更新運行時TicksTarget。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.WaitTargetType("0x0E21", -1);
     return null;
@@ -3965,7 +5326,7 @@ async Task<object?> RunScenarioAsync()
 - 沒有項目 - 訊息和 CancelNextTarget。搜尋可能會改變一般FindItem/FoundItems；該指令不使用找到的項目，也不等待遊標。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3982,7 +5343,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.WaitTargetType("0x0E21", -1);
         UO.Print(UO.Waiting());
@@ -3991,6 +5352,53 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittargettype-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-waittargettype-uowaittargettypetype--uowaittargettypeany"></a>
+#### `UO.WaitTargetType(type)` — `UO.WaitTargetType(Any)`
+
+**參數:** `type` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetType`](ZH-TW-Runtime-Helpers-0#helper-0ea55e88db2a87cd).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetType`](ZH-TW-Runtime-Helpers-4#helper-4cb2d937f897bccb): `WaitTargetType(ResolveType(type), -1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetType(InjectionValue type) => WaitTargetType(ResolveType(type), -1);
+```
+
+<a name="uo-waittargettype-uowaittargettypetype-color--uowaittargettypeanyany"></a>
+#### `UO.WaitTargetType(type, color)` — `UO.WaitTargetType(Any,Any)`
+
+**參數:** `type` (Any), `color` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetType`](ZH-TW-Runtime-Helpers-B#helper-b15f43fecd5b6920).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetType`](ZH-TW-Runtime-Helpers-4#helper-4cb2d937f897bccb): `WaitTargetType(ResolveType(type), NumberConversions.ToInt(color))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void WaitTargetType(InjectionValue type, InjectionValue color)
+
+            => WaitTargetType(ResolveType(type), NumberConversions.ToInt(color));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4003,7 +5411,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.WaitTargetXYZ(object? arg0, object? arg1, object? arg2);
+void UO.WaitTargetXYZ(object? x, object? y, object? z);
 ```
 
 為下一個伺服器視線準備一個座標目標graphic=0。
@@ -4011,11 +5419,8 @@ void UO.WaitTargetXYZ(object? arg0, object? arg1, object? arg2);
 <a name="uo-waittargetxyz-參數"></a>
 ### 參數
 
-- `X` — 目前地圖上的世界 X 座標，0..65535。這不是螢幕像素或阿甘座標。
 - `x` — 目前地圖上的世界 X 座標，0..65535。這不是螢幕像素或阿甘座標。
-- `Y` — 目前地圖上的世界 Y 座標，0..65535。
 - `y` — 目前地圖上的世界 Y 座標，0..65535。
-- `Z` - 遊戲點的高度，用於網路目標使用 -128..127。這不是地板或設備層。
 - `z` - 遊戲點的高度，用於網路目標使用 -128..127。這不是地板或設備層。
 
 <a name="uo-waittargetxyz-傳回值"></a>
@@ -4069,8 +5474,8 @@ UO.WaitTargetXYZ(1445, 1690, 0);
 - 這是一個座標目標，而不是角色的 serial 上的 object 目標。對於後者你需要WaitTargetSelf。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var x = UO.GetX();
     var y = UO.GetY();
@@ -4089,7 +5494,7 @@ async Task<object?> RunScenarioAsync()
 - 如果沒有合適的工具，請透過 CancelWaitTarget 移除準備工作，然後再進行另一個操作。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4106,7 +5511,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.CancelWaitTarget();
         UO.WaitTargetXYZ(1445, 1690, 0);
@@ -4115,3 +5520,28 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-waittargetxyz-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-waittargetxyz-uowaittargetxyzx-y-z--uowaittargetxyzanyanyany"></a>
+#### `UO.WaitTargetXYZ(x, y, z)` — `UO.WaitTargetXYZ(Any,Any,Any)`
+
+**參數:** `x` (Any), `y` (Any), `z` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#helper-cef153fea5fceef5).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetTile`](ZH-TW-Runtime-Helpers-A#helper-a9bda87af54bd258): `WaitTargetTile(new InjectionValue(0), arguments[0], arguments[1], arguments[2])`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "waittargetxyz": WaitTargetTile(new InjectionValue(0), arguments[0], arguments[1], arguments[2]); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

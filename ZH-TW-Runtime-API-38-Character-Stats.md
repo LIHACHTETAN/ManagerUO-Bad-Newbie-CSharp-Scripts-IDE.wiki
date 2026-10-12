@@ -70,7 +70,7 @@ Returns the **actual character names received from the server's character-select
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-gethp"></a>
-### [UO.GetHP](ZH-TW-UO-Topic-character#uo-gethp)
+### [UO.GetHP](ZH-TW-UO-Topic-character-Part-2#uo-gethp)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -154,42 +154,42 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-getstam"></a>
-### [UO.GetStam](ZH-TW-UO-Topic-character-Part-2#uo-getstam)
+### [UO.GetStam](ZH-TW-UO-Topic-character-Part-3#uo-getstam)
 
 [人物](ZH-TW-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getstamina"></a>
-### [UO.GetStamina](ZH-TW-UO-Topic-character-Part-2#uo-getstamina)
+### [UO.GetStamina](ZH-TW-UO-Topic-character-Part-3#uo-getstamina)
 
 [人物](ZH-TW-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getstatus"></a>
-### [UO.GetStatus](ZH-TW-UO-Topic-character-Part-2#uo-getstatus)
+### [UO.GetStatus](ZH-TW-UO-Topic-character-Part-3#uo-getstatus)
 
 [人物](ZH-TW-UO-Topic-character)
 
 p>發送有關生物狀態的請求。
 
 <a id="api-uo-getstrength"></a>
-### [UO.GetStrength](ZH-TW-UO-Topic-character-Part-2#uo-getstrength)
+### [UO.GetStrength](ZH-TW-UO-Topic-character-Part-3#uo-getstrength)
 
 [人物](ZH-TW-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getweight"></a>
-### [UO.GetWeight](ZH-TW-UO-Topic-character-Part-2#uo-getweight)
+### [UO.GetWeight](ZH-TW-UO-Topic-character-Part-3#uo-getweight)
 
 [人物](ZH-TW-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-hp"></a>
-### [UO.HP](ZH-TW-UO-Topic-character-Part-2#uo-hp)
+### [UO.HP](ZH-TW-UO-Topic-character-Part-3#uo-hp)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -273,14 +273,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-maxstamina"></a>
-### [UO.MaxStamina](ZH-TW-UO-Topic-character-Part-3#uo-maxstamina)
+### [UO.MaxStamina](ZH-TW-UO-Topic-character-Part-4#uo-maxstamina)
 
 [人物](ZH-TW-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-maxweight"></a>
-### [UO.MaxWeight](ZH-TW-UO-Topic-character-Part-3#uo-maxweight)
+### [UO.MaxWeight](ZH-TW-UO-Topic-character-Part-4#uo-maxweight)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -322,7 +322,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-weight"></a>
-### [UO.Weight](ZH-TW-UO-Topic-character-Part-4#uo-weight)
+### [UO.Weight](ZH-TW-UO-Topic-character-Part-5#uo-weight)
 
 [人物](ZH-TW-UO-Topic-character)
 

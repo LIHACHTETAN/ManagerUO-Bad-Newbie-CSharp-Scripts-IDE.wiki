@@ -112,14 +112,14 @@ The getter returns the current bool state; the setter normalizes to 0/1. When tr
 The getter returns the configured non-negative weight; the setter clamps negative input to 0. MoveTo applies max(1,value). Optimized=true uses that weight in the A* remaining-distance cost; Optimized=false forces an effective value of 1 for that request.
 
 <a id="api-uo-moveitem"></a>
-### [UO.MoveItem](UO-Topic-items#uo-moveitem)
+### [UO.MoveItem](UO-Topic-items-Part-2#uo-moveitem)
 
 [Предмети](UO-Topic-items)
 
 Переміщує предмет у зазначений контейнер чи землю.
 
 <a id="api-uo-moveitems"></a>
-### [UO.MoveItems](UO-Topic-items#uo-moveitems)
+### [UO.MoveItems](UO-Topic-items-Part-2#uo-moveitems)
 
 [Предмети](UO-Topic-items)
 
@@ -168,21 +168,21 @@ The getter returns the stored non-negative cost; the setter clamps negative inpu
 Переміщає до тривимірної точки x, y, z. accuracyXY - допуск по горизонталі (0 - 20), accuracyZ - по висоті (0 - 255), running - режим бігу. Повертає 1 тільки при досягненні обох допусків. У розширених формах timeout задається в мс, maxSteps обмежує кількість кроків; 0 означає відсутність додаткового обмеження. Опущені avoidMobiles/openDoors успадковуються з runtime.
 
 <a id="api-uo-pmove"></a>
-### [UO.PMove](UO-Topic-movement#uo-pmove)
+### [UO.PMove](UO-Topic-movement-Part-2#uo-pmove)
 
 [Рух](UO-Topic-movement)
 
 Застарілий послідовний хід до x,y: вибирає напрямок, робить крок і чекає 75 мс, повторюючи до досягнення точки або 30 секунд. Не використовує повноцінний A*. Трьохаргументна форма приймає z, але поточна реалізація його не використовує. Використовуйте MoveXYZ для обліку висоти та перешкод.
 
 <a id="api-uo-predicteddirection"></a>
-### [UO.PredictedDirection](UO-Topic-movement#uo-predicteddirection)
+### [UO.PredictedDirection](UO-Topic-movement-Part-2#uo-predicteddirection)
 
 [Рух](UO-Topic-movement)
 
 Повертає передбачений напрямок персонажа на основі поточної траєкторії руху.
 
 <a id="api-uo-removeearrings"></a>
-### [UO.RemoveEarrings](UO-Topic-character-Part-3#uo-removeearrings)
+### [UO.RemoveEarrings](UO-Topic-character-Part-4#uo-removeearrings)
 
 [Персонаж](UO-Topic-character)
 
@@ -203,21 +203,21 @@ Removes the corresponding client-side overlay from `WorldMapGump` and from C# ru
 Надсилає запит на виключення вказаного мобайла із групи (паті).
 
 <a id="api-uo-removehat"></a>
-### [UO.RemoveHat](UO-Topic-character-Part-3#uo-removehat)
+### [UO.RemoveHat](UO-Topic-character-Part-4#uo-removehat)
 
 [Персонаж](UO-Topic-character)
 
 Знімає предмет із шару Hat через Unequip. Результат залежить від доступності предмета та серверного дозволу операції.
 
 <a id="api-uo-removeneckless"></a>
-### [UO.RemoveNeckless](UO-Topic-character-Part-3#uo-removeneckless)
+### [UO.RemoveNeckless](UO-Topic-character-Part-4#uo-removeneckless)
 
 [Персонаж](UO-Topic-character)
 
 Зняти намисто
 
 <a id="api-uo-removering"></a>
-### [UO.RemoveRing](UO-Topic-character-Part-3#uo-removering)
+### [UO.RemoveRing](UO-Topic-character-Part-4#uo-removering)
 
 [Персонаж](UO-Topic-character)
 

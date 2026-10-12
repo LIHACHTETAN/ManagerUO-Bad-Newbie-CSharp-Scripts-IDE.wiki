@@ -6,5 +6,5 @@
 
 - [UO.GetX](KO-UO-Topic-world-geometry#uo-getx)
 - [UO.GetY](KO-UO-Topic-world-geometry#uo-gety)
-- [UO.NewMoveXY](KO-UO-Topic-movement#uo-newmovexy)
+- [UO.NewMoveXY](KO-UO-Topic-movement-Part-2#uo-newmovexy)
 - [UO.Print](KO-UO-Topic-client-ui#uo-print)

@@ -35,7 +35,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 現在のキャラクター/クライアントの状態またはランタイムの登録値を読み取ります。タイプは署名で指定されます。書き込むには、適切な Set メソッドが登録されている場合はそれを使用します。
 
 <a id="api-uo-getsex"></a>
-### [UO.GetSex](JA-UO-Topic-character-Part-2#uo-getsex)
+### [UO.GetSex](JA-UO-Topic-character-Part-3#uo-getsex)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -56,7 +56,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 オブジェクトの色を 16 進数 0xHHHH で記録します。引数を指定しないと、lasttarget が使用されます。戻り値はありません。
 
 <a id="api-uo-race"></a>
-### [UO.Race](JA-UO-Topic-character-Part-3#uo-race)
+### [UO.Race](JA-UO-Topic-character-Part-4#uo-race)
 
 [キャラクター](JA-UO-Topic-character)
 

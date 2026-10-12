@@ -10,59 +10,59 @@
 
 |主題 |命令與解釋 |
 | --- | --- |
-| Identity | [UO.Self](ZH-TW-UO-Topic-character-Part-4#uo-self) · [UO.GetSerial](ZH-TW-UO-Topic-items#uo-getserial) · [UO.GetName](ZH-TW-UO-Topic-items#uo-getname) · [UO.GetTitle](ZH-TW-UO-Topic-character-Part-2#uo-gettitle) · [UO.GetSex](ZH-TW-UO-Topic-character-Part-2#uo-getsex) · [UO.GetRace](ZH-TW-UO-Topic-character-Part-2#uo-getrace) |
-| Stats | [UO.HP](ZH-TW-UO-Topic-character-Part-2#uo-hp) · [UO.MaxHP](ZH-TW-UO-Topic-character-Part-3#uo-maxhp) · [UO.Mana](ZH-TW-UO-Topic-character-Part-3#uo-mana) · [UO.MaxMana](ZH-TW-UO-Topic-character-Part-3#uo-maxmana) · [UO.Stamina](ZH-TW-UO-Topic-character-Part-4#uo-stamina) · [UO.MaxStamina](ZH-TW-UO-Topic-character-Part-3#uo-maxstamina) · [UO.Str](ZH-TW-UO-Topic-character-Part-4#uo-str) · [UO.Dex](ZH-TW-UO-Topic-character#uo-dex) · [UO.Int](ZH-TW-UO-Topic-character-Part-2#uo-int) · [UO.Weight](ZH-TW-UO-Topic-character-Part-4#uo-weight) · [UO.MaxWeight](ZH-TW-UO-Topic-character-Part-3#uo-maxweight) · [UO.Luck](ZH-TW-UO-Topic-character-Part-3#uo-luck) · [UO.GetStatLockState](ZH-TW-UO-Topic-character-Part-2#uo-getstatlockstate) · [UO.SetStatLockState](ZH-TW-UO-Topic-character-Part-4#uo-setstatlockstate) |
-| Status | [UO.Alive](ZH-TW-UO-Topic-character#uo-alive) · [UO.Dead](ZH-TW-UO-Topic-character#uo-dead) · [UO.Hidden](ZH-TW-UO-Topic-character-Part-2#uo-hidden) · [UO.Poisoned](ZH-TW-UO-Topic-character-Part-3#uo-poisoned) · [UO.Frozen](ZH-TW-UO-Topic-character#uo-frozen) · [UO.Paralyzed](ZH-TW-UO-Topic-character-Part-3#uo-paralyzed) · [UO.Flying](ZH-TW-UO-Topic-character#uo-flying) · [UO.WarMode](ZH-TW-UO-Topic-combat#uo-warmode) · [UO.IsYellowHits](ZH-TW-UO-Topic-character-Part-3#uo-isyellowhits) |
-| Resists | [UO.PhysicalResist](ZH-TW-UO-Topic-character-Part-3#uo-physicalresist) · [UO.GetPhysicalResist](ZH-TW-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.ResistPhysical](ZH-TW-UO-Topic-character-Part-3#uo-resistphysical) · [UO.GetResistPhysical](ZH-TW-UO-Topic-character-Part-2#uo-getresistphysical) · [UO.FireResist](ZH-TW-UO-Topic-character#uo-fireresist) · [UO.GetFireResist](ZH-TW-UO-Topic-character#uo-getfireresist) · [UO.ResistFire](ZH-TW-UO-Topic-character-Part-3#uo-resistfire) · [UO.GetResistFire](ZH-TW-UO-Topic-character-Part-2#uo-getresistfire) · [UO.ColdResist](ZH-TW-UO-Topic-character#uo-coldresist) · [UO.GetColdResist](ZH-TW-UO-Topic-character#uo-getcoldresist) · [UO.ResistCold](ZH-TW-UO-Topic-character-Part-3#uo-resistcold) · [UO.GetResistCold](ZH-TW-UO-Topic-character-Part-2#uo-getresistcold) · [UO.PoisonResist](ZH-TW-UO-Topic-character-Part-3#uo-poisonresist) · [UO.GetPoisonResist](ZH-TW-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.ResistPoison](ZH-TW-UO-Topic-character-Part-4#uo-resistpoison) · [UO.GetResistPoison](ZH-TW-UO-Topic-character-Part-2#uo-getresistpoison) · [UO.EnergyResist](ZH-TW-UO-Topic-character#uo-energyresist) · [UO.GetEnergyResist](ZH-TW-UO-Topic-character#uo-getenergyresist) · [UO.ResistEnergy](ZH-TW-UO-Topic-character-Part-3#uo-resistenergy) · [UO.GetResistEnergy](ZH-TW-UO-Topic-character-Part-2#uo-getresistenergy) · [UO.GetResist](ZH-TW-UO-Topic-character-Part-2#uo-getresist) |
-| 字元層 | [UO.ObjAtLayer](ZH-TW-UO-Topic-character-Part-3#uo-objatlayer) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-3#uo-objatlayerex) · [UO.GetLayer](ZH-TW-UO-Topic-items#uo-getlayer) · [UO.GetEquipment](ZH-TW-UO-Topic-character#uo-getequipment) |
-| Equipment | [UO.GetEquipment](ZH-TW-UO-Topic-character#uo-getequipment) · [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-4#uo-unequipitems) · [UO.WearItem](ZH-TW-UO-Topic-character-Part-4#uo-wearitem) |
-| Dress / Undress | [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.Undress](ZH-TW-UO-Topic-character-Part-4#uo-undress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) |
+| Identity | [UO.Self](ZH-TW-UO-Topic-character-Part-4#uo-self) · [UO.GetSerial](ZH-TW-UO-Topic-items#uo-getserial) · [UO.GetName](ZH-TW-UO-Topic-items#uo-getname) · [UO.GetTitle](ZH-TW-UO-Topic-character-Part-3#uo-gettitle) · [UO.GetSex](ZH-TW-UO-Topic-character-Part-3#uo-getsex) · [UO.GetRace](ZH-TW-UO-Topic-character-Part-2#uo-getrace) |
+| Stats | [UO.HP](ZH-TW-UO-Topic-character-Part-3#uo-hp) · [UO.MaxHP](ZH-TW-UO-Topic-character-Part-3#uo-maxhp) · [UO.Mana](ZH-TW-UO-Topic-character-Part-3#uo-mana) · [UO.MaxMana](ZH-TW-UO-Topic-character-Part-3#uo-maxmana) · [UO.Stamina](ZH-TW-UO-Topic-character-Part-4#uo-stamina) · [UO.MaxStamina](ZH-TW-UO-Topic-character-Part-4#uo-maxstamina) · [UO.Str](ZH-TW-UO-Topic-character-Part-4#uo-str) · [UO.Dex](ZH-TW-UO-Topic-character#uo-dex) · [UO.Int](ZH-TW-UO-Topic-character-Part-3#uo-int) · [UO.Weight](ZH-TW-UO-Topic-character-Part-5#uo-weight) · [UO.MaxWeight](ZH-TW-UO-Topic-character-Part-4#uo-maxweight) · [UO.Luck](ZH-TW-UO-Topic-character-Part-3#uo-luck) · [UO.GetStatLockState](ZH-TW-UO-Topic-character-Part-3#uo-getstatlockstate) · [UO.SetStatLockState](ZH-TW-UO-Topic-character-Part-4#uo-setstatlockstate) |
+| Status | [UO.Alive](ZH-TW-UO-Topic-character#uo-alive) · [UO.Dead](ZH-TW-UO-Topic-character#uo-dead) · [UO.Hidden](ZH-TW-UO-Topic-character-Part-3#uo-hidden) · [UO.Poisoned](ZH-TW-UO-Topic-character-Part-4#uo-poisoned) · [UO.Frozen](ZH-TW-UO-Topic-character#uo-frozen) · [UO.Paralyzed](ZH-TW-UO-Topic-character-Part-4#uo-paralyzed) · [UO.Flying](ZH-TW-UO-Topic-character#uo-flying) · [UO.WarMode](ZH-TW-UO-Topic-combat#uo-warmode) · [UO.IsYellowHits](ZH-TW-UO-Topic-character-Part-3#uo-isyellowhits) |
+| Resists | [UO.PhysicalResist](ZH-TW-UO-Topic-character-Part-4#uo-physicalresist) · [UO.GetPhysicalResist](ZH-TW-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.ResistPhysical](ZH-TW-UO-Topic-character-Part-4#uo-resistphysical) · [UO.GetResistPhysical](ZH-TW-UO-Topic-character-Part-2#uo-getresistphysical) · [UO.FireResist](ZH-TW-UO-Topic-character#uo-fireresist) · [UO.GetFireResist](ZH-TW-UO-Topic-character-Part-2#uo-getfireresist) · [UO.ResistFire](ZH-TW-UO-Topic-character-Part-4#uo-resistfire) · [UO.GetResistFire](ZH-TW-UO-Topic-character-Part-2#uo-getresistfire) · [UO.ColdResist](ZH-TW-UO-Topic-character#uo-coldresist) · [UO.GetColdResist](ZH-TW-UO-Topic-character#uo-getcoldresist) · [UO.ResistCold](ZH-TW-UO-Topic-character-Part-4#uo-resistcold) · [UO.GetResistCold](ZH-TW-UO-Topic-character-Part-2#uo-getresistcold) · [UO.PoisonResist](ZH-TW-UO-Topic-character-Part-4#uo-poisonresist) · [UO.GetPoisonResist](ZH-TW-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.ResistPoison](ZH-TW-UO-Topic-character-Part-4#uo-resistpoison) · [UO.GetResistPoison](ZH-TW-UO-Topic-character-Part-2#uo-getresistpoison) · [UO.EnergyResist](ZH-TW-UO-Topic-character#uo-energyresist) · [UO.GetEnergyResist](ZH-TW-UO-Topic-character#uo-getenergyresist) · [UO.ResistEnergy](ZH-TW-UO-Topic-character-Part-4#uo-resistenergy) · [UO.GetResistEnergy](ZH-TW-UO-Topic-character-Part-2#uo-getresistenergy) · [UO.GetResist](ZH-TW-UO-Topic-character-Part-2#uo-getresist) |
+| 字元層 | [UO.ObjAtLayer](ZH-TW-UO-Topic-character-Part-4#uo-objatlayer) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex) · [UO.GetLayer](ZH-TW-UO-Topic-items#uo-getlayer) · [UO.GetEquipment](ZH-TW-UO-Topic-character-Part-2#uo-getequipment) |
+| Equipment | [UO.GetEquipment](ZH-TW-UO-Topic-character-Part-2#uo-getequipment) · [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems) · [UO.WearItem](ZH-TW-UO-Topic-character-Part-5#uo-wearitem) |
+| Dress / Undress | [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.Undress](ZH-TW-UO-Topic-character-Part-5#uo-undress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) |
 | Arm / Disarm | [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](ZH-TW-UO-Topic-character#uo-arm) · [UO.Disarm](ZH-TW-UO-Topic-character#uo-disarm) |
-| Mount / Dismount | [UO.Mount](ZH-TW-UO-Topic-character-Part-3#uo-mount) · [UO.Dismount](ZH-TW-UO-Topic-character#uo-dismount) |
-| Paperdoll | [UO.UseSelfPaperdollScroll](ZH-TW-UO-Topic-character-Part-4#uo-useselfpaperdollscroll) · [UO.UseOtherPaperdollScroll](ZH-TW-UO-Topic-character-Part-4#uo-useotherpaperdollscroll) |
+| Mount / Dismount | [UO.Mount](ZH-TW-UO-Topic-character-Part-4#uo-mount) · [UO.Dismount](ZH-TW-UO-Topic-character#uo-dismount) |
+| Paperdoll | [UO.UseSelfPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [UO.UseOtherPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) |
 
 <a id="все-команды-темы"></a>
 ## 所有主題命令
 
 ### 身分
 
-[UO.Self](ZH-TW-UO-Topic-character-Part-4#uo-self) · [UO.CharacterTitle](ZH-TW-UO-Topic-character#uo-charactertitle) · [UO.CharName](ZH-TW-UO-Topic-character#uo-charname) · [UO.CharTitle](ZH-TW-UO-Topic-character#uo-chartitle) · [UO.GetRace](ZH-TW-UO-Topic-character-Part-2#uo-getrace) · [UO.GetSex](ZH-TW-UO-Topic-character-Part-2#uo-getsex) · [UO.Race](ZH-TW-UO-Topic-character-Part-3#uo-race) · [UO.Sex](ZH-TW-UO-Topic-character-Part-4#uo-sex) · [UO.IsFemale](ZH-TW-UO-Topic-character-Part-3#uo-isfemale) · [UO.GetTitle](ZH-TW-UO-Topic-character-Part-2#uo-gettitle)
+[UO.Self](ZH-TW-UO-Topic-character-Part-4#uo-self) · [UO.CharacterTitle](ZH-TW-UO-Topic-character#uo-charactertitle) · [UO.CharName](ZH-TW-UO-Topic-character#uo-charname) · [UO.CharTitle](ZH-TW-UO-Topic-character#uo-chartitle) · [UO.GetRace](ZH-TW-UO-Topic-character-Part-2#uo-getrace) · [UO.GetSex](ZH-TW-UO-Topic-character-Part-3#uo-getsex) · [UO.Race](ZH-TW-UO-Topic-character-Part-4#uo-race) · [UO.Sex](ZH-TW-UO-Topic-character-Part-4#uo-sex) · [UO.IsFemale](ZH-TW-UO-Topic-character-Part-3#uo-isfemale) · [UO.GetTitle](ZH-TW-UO-Topic-character-Part-3#uo-gettitle)
 
 ### 統計數據
 
-[UO.Armor](ZH-TW-UO-Topic-character#uo-armor) · [UO.GetArmor](ZH-TW-UO-Topic-character#uo-getarmor) · [UO.HP](ZH-TW-UO-Topic-character-Part-2#uo-hp) · [UO.GetHP](ZH-TW-UO-Topic-character#uo-gethp) · [UO.Life](ZH-TW-UO-Topic-character-Part-3#uo-life) · [UO.GetLife](ZH-TW-UO-Topic-character-Part-2#uo-getlife) · [UO.MaxHP](ZH-TW-UO-Topic-character-Part-3#uo-maxhp) · [UO.GetMaxHP](ZH-TW-UO-Topic-character-Part-2#uo-getmaxhp) · [UO.MaxLife](ZH-TW-UO-Topic-character-Part-3#uo-maxlife) · [UO.GetMaxLife](ZH-TW-UO-Topic-character-Part-2#uo-getmaxlife) · [UO.Mana](ZH-TW-UO-Topic-character-Part-3#uo-mana) · [UO.GetMana](ZH-TW-UO-Topic-character-Part-2#uo-getmana) · [UO.MaxMana](ZH-TW-UO-Topic-character-Part-3#uo-maxmana) · [UO.GetMaxMana](ZH-TW-UO-Topic-character-Part-2#uo-getmaxmana) · [UO.Stam](ZH-TW-UO-Topic-character-Part-4#uo-stam) · [UO.GetStam](ZH-TW-UO-Topic-character-Part-2#uo-getstam) · [UO.Stamina](ZH-TW-UO-Topic-character-Part-4#uo-stamina) · [UO.GetStamina](ZH-TW-UO-Topic-character-Part-2#uo-getstamina) · [UO.MaxStam](ZH-TW-UO-Topic-character-Part-3#uo-maxstam) · [UO.GetMaxStam](ZH-TW-UO-Topic-character-Part-2#uo-getmaxstam) · [UO.MaxStamina](ZH-TW-UO-Topic-character-Part-3#uo-maxstamina) · [UO.GetMaxStamina](ZH-TW-UO-Topic-character-Part-2#uo-getmaxstamina) · [UO.Str](ZH-TW-UO-Topic-character-Part-4#uo-str) · [UO.GetStr](ZH-TW-UO-Topic-character-Part-2#uo-getstr) · [UO.Strength](ZH-TW-UO-Topic-character-Part-4#uo-strength) · [UO.GetStrength](ZH-TW-UO-Topic-character-Part-2#uo-getstrength) · [UO.Dex](ZH-TW-UO-Topic-character#uo-dex) · [UO.GetDex](ZH-TW-UO-Topic-character#uo-getdex) · [UO.Dexterity](ZH-TW-UO-Topic-character#uo-dexterity) · [UO.GetDexterity](ZH-TW-UO-Topic-character#uo-getdexterity) · [UO.Int](ZH-TW-UO-Topic-character-Part-2#uo-int) · [UO.GetInt](ZH-TW-UO-Topic-character-Part-2#uo-getint) · [UO.Intelligence](ZH-TW-UO-Topic-character-Part-3#uo-intelligence) · [UO.GetIntelligence](ZH-TW-UO-Topic-character-Part-2#uo-getintelligence) · [UO.Weight](ZH-TW-UO-Topic-character-Part-4#uo-weight) · [UO.GetWeight](ZH-TW-UO-Topic-character-Part-2#uo-getweight) · [UO.MaxWeight](ZH-TW-UO-Topic-character-Part-3#uo-maxweight) · [UO.GetMaxWeight](ZH-TW-UO-Topic-character-Part-2#uo-getmaxweight) · [UO.Luck](ZH-TW-UO-Topic-character-Part-3#uo-luck) · [UO.GetLuck](ZH-TW-UO-Topic-character-Part-2#uo-getluck) · [UO.Gold](ZH-TW-UO-Topic-character-Part-2#uo-gold) · [UO.GetGold](ZH-TW-UO-Topic-character#uo-getgold) · [UO.GetStatLockState](ZH-TW-UO-Topic-character-Part-2#uo-getstatlockstate) · [UO.SetStatLockState](ZH-TW-UO-Topic-character-Part-4#uo-setstatlockstate) · [UO.SetStatState](ZH-TW-UO-Topic-character-Part-4#uo-setstatstate) · [UO.RequestStats](ZH-TW-UO-Topic-character-Part-3#uo-requeststats) · [UO.GetStatus](ZH-TW-UO-Topic-character-Part-2#uo-getstatus) · [UO.GetPlayerStatusText](ZH-TW-UO-Topic-character-Part-2#uo-getplayerstatustext) · [UO.LastStatus](ZH-TW-UO-Topic-character-Part-3#uo-laststatus) · [UO.LastStatusX](ZH-TW-UO-Topic-character-Part-3#uo-laststatusx) · [UO.LastStatusY](ZH-TW-UO-Topic-character-Part-3#uo-laststatusy) · [UO.GetARStatus](ZH-TW-UO-Topic-character#uo-getarstatus) · [UO.SetARStatus](ZH-TW-UO-Topic-character-Part-4#uo-setarstatus) · [UO.SetARExtParams](ZH-TW-UO-Topic-character-Part-4#uo-setarextparams)
+[UO.Armor](ZH-TW-UO-Topic-character#uo-armor) · [UO.GetArmor](ZH-TW-UO-Topic-character#uo-getarmor) · [UO.HP](ZH-TW-UO-Topic-character-Part-3#uo-hp) · [UO.GetHP](ZH-TW-UO-Topic-character-Part-2#uo-gethp) · [UO.Life](ZH-TW-UO-Topic-character-Part-3#uo-life) · [UO.GetLife](ZH-TW-UO-Topic-character-Part-2#uo-getlife) · [UO.MaxHP](ZH-TW-UO-Topic-character-Part-3#uo-maxhp) · [UO.GetMaxHP](ZH-TW-UO-Topic-character-Part-2#uo-getmaxhp) · [UO.MaxLife](ZH-TW-UO-Topic-character-Part-3#uo-maxlife) · [UO.GetMaxLife](ZH-TW-UO-Topic-character-Part-2#uo-getmaxlife) · [UO.Mana](ZH-TW-UO-Topic-character-Part-3#uo-mana) · [UO.GetMana](ZH-TW-UO-Topic-character-Part-2#uo-getmana) · [UO.MaxMana](ZH-TW-UO-Topic-character-Part-3#uo-maxmana) · [UO.GetMaxMana](ZH-TW-UO-Topic-character-Part-2#uo-getmaxmana) · [UO.Stam](ZH-TW-UO-Topic-character-Part-4#uo-stam) · [UO.GetStam](ZH-TW-UO-Topic-character-Part-3#uo-getstam) · [UO.Stamina](ZH-TW-UO-Topic-character-Part-4#uo-stamina) · [UO.GetStamina](ZH-TW-UO-Topic-character-Part-3#uo-getstamina) · [UO.MaxStam](ZH-TW-UO-Topic-character-Part-3#uo-maxstam) · [UO.GetMaxStam](ZH-TW-UO-Topic-character-Part-2#uo-getmaxstam) · [UO.MaxStamina](ZH-TW-UO-Topic-character-Part-4#uo-maxstamina) · [UO.GetMaxStamina](ZH-TW-UO-Topic-character-Part-2#uo-getmaxstamina) · [UO.Str](ZH-TW-UO-Topic-character-Part-4#uo-str) · [UO.GetStr](ZH-TW-UO-Topic-character-Part-3#uo-getstr) · [UO.Strength](ZH-TW-UO-Topic-character-Part-4#uo-strength) · [UO.GetStrength](ZH-TW-UO-Topic-character-Part-3#uo-getstrength) · [UO.Dex](ZH-TW-UO-Topic-character#uo-dex) · [UO.GetDex](ZH-TW-UO-Topic-character#uo-getdex) · [UO.Dexterity](ZH-TW-UO-Topic-character#uo-dexterity) · [UO.GetDexterity](ZH-TW-UO-Topic-character#uo-getdexterity) · [UO.Int](ZH-TW-UO-Topic-character-Part-3#uo-int) · [UO.GetInt](ZH-TW-UO-Topic-character-Part-2#uo-getint) · [UO.Intelligence](ZH-TW-UO-Topic-character-Part-3#uo-intelligence) · [UO.GetIntelligence](ZH-TW-UO-Topic-character-Part-2#uo-getintelligence) · [UO.Weight](ZH-TW-UO-Topic-character-Part-5#uo-weight) · [UO.GetWeight](ZH-TW-UO-Topic-character-Part-3#uo-getweight) · [UO.MaxWeight](ZH-TW-UO-Topic-character-Part-4#uo-maxweight) · [UO.GetMaxWeight](ZH-TW-UO-Topic-character-Part-2#uo-getmaxweight) · [UO.Luck](ZH-TW-UO-Topic-character-Part-3#uo-luck) · [UO.GetLuck](ZH-TW-UO-Topic-character-Part-2#uo-getluck) · [UO.Gold](ZH-TW-UO-Topic-character-Part-3#uo-gold) · [UO.GetGold](ZH-TW-UO-Topic-character-Part-2#uo-getgold) · [UO.GetStatLockState](ZH-TW-UO-Topic-character-Part-3#uo-getstatlockstate) · [UO.SetStatLockState](ZH-TW-UO-Topic-character-Part-4#uo-setstatlockstate) · [UO.SetStatState](ZH-TW-UO-Topic-character-Part-4#uo-setstatstate) · [UO.RequestStats](ZH-TW-UO-Topic-character-Part-4#uo-requeststats) · [UO.GetStatus](ZH-TW-UO-Topic-character-Part-3#uo-getstatus) · [UO.GetPlayerStatusText](ZH-TW-UO-Topic-character-Part-2#uo-getplayerstatustext) · [UO.LastStatus](ZH-TW-UO-Topic-character-Part-3#uo-laststatus) · [UO.LastStatusX](ZH-TW-UO-Topic-character-Part-3#uo-laststatusx) · [UO.LastStatusY](ZH-TW-UO-Topic-character-Part-3#uo-laststatusy) · [UO.GetARStatus](ZH-TW-UO-Topic-character#uo-getarstatus) · [UO.SetARStatus](ZH-TW-UO-Topic-character-Part-4#uo-setarstatus) · [UO.SetARExtParams](ZH-TW-UO-Topic-character-Part-4#uo-setarextparams)
 
 ### 地位
 
-[UO.Alive](ZH-TW-UO-Topic-character#uo-alive) · [UO.GetAlive](ZH-TW-UO-Topic-character#uo-getalive) · [UO.IsAlive](ZH-TW-UO-Topic-character-Part-3#uo-isalive) · [UO.Dead](ZH-TW-UO-Topic-character#uo-dead) · [UO.GetDead](ZH-TW-UO-Topic-character#uo-getdead) · [UO.IsDead](ZH-TW-UO-Topic-character-Part-3#uo-isdead) · [UO.Hidden](ZH-TW-UO-Topic-character-Part-2#uo-hidden) · [UO.GetHidden](ZH-TW-UO-Topic-character-Part-2#uo-gethidden) · [UO.IsHidden](ZH-TW-UO-Topic-character-Part-3#uo-ishidden) · [UO.Poison](ZH-TW-UO-Topic-character-Part-3#uo-poison) · [UO.Poisoned](ZH-TW-UO-Topic-character-Part-3#uo-poisoned) · [UO.GetPoisoned](ZH-TW-UO-Topic-character-Part-2#uo-getpoisoned) · [UO.IsPoisoned](ZH-TW-UO-Topic-character-Part-3#uo-ispoisoned) · [UO.Frozen](ZH-TW-UO-Topic-character#uo-frozen) · [UO.GetFrozen](ZH-TW-UO-Topic-character#uo-getfrozen) · [UO.IsFrozen](ZH-TW-UO-Topic-character-Part-3#uo-isfrozen) · [UO.Paralyzed](ZH-TW-UO-Topic-character-Part-3#uo-paralyzed) · [UO.GetParalisa](ZH-TW-UO-Topic-character-Part-2#uo-getparalisa) · [UO.GetParalysed](ZH-TW-UO-Topic-character-Part-2#uo-getparalysed) · [UO.GetParalyzed](ZH-TW-UO-Topic-character-Part-2#uo-getparalyzed) · [UO.IsParalysed](ZH-TW-UO-Topic-character-Part-3#uo-isparalysed) · [UO.IsParalyzed](ZH-TW-UO-Topic-character-Part-3#uo-isparalyzed) · [UO.Flying](ZH-TW-UO-Topic-character#uo-flying) · [UO.GetFlying](ZH-TW-UO-Topic-character#uo-getflying) · [UO.IsFlying](ZH-TW-UO-Topic-character-Part-3#uo-isflying) · [UO.ToggleFly](ZH-TW-UO-Topic-character-Part-4#uo-togglefly) · [UO.GetYellowBar](ZH-TW-UO-Topic-character-Part-2#uo-getyellowbar) · [UO.IsYellowHits](ZH-TW-UO-Topic-character-Part-3#uo-isyellowhits) · [UO.TicksDead](ZH-TW-UO-Topic-character-Part-4#uo-ticksdead)
+[UO.Alive](ZH-TW-UO-Topic-character#uo-alive) · [UO.GetAlive](ZH-TW-UO-Topic-character#uo-getalive) · [UO.IsAlive](ZH-TW-UO-Topic-character-Part-3#uo-isalive) · [UO.Dead](ZH-TW-UO-Topic-character#uo-dead) · [UO.GetDead](ZH-TW-UO-Topic-character#uo-getdead) · [UO.IsDead](ZH-TW-UO-Topic-character-Part-3#uo-isdead) · [UO.Hidden](ZH-TW-UO-Topic-character-Part-3#uo-hidden) · [UO.GetHidden](ZH-TW-UO-Topic-character-Part-2#uo-gethidden) · [UO.IsHidden](ZH-TW-UO-Topic-character-Part-3#uo-ishidden) · [UO.Poison](ZH-TW-UO-Topic-character-Part-4#uo-poison) · [UO.Poisoned](ZH-TW-UO-Topic-character-Part-4#uo-poisoned) · [UO.GetPoisoned](ZH-TW-UO-Topic-character-Part-2#uo-getpoisoned) · [UO.IsPoisoned](ZH-TW-UO-Topic-character-Part-3#uo-ispoisoned) · [UO.Frozen](ZH-TW-UO-Topic-character#uo-frozen) · [UO.GetFrozen](ZH-TW-UO-Topic-character-Part-2#uo-getfrozen) · [UO.IsFrozen](ZH-TW-UO-Topic-character-Part-3#uo-isfrozen) · [UO.Paralyzed](ZH-TW-UO-Topic-character-Part-4#uo-paralyzed) · [UO.GetParalisa](ZH-TW-UO-Topic-character-Part-2#uo-getparalisa) · [UO.GetParalysed](ZH-TW-UO-Topic-character-Part-2#uo-getparalysed) · [UO.GetParalyzed](ZH-TW-UO-Topic-character-Part-2#uo-getparalyzed) · [UO.IsParalysed](ZH-TW-UO-Topic-character-Part-3#uo-isparalysed) · [UO.IsParalyzed](ZH-TW-UO-Topic-character-Part-3#uo-isparalyzed) · [UO.Flying](ZH-TW-UO-Topic-character#uo-flying) · [UO.GetFlying](ZH-TW-UO-Topic-character-Part-2#uo-getflying) · [UO.IsFlying](ZH-TW-UO-Topic-character-Part-3#uo-isflying) · [UO.ToggleFly](ZH-TW-UO-Topic-character-Part-4#uo-togglefly) · [UO.GetYellowBar](ZH-TW-UO-Topic-character-Part-3#uo-getyellowbar) · [UO.IsYellowHits](ZH-TW-UO-Topic-character-Part-3#uo-isyellowhits) · [UO.TicksDead](ZH-TW-UO-Topic-character-Part-4#uo-ticksdead)
 
 ### 抵抗
 
-[UO.PhysicalResist](ZH-TW-UO-Topic-character-Part-3#uo-physicalresist) · [UO.GetPhysicalResist](ZH-TW-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.ResistPhysical](ZH-TW-UO-Topic-character-Part-3#uo-resistphysical) · [UO.GetResistPhysical](ZH-TW-UO-Topic-character-Part-2#uo-getresistphysical) · [UO.FireResist](ZH-TW-UO-Topic-character#uo-fireresist) · [UO.GetFireResist](ZH-TW-UO-Topic-character#uo-getfireresist) · [UO.ResistFire](ZH-TW-UO-Topic-character-Part-3#uo-resistfire) · [UO.GetResistFire](ZH-TW-UO-Topic-character-Part-2#uo-getresistfire) · [UO.ColdResist](ZH-TW-UO-Topic-character#uo-coldresist) · [UO.GetColdResist](ZH-TW-UO-Topic-character#uo-getcoldresist) · [UO.ResistCold](ZH-TW-UO-Topic-character-Part-3#uo-resistcold) · [UO.GetResistCold](ZH-TW-UO-Topic-character-Part-2#uo-getresistcold) · [UO.PoisonResist](ZH-TW-UO-Topic-character-Part-3#uo-poisonresist) · [UO.GetPoisonResist](ZH-TW-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.ResistPoison](ZH-TW-UO-Topic-character-Part-4#uo-resistpoison) · [UO.GetResistPoison](ZH-TW-UO-Topic-character-Part-2#uo-getresistpoison) · [UO.EnergyResist](ZH-TW-UO-Topic-character#uo-energyresist) · [UO.GetEnergyResist](ZH-TW-UO-Topic-character#uo-getenergyresist) · [UO.ResistEnergy](ZH-TW-UO-Topic-character-Part-3#uo-resistenergy) · [UO.GetResistEnergy](ZH-TW-UO-Topic-character-Part-2#uo-getresistenergy) · [UO.GetResist](ZH-TW-UO-Topic-character-Part-2#uo-getresist)
+[UO.PhysicalResist](ZH-TW-UO-Topic-character-Part-4#uo-physicalresist) · [UO.GetPhysicalResist](ZH-TW-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.ResistPhysical](ZH-TW-UO-Topic-character-Part-4#uo-resistphysical) · [UO.GetResistPhysical](ZH-TW-UO-Topic-character-Part-2#uo-getresistphysical) · [UO.FireResist](ZH-TW-UO-Topic-character#uo-fireresist) · [UO.GetFireResist](ZH-TW-UO-Topic-character-Part-2#uo-getfireresist) · [UO.ResistFire](ZH-TW-UO-Topic-character-Part-4#uo-resistfire) · [UO.GetResistFire](ZH-TW-UO-Topic-character-Part-2#uo-getresistfire) · [UO.ColdResist](ZH-TW-UO-Topic-character#uo-coldresist) · [UO.GetColdResist](ZH-TW-UO-Topic-character#uo-getcoldresist) · [UO.ResistCold](ZH-TW-UO-Topic-character-Part-4#uo-resistcold) · [UO.GetResistCold](ZH-TW-UO-Topic-character-Part-2#uo-getresistcold) · [UO.PoisonResist](ZH-TW-UO-Topic-character-Part-4#uo-poisonresist) · [UO.GetPoisonResist](ZH-TW-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.ResistPoison](ZH-TW-UO-Topic-character-Part-4#uo-resistpoison) · [UO.GetResistPoison](ZH-TW-UO-Topic-character-Part-2#uo-getresistpoison) · [UO.EnergyResist](ZH-TW-UO-Topic-character#uo-energyresist) · [UO.GetEnergyResist](ZH-TW-UO-Topic-character#uo-getenergyresist) · [UO.ResistEnergy](ZH-TW-UO-Topic-character-Part-4#uo-resistenergy) · [UO.GetResistEnergy](ZH-TW-UO-Topic-character-Part-2#uo-getresistenergy) · [UO.GetResist](ZH-TW-UO-Topic-character-Part-2#uo-getresist)
 
 ### 裝置
 
-[UO.GetEquipment](ZH-TW-UO-Topic-character#uo-getequipment) · [UO.ObjAtLayer](ZH-TW-UO-Topic-character-Part-3#uo-objatlayer) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-3#uo-objatlayerex) · [UO.Equip](ZH-TW-UO-Topic-character#uo-equip) · [UO.EquipT](ZH-TW-UO-Topic-character#uo-equipt) · [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.Unequip](ZH-TW-UO-Topic-character-Part-4#uo-unequip) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-4#uo-unequipitems) · [UO.WearItem](ZH-TW-UO-Topic-character-Part-4#uo-wearitem) · [UO.EquipLastWeapon](ZH-TW-UO-Topic-character#uo-equiplastweapon) · [UO.RemoveEarrings](ZH-TW-UO-Topic-character-Part-3#uo-removeearrings) · [UO.RemoveHat](ZH-TW-UO-Topic-character-Part-3#uo-removehat) · [UO.RemoveNeckless](ZH-TW-UO-Topic-character-Part-3#uo-removeneckless) · [UO.RemoveRing](ZH-TW-UO-Topic-character-Part-3#uo-removering)
+[UO.GetEquipment](ZH-TW-UO-Topic-character-Part-2#uo-getequipment) · [UO.ObjAtLayer](ZH-TW-UO-Topic-character-Part-4#uo-objatlayer) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex) · [UO.Equip](ZH-TW-UO-Topic-character#uo-equip) · [UO.EquipT](ZH-TW-UO-Topic-character#uo-equipt) · [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.Unequip](ZH-TW-UO-Topic-character-Part-5#uo-unequip) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems) · [UO.WearItem](ZH-TW-UO-Topic-character-Part-5#uo-wearitem) · [UO.EquipLastWeapon](ZH-TW-UO-Topic-character#uo-equiplastweapon) · [UO.RemoveEarrings](ZH-TW-UO-Topic-character-Part-4#uo-removeearrings) · [UO.RemoveHat](ZH-TW-UO-Topic-character-Part-4#uo-removehat) · [UO.RemoveNeckless](ZH-TW-UO-Topic-character-Part-4#uo-removeneckless) · [UO.RemoveRing](ZH-TW-UO-Topic-character-Part-4#uo-removering)
 
 ### Dress / Undress
 
-[UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.Undress](ZH-TW-UO-Topic-character-Part-4#uo-undress) · [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [UO.UnsetDress](ZH-TW-UO-Topic-character-Part-4#uo-unsetdress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) · [UO.EquipDressSet](ZH-TW-UO-Topic-character#uo-equipdressset) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed) · [UO.SetDressSpeed](ZH-TW-UO-Topic-character-Part-4#uo-setdressspeed)
+[UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.Undress](ZH-TW-UO-Topic-character-Part-5#uo-undress) · [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [UO.UnsetDress](ZH-TW-UO-Topic-character-Part-5#uo-unsetdress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) · [UO.EquipDressSet](ZH-TW-UO-Topic-character#uo-equipdressset) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed) · [UO.SetDressSpeed](ZH-TW-UO-Topic-character-Part-4#uo-setdressspeed)
 
 ### Arm / Disarm
 
-[UO.Arm](ZH-TW-UO-Topic-character#uo-arm) · [UO.Disarm](ZH-TW-UO-Topic-character#uo-disarm) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [UO.UnsetArm](ZH-TW-UO-Topic-character-Part-4#uo-unsetarm)
+[UO.Arm](ZH-TW-UO-Topic-character#uo-arm) · [UO.Disarm](ZH-TW-UO-Topic-character#uo-disarm) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [UO.UnsetArm](ZH-TW-UO-Topic-character-Part-5#uo-unsetarm)
 
 ### Mount / Dismount
 
-[UO.Mount](ZH-TW-UO-Topic-character-Part-3#uo-mount) · [UO.Dismount](ZH-TW-UO-Topic-character#uo-dismount)
+[UO.Mount](ZH-TW-UO-Topic-character-Part-4#uo-mount) · [UO.Dismount](ZH-TW-UO-Topic-character#uo-dismount)
 
 ### 紙娃娃
 
-[UO.UseSelfPaperdollScroll](ZH-TW-UO-Topic-character-Part-4#uo-useselfpaperdollscroll) · [UO.UseOtherPaperdollScroll](ZH-TW-UO-Topic-character-Part-4#uo-useotherpaperdollscroll)
+[UO.UseSelfPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [UO.UseOtherPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uo-useotherpaperdollscroll)
 
 ### 字元層
 
-[所有層：目的、意義和範例](ZH-TW-UO-Topic-character-Part-3#uo-objatlayer)。裝備的層數serial和graphic是不同的值。
+[所有層：目的、意義和範例](ZH-TW-UO-Topic-character-Part-4#uo-objatlayer)。裝備的層數serial和graphic是不同的值。
 
 ## 關於該主題的範例
 
@@ -70,7 +70,7 @@
 
 ### UO.HP
 
-[參數、結果及所有場景](ZH-TW-UO-Topic-character-Part-2#uo-hp)
+[參數、結果及所有場景](ZH-TW-UO-Topic-character-Part-3#uo-hp)
 
 ```csharp
 var value = UO.HP();
@@ -79,7 +79,7 @@ UO.Print("HP: " + Convert.ToString(value));
 
 ### UO.ObjAtLayer
 
-[參數、結果及所有場景](ZH-TW-UO-Topic-character-Part-3#uo-objatlayer)
+[參數、結果及所有場景](ZH-TW-UO-Topic-character-Part-4#uo-objatlayer)
 
 ```csharp
 object? hand = UO.ObjAtLayer("Rhand");
@@ -97,7 +97,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ## 參考章節
 
-[1](ZH-TW-UO-Topic-character) · [2](ZH-TW-UO-Topic-character-Part-2) · [3](ZH-TW-UO-Topic-character-Part-3) · [4](ZH-TW-UO-Topic-character-Part-4)
+[1](ZH-TW-UO-Topic-character) · [2](ZH-TW-UO-Topic-character-Part-2) · [3](ZH-TW-UO-Topic-character-Part-3) · [4](ZH-TW-UO-Topic-character-Part-4) · [5](ZH-TW-UO-Topic-character-Part-5)
 
 ## 完整指令說明
 
@@ -113,7 +113,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ```csharp
 int UO.Alive();
-int UO.Alive(object? arg0);
+int UO.Alive(object? value);
 ```
 
 檢查是否有沒有死亡跡象的物體。
@@ -182,8 +182,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - lasttarget – 先前選擇的物件。 Exists 檢查其存在。 obj是唯一參數ReadState；此函數不加修改地傳回指令的結果。它的定義包含在複製的程式碼中。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("lasttarget")))
     {
@@ -245,6 +245,76 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-alive-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-alive-uoalive--uoalive"></a>
+#### `UO.Alive()` — `UO.Alive()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Alive]`](ZH-TW-Runtime-Helpers-A#helper-a8acc412a4772961).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ZH-TW-Runtime-Helpers-7#helper-792afe6d25ddc95a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](ZH-TW-Runtime-Helpers-5#helper-55a39ddd7420e4b6): `bridge.Exists(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::IsDeadState`](ZH-TW-Runtime-Helpers-D#helper-dd3b909aab902f33): `IsDeadState(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+serial => serial > 0 && bridge.Exists(serial) != 0 && IsDeadState(serial) == 0 ? 1 : 0
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+() => getter(bridge.Self)
+```
+
+**建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ZH-TW-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<a name="uo-alive-uoalivevalue--uoaliveany"></a>
+#### `UO.Alive(value)` — `UO.Alive(Any)`
+
+**參數:** `value` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Alive]`](ZH-TW-Runtime-Helpers-A#helper-a8acc412a4772961).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ZH-TW-Runtime-Helpers-F#helper-fdd5f51c4afe19ee).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](ZH-TW-Runtime-Helpers-5#helper-55a39ddd7420e4b6): `bridge.Exists(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::IsDeadState`](ZH-TW-Runtime-Helpers-D#helper-dd3b909aab902f33): `IsDeadState(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+serial => serial > 0 && bridge.Exists(serial) != 0 && IsDeadState(serial) == 0 ? 1 : 0
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+value => getter(GetObject(value))
+```
+
+**建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ZH-TW-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-arm"></a>
@@ -256,7 +326,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.Arm(object? arg0);
+void UO.Arm(object? name);
 ```
 
 恢復先前保存的一組命名的武器和盾牌。
@@ -318,8 +388,8 @@ UO.Arm("battle");
 - 非零裝備選擇拾取/裝備； 350 — 毫秒DressSpeed。這些設定在範例結束後仍保留在執行時。脫下和穿上由服務生決定。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Set("equipfordress", 1);
     UO.DressSpeed(350);
@@ -336,7 +406,7 @@ async Task<object?> RunScenarioAsync()
 - lasttarget — ID 應該包含在先前儲存的集合中的內容。控制層3表示鞋子，1表示右手。 AwaitSlot 透過 100 毫秒暫停進行 20 檢查，且不重複此指令。這僅確認所選項目，而不是整個集合。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -353,7 +423,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var expected = Asc(UO.GetSerial("lasttarget"), 0);
         if (Truth(expected == 0))
@@ -393,6 +463,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-arm-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-arm-uoarmname--uoarmstring"></a>
+#### `UO.Arm(name)` — `UO.Arm(String)`
+
+**參數:** `name` (String)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Arm`](ZH-TW-Runtime-Helpers-F#helper-f63ff3905cab5841).
+- [`InjectionScript.Runtime.InjectionApiUO.Equip`](ZH-TW-Runtime-Helpers-2#helper-22a9a43fecdb5dc9): `Equip(name, armSets, weaponLayers, "Weapon set requests processed.", "No weapons set with setarm.")`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void Arm(string name)
+
+            => Equip(name, armSets, weaponLayers, "Weapon set requests processed.", "No weapons set with setarm.");
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-armor"></a>
@@ -427,7 +524,7 @@ int 是簽章狀態值，客戶端模型中的 -32768..32767。負值被保留�
 - PhysicalResistance - 伺服器護甲/狀態列：經典伺服器可以傳送護甲等級，有抗性的規則可以傳送物理抗性。 API 不會從一種轉換為另一種，也不會計算傷害減免的百分比。 Armor 和實體別名讀取相同的欄位。
 - CharacterStatus在更改名字、健康狀況和自身特徵之前檢查所需的身體，然後將每個抵抗詞翻譯成帶符號的Int16。修剪後的強制主體不會改變先前的資料。可選尾部type6保留相同的規則；電阻指令不會從中讀取最大限制。
 - 每次呼叫都會重新讀取本地資料。變數儲存快照；各個讀取可能會收到不同的伺服器更新。非零結果不會測試連線。零可以是一個值，也可以沒有資料。
-- RegisterCharacterGetterAliases 新增了缺少的無參數函數和欄位的內聯名稱。現有的相容性分支讀取相同的橋接字段。名稱的大小寫並不重要；如果沒有被變數覆蓋，則再次讀取不帶括號的內在函數。
+- 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。 C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
 
 <a name="uo-armor-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -488,7 +585,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - 最小值 =50 是要求的範例，而不是客戶端限制。 ResistanceAtLeast 拒絕遺失的玩家，讀取一個值並回傳 bool: true 或 false 如果值 >= 最小值。电阻本身不是bool。該函數的完整聲明如下。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -505,7 +602,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(ResistanceAtLeast(50)) == true))
         {
@@ -533,6 +630,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-armor-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-armor-uoarmor--uoarmor"></a>
+#### `UO.Armor()` — `UO.Armor()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-1#helper-122de3509b6c7202).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](ZH-TW-Runtime-Helpers-0#helper-0594a655f2413d4d): `bridge.Armor`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "armor": return new InjectionValue(bridge.Armor);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -564,7 +686,7 @@ string 是客戶已知的名稱。空字串意味著空/未知值或沒有物件
 ### 行為
 
 - 讀取已經接收到的本地資料。該請求不會開啟狀態，也不會強制伺服器發送更新。死亡、地圖轉換或物件刪除後，兩次呼叫之間的值可能會改變。
-- 這些是讀取函數：將結果指派給變數來保存快照。它不會改變角色的特徵。名稱不區分大小寫；準確使用所示的形式和所需數量的參數。
+- C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
 
 <a name="uo-charname-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -614,8 +736,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - + 運算子連接字串；此結果不需要 Convert.ToString。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.CharName();
     UO.Print("Player имя: " + text);
@@ -667,6 +789,35 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-charname-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-charname-uocharname--uocharname"></a>
+#### `UO.CharName()` — `UO.CharName()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-B#helper-b325dfd5b1521cd1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](ZH-TW-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getname":
+
+                case "charname": return new InjectionValue(bridge.GetName(Arg(0, bridge.Self)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-chartitle"></a>
@@ -697,7 +848,7 @@ string 是客戶已知的標題。空字串意味著空/未知值或沒有物件
 ### 行為
 
 - 讀取已經接收到的本地資料。該請求不會開啟狀態，也不會強制伺服器發送更新。死亡、地圖轉換或物件刪除後，兩次呼叫之間的值可能會改變。
-- 這些是讀取函數：將結果指派給變數來保存快照。它不會改變角色的特徵。名稱不區分大小寫；準確使用所示的形式和所需數量的參數。
+- C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
 
 <a name="uo-chartitle-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -747,8 +898,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - + 運算子連接字串；此結果不需要 Convert.ToString。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.CharTitle();
     UO.Print("Player титул: " + text);
@@ -800,6 +951,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-chartitle-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-chartitle-uochartitle--uochartitle"></a>
+#### `UO.CharTitle()` — `UO.CharTitle()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-A#helper-abdb35ebecf059ca).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharacterTitle`](ZH-TW-Runtime-Helpers-A#helper-a99463f681371ae4): `bridge.CharacterTitle`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "chartitle": return new InjectionValue(bridge.CharacterTitle);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-charactertitle"></a>
@@ -830,7 +1006,7 @@ string 是客戶已知的標題。空字串意味著空/未知值或沒有物件
 ### 行為
 
 - 讀取已經接收到的本地資料。該請求不會開啟狀態，也不會強制伺服器發送更新。死亡、地圖轉換或物件刪除後，兩次呼叫之間的值可能會改變。
-- 這些是讀取函數：將結果指派給變數來保存快照。它不會改變角色的特徵。名稱不區分大小寫；準確使用所示的形式和所需數量的參數。
+- C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
 
 <a name="uo-charactertitle-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -880,8 +1056,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - + 運算子連接字串；此結果不需要 Convert.ToString。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var text = UO.CharacterTitle();
     UO.Print("Player титул: " + text);
@@ -933,6 +1109,36 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-charactertitle-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-charactertitle-uocharactertitle--uocharactertitle"></a>
+#### `UO.CharacterTitle()` — `UO.CharacterTitle()`
+
+**參數:** 沒有參數。
+
+**結果:** `string` / `String`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [CharacterTitle]`](ZH-TW-Runtime-Helpers-2#helper-25f1a82d3cec42ab).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharacterTitle`](ZH-TW-Runtime-Helpers-A#helper-a99463f681371ae4): `bridge.CharacterTitle`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.CharacterTitle
+```
+
+**建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddText`](ZH-TW-Runtime-Helpers-6#helper-69230d5b0add3341).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-coldresist"></a>
@@ -967,7 +1173,7 @@ int 是簽章狀態值，客戶端模型中的 -32768..32767。負值被保留�
 - 元素場有擴展 CharacterStatus (0x11)、type >= 4。該命令本身不檢查伺服器紀元。沒有這些欄位的 Compact/old 狀態會離開先前的快取；新玩家原本是0。抗毒不是Poisoned標誌；這也不是抵抗法術的技能。
 - CharacterStatus在更改名字、健康狀況和自身特徵之前檢查所需的身體，然後將每個抵抗詞翻譯成帶符號的Int16。修剪後的強制主體不會改變先前的資料。可選尾部type6保留相同的規則；電阻指令不會從中讀取最大限制。
 - 每次呼叫都會重新讀取本地資料。變數儲存快照；各個讀取可能會收到不同的伺服器更新。非零結果不會測試連線。零可以是一個值，也可以沒有資料。
-- RegisterCharacterGetterAliases 新增了缺少的無參數函數和欄位的內聯名稱。現有的相容性分支讀取相同的橋接字段。名稱的大小寫並不重要；如果沒有被變數覆蓋，則再次讀取不帶括號的內在函數。
+- 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。 C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
 
 <a name="uo-coldresist-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -1028,7 +1234,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - 最小值 =50 是要求的範例，而不是客戶端限制。 ResistanceAtLeast 拒絕遺失的玩家，讀取一個值並回傳 bool: true 或 false 如果值 >= 最小值。电阻本身不是bool。該函數的完整聲明如下。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1045,7 +1251,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(ResistanceAtLeast(50)) == true))
         {
@@ -1074,6 +1280,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-coldresist-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-coldresist-uocoldresist--uocoldresist"></a>
+#### `UO.ColdResist()` — `UO.ColdResist()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-5#helper-54c7b278180982ba).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ColdResistance`](ZH-TW-Runtime-Helpers-7#helper-7be00ad6a37ef491): `bridge.ColdResistance`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "coldresist": return new InjectionValue(bridge.ColdResistance);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-dead"></a>
@@ -1086,7 +1317,7 @@ class ScriptScenario
 
 ```csharp
 int UO.Dead();
-int UO.Dead(object? arg0);
+int UO.Dead(object? id);
 ```
 
 檢查角色死亡。
@@ -1155,8 +1386,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - lasttarget – 先前選擇的物件。 Exists 檢查其存在。 obj是唯一參數ReadState；此函數不加修改地傳回指令的結果。它的定義包含在複製的程式碼中。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("lasttarget")))
     {
@@ -1218,6 +1449,63 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dead-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-dead-uodead--uodead"></a>
+#### `UO.Dead()` — `UO.Dead()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Dead`](ZH-TW-Runtime-Helpers-0#helper-073c12548d615b55).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dead`](ZH-TW-Runtime-Helpers-C#helper-c9210c4308db32c5): `bridge.Dead()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int Dead() => bridge.Dead();
+```
+
+<a name="uo-dead-uodeadid--uodeadany"></a>
+#### `UO.Dead(id)` — `UO.Dead(Any)`
+
+**參數:** `id` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Dead`](ZH-TW-Runtime-Helpers-F#helper-fdb6ac45845269ee).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Dead`](ZH-TW-Runtime-Helpers-0#helper-073c12548d615b55): `Dead()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsDead`](ZH-TW-Runtime-Helpers-C#helper-cb32827cbd39bb26): `bridge.IsDead(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int Dead(InjectionValue id)
+
+        {
+
+            int serial = GetObject(id);
+
+            if (serial == bridge.Self)
+
+                return Dead();
+
+            return serial > 0 ? bridge.IsDead(serial) : 0;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-dex"></a>
@@ -1252,7 +1540,7 @@ int — 當前統計點，客戶端模型中的0..65535；不是百分比、ID�
 - GetStr/GetInt/GetDex 接受 ObjID。 PlayerMobile数据仅适用于self；对于另一个serial - 0，甚至对于加载的mobile。別人的特徵不能被取代或猜測。
 - 呼叫遊戲流上的讀取，並能夠透過腳本取消等待。不查詢狀態、不開啟目標、不發送資料包、不改變特性、不新增延遲。
 - 每次呼叫都會重新讀取本地資料。變數儲存快照；各個讀取可能會收到不同的伺服器更新。非零結果不會測試連線。零可以是一個值，也可以沒有資料。
-- 與UO等效的特徵名稱。如果沒有它，不區分大小寫：`Dex Dexterity GetDex GetDexterity`。
+- C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。 `UO.Dex()`, `UO.Dexterity()`, `UO.GetDex()`, `UO.GetDexterity()`.
 
 <a name="uo-dex-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -1313,7 +1601,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - 最小值 =80 是要求的範例，而不是客戶端限制。 AttributeAtLeast(最小值) 拒絕遺失的字符，讀取一次特徵並傳回 bool: true 或 false 如果 >= 最小值。邏輯意義是透過比較給出的，而不是特徵本身。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1330,7 +1618,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(AttributeAtLeast(80)) == true))
         {
@@ -1358,6 +1646,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dex-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-dex-uodex--uodex"></a>
+#### `UO.Dex()` — `UO.Dex()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-3#helper-370b10fb1e8f9df6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dexterity`](ZH-TW-Runtime-Helpers-F#helper-f76f5f03e7989549): `bridge.Dexterity`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "dex": return new InjectionValue(bridge.Dexterity);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1393,7 +1706,7 @@ int — 當前統計點，客戶端模型中的0..65535；不是百分比、ID�
 - GetStr/GetInt/GetDex 接受 ObjID。 PlayerMobile数据仅适用于self；对于另一个serial - 0，甚至对于加载的mobile。別人的特徵不能被取代或猜測。
 - 呼叫遊戲流上的讀取，並能夠透過腳本取消等待。不查詢狀態、不開啟目標、不發送資料包、不改變特性、不新增延遲。
 - 每次呼叫都會重新讀取本地資料。變數儲存快照；各個讀取可能會收到不同的伺服器更新。非零結果不會測試連線。零可以是一個值，也可以沒有資料。
-- 與UO等效的特徵名稱。如果沒有它，不區分大小寫：`Dex Dexterity GetDex GetDexterity`。
+- C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。 `UO.Dex()`, `UO.Dexterity()`, `UO.GetDex()`, `UO.GetDexterity()`.
 
 <a name="uo-dexterity-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -1454,7 +1767,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - 最小值 =80 是要求的範例，而不是客戶端限制。 AttributeAtLeast(最小值) 拒絕遺失的字符，讀取一次特徵並傳回 bool: true 或 false 如果 >= 最小值。邏輯意義是透過比較給出的，而不是特徵本身。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1471,7 +1784,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(AttributeAtLeast(80)) == true))
         {
@@ -1499,6 +1812,36 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dexterity-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-dexterity-uodexterity--uodexterity"></a>
+#### `UO.Dexterity()` — `UO.Dexterity()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dexterity]`](ZH-TW-Runtime-Helpers-1#helper-15de8bcbcf0cc470).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dexterity`](ZH-TW-Runtime-Helpers-F#helper-f76f5f03e7989549): `bridge.Dexterity`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.Dexterity
+```
+
+**建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ZH-TW-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1535,7 +1878,7 @@ int UO.Disarm();
 - EquipItems/UnequipItems 在接受操作之後、下一個元素之前應用DressSpeed； Disarm/Undress - 在每個佔用層之後。當提款被接受時，提款仍遵守DropDelay。其他運行時的相同設定不變；加速不會超越伺服器限制。
 - 不正確的呼叫形式、未知的圖層名稱或不可轉換為數字的值可能會導致腳本錯誤，而不是0。設備快照僅包含已經載入的資料。在助手中，ChangeAndConfirm層=1是右手：對於另一件事，通過它的真實層。
 - 對於數組，1表示接受所有列出的操作；如果拒絕，0將被退回。剩餘的元素仍然被處理，沒有回滾。空數組會產生 1 且不執行任何操作。當所需層已為空時，Disarm/Undress也給出1；部分失敗給出0。
-- [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-4#uo-unequipitems) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](ZH-TW-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-3#uo-objatlayerex)
+- [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](ZH-TW-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex)
 
 <a name="uo-disarm-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -1573,8 +1916,8 @@ return UO.Disarm();
 - 裝備方面，0x0F5E是劍的例子，0x1B76是盾的例子。 FindType在背包裝載的物品中尋找它們，ASC轉換返回的十六進制-ID。為了刪除，讀取自己的目前層。如果所需的項目不可用，則腳本結束。陣列儲存兩個ID；每個項目都被完全轉移。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var first = UO.ObjAtLayerEx(1, UO.Self());
     var second = UO.ObjAtLayerEx(2, UO.Self());
@@ -1600,7 +1943,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ChangeAndConfirm 執行一次指令。然後檢查實際狀態最多20次，暫停100毫秒。 1 - 檢查看到預期狀態，0 - 失敗或過期等待。這是我們的助手的結果，而不是新的內建指令。呼叫操作本身也可能需要時間。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1617,7 +1960,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return ChangeAndConfirm();
         return null;
@@ -1659,6 +2002,33 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-disarm-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-disarm-uodisarm--uodisarm"></a>
+#### `UO.Disarm()` — `UO.Disarm()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Disarm`](ZH-TW-Runtime-Helpers-B#helper-b6fdeabdeb9dfb7a).
+- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](ZH-TW-Runtime-Helpers-6#helper-656f4979bb61a402): `Unequip(weaponLayers, "Weapons disarmed.")`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int Disarm()
+
+            => Unequip(weaponLayers, "Weapons disarmed.");
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1732,8 +2102,8 @@ UO.Dismount();
 - 騎乘 — 圖層項的ID，不是再呼叫Mount的目標。 Dismount 接受零個參數。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var ridden = UO.ObjAtLayer(25);
     if (Truth(ridden == 0))
@@ -1811,6 +2181,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dismount-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-dismount-uodismount--uodismount"></a>
+#### `UO.Dismount()` — `UO.Dismount()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-E#helper-e2f033803e88ec43).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dismount`](ZH-TW-Runtime-Helpers-2#helper-25c0883e925315b4): `bridge.Dismount()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "dismount": bridge.Dismount(); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-dress"></a>
@@ -1822,7 +2217,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.Dress(object? arg0);
+void UO.Dress(object? name);
 ```
 
 恢復先前儲存的命名服裝套裝。
@@ -1884,8 +2279,8 @@ UO.Dress("travel");
 - 非零裝備選擇拾取/裝備； 350 — 毫秒DressSpeed。這些設定在範例結束後仍保留在執行時。脫下和穿上由服務生決定。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Set("equipfordress", 1);
     UO.DressSpeed(350);
@@ -1902,7 +2297,7 @@ async Task<object?> RunScenarioAsync()
 - lasttarget — ID 應該包含在先前儲存的集合中的內容。控制層3表示鞋子，1表示右手。 AwaitSlot 透過 100 毫秒暫停進行 20 檢查，且不重複此指令。這僅確認所選項目，而不是整個集合。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1919,7 +2314,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var expected = Asc(UO.GetSerial("lasttarget"), 0);
         if (Truth(expected == 0))
@@ -1958,6 +2353,33 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dress-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-dress-uodressname--uodressstring"></a>
+#### `UO.Dress(name)` — `UO.Dress(String)`
+
+**參數:** `name` (String)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Dress`](ZH-TW-Runtime-Helpers-B#helper-b3be775c9379309e).
+- [`InjectionScript.Runtime.InjectionApiUO.Equip`](ZH-TW-Runtime-Helpers-2#helper-22a9a43fecdb5dc9): `Equip(name, dressSets, dressLayers, "Clothing set requests processed.", "No clothing set with setdress.")`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void Dress(string name)
+
+            => Equip(name, dressSets, dressLayers, "Clothing set requests processed.", "No clothing set with setdress.");
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2034,8 +2456,8 @@ return UO.DressSavedSet();
 - 非零裝備選擇拾取/裝備； 350 — 毫秒DressSpeed。這些設定在範例結束後仍保留在執行時。脫下和穿上由服務生決定。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Set("equipfordress", 1);
     UO.DressSpeed(350);
@@ -2052,7 +2474,7 @@ async Task<object?> RunScenarioAsync()
 - lasttarget — ID 應該包含在先前儲存的集合中的內容。控制層3表示鞋子，1表示右手。 AwaitSlot 透過 100 毫秒暫停進行 20 檢查，且不重複此指令。這僅確認所選項目，而不是整個集合。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2069,7 +2491,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var expected = Asc(UO.GetSerial("lasttarget"), 0);
         if (Truth(expected == 0))
@@ -2113,6 +2535,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dresssavedset-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-dresssavedset-uodresssavedset--uodresssavedset"></a>
+#### `UO.DressSavedSet()` — `UO.DressSavedSet()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-5#helper-574baa3a98f5d093).
+- [`InjectionScript.Runtime.InjectionApiUO.Equip`](ZH-TW-Runtime-Helpers-2#helper-22a9a43fecdb5dc9): `Equip("__stealth_saved_set__", dressSets, dressLayers, "Clothing set requests processed.", "No clothing set with setdress.")`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "dresssavedset":
+
+                case "equipdressset": return new InjectionValue(Equip("__stealth_saved_set__", dressSets, dressLayers, "Clothing set requests processed.", "No clothing set with setdress."));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-dressspeed"></a>
@@ -2125,7 +2574,7 @@ class ScriptScenario
 
 ```csharp
 dynamic UO.DressSpeed();
-dynamic UO.DressSpeed(object? arg0);
+dynamic UO.DressSpeed(object? value);
 ```
 
 讀取或設定目前運轉時間中穿衣/脫衣操作之間的暫停。有助于避免针对服务器规则过快地发送一系列操作。
@@ -2144,7 +2593,7 @@ dynamic UO.DressSpeed(object? arg0);
 ### 行為
 
 - EquipItems/UnequipItems 在接受操作之後、下一個元素之前應用DressSpeed； Disarm/Undress - 在每個佔用層之後。當提款被接受時，提款仍遵守DropDelay。其他運行時的相同設定不變；加速不會超越伺服器限制。
-- [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-4#uo-unequipitems) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](ZH-TW-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-3#uo-objatlayerex)
+- [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](ZH-TW-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex)
 
 <a name="uo-dressspeed-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -2189,8 +2638,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 設定350 ms並單獨檢查儲存值。您不能將 setter 的結果指派給變數：setter 傳回 Unit。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.DressSpeed(350);
     return UO.DressSpeed();
@@ -2206,7 +2655,7 @@ async Task<object?> RunScenarioAsync()
 - ConfigureDressDelay 接受腳本設定。 15000僅限於10000毫秒；助手傳回實際保存的毫秒數。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2223,7 +2672,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return ConfigureDressDelay(15000);
         return null;
@@ -2236,6 +2685,58 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-dressspeed-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-dressspeed-uodressspeed--uodressspeed"></a>
+#### `UO.DressSpeed()` — `UO.DressSpeed()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-1#helper-1a961101dc47b0c6).
+- [`InjectionScript.Runtime.InjectionApiUO.SetDressSpeed`](ZH-TW-Runtime-Helpers-C#helper-c1620738aec3f638): `SetDressSpeed(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "dressspeed":
+
+                    if (arguments.Length > 0) { SetDressSpeed(Arg(0)); return InjectionValue.Unit; }
+
+                    return new InjectionValue(state.DressSpeed);
+```
+
+<a name="uo-dressspeed-uodressspeedvalue--uodressspeedany"></a>
+#### `UO.DressSpeed(value)` — `UO.DressSpeed(Any)`
+
+**參數:** `value` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-1#helper-1a961101dc47b0c6).
+- [`InjectionScript.Runtime.InjectionApiUO.SetDressSpeed`](ZH-TW-Runtime-Helpers-C#helper-c1620738aec3f638): `SetDressSpeed(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "dressspeed":
+
+                    if (arguments.Length > 0) { SetDressSpeed(Arg(0)); return InjectionValue.Unit; }
+
+                    return new InjectionValue(state.DressSpeed);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2271,7 +2772,7 @@ int 是簽章狀態值，客戶端模型中的 -32768..32767。負值被保留�
 - 元素場有擴展 CharacterStatus (0x11)、type >= 4。該命令本身不檢查伺服器紀元。沒有這些欄位的 Compact/old 狀態會離開先前的快取；新玩家原本是0。抗毒不是Poisoned標誌；這也不是抵抗法術的技能。
 - CharacterStatus在更改名字、健康狀況和自身特徵之前檢查所需的身體，然後將每個抵抗詞翻譯成帶符號的Int16。修剪後的強制主體不會改變先前的資料。可選尾部type6保留相同的規則；電阻指令不會從中讀取最大限制。
 - 每次呼叫都會重新讀取本地資料。變數儲存快照；各個讀取可能會收到不同的伺服器更新。非零結果不會測試連線。零可以是一個值，也可以沒有資料。
-- RegisterCharacterGetterAliases 新增了缺少的無參數函數和欄位的內聯名稱。現有的相容性分支讀取相同的橋接字段。名稱的大小寫並不重要；如果沒有被變數覆蓋，則再次讀取不帶括號的內在函數。
+- 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。 C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
 
 <a name="uo-energyresist-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -2332,7 +2833,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - 最小值 =50 是要求的範例，而不是客戶端限制。 ResistanceAtLeast 拒絕遺失的玩家，讀取一個值並回傳 bool: true 或 false 如果值 >= 最小值。电阻本身不是bool。該函數的完整聲明如下。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2349,7 +2850,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(ResistanceAtLeast(50)) == true))
         {
@@ -2378,6 +2879,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-energyresist-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-energyresist-uoenergyresist--uoenergyresist"></a>
+#### `UO.EnergyResist()` — `UO.EnergyResist()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#helper-eb80d9c1ba6cced9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnergyResistance`](ZH-TW-Runtime-Helpers-E#helper-e183783d59183dc5): `bridge.EnergyResistance`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "energyresist": return new InjectionValue(bridge.EnergyResistance);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-equip"></a>
@@ -2389,7 +2915,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.Equip(object? arg0, object? arg1);
+int UO.Equip(object? layer, object? id);
 ```
 
 將所選項目裝備到角色的指定層。
@@ -2398,7 +2924,6 @@ int UO.Equip(object? arg0, object? arg1);
 ### 參數
 
 - `layer` - 層數，例如 1 - 右手，2 - 左手。 Equip和Unequip也接受圖層名稱，例如「Rhand」。 WearItem 使用數字層。該層必須與物品的可穿戴層相符；它不是graphic，也不是ID。
-- `Layer` - 層數，例如 1 - 右手，2 - 左手。 Equip和Unequip也接受圖層名稱，例如「Rhand」。 WearItem 使用數字層。該層必須與物品的可穿戴層相符；它不是graphic，也不是ID。
 - 載入的特定事物的`id` - ID：整數、十六進位字串、「lasttarget」或名稱AddObject。這不是type。例如0x0F5E先尋找graphic的劍並透過ID得到它。
 - 載入的特定事物的`ObjID` - ID：整數、十六進位字串、「lasttarget」或名稱AddObject。這不是type。例如0x0F5E先尋找graphic的劍並透過ID得到它。
 
@@ -2415,7 +2940,7 @@ int UO.Equip(object? arg0, object? arg1);
 - 需要裝載物品並徒手拖曳。取下后，需要实际背包self：不使用备用背包GrabBag。未知、損壞和不合適的物品將被拒絕。其他人的物品無法透過UnequipItems移除。集合不是原子事務。
 - EquipItems/UnequipItems 在接受操作之後、下一個元素之前應用DressSpeed； Disarm/Undress - 在每個佔用層之後。當提款被接受時，提款仍遵守DropDelay。其他運行時的相同設定不變；加速不會超越伺服器限制。
 - 不正確的呼叫形式、未知的圖層名稱或不可轉換為數字的值可能會導致腳本錯誤，而不是0。設備快照僅包含已經載入的資料。在助手中，ChangeAndConfirm層=1是右手：對於另一件事，通過它的真實層。
-- [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-4#uo-unequipitems) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](ZH-TW-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-3#uo-objatlayerex)
+- [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](ZH-TW-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex)
 
 <a name="uo-equip-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -2460,8 +2985,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 裝備方面，0x0F5E是劍的例子，0x1B76是盾的例子。 FindType在背包裝載的物品中尋找它們，ASC轉換返回的十六進制-ID。為了刪除，讀取自己的目前層。如果所需的項目不可用，則腳本結束。陣列儲存兩個ID；每個項目都被完全轉移。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var first = Asc(UO.FindType(0x0F5E, -1, "backpack"), 0);
     var second = Asc(UO.FindType(0x1B76, -1, "backpack"), 0);
@@ -2497,7 +3022,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ChangeAndConfirm 執行一次指令。然後檢查實際狀態最多20次，暫停100毫秒。 1 - 檢查看到預期狀態，0 - 失敗或過期等待。這是我們的助手的結果，而不是新的內建指令。呼叫操作本身也可能需要時間。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2514,7 +3039,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var item = Asc(UO.GetSerial("lasttarget"), 0);
         if (Truth(item == 0))
@@ -2562,6 +3087,72 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-equip-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-equip-uoequiplayer-id--uoequipanyany"></a>
+#### `UO.Equip(layer, id)` — `UO.Equip(Any,Any)`
+
+**參數:** `layer` (Any/String), `id` (Any/Integer/String)
+
+**結果:** `int` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-D#helper-de65dd14de7e6575).
+- [`InjectionScript.Runtime.InjectionApiUO.Equip`](ZH-TW-Runtime-Helpers-9#helper-9d5e9b97e85974f0): `Equip(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Equip`](ZH-TW-Runtime-Helpers-8#helper-8fc98d218995ad68): `bridge.Equip(Arg(0), Arg(1))`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "equip":
+
+                    return new InjectionValue(arguments[0].Kind == InjectionValueKind.String ? Equip(Text(0), Arg(1)) : bridge.Equip(Arg(0), Arg(1)));
+```
+
+<a name="uo-equip-uoequiplayer-id--uoequipstringinteger"></a>
+#### `UO.Equip(layer, id)` — `UO.Equip(String,Integer)`
+
+**參數:** `layer` (Any/String), `id` (Any/Integer/String)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Equip`](ZH-TW-Runtime-Helpers-9#helper-9d5e9b97e85974f0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Equip`](ZH-TW-Runtime-Helpers-8#helper-8fc98d218995ad68): `bridge.Equip(ConvertLayer(layer), id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertLayer`](ZH-TW-Runtime-Helpers-6#helper-690790caec713dac): `ConvertLayer(layer)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int Equip(string layer, int id) => bridge.Equip(ConvertLayer(layer), id);
+```
+
+<a name="uo-equip-uoequiplayer-id--uoequipstringstring"></a>
+#### `UO.Equip(layer, id)` — `UO.Equip(String,String)`
+
+**參數:** `layer` (Any/String), `id` (Any/Integer/String)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Equip`](ZH-TW-Runtime-Helpers-F#helper-fc00d50d9cab870e).
+- [`InjectionScript.Runtime.InjectionApiUO.Equip`](ZH-TW-Runtime-Helpers-9#helper-9d5e9b97e85974f0): `Equip(layer, GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int Equip(string layer, string id) => Equip(layer, GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2638,8 +3229,8 @@ return UO.EquipDressSet();
 - 非零裝備選擇拾取/裝備； 350 — 毫秒DressSpeed。這些設定在範例結束後仍保留在執行時。脫下和穿上由服務生決定。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.Set("equipfordress", 1);
     UO.DressSpeed(350);
@@ -2656,7 +3247,7 @@ async Task<object?> RunScenarioAsync()
 - lasttarget — ID 應該包含在先前儲存的集合中的內容。控制層3表示鞋子，1表示右手。 AwaitSlot 透過 100 毫秒暫停進行 20 檢查，且不重複此指令。這僅確認所選項目，而不是整個集合。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2673,7 +3264,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var expected = Asc(UO.GetSerial("lasttarget"), 0);
         if (Truth(expected == 0))
@@ -2717,6 +3308,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-equipdressset-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-equipdressset-uoequipdressset--uoequipdressset"></a>
+#### `UO.EquipDressSet()` — `UO.EquipDressSet()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-2#helper-2cda8d429a6a3bed).
+- [`InjectionScript.Runtime.InjectionApiUO.Equip`](ZH-TW-Runtime-Helpers-2#helper-22a9a43fecdb5dc9): `Equip("__stealth_saved_set__", dressSets, dressLayers, "Clothing set requests processed.", "No clothing set with setdress.")`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "dresssavedset":
+
+                case "equipdressset": return new InjectionValue(Equip("__stealth_saved_set__", dressSets, dressLayers, "Clothing set requests processed.", "No clothing set with setdress."));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-equipitems"></a>
@@ -2728,7 +3346,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-dynamic UO.EquipItems(object? arg0);
+dynamic UO.EquipItems(object? items);
 ```
 
 裝備一個物品或一組物品。每個物品的層數由其可穿戴數據決定，因此該物品可以從背包中攜帶。
@@ -2736,7 +3354,7 @@ dynamic UO.EquipItems(object? arg0);
 <a name="uo-equipitems-參數"></a>
 ### 參數
 
-- `Items` - 必需的ID 或項目陣列ID。數組元素是數字或數字十六進位字串。單一參數也接受“lasttarget”/名稱AddObject。對於數組，對索引 0 和 1 處的兩個元素使用變數宣告 items[1]。事物被傳輸，不是層數，也不是type。
+- `items` - 必需的ID 或項目陣列ID。數組元素是數字或數字十六進位字串。單一參數也接受“lasttarget”/名稱AddObject。對於數組，對索引 0 和 1 處的兩個元素使用變數宣告 items[1]。事物被傳輸，不是層數，也不是type。
 
 <a name="uo-equipitems-傳回值"></a>
 ### 傳回值
@@ -2752,7 +3370,7 @@ dynamic UO.EquipItems(object? arg0);
 - EquipItems/UnequipItems 在接受操作之後、下一個元素之前應用DressSpeed； Disarm/Undress - 在每個佔用層之後。當提款被接受時，提款仍遵守DropDelay。其他運行時的相同設定不變；加速不會超越伺服器限制。
 - 不正確的呼叫形式、未知的圖層名稱或不可轉換為數字的值可能會導致腳本錯誤，而不是0。設備快照僅包含已經載入的資料。在助手中，ChangeAndConfirm層=1是右手：對於另一件事，通過它的真實層。
 - 對於數組，1表示接受所有列出的操作；如果拒絕，0將被退回。剩餘的元素仍然被處理，沒有回滾。空數組會產生 1 且不執行任何操作。當所需層已為空時，Disarm/Undress也給出1；部分失敗給出0。
-- [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-4#uo-unequipitems) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](ZH-TW-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-3#uo-objatlayerex)
+- [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](ZH-TW-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex)
 
 <a name="uo-equipitems-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -2798,8 +3416,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 裝備方面，0x0F5E是劍的例子，0x1B76是盾的例子。 FindType在背包裝載的物品中尋找它們，ASC轉換返回的十六進制-ID。為了刪除，讀取自己的目前層。如果所需的項目不可用，則腳本結束。陣列儲存兩個ID；每個項目都被完全轉移。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var first = Asc(UO.FindType(0x0F5E, -1, "backpack"), 0);
     var second = Asc(UO.FindType(0x1B76, -1, "backpack"), 0);
@@ -2836,7 +3454,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ChangeAndConfirm 執行一次指令。然後檢查實際狀態最多20次，暫停100毫秒。 1 - 檢查看到預期狀態，0 - 失敗或過期等待。這是我們的助手的結果，而不是新的內建指令。呼叫操作本身也可能需要時間。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2853,7 +3471,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var item = Asc(UO.GetSerial("lasttarget"), 0);
         if (Truth(item == 0))
@@ -2901,6 +3519,34 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-equipitems-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-equipitems-uoequipitemsitems--uoequipitemsany"></a>
+#### `UO.EquipItems(items)` — `UO.EquipItems(Any)`
+
+**參數:** `items` (Any)
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-6#helper-6abed0424b1dcdf9).
+- [`InjectionScript.Runtime.InjectionApiUO.ChangeEquipmentItems`](ZH-TW-Runtime-Helpers-5#helper-5f5c00389279fed9): `ChangeEquipmentItems(ArrayArg(0), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::ArrayArg`](ZH-TW-Runtime-Helpers-E#helper-e16b7932322fcc42): `ArrayArg(0)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "equipitems":
+
+                    return new InjectionValue(ChangeEquipmentItems(ArrayArg(0), true));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2969,8 +3615,8 @@ UO.EquipLastWeapon();
 - 連線測試在發送請求之前執行。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Connected()))
     {
@@ -2991,7 +3637,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 完全宣布的幫助者可以使一隻手恢復。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3008,7 +3654,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         RestoreWeapons();
         return null;
@@ -3021,6 +3667,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-equiplastweapon-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-equiplastweapon-uoequiplastweapon--uoequiplastweapon"></a>
+#### `UO.EquipLastWeapon()` — `UO.EquipLastWeapon()`
+
+**參數:** 沒有參數。
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-D#helper-defb9d7b84fbdaf5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EquipLastWeapon`](ZH-TW-Runtime-Helpers-2#helper-21164259d1e26d57): `bridge.EquipLastWeapon()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "equiplastweapon": bridge.EquipLastWeapon(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-equipt"></a>
@@ -3032,7 +3703,7 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-void UO.EquipT(object? arg0, object? arg1);
+void UO.EquipT(object? layer, object? @type);
 ```
 
 <a name="uo-equipt-參數"></a>
@@ -3177,6 +3848,63 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-equipt-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-equipt-uoequiptlayer-type--uoequiptanyany"></a>
+#### `UO.EquipT(layer, type)` — `UO.EquipT(Any,Any)`
+
+**參數:** `layer` (Any), `type` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.EquipT`](ZH-TW-Runtime-Helpers-1#helper-13b8a975b4fcde7d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](ZH-TW-Runtime-Helpers-0#helper-045e1b40d9b8d484): `bridge.FindType(ResolveType(type), -1, bridge.Backpack, -1, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("No item found.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.Equip`](ZH-TW-Runtime-Helpers-9#helper-9d5e9b97e85974f0): `Equip(layer.String, obj)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Equip`](ZH-TW-Runtime-Helpers-8#helper-8fc98d218995ad68): `bridge.Equip(NumberConversions.ToInt(layer), obj)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(layer)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Backpack`](ZH-TW-Runtime-Helpers-8#helper-81fd871a61dae74c): `bridge.Backpack`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public void EquipT(InjectionValue layer, InjectionValue type)
+
+        {
+
+            var obj = bridge.FindType(ResolveType(type), -1, bridge.Backpack, -1, true);
+
+            if (obj == 0)
+
+            {
+
+                SystemMessage("No item found.");
+
+                return;
+
+            }
+
+
+
+            if (layer.Kind == InjectionValueKind.String)
+
+                Equip(layer.String, obj);
+
+            else
+
+                bridge.Equip(NumberConversions.ToInt(layer), obj);
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-equipt-integer"></a>
@@ -3188,14 +3916,14 @@ class ScriptScenario
 ### C# 簽章
 
 ```csharp
-int UO.Equipt(object? arg0, object? arg1);
+int UO.Equipt(object? layer, object? @type);
 ```
 
 <a name="uo-equipt-integer-參數"></a>
 ### 參數
 
-- `arg0`/layer - 設備層的整數。右手 - 1，左手 - 2。選擇一個真實的物品槽。
-- `arg1` / type - 一個物品的整個graphic，例如匕首的0x0F51。這不是serial。在背包和嵌套容器的裝載內容中搜尋任何hue。
+- `layer`/layer - 設備層的整數。右手 - 1，左手 - 2。選擇一個真實的物品槽。
+- `type` / type - 一個物品的整個graphic，例如匕首的0x0F51。這不是serial。在背包和嵌套容器的裝載內容中搜尋任何hue。
 
 <a name="uo-equipt-integer-傳回值"></a>
 ### 傳回值
@@ -3311,6 +4039,41 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-equipt-integer-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-equipt-integer-uoequiptlayer-type--uoequiptintegerinteger"></a>
+#### `UO.Equipt(layer, type)` — `UO.Equipt(Integer,Integer)`
+
+**參數:** `layer` (Integer), `type` (Integer)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Equipt`](ZH-TW-Runtime-Helpers-1#helper-1f0eda73e8f5ca13).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](ZH-TW-Runtime-Helpers-0#helper-045e1b40d9b8d484): `bridge.FindType(type, -1, bridge.Backpack, -1, true)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Equip`](ZH-TW-Runtime-Helpers-8#helper-8fc98d218995ad68): `bridge.Equip(layer, item)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Backpack`](ZH-TW-Runtime-Helpers-8#helper-81fd871a61dae74c): `bridge.Backpack`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int Equipt(int layer, int type)
+
+        {
+
+            int item = bridge.FindType(type, -1, bridge.Backpack, -1, true);
+
+            return item == 0 ? 0 : bridge.Equip(layer, item);
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-fireresist"></a>
@@ -3345,7 +4108,7 @@ int 是簽章狀態值，客戶端模型中的 -32768..32767。負值被保留�
 - 元素場有擴展 CharacterStatus (0x11)、type >= 4。該命令本身不檢查伺服器紀元。沒有這些欄位的 Compact/old 狀態會離開先前的快取；新玩家原本是0。抗毒不是Poisoned標誌；這也不是抵抗法術的技能。
 - CharacterStatus在更改名字、健康狀況和自身特徵之前檢查所需的身體，然後將每個抵抗詞翻譯成帶符號的Int16。修剪後的強制主體不會改變先前的資料。可選尾部type6保留相同的規則；電阻指令不會從中讀取最大限制。
 - 每次呼叫都會重新讀取本地資料。變數儲存快照；各個讀取可能會收到不同的伺服器更新。非零結果不會測試連線。零可以是一個值，也可以沒有資料。
-- RegisterCharacterGetterAliases 新增了缺少的無參數函數和欄位的內聯名稱。現有的相容性分支讀取相同的橋接字段。名稱的大小寫並不重要；如果沒有被變數覆蓋，則再次讀取不帶括號的內在函數。
+- 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。 C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
 
 <a name="uo-fireresist-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -3406,7 +4169,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - 最小值 =50 是要求的範例，而不是客戶端限制。 ResistanceAtLeast 拒絕遺失的玩家，讀取一個值並回傳 bool: true 或 false 如果值 >= 最小值。电阻本身不是bool。該函數的完整聲明如下。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3423,7 +4186,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(ResistanceAtLeast(50)) == true))
         {
@@ -3452,6 +4215,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-fireresist-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-fireresist-uofireresist--uofireresist"></a>
+#### `UO.FireResist()` — `UO.FireResist()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#helper-f10bb012b7c803ed).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FireResistance`](ZH-TW-Runtime-Helpers-5#helper-5f7dd6e1f7fb49cb): `bridge.FireResistance`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "fireresist": return new InjectionValue(bridge.FireResistance);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-flying"></a>
@@ -3464,7 +4252,7 @@ class ScriptScenario
 
 ```csharp
 int UO.Flying();
-int UO.Flying(object? arg0);
+int UO.Flying(object? id);
 ```
 
 檢查角色當前是否正在飛行。 Gargoyle 通常需要這樣做：例如，在開始航線之前或要求啟用航班之前。回答「我的角色現在在飛嗎？」的問題沒有爭論。此命令僅讀取狀態：它不會啟用角色飛行、著陸或移動。
@@ -3535,8 +4323,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ReadState(obj) 採用 serial/別名並傳回狀態。完整的定義如下；在讀取之前處理物件不存在的情況。也會根據客戶端已收到的資料檢查其他人的性格。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = Asc(UO.GetSerial("lasttarget"), 0);
     if (Truth(target != 0) && Truth(UO.Exists(target)))
@@ -3648,6 +4436,50 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-flying-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-flying-uoflying--uoflying"></a>
+#### `UO.Flying()` — `UO.Flying()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Flying`](ZH-TW-Runtime-Helpers-B#helper-ba1d4031a6773bc6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Flying`](ZH-TW-Runtime-Helpers-E#helper-eb9172be848e2db4): `bridge.Flying(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int Flying() => bridge.Flying(bridge.Self);
+```
+
+<a name="uo-flying-uoflyingid--uoflyingany"></a>
+#### `UO.Flying(id)` — `UO.Flying(Any)`
+
+**參數:** `id` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Flying`](ZH-TW-Runtime-Helpers-E#helper-e6eaa8d95ceee015).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Flying`](ZH-TW-Runtime-Helpers-E#helper-eb9172be848e2db4): `bridge.Flying(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+public int Flying(InjectionValue id) => bridge.Flying(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-frozen"></a>
@@ -3660,7 +4492,7 @@ class ScriptScenario
 
 ```csharp
 int UO.Frozen();
-int UO.Frozen(object? arg0);
+int UO.Frozen(object? value);
 ```
 
 檢查客戶端已知的角色麻痺標誌。
@@ -3730,8 +4562,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 帶參數的命令讀取目標。她沒有選擇新角色或改變lasttarget。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.IsNPC(target)))
@@ -3809,6 +4641,74 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-frozen-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-frozen-uofrozen--uofrozen"></a>
+#### `UO.Frozen()` — `UO.Frozen()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Frozen]`](ZH-TW-Runtime-Helpers-4#helper-431cdec450491481).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ZH-TW-Runtime-Helpers-0#helper-045fc96bd5074114).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](ZH-TW-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+serial => bridge.GetLocked(serial)
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+() => getter(bridge.Self)
+```
+
+**建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ZH-TW-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<a name="uo-frozen-uofrozenvalue--uofrozenany"></a>
+#### `UO.Frozen(value)` — `UO.Frozen(Any)`
+
+**參數:** `value` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Frozen]`](ZH-TW-Runtime-Helpers-4#helper-431cdec450491481).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ZH-TW-Runtime-Helpers-A#helper-a062bbe7c25d344e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](ZH-TW-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+serial => bridge.GetLocked(serial)
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+value => getter(GetObject(value))
+```
+
+**建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ZH-TW-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getarstatus"></a>
@@ -3877,8 +4777,8 @@ UO.Print(Convert.ToString(enabled));
 - AR 設定和實際連接是兩個單獨的值。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var enabled = UO.GetARStatus();
     var online = UO.Connected();
@@ -3895,7 +4795,7 @@ async Task<object?> RunScenarioAsync()
 - Connect 停用自動重連時手動允許。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -3912,7 +4812,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.GetARStatus() == 0) && !(Truth(UO.Connected())))
         {
@@ -3926,6 +4826,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getarstatus-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getarstatus-uogetarstatus--uogetarstatus"></a>
+#### `UO.GetARStatus()` — `UO.GetARStatus()`
+
+**參數:** 沒有參數。
+
+**結果:** `dynamic` / `Any`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-7#helper-75e69258751b6f16).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetAutoReconnect`](ZH-TW-Runtime-Helpers-9#helper-9f6ecc1ff0f77a59): `bridge.GetAutoReconnect()`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getarstatus": return new InjectionValue(bridge.GetAutoReconnect());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getalive"></a>
@@ -3938,7 +4863,7 @@ class ScriptScenario
 
 ```csharp
 int UO.GetAlive();
-int UO.GetAlive(object? arg0);
+int UO.GetAlive(object? value);
 ```
 
 檢查是否有沒有死亡跡象的物體。
@@ -4007,8 +4932,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - lasttarget – 先前選擇的物件。 Exists 檢查其存在。 obj是唯一參數ReadState；此函數不加修改地傳回指令的結果。它的定義包含在複製的程式碼中。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("lasttarget")))
     {
@@ -4070,6 +4995,76 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getalive-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getalive-uogetalive--uogetalive"></a>
+#### `UO.GetAlive()` — `UO.GetAlive()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetAlive]`](ZH-TW-Runtime-Helpers-F#helper-f89966cadf85464b).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ZH-TW-Runtime-Helpers-8#helper-8da1f65e2c8e3fd4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](ZH-TW-Runtime-Helpers-5#helper-55a39ddd7420e4b6): `bridge.Exists(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::IsDeadState`](ZH-TW-Runtime-Helpers-D#helper-dd3b909aab902f33): `IsDeadState(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+serial => serial > 0 && bridge.Exists(serial) != 0 && IsDeadState(serial) == 0 ? 1 : 0
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+() => getter(bridge.Self)
+```
+
+**建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ZH-TW-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<a name="uo-getalive-uogetalivevalue--uogetaliveany"></a>
+#### `UO.GetAlive(value)` — `UO.GetAlive(Any)`
+
+**參數:** `value` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetAlive]`](ZH-TW-Runtime-Helpers-F#helper-f89966cadf85464b).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ZH-TW-Runtime-Helpers-5#helper-5c52139ed5d02e16).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](ZH-TW-Runtime-Helpers-5#helper-55a39ddd7420e4b6): `bridge.Exists(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::IsDeadState`](ZH-TW-Runtime-Helpers-D#helper-dd3b909aab902f33): `IsDeadState(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+serial => serial > 0 && bridge.Exists(serial) != 0 && IsDeadState(serial) == 0 ? 1 : 0
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+value => getter(GetObject(value))
+```
+
+**建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ZH-TW-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getarmor"></a>
@@ -4104,7 +5099,7 @@ int 是簽章狀態值，客戶端模型中的 -32768..32767。負值被保留�
 - PhysicalResistance - 伺服器護甲/狀態列：經典伺服器可以傳送護甲等級，有抗性的規則可以傳送物理抗性。 API 不會從一種轉換為另一種，也不會計算傷害減免的百分比。 Armor 和實體別名讀取相同的欄位。
 - CharacterStatus在更改名字、健康狀況和自身特徵之前檢查所需的身體，然後將每個抵抗詞翻譯成帶符號的Int16。修剪後的強制主體不會改變先前的資料。可選尾部type6保留相同的規則；電阻指令不會從中讀取最大限制。
 - 每次呼叫都會重新讀取本地資料。變數儲存快照；各個讀取可能會收到不同的伺服器更新。非零結果不會測試連線。零可以是一個值，也可以沒有資料。
-- RegisterCharacterGetterAliases 新增了缺少的無參數函數和欄位的內聯名稱。現有的相容性分支讀取相同的橋接字段。名稱的大小寫並不重要；如果沒有被變數覆蓋，則再次讀取不帶括號的內在函數。
+- 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。 C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
 
 <a name="uo-getarmor-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -4165,7 +5160,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - 最小值 =50 是要求的範例，而不是客戶端限制。 ResistanceAtLeast 拒絕遺失的玩家，讀取一個值並回傳 bool: true 或 false 如果值 >= 最小值。电阻本身不是bool。該函數的完整聲明如下。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4182,7 +5177,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(ResistanceAtLeast(50)) == true))
         {
@@ -4210,6 +5205,36 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getarmor-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getarmor-uogetarmor--uogetarmor"></a>
+#### `UO.GetArmor()` — `UO.GetArmor()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetArmor]`](ZH-TW-Runtime-Helpers-C#helper-c5e273cf908a5395).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](ZH-TW-Runtime-Helpers-0#helper-0594a655f2413d4d): `bridge.Armor`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.Armor
+```
+
+**建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ZH-TW-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4245,7 +5270,7 @@ int 是簽章狀態值，客戶端模型中的 -32768..32767。負值被保留�
 - 元素場有擴展 CharacterStatus (0x11)、type >= 4。該命令本身不檢查伺服器紀元。沒有這些欄位的 Compact/old 狀態會離開先前的快取；新玩家原本是0。抗毒不是Poisoned標誌；這也不是抵抗法術的技能。
 - CharacterStatus在更改名字、健康狀況和自身特徵之前檢查所需的身體，然後將每個抵抗詞翻譯成帶符號的Int16。修剪後的強制主體不會改變先前的資料。可選尾部type6保留相同的規則；電阻指令不會從中讀取最大限制。
 - 每次呼叫都會重新讀取本地資料。變數儲存快照；各個讀取可能會收到不同的伺服器更新。非零結果不會測試連線。零可以是一個值，也可以沒有資料。
-- RegisterCharacterGetterAliases 新增了缺少的無參數函數和欄位的內聯名稱。現有的相容性分支讀取相同的橋接字段。名稱的大小寫並不重要；如果沒有被變數覆蓋，則再次讀取不帶括號的內在函數。
+- 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。 C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
 
 <a name="uo-getcoldresist-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -4306,7 +5331,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - 最小值 =50 是要求的範例，而不是客戶端限制。 ResistanceAtLeast 拒絕遺失的玩家，讀取一個值並回傳 bool: true 或 false 如果值 >= 最小值。电阻本身不是bool。該函數的完整聲明如下。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4323,7 +5348,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(ResistanceAtLeast(50)) == true))
         {
@@ -4352,6 +5377,36 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getcoldresist-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getcoldresist-uogetcoldresist--uogetcoldresist"></a>
+#### `UO.GetColdResist()` — `UO.GetColdResist()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetColdResist]`](ZH-TW-Runtime-Helpers-3#helper-382e3a79cf31bede).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ColdResistance`](ZH-TW-Runtime-Helpers-7#helper-7be00ad6a37ef491): `bridge.ColdResistance`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.ColdResistance
+```
+
+**建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ZH-TW-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getdead"></a>
@@ -4364,7 +5419,7 @@ class ScriptScenario
 
 ```csharp
 int UO.GetDead();
-int UO.GetDead(object? arg0);
+int UO.GetDead(object? value);
 ```
 
 檢查角色死亡。
@@ -4433,8 +5488,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - lasttarget – 先前選擇的物件。 Exists 檢查其存在。 obj是唯一參數ReadState；此函數不加修改地傳回指令的結果。它的定義包含在複製的程式碼中。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("lasttarget")))
     {
@@ -4496,6 +5551,72 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getdead-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getdead-uogetdead--uogetdead"></a>
+#### `UO.GetDead()` — `UO.GetDead()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDead]`](ZH-TW-Runtime-Helpers-1#helper-121f7cf3eb269d76).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ZH-TW-Runtime-Helpers-2#helper-25b0ad81b2febc54).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+IsDeadState
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+() => getter(bridge.Self)
+```
+
+**建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ZH-TW-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<a name="uo-getdead-uogetdeadvalue--uogetdeadany"></a>
+#### `UO.GetDead(value)` — `UO.GetDead(Any)`
+
+**參數:** `value` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDead]`](ZH-TW-Runtime-Helpers-1#helper-121f7cf3eb269d76).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ZH-TW-Runtime-Helpers-8#helper-8711857b1baa1674).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+IsDeadState
+```
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+value => getter(GetObject(value))
+```
+
+**建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ZH-TW-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getdex"></a>
@@ -4508,7 +5629,7 @@ class ScriptScenario
 
 ```csharp
 int UO.GetDex();
-int UO.GetDex(object? arg0);
+int UO.GetDex(object? objID);
 ```
 
 讀取角色目前的敏捷度（Dexterity，DEX）。
@@ -4516,7 +5637,7 @@ int UO.GetDex(object? arg0);
 <a name="uo-getdex-參數"></a>
 ### 參數
 
-- `ObjID` — 僅顯示形式的 ObjID，帶有一個參數：serial 字元數、十進位/0x 十六進位字串、「self」、「lasttarget」或名稱 AddObject。選擇 graphic/type 以外的物件。如果沒有參數，則讀取目前字元。
+- `objID` — 僅顯示形式的 ObjID，帶有一個參數：serial 字元數、十進位/0x 十六進位字串、「self」、「lasttarget」或名稱 AddObject。選擇 graphic/type 以外的物件。如果沒有參數，則讀取目前字元。
 
 <a name="uo-getdex-傳回值"></a>
 ### 傳回值
@@ -4531,7 +5652,7 @@ int — 當前統計點，客戶端模型中的0..65535；不是百分比、ID�
 - GetStr/GetInt/GetDex 接受 ObjID。 PlayerMobile数据仅适用于self；对于另一个serial - 0，甚至对于加载的mobile。別人的特徵不能被取代或猜測。
 - 呼叫遊戲流上的讀取，並能夠透過腳本取消等待。不查詢狀態、不開啟目標、不發送資料包、不改變特性、不新增延遲。
 - 每次呼叫都會重新讀取本地資料。變數儲存快照；各個讀取可能會收到不同的伺服器更新。非零結果不會測試連線。零可以是一個值，也可以沒有資料。
-- 與UO等效的特徵名稱。如果沒有它，不區分大小寫：`Dex Dexterity GetDex GetDexterity`。
+- C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。 `UO.Dex()`, `UO.Dexterity()`, `UO.GetDex()`, `UO.GetDexterity()`.
 - ExecuteClientApiCompatibility.Arg 先解析物件名稱，然後轉換數字。未知的非數字字串會導致轉換錯誤，而不是目標。 double 縮減為int，Array/void 縮減為0。要選擇字符，請使用正確的 serial，而不是此類轉換。
 
 <a name="uo-getdex-獨立的-c-腳本"></a>
@@ -4593,7 +5714,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - 最小值 =80 是要求的範例，而不是客戶端限制。 AttributeAtLeast(最小值) 拒絕遺失的字符，讀取一次特徵並傳回 bool: true 或 false 如果 >= 最小值。邏輯意義是透過比較給出的，而不是特徵本身。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4610,7 +5731,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(AttributeAtLeast(80)) == true))
         {
@@ -4659,6 +5780,55 @@ if (Truth(id != 0))
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getdex-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getdex-uogetdex--uogetdex"></a>
+#### `UO.GetDex()` — `UO.GetDex()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDex]`](ZH-TW-Runtime-Helpers-A#helper-ab10d4cba05146e0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dexterity`](ZH-TW-Runtime-Helpers-F#helper-f76f5f03e7989549): `bridge.Dexterity`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.Dexterity
+```
+
+**建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ZH-TW-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<a name="uo-getdex-uogetdexobjid--uogetdexany"></a>
+#### `UO.GetDex(objID)` — `UO.GetDex(Any)`
+
+**參數:** `objID` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-8#helper-8f87827c430449b2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDexterity`](ZH-TW-Runtime-Helpers-1#helper-12bac4ff36dd5626): `bridge.GetDexterity(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dexterity`](ZH-TW-Runtime-Helpers-F#helper-f76f5f03e7989549): `bridge.Dexterity`.
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+case "getdex": return new InjectionValue(arguments.Length > 0 ? bridge.GetDexterity(Arg(0)) : bridge.Dexterity);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-getdexterity"></a>
@@ -4693,7 +5863,7 @@ int — 當前統計點，客戶端模型中的0..65535；不是百分比、ID�
 - GetStr/GetInt/GetDex 接受 ObjID。 PlayerMobile数据仅适用于self；对于另一个serial - 0，甚至对于加载的mobile。別人的特徵不能被取代或猜測。
 - 呼叫遊戲流上的讀取，並能夠透過腳本取消等待。不查詢狀態、不開啟目標、不發送資料包、不改變特性、不新增延遲。
 - 每次呼叫都會重新讀取本地資料。變數儲存快照；各個讀取可能會收到不同的伺服器更新。非零結果不會測試連線。零可以是一個值，也可以沒有資料。
-- 與UO等效的特徵名稱。如果沒有它，不區分大小寫：`Dex Dexterity GetDex GetDexterity`。
+- C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。 `UO.Dex()`, `UO.Dexterity()`, `UO.GetDex()`, `UO.GetDexterity()`.
 
 <a name="uo-getdexterity-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -4754,7 +5924,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - 最小值 =80 是要求的範例，而不是客戶端限制。 AttributeAtLeast(最小值) 拒絕遺失的字符，讀取一次特徵並傳回 bool: true 或 false 如果 >= 最小值。邏輯意義是透過比較給出的，而不是特徵本身。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4771,7 +5941,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(AttributeAtLeast(80)) == true))
         {
@@ -4799,6 +5969,36 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getdexterity-命令實作"></a>
+### 命令實作
+
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+
+<a name="uo-getdexterity-uogetdexterity--uogetdexterity"></a>
+#### `UO.GetDexterity()` — `UO.GetDexterity()`
+
+**參數:** 沒有參數。
+
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDexterity]`](ZH-TW-Runtime-Helpers-8#helper-8cb3f404e4bef89a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dexterity`](ZH-TW-Runtime-Helpers-F#helper-f76f5f03e7989549): `bridge.Dexterity`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.Dexterity
+```
+
+**建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ZH-TW-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -4834,7 +6034,7 @@ int 是簽章狀態值，客戶端模型中的 -32768..32767。負值被保留�
 - 元素場有擴展 CharacterStatus (0x11)、type >= 4。該命令本身不檢查伺服器紀元。沒有這些欄位的 Compact/old 狀態會離開先前的快取；新玩家原本是0。抗毒不是Poisoned標誌；這也不是抵抗法術的技能。
 - CharacterStatus在更改名字、健康狀況和自身特徵之前檢查所需的身體，然後將每個抵抗詞翻譯成帶符號的Int16。修剪後的強制主體不會改變先前的資料。可選尾部type6保留相同的規則；電阻指令不會從中讀取最大限制。
 - 每次呼叫都會重新讀取本地資料。變數儲存快照；各個讀取可能會收到不同的伺服器更新。非零結果不會測試連線。零可以是一個值，也可以沒有資料。
-- RegisterCharacterGetterAliases 新增了缺少的無參數函數和欄位的內聯名稱。現有的相容性分支讀取相同的橋接字段。名稱的大小寫並不重要；如果沒有被變數覆蓋，則再次讀取不帶括號的內在函數。
+- 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。 C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
 
 <a name="uo-getenergyresist-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -4895,7 +6095,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - 最小值 =50 是要求的範例，而不是客戶端限制。 ResistanceAtLeast 拒絕遺失的玩家，讀取一個值並回傳 bool: true 或 false 如果值 >= 最小值。电阻本身不是bool。該函數的完整聲明如下。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -4912,7 +6112,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(ResistanceAtLeast(50)) == true))
         {
@@ -4941,925 +6141,32 @@ class ScriptScenario
 }
 ```
 
----
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getenergyresist-命令實作"></a>
+### 命令實作
 
-<a name="uo-getequipment"></a>
-## UO.GetEquipment
+C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
 
-[Українська](UO-Topic-character#uo-getequipment) · [Русский](RU-UO-Topic-character#uo-getequipment) · [English](EN-UO-Topic-character#uo-getequipment) · [Deutsch](DE-UO-Topic-character#uo-getequipment) · [Français](FR-UO-Topic-character#uo-getequipment) · [Italiano](IT-UO-Topic-character#uo-getequipment) · [Español](ES-UO-Topic-character#uo-getequipment) · [繁體中文](ZH-TW-UO-Topic-character#uo-getequipment) · [日本語](JA-UO-Topic-character#uo-getequipment) · [한국어](KO-UO-Topic-character#uo-getequipment)
+<a name="uo-getenergyresist-uogetenergyresist--uogetenergyresist"></a>
+#### `UO.GetEnergyResist()` — `UO.GetEnergyResist()`
 
-<a name="uo-getequipment-c-簽章"></a>
-### C# 簽章
+**參數:** 沒有參數。
 
-```csharp
-dynamic UO.GetEquipment(object? arg0);
+**結果:** `int` / `Integer`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetEnergyResist]`](ZH-TW-Runtime-Helpers-0#helper-09d7118f6bce9dfb).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnergyResistance`](ZH-TW-Runtime-Helpers-E#helper-e183783d59183dc5): `bridge.EnergyResistance`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.EnergyResistance
 ```
 
-讀取非零物件層上的設備清單。
+**建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ZH-TW-Runtime-Helpers-1#helper-1127a889e367028d).
 
-<a name="uo-getequipment-參數"></a>
-### 參數
-
-- `ID` — Serial/ID 具體對象： int、十進制/十六進位字串或已建立的別名 self, backpack, lasttarget, lastobject 或姓名 AddObject。這不是 graphic/type。條款 my/backpack 選擇背包。僅明確 0, "0“ 或者 ”ground「選擇土地。別名未知，背包遺失，負面 ID 或不適當的值類型會導致空數組。
-
-<a name="uo-getequipment-傳回值"></a>
-### 傳回值
-
-Array<int> - Container 為 ID 且 Layer 不等於 Invalid 的每個項目的 serial。對於ground/0，傳回一個空數組。如果沒有條目，則傳回空數組。此清單包含 ID，不包含 type，且沒有圖層。
-
-<a name="uo-getequipment-行為"></a>
-### 行為
-
-- 讀取客戶端已經下載的資料。該命令不會開啟容器、移動項目或從整個伺服器下載物件。
-- 陣列 - 索引從 0 開始的陣列。保存在var，訪問前檢查ArrayLength。拍攝快照後，元素可能會從世界中消失：在採取行動之前檢查Exists(serial)。
-- 沒有嵌套袋的遞歸遍歷、距離排序、Ignore或FindDistance/FindVertical過濾器。常規的FindType快照保持不變。
-- GetEquipment(self) 包括背包和其他已知的非零層；僅僅一層的事實並不意味著穿戴了武器或盔甲。 GetContent(self) 可以包含裝備，因為它的父級是角色。
-
-<a name="uo-getequipment-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
-<a name="uo-getequipment-簡單範例"></a>
-#### 簡單範例
-
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
-
-將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
-
-```csharp
-object? result = UO.GetEquipment("self");
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
-
-<a name="uo-getequipment-1取得清單大小---直接腳本"></a>
-#### 1。取得清單大小 - 直接腳本
-
-**參數與執行流程：**
-
-- ID="self" - 當前角色，選擇他的非零層的直接項目。
-- 長度 - 記錄數/ID。這不是堆疊中的金額數量。空列表給出0。
-
-```csharp
-var items = UO.GetEquipment("self");
-UO.Print(Convert.ToString(ArrayLength(items)));
-
-int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-```
-
-<a name="uo-getequipment-2遍歷所有找到的id腳本函數"></a>
-#### 2。遍歷所有找到的ID——腳本函數
-
-**參數與執行流程：**
-
-- ID="self" - 當前角色，選擇他的非零層的直接項目。
-- items[i] — 數字 serial。十六進制僅用於輸出。循環不存取最後一個索引。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var items = UO.GetEquipment("self");
-    var i = 0;
-    while (Truth(i < ArrayLength(items)))
-    {
-        UO.Print("0x" + Hex(items[i]));
-        i = i + 1;
-    }
-
-    return null;
-}
-
-int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-string Hex(object? value) => Convert.ToInt64(value).ToString("X");
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-getequipment-3讀取前檢查第一筆記錄---腳本類"></a>
-#### 3。讀取前檢查第一筆記錄 - 腳本類
-
-**參數與執行流程：**
-
-- ID="self" - 當前角色，選擇他的非零層的直接項目。
-- 檢查兩個不同的事情：快照中的記錄和物件現在是否存在。沒有明確排序的順序並不意味著接近。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var items = UO.GetEquipment("self");
-        if (Truth(ArrayLength(items) > 0))
-        {
-            var first = items[0];
-            if (Truth(UO.Exists(first)))
-            {
-                UO.Print(UO.GetName(first));
-            }
-        }
-        else
-        {
-            UO.Print("Empty list");
-        }
-
-        return null;
-    }
-
-    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-getfireresist"></a>
-## UO.GetFireResist
-
-[Українська](UO-Topic-character#uo-getfireresist) · [Русский](RU-UO-Topic-character#uo-getfireresist) · [English](EN-UO-Topic-character#uo-getfireresist) · [Deutsch](DE-UO-Topic-character#uo-getfireresist) · [Français](FR-UO-Topic-character#uo-getfireresist) · [Italiano](IT-UO-Topic-character#uo-getfireresist) · [Español](ES-UO-Topic-character#uo-getfireresist) · [繁體中文](ZH-TW-UO-Topic-character#uo-getfireresist) · [日本語](JA-UO-Topic-character#uo-getfireresist) · [한국어](KO-UO-Topic-character#uo-getfireresist)
-
-<a name="uo-getfireresist-c-簽章"></a>
-### C# 簽章
-
-```csharp
-int UO.GetFireResist();
-```
-
-讀取目前角色的抵抗力場：火。
-
-<a name="uo-getfireresist-參數"></a>
-### 參數
-
-沒有參數。
-
-<a name="uo-getfireresist-傳回值"></a>
-### 傳回值
-
-int 是簽章狀態值，客戶端模型中的 -32768..32767。負值被保留。 0可以是真正的抵抗，缺乏數據或失踪/被毀壞的玩家；對於未知選擇器，GetResist 還給出 0。這不是bool、ID、技能或阻力極限。 1表示一分，不是成功。
-
-<a name="uo-getfireresist-行為"></a>
-### 行為
-
-- 此指令不帶參數。使用上面的確切簽名。
-- 如果目前Player存在且尚未被銷毀，則在遊戲執行緒上讀取需要Player.FireResistance；否則0。設備不排序，獎金不重新計算，狀態不要求，並且沒有等待更新。存在的鬼魂不等於被摧毀的玩家。
-- 元素場有擴展 CharacterStatus (0x11)、type >= 4。該命令本身不檢查伺服器紀元。沒有這些欄位的 Compact/old 狀態會離開先前的快取；新玩家原本是0。抗毒不是Poisoned標誌；這也不是抵抗法術的技能。
-- CharacterStatus在更改名字、健康狀況和自身特徵之前檢查所需的身體，然後將每個抵抗詞翻譯成帶符號的Int16。修剪後的強制主體不會改變先前的資料。可選尾部type6保留相同的規則；電阻指令不會從中讀取最大限制。
-- 每次呼叫都會重新讀取本地資料。變數儲存快照；各個讀取可能會收到不同的伺服器更新。非零結果不會測試連線。零可以是一個值，也可以沒有資料。
-- RegisterCharacterGetterAliases 新增了缺少的無參數函數和欄位的內聯名稱。現有的相容性分支讀取相同的橋接字段。名稱的大小寫並不重要；如果沒有被變數覆蓋，則再次讀取不帶括號的內在函數。
-
-<a name="uo-getfireresist-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
-<a name="uo-getfireresist-簡單範例"></a>
-#### 簡單範例
-
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
-
-將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
-
-```csharp
-var result = UO.GetFireResist();
-UO.Print("GetFireResist: " + Convert.ToString(result));
-```
-
-<a name="uo-getfireresist-1列印已儲存的值---直接腳本"></a>
-#### 1。列印已儲存的值 - 直接腳本
-
-**參數與執行流程：**
-
-- value 儲存一次呼叫的結果。 Convert.ToString 格式化日誌的數字。沒有任何爭論：你可以讀懂自己的個性。
-
-```csharp
-var value = UO.GetFireResist();
-UO.Print("FireResistance: " + Convert.ToString(value));
-```
-
-<a name="uo-getfireresist-2比較兩個圖像---腳本函數"></a>
-#### 2。比較兩個圖像 - 腳本函數
-
-**參數與執行流程：**
-
-- 前後有UO.Wait(500)毫秒；差異可以是負數。可能會錯過臨時更新。暫停指的是範例，而不是延遲API。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.GetFireResist();
-    await Delay(500);
-    var after = UO.GetFireResist();
-    var difference = after - before;
-    UO.Print("Resistance change: " + Convert.ToString(difference));
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-```
-
-<a name="uo-getfireresist-3完整的最小電阻測試功能-腳本類"></a>
-#### 3。完整的最小電阻測試功能-腳本類
-
-**參數與執行流程：**
-
-- 最小值 =50 是要求的範例，而不是客戶端限制。 ResistanceAtLeast 拒絕遺失的玩家，讀取一個值並回傳 bool: true 或 false 如果值 >= 最小值。电阻本身不是bool。該函數的完整聲明如下。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(ResistanceAtLeast(50)) == true))
-        {
-            UO.Print("Local resistance requirement met");
-        }
-        else
-        {
-            UO.Print("Requirement not met or no player");
-        }
-
-        return null;
-    }
-
-    dynamic ResistanceAtLeast(dynamic minimum)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var value = UO.GetFireResist();
-        return value >= minimum;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-getflying"></a>
-## UO.GetFlying
-
-[Українська](UO-Topic-character#uo-getflying) · [Русский](RU-UO-Topic-character#uo-getflying) · [English](EN-UO-Topic-character#uo-getflying) · [Deutsch](DE-UO-Topic-character#uo-getflying) · [Français](FR-UO-Topic-character#uo-getflying) · [Italiano](IT-UO-Topic-character#uo-getflying) · [Español](ES-UO-Topic-character#uo-getflying) · [繁體中文](ZH-TW-UO-Topic-character#uo-getflying) · [日本語](JA-UO-Topic-character#uo-getflying) · [한국어](KO-UO-Topic-character#uo-getflying)
-
-<a name="uo-getflying-c-簽章"></a>
-### C# 簽章
-
-```csharp
-int UO.GetFlying();
-int UO.GetFlying(object? arg0);
-```
-
-檢查角色當前是否正在飛行。 Gargoyle 通常需要這樣做：例如，在開始航線之前或要求啟用航班之前。回答「我的角色現在在飛嗎？」的問題沒有爭論。此命令僅讀取狀態：它不會啟用角色飛行、著陸或移動。
-
-<a name="uo-getflying-參數"></a>
-### 參數
-
-- `value` - 可選的 serial 字元：數字、十六進位字串、self、lasttarget 或透過 UO.AddObject 儲存的名稱。不用爭論，你的個性就會被使用。這是特定mobile的ID，而不是graphic/type，也不是Z的座標。未知名稱、遺失/刪除 mobile 或物品給出 0。
-
-<a name="uo-getflying-傳回值"></a>
-### 傳回值
-
-數字標誌int：1（滿足條件），0（不滿足條件）。這是一個數字標誌：在 C# 中檢查結果 != 0 或結果 == 0。 int 與 true/false 和 if（結果）的直接比較是不允許的。 1 - mobile 有 IsFlying，0 沒有標誌或 mobile 缺失。海拔Z本身並不意味著飛行。
-
-該命令的結果是一個數字標誌： 1 表示滿足條件， 0 - 未實現。後 var 結果=命令（...）檢查是否（結果！= 0) 或 if (結果 == 0）。儲存一次呼叫的結果：重複呼叫可以再次執行該操作或讀取已經變更的狀態。
-
-<a name="uo-getflying-行為"></a>
-### 行為
-
-- 主要的遊戲應用是石像鬼的飛行。但是，getter 不會檢查競爭：在此客戶端中，它使用協定版本 7.0.0.0 及更高版本從 mobile 讀取 0x04 位元。在舊協議上它返回0。站在屋頂上、高Z、翅膀動畫或石像鬼競賽本身都無法證明飛行。
-- 有一個單獨的UO.ToggleFly()用於更改狀態：它發送切換請求而不是“打開”命令。如果您已經在飛行中，重複呼叫會要求著陸。伺服器可能發生故障；出現提示後，在有限的等待時間內再次閱讀Flying。 false 在沒有可用角色/數據的情況下也是可能的，所以在玩遊戲之前檢查Connected。
-- 讀取本機模型：不開啟目標、不要求狀態、不更改標誌、不發送資料包。即使在從字典中刪除條目之前，被破壞的物件也被視為遺失。
-- 結果是單獨閱讀。从Exists到下一个挑战，世界可能会发生变化；多个查询不形成原子快照。
-
-<a name="uo-getflying-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
-<a name="uo-getflying-簡單範例"></a>
-#### 簡單範例
-
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
-
-將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
-
-```csharp
-var result = UO.GetFlying();
-UO.Print("GetFlying: " + Convert.ToString(result));
-```
-
-<a name="uo-getflying-1在下一個腳本步驟之前檢查模式---直接腳本"></a>
-#### 1。在下一個腳本步驟之前檢查模式 - 直接腳本
-
-**參數與執行流程：**
-
-- 空括號表示self。 true等於1，false等於0；如果 UO.Flying() { ... } 是可以接受的。這個例子沒有改變任何東西。
-
-```csharp
-var active = UO.GetFlying();
-if (Truth(Truth(active) == true))
-{
-    UO.Print("Flying mode active");
-}
-else
-{
-    UO.Print("Ground mode or character data unavailable");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-getflying-2檢查先前選擇的字元---腳本功能"></a>
-#### 2。檢查先前選擇的字元 - 腳本功能
-
-**參數與執行流程：**
-
-- ReadState(obj) 採用 serial/別名並傳回狀態。完整的定義如下；在讀取之前處理物件不存在的情況。也會根據客戶端已收到的資料檢查其他人的性格。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var target = Asc(UO.GetSerial("lasttarget"), 0);
-    if (Truth(target != 0) && Truth(UO.Exists(target)))
-    {
-        if (Truth(ReadState(target)))
-        {
-            UO.AddObject("flying_mobile", target);
-        }
-    }
-
-    return null;
-}
-
-dynamic ReadState(dynamic obj)
-{
-    if (!(Truth(UO.Exists(obj))))
-    {
-        return false;
-    }
-
-    return UO.GetFlying(obj);
-}
-
-int Asc(object? value, int fallback = 0)
-{
-    string text = Convert.ToString(value) ?? "";
-    if (text.StartsWith("0x", StringComparison.OrdinalIgnoreCase))
-        return int.TryParse(text[2..], System.Globalization.NumberStyles.HexNumber, System.Globalization.CultureInfo.InvariantCulture, out int hex) ? hex : fallback;
-    return int.TryParse(text, out int number) ? number : fallback;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-getflying-3請求一次航班並等待結果-場景類"></a>
-#### 3。請求一次航班並等待結果-場景類
-
-**參數與執行流程：**
-
-- 此範例適用於支援飛行的伺服器上的 Gargoyle。如果觀察到飛行，則EnsureFlight(timeoutMs) ​​回傳1/true，否則回傳0/false。 2000 — 等待限制（以毫秒為單位）；每 50 毫秒檢查一次。如果您已經在飛行，則不會呼叫 ToggleFly。最多發送一個請求，然後檢查回應狀態。腳本暫停/調度程序延遲可以增加即時性。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(await EnsureFlight(2000)))
-        {
-            UO.Print("Flight confirmed; ready for the next stage");
-        }
-        else
-        {
-            UO.Print("Flight not confirmed; route was not started");
-        }
-
-        return null;
-    }
-
-    async Task<dynamic> EnsureFlight(dynamic timeoutMs)
-    {
-        if (!(Truth(UO.Connected())) || Truth(UO.Dead()))
-        {
-            return false;
-        }
-
-        if (Truth(UO.GetFlying()))
-        {
-            return true;
-        }
-
-        UO.ToggleFly();
-        var waited = 0;
-        while (Truth(waited < timeoutMs))
-        {
-            if (!(Truth(UO.Connected())))
-            {
-                return false;
-            }
-
-            if (Truth(UO.GetFlying()))
-            {
-                return true;
-            }
-
-            await Delay(50);
-            waited += 50;
-        }
-
-        return UO.GetFlying();
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-getfrozen"></a>
-## UO.GetFrozen
-
-[Українська](UO-Topic-character#uo-getfrozen) · [Русский](RU-UO-Topic-character#uo-getfrozen) · [English](EN-UO-Topic-character#uo-getfrozen) · [Deutsch](DE-UO-Topic-character#uo-getfrozen) · [Français](FR-UO-Topic-character#uo-getfrozen) · [Italiano](IT-UO-Topic-character#uo-getfrozen) · [Español](ES-UO-Topic-character#uo-getfrozen) · [繁體中文](ZH-TW-UO-Topic-character#uo-getfrozen) · [日本語](JA-UO-Topic-character#uo-getfrozen) · [한국어](KO-UO-Topic-character#uo-getfrozen)
-
-<a name="uo-getfrozen-c-簽章"></a>
-### C# 簽章
-
-```csharp
-int UO.GetFrozen();
-int UO.GetFrozen(object? arg0);
-```
-
-檢查客戶端已知的角色麻痺標誌。
-
-<a name="uo-getfrozen-參數"></a>
-### 參數
-
-- `value` - 可選 serial/ID mobile：數字、十六進位字串、self、lasttarget 或其他標準物件名稱或 AddObject 名稱。這不是graphic/type。如果沒有參數，則使用 self。未知名稱在0中解析；目標未開啟。
-
-<a name="uo-getfrozen-傳回值"></a>
-### 傳回值
-
-數字標誌int：1（滿足條件）-加載mobile具有標誌IsParalyzed；0（不滿足條件）- 無標誌、mobile 未知、已刪除或該物件為項目。這不是癱瘓時間，並且不保證能夠以0的結果移動。
-
-<a name="uo-getfrozen-行為"></a>
-### 行為
-
-- 使用 Paralyzed 檢查癱瘓標誌。變體 Is/Get、GetParalisa、Frozen 和 GetLocked 讀取相同的標誌。
-- 該命令僅讀取本地資料。它不會應用或消除癱瘓，不會等待其結束，也不會向伺服器發送更新請求。
-- 此指令的結果是int型別：使用 if (value != 0) 或 if (value == 0)。不允許與true/false以及C#中的if（值）直接比較。該值保留標誌的含義，而不是數量或ID。
-
-<a name="uo-getfrozen-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
-<a name="uo-getfrozen-簡單範例"></a>
-#### 簡單範例
-
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
-
-將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
-
-```csharp
-var result = UO.GetFrozen();
-UO.Print("GetFrozen: " + Convert.ToString(result));
-```
-
-<a name="uo-getfrozen-1透過-true-測試自己---直接腳本"></a>
-#### 1。透過 true 測試自己 - 直接腳本
-
-**參數與執行流程：**
-
-- 空括號選擇 self。 state 儲存標誌的一個快照； true — 數值常數 1。
-- false 的結果並不排除因牆壁、缺乏耐力或其他原因而停止。
-
-```csharp
-var state = UO.GetFrozen();
-if (Truth(Truth(state) == true))
-{
-    UO.Print("Paralysis flag is set");
-}
-else
-{
-    UO.Print("Paralysis flag is absent or unavailable");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-getfrozen-2檢查選定的mobile---腳本功能"></a>
-#### 2。檢查選定的mobile - 腳本功能
-
-**參數與執行流程：**
-
-- target 儲存最後一個目標的十六進位字串serial。 IsNpc 檢查是否是已載入的mobile，包括玩家。
-- 帶參數的命令讀取目標。她沒有選擇新角色或改變lasttarget。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var target = UO.GetSerial("lasttarget");
-    if (Truth(UO.IsNPC(target)))
-    {
-        var state = UO.GetFrozen(target);
-        UO.Print("Selected mobile paralysis 1/0: " + Convert.ToString(state));
-    }
-    else
-    {
-        UO.Print("No loaded mobile selected");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-getfrozen-3有限等待消除麻痹---场景类"></a>
-#### 3。有限等待消除麻痹 - 场景类
-
-**參數與執行流程：**
-
-- 暫停時間不超過 10 100 毫秒。每次不帶參數的呼叫都會再次讀取 self 。
-- 循環之後，單獨檢查 self 是否存在。這是大約一秒鐘的觀察加上命令的執行，並不能保證消除癱瘓。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var attempts = 0;
-        while (Truth(Truth(UO.GetFrozen()) == true) && Truth(attempts < 10))
-        {
-            await Delay(100);
-            attempts = attempts + 1;
-        }
-
-        if (Truth(UO.IsNPC("self")))
-        {
-            if (Truth(Truth(UO.GetFrozen()) == false))
-            {
-                UO.Print("Paralysis flag is clear");
-            }
-            else
-            {
-                UO.Print("Still paralyzed");
-            }
-        }
-        else
-        {
-            UO.Print("Self is unavailable");
-        }
-
-        return null;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-getgold"></a>
-## UO.GetGold
-
-[Українська](UO-Topic-character#uo-getgold) · [Русский](RU-UO-Topic-character#uo-getgold) · [English](EN-UO-Topic-character#uo-getgold) · [Deutsch](DE-UO-Topic-character#uo-getgold) · [Français](FR-UO-Topic-character#uo-getgold) · [Italiano](IT-UO-Topic-character#uo-getgold) · [Español](ES-UO-Topic-character#uo-getgold) · [繁體中文](ZH-TW-UO-Topic-character#uo-getgold) · [日本語](JA-UO-Topic-character#uo-getgold) · [한국어](KO-UO-Topic-character#uo-getgold)
-
-<a name="uo-getgold-c-簽章"></a>
-### C# 簽章
-
-```csharp
-dynamic UO.GetGold();
-```
-
-從目前角色的狀態讀取金幣數量。
-
-<a name="uo-getgold-參數"></a>
-### 參數
-
-沒有參數。
-
-<a name="uo-getgold-傳回值"></a>
-### 傳回值
-
-int/double 是非負和0..4294967295。返回並包含2147483647int，高於double（Double），精確表示任何32位無符號整數。 0 也表示目前沒有未刪除的玩家或收到的金額。這不是bool、ID、堆疊數量或背包/銀行旁路。
-
-<a name="uo-getgold-行為"></a>
-### 行為
-
-- 沒有參數。從 CharacterStatus (0x11) ​​讀取 Player.Gold 快取。伺服器決定其計數器中包含哪些金幣；該團隊不會檢查袋子或索取銀行餘額。沒有/被摧毀的玩家 - 0；幽靈存在可以維持一定的狀態量。
-- ReadGoldValue 讀取橋接一次。 Gold。舊的C#橋保留Int32簽章並傳送UInt32位元。未经检查的转换恢复未签名的总和；少量变成int，大量变成double。最高有效位元不再使餘額變成負值。轉換是本地的，沒有包。
-- 每次呼叫都會重新讀取本地資料。變數儲存快照；各個讀取可能會收到不同的伺服器更新。非零結果不會測試連線。零可以是一個值，也可以沒有資料。
-
-<a name="uo-getgold-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
-<a name="uo-getgold-簡單範例"></a>
-#### 簡單範例
-
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
-
-將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
-
-```csharp
-object? result = UO.GetGold();
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
-
-<a name="uo-getgold-1提取收到的金額---直接腳本"></a>
-#### 1。提取收到的金額 - 直接腳本
-
-**參數與執行流程：**
-
-- amount 儲存一個結果；轉換。 ToString 將其格式化為雜誌。黃金不會被尋找、攜帶或花費。
-
-```csharp
-var amount = UO.GetGold();
-UO.Print("Status gold: " + Convert.ToString(amount));
-```
-
-<a name="uo-getgold-2功能全canafford價格大-腳本功能"></a>
-#### 2。功能全CanAfford價格大-腳本功能
-
-**參數與執行流程：**
-
-- Price=3000000000.0 是價格範例，而不是限制。 CanAfford(price) 拒絕負價格或沒有玩家，讀取一次金額並回傳 bool: true 或 false 如果金額 >= 價格。金额本身并不是bool。此函數的完整定義如下。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var price = 3000000000.0;
-    if (Truth(Truth(CanAfford(price)) == true))
-    {
-        UO.Print("Local balance is sufficient");
-    }
-    else
-    {
-        UO.Print("Local check failed");
-    }
-
-    return null;
-}
-
-dynamic CanAfford(dynamic price)
-{
-    if (Truth(price < 0) || Truth(UO.Self() == 0))
-    {
-        return false;
-    }
-
-    var amount = UO.GetGold();
-    return amount >= price;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-getgold-3觀察餘額變動---腳本類"></a>
-#### 3。觀察餘額變動 - 腳本類
-
-**參數與執行流程：**
-
-- 之前/之后分隔 UO.Wait(500) 毫秒。當餘額減少時，difference=after-before 可以為負數；這不是固定的無符號計數器溢位。可能会错过临时更新和角色更改。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var before = UO.GetGold();
-        await Delay(500);
-        var after = UO.GetGold();
-        var difference = after - before;
-        UO.Print("Balance change: " + Convert.ToString(difference));
-        return null;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-}
-```
-
----
-
-<a name="uo-gethp"></a>
-## UO.GetHP
-
-[Українська](UO-Topic-character#uo-gethp) · [Русский](RU-UO-Topic-character#uo-gethp) · [English](EN-UO-Topic-character#uo-gethp) · [Deutsch](DE-UO-Topic-character#uo-gethp) · [Français](FR-UO-Topic-character#uo-gethp) · [Italiano](IT-UO-Topic-character#uo-gethp) · [Español](ES-UO-Topic-character#uo-gethp) · [繁體中文](ZH-TW-UO-Topic-character#uo-gethp) · [日本語](JA-UO-Topic-character#uo-gethp) · [한국어](KO-UO-Topic-character#uo-gethp)
-
-<a name="uo-gethp-c-簽章"></a>
-### C# 簽章
-
-```csharp
-int UO.GetHP();
-int UO.GetHP(object? arg0);
-```
-
-從本機模型讀取目前的運行狀況。
-
-<a name="uo-gethp-參數"></a>
-### 參數
-
-- `ObjID` — 所示形式的可選物件：serial 由數字/十六進位字串、self、lasttarget 或註冊名稱 AddObject。這不是type。没有争论，请阅读self。某些形式的未知文字會導致轉換錯誤；打電話前檢查名字。
-- `id` — 所示形式的可選物件：serial 由數字/十六進位字串、self、lasttarget 或註冊名稱 AddObject。這不是type。没有争论，请阅读self。某些形式的未知文字會導致轉換錯誤；打電話前檢查名字。
-
-<a name="uo-gethp-傳回值"></a>
-### 傳回值
-
-int 是「Hits」欄位的值，不是百分比，也不是bool。 0 可以是實值或缺失資料的指示。零最大值不能用作除數。對別人的mobile來說，其意義可能是未知的。 HP/HitsMax 可能包含相對伺服器比例而不是精確點。 HP=0並不能證明死亡；為此有Dead/IsDead。
-
-<a name="uo-gethp-行為"></a>
-### 行為
-
-- 該命令不會開啟狀態，也不會請求伺服器更新。客户端只读取已经加载的数据。不改变特性，也不发送数据包。
-- 結果是單獨閱讀。从Exists到下一个挑战，世界可能会发生变化；多个查询不形成原子快照。
-- 讀取物件時，World.Get 會拒絕缺少的或 IsDestroyed 並產生 0。 HP/HitsMax從實體中讀取，包括具有這些欄位的項目； Mana/Stamina - 僅適用於行動裝置。沒有爭論，請閱讀self。不帶參數的同名變體不一定有ID的變體：請參閱簽名。
-- 對於遺失或損壞的 Player，不帶參數的讀取也會回傳 0。這適用於直接 Mana/Stamina 及其最大值，而不僅僅是透過 World.Get 的表格。存在的死亡角色可以保留價值。
-
-<a name="uo-gethp-範例csx"></a>
-### 範例.csx
-
-```csharp
-int hp = UO.GetHP();
-UO.Print($"HP = {hp}");
-```
-
-<a name="uo-gethp-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
-<a name="uo-gethp-簡單範例"></a>
-#### 簡單範例
-
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
-
-將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
-
-```csharp
-var result = UO.GetHP();
-UO.Print("GetHP: " + Convert.ToString(result));
-```
-
-<a name="uo-gethp-1列印你的角色的值---直接腳本"></a>
-#### 1。列印你的角色的值 - 直接腳本
-
-**參數與執行流程：**
-
-- 不帶參數的呼叫讀取為self。 value 儲存一個數字，Convert.ToString 僅將其轉換為訊息。
-
-```csharp
-var value = UO.GetHP();
-UO.Print("GetHP: " + Convert.ToString(value));
-```
-
-<a name="uo-gethp-2在檢查或計算中應用值---腳本函數"></a>
-#### 2。在檢查或計算中應用值 - 腳本函數
-
-**參數與執行流程：**
-
-- 顯示該欄位應用的閾值或計算。條件中的數字是範例設置，而不是伺服器限制。在除以最大值之前，檢查其正值。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var value = UO.GetHP();
-    var maximum = UO.GetMaxHP();
-    if (Truth(maximum > 0) && Truth(value * 100 / maximum < 50))
-    {
-        UO.Print("Health below half of the known maximum");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-gethp-3完整的輔助函數readvalue---腳本類"></a>
-#### 3。完整的輔助函數ReadValue - 腳本類
-
-**參數與執行流程：**
-
-- lasttarget — 先前選擇的物件； Exists 檢查可用性。 obj 是ReadValue 的唯一參數。此函數傳回命令編號不變，並且是完整給出的。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(UO.Exists("lasttarget")))
-        {
-            var value = ReadValue("lasttarget");
-            UO.Print("Selected value: " + Convert.ToString(value));
-        }
-
-        return null;
-    }
-
-    dynamic ReadValue(dynamic obj)
-    {
-        return UO.GetHP(obj);
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

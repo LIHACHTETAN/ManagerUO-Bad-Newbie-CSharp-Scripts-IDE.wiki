@@ -63,49 +63,49 @@
 Вирішує іменований список, створений у стані виконання, а потім виконує те саме ядро ​​пошуку, яке використовується FindType/FindNotoriety. Назва списку не розглядається як число type string.
 
 <a id="api-uo-findman"></a>
-### [UO.FindMan](UO-Topic-search#uo-findman)
+### [UO.FindMan](UO-Topic-search-Part-2#uo-findman)
 
 [Пошук](UO-Topic-search)
 
 Scans loaded mobiles only and applies notoriety, distance, nearest, Z/body/color/self and Ignore filters supported by the selected overload.
 
 <a id="api-uo-findnotoriety"></a>
-### [UO.FindNotoriety](UO-Topic-search#uo-findnotoriety)
+### [UO.FindNotoriety](UO-Topic-search-Part-2#uo-findnotoriety)
 
 [Пошук](UO-Topic-search)
 
 Scans loaded World.Mobiles using the real Mobile.Notoriety field, body/type, distance/Z and Ignore rules. The registered result uses first-match semantics unless nearest ordering is requested.
 
 <a id="api-uo-findquantity"></a>
-### [UO.FindQuantity](UO-Topic-search#uo-findquantity)
+### [UO.FindQuantity](UO-Topic-search-Part-2#uo-findquantity)
 
 [Пошук](UO-Topic-search)
 
 Повертає розмір стека (кількість) останнього знайденого предмета.
 
 <a id="api-uo-findtype"></a>
-### [UO.FindType](UO-Topic-search#uo-findtype)
+### [UO.FindType](UO-Topic-search-Part-2#uo-findtype)
 
 [Пошук](UO-Topic-search)
 
 Запускає спільне ядро ​​пошуку за запитом type/колір/контейнер і додаткові фільтри відстані/відомості/найближчого. Ignore, FindDistance та FindVertical дотримуються, якщо перевантаження не замінює їх явно.
 
 <a id="api-uo-findtypeex"></a>
-### [UO.FindTypeEx](UO-Topic-search#uo-findtypeex)
+### [UO.FindTypeEx](UO-Topic-search-Part-2#uo-findtypeex)
 
 [Пошук](UO-Topic-search)
 
 Шукає об'єкти із зазначеним типом ObjType та кольором Color у заданому контейнері Container.
 
 <a id="api-uo-findvertical"></a>
-### [UO.FindVertical](UO-Topic-search#uo-findvertical)
+### [UO.FindVertical](UO-Topic-search-Part-2#uo-findvertical)
 
 [Пошук](UO-Topic-search)
 
 Отримує або встановлює спільний вертикальний допуск, який використовується операціями Search Core на основі ground, наприклад `FindType`, `FindTypeEx` та `FindTypesArrayEx`, коли перевантаження не забезпечує власного явного обмеження Z. Значення профілю/часу виконання за замовчуванням — **2**.
 
 <a id="api-uo-getfindedlist"></a>
-### [UO.GetFindedList](UO-Topic-search#uo-getfindedlist)
+### [UO.GetFindedList](UO-Topic-search-Part-2#uo-getfindedlist)
 
 [Пошук](UO-Topic-search)
 

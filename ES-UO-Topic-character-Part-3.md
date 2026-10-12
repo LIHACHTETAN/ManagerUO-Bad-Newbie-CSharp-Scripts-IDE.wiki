@@ -6,9 +6,2419 @@
 
 ## Partes de la referencia
 
-[1](ES-UO-Topic-character) · [2](ES-UO-Topic-character-Part-2) · [3](ES-UO-Topic-character-Part-3) · [4](ES-UO-Topic-character-Part-4)
+[1](ES-UO-Topic-character) · [2](ES-UO-Topic-character-Part-2) · [3](ES-UO-Topic-character-Part-3) · [4](ES-UO-Topic-character-Part-4) · [5](ES-UO-Topic-character-Part-5)
 
 ## Referencia completa de comandos
+
+---
+
+<a name="uo-getsex"></a>
+## UO.GetSex
+
+[Українська](UO-Topic-character-Part-3#uo-getsex) · [Русский](RU-UO-Topic-character-Part-3#uo-getsex) · [English](EN-UO-Topic-character-Part-3#uo-getsex) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getsex) · [Français](FR-UO-Topic-character-Part-3#uo-getsex) · [Italiano](IT-UO-Topic-character-Part-3#uo-getsex) · [Español](ES-UO-Topic-character-Part-3#uo-getsex) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getsex) · [日本語](JA-UO-Topic-character-Part-3#uo-getsex) · [한국어](KO-UO-Topic-character-Part-3#uo-getsex)
+
+<a name="uo-getsex-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+int UO.GetSex();
+```
+
+Lee el código de género y raza del modelo del cliente.
+
+<a name="uo-getsex-parámetros"></a>
+### Parámetros
+
+No hay parámetros.
+
+<a name="uo-getsex-valor-devuelto"></a>
+### Valor devuelto
+
+int - código compatible: 0=hombre humano, 1=mujer humana, 2=hombre elfo, 3=mujer elfo, 4=hombre gárgola, 5=mujer gárgola. Sin carácter también 0, así que verifique la disponibilidad de Exists(self). Esta no es una simple hembra bool.
+
+<a name="uo-getsex-comportamiento"></a>
+### Comportamiento
+
+- Se leen los datos locales ya recibidos. La solicitud no abre el estado y no obliga al servidor a enviar una actualización. Después de la muerte, la transición del mapa o la eliminación de un objeto, los valores pueden cambiar entre dos llamadas.
+- C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getsex-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getsex-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetSex();
+UO.Print("GetSex: " + Convert.ToString(result));
+```
+
+<a name="uo-getsex-1-muestra-el-valor-actual-de-tu-personaje---script-directo"></a>
+#### 1. Muestra el valor actual de tu personaje - script directo
+
+**Parámetros y flujo de ejecución:**
+
+- La llamada sin argumentos hace referencia a self. El código de género y raza se almacena en valor.
+- Convertir.ToString convierte el número que se generará y no cambia el significado del resultado.
+
+```csharp
+var value = UO.GetSex();
+UO.Print("GetSex: " + Convert.ToString(value));
+```
+
+<a name="uo-getsex-2-usar-valor-en-la-validación-de-la-aplicación-función-de-secuencia-de-comandos"></a>
+#### 2. Usar valor en la validación de la aplicación: función de secuencia de comandos
+
+**Parámetros y flujo de ejecución:**
+
+- El valor se lee una vez sin ningún argumento. El código de género y raza se utiliza en el cálculo o condición que se muestra.
+- Los umbrales numéricos son ejemplos de condiciones de script y no de límites de nuevos clientes. El campo almacena las unidades de servidor y las restricciones descritas anteriormente.
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    var value = UO.GetSex();
+    if (Truth(value == 4) || Truth(value == 5))
+    {
+        UO.Print("Gargoyle sex/race code");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getsex-3-mira-el-cambio-en-un-segundo---clase-de-guión"></a>
+#### 3. Mira el cambio en un segundo - clase de guión
+
+**Parámetros y flujo de ejecución:**
+
+- Ambas llamadas sin argumento leen su valor actual. UO.Wait(1000) da una pausa de milisegundos entre disparos.
+- Se compara el cambio: género y código racial. Un ejemplo no cambia nada en el mundo y no espera sin cesar. Es posible que se pierdan los eventos ocurridos dentro de este segundo.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.GetSex();
+        await Delay(1000);
+        var after = UO.GetSex();
+        if (Truth(before != after))
+        {
+            UO.Print("Before: " + Convert.ToString(before) + "; after: " + Convert.ToString(after));
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getsex-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getsex-uogetsex--uogetsex"></a>
+#### `UO.GetSex()` — `UO.GetSex()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetSex]`](ES-Runtime-Helpers-9#helper-9df7e57821925d77).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Sex`](ES-Runtime-Helpers-1#helper-1d76d6b205b0b213): `bridge.Sex`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.Sex
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ES-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-getstam"></a>
+## UO.GetStam
+
+[Українська](UO-Topic-character-Part-3#uo-getstam) · [Русский](RU-UO-Topic-character-Part-3#uo-getstam) · [English](EN-UO-Topic-character-Part-3#uo-getstam) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getstam) · [Français](FR-UO-Topic-character-Part-3#uo-getstam) · [Italiano](IT-UO-Topic-character-Part-3#uo-getstam) · [Español](ES-UO-Topic-character-Part-3#uo-getstam) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getstam) · [日本語](JA-UO-Topic-character-Part-3#uo-getstam) · [한국어](KO-UO-Topic-character-Part-3#uo-getstam)
+
+<a name="uo-getstam-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+int UO.GetStam();
+dynamic UO.GetStam(object? objID);
+```
+
+Lee la resistencia actual del modelo local.
+
+<a name="uo-getstam-parámetros"></a>
+### Parámetros
+
+- `objID`: objeto opcional en los formularios que se muestran: serial por número/cadena hexadecimal, self, lasttarget o nombre registrado AddObject. Esto no es type. Sin argumentos, lea self. El texto desconocido en algunos formularios provoca un error de conversión; Verifique el nombre antes de llamar.
+
+<a name="uo-getstam-valor-devuelto"></a>
+### Valor devuelto
+
+int es el valor del campo Stamina, no un porcentaje o bool. 0 puede ser un valor real o una indicación de datos faltantes. El máximo cero no se puede utilizar como divisor. Para el mobile de otra persona, es posible que se desconozcan los significados. HP/HitsMax puede contener una escala relativa del servidor en lugar de puntos exactos. HP=0 no prueba la muerte; hay Dead/IsDead para esto.
+
+<a name="uo-getstam-comportamiento"></a>
+### Comportamiento
+
+- El comando no abre el estado y no solicita una actualización del servidor. El cliente sólo lee los datos ya cargados. No cambia características y no envía paquetes.
+- El resultado es una lectura separada. El mundo puede cambiar entre Exists y el próximo desafío; varias consultas no forman una instantánea atómica.
+- Al leer un objeto, World.Get rechaza el o IsDestroyed faltante y da como resultado 0. HP/HitsMax se leen de la Entidad, incluidos los elementos con estos campos; Mana/Stamina: solo para dispositivos móviles. Sin argumentos, lea self. La variante del mismo nombre sin parámetros no necesariamente tiene una variante con ID: ver firmas.
+- La lectura sin argumentos también devuelve 0 para un jugador perdido o destruido. Esto se aplica a Mana/Stamina directo y sus máximos, no solo a los formularios a través de World.Get. Un personaje muerto presente puede conservar valores.
+
+<a name="uo-getstam-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getstam-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetStam();
+UO.Print("GetStam: " + Convert.ToString(result));
+```
+
+<a name="uo-getstam-1-imprime-el-valor-de-tu-personaje---guión-directo"></a>
+#### 1. Imprime el valor de tu personaje - guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- La llamada sin argumentos dice self. value almacena un número, Convert.ToString lo convierte solo para mensaje.
+
+```csharp
+var value = UO.GetStam();
+UO.Print("GetStam: " + Convert.ToString(value));
+```
+
+<a name="uo-getstam-2-aplicar-valor-en-verificación-o-cálculo---función-de-script"></a>
+#### 2. Aplicar valor en verificación o cálculo - función de script
+
+**Parámetros y flujo de ejecución:**
+
+- Se muestra el umbral o cálculo aplicado para este campo. Los números en la condición son configuraciones de ejemplo, no límites del servidor. Antes de dividir por el máximo se comprueba su positividad.
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    var value = UO.GetStam();
+    if (Truth(value < 15))
+    {
+        UO.Print("Known stamina is below the movement threshold of 15");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getstam-3-función-auxiliar-completa-readvalue---clase-de-script"></a>
+#### 3. Función auxiliar completa ReadValue - Clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- lasttarget — objeto previamente seleccionado; Exists comprueba la disponibilidad. obj es el único parámetro de ReadValue. La función devuelve el número de comando sin cambios y se proporciona en su totalidad.
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        if (Truth(UO.Exists("lasttarget")))
+        {
+            var value = ReadValue("lasttarget");
+            UO.Print("Selected value: " + Convert.ToString(value));
+        }
+
+        return null;
+    }
+
+    dynamic ReadValue(dynamic obj)
+    {
+        return UO.GetStam(obj);
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getstam-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getstam-uogetstam--uogetstam"></a>
+#### `UO.GetStam()` — `UO.GetStam()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetStam]`](ES-Runtime-Helpers-1#helper-1e33f9c4cfea6f7f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](ES-Runtime-Helpers-E#helper-eb1c328eaa78d880): `bridge.Stamina`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.Stamina
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ES-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<a name="uo-getstam-uogetstamobjid--uogetstamany"></a>
+#### `UO.GetStam(objID)` — `UO.GetStam(Any)`
+
+**Parámetros:** `objID` (Any)
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-F#helper-fd4389d20cfb353e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStamina`](ES-Runtime-Helpers-B#helper-bb0f8ec9e3c6066a): `bridge.GetStamina(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](ES-Runtime-Helpers-E#helper-eb1c328eaa78d880): `bridge.Stamina`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "getstam": return new InjectionValue(arguments.Length > 0 ? bridge.GetStamina(Arg(0)) : bridge.Stamina);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-getstamina"></a>
+## UO.GetStamina
+
+[Українська](UO-Topic-character-Part-3#uo-getstamina) · [Русский](RU-UO-Topic-character-Part-3#uo-getstamina) · [English](EN-UO-Topic-character-Part-3#uo-getstamina) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getstamina) · [Français](FR-UO-Topic-character-Part-3#uo-getstamina) · [Italiano](IT-UO-Topic-character-Part-3#uo-getstamina) · [Español](ES-UO-Topic-character-Part-3#uo-getstamina) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getstamina) · [日本語](JA-UO-Topic-character-Part-3#uo-getstamina) · [한국어](KO-UO-Topic-character-Part-3#uo-getstamina)
+
+<a name="uo-getstamina-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+int UO.GetStamina();
+```
+
+Lee la resistencia actual del modelo local.
+
+<a name="uo-getstamina-parámetros"></a>
+### Parámetros
+
+No hay parámetros.
+
+<a name="uo-getstamina-valor-devuelto"></a>
+### Valor devuelto
+
+int es el valor del campo Stamina, no un porcentaje o bool. 0 puede ser un valor real o una indicación de datos faltantes. El máximo cero no se puede utilizar como divisor. Para el mobile de otra persona, es posible que se desconozcan los significados. HP/HitsMax puede contener una escala relativa del servidor en lugar de puntos exactos. HP=0 no prueba la muerte; hay Dead/IsDead para esto.
+
+<a name="uo-getstamina-comportamiento"></a>
+### Comportamiento
+
+- El comando no abre el estado y no solicita una actualización del servidor. El cliente sólo lee los datos ya cargados. No cambia características y no envía paquetes.
+- El resultado es una lectura separada. El mundo puede cambiar entre Exists y el próximo desafío; varias consultas no forman una instantánea atómica.
+- Al leer un objeto, World.Get rechaza el o IsDestroyed faltante y da como resultado 0. HP/HitsMax se leen de la Entidad, incluidos los elementos con estos campos; Mana/Stamina: solo para dispositivos móviles. Sin argumentos, lea self. La variante del mismo nombre sin parámetros no necesariamente tiene una variante con ID: ver firmas.
+- La lectura sin argumentos también devuelve 0 para un jugador perdido o destruido. Esto se aplica a Mana/Stamina directo y sus máximos, no solo a los formularios a través de World.Get. Un personaje muerto presente puede conservar valores.
+
+<a name="uo-getstamina-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getstamina-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetStamina();
+UO.Print("GetStamina: " + Convert.ToString(result));
+```
+
+<a name="uo-getstamina-1-imprime-el-valor-de-tu-personaje---guión-directo"></a>
+#### 1. Imprime el valor de tu personaje - guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- La llamada sin argumentos dice self. value almacena un número, Convert.ToString lo convierte solo para mensaje.
+
+```csharp
+var value = UO.GetStamina();
+UO.Print("GetStamina: " + Convert.ToString(value));
+```
+
+<a name="uo-getstamina-2-aplicar-valor-en-verificación-o-cálculo---función-de-script"></a>
+#### 2. Aplicar valor en verificación o cálculo - función de script
+
+**Parámetros y flujo de ejecución:**
+
+- Se muestra el umbral o cálculo aplicado para este campo. Los números en la condición son configuraciones de ejemplo, no límites del servidor. Antes de dividir por el máximo se comprueba su positividad.
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    var value = UO.GetStamina();
+    if (Truth(value < 15))
+    {
+        UO.Print("Known stamina is below the movement threshold of 15");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getstamina-3-función-auxiliar-completa-readvalue---clase-de-script"></a>
+#### 3. Función auxiliar completa ReadValue - Clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- Este nombre no tiene forma con ID. ReadValue sin parámetros lee self; las dos llamadas están separadas por UO.Wait(1000). La comparación de dos instantáneas puede pasar por alto cambios intermedios.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = ReadValue();
+        await Delay(1000);
+        var after = ReadValue();
+        UO.Print("Before: " + Convert.ToString(before) + "; after: " + Convert.ToString(after));
+        return null;
+    }
+
+    dynamic ReadValue()
+    {
+        return UO.GetStamina();
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getstamina-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getstamina-uogetstamina--uogetstamina"></a>
+#### `UO.GetStamina()` — `UO.GetStamina()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetStamina]`](ES-Runtime-Helpers-6#helper-6620a19ea778dc7c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](ES-Runtime-Helpers-E#helper-eb1c328eaa78d880): `bridge.Stamina`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.Stamina
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ES-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-getstatlockstate"></a>
+## UO.GetStatLockState
+
+[Українська](UO-Topic-character-Part-3#uo-getstatlockstate) · [Русский](RU-UO-Topic-character-Part-3#uo-getstatlockstate) · [English](EN-UO-Topic-character-Part-3#uo-getstatlockstate) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getstatlockstate) · [Français](FR-UO-Topic-character-Part-3#uo-getstatlockstate) · [Italiano](IT-UO-Topic-character-Part-3#uo-getstatlockstate) · [Español](ES-UO-Topic-character-Part-3#uo-getstatlockstate) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getstatlockstate) · [日本語](JA-UO-Topic-character-Part-3#uo-getstatlockstate) · [한국어](KO-UO-Topic-character-Part-3#uo-getstatlockstate)
+
+<a name="uo-getstatlockstate-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+int UO.GetStatLockState(object? statNum);
+```
+
+Lee el modo de cambio de característica local.
+
+<a name="uo-getstatlockstate-parámetros"></a>
+### Parámetros
+
+- `statNum` - Número de característica obligatoria: 0 - Convertir.ToString, 1 - DEX, 2 - INT. Este no es su valor actual ni el nombre de la cadena.
+
+<a name="uo-getstatlockstate-valor-devuelto"></a>
+### Valor devuelto
+
+int: 0 - aumentar, 1 - disminuir, 2 - bloquear. Este es un código de modo, no true/false. Para un número fuera de 0..2 devuelve −1. Si falta el carácter, se devuelve un número válido 0 de forma predeterminada; esto no es una confirmación del estado del servidor.
+
+<a name="uo-getstatlockstate-comportamiento"></a>
+### Comportamiento
+
+- La lectura se realiza mediante Invoke en el hilo del juego en función de los datos ya recibidos; Los paquetes de red no se envían. La habilidad no se utiliza ni se entrena. Dos solicitudes, dos instantáneas separadas.
+- Número de característica obligatoria: 0 - Convertir.ToString, 1 - DEX, 2 - INT. Este no es su valor actual ni el nombre de la cadena.
+- ExecuteClientApiCompatibility selecciona la rama de comando. El texto lee el selector de habilidades, Arg lee los números y modos numéricos. Un argumento no convertible puede fallar en la llamada con un error de conversión.
+
+<a name="uo-getstatlockstate-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getstatlockstate-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetStatLockState(0);
+UO.Print("GetStatLockState: " + Convert.ToString(result));
+```
+
+<a name="uo-getstatlockstate-1-lectura-y-salida-guión-directo"></a>
+#### 1. Lectura y salida: guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- En el ejemplo, el selector y, al grabar, el modo se especifican explícitamente. La primera línea selecciona una habilidad por nombre o una característica por número. Print solo muestra el resultado.
+
+```csharp
+var selector = 0;
+var mode = UO.GetStatLockState(selector);
+UO.Print(Convert.ToString(mode));
+```
+
+<a name="uo-getstatlockstate-2-aplicar-en-condición-o-comparación---función-de-script"></a>
+#### 2. Aplicar en condición o comparación - función de script
+
+**Parámetros y flujo de ejecución:**
+
+- El umbral 95.1 y los modos 0/1/2 se dan como ejemplo. −1 se marca antes de cambiar de modo. Después de escribir, sólo se lee la copia local; no está esperando que el servidor responda.
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    var mode = UO.GetStatLockState(0);
+    if (Truth(mode == 2))
+    {
+        UO.Print("Locked");
+    }
+    else
+    {
+        if (Truth(mode == -1))
+        {
+            UO.Print("Unknown selector");
+        }
+        else
+        {
+            UO.Print("Mode: " + Convert.ToString(mode));
+        }
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getstatlockstate-3-función-auxiliar-completa-clase-de-script"></a>
+#### 3. Función auxiliar completa: clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- Todo el código de ayuda se proporciona debajo de Principal. El selector selecciona una habilidad/característica, el modo establece el modo de grabación. ReadValue/ReadMode devuelve el número original; ApplyMode verifica los argumentos, realiza la acción y no devuelve ningún valor. UO.Wait(1000) en el ejemplo de lectura separa dos imágenes.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = ReadMode(0);
+        await Delay(1000);
+        var after = ReadMode(0);
+        UO.Print(Convert.ToString(before) + " -> " + Convert.ToString(after));
+        return null;
+    }
+
+    dynamic ReadMode(dynamic selector)
+    {
+        return UO.GetStatLockState(selector);
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getstatlockstate-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getstatlockstate-uogetstatlockstatestatnum--uogetstatlockstateany"></a>
+#### `UO.GetStatLockState(statNum)` — `UO.GetStatLockState(Any)`
+
+**Parámetros:** `statNum` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-4#helper-413947896508f798).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStatLockState`](ES-Runtime-Helpers-F#helper-f0be3ce657e88344): `bridge.GetStatLockState(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "getstatlockstate": return new InjectionValue(bridge.GetStatLockState(Arg(0)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-getstatus"></a>
+## UO.GetStatus
+
+[Українська](UO-Topic-character-Part-3#uo-getstatus) · [Русский](RU-UO-Topic-character-Part-3#uo-getstatus) · [English](EN-UO-Topic-character-Part-3#uo-getstatus) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getstatus) · [Français](FR-UO-Topic-character-Part-3#uo-getstatus) · [Italiano](IT-UO-Topic-character-Part-3#uo-getstatus) · [Español](ES-UO-Topic-character-Part-3#uo-getstatus) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getstatus) · [日本語](JA-UO-Topic-character-Part-3#uo-getstatus) · [한국어](KO-UO-Topic-character-Part-3#uo-getstatus)
+
+<a name="uo-getstatus-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+void UO.GetStatus(object? id);
+```
+
+Envía una solicitud al servidor para conocer el estado del mobile especificado.
+
+<a name="uo-getstatus-parámetros"></a>
+### Parámetros
+
+- `id` — Serie del objeto o nombre admitido de self/backpack/lasttarget/objeto guardado; Las cadenas numéricas y las cadenas 0x se resuelven en tiempo de ejecución.
+
+<a name="uo-getstatus-valor-devuelto"></a>
+### Valor devuelto
+
+void: sin valor de retorno.
+
+<a name="uo-getstatus-comportamiento"></a>
+### Comportamiento
+
+- El formulario string resuelve el nombre mediante GetObject; La forma int representa serial directamente. Llamadas de puente GameActions.RequestMobileStatus(world,serial,true). El comando no devuelve datos y no espera una respuesta. Lea GetHP/GetMaxHP y otros captadores por separado después de la actualización mundial.
+
+<a name="uo-getstatus-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getstatus-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
+
+```csharp
+UO.Print("Calling UO.GetStatus");
+UO.GetStatus("self");
+```
+
+<a name="uo-getstatus-1-solicitando-estado-propio---guión-directo"></a>
+#### 1. Solicitando estado propio - guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- Se envía una solicitud de estado sin esperar respuesta.
+
+```csharp
+UO.GetStatus("self");
+```
+
+<a name="uo-getstatus-2-consulta-por-serial---función-de-script"></a>
+#### 2. Consulta por serial - función de script
+
+**Parámetros y flujo de ejecución:**
+
+- El formulario int envía la misma solicitud.
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    var id = UO.Self();
+    UO.GetStatus(id);
+    return null;
+}
+```
+
+<a name="uo-getstatus-3-lectura-después-de-una-pausa---clase-de-guión"></a>
+#### 3. Lectura después de una pausa - clase de guión
+
+**Parámetros y flujo de ejecución:**
+
+- Una pausa no garantiza una nueva respuesta; Los captadores devuelven el modelo local actual.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.GetStatus("self");
+        await Delay(500);
+        UO.Print(Convert.ToString(UO.GetHP()) + "/" + Convert.ToString(UO.GetMaxHP()));
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getstatus-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getstatus-uogetstatusid--uogetstatusinteger"></a>
+#### `UO.GetStatus(id)` — `UO.GetStatus(Integer)`
+
+**Parámetros:** `id` (Integer/String)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetStatus`](ES-Runtime-Helpers-F#helper-f77c0bca38007aa5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStatus`](ES-Runtime-Helpers-D#helper-d1a8167088abf29b): `bridge.GetStatus(id)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public void GetStatus(int id) => bridge.GetStatus(id);
+```
+
+<a name="uo-getstatus-uogetstatusid--uogetstatusstring"></a>
+#### `UO.GetStatus(id)` — `UO.GetStatus(String)`
+
+**Parámetros:** `id` (Integer/String)
+
+**Resultado:** `void` / `Unit`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetStatus`](ES-Runtime-Helpers-8#helper-8148f73a535b4d61).
+- [`InjectionScript.Runtime.InjectionApiUO.GetStatus`](ES-Runtime-Helpers-F#helper-f77c0bca38007aa5): `GetStatus(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ES-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public void GetStatus(string id) => GetStatus(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-getstr"></a>
+## UO.GetStr
+
+[Українська](UO-Topic-character-Part-3#uo-getstr) · [Русский](RU-UO-Topic-character-Part-3#uo-getstr) · [English](EN-UO-Topic-character-Part-3#uo-getstr) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getstr) · [Français](FR-UO-Topic-character-Part-3#uo-getstr) · [Italiano](IT-UO-Topic-character-Part-3#uo-getstr) · [Español](ES-UO-Topic-character-Part-3#uo-getstr) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getstr) · [日本語](JA-UO-Topic-character-Part-3#uo-getstr) · [한국어](KO-UO-Topic-character-Part-3#uo-getstr)
+
+<a name="uo-getstr-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+int UO.GetStr();
+int UO.GetStr(object? objID);
+```
+
+Lee la potencia actual (Strength, Str) del personaje.
+
+<a name="uo-getstr-parámetros"></a>
+### Parámetros
+
+- `objID`: ObjID en el formato que se muestra únicamente, con un argumento: serial número de carácter, cadena decimal/0x hexadecimal, "self", "lasttarget" o nombre AddObject. Selecciona un objeto distinto de graphic/type. Sin argumento, se lee el carácter actual.
+
+<a name="uo-getstr-valor-devuelto"></a>
+### Valor devuelto
+
+int — puntos de estadísticas actuales, 0...65535 en el modelo del cliente; no porcentaje, ID, habilidad, modo de bloqueo o bool. 0 también significa carácter faltante/eliminado u objeto inaccesible. Compare con el requisito numérico, no == true. Este no es un límite de estadísticas ni un valor base garantizado sin modificadores.
+
+<a name="uo-getstr-comportamiento"></a>
+### Comportamiento
+
+- Se admiten () para self y (ObjID) para un objeto explícito. No hay otros argumentos opcionales.
+- Lee Player.Strength si Player existe y no ha sido destruido; en caso contrario 0. Un personaje muerto presente no es un objeto eliminado. La estadística no se calcula a partir de HP, maná o resistencia.
+- GetStr/GetInt/GetDex acepta ObjID. Los datos de PlayerMobile solo están disponibles para self; para otro serial - 0, incluso para mobile cargado. Las características de otra persona no se sustituyen ni se adivinan.
+- Invoca lecturas en la transmisión del juego con la capacidad de cancelar la espera mediante script. No consulta el estado, no abre el destino, no envía un paquete, no cambia la característica y no agrega retraso.
+- Cada llamada lee los datos locales de nuevo. La variable almacena la instantánea; las lecturas individuales pueden recibir diferentes actualizaciones del servidor. Un resultado distinto de cero no prueba la conexión. Cero puede ser un valor o ningún dato.
+- C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool. `UO.Str()`, `UO.Strength()`, `UO.GetStr()`, `UO.GetStrength()`.
+- ExecuteClientApiCompatibility.Arg primero resuelve el nombre del objeto y luego convierte el número. Una cadena no numérica desconocida provoca un error de conversión, no un destino. double se reduce a int, Array/void se reduce a 0. Para seleccionar un personaje, use el serial correcto, no tales transformaciones.
+
+<a name="uo-getstr-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getstr-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetStr();
+UO.Print("GetStr: " + Convert.ToString(result));
+```
+
+<a name="uo-getstr-1-leer-y-mostrar-puntos-guión-directo"></a>
+#### 1. Leer y mostrar puntos: guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- el valor almacena el resultado numérico; Convertir.ToString simplemente lo formatea para la revista. No hay argumentos ni acciones de personajes.
+
+```csharp
+var value = UO.GetStr();
+UO.Print("Strength: " + Convert.ToString(value));
+```
+
+<a name="uo-getstr-2-comparar-dos-imágenes---función-de-script"></a>
+#### 2. Comparar dos imágenes - función de script
+
+**Parámetros y flujo de ejecución:**
+
+- antes y después separados 1000 ms; UO.Wait agregado al ejemplo. cambio=después-antes puede ser positivo, cero o negativo. Por sí solo, no distingue entre todas las actualizaciones intermedias y la salida del mundo.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.GetStr();
+    await Delay(1000);
+    var after = UO.GetStr();
+    var change = after - before;
+    UO.Print("Change: " + Convert.ToString(change));
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```
+
+<a name="uo-getstr-3-función-de-validación-de-requisitos-completa-clase-de-secuencia-de-comandos"></a>
+#### 3. Función de validación de requisitos completa: clase de secuencia de comandos
+
+**Parámetros y flujo de ejecución:**
+
+- mínimo=80 es un ejemplo de requisito, no de límite de clientes. AttributeAtLeast(mínimo) rechaza el carácter faltante, lee la característica una vez y devuelve bool: true o false si >= mínimo. El significado lógico lo da la comparación, no la característica en sí.
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        if (Truth(Truth(AttributeAtLeast(80)) == true))
+        {
+            UO.Print("Requirement met");
+        }
+        else
+        {
+            UO.Print("Requirement not met or no player");
+        }
+
+        return null;
+    }
+
+    dynamic AttributeAtLeast(dynamic minimum)
+    {
+        if (Truth(UO.Self() == 0))
+        {
+            return false;
+        }
+
+        var value = UO.GetStr();
+        return value >= minimum;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<a name="uo-getstr-4-seleccione-el-carácter-por-serial-y-el-nombre-del-objeto---script-directo"></a>
+#### 4. Seleccione el carácter por serial y el nombre del objeto - script directo
+
+**Parámetros y flujo de ejecución:**
+
+- id es el resultado de UO.Self(), no de type. AddObject almacena ID como statSubject sin alcance porque se especifica el segundo argumento. Ambas llamadas seleccionan el mismo carácter, pero las lecturas no son atómicas.
+
+```csharp
+var id = UO.Self();
+if (Truth(id != 0))
+{
+    UO.AddObject("statSubject", id);
+    var direct = UO.GetStr(id);
+    var byName = UO.GetStr("statSubject");
+    UO.Print("Direct: " + Convert.ToString(direct) + "; alias: " + Convert.ToString(byName));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getstr-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getstr-uogetstr--uogetstr"></a>
+#### `UO.GetStr()` — `UO.GetStr()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetStr]`](ES-Runtime-Helpers-7#helper-7d51d3220950c429).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Strength`](ES-Runtime-Helpers-1#helper-126cfe9679ef7bc9): `bridge.Strength`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.Strength
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ES-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<a name="uo-getstr-uogetstrobjid--uogetstrany"></a>
+#### `UO.GetStr(objID)` — `UO.GetStr(Any)`
+
+**Parámetros:** `objID` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-0#helper-033adff8e390a04d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStrength`](ES-Runtime-Helpers-0#helper-08e7ede148fd8f33): `bridge.GetStrength(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Strength`](ES-Runtime-Helpers-1#helper-126cfe9679ef7bc9): `bridge.Strength`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "getstr": return new InjectionValue(arguments.Length > 0 ? bridge.GetStrength(Arg(0)) : bridge.Strength);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-getstrength"></a>
+## UO.GetStrength
+
+[Українська](UO-Topic-character-Part-3#uo-getstrength) · [Русский](RU-UO-Topic-character-Part-3#uo-getstrength) · [English](EN-UO-Topic-character-Part-3#uo-getstrength) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getstrength) · [Français](FR-UO-Topic-character-Part-3#uo-getstrength) · [Italiano](IT-UO-Topic-character-Part-3#uo-getstrength) · [Español](ES-UO-Topic-character-Part-3#uo-getstrength) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getstrength) · [日本語](JA-UO-Topic-character-Part-3#uo-getstrength) · [한국어](KO-UO-Topic-character-Part-3#uo-getstrength)
+
+<a name="uo-getstrength-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+int UO.GetStrength();
+```
+
+Lee la potencia actual (Strength, Str) del personaje.
+
+<a name="uo-getstrength-parámetros"></a>
+### Parámetros
+
+No hay parámetros.
+
+<a name="uo-getstrength-valor-devuelto"></a>
+### Valor devuelto
+
+int — puntos de estadísticas actuales, 0...65535 en el modelo del cliente; no porcentaje, ID, habilidad, modo de bloqueo o bool. 0 también significa carácter faltante/eliminado u objeto inaccesible. Compare con el requisito numérico, no == true. Este no es un límite de estadísticas ni un valor base garantizado sin modificadores.
+
+<a name="uo-getstrength-comportamiento"></a>
+### Comportamiento
+
+- El comando no acepta argumentos. Utilice las firmas exactas anteriores.
+- Lee Player.Strength si Player existe y no ha sido destruido; en caso contrario 0. Un personaje muerto presente no es un objeto eliminado. La estadística no se calcula a partir de HP, maná o resistencia.
+- GetStr/GetInt/GetDex acepta ObjID. Los datos de PlayerMobile solo están disponibles para self; para otro serial - 0, incluso para mobile cargado. Las características de otra persona no se sustituyen ni se adivinan.
+- Invoca lecturas en la transmisión del juego con la capacidad de cancelar la espera mediante script. No consulta el estado, no abre el destino, no envía un paquete, no cambia la característica y no agrega retraso.
+- Cada llamada lee los datos locales de nuevo. La variable almacena la instantánea; las lecturas individuales pueden recibir diferentes actualizaciones del servidor. Un resultado distinto de cero no prueba la conexión. Cero puede ser un valor o ningún dato.
+- C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool. `UO.Str()`, `UO.Strength()`, `UO.GetStr()`, `UO.GetStrength()`.
+
+<a name="uo-getstrength-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getstrength-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetStrength();
+UO.Print("GetStrength: " + Convert.ToString(result));
+```
+
+<a name="uo-getstrength-1-leer-y-mostrar-puntos-guión-directo"></a>
+#### 1. Leer y mostrar puntos: guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- el valor almacena el resultado numérico; Convertir.ToString simplemente lo formatea para la revista. No hay argumentos ni acciones de personajes.
+
+```csharp
+var value = UO.GetStrength();
+UO.Print("Strength: " + Convert.ToString(value));
+```
+
+<a name="uo-getstrength-2-comparar-dos-imágenes---función-de-script"></a>
+#### 2. Comparar dos imágenes - función de script
+
+**Parámetros y flujo de ejecución:**
+
+- antes y después separados 1000 ms; UO.Wait agregado al ejemplo. cambio=después-antes puede ser positivo, cero o negativo. Por sí solo, no distingue entre todas las actualizaciones intermedias y la salida del mundo.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.GetStrength();
+    await Delay(1000);
+    var after = UO.GetStrength();
+    var change = after - before;
+    UO.Print("Change: " + Convert.ToString(change));
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```
+
+<a name="uo-getstrength-3-función-de-validación-de-requisitos-completa-clase-de-secuencia-de-comandos"></a>
+#### 3. Función de validación de requisitos completa: clase de secuencia de comandos
+
+**Parámetros y flujo de ejecución:**
+
+- mínimo=80 es un ejemplo de requisito, no de límite de clientes. AttributeAtLeast(mínimo) rechaza el carácter faltante, lee la característica una vez y devuelve bool: true o false si >= mínimo. El significado lógico lo da la comparación, no la característica en sí.
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        if (Truth(Truth(AttributeAtLeast(80)) == true))
+        {
+            UO.Print("Requirement met");
+        }
+        else
+        {
+            UO.Print("Requirement not met or no player");
+        }
+
+        return null;
+    }
+
+    dynamic AttributeAtLeast(dynamic minimum)
+    {
+        if (Truth(UO.Self() == 0))
+        {
+            return false;
+        }
+
+        var value = UO.GetStrength();
+        return value >= minimum;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getstrength-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getstrength-uogetstrength--uogetstrength"></a>
+#### `UO.GetStrength()` — `UO.GetStrength()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetStrength]`](ES-Runtime-Helpers-0#helper-0410b28080c2b41c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Strength`](ES-Runtime-Helpers-1#helper-126cfe9679ef7bc9): `bridge.Strength`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.Strength
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ES-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-gettitle"></a>
+## UO.GetTitle
+
+[Українська](UO-Topic-character-Part-3#uo-gettitle) · [Русский](RU-UO-Topic-character-Part-3#uo-gettitle) · [English](EN-UO-Topic-character-Part-3#uo-gettitle) · [Deutsch](DE-UO-Topic-character-Part-3#uo-gettitle) · [Français](FR-UO-Topic-character-Part-3#uo-gettitle) · [Italiano](IT-UO-Topic-character-Part-3#uo-gettitle) · [Español](ES-UO-Topic-character-Part-3#uo-gettitle) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-gettitle) · [日本語](JA-UO-Topic-character-Part-3#uo-gettitle) · [한국어](KO-UO-Topic-character-Part-3#uo-gettitle)
+
+<a name="uo-gettitle-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+dynamic UO.GetTitle(object? objID);
+```
+
+Lee el título del personaje conocido por el cliente: por ejemplo, profesión o firma después del nombre.
+
+<a name="uo-gettitle-parámetros"></a>
+### Parámetros
+
+- `objID`: objeto serial/ID obligatorio, no type ni cliloc. Acepta int, cadena decimal/hexadecimal, self, backpack, lasttarget, buscar elemento o nombre AddObject. 0 significa sin objeto.
+
+<a name="uo-gettitle-valor-devuelto"></a>
+### Valor devuelto
+
+string: texto del campo Título para dispositivos móviles. Cadena vacía si se desconoce el título, el objeto no es un carácter o falta ID. No es serial, un nombre completo ni una serie de propiedades. GetAltName usa el mismo campo que GetTitle.
+
+<a name="uo-gettitle-comportamiento"></a>
+### Comportamiento
+
+- La llamada en sí lee datos locales, no espera al servidor y no envía un solo clic. Para solicitar un nombre/título, utilice ClickOnObject solo; la respuesta llega de forma asincrónica.
+- También se acepta una cadena vacía para un carácter existente. La verificación Exists responde a otra pregunta: si el objeto está cargado.
+- En esta implementación, el nombre alternativo se asigna al campo Título del personaje.
+
+<a name="uo-gettitle-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-gettitle-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.GetTitle("self");
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
+<a name="uo-gettitle-1-título-de-tu-personaje---guión-directo"></a>
+#### 1. Título de tu personaje - guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- ObjID=self: carácter del cliente actual.
+- título contiene sólo el título; un campo vacío no significa un error de script.
+
+```csharp
+var title = UO.GetTitle("self");
+UO.Print(title);
+```
+
+<a name="uo-gettitle-2-comprobar-carácter-seleccionado---función-script"></a>
+#### 2. Comprobar carácter seleccionado - función script
+
+**Parámetros y flujo de ejecución:**
+
+- ObjID=id — serial del último objetivo. GetName y el título se leen por separado.
+- El destino del elemento no tiene un campo Título y proporcionará una cadena vacía.
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    var id = UO.GetSerial("lasttarget");
+    if (Truth(UO.Exists(id)))
+    {
+        var title = UO.GetTitle(id);
+        if (Truth(title != ""))
+        {
+            UO.Print(UO.GetName(id) + " " + title);
+        }
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettitle-3-solicitar-el-nombre-antes-de-leer-clase-de-script"></a>
+#### 3. Solicitar el nombre antes de leer: clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- 350: ejemplo de una pausa en milisegundos después de un solo clic; este no es un parámetro captador.
+- El servidor puede responder más tarde o no transferir el título. Preservar el manejo de cadenas vacías.
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        var id = UO.GetSerial("lasttarget");
+        if (Truth(UO.Exists(id)))
+        {
+            UO.ClickOnObject(id);
+            UO.Wait(350);
+            UO.Print(UO.GetTitle(id));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gettitle-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-gettitle-uogettitleobjid--uogettitleany"></a>
+#### `UO.GetTitle(objID)` — `UO.GetTitle(Any)`
+
+**Parámetros:** `objID` (Any)
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-3#helper-360b98374ee0570c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTitle`](ES-Runtime-Helpers-D#helper-d7cc9f79cfb25bbc): `bridge.GetTitle(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "gettitle": return new InjectionValue(bridge.GetTitle(Arg(0, bridge.Self)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-getweight"></a>
+## UO.GetWeight
+
+[Українська](UO-Topic-character-Part-3#uo-getweight) · [Русский](RU-UO-Topic-character-Part-3#uo-getweight) · [English](EN-UO-Topic-character-Part-3#uo-getweight) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getweight) · [Français](FR-UO-Topic-character-Part-3#uo-getweight) · [Italiano](IT-UO-Topic-character-Part-3#uo-getweight) · [Español](ES-UO-Topic-character-Part-3#uo-getweight) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getweight) · [日本語](JA-UO-Topic-character-Part-3#uo-getweight) · [한국어](KO-UO-Topic-character-Part-3#uo-getweight)
+
+<a name="uo-getweight-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+int UO.GetWeight();
+```
+
+Lee el contador de estado de tu personaje: peso actual en piedras.
+
+<a name="uo-getweight-parámetros"></a>
+### Parámetros
+
+No hay parámetros.
+
+<a name="uo-getweight-valor-devuelto"></a>
+### Valor devuelto
+
+int — peso actual en piedras, 0...65535 en el modelo del cliente. 0 puede ser un valor real, sin datos o un jugador perdido/destruido. Esta es una cantidad, no bool, ID o type: 1 significa una unidad, no éxito. El comando no itera sobre objetos y no devuelve una matriz.
+
+<a name="uo-getweight-comportamiento"></a>
+### Comportamiento
+
+- El comando no acepta argumentos. Utilice las firmas exactas anteriores.
+- La lectura del hilo del juego requiere Jugador.Weight si el Jugador actual existe y no ha sido destruido; en caso contrario 0. El equipo no se clasifica, las bonificaciones no se recalculan, no se solicita el estado y no hay que esperar actualizaciones. Un fantasma presente no es igual a un Jugador destruido.
+- Weight lee el peso total reportado por el servidor en piedras. El peso del cuerpo, del equipo y de las bolsas incluidas en la cantidad está determinado por las reglas del casco. El equipo no revisa los contenedores, no suma el peso de los artículos ni actualiza las bolsas cerradas. Esta no es la propiedad Weight de un elemento individual, ni es el número de elementos.
+- CharacterStatus verifica el cuerpo requerido antes de actualizar. Weight está disponible en su propio estado extendido, ranuras - desde type 3, Luck - desde type 4, servidor WeightMax - desde type 5. Un paquete compacto/antiguo sin contador opcional deja su caché anterior. El nuevo Jugador empieza desde cero; la llamada no prueba la recepción de un estado nuevo.
+- Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando. C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+- Cada llamada lee los datos locales de nuevo. La variable almacena la instantánea; las lecturas individuales pueden recibir diferentes actualizaciones del servidor. Un resultado distinto de cero no prueba la conexión. Cero puede ser un valor o ningún dato.
+
+<a name="uo-getweight-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getweight-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetWeight();
+UO.Print("GetWeight: " + Convert.ToString(result));
+```
+
+<a name="uo-getweight-1-mostrar-contador-guardado---script-directo"></a>
+#### 1. Mostrar contador guardado - script directo
+
+**Parámetros y flujo de ejecución:**
+
+- value almacena una llamada sin argumentos a su propio carácter; Convertir.ToString formatea el número del registro sin cambiar su significado.
+
+```csharp
+var value = UO.GetWeight();
+UO.Print("Weight: " + Convert.ToString(value));
+```
+
+<a name="uo-getweight-2-observar-cambio-función-de-secuencia-de-comandos"></a>
+#### 2. Observar cambio: función de secuencia de comandos
+
+**Parámetros y flujo de ejecución:**
+
+- UO.Wait(500) separa el antes y el después en 500 milisegundos. la diferencia puede ser positiva, cero o negativa; Es posible que se omitan las actualizaciones provisionales y los cambios de personajes. La pausa es un ejemplo.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.GetWeight();
+    await Delay(500);
+    var after = UO.GetWeight();
+    var difference = after - before;
+    UO.Print("Counter change: " + Convert.ToString(difference));
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```
+
+<a name="uo-getweight-3-función-auxiliar-completa-clase-de-script"></a>
+#### 3. Función auxiliar completa: clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- CanCarry(extra) gana peso extra en piedras; 10 es un ejemplo, no el número de pilas. Rechaza extra negativo, sin Jugador, o máximo <= 0, lee el peso y límite actual, luego devuelve bool: true o false por extra <= máximo - actual. La resta evita el desbordamiento actual + adicional. Cuando se sobrecarga, el resultado es false incluso para extra=0. Esta es una evaluación local, no una resolución del servidor; las lecturas no son atómicas y el peso cero puede ser desconocido.
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        if (Truth(Truth(CanCarry(10)) == true))
+        {
+            UO.Print("Local check passed");
+        }
+        else
+        {
+            UO.Print("Local check failed or data unavailable");
+        }
+
+        return null;
+    }
+
+    dynamic CanCarry(dynamic extra)
+    {
+        if (Truth(extra < 0) || Truth(UO.Self() == 0))
+        {
+            return false;
+        }
+
+        var current = UO.GetWeight();
+        var maximum = UO.MaxWeight();
+        if (Truth(maximum <= 0))
+        {
+            return false;
+        }
+
+        return extra <= maximum - current;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getweight-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getweight-uogetweight--uogetweight"></a>
+#### `UO.GetWeight()` — `UO.GetWeight()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.Weight`](ES-Runtime-Helpers-C#helper-c7580d9a1421cf06).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Weight`](ES-Runtime-Helpers-B#helper-ba8d744b2c98ef05): `bridge.Weight`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int Weight() => bridge.Weight;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-getyellowbar"></a>
+## UO.GetYellowBar
+
+[Українська](UO-Topic-character-Part-3#uo-getyellowbar) · [Русский](RU-UO-Topic-character-Part-3#uo-getyellowbar) · [English](EN-UO-Topic-character-Part-3#uo-getyellowbar) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getyellowbar) · [Français](FR-UO-Topic-character-Part-3#uo-getyellowbar) · [Italiano](IT-UO-Topic-character-Part-3#uo-getyellowbar) · [Español](ES-UO-Topic-character-Part-3#uo-getyellowbar) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getyellowbar) · [日本語](JA-UO-Topic-character-Part-3#uo-getyellowbar) · [한국어](KO-UO-Topic-character-Part-3#uo-getyellowbar)
+
+<a name="uo-getyellowbar-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+int UO.GetYellowBar(object? id);
+```
+
+Comprueba la bandera amarilla de la barra de salud mobile.
+
+<a name="uo-getyellowbar-parámetros"></a>
+### Parámetros
+
+- `id` — Obligatorio serial/ID de un objeto específico: int, cadena hexadecimal o alias self, backpack, lasttarget, lastobject, lastcontainer, último estado, elemento de búsqueda, último cadáver o nombre AddObject. Esto no es graphic/type. El nombre no especificado se resuelve en 0; el comando no abre ningún objetivo nuevo. El argumento es necesario; para usted, pase self.
+
+<a name="uo-getyellowbar-valor-devuelto"></a>
+### Valor devuelto
+
+int 1 - cargado mobile tiene el atributo IsYellowHits. int 0: falta el atributo, el objeto no es mobile, desconocido o eliminado. Esta es una bandera compatible/servidor, no un color de tema IDE o una cantidad HP. La ausencia de una bandera no prueba la vulnerabilidad: el servidor puede indicar la protección de manera diferente.
+
+El resultado del comando es una bandera numérica: 1 significa una condición cumplida, 0 significa una condición no cumplida. Después de var resultado = comando(...) verifique si (resultado! = 0) o si (resultado == 0). Guarde el resultado de una llamada: una llamada repetida puede realizar la acción nuevamente o leer el estado que ya cambió.
+
+<a name="uo-getyellowbar-comportamiento"></a>
+### Comportamiento
+
+- Se lee el modelo del cliente local; No hay solicitudes al servidor, ni esperas ni movimientos.
+- El resultado se refiere al momento de la lectura. Después de UO.Wait u otra acción, el objeto y sus indicadores pueden cambiar.
+- Esta es una bandera compatible/servidor, no el color del tema IDE o la cantidad HP. La ausencia de una bandera no prueba la vulnerabilidad: el servidor puede indicar la protección de manera diferente.
+
+<a name="uo-getyellowbar-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getyellowbar-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.GetYellowBar("self");
+UO.Print("GetYellowBar: " + Convert.ToString(result));
+```
+
+<a name="uo-getyellowbar-1-comprueba-tu-propio-estado---guión-directo"></a>
+#### 1. Comprueba tu propio estado - guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- El argumento self selecciona explícitamente su carácter. estado: 1/0 únicamente.
+- Esta es una bandera compatible/servidor, no el color del tema IDE o la cantidad HP. La ausencia de una bandera no prueba la vulnerabilidad: el servidor puede indicar la protección de manera diferente.
+
+```csharp
+var state = UO.GetYellowBar("self");
+var hp = UO.GetHP("self");
+UO.Print("Yellow flag: " + Convert.ToString(state));
+UO.Print("Known HP: " + Convert.ToString(hp));
+```
+
+<a name="uo-getyellowbar-2-marque-seleccionado-mobile---función-de-script"></a>
+#### 2. Marque seleccionado mobile - función de script
+
+**Parámetros y flujo de ejecución:**
+
+- IsNpc excluye sujeto y objeto desconocido. El objetivo almacena un único serial en lugar de una referencia activa a un lasttarget cambiante.
+- El resultado se refiere al campo IsYellowHits. Los datos se actualizan solo después de que el cliente recibe el estado apropiado.
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    var target = UO.GetSerial("lasttarget");
+    if (Truth(UO.IsNPC(target)))
+    {
+        var state = UO.GetYellowBar(target);
+        UO.Print("Selected mobile state 1/0: " + Convert.ToString(state));
+    }
+    else
+    {
+        UO.Print("No loaded mobile selected");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getyellowbar-3-comparar-el-estado-antes-y-después-de-la-pausa---clase-de-script"></a>
+#### 3. Comparar el estado antes y después de la pausa - clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- UO.Wait(500): pausa en milisegundos. Después, se comprueba por separado que mobile todavía existe.
+- Se comparan dos fotografías. Es posible que se pierdan los cambios intermedios y esta no es una suscripción continua a los eventos del servidor.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var target = UO.GetSerial("lasttarget");
+        if (Truth(UO.IsNPC(target)))
+        {
+            var before = UO.GetYellowBar(target);
+            await Delay(500);
+            if (Truth(UO.IsNPC(target)))
+            {
+                var after = UO.GetYellowBar(target);
+                if (Truth(before != after))
+                {
+                    UO.Print("Flag changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
+                }
+            }
+            else
+            {
+                UO.Print("Mobile left the local world");
+            }
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-getyellowbar-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-getyellowbar-uogetyellowbarid--uogetyellowbarany"></a>
+#### `UO.GetYellowBar(id)` — `UO.GetYellowBar(Any)`
+
+**Parámetros:** `id` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.GetYellowBar`](ES-Runtime-Helpers-A#helper-a959b48bda6cece1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetYellowBar`](ES-Runtime-Helpers-4#helper-4df1b57a54e32332): `bridge.GetYellowBar(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ES-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int GetYellowBar(InjectionValue id) => bridge.GetYellowBar(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-gold"></a>
+## UO.Gold
+
+[Українська](UO-Topic-character-Part-3#uo-gold) · [Русский](RU-UO-Topic-character-Part-3#uo-gold) · [English](EN-UO-Topic-character-Part-3#uo-gold) · [Deutsch](DE-UO-Topic-character-Part-3#uo-gold) · [Français](FR-UO-Topic-character-Part-3#uo-gold) · [Italiano](IT-UO-Topic-character-Part-3#uo-gold) · [Español](ES-UO-Topic-character-Part-3#uo-gold) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-gold) · [日本語](JA-UO-Topic-character-Part-3#uo-gold) · [한국어](KO-UO-Topic-character-Part-3#uo-gold)
+
+<a name="uo-gold-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+dynamic UO.Gold();
+```
+
+Lee la cantidad de oro del estado actual del personaje.
+
+<a name="uo-gold-parámetros"></a>
+### Parámetros
+
+No hay parámetros.
+
+<a name="uo-gold-valor-devuelto"></a>
+### Valor devuelto
+
+int/double es la suma no negativa 0...4294967295. Hasta 2147483647 inclusive se devuelve int, arriba de double (Double), lo que representa exactamente cualquier entero sin signo de 32. 0 también significa que no hay ningún jugador recuperado actualmente ni ninguna cantidad recibida. No es bool, ID, número de pilas o bypass de mochila/banco.
+
+<a name="uo-gold-comportamiento"></a>
+### Comportamiento
+
+- No hay parámetros. Lee el caché de Player.Gold desde CharacterStatus (0x11). El servidor determina qué oro se incluye en su contador; el equipo no revisa las bolsas ni pide saldos bancarios. Jugador nulo/destruido - 0; un fantasma presente puede mantener una cantidad de estado.
+- ReadGoldValue lee el puente una vez.Gold. El antiguo puente C# conserva la firma Int32 y transmite bits UInt32. la conversión no comprobada restaura la suma sin firmar; una pequeña cantidad se convierte en int, una gran cantidad en double. El bit más significativo ya no hace que el saldo sea negativo. La conversión es local, no hay paquetes.
+- Cada llamada lee los datos locales de nuevo. La variable almacena la instantánea; las lecturas individuales pueden recibir diferentes actualizaciones del servidor. Un resultado distinto de cero no prueba la conexión. Cero puede ser un valor o ningún dato.
+
+<a name="uo-gold-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-gold-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+object? result = UO.Gold();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
+<a name="uo-gold-1-retirar-el-importe-recibido---guión-directo"></a>
+#### 1. Retirar el importe recibido - guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- la cantidad almacena un resultado; Convertir.ToString lo formatea para revista. El oro no se busca, ni se lleva ni se gasta.
+
+```csharp
+var amount = UO.Gold();
+UO.Print("Status gold: " + Convert.ToString(amount));
+```
+
+<a name="uo-gold-2-función-completa-canafford-a-un-precio-elevado-función-de-script"></a>
+#### 2. Función completa CanAfford a un precio elevado: función de script
+
+**Parámetros y flujo de ejecución:**
+
+- price=3000000000.0 es un ejemplo de precio, no del límite. CanAfford(precio) rechaza un precio negativo o ningún jugador, lee el monto una vez y devuelve bool: true o false si monto >= precio. La cantidad en sí no es bool. La función está completamente definida a continuación.
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    var price = 3000000000.0;
+    if (Truth(Truth(CanAfford(price)) == true))
+    {
+        UO.Print("Local balance is sufficient");
+    }
+    else
+    {
+        UO.Print("Local check failed");
+    }
+
+    return null;
+}
+
+dynamic CanAfford(dynamic price)
+{
+    if (Truth(price < 0) || Truth(UO.Self() == 0))
+    {
+        return false;
+    }
+
+    var amount = UO.Gold();
+    return amount >= price;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gold-3-observar-el-cambio-de-saldo-clase-de-script"></a>
+#### 3. Observar el cambio de saldo: clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- antes/después separa UO.Wait(500) milisegundos. diferencia = después-antes puede ser negativo cuando el saldo disminuye; Este no es un desbordamiento de contador fijo y sin firmar. Es posible que se pierdan actualizaciones provisionales y cambios de personajes.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.Gold();
+        await Delay(500);
+        var after = UO.Gold();
+        var difference = after - before;
+        UO.Print("Balance change: " + Convert.ToString(difference));
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-gold-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-gold-uogold--uogold"></a>
+#### `UO.Gold()` — `UO.Gold()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-0#helper-054b00a5265161b6).
+- [`InjectionScript.Runtime.InjectionApiUO.ReadGoldValue`](ES-Runtime-Helpers-A#helper-a0aed13176f44d44): `ReadGoldValue()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "gold": return ReadGoldValue();
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-hp"></a>
+## UO.HP
+
+[Українська](UO-Topic-character-Part-3#uo-hp) · [Русский](RU-UO-Topic-character-Part-3#uo-hp) · [English](EN-UO-Topic-character-Part-3#uo-hp) · [Deutsch](DE-UO-Topic-character-Part-3#uo-hp) · [Français](FR-UO-Topic-character-Part-3#uo-hp) · [Italiano](IT-UO-Topic-character-Part-3#uo-hp) · [Español](ES-UO-Topic-character-Part-3#uo-hp) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-hp) · [日本語](JA-UO-Topic-character-Part-3#uo-hp) · [한국어](KO-UO-Topic-character-Part-3#uo-hp)
+
+<a name="uo-hp-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+int UO.HP();
+```
+
+Lee el estado actual del modelo local.
+
+<a name="uo-hp-parámetros"></a>
+### Parámetros
+
+No hay parámetros.
+
+<a name="uo-hp-valor-devuelto"></a>
+### Valor devuelto
+
+int es el valor del campo Hits, no el porcentaje ni bool. 0 puede ser un valor real o una indicación de datos faltantes. El máximo cero no se puede utilizar como divisor. Para el mobile de otra persona, es posible que se desconozcan los significados. HP/HitsMax puede contener una escala relativa del servidor en lugar de puntos exactos. HP=0 no prueba la muerte; hay Dead/IsDead para esto.
+
+<a name="uo-hp-comportamiento"></a>
+### Comportamiento
+
+- El comando no abre el estado y no solicita una actualización del servidor. El cliente sólo lee los datos ya cargados. No cambia características y no envía paquetes.
+- El resultado es una lectura separada. El mundo puede cambiar entre Exists y el próximo desafío; varias consultas no forman una instantánea atómica.
+- Al leer un objeto, World.Get rechaza el o IsDestroyed faltante y da como resultado 0. HP/HitsMax se leen de la Entidad, incluidos los elementos con estos campos; Mana/Stamina: solo para dispositivos móviles. Sin argumentos, lea self. La variante del mismo nombre sin parámetros no necesariamente tiene una variante con ID: ver firmas.
+- La lectura sin argumentos también devuelve 0 para un jugador perdido o destruido. Esto se aplica a Mana/Stamina directo y sus máximos, no solo a los formularios a través de World.Get. Un personaje muerto presente puede conservar valores.
+
+<a name="uo-hp-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-hp-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.HP();
+UO.Print("HP: " + Convert.ToString(result));
+```
+
+<a name="uo-hp-1-imprime-el-valor-de-tu-personaje---guión-directo"></a>
+#### 1. Imprime el valor de tu personaje - guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- La llamada sin argumentos dice self. value almacena un número, Convert.ToString lo convierte solo para mensaje.
+
+```csharp
+var value = UO.HP();
+UO.Print("HP: " + Convert.ToString(value));
+```
+
+<a name="uo-hp-2-aplicar-valor-en-verificación-o-cálculo---función-de-script"></a>
+#### 2. Aplicar valor en verificación o cálculo - función de script
+
+**Parámetros y flujo de ejecución:**
+
+- Se muestra el umbral o cálculo aplicado para este campo. Los números en la condición son configuraciones de ejemplo, no límites del servidor. Antes de dividir por el máximo se comprueba su positividad.
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    var value = UO.HP();
+    var maximum = UO.GetMaxHP();
+    if (Truth(maximum > 0) && Truth(value * 100 / maximum < 50))
+    {
+        UO.Print("Health below half of the known maximum");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-hp-3-función-auxiliar-completa-readvalue---clase-de-script"></a>
+#### 3. Función auxiliar completa ReadValue - Clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- Este nombre no tiene forma con ID. ReadValue sin parámetros lee self; las dos llamadas están separadas por UO.Wait(1000). La comparación de dos instantáneas puede pasar por alto cambios intermedios.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = ReadValue();
+        await Delay(1000);
+        var after = ReadValue();
+        UO.Print("Before: " + Convert.ToString(before) + "; after: " + Convert.ToString(after));
+        return null;
+    }
+
+    dynamic ReadValue()
+    {
+        return UO.HP();
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-hp-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-hp-uohp--uohp"></a>
+#### `UO.HP()` — `UO.HP()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [HP]`](ES-Runtime-Helpers-C#helper-c761fc769fa9a1d3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetHP`](ES-Runtime-Helpers-7#helper-7b13f416bc6d88d7): `bridge.GetHP(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.GetHP(bridge.Self)
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ES-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-hidden"></a>
+## UO.Hidden
+
+[Українська](UO-Topic-character-Part-3#uo-hidden) · [Русский](RU-UO-Topic-character-Part-3#uo-hidden) · [English](EN-UO-Topic-character-Part-3#uo-hidden) · [Deutsch](DE-UO-Topic-character-Part-3#uo-hidden) · [Français](FR-UO-Topic-character-Part-3#uo-hidden) · [Italiano](IT-UO-Topic-character-Part-3#uo-hidden) · [Español](ES-UO-Topic-character-Part-3#uo-hidden) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-hidden) · [日本語](JA-UO-Topic-character-Part-3#uo-hidden) · [한국어](KO-UO-Topic-character-Part-3#uo-hidden)
+
+<a name="uo-hidden-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+int UO.Hidden();
+int UO.Hidden(object? id);
+```
+
+Pone a prueba el sigilo del personaje.
+
+<a name="uo-hidden-parámetros"></a>
+### Parámetros
+
+- `id`: objeto opcional en los formularios que se muestran: serial por número/cadena hexadecimal, self, lasttarget o nombre registrado AddObject. Esto no es type. Sin argumentos, lea self. El texto desconocido en algunos formularios provoca un error de conversión; Verifique el nombre antes de llamar.
+
+<a name="uo-hidden-valor-devuelto"></a>
+### Valor devuelto
+
+Bandera numérica int: 1 (condición cumplida), 0 (condición no cumplida). Esta es una bandera numérica: en C# verifique el resultado! = 0 o resultado == 0. Comparación directa de int con true/false y si (resultado) no está permitido. 1 - mobile tiene IsHidden, 0 no tiene bandera o mobile falta. Esta es una bandera del servidor, no visibilidad detrás de una pared.
+
+El resultado del comando es una bandera numérica: 1 significa una condición cumplida, 0 significa una condición no cumplida. Después de var resultado = comando(...) verifique si (resultado! = 0) o si (resultado == 0). Guarde el resultado de una llamada: una llamada repetida puede realizar la acción nuevamente o leer el estado que ya cambió.
+
+<a name="uo-hidden-comportamiento"></a>
+### Comportamiento
+
+- Lee el modelo local: no abre el destino, no solicita el estado, no cambia la bandera y no envía el paquete. Un objeto destruido se considera perdido incluso antes de que la entrada se elimine del diccionario.
+- El resultado es una lectura separada. El mundo puede cambiar entre Exists y el próximo desafío; varias consultas no forman una instantánea atómica.
+
+<a name="uo-hidden-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-hidden-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Hidden();
+UO.Print("Hidden: " + Convert.ToString(result));
+```
+
+<a name="uo-hidden-1-comprueba-tu-propio-estado---guión-directo"></a>
+#### 1. Comprueba tu propio estado - guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- Los paréntesis vacíos dicen self. activo guarda el resultado una vez; true y false definen dos ramas. Print solo muestra un mensaje de ejemplo.
+
+```csharp
+var active = UO.Hidden();
+if (Truth(Truth(active) == true))
+{
+    UO.Print("State is active");
+}
+else
+{
+    UO.Print("State is inactive or unavailable");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-hidden-2-objeto-seleccionado-y-función-completa-readstate---función-de-script"></a>
+#### 2. Objeto seleccionado y función completa ReadState - función de script
+
+**Parámetros y flujo de ejecución:**
+
+- lasttarget – objeto previamente seleccionado. Exists comprueba su presencia. obj es el único parámetro ReadState; la función devuelve el resultado del comando sin modificación. Su definición está incluida en el código copiado.
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    if (Truth(UO.Exists("lasttarget")))
+    {
+        var observed = ReadState("lasttarget");
+        UO.Print("State 1/0: " + Convert.ToString(observed));
+    }
+
+    return null;
+}
+
+dynamic ReadState(dynamic obj)
+{
+    return UO.Hidden(obj);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-hidden-3-observe-un-cambio-en-medio-segundo---clase-de-script"></a>
+#### 3. Observe un cambio en medio segundo - clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- Dos llamadas sin argumentos leen self, UO.Wait(500) establece 500 milisegundos. Se comparan dos imágenes; se pueden omitir las transiciones intermedias. No hay una espera interminable.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.Hidden();
+        await Delay(500);
+        var after = UO.Hidden();
+        if (Truth(before != after))
+        {
+            UO.Print("State changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-hidden-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-hidden-uohidden--uohidden"></a>
+#### `UO.Hidden()` — `UO.Hidden()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.Hidden`](ES-Runtime-Helpers-6#helper-6c9510d369830259).
+- [`InjectionScript.Runtime.InjectionApiUO.Hidden`](ES-Runtime-Helpers-1#helper-11ddd0f7e4a8abc0): `Hidden("self")`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int Hidden() => Hidden("self");
+```
+
+<a name="uo-hidden-uohiddenid--uohiddeninteger"></a>
+#### `UO.Hidden(id)` — `UO.Hidden(Integer)`
+
+**Parámetros:** `id` (Integer/String)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.Hidden`](ES-Runtime-Helpers-F#helper-fb1ebcc94971dab1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Hidden`](ES-Runtime-Helpers-4#helper-4279efbf302dcf28): `bridge.Hidden(id)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int Hidden(int id) => bridge.Hidden(id);
+```
+
+<a name="uo-hidden-uohiddenid--uohiddenstring"></a>
+#### `UO.Hidden(id)` — `UO.Hidden(String)`
+
+**Parámetros:** `id` (Integer/String)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.Hidden`](ES-Runtime-Helpers-1#helper-11ddd0f7e4a8abc0).
+- [`InjectionScript.Runtime.InjectionApiUO.Hidden`](ES-Runtime-Helpers-F#helper-fb1ebcc94971dab1): `Hidden(GetObject(idText))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ES-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(idText)`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int Hidden(string idText) => Hidden(GetObject(idText));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-int"></a>
+## UO.Int
+
+[Українська](UO-Topic-character-Part-3#uo-int) · [Русский](RU-UO-Topic-character-Part-3#uo-int) · [English](EN-UO-Topic-character-Part-3#uo-int) · [Deutsch](DE-UO-Topic-character-Part-3#uo-int) · [Français](FR-UO-Topic-character-Part-3#uo-int) · [Italiano](IT-UO-Topic-character-Part-3#uo-int) · [Español](ES-UO-Topic-character-Part-3#uo-int) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-int) · [日本語](JA-UO-Topic-character-Part-3#uo-int) · [한국어](KO-UO-Topic-character-Part-3#uo-int)
+
+<a name="uo-int-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+int UO.Int();
+```
+
+Lee la inteligencia actual (Intelligence, INT) del personaje.
+
+<a name="uo-int-parámetros"></a>
+### Parámetros
+
+No hay parámetros.
+
+<a name="uo-int-valor-devuelto"></a>
+### Valor devuelto
+
+int — puntos de estadísticas actuales, 0...65535 en el modelo del cliente; no porcentaje, ID, habilidad, modo de bloqueo o bool. 0 también significa carácter faltante/eliminado u objeto inaccesible. Compare con el requisito numérico, no == true. Este no es un límite de estadísticas ni un valor base garantizado sin modificadores.
+
+<a name="uo-int-comportamiento"></a>
+### Comportamiento
+
+- El comando no acepta argumentos. Utilice las firmas exactas anteriores.
+- Lee Player.Intelligence si Player existe y no ha sido destruido; en caso contrario 0. Un personaje muerto presente no es un objeto eliminado. La estadística no se calcula a partir de HP, maná o resistencia.
+- GetStr/GetInt/GetDex acepta ObjID. Los datos de PlayerMobile solo están disponibles para self; para otro serial - 0, incluso para mobile cargado. Las características de otra persona no se sustituyen ni se adivinan.
+- Invoca lecturas en la transmisión del juego con la capacidad de cancelar la espera mediante script. No consulta el estado, no abre el destino, no envía un paquete, no cambia la característica y no agrega retraso.
+- Cada llamada lee los datos locales de nuevo. La variable almacena la instantánea; las lecturas individuales pueden recibir diferentes actualizaciones del servidor. Un resultado distinto de cero no prueba la conexión. Cero puede ser un valor o ningún dato.
+- C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool. `UO.Int()`, `UO.Intelligence()`, `UO.GetInt()`, `UO.GetIntelligence()`.
+
+<a name="uo-int-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-int-ejemplo-sencillo"></a>
+#### Ejemplo sencillo
+
+Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+
+El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
+
+```csharp
+var result = UO.Int();
+UO.Print("Int: " + Convert.ToString(result));
+```
+
+<a name="uo-int-1-leer-y-mostrar-puntos-guión-directo"></a>
+#### 1. Leer y mostrar puntos: guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- el valor almacena el resultado numérico; Convertir.ToString simplemente lo formatea para la revista. No hay argumentos ni acciones de personajes.
+
+```csharp
+var value = UO.Int();
+UO.Print("Intelligence: " + Convert.ToString(value));
+```
+
+<a name="uo-int-2-comparar-dos-imágenes---función-de-script"></a>
+#### 2. Comparar dos imágenes - función de script
+
+**Parámetros y flujo de ejecución:**
+
+- antes y después separados 1000 ms; UO.Wait agregado al ejemplo. cambio=después-antes puede ser positivo, cero o negativo. Por sí solo, no distingue entre todas las actualizaciones intermedias y la salida del mundo.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.Int();
+    await Delay(1000);
+    var after = UO.Int();
+    var change = after - before;
+    UO.Print("Change: " + Convert.ToString(change));
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```
+
+<a name="uo-int-3-función-de-validación-de-requisitos-completa-clase-de-secuencia-de-comandos"></a>
+#### 3. Función de validación de requisitos completa: clase de secuencia de comandos
+
+**Parámetros y flujo de ejecución:**
+
+- mínimo=80 es un ejemplo de requisito, no de límite de clientes. AttributeAtLeast(mínimo) rechaza el carácter faltante, lee la característica una vez y devuelve bool: true o false si >= mínimo. El significado lógico lo da la comparación, no la característica en sí.
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        if (Truth(Truth(AttributeAtLeast(80)) == true))
+        {
+            UO.Print("Requirement met");
+        }
+        else
+        {
+            UO.Print("Requirement not met or no player");
+        }
+
+        return null;
+    }
+
+    dynamic AttributeAtLeast(dynamic minimum)
+    {
+        if (Truth(UO.Self() == 0))
+        {
+            return false;
+        }
+
+        var value = UO.Int();
+        return value >= minimum;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-int-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-int-uoint--uoint"></a>
+#### `UO.Int()` — `UO.Int()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-E#helper-ea8e5b28b58951f3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Intelligence`](ES-Runtime-Helpers-0#helper-0a24187e0c144474): `bridge.Intelligence`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "int": return new InjectionValue(bridge.Intelligence);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -44,7 +2454,7 @@ int — puntos de estadísticas actuales, 0...65535 en el modelo del cliente; no
 - GetStr/GetInt/GetDex acepta ObjID. Los datos de PlayerMobile solo están disponibles para self; para otro serial - 0, incluso para mobile cargado. Las características de otra persona no se sustituyen ni se adivinan.
 - Invoca lecturas en la transmisión del juego con la capacidad de cancelar la espera mediante script. No consulta el estado, no abre el destino, no envía un paquete, no cambia la característica y no agrega retraso.
 - Cada llamada lee los datos locales de nuevo. La variable almacena la instantánea; las lecturas individuales pueden recibir diferentes actualizaciones del servidor. Un resultado distinto de cero no prueba la conexión. Cero puede ser un valor o ningún dato.
-- Nombres de características equivalentes con UO. y sin él, no distingue entre mayúsculas y minúsculas: `Int Intelligence GetInt GetIntelligence`.
+- C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool. `UO.Int()`, `UO.Intelligence()`, `UO.GetInt()`, `UO.GetIntelligence()`.
 
 <a name="uo-intelligence-scripts-independientes-de-c"></a>
 ### Scripts independientes de C#
@@ -105,7 +2515,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - mínimo=80 es un ejemplo de requisito, no de límite de clientes. AttributeAtLeast(mínimo) rechaza el carácter faltante, lee la característica una vez y devuelve bool: true o false si >= mínimo. El significado lógico lo da la comparación, no la característica en sí.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -122,7 +2532,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(AttributeAtLeast(80)) == true))
         {
@@ -151,6 +2561,36 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-intelligence-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-intelligence-uointelligence--uointelligence"></a>
+#### `UO.Intelligence()` — `UO.Intelligence()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Intelligence]`](ES-Runtime-Helpers-5#helper-5302cdcf012ea22f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Intelligence`](ES-Runtime-Helpers-0#helper-0a24187e0c144474): `bridge.Intelligence`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.Intelligence
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ES-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isalive"></a>
@@ -163,7 +2603,7 @@ class ScriptScenario
 
 ```csharp
 int UO.IsAlive();
-int UO.IsAlive(object? arg0);
+int UO.IsAlive(object? value);
 ```
 
 Comprueba la presencia de un objeto sin signos de muerte.
@@ -232,8 +2672,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - lasttarget – objeto previamente seleccionado. Exists comprueba su presencia. obj es el único parámetro ReadState; la función devuelve el resultado del comando sin modificación. Su definición está incluida en el código copiado.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("lasttarget")))
     {
@@ -295,6 +2735,76 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isalive-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-isalive-uoisalive--uoisalive"></a>
+#### `UO.IsAlive()` — `UO.IsAlive()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsAlive]`](ES-Runtime-Helpers-B#helper-ba55d768f289fa3b).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ES-Runtime-Helpers-D#helper-d27c0376e06b53de).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](ES-Runtime-Helpers-5#helper-55a39ddd7420e4b6): `bridge.Exists(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::IsDeadState`](ES-Runtime-Helpers-D#helper-dd3b909aab902f33): `IsDeadState(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+serial => serial > 0 && bridge.Exists(serial) != 0 && IsDeadState(serial) == 0 ? 1 : 0
+```
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+() => getter(bridge.Self)
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ES-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<a name="uo-isalive-uoisalivevalue--uoisaliveany"></a>
+#### `UO.IsAlive(value)` — `UO.IsAlive(Any)`
+
+**Parámetros:** `value` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsAlive]`](ES-Runtime-Helpers-B#helper-ba55d768f289fa3b).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ES-Runtime-Helpers-F#helper-f87b1785b761fc95).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](ES-Runtime-Helpers-5#helper-55a39ddd7420e4b6): `bridge.Exists(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::IsDeadState`](ES-Runtime-Helpers-D#helper-dd3b909aab902f33): `IsDeadState(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ES-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+serial => serial > 0 && bridge.Exists(serial) != 0 && IsDeadState(serial) == 0 ? 1 : 0
+```
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+value => getter(GetObject(value))
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ES-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isdead"></a>
@@ -307,7 +2817,7 @@ class ScriptScenario
 
 ```csharp
 int UO.IsDead();
-dynamic UO.IsDead(object? arg0);
+dynamic UO.IsDead(object? objID);
 ```
 
 Comprueba la muerte del personaje.
@@ -315,7 +2825,7 @@ Comprueba la muerte del personaje.
 <a name="uo-isdead-parámetros"></a>
 ### Parámetros
 
-- `ObjID`: objeto opcional en los formularios que se muestran: serial por número/cadena hexadecimal, self, lasttarget o nombre registrado AddObject. Esto no es type. Sin argumentos, lea self. El texto desconocido en algunos formularios provoca un error de conversión; Verifique el nombre antes de llamar.
+- `objID`: objeto opcional en los formularios que se muestran: serial por número/cadena hexadecimal, self, lasttarget o nombre registrado AddObject. Esto no es type. Sin argumentos, lea self. El texto desconocido en algunos formularios provoca un error de conversión; Verifique el nombre antes de llamar.
 
 <a name="uo-isdead-valor-devuelto"></a>
 ### Valor devuelto
@@ -376,8 +2886,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - lasttarget – objeto previamente seleccionado. Exists comprueba su presencia. obj es el único parámetro ReadState; la función devuelve el resultado del comando sin modificación. Su definición está incluida en el código copiado.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("lasttarget")))
     {
@@ -439,6 +2949,62 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isdead-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-isdead-uoisdead--uoisdead"></a>
+#### `UO.IsDead()` — `UO.IsDead()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsDead]`](ES-Runtime-Helpers-9#helper-96941adfa07041f7).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ES-Runtime-Helpers-D#helper-ded22418210aa33d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+IsDeadState
+```
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+() => getter(bridge.Self)
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ES-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<a name="uo-isdead-uoisdeadobjid--uoisdeadany"></a>
+#### `UO.IsDead(objID)` — `UO.IsDead(Any)`
+
+**Parámetros:** `objID` (Any)
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-A#helper-a5b0db07c0e3ce69).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsDead`](ES-Runtime-Helpers-C#helper-cb32827cbd39bb26): `bridge.IsDead(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dead`](ES-Runtime-Helpers-C#helper-c9210c4308db32c5): `bridge.Dead()`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "isdead": return new InjectionValue(arguments.Length > 0 ? bridge.IsDead(Arg(0)) : bridge.Dead());
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isfemale"></a>
@@ -450,7 +3016,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-int UO.IsFemale(object? arg0);
+int UO.IsFemale(object? objID);
 ```
 
 Comprueba el atributo de género femenino mobile.
@@ -458,9 +3024,7 @@ Comprueba el atributo de género femenino mobile.
 <a name="uo-isfemale-parámetros"></a>
 ### Parámetros
 
-- `id` — Obligatorio serial/ID de un objeto específico: int, cadena hexadecimal o alias self, backpack, lasttarget, lastobject, lastcontainer, último estado, elemento de búsqueda, último cadáver o nombre AddObject. Esto no es graphic/type. El nombre no especificado se resuelve en 0; el comando no abre ningún objetivo nuevo. El argumento es necesario; para usted, pase self.
-- `ObjID` — Obligatorio serial/ID de un objeto específico: int, cadena hexadecimal o alias self, backpack, lasttarget, lastobject, lastcontainer, último estado, elemento de búsqueda, último cadáver o nombre AddObject. Esto no es graphic/type. El nombre no especificado se resuelve en 0; el comando no abre ningún objetivo nuevo. El argumento es necesario; para usted, pase self.
-- `MobID` — Obligatorio serial/ID de un objeto específico: int, cadena hexadecimal o alias self, backpack, lasttarget, lastobject, lastcontainer, último estado, elemento de búsqueda, último cadáver o nombre AddObject. Esto no es graphic/type. El nombre no especificado se resuelve en 0; el comando no abre ningún objetivo nuevo. El argumento es necesario; para usted, pase self.
+- `objID` — Obligatorio serial/ID de un objeto específico: int, cadena hexadecimal o alias self, backpack, lasttarget, lastobject, lastcontainer, último estado, elemento de búsqueda, último cadáver o nombre AddObject. Esto no es graphic/type. El nombre no especificado se resuelve en 0; el comando no abre ningún objetivo nuevo. El argumento es necesario; para usted, pase self.
 
 <a name="uo-isfemale-valor-devuelto"></a>
 ### Valor devuelto
@@ -524,8 +3088,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - El resultado se refiere al campo IsFemale. Los datos se actualizan solo después de que el cliente recibe el estado apropiado.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.IsNPC(target)))
@@ -599,6 +3163,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isfemale-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-isfemale-uoisfemaleobjid--uoisfemaleany"></a>
+#### `UO.IsFemale(objID)` — `UO.IsFemale(Any)`
+
+**Parámetros:** `objID` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-1#helper-1b6cddb396f31ce2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsFemale`](ES-Runtime-Helpers-E#helper-e2579705171399fd): `bridge.IsFemale(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "isfemale": return new InjectionValue(bridge.IsFemale(Arg(0, bridge.Self)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isflying"></a>
@@ -611,7 +3202,7 @@ class ScriptScenario
 
 ```csharp
 int UO.IsFlying();
-int UO.IsFlying(object? arg0);
+int UO.IsFlying(object? value);
 ```
 
 Comprueba si el personaje está volando actualmente. Esto suele ser necesario para Gargoyle: por ejemplo, antes de iniciar una ruta o antes de solicitar habilitar un vuelo. Responde a la pregunta “¿mi personaje está volando ahora?” sin argumento. El comando sólo lee el estado: no permite volar, aterrizar ni mover al personaje.
@@ -682,8 +3273,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - ReadState(obj) toma serial/alias y devuelve el estado. La definición completa se encuentra a continuación; la ausencia de un objeto se maneja antes de la lectura. El carácter de otra persona también se compara con los datos ya recibidos por el cliente.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = Asc(UO.GetSerial("lasttarget"), 0);
     if (Truth(target != 0) && Truth(UO.Exists(target)))
@@ -795,6 +3386,74 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isflying-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-isflying-uoisflying--uoisflying"></a>
+#### `UO.IsFlying()` — `UO.IsFlying()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsFlying]`](ES-Runtime-Helpers-E#helper-eae99420bc1ba841).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ES-Runtime-Helpers-3#helper-3e35189ea9b694e5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Flying`](ES-Runtime-Helpers-E#helper-eb9172be848e2db4): `bridge.Flying(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+serial => bridge.Flying(serial)
+```
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+() => getter(bridge.Self)
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ES-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<a name="uo-isflying-uoisflyingvalue--uoisflyingany"></a>
+#### `UO.IsFlying(value)` — `UO.IsFlying(Any)`
+
+**Parámetros:** `value` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsFlying]`](ES-Runtime-Helpers-E#helper-eae99420bc1ba841).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ES-Runtime-Helpers-D#helper-d63df6285de649f8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Flying`](ES-Runtime-Helpers-E#helper-eb9172be848e2db4): `bridge.Flying(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ES-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+serial => bridge.Flying(serial)
+```
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+value => getter(GetObject(value))
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ES-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isfrozen"></a>
@@ -807,7 +3466,7 @@ class ScriptScenario
 
 ```csharp
 int UO.IsFrozen();
-int UO.IsFrozen(object? arg0);
+int UO.IsFrozen(object? value);
 ```
 
 Comprueba la bandera de parálisis del personaje conocida por el cliente.
@@ -877,8 +3536,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - El comando con el argumento dice objetivo. Ella no elige un nuevo personaje ni cambia lasttarget.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.IsNPC(target)))
@@ -956,6 +3615,74 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isfrozen-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-isfrozen-uoisfrozen--uoisfrozen"></a>
+#### `UO.IsFrozen()` — `UO.IsFrozen()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsFrozen]`](ES-Runtime-Helpers-5#helper-53f9b1237827b20e).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ES-Runtime-Helpers-D#helper-d7ddb55b1954e5a9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](ES-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+serial => bridge.GetLocked(serial)
+```
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+() => getter(bridge.Self)
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ES-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<a name="uo-isfrozen-uoisfrozenvalue--uoisfrozenany"></a>
+#### `UO.IsFrozen(value)` — `UO.IsFrozen(Any)`
+
+**Parámetros:** `value` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsFrozen]`](ES-Runtime-Helpers-5#helper-53f9b1237827b20e).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ES-Runtime-Helpers-2#helper-20411d1e34bf6bde).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](ES-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ES-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+serial => bridge.GetLocked(serial)
+```
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+value => getter(GetObject(value))
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ES-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-ishidden"></a>
@@ -968,7 +3695,7 @@ class ScriptScenario
 
 ```csharp
 int UO.IsHidden();
-dynamic UO.IsHidden(object? arg0);
+dynamic UO.IsHidden(object? objID);
 ```
 
 Pone a prueba el sigilo del personaje.
@@ -976,7 +3703,7 @@ Pone a prueba el sigilo del personaje.
 <a name="uo-ishidden-parámetros"></a>
 ### Parámetros
 
-- `ObjID`: objeto opcional en los formularios que se muestran: serial por número/cadena hexadecimal, self, lasttarget o nombre registrado AddObject. Esto no es type. Sin argumentos, lea self. El texto desconocido en algunos formularios provoca un error de conversión; Verifique el nombre antes de llamar.
+- `objID`: objeto opcional en los formularios que se muestran: serial por número/cadena hexadecimal, self, lasttarget o nombre registrado AddObject. Esto no es type. Sin argumentos, lea self. El texto desconocido en algunos formularios provoca un error de conversión; Verifique el nombre antes de llamar.
 
 <a name="uo-ishidden-valor-devuelto"></a>
 ### Valor devuelto
@@ -1037,8 +3764,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - lasttarget – objeto previamente seleccionado. Exists comprueba su presencia. obj es el único parámetro ReadState; la función devuelve el resultado del comando sin modificación. Su definición está incluida en el código copiado.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("lasttarget")))
     {
@@ -1100,6 +3827,63 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ishidden-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-ishidden-uoishidden--uoishidden"></a>
+#### `UO.IsHidden()` — `UO.IsHidden()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsHidden]`](ES-Runtime-Helpers-4#helper-4469d9c3922925cf).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ES-Runtime-Helpers-7#helper-7cd04e3477019c82).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Hidden`](ES-Runtime-Helpers-4#helper-4279efbf302dcf28): `bridge.Hidden(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+serial => bridge.Hidden(serial)
+```
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+() => getter(bridge.Self)
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ES-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<a name="uo-ishidden-uoishiddenobjid--uoishiddenany"></a>
+#### `UO.IsHidden(objID)` — `UO.IsHidden(Any)`
+
+**Parámetros:** `objID` (Any)
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-E#helper-e5c948ce33aa8324).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Hidden`](ES-Runtime-Helpers-4#helper-4279efbf302dcf28): `bridge.Hidden(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "ishidden": return new InjectionValue(bridge.Hidden(Arg(0, bridge.Self)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isparalysed"></a>
@@ -1112,7 +3896,7 @@ class ScriptScenario
 
 ```csharp
 int UO.IsParalysed();
-int UO.IsParalysed(object? arg0);
+int UO.IsParalysed(object? value);
 ```
 
 Comprueba la bandera de parálisis del personaje conocida por el cliente.
@@ -1182,8 +3966,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - El comando con el argumento dice objetivo. Ella no elige un nuevo personaje ni cambia lasttarget.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.IsNPC(target)))
@@ -1261,6 +4045,74 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isparalysed-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-isparalysed-uoisparalysed--uoisparalysed"></a>
+#### `UO.IsParalysed()` — `UO.IsParalysed()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsParalysed]`](ES-Runtime-Helpers-A#helper-a91c321795602930).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ES-Runtime-Helpers-1#helper-1fb103c9689c01b3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](ES-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+serial => bridge.GetLocked(serial)
+```
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+() => getter(bridge.Self)
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ES-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<a name="uo-isparalysed-uoisparalysedvalue--uoisparalysedany"></a>
+#### `UO.IsParalysed(value)` — `UO.IsParalysed(Any)`
+
+**Parámetros:** `value` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsParalysed]`](ES-Runtime-Helpers-A#helper-a91c321795602930).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ES-Runtime-Helpers-B#helper-bcd8eec7928b096b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](ES-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ES-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+serial => bridge.GetLocked(serial)
+```
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+value => getter(GetObject(value))
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ES-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isparalyzed"></a>
@@ -1273,7 +4125,7 @@ class ScriptScenario
 
 ```csharp
 int UO.IsParalyzed();
-int UO.IsParalyzed(object? arg0);
+int UO.IsParalyzed(object? objID);
 ```
 
 Comprueba la bandera de parálisis del personaje conocida por el cliente.
@@ -1281,7 +4133,7 @@ Comprueba la bandera de parálisis del personaje conocida por el cliente.
 <a name="uo-isparalyzed-parámetros"></a>
 ### Parámetros
 
-- `ObjID` - Opcional serial/ID mobile: número, cadena hexadecimal, self, lasttarget u otro nombre de objeto estándar o nombre AddObject. Esto no es graphic/type. Sin argumento, se utiliza self. El nombre desconocido se resuelve en 0; El objetivo no se abre.
+- `objID` - Opcional serial/ID mobile: número, cadena hexadecimal, self, lasttarget u otro nombre de objeto estándar o nombre AddObject. Esto no es graphic/type. Sin argumento, se utiliza self. El nombre desconocido se resuelve en 0; El objetivo no se abre.
 
 <a name="uo-isparalyzed-valor-devuelto"></a>
 ### Valor devuelto
@@ -1343,8 +4195,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - El comando con el argumento dice objetivo. Ella no elige un nuevo personaje ni cambia lasttarget.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.IsNPC(target)))
@@ -1422,6 +4274,63 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isparalyzed-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-isparalyzed-uoisparalyzed--uoisparalyzed"></a>
+#### `UO.IsParalyzed()` — `UO.IsParalyzed()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsParalyzed]`](ES-Runtime-Helpers-1#helper-17490af25722c9a0).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ES-Runtime-Helpers-B#helper-b3451cd307baea21).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](ES-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+serial => bridge.GetLocked(serial)
+```
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+() => getter(bridge.Self)
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ES-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<a name="uo-isparalyzed-uoisparalyzedobjid--uoisparalyzedany"></a>
+#### `UO.IsParalyzed(objID)` — `UO.IsParalyzed(Any)`
+
+**Parámetros:** `objID` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-F#helper-f92edbe70ba8eb0f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](ES-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "isparalyzed": return new InjectionValue(bridge.GetLocked(Arg(0, bridge.Self)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-ispoisoned"></a>
@@ -1434,7 +4343,7 @@ class ScriptScenario
 
 ```csharp
 int UO.IsPoisoned();
-dynamic UO.IsPoisoned(object? arg0);
+dynamic UO.IsPoisoned(object? objID);
 ```
 
 Comprueba el envenenamiento del personaje.
@@ -1442,7 +4351,7 @@ Comprueba el envenenamiento del personaje.
 <a name="uo-ispoisoned-parámetros"></a>
 ### Parámetros
 
-- `ObjID`: objeto opcional en los formularios que se muestran: serial por número/cadena hexadecimal, self, lasttarget o nombre registrado AddObject. Esto no es type. Sin argumentos, lea self. El texto desconocido en algunos formularios provoca un error de conversión; Verifique el nombre antes de llamar.
+- `objID`: objeto opcional en los formularios que se muestran: serial por número/cadena hexadecimal, self, lasttarget o nombre registrado AddObject. Esto no es type. Sin argumentos, lea self. El texto desconocido en algunos formularios provoca un error de conversión; Verifique el nombre antes de llamar.
 
 <a name="uo-ispoisoned-valor-devuelto"></a>
 ### Valor devuelto
@@ -1504,8 +4413,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - lasttarget – objeto previamente seleccionado. Exists comprueba su presencia. obj es el único parámetro ReadState; la función devuelve el resultado del comando sin modificación. Su definición está incluida en el código copiado.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.Exists("lasttarget")))
     {
@@ -1567,6 +4476,63 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ispoisoned-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-ispoisoned-uoispoisoned--uoispoisoned"></a>
+#### `UO.IsPoisoned()` — `UO.IsPoisoned()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsPoisoned]`](ES-Runtime-Helpers-1#helper-18776c6d5ec0923c).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ES-Runtime-Helpers-7#helper-77179be6b00a1085).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Poisoned`](ES-Runtime-Helpers-0#helper-09f03662cd669bce): `bridge.Poisoned(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+serial => bridge.Poisoned(serial)
+```
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+() => getter(bridge.Self)
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](ES-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<a name="uo-ispoisoned-uoispoisonedobjid--uoispoisonedany"></a>
+#### `UO.IsPoisoned(objID)` — `UO.IsPoisoned(Any)`
+
+**Parámetros:** `objID` (Any)
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-2#helper-26170c6b86d7e983).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Poisoned`](ES-Runtime-Helpers-0#helper-09f03662cd669bce): `bridge.Poisoned(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "ispoisoned": return new InjectionValue(bridge.Poisoned(Arg(0, bridge.Self)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-isyellowhits"></a>
@@ -1578,7 +4544,7 @@ class ScriptScenario
 ### Firmas de C#
 
 ```csharp
-int UO.IsYellowHits(object? arg0);
+int UO.IsYellowHits(object? objID);
 ```
 
 Comprueba la bandera amarilla de la barra de salud mobile.
@@ -1586,9 +4552,7 @@ Comprueba la bandera amarilla de la barra de salud mobile.
 <a name="uo-isyellowhits-parámetros"></a>
 ### Parámetros
 
-- `id` — Obligatorio serial/ID de un objeto específico: int, cadena hexadecimal o alias self, backpack, lasttarget, lastobject, lastcontainer, último estado, elemento de búsqueda, último cadáver o nombre AddObject. Esto no es graphic/type. El nombre no especificado se resuelve en 0; el comando no abre ningún objetivo nuevo. El argumento es necesario; para usted, pase self.
-- `ObjID` — Obligatorio serial/ID de un objeto específico: int, cadena hexadecimal o alias self, backpack, lasttarget, lastobject, lastcontainer, último estado, elemento de búsqueda, último cadáver o nombre AddObject. Esto no es graphic/type. El nombre no especificado se resuelve en 0; el comando no abre ningún objetivo nuevo. El argumento es necesario; para usted, pase self.
-- `MobID` — Obligatorio serial/ID de un objeto específico: int, cadena hexadecimal o alias self, backpack, lasttarget, lastobject, lastcontainer, último estado, elemento de búsqueda, último cadáver o nombre AddObject. Esto no es graphic/type. El nombre no especificado se resuelve en 0; el comando no abre ningún objetivo nuevo. El argumento es necesario; para usted, pase self.
+- `objID` — Obligatorio serial/ID de un objeto específico: int, cadena hexadecimal o alias self, backpack, lasttarget, lastobject, lastcontainer, último estado, elemento de búsqueda, último cadáver o nombre AddObject. Esto no es graphic/type. El nombre no especificado se resuelve en 0; el comando no abre ningún objetivo nuevo. El argumento es necesario; para usted, pase self.
 
 <a name="uo-isyellowhits-valor-devuelto"></a>
 ### Valor devuelto
@@ -1645,8 +4609,8 @@ UO.Print("Known HP: " + Convert.ToString(hp));
 - El resultado se refiere al campo IsYellowHits. Los datos se actualizan solo después de que el cliente recibe el estado apropiado.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var target = UO.GetSerial("lasttarget");
     if (Truth(UO.IsNPC(target)))
@@ -1719,6 +4683,33 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-isyellowhits-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-isyellowhits-uoisyellowhitsobjid--uoisyellowhitsany"></a>
+#### `UO.IsYellowHits(objID)` — `UO.IsYellowHits(Any)`
+
+**Parámetros:** `objID` (Any)
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-9#helper-91ca3b3a37424af8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetYellowBar`](ES-Runtime-Helpers-4#helper-4df1b57a54e32332): `bridge.GetYellowBar(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "isyellowhits": return new InjectionValue(bridge.GetYellowBar(Arg(0, bridge.Self)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1821,7 +4812,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - expectedId - serial, saved in Main. The helper is fully defined below; -1 significa que la entrada seleccionada ya no existe y no es el resultado del comando en sí. La verificación antes/después reduce el riesgo de mezclar objetos, pero no garantiza la atomicidad al actualizar el mismo serial.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1838,7 +4829,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var expectedId = UO.LastStatus();
         if (Truth(expectedId != 0))
@@ -1869,6 +4860,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-laststatus-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-laststatus-uolaststatus--uolaststatus"></a>
+#### `UO.LastStatus()` — `UO.LastStatus()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-4#helper-4229dc78479af25d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastStatus`](ES-Runtime-Helpers-3#helper-39519c232bd67abc): `bridge.LastStatus`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "laststatus": return new InjectionValue(bridge.LastStatus);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1968,7 +4984,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - expectedId - serial, saved in Main. The helper is fully defined below; -1 significa que la entrada seleccionada ya no existe y no es el resultado del comando en sí. La verificación antes/después reduce el riesgo de mezclar objetos, pero no garantiza la atomicidad al actualizar el mismo serial.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1985,7 +5001,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var expectedId = UO.LastStatus();
         if (Truth(expectedId != 0))
@@ -2016,6 +5032,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-laststatusx-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-laststatusx-uolaststatusx--uolaststatusx"></a>
+#### `UO.LastStatusX()` — `UO.LastStatusX()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.LastStatusX`](ES-Runtime-Helpers-5#helper-5a7c58019c9a3e56).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](ES-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.LastStatus)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastStatus`](ES-Runtime-Helpers-3#helper-39519c232bd67abc): `bridge.LastStatus`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int LastStatusX() => bridge is IStatusSnapshotBridge snapshot ? snapshot.LastStatusX : bridge.GetX(bridge.LastStatus);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2115,7 +5157,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - expectedId - serial, saved in Main. The helper is fully defined below; -1 significa que la entrada seleccionada ya no existe y no es el resultado del comando en sí. La verificación antes/después reduce el riesgo de mezclar objetos, pero no garantiza la atomicidad al actualizar el mismo serial.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2132,7 +5174,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var expectedId = UO.LastStatus();
         if (Truth(expectedId != 0))
@@ -2163,6 +5205,32 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-laststatusy-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-laststatusy-uolaststatusy--uolaststatusy"></a>
+#### `UO.LastStatusY()` — `UO.LastStatusY()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.LastStatusY`](ES-Runtime-Helpers-B#helper-b61438d97552e9e3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](ES-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.LastStatus)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastStatus`](ES-Runtime-Helpers-3#helper-39519c232bd67abc): `bridge.LastStatus`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+public int LastStatusY() => bridge is IStatusSnapshotBridge snapshot ? snapshot.LastStatusY : bridge.GetY(bridge.LastStatus);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2235,8 +5303,8 @@ UO.Print("Life: " + Convert.ToString(value));
 - Se muestra el umbral o cálculo aplicado para este campo. Los números en la condición son configuraciones de ejemplo, no límites del servidor. Antes de dividir por el máximo se comprueba su positividad.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.Life();
     var maximum = UO.GetMaxHP();
@@ -2294,6 +5362,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-life-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-life-uolife--uolife"></a>
+#### `UO.Life()` — `UO.Life()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-A#helper-a186b54dc25a72ca).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetHP`](ES-Runtime-Helpers-7#helper-7b13f416bc6d88d7): `bridge.GetHP(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "life": return new InjectionValue(bridge.GetHP(bridge.Self));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-luck"></a>
@@ -2327,7 +5421,7 @@ int - puntos de suerte, 0...65535 en el modelo de cliente. 0 puede ser un valor 
 - La lectura del hilo del juego requiere Jugador.Luck si el Jugador actual existe y no ha sido destruido; en caso contrario 0. El equipo no se clasifica, las bonificaciones no se recalculan, no se solicita el estado y no hay que esperar actualizaciones. Un fantasma presente no es igual a un Jugador destruido.
 - Luck lee los puntos de suerte del servidor almacenados como UInt16 desde el estado type >= 4. Esto no es un porcentaje, un número aleatorio ni una garantía de la calidad del botín. Al leer, el cliente no calcula la tasa de caída y no agrega bonificaciones de equipo.
 - CharacterStatus verifica el cuerpo requerido antes de actualizar. Weight está disponible en su propio estado extendido, ranuras - desde type 3, Luck - desde type 4, servidor WeightMax - desde type 5. Un paquete compacto/antiguo sin contador opcional deja su caché anterior. El nuevo Jugador empieza desde cero; la llamada no prueba la recepción de un estado nuevo.
-- RegisterCharacterGetterAliases agrega funciones faltantes sin argumentos y nombres en línea para el campo. Las ramas de compatibilidad existentes leen el mismo campo puente. El caso del nombre no es importante; intrínseco sin paréntesis se lee nuevamente si no es anulado por una variable.
+- Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando. C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
 - Cada llamada lee los datos locales de nuevo. La variable almacena la instantánea; las lecturas individuales pueden recibir diferentes actualizaciones del servidor. Un resultado distinto de cero no prueba la conexión. Cero puede ser un valor o ningún dato.
 
 <a name="uo-luck-scripts-independientes-de-c"></a>
@@ -2389,7 +5483,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - LuckAtLeast(mínimo) recibe un requisito numérico; 1000 es un ejemplo, no un límite o porcentaje. Rechaza la ausencia de un Jugador, lee la suerte una vez y devuelve bool: true o false por valor >= mínimo. La suerte en sí no es bool. Los puntos almacenados en caché se comparan y no se predicen las caídas de botín.
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2406,7 +5500,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(LuckAtLeast(1000)) == true))
         {
@@ -2434,6 +5528,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-luck-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-luck-uoluck--uoluck"></a>
+#### `UO.Luck()` — `UO.Luck()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-C#helper-cfa7193494159889).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Luck`](ES-Runtime-Helpers-E#helper-e85e223d751ec801): `bridge.Luck`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "luck": return new InjectionValue(bridge.Luck);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2506,8 +5625,8 @@ UO.Print("Mana: " + Convert.ToString(value));
 - Se muestra el umbral o cálculo aplicado para este campo. Los números en la condición son configuraciones de ejemplo, no límites del servidor. Antes de dividir por el máximo se comprueba su positividad.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.Mana();
     if (Truth(value >= 10))
@@ -2563,6 +5682,31 @@ class ScriptScenario
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-mana-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-mana-uomana--uomana"></a>
+#### `UO.Mana()` — `UO.Mana()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-D#helper-d046fb270cdbc90f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Mana`](ES-Runtime-Helpers-3#helper-3233fd8bd13bf59f): `bridge.Mana`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "mana": return new InjectionValue(bridge.Mana);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2635,8 +5779,8 @@ UO.Print("MaxHP: " + Convert.ToString(value));
 - Se muestra el umbral o cálculo aplicado para este campo. Los números en la condición son configuraciones de ejemplo, no límites del servidor. Antes de dividir por el máximo se comprueba su positividad.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.MaxHP();
     if (Truth(value > 0))
@@ -2696,6 +5840,37 @@ class ScriptScenario
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-maxhp-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-maxhp-uomaxhp--uomaxhp"></a>
+#### `UO.MaxHP()` — `UO.MaxHP()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `int` / `Integer`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [MaxHP]`](ES-Runtime-Helpers-C#helper-c58ba8b32c9a0765).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMaxHP`](ES-Runtime-Helpers-D#helper-d074ec26f30ffa73): `bridge.GetMaxHP(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.GetMaxHP(bridge.Self)
+```
+
+**Creación de API:** Estas funciones registran la API. No se ejecutan de nuevo en cada llamada al comando.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ES-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2768,8 +5943,8 @@ UO.Print("MaxLife: " + Convert.ToString(value));
 - Se muestra el umbral o cálculo aplicado para este campo. Los números en la condición son configuraciones de ejemplo, no límites del servidor. Antes de dividir por el máximo se comprueba su positividad.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.MaxLife();
     if (Truth(value > 0))
@@ -2829,6 +6004,32 @@ class ScriptScenario
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-maxlife-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-maxlife-uomaxlife--uomaxlife"></a>
+#### `UO.MaxLife()` — `UO.MaxLife()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-E#helper-e2e61172cd859014).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMaxHP`](ES-Runtime-Helpers-D#helper-d074ec26f30ffa73): `bridge.GetMaxHP(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ES-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "maxlife": return new InjectionValue(bridge.GetMaxHP(bridge.Self));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2901,8 +6102,8 @@ UO.Print("MaxMana: " + Convert.ToString(value));
 - Se muestra el umbral o cálculo aplicado para este campo. Los números en la condición son configuraciones de ejemplo, no límites del servidor. Antes de dividir por el máximo se comprueba su positividad.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.MaxMana();
     if (Truth(value > 0))
@@ -2958,6 +6159,31 @@ class ScriptScenario
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-maxmana-implementación-del-comando"></a>
+### Implementación del comando
+
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
+
+<a name="uo-maxmana-uomaxmana--uomaxmana"></a>
+#### `UO.MaxMana()` — `UO.MaxMana()`
+
+**Parámetros:** Sin parámetros.
+
+**Resultado:** `dynamic` / `Any`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-3#helper-30302ce04e3fb103).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxMana`](ES-Runtime-Helpers-7#helper-761d2d1a6c5d63f8): `bridge.MaxMana`.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+case "maxmana": return new InjectionValue(bridge.MaxMana);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3030,8 +6256,8 @@ UO.Print("MaxStam: " + Convert.ToString(value));
 - Se muestra el umbral o cálculo aplicado para este campo. Los números en la condición son configuraciones de ejemplo, no límites del servidor. Antes de dividir por el máximo se comprueba su positividad.
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.MaxStam();
     if (Truth(value > 0))
@@ -3088,2770 +6314,27 @@ class ScriptScenario
 }
 ```
 
----
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-maxstam-implementación-del-comando"></a>
+### Implementación del comando
 
-<a name="uo-maxstamina"></a>
-## UO.MaxStamina
+C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
 
-[Українська](UO-Topic-character-Part-3#uo-maxstamina) · [Русский](RU-UO-Topic-character-Part-3#uo-maxstamina) · [English](EN-UO-Topic-character-Part-3#uo-maxstamina) · [Deutsch](DE-UO-Topic-character-Part-3#uo-maxstamina) · [Français](FR-UO-Topic-character-Part-3#uo-maxstamina) · [Italiano](IT-UO-Topic-character-Part-3#uo-maxstamina) · [Español](ES-UO-Topic-character-Part-3#uo-maxstamina) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-maxstamina) · [日本語](JA-UO-Topic-character-Part-3#uo-maxstamina) · [한국어](KO-UO-Topic-character-Part-3#uo-maxstamina)
+<a name="uo-maxstam-uomaxstam--uomaxstam"></a>
+#### `UO.MaxStam()` — `UO.MaxStam()`
 
-<a name="uo-maxstamina-firmas-de-c"></a>
-### Firmas de C#
+**Parámetros:** Sin parámetros.
 
-```csharp
-int UO.MaxStamina();
-```
-
-Lee la resistencia máxima del modelo local.
-
-<a name="uo-maxstamina-parámetros"></a>
-### Parámetros
-
-No hay parámetros.
-
-<a name="uo-maxstamina-valor-devuelto"></a>
-### Valor devuelto
-
-int es el valor del campo StaminaMax, no un porcentaje o bool. 0 puede ser un valor real o una indicación de datos faltantes. El máximo cero no se puede utilizar como divisor. Para el mobile de otra persona, es posible que se desconozcan los significados. HP/HitsMax puede contener una escala relativa del servidor en lugar de puntos exactos. HP=0 no prueba la muerte; hay Dead/IsDead para esto.
-
-<a name="uo-maxstamina-comportamiento"></a>
-### Comportamiento
-
-- El comando no abre el estado y no solicita una actualización del servidor. El cliente sólo lee los datos ya cargados. No cambia características y no envía paquetes.
-- El resultado es una lectura separada. El mundo puede cambiar entre Exists y el próximo desafío; varias consultas no forman una instantánea atómica.
-- Al leer un objeto, World.Get rechaza el o IsDestroyed faltante y da como resultado 0. HP/HitsMax se leen de la Entidad, incluidos los elementos con estos campos; Mana/Stamina: solo para dispositivos móviles. Sin argumentos, lea self. La variante del mismo nombre sin parámetros no necesariamente tiene una variante con ID: ver firmas.
-- La lectura sin argumentos también devuelve 0 para un jugador perdido o destruido. Esto se aplica a Mana/Stamina directo y sus máximos, no solo a los formularios a través de World.Get. Un personaje muerto presente puede conservar valores.
-
-<a name="uo-maxstamina-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-maxstamina-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
-
-```csharp
-var result = UO.MaxStamina();
-UO.Print("MaxStamina: " + Convert.ToString(result));
-```
-
-<a name="uo-maxstamina-1-imprime-el-valor-de-tu-personaje---guión-directo"></a>
-#### 1. Imprime el valor de tu personaje - guión directo
-
-**Parámetros y flujo de ejecución:**
-
-- La llamada sin argumentos dice self. value almacena un número, Convert.ToString lo convierte solo para mensaje.
-
-```csharp
-var value = UO.MaxStamina();
-UO.Print("MaxStamina: " + Convert.ToString(value));
-```
-
-<a name="uo-maxstamina-2-aplicar-valor-en-verificación-o-cálculo---función-de-script"></a>
-#### 2. Aplicar valor en verificación o cálculo - función de script
-
-**Parámetros y flujo de ejecución:**
-
-- Se muestra el umbral o cálculo aplicado para este campo. Los números en la condición son configuraciones de ejemplo, no límites del servidor. Antes de dividir por el máximo se comprueba su positividad.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var value = UO.MaxStamina();
-    if (Truth(value > 0))
-    {
-        UO.Print("Stamina percent: " + Convert.ToString(UO.Stamina() * 100 / value));
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-maxstamina-3-función-auxiliar-completa-readvalue---clase-de-script"></a>
-#### 3. Función auxiliar completa ReadValue - Clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- Este nombre no tiene forma con ID. ReadValue sin parámetros lee self; las dos llamadas están separadas por UO.Wait(1000). La comparación de dos instantáneas puede pasar por alto cambios intermedios.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var before = ReadValue();
-        await Delay(1000);
-        var after = ReadValue();
-        UO.Print("Before: " + Convert.ToString(before) + "; after: " + Convert.ToString(after));
-        return null;
-    }
-
-    dynamic ReadValue()
-    {
-        return UO.MaxStamina();
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-}
-```
-
----
-
-<a name="uo-maxweight"></a>
-## UO.MaxWeight
-
-[Українська](UO-Topic-character-Part-3#uo-maxweight) · [Русский](RU-UO-Topic-character-Part-3#uo-maxweight) · [English](EN-UO-Topic-character-Part-3#uo-maxweight) · [Deutsch](DE-UO-Topic-character-Part-3#uo-maxweight) · [Français](FR-UO-Topic-character-Part-3#uo-maxweight) · [Italiano](IT-UO-Topic-character-Part-3#uo-maxweight) · [Español](ES-UO-Topic-character-Part-3#uo-maxweight) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-maxweight) · [日本語](JA-UO-Topic-character-Part-3#uo-maxweight) · [한국어](KO-UO-Topic-character-Part-3#uo-maxweight)
-
-<a name="uo-maxweight-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-int UO.MaxWeight();
-```
-
-Lee el contador de estado de tu personaje: peso máximo en piedras.
-
-<a name="uo-maxweight-parámetros"></a>
-### Parámetros
-
-No hay parámetros.
-
-<a name="uo-maxweight-valor-devuelto"></a>
-### Valor devuelto
-
-int — peso máximo en piedras, 0...65535 en el modelo del cliente. 0 puede ser un valor real, sin datos o un jugador perdido/destruido. Esta es una cantidad, no bool, ID o type: 1 significa una unidad, no éxito. El comando no itera sobre objetos y no devuelve una matriz.
-
-<a name="uo-maxweight-comportamiento"></a>
-### Comportamiento
-
-- El comando no acepta argumentos. Utilice las firmas exactas anteriores.
-- La lectura del hilo del juego requiere Jugador.WeightMax si el Jugador actual existe y no ha sido destruido; en caso contrario 0. El equipo no se clasifica, las bonificaciones no se recalculan, no se solicita el estado y no hay que esperar actualizaciones. Un fantasma presente no es igual a un Jugador destruido.
-- MaxWeight lee el caché WeightMax. El estado nativo type >= 5 establece el límite del servidor en UInt16, incluso si es igual a 0. El antiguo estado extendido lo calcula una vez al recibirlo: protocolo UO >= 5.0.0a - 7 * piso(Convert.ToString / 2) + 40; el más antiguo es Convert.ToString * 4 + 25. El resultado se guarda como UInt16; los valores extremos están envueltos en módulo 65536. Convertir.ToString=101 da 390 o 429 respectivamente. Al cambiar Convert.ToString por separado, el captador no vuelve a calcular el límite.
-- CharacterStatus verifica el cuerpo requerido antes de actualizar. Weight está disponible en su propio estado extendido, ranuras - desde type 3, Luck - desde type 4, servidor WeightMax - desde type 5. Un paquete compacto/antiguo sin contador opcional deja su caché anterior. El nuevo Jugador empieza desde cero; la llamada no prueba la recepción de un estado nuevo.
-- RegisterCharacterGetterAliases agrega funciones faltantes sin argumentos y nombres en línea para el campo. Las ramas de compatibilidad existentes leen el mismo campo puente. El caso del nombre no es importante; intrínseco sin paréntesis se lee nuevamente si no es anulado por una variable.
-- Cada llamada lee los datos locales de nuevo. La variable almacena la instantánea; las lecturas individuales pueden recibir diferentes actualizaciones del servidor. Un resultado distinto de cero no prueba la conexión. Cero puede ser un valor o ningún dato.
-
-<a name="uo-maxweight-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-maxweight-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
-
-```csharp
-var result = UO.MaxWeight();
-UO.Print("MaxWeight: " + Convert.ToString(result));
-```
-
-<a name="uo-maxweight-1-mostrar-contador-guardado---script-directo"></a>
-#### 1. Mostrar contador guardado - script directo
-
-**Parámetros y flujo de ejecución:**
-
-- value almacena una llamada sin argumentos a su propio carácter; Convertir.ToString formatea el número del registro sin cambiar su significado.
-
-```csharp
-var value = UO.MaxWeight();
-UO.Print("WeightMax: " + Convert.ToString(value));
-```
-
-<a name="uo-maxweight-2-observar-cambio-función-de-secuencia-de-comandos"></a>
-#### 2. Observar cambio: función de secuencia de comandos
-
-**Parámetros y flujo de ejecución:**
-
-- UO.Wait(500) separa el antes y el después en 500 milisegundos. la diferencia puede ser positiva, cero o negativa; Es posible que se omitan las actualizaciones provisionales y los cambios de personajes. La pausa es un ejemplo.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.MaxWeight();
-    await Delay(500);
-    var after = UO.MaxWeight();
-    var difference = after - before;
-    UO.Print("Counter change: " + Convert.ToString(difference));
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-```
-
-<a name="uo-maxweight-3-función-auxiliar-completa-clase-de-script"></a>
-#### 3. Función auxiliar completa: clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- CanCarry(extra) gana peso extra en piedras; 10 es un ejemplo, no el número de pilas. Rechaza extra negativo, sin Jugador, o máximo <= 0, lee el peso y límite actual, luego devuelve bool: true o false por extra <= máximo - actual. La resta evita el desbordamiento actual + adicional. Cuando se sobrecarga, el resultado es false incluso para extra=0. Esta es una evaluación local, no una resolución del servidor; las lecturas no son atómicas y el peso cero puede ser desconocido.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(CanCarry(10)) == true))
-        {
-            UO.Print("Local check passed");
-        }
-        else
-        {
-            UO.Print("Local check failed or data unavailable");
-        }
-
-        return null;
-    }
-
-    dynamic CanCarry(dynamic extra)
-    {
-        if (Truth(extra < 0) || Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var current = UO.Weight();
-        var maximum = UO.MaxWeight();
-        if (Truth(maximum <= 0))
-        {
-            return false;
-        }
-
-        return extra <= maximum - current;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-mount"></a>
-## UO.Mount
-
-[Українська](UO-Topic-character-Part-3#uo-mount) · [Русский](RU-UO-Topic-character-Part-3#uo-mount) · [English](EN-UO-Topic-character-Part-3#uo-mount) · [Deutsch](DE-UO-Topic-character-Part-3#uo-mount) · [Français](FR-UO-Topic-character-Part-3#uo-mount) · [Italiano](IT-UO-Topic-character-Part-3#uo-mount) · [Español](ES-UO-Topic-character-Part-3#uo-mount) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-mount) · [日本語](JA-UO-Topic-character-Part-3#uo-mount) · [한국어](KO-UO-Topic-character-Part-3#uo-mount)
-
-<a name="uo-mount-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-void UO.Mount();
-void UO.Mount(object? arg0);
-```
-
-Solicitudes para montar el montaje/artículo seleccionado.
-
-<a name="uo-mount-parámetros"></a>
-### Parámetros
-
-- `mount` - Objetivos serial opcionales. Sin argumento, se toma LastTarget. Esto es ID, no graphic/type. Se debe cargar un mobile activo y a no más de una celda de distancia; el objeto debe estar en el inventario del personaje (por ejemplo, una montura etérea). Un elemento arbitrario del inventario no se puede montar: el servidor decide.
-
-<a name="uo-mount-valor-devuelto"></a>
-### Valor devuelto
-
-void: sin valor de retorno. Llame como una línea separada, no compare el resultado con 1/true. Verifique la capa 25 después de que el servidor responda.
-
-<a name="uo-mount-comportamiento"></a>
-### Comportamiento
-
-- El comando envía una solicitud para utilizar el objeto de protocolo UO (0x06), sin emulación de mouse. Omite el controlador común de clic double de la interfaz: en modo guerra, la solicitud no es reemplazada por un ataque.
-- El estado de la montura se lee desde la capa 25. Cambia después de los datos del servidor; regresar del comando no confirma la finalización del aterrizaje/desmontaje.
-- Las solicitudes repetidas de montaje/desmontaje se fusionan temporalmente: no se envía ninguna solicitud nueva hasta que hayan pasado un cambio de capa, un cambio de carácter o 5 segundos. Esto protege contra la duplicación entre scripts.
-- Si el personaje está ausente, fuera del juego o por un personaje muerto, la solicitud no se envía. Las reglas finales de propiedad, disponibilidad y asientos las determina el servidor.
-- Si el personaje ya está montado, el objetivo es 0/self, está destruido, muerto o no está disponible en las condiciones especificadas, la solicitud no se envía. El objeto en el suelo es rechazado.
-
-<a name="uo-mount-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-mount-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
-
-```csharp
-UO.Print("Calling UO.Mount");
-UO.Mount();
-```
-
-<a name="uo-mount-1-aterrizando-en-lasttarget-sin-parámetros---script-directo"></a>
-#### 1. Aterrizando en lasttarget sin parámetros - script directo
-
-**Parámetros y flujo de ejecución:**
-
-- Sin argumentos: se utiliza LastTarget. Print no confirma el consentimiento del servidor.
-
-```csharp
-if (Truth(UO.GetSerial("lasttarget") == "0x00000000"))
-{
-    UO.Print("Mount target not selected");
-    return null;
-}
-UO.Mount();
-UO.Print("Mount request processed locally");
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-mount-2-pase-id-explícito-y-verifique-la-capa---función-de-script"></a>
-#### 2. Pase ID explícito y verifique la capa - función de script
-
-**Parámetros y flujo de ejecución:**
-
-- mount=target, el número 25 se refiere a la capa de carácter personalizado. Si ya viaja, no se requiere una nueva solicitud.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var target = UO.GetSerial("lasttarget");
-    if (Truth(target == "0x00000000"))
-    {
-        return null;
-    }
-
-    if (Truth(UO.ObjAtLayer(25) == 0))
-    {
-        UO.Mount(target);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-mount-3-función-completa-con-espera-limitada-clase-de-secuencia-de-comandos"></a>
-#### 3. Función completa con espera limitada: clase de secuencia de comandos
-
-**Parámetros y flujo de ejecución:**
-
-- objetivo — objetivos ID. Una solicitud, luego hasta 20 espera 50 ms. true/false devuelve nuestro ayudante, UO.Mount mismo devuelve Unidad.
-- false significa que la capa no apareció durante este período; Aún es posible una respuesta tardía del servidor.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var mounted = await TryMount("lasttarget");
-        UO.Print("Mounted within one second: " + Convert.ToString(mounted));
-        return null;
-    }
-
-    async Task<dynamic> TryMount(dynamic target)
-    {
-        if (Truth(UO.ObjAtLayer(25) != 0))
-        {
-            return true;
-        }
-
-        if (Truth(target == "0x00000000"))
-        {
-            return false;
-        }
-
-        UO.Mount(target);
-        var attempts = 0;
-        while (Truth(attempts < 20))
-        {
-            if (Truth(UO.ObjAtLayer(25) != 0))
-            {
-                return true;
-            }
-
-            await Delay(50);
-            attempts = attempts + 1;
-        }
-
-        return false;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-objatlayer"></a>
-## UO.ObjAtLayer
-
-[Українська](UO-Topic-character-Part-3#uo-objatlayer) · [Русский](RU-UO-Topic-character-Part-3#uo-objatlayer) · [English](EN-UO-Topic-character-Part-3#uo-objatlayer) · [Deutsch](DE-UO-Topic-character-Part-3#uo-objatlayer) · [Français](FR-UO-Topic-character-Part-3#uo-objatlayer) · [Italiano](IT-UO-Topic-character-Part-3#uo-objatlayer) · [Español](ES-UO-Topic-character-Part-3#uo-objatlayer) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-objatlayer) · [日本語](JA-UO-Topic-character-Part-3#uo-objatlayer) · [한국어](KO-UO-Topic-character-Part-3#uo-objatlayer)
-
-<a name="uo-objatlayer-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-dynamic UO.ObjAtLayer(object? arg0);
-```
-
-Encuentra un elemento en la capa especificada del equipo de tu propio personaje.
-
-<a name="uo-objatlayer-parámetros"></a>
-### Parámetros
-
-- `layer`: un argumento obligatorio: número de capa 1...29 o un nombre de cadena de la lista siguiente. El número 0 y el nombre Inválido dan 0. Se ignoran las mayúsculas y minúsculas y los espacios finales del nombre. Un nombre de cadena desconocido provoca un error de secuencia de comandos; la cadena numérica "1" no reemplaza el número 1.
-- `LayerType`: un argumento obligatorio: número de capa 1...29 o un nombre de cadena de la lista siguiente. El número 0 y el nombre Inválido dan 0. Se ignoran las mayúsculas y minúsculas y los espacios finales del nombre. Un nombre de cadena desconocido provoca un error de secuencia de comandos; la cadena numérica "1" no reemplaza el número 1.
-
-<a name="uo-objatlayer-valor-devuelto"></a>
-### Valor devuelto
-
-La forma numérica devuelve int - serial para el elemento, o 0 para una capa vacía/no válida. El formato de cadena devuelve string del formulario "0x40001001" si se encuentra el elemento; de lo contrario, int 0. Este es el ID del artículo, no el número de capa, graphic/type o la cantidad. ¿Metadatos object? La forma de cadena refleja dos posibles tipos de resultados.
-
-<a name="uo-objatlayer-comportamiento"></a>
-### Comportamiento
-
-- Se lee el modelo del cliente local; No hay solicitudes al servidor, ni esperas ni movimientos.
-- El resultado se refiere al momento de la lectura. Después de UO.Wait u otra acción, el objeto y sus indicadores pueden cambiar.
-- Se verifican los datos del equipo self. El equipo no abre la bolsa, no se pone el artículo ni envía una solicitud de inspección.
-- Los números fuera de 1..29 dan 0 sin conversión de módulo 256; por ejemplo, 257 no puede seleccionar la mano derecha.
-- Todas las capas numéricas y nombres de cadenas admitidos:
-- 1 OneHanded/Rhand/RightHand; 2 TwoHanded/Lhand/LeftHand; 3 Shoes; 4 Pants; 5 Shirt; 6 Helmet/Hat; 7 Gloves; 8 Ring; 9 Talisman; 10 Necklace/Neck.
-- 11 Hair; 12 Waist; 13 Torso; 14 Bracelet/Brace; 15 Face; 16 Beard; 17 Tunic; 18 Earrings/Ear; 19 Arms; 20 Cloak.
-- 21 Backpack/Bpack/BackpackLayer; 22 Robe; 23 Skirt; 24 Legs; 25 Mount; 26 ShopBuyRestock/Rstk; 27 ShopBuy/NRstk; 28 ShopSell/Sell; 29 Bank.
-
-<a name="uo-objatlayer-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-objatlayer-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-```csharp
-object? item = UO.ObjAtLayer("Rhand");
-if (item is string serial) UO.Print("Equipped serial: " + serial);
-else UO.Print("The layer is empty");
-```
-
-<a name="uo-objatlayer-1-elemento-a-la-derecha-por-nombre-de-capa-secuencia-de-comandos-directa"></a>
-#### 1. Elemento a la derecha por nombre de capa: secuencia de comandos directa
-
-**Parámetros y flujo de ejecución:**
-
-- Rhand selecciona la capa 1. Si tiene éxito, la mano es una cadena hexadecimal; en caso de ausencia, el número 0.
-- Convert.ToString le permite generar ambos tipos posibles. El resultado no puede tomarse como el graphic del arma.
-
-```csharp
-object? hand = UO.ObjAtLayer("Rhand");
-if (hand is string serial)
-{
-    UO.Print("Right hand serial: " + serial);
-}
-else
-{
-    UO.Print("Right hand is empty or unavailable");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-objatlayer-2-propiedades-de-elementos-y-capas-numéricas-función-de-secuencia-de-comandos"></a>
-#### 2. Propiedades de elementos y capas numéricas: función de secuencia de comandos
-
-**Parámetros y flujo de ejecución:**
-
-- El número 2 selecciona TwoHanded. Este formulario siempre devuelve int.
-- Exists comprueba que el elemento esté disponible para leer sus propiedades. GetGraphic devuelve un type separado.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var item = UO.ObjAtLayer(2);
-    if (Truth(UO.Exists(item)))
-    {
-        UO.Print("Two-handed layer serial: " + Convert.ToString(item));
-        UO.Print("Graphic: " + UO.GetGraphic(item));
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-objatlayer-3-obtenga-la-mochila-y-verifique-si-hay-una-capa-no-válida-clase-de-secuencia-de-comandos"></a>
-#### 3. Obtenga la mochila y verifique si hay una capa no válida: clase de secuencia de comandos
-
-**Parámetros y flujo de ejecución:**
-
-- 21—capa Backpack; El resultado 0 es posible antes de cargar el equipo.
-- 257 está fuera de la lista y siempre da 0. Esta no es una designación alternativa para la capa 1.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var bag = UO.ObjAtLayer(21);
-        var invalid = UO.ObjAtLayer(257);
-        UO.Print("Backpack serial: " + Convert.ToString(bag));
-        UO.Print("Invalid layer: " + Convert.ToString(invalid));
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-objatlayerex"></a>
-## UO.ObjAtLayerEx
-
-[Українська](UO-Topic-character-Part-3#uo-objatlayerex) · [Русский](RU-UO-Topic-character-Part-3#uo-objatlayerex) · [English](EN-UO-Topic-character-Part-3#uo-objatlayerex) · [Deutsch](DE-UO-Topic-character-Part-3#uo-objatlayerex) · [Français](FR-UO-Topic-character-Part-3#uo-objatlayerex) · [Italiano](IT-UO-Topic-character-Part-3#uo-objatlayerex) · [Español](ES-UO-Topic-character-Part-3#uo-objatlayerex) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-objatlayerex) · [日本語](JA-UO-Topic-character-Part-3#uo-objatlayerex) · [한국어](KO-UO-Topic-character-Part-3#uo-objatlayerex)
-
-<a name="uo-objatlayerex-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-int UO.ObjAtLayerEx(object? arg0, object? arg1);
-```
-
-Lee un elemento/contenedor en la capa especificada para el carácter cargado especificado.
-
-<a name="uo-objatlayerex-parámetros"></a>
-### Parámetros
-
-- `LayerType` — Número numérico de la capa 1...29. Acepta un número entero o una cadena numérica, como 26 o "0x1A". Los nombres de cadenas Rhand/ShopBuyRestock y las constantes de capa desnuda no se convierten a números aquí. Utilice un número.
-- `PlayerID`: serie de caracteres/mobile, un número, una cadena hexadecimal o un nombre de objeto que se puede resolver, como "self"/"lasttarget". El gráfico/type del artículo o ID del propio contenedor no son adecuados.
-
-<a name="uo-objatlayerex-valor-devuelto"></a>
-### Valor devuelto
-
-int: serial del artículo/contenedor en la capa o 0 si la capa está vacía/desconocida, el número no es válido o no hay ningún Móvil cargado. Esto no es un bool ni un número de capa.
-
-<a name="uo-objatlayerex-comportamiento"></a>
-### Comportamiento
-
-- La lectura es local, sin target, compra, apertura de contenedores y solicitud de red.
-- Se comprueba el rango 1..29. La conversión de un parámetro de cadena inadecuado puede provocar un error; No se debe pasar un nombre de capa arbitrario en lugar de un número.
-- Hay un UO.ObjAtLayer separado disponible para un carácter personalizado con un nombre de capa de cadena. No confunda la capa con world Z, el índice estático o la coordenada gump.
-
-<a name="uo-objatlayerex-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-objatlayerex-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
-
-```csharp
-var result = UO.ObjAtLayerEx(26, UO.GetSerial("lasttarget"));
-UO.Print("ObjAtLayerEx: " + Convert.ToString(result));
-```
-
-<a name="uo-objatlayerex-1-recibir-un-contenedor-de-tienda-y-enumerar-productos-guión-directo"></a>
-#### 1. Recibir un contenedor de tienda y enumerar productos: guión directo
-
-**Parámetros y flujo de ejecución:**
-
-- LayerType=26; ID del jugador=proveedor; tienda - contenedor serial. Para GetContent se pasa la tienda, no el número de capa.
-- La matriz está indexada desde 0 hasta la longitud menos 1. Cada elemento es serial. Una matriz vacía significa que no hay elementos inmediatos cargados; la compra no se cumple.
-
-```csharp
-var vendor = UO.GetSerial("lasttarget");
-if (Truth(vendor == "0x00000000"))
-{
-    UO.Print("Vendor not selected");
-    return null;
-}
-var shop = UO.ObjAtLayerEx(26, vendor);
-if (Truth(shop == 0))
-{
-    UO.Print("ShopBuyRestock container is not loaded");
-    return null;
-}
-UO.Print("Shop container ID: " + Convert.ToString(shop));
-var items = UO.GetContent(shop);
-var i = 0;
-while (Truth(i < ArrayLength(items)))
-{
-    var item = items[i];
-    UO.Print(UO.GetName(item) + " | ID: " + Convert.ToString(item));
-    UO.Print("Graphic: " + Convert.ToString(UO.GetType(item)));
-    i = i + 1;
-}
-UO.Print("Loaded entries: " + Convert.ToString(ArrayLength(items)));
-
-int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-objatlayerex-2-seleccione-los-productos-del-graphic-deseado-y-cuente-las-unidades---función-de-script"></a>
-#### 2. Seleccione los productos del graphic deseado y cuente las unidades - función de script
-
-**Parámetros y flujo de ejecución:**
-
-- wantedType es graphic y el artículo es ID de un artículo individual. pilas cuenta registros/pilas; unidades suma el número que hay en ellas.
-- Esta es una lectura de la cantidad ya recibida, no del saldo garantizado por una compra futura. No hay ningún precio especificado aquí.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var vendor = UO.GetSerial("lasttarget");
-    if (Truth(vendor == "0x00000000"))
-    {
-        UO.Print("Vendor not selected");
-        return null;
-    }
-
-    var shop = UO.ObjAtLayerEx(26, vendor);
-    if (Truth(shop == 0))
-    {
-        UO.Print("Shop layer is not loaded");
-        return null;
-    }
-
-    var wantedType = 0x1766;
-    var stacks = 0;
-    var units = 0;
-    var items = UO.GetContent(shop);
-    var i = 0;
-    while (Truth(i < ArrayLength(items)))
-    {
-        var item = items[i];
-        if (Truth(UO.GetType(item) == wantedType))
-        {
-            stacks = stacks + 1;
-            units = units + UO.GetQuantity(item);
-        }
-
-        i = i + 1;
-    }
-
-    UO.Print("Stacks: " + Convert.ToString(stacks) + " | Units: " + Convert.ToString(units));
-    return null;
-}
-
-int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-objatlayerex-3-compare-tres-capas-de-tienda-mediante-el-procedimiento-completo-clase-de-secuencia-de-comandos"></a>
-#### 3. Compare tres capas de tienda mediante el procedimiento completo: clase de secuencia de comandos
-
-**Parámetros y flujo de ejecución:**
-
-- ShowVendorLayer se declara en su totalidad. proveedor: ID NPC, layerNumber - 26/27/28, título: solo firma.
-- Es posible que el cliente desconozca los contenedores. 0 se verifica antes de GetContent: un GetContent(0) explícito significaría solicitar elementos en el terreno, lo cual no es necesario aquí.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var vendor = UO.GetSerial("lasttarget");
-        if (Truth(vendor == "0x00000000"))
-        {
-            UO.Print("Vendor not selected");
-            return null;
-        }
-
-        ShowVendorLayer(vendor, 26, "ShopBuyRestock / Rstk");
-        ShowVendorLayer(vendor, 27, "ShopBuy / NRstk");
-        ShowVendorLayer(vendor, 28, "ShopSell / Sell");
-        return null;
-    }
-
-    void ShowVendorLayer(dynamic vendor, dynamic layerNumber, dynamic caption)
-    {
-        var container = UO.ObjAtLayerEx(layerNumber, vendor);
-        if (Truth(container == 0))
-        {
-            UO.Print(caption + ": not loaded");
-            return;
-        }
-
-        var items = UO.GetContent(container);
-        UO.Print(caption + " | Container ID: " + Convert.ToString(container));
-        UO.Print("Loaded entries: " + Convert.ToString(ArrayLength(items)));
-    }
-
-    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-paralyzed"></a>
-## UO.Paralyzed
-
-[Українська](UO-Topic-character-Part-3#uo-paralyzed) · [Русский](RU-UO-Topic-character-Part-3#uo-paralyzed) · [English](EN-UO-Topic-character-Part-3#uo-paralyzed) · [Deutsch](DE-UO-Topic-character-Part-3#uo-paralyzed) · [Français](FR-UO-Topic-character-Part-3#uo-paralyzed) · [Italiano](IT-UO-Topic-character-Part-3#uo-paralyzed) · [Español](ES-UO-Topic-character-Part-3#uo-paralyzed) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-paralyzed) · [日本語](JA-UO-Topic-character-Part-3#uo-paralyzed) · [한국어](KO-UO-Topic-character-Part-3#uo-paralyzed)
-
-<a name="uo-paralyzed-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-int UO.Paralyzed();
-int UO.Paralyzed(object? arg0);
-```
-
-Comprueba la bandera de parálisis del personaje conocida por el cliente.
-
-<a name="uo-paralyzed-parámetros"></a>
-### Parámetros
-
-- `value` - Opcional serial/ID mobile: número, cadena hexadecimal, self, lasttarget u otro nombre de objeto estándar o nombre AddObject. Esto no es graphic/type. Sin argumento, se utiliza self. El nombre desconocido se resuelve en 0; El objetivo no se abre.
-
-<a name="uo-paralyzed-valor-devuelto"></a>
-### Valor devuelto
-
-Indicador numérico int: 1 (condición cumplida): cargado mobile tiene el indicador IsParalyzed; 0 (condición no cumplida): sin indicador, mobile desconocido, eliminado o el objeto es un elemento. Este no es un momento de parálisis y no garantiza la capacidad de moverse con un resultado de 0.
-
-<a name="uo-paralyzed-comportamiento"></a>
-### Comportamiento
-
-- Utilice Paralyzed para comprobar la bandera de parálisis. Las variantes Is/Get, GetParalisa, Frozen y GetLocked leen la misma bandera.
-- El comando solo lee datos locales. No aplica ni elimina la parálisis, no espera a que finalice y no envía una solicitud de actualización al servidor.
-- El resultado de este comando es de tipo int: use if (valor!= 0) o if (valor == 0). No se permiten comparaciones directas con true/false y si (valor) en C#. El valor conserva el significado de la bandera, no la cantidad o ID.
-
-<a name="uo-paralyzed-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-paralyzed-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
-
-```csharp
-var result = UO.Paralyzed();
-UO.Print("Paralyzed: " + Convert.ToString(result));
-```
-
-<a name="uo-paralyzed-1-ponte-a-prueba-a-través-de-true---script-directo"></a>
-#### 1. Ponte a prueba a través de true - script directo
-
-**Parámetros y flujo de ejecución:**
-
-- Los paréntesis vacíos seleccionan self. el estado almacena una instantánea de la bandera; true es la constante numérica 1.
-- Un resultado de false no descarta una pared, falta de resistencia u otra razón para detenerse.
-
-```csharp
-var state = UO.Paralyzed();
-if (Truth(Truth(state) == true))
-{
-    UO.Print("Paralysis flag is set");
-}
-else
-{
-    UO.Print("Paralysis flag is absent or unavailable");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-paralyzed-2-marque-seleccionado-mobile---función-de-script"></a>
-#### 2. Marque seleccionado mobile - función de script
-
-**Parámetros y flujo de ejecución:**
-
-- El objetivo almacena la cadena hexadecimal serial del último objetivo. IsNpc comprueba que sea el mobile cargado, incluidos los jugadores.
-- El comando con el argumento dice objetivo. Ella no elige un nuevo personaje ni cambia lasttarget.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var target = UO.GetSerial("lasttarget");
-    if (Truth(UO.IsNPC(target)))
-    {
-        var state = UO.Paralyzed(target);
-        UO.Print("Selected mobile paralysis 1/0: " + Convert.ToString(state));
-    }
-    else
-    {
-        UO.Print("No loaded mobile selected");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-paralyzed-3-espera-limitada-para-que-se-elimine-la-parálisis-clase-de-escenario"></a>
-#### 3. Espera limitada para que se elimine la parálisis: clase de escenario
-
-**Parámetros y flujo de ejecución:**
-
-- No más de 10 pausas durante 100 ms. Cada llamada sin argumento se lee self nuevamente.
-- Después del ciclo, se comprueba por separado la presencia de self. Esta es una observación durante aproximadamente un segundo más la ejecución de comandos, y no una eliminación garantizada de la parálisis.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var attempts = 0;
-        while (Truth(Truth(UO.Paralyzed()) == true) && Truth(attempts < 10))
-        {
-            await Delay(100);
-            attempts = attempts + 1;
-        }
-
-        if (Truth(UO.IsNPC("self")))
-        {
-            if (Truth(Truth(UO.Paralyzed()) == false))
-            {
-                UO.Print("Paralysis flag is clear");
-            }
-            else
-            {
-                UO.Print("Still paralyzed");
-            }
-        }
-        else
-        {
-            UO.Print("Self is unavailable");
-        }
-
-        return null;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-physicalresist"></a>
-## UO.PhysicalResist
-
-[Українська](UO-Topic-character-Part-3#uo-physicalresist) · [Русский](RU-UO-Topic-character-Part-3#uo-physicalresist) · [English](EN-UO-Topic-character-Part-3#uo-physicalresist) · [Deutsch](DE-UO-Topic-character-Part-3#uo-physicalresist) · [Français](FR-UO-Topic-character-Part-3#uo-physicalresist) · [Italiano](IT-UO-Topic-character-Part-3#uo-physicalresist) · [Español](ES-UO-Topic-character-Part-3#uo-physicalresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-physicalresist) · [日本語](JA-UO-Topic-character-Part-3#uo-physicalresist) · [한국어](KO-UO-Topic-character-Part-3#uo-physicalresist)
-
-<a name="uo-physicalresist-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-int UO.PhysicalResist();
-```
-
-Lee el campo de resistencia del personaje actual: armadura física/resistencia.
-
-<a name="uo-physicalresist-parámetros"></a>
-### Parámetros
-
-No hay parámetros.
-
-<a name="uo-physicalresist-valor-devuelto"></a>
-### Valor devuelto
-
-int: valor de estado firmado, -32768..32767 en el modelo de cliente. El valor negativo se mantiene. 0 puede ser una resistencia real, falta de datos o un jugador perdido/destruido; GetResist también da 0 para un selector desconocido. Esto no es un límite bool, ID, de habilidad o resistencia. 1 significa un punto, no éxito.
-
-<a name="uo-physicalresist-comportamiento"></a>
-### Comportamiento
-
-- El comando no acepta argumentos. Utilice las firmas exactas anteriores.
-- La lectura del hilo del juego requiere Jugador.PhysicalResistance si el Jugador actual existe y no ha sido destruido; en caso contrario 0. El equipo no se clasifica, las bonificaciones no se recalculan, no se solicita el estado y no hay que esperar actualizaciones. Un fantasma presente no es igual a un Jugador destruido.
-- PhysicalResistance - campo de armadura/estado del servidor: el servidor clásico puede transmitir la clasificación de armadura y las reglas con resistencias pueden transmitir resistencia física. API no convierte de uno a otro y no calcula el porcentaje de reducción de daño. Armor y los alias físicos leen el mismo campo.
-- CharacterStatus verifica el cuerpo requerido antes de cambiar el nombre, la salud y las características propias, luego traduce cada palabra de resistencia a un Int16 firmado. Un cuerpo obligatorio recortado no modifica los datos anteriores. La cola opcional type 6 conserva las mismas reglas; Los comandos de resistencia no leen los límites máximos.
-- Cada llamada lee los datos locales de nuevo. La variable almacena la instantánea; las lecturas individuales pueden recibir diferentes actualizaciones del servidor. Un resultado distinto de cero no prueba la conexión. Cero puede ser un valor o ningún dato.
-- RegisterCharacterGetterAliases agrega funciones faltantes sin argumentos y nombres en línea para el campo. Las ramas de compatibilidad existentes leen el mismo campo puente. El caso del nombre no es importante; intrínseco sin paréntesis se lee nuevamente si no es anulado por una variable.
-
-<a name="uo-physicalresist-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-physicalresist-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
-
-```csharp
-var result = UO.PhysicalResist();
-UO.Print("PhysicalResist: " + Convert.ToString(result));
-```
-
-<a name="uo-physicalresist-1-imprimir-valor-guardado---script-directo"></a>
-#### 1. Imprimir valor guardado - script directo
-
-**Parámetros y flujo de ejecución:**
-
-- El valor almacena el resultado de una llamada. Convertir.ToString formatea el número del registro. No hay argumentos: puedes leer tu propio personaje.
-
-```csharp
-var value = UO.PhysicalResist();
-UO.Print("PhysicalResistance: " + Convert.ToString(value));
-```
-
-<a name="uo-physicalresist-2-comparar-dos-imágenes---función-de-script"></a>
-#### 2. Comparar dos imágenes - función de script
-
-**Parámetros y flujo de ejecución:**
-
-- Entre antes y después hay UO.Wait(500) milisegundos; la diferencia puede ser negativa. Es posible que se pierdan actualizaciones provisionales. La pausa se refiere al ejemplo, no al retraso API.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.PhysicalResist();
-    await Delay(500);
-    var after = UO.PhysicalResist();
-    var difference = after - before;
-    UO.Print("Resistance change: " + Convert.ToString(difference));
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-```
-
-<a name="uo-physicalresist-3-función-de-prueba-de-resistencia-mínima-completa-clase-de-script"></a>
-#### 3. Función de prueba de resistencia mínima completa: clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- mínimo=50 es un ejemplo de requisito, no de límite de clientes. ResistanceAtLeast rechaza al jugador que falta, lee un valor y devuelve bool: true o false si el valor >= mínimo. La resistencia en sí no es bool. La función se declara completamente a continuación.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(ResistanceAtLeast(50)) == true))
-        {
-            UO.Print("Local resistance requirement met");
-        }
-        else
-        {
-            UO.Print("Requirement not met or no player");
-        }
-
-        return null;
-    }
-
-    dynamic ResistanceAtLeast(dynamic minimum)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var value = UO.PhysicalResist();
-        return value >= minimum;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-poison"></a>
-## UO.Poison
-
-[Українська](UO-Topic-character-Part-3#uo-poison) · [Русский](RU-UO-Topic-character-Part-3#uo-poison) · [English](EN-UO-Topic-character-Part-3#uo-poison) · [Deutsch](DE-UO-Topic-character-Part-3#uo-poison) · [Français](FR-UO-Topic-character-Part-3#uo-poison) · [Italiano](IT-UO-Topic-character-Part-3#uo-poison) · [Español](ES-UO-Topic-character-Part-3#uo-poison) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-poison) · [日本語](JA-UO-Topic-character-Part-3#uo-poison) · [한국어](KO-UO-Topic-character-Part-3#uo-poison)
-
-<a name="uo-poison-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-void UO.Poison();
-void UO.Poison(object? arg0);
-```
-
-Utiliza la habilidad Envenenamiento, si es necesario, en un objetivo determinado.
-
-<a name="uo-poison-parámetros"></a>
-### Parámetros
-
-- `target` - Opcional serial/alias de destino. Sin argumentos, sólo UseSkill("Envenenamiento"). Con argumento - UseSkillAtTarget("Envenenamiento", objetivo).
-
-<a name="uo-poison-valor-devuelto"></a>
-### Valor devuelto
-
-void - sin valor. Llame en una línea separada; la finalización no confirma la acción del servidor.
-
-<a name="uo-poison-comportamiento"></a>
-### Comportamiento
-
-- El comando heredado registrado no capta la resistencia al veneno ni el estado del veneno. La rama invoca la habilidad y la descarta 1/0.
-- En una forma con un objetivo, UseSkillAtTarget comprueba si hay un serial positivo, prepara el objetivo antes de solicitar la habilidad; si la habilidad no es aceptada, cancela el objetivo. No se garantiza el envenenamiento del objetivo por parte del servidor.
-
-<a name="uo-poison-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-poison-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
-
-```csharp
-UO.Print("Calling UO.Poison");
-UO.Poison();
-```
-
-<a name="uo-poison-1-llamada-directa---guión-directo"></a>
-#### 1. Llamada directa - guión directo
-
-**Parámetros y flujo de ejecución:**
-
-- Utiliza la habilidad Envenenamiento, si es necesario, en un objetivo determinado.
-
-```csharp
-UO.Poison();
-```
-
-<a name="uo-poison-2-opción-explícita-función-de-script"></a>
-#### 2. Opción explícita: función de script
-
-**Parámetros y flujo de ejecución:**
-
-- El comando heredado registrado no capta la resistencia al veneno ni el estado del veneno. La rama invoca la habilidad y la descarta 1/0.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.Exists("lasttarget")))
-    {
-        UO.Poison("lasttarget");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-poison-3-función-auxiliar-completa-clase-de-script"></a>
-#### 3. Función auxiliar completa: clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- En una forma con un objetivo, UseSkillAtTarget comprueba si hay un serial positivo, prepara el objetivo antes de solicitar la habilidad; si la habilidad no es aceptada, cancela el objetivo. No se garantiza el envenenamiento del objetivo por parte del servidor.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var id = UO.GetSerial("lasttarget");
-        if (Truth(UO.Exists(id)))
-        {
-            UO.Poison(id);
-            UO.Print(UO.Waiting());
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-poisonresist"></a>
-## UO.PoisonResist
-
-[Українська](UO-Topic-character-Part-3#uo-poisonresist) · [Русский](RU-UO-Topic-character-Part-3#uo-poisonresist) · [English](EN-UO-Topic-character-Part-3#uo-poisonresist) · [Deutsch](DE-UO-Topic-character-Part-3#uo-poisonresist) · [Français](FR-UO-Topic-character-Part-3#uo-poisonresist) · [Italiano](IT-UO-Topic-character-Part-3#uo-poisonresist) · [Español](ES-UO-Topic-character-Part-3#uo-poisonresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-poisonresist) · [日本語](JA-UO-Topic-character-Part-3#uo-poisonresist) · [한국어](KO-UO-Topic-character-Part-3#uo-poisonresist)
-
-<a name="uo-poisonresist-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-int UO.PoisonResist();
-```
-
-Lee el campo de resistencia del personaje actual: veneno.
-
-<a name="uo-poisonresist-parámetros"></a>
-### Parámetros
-
-No hay parámetros.
-
-<a name="uo-poisonresist-valor-devuelto"></a>
-### Valor devuelto
-
-int: valor de estado firmado, -32768..32767 en el modelo de cliente. El valor negativo se mantiene. 0 puede ser una resistencia real, falta de datos o un jugador perdido/destruido; GetResist también da 0 para un selector desconocido. Esto no es un límite bool, ID, de habilidad o resistencia. 1 significa un punto, no éxito.
-
-<a name="uo-poisonresist-comportamiento"></a>
-### Comportamiento
-
-- El comando no acepta argumentos. Utilice las firmas exactas anteriores.
-- La lectura del hilo del juego requiere Jugador.PoisonResistance si el Jugador actual existe y no ha sido destruido; en caso contrario 0. El equipo no se clasifica, las bonificaciones no se recalculan, no se solicita el estado y no hay que esperar actualizaciones. Un fantasma presente no es igual a un Jugador destruido.
-- Los campos elementales vienen en formato extendido CharacterStatus (0x11), type >= 4. El comando en sí no verifica la época del servidor. El estado compacto/antiguo sin estos campos deja el caché anterior; El nuevo jugador es inicialmente 0. La resistencia al veneno no es una bandera Poisoned; Tampoco es una habilidad de resistencia a hechizos.
-- CharacterStatus verifica el cuerpo requerido antes de cambiar el nombre, la salud y las características propias, luego traduce cada palabra de resistencia a un Int16 firmado. Un cuerpo obligatorio recortado no modifica los datos anteriores. La cola opcional type 6 conserva las mismas reglas; Los comandos de resistencia no leen los límites máximos.
-- Cada llamada lee los datos locales de nuevo. La variable almacena la instantánea; las lecturas individuales pueden recibir diferentes actualizaciones del servidor. Un resultado distinto de cero no prueba la conexión. Cero puede ser un valor o ningún dato.
-- RegisterCharacterGetterAliases agrega funciones faltantes sin argumentos y nombres en línea para el campo. Las ramas de compatibilidad existentes leen el mismo campo puente. El caso del nombre no es importante; intrínseco sin paréntesis se lee nuevamente si no es anulado por una variable.
-
-<a name="uo-poisonresist-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-poisonresist-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
-
-```csharp
-var result = UO.PoisonResist();
-UO.Print("PoisonResist: " + Convert.ToString(result));
-```
-
-<a name="uo-poisonresist-1-imprimir-valor-guardado---script-directo"></a>
-#### 1. Imprimir valor guardado - script directo
-
-**Parámetros y flujo de ejecución:**
-
-- El valor almacena el resultado de una llamada. Convertir.ToString formatea el número del registro. No hay argumentos: puedes leer tu propio personaje.
-
-```csharp
-var value = UO.PoisonResist();
-UO.Print("PoisonResistance: " + Convert.ToString(value));
-```
-
-<a name="uo-poisonresist-2-comparar-dos-imágenes---función-de-script"></a>
-#### 2. Comparar dos imágenes - función de script
-
-**Parámetros y flujo de ejecución:**
-
-- Entre antes y después hay UO.Wait(500) milisegundos; la diferencia puede ser negativa. Es posible que se pierdan actualizaciones provisionales. La pausa se refiere al ejemplo, no al retraso API.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.PoisonResist();
-    await Delay(500);
-    var after = UO.PoisonResist();
-    var difference = after - before;
-    UO.Print("Resistance change: " + Convert.ToString(difference));
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-```
-
-<a name="uo-poisonresist-3-función-de-prueba-de-resistencia-mínima-completa-clase-de-script"></a>
-#### 3. Función de prueba de resistencia mínima completa: clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- mínimo=50 es un ejemplo de requisito, no de límite de clientes. ResistanceAtLeast rechaza al jugador que falta, lee un valor y devuelve bool: true o false si el valor >= mínimo. La resistencia en sí no es bool. La función se declara completamente a continuación.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(ResistanceAtLeast(50)) == true))
-        {
-            UO.Print("Local resistance requirement met");
-        }
-        else
-        {
-            UO.Print("Requirement not met or no player");
-        }
-
-        return null;
-    }
-
-    dynamic ResistanceAtLeast(dynamic minimum)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var value = UO.PoisonResist();
-        return value >= minimum;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-poisoned"></a>
-## UO.Poisoned
-
-[Українська](UO-Topic-character-Part-3#uo-poisoned) · [Русский](RU-UO-Topic-character-Part-3#uo-poisoned) · [English](EN-UO-Topic-character-Part-3#uo-poisoned) · [Deutsch](DE-UO-Topic-character-Part-3#uo-poisoned) · [Français](FR-UO-Topic-character-Part-3#uo-poisoned) · [Italiano](IT-UO-Topic-character-Part-3#uo-poisoned) · [Español](ES-UO-Topic-character-Part-3#uo-poisoned) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-poisoned) · [日本語](JA-UO-Topic-character-Part-3#uo-poisoned) · [한국어](KO-UO-Topic-character-Part-3#uo-poisoned)
-
-<a name="uo-poisoned-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-int UO.Poisoned();
-int UO.Poisoned(object? arg0);
-```
-
-Comprueba el envenenamiento del personaje.
-
-<a name="uo-poisoned-parámetros"></a>
-### Parámetros
-
-- `id`: objeto opcional en los formularios que se muestran: serial por número/cadena hexadecimal, self, lasttarget o nombre registrado AddObject. Esto no es type. Sin argumentos, lea self. El texto desconocido en algunos formularios provoca un error de conversión; Verifique el nombre antes de llamar.
-
-<a name="uo-poisoned-valor-devuelto"></a>
-### Valor devuelto
-
-Bandera numérica int: 1 (condición cumplida), 0 (condición no cumplida). Esta es una bandera numérica: en C# verifique el resultado! = 0 o resultado == 0. Comparación directa de int con true/false y si (resultado) no está permitido. 1 - mobile tiene IsPoisoned, 0 no tiene bandera o mobile falta. No se devuelve el grado de veneno ni el tiempo restante.
-
-El resultado del comando es una bandera numérica: 1 significa una condición cumplida, 0 significa una condición no cumplida. Después de var resultado = comando(...) verifique si (resultado! = 0) o si (resultado == 0). Guarde el resultado de una llamada: una llamada repetida puede realizar la acción nuevamente o leer el estado que ya cambió.
-
-<a name="uo-poisoned-comportamiento"></a>
-### Comportamiento
-
-- Lee el modelo local: no abre el destino, no solicita el estado, no cambia la bandera y no envía el paquete. Un objeto destruido se considera perdido incluso antes de que la entrada se elimine del diccionario.
-- El resultado es una lectura separada. El mundo puede cambiar entre Exists y el próximo desafío; varias consultas no forman una instantánea atómica.
-- Para Poisoned/Flying se tiene en cuenta la versión del protocolo: hasta 7.0.0.0 el bit 0x04 significa veneno; comenzando con 7.0.0.0 significa vuelo y el veneno se almacena por separado. El vuelo no se calcula a partir de Z.
-
-<a name="uo-poisoned-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-poisoned-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
-
-```csharp
-var result = UO.Poisoned();
-UO.Print("Poisoned: " + Convert.ToString(result));
-```
-
-<a name="uo-poisoned-1-comprueba-tu-propio-estado---guión-directo"></a>
-#### 1. Comprueba tu propio estado - guión directo
-
-**Parámetros y flujo de ejecución:**
-
-- Los paréntesis vacíos dicen self. activo guarda el resultado una vez; true y false definen dos ramas. Print solo muestra un mensaje de ejemplo.
-
-```csharp
-var active = UO.Poisoned();
-if (Truth(Truth(active) == true))
-{
-    UO.Print("State is active");
-}
-else
-{
-    UO.Print("State is inactive or unavailable");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-poisoned-2-objeto-seleccionado-y-función-completa-readstate---función-de-script"></a>
-#### 2. Objeto seleccionado y función completa ReadState - función de script
-
-**Parámetros y flujo de ejecución:**
-
-- lasttarget – objeto previamente seleccionado. Exists comprueba su presencia. obj es el único parámetro ReadState; la función devuelve el resultado del comando sin modificación. Su definición está incluida en el código copiado.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.Exists("lasttarget")))
-    {
-        var observed = ReadState("lasttarget");
-        UO.Print("State 1/0: " + Convert.ToString(observed));
-    }
-
-    return null;
-}
-
-dynamic ReadState(dynamic obj)
-{
-    return UO.Poisoned(obj);
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-poisoned-3-observe-un-cambio-en-medio-segundo---clase-de-script"></a>
-#### 3. Observe un cambio en medio segundo - clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- Dos llamadas sin argumentos leen self, UO.Wait(500) establece 500 milisegundos. Se comparan dos imágenes; se pueden omitir las transiciones intermedias. No hay una espera interminable.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var before = UO.Poisoned();
-        await Delay(500);
-        var after = UO.Poisoned();
-        if (Truth(before != after))
-        {
-            UO.Print("State changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
-        }
-
-        return null;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-race"></a>
-## UO.Race
-
-[Українська](UO-Topic-character-Part-3#uo-race) · [Русский](RU-UO-Topic-character-Part-3#uo-race) · [English](EN-UO-Topic-character-Part-3#uo-race) · [Deutsch](DE-UO-Topic-character-Part-3#uo-race) · [Français](FR-UO-Topic-character-Part-3#uo-race) · [Italiano](IT-UO-Topic-character-Part-3#uo-race) · [Español](ES-UO-Topic-character-Part-3#uo-race) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-race) · [日本語](JA-UO-Topic-character-Part-3#uo-race) · [한국어](KO-UO-Topic-character-Part-3#uo-race)
-
-<a name="uo-race-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-dynamic UO.Race();
-```
-
-Lee la raza del personaje del modelo del cliente.
-
-<a name="uo-race-parámetros"></a>
-### Parámetros
-
-No hay parámetros.
-
-<a name="uo-race-valor-devuelto"></a>
-### Valor devuelto
-
-int — 1=humano, 2=elfo, 3=gárgola según el modelo del cliente. 0 significa que no hay ningún carácter cargado. No es body/graphic ni serial.
-
-<a name="uo-race-comportamiento"></a>
-### Comportamiento
-
-- Se leen los datos locales ya recibidos. La solicitud no abre el estado y no obliga al servidor a enviar una actualización. Después de la muerte, la transición del mapa o la eliminación de un objeto, los valores pueden cambiar entre dos llamadas.
-- Estas son funciones de lectura: al asignar el resultado a una variable se guarda la instantánea. No cambia las características del personaje. Los nombres no distinguen entre mayúsculas y minúsculas; utilice exactamente el formulario que se muestra con el número requerido de argumentos.
-
-<a name="uo-race-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-race-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
-
-```csharp
-object? result = UO.Race();
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
-
-<a name="uo-race-1-muestra-el-valor-actual-de-tu-personaje---script-directo"></a>
-#### 1. Muestra el valor actual de tu personaje - script directo
-
-**Parámetros y flujo de ejecución:**
-
-- La llamada sin argumentos hace referencia a self. La raza del personaje se almacena en valor.
-- Convertir.ToString convierte el número que se generará y no cambia el significado del resultado.
-
-```csharp
-var value = UO.Race();
-UO.Print("Race: " + Convert.ToString(value));
-```
-
-<a name="uo-race-2-usar-valor-en-la-validación-de-la-aplicación-función-de-secuencia-de-comandos"></a>
-#### 2. Usar valor en la validación de la aplicación: función de secuencia de comandos
-
-**Parámetros y flujo de ejecución:**
-
-- El valor se lee una vez sin ningún argumento. La raza del personaje se utiliza en el cálculo o condición que se muestra.
-- Los umbrales numéricos son ejemplos de condiciones de script y no de límites de nuevos clientes. El campo almacena las unidades de servidor y las restricciones descritas anteriormente.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var value = UO.Race();
-    if (Truth(value == 3))
-    {
-        UO.Print("Player race is gargoyle");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-race-3-mira-el-cambio-en-un-segundo---clase-de-guión"></a>
-#### 3. Mira el cambio en un segundo - clase de guión
-
-**Parámetros y flujo de ejecución:**
-
-- Ambas llamadas sin argumento leen su valor actual. UO.Wait(1000) da una pausa de milisegundos entre disparos.
-- Cambio comparado: carrera de personajes. Un ejemplo no cambia nada en el mundo y no espera sin cesar. Es posible que se pierdan los eventos ocurridos dentro de este segundo.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var before = UO.Race();
-        await Delay(1000);
-        var after = UO.Race();
-        if (Truth(before != after))
-        {
-            UO.Print("Before: " + Convert.ToString(before) + "; after: " + Convert.ToString(after));
-        }
-
-        return null;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-removeearrings"></a>
-## UO.RemoveEarrings
-
-[Українська](UO-Topic-character-Part-3#uo-removeearrings) · [Русский](RU-UO-Topic-character-Part-3#uo-removeearrings) · [English](EN-UO-Topic-character-Part-3#uo-removeearrings) · [Deutsch](DE-UO-Topic-character-Part-3#uo-removeearrings) · [Français](FR-UO-Topic-character-Part-3#uo-removeearrings) · [Italiano](IT-UO-Topic-character-Part-3#uo-removeearrings) · [Español](ES-UO-Topic-character-Part-3#uo-removeearrings) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-removeearrings) · [日本語](JA-UO-Topic-character-Part-3#uo-removeearrings) · [한국어](KO-UO-Topic-character-Part-3#uo-removeearrings)
-
-<a name="uo-removeearrings-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-void UO.RemoveEarrings();
-```
-
-Solicita la eliminación de un elemento de la capa Oreja.
-
-<a name="uo-removeearrings-parámetros"></a>
-### Parámetros
-
-No hay parámetros.
-
-<a name="uo-removeearrings-valor-devuelto"></a>
-### Valor devuelto
-
-void - sin valor. Llame en una línea separada; la finalización no confirma la acción del servidor.
-
-<a name="uo-removeearrings-comportamiento"></a>
-### Comportamiento
-
-- ExecuteLegacyManualAlias llama a Unequip("Oído"). ConvertLayer selecciona la capa numérica, puente. Unequip solicita la transferencia a la mochila.
-- El resultado del Unequip (1/0) interno del comando heredado se descarta; llamar en una línea separada. Si no hay ningún artículo/mochila, es posible que la solicitud no se ejecute. La verificación ObjAtLayer después de la llamada solo lee el estado local.
-
-<a name="uo-removeearrings-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-removeearrings-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
-
-```csharp
-UO.Print("Calling UO.RemoveEarrings");
-UO.RemoveEarrings();
-```
-
-<a name="uo-removeearrings-1-llamada-directa---guión-directo"></a>
-#### 1. Llamada directa - guión directo
-
-**Parámetros y flujo de ejecución:**
-
-- Solicita la eliminación de un elemento de la capa Oreja.
-
-```csharp
-UO.RemoveEarrings();
-```
-
-<a name="uo-removeearrings-2-opción-explícita-función-de-script"></a>
-#### 2. Opción explícita: función de script
-
-**Parámetros y flujo de ejecución:**
-
-- ExecuteLegacyManualAlias llama a Unequip("Oído"). ConvertLayer selecciona la capa numérica, puente. Unequip solicita la transferencia a la mochila.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    UO.Print(UO.ObjAtLayer("Ear"));
-    UO.RemoveEarrings();
-    return null;
-}
-```
-
-<a name="uo-removeearrings-3-función-auxiliar-completa-clase-de-script"></a>
-#### 3. Función auxiliar completa: clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- El resultado del Unequip (1/0) interno del comando heredado se descarta; llamar en una línea separada. Si no hay ningún artículo/mochila, es posible que la solicitud no se ejecute. La verificación ObjAtLayer después de la llamada solo lee el estado local.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        UO.RemoveEarrings();
-        UO.Wait(500);
-        UO.Print(UO.ObjAtLayer("Ear"));
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-removehat"></a>
-## UO.RemoveHat
-
-[Українська](UO-Topic-character-Part-3#uo-removehat) · [Русский](RU-UO-Topic-character-Part-3#uo-removehat) · [English](EN-UO-Topic-character-Part-3#uo-removehat) · [Deutsch](DE-UO-Topic-character-Part-3#uo-removehat) · [Français](FR-UO-Topic-character-Part-3#uo-removehat) · [Italiano](IT-UO-Topic-character-Part-3#uo-removehat) · [Español](ES-UO-Topic-character-Part-3#uo-removehat) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-removehat) · [日本語](JA-UO-Topic-character-Part-3#uo-removehat) · [한국어](KO-UO-Topic-character-Part-3#uo-removehat)
-
-<a name="uo-removehat-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-void UO.RemoveHat();
-```
-
-Solicita la eliminación de un elemento de la capa Hat.
-
-<a name="uo-removehat-parámetros"></a>
-### Parámetros
-
-No hay parámetros.
-
-<a name="uo-removehat-valor-devuelto"></a>
-### Valor devuelto
-
-void - sin valor. Llame en una línea separada; la finalización no confirma la acción del servidor.
-
-<a name="uo-removehat-comportamiento"></a>
-### Comportamiento
-
-- ExecuteLegacyManualAlias llama a Unequip("Sombrero"). ConvertLayer selecciona la capa numérica, puente. Unequip solicita traslado a la mochila.
-- El resultado del Unequip (1/0) interno del comando heredado se descarta; llamar en una línea separada. Si no hay ningún artículo/mochila, es posible que la solicitud no se ejecute. La verificación ObjAtLayer después de la llamada solo lee el estado local.
-
-<a name="uo-removehat-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-removehat-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
-
-```csharp
-UO.Print("Calling UO.RemoveHat");
-UO.RemoveHat();
-```
-
-<a name="uo-removehat-1-llamada-directa---guión-directo"></a>
-#### 1. Llamada directa - guión directo
-
-**Parámetros y flujo de ejecución:**
-
-- Solicita la eliminación de un elemento de la capa Hat.
-
-```csharp
-UO.RemoveHat();
-```
-
-<a name="uo-removehat-2-opción-explícita-función-de-script"></a>
-#### 2. Opción explícita: función de script
-
-**Parámetros y flujo de ejecución:**
-
-- ExecuteLegacyManualAlias llama a Unequip("Sombrero"). ConvertLayer selecciona la capa numérica, puente. Unequip solicita traslado a la mochila.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    UO.Print(UO.ObjAtLayer("Hat"));
-    UO.RemoveHat();
-    return null;
-}
-```
-
-<a name="uo-removehat-3-función-auxiliar-completa-clase-de-script"></a>
-#### 3. Función auxiliar completa: clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- El resultado del Unequip (1/0) interno del comando heredado se descarta; llamar en una línea separada. Si no hay ningún artículo/mochila, es posible que la solicitud no se ejecute. La verificación ObjAtLayer después de la llamada solo lee el estado local.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        UO.RemoveHat();
-        UO.Wait(500);
-        UO.Print(UO.ObjAtLayer("Hat"));
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-removeneckless"></a>
-## UO.RemoveNeckless
-
-[Українська](UO-Topic-character-Part-3#uo-removeneckless) · [Русский](RU-UO-Topic-character-Part-3#uo-removeneckless) · [English](EN-UO-Topic-character-Part-3#uo-removeneckless) · [Deutsch](DE-UO-Topic-character-Part-3#uo-removeneckless) · [Français](FR-UO-Topic-character-Part-3#uo-removeneckless) · [Italiano](IT-UO-Topic-character-Part-3#uo-removeneckless) · [Español](ES-UO-Topic-character-Part-3#uo-removeneckless) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-removeneckless) · [日本語](JA-UO-Topic-character-Part-3#uo-removeneckless) · [한국어](KO-UO-Topic-character-Part-3#uo-removeneckless)
-
-<a name="uo-removeneckless-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-void UO.RemoveNeckless();
-```
-
-Solicita que se elimine un elemento de la capa Cuello.
-
-<a name="uo-removeneckless-parámetros"></a>
-### Parámetros
-
-No hay parámetros.
-
-<a name="uo-removeneckless-valor-devuelto"></a>
-### Valor devuelto
-
-void - sin valor. Llame en una línea separada; la finalización no confirma la acción del servidor.
-
-<a name="uo-removeneckless-comportamiento"></a>
-### Comportamiento
-
-- ExecuteLegacyManualAlias llama a Unequip("Cuello"). ConvertLayer selecciona la capa numérica, puente. Unequip solicita traslado a la mochila.
-- El resultado del Unequip (1/0) interno del comando heredado se descarta; llamar en una línea separada. Si no hay ningún artículo/mochila, es posible que la solicitud no se ejecute. La verificación ObjAtLayer después de la llamada solo lee el estado local.
-
-<a name="uo-removeneckless-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+**Resultado:** `dynamic` / `Any`.
 
-<a name="uo-removeneckless-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-2#helper-2772f611bcafdf79).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxStamina`](ES-Runtime-Helpers-A#helper-a792123dee121e06): `bridge.MaxStamina`.
 
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
+Código interno de implementación; no es un script independiente.
 
-El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
-
-```csharp
-UO.Print("Calling UO.RemoveNeckless");
-UO.RemoveNeckless();
-```
-
-<a name="uo-removeneckless-1-llamada-directa---guión-directo"></a>
-#### 1. Llamada directa - guión directo
-
-**Parámetros y flujo de ejecución:**
-
-- Solicita que se elimine un elemento de la capa Cuello.
-
-```csharp
-UO.RemoveNeckless();
-```
-
-<a name="uo-removeneckless-2-opción-explícita-función-de-script"></a>
-#### 2. Opción explícita: función de script
-
-**Parámetros y flujo de ejecución:**
-
-- ExecuteLegacyManualAlias llama a Unequip("Cuello"). ConvertLayer selecciona la capa numérica, puente. Unequip solicita traslado a la mochila.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    UO.Print(UO.ObjAtLayer("Neck"));
-    UO.RemoveNeckless();
-    return null;
-}
-```
-
-<a name="uo-removeneckless-3-función-auxiliar-completa-clase-de-script"></a>
-#### 3. Función auxiliar completa: clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- El resultado del Unequip (1/0) interno del comando heredado se descarta; llamar en una línea separada. Si no hay ningún artículo/mochila, es posible que la solicitud no se ejecute. La verificación ObjAtLayer después de la llamada solo lee el estado local.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        UO.RemoveNeckless();
-        UO.Wait(500);
-        UO.Print(UO.ObjAtLayer("Neck"));
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-removering"></a>
-## UO.RemoveRing
-
-[Українська](UO-Topic-character-Part-3#uo-removering) · [Русский](RU-UO-Topic-character-Part-3#uo-removering) · [English](EN-UO-Topic-character-Part-3#uo-removering) · [Deutsch](DE-UO-Topic-character-Part-3#uo-removering) · [Français](FR-UO-Topic-character-Part-3#uo-removering) · [Italiano](IT-UO-Topic-character-Part-3#uo-removering) · [Español](ES-UO-Topic-character-Part-3#uo-removering) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-removering) · [日本語](JA-UO-Topic-character-Part-3#uo-removering) · [한국어](KO-UO-Topic-character-Part-3#uo-removering)
-
-<a name="uo-removering-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-void UO.RemoveRing();
-```
-
-Solicita la eliminación de un elemento de la capa Anillo.
-
-<a name="uo-removering-parámetros"></a>
-### Parámetros
-
-No hay parámetros.
-
-<a name="uo-removering-valor-devuelto"></a>
-### Valor devuelto
-
-void - sin valor. Llame en una línea separada; la finalización no confirma la acción del servidor.
-
-<a name="uo-removering-comportamiento"></a>
-### Comportamiento
-
-- ExecuteLegacyManualAlias llama a Unequip("Anillo"). ConvertLayer selecciona la capa numérica, puente. Unequip solicita traslado a la mochila.
-- El resultado del Unequip (1/0) interno del comando heredado se descarta; llamar en una línea separada. Si no hay ningún artículo/mochila, es posible que la solicitud no se ejecute. La verificación ObjAtLayer después de la llamada solo lee el estado local.
-
-<a name="uo-removering-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-removering-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
-
-```csharp
-UO.Print("Calling UO.RemoveRing");
-UO.RemoveRing();
-```
-
-<a name="uo-removering-1-llamada-directa---guión-directo"></a>
-#### 1. Llamada directa - guión directo
-
-**Parámetros y flujo de ejecución:**
-
-- Solicita la eliminación de un elemento de la capa Anillo.
-
-```csharp
-UO.RemoveRing();
-```
-
-<a name="uo-removering-2-opción-explícita-función-de-script"></a>
-#### 2. Opción explícita: función de script
-
-**Parámetros y flujo de ejecución:**
-
-- ExecuteLegacyManualAlias llama a Unequip("Anillo"). ConvertLayer selecciona la capa numérica, puente. Unequip solicita traslado a la mochila.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    UO.Print(UO.ObjAtLayer("Ring"));
-    UO.RemoveRing();
-    return null;
-}
-```
-
-<a name="uo-removering-3-función-auxiliar-completa-clase-de-script"></a>
-#### 3. Función auxiliar completa: clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- El resultado del Unequip (1/0) interno del comando heredado se descarta; llamar en una línea separada. Si no hay ningún artículo/mochila, es posible que la solicitud no se ejecute. La verificación ObjAtLayer después de la llamada solo lee el estado local.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        UO.RemoveRing();
-        UO.Wait(500);
-        UO.Print(UO.ObjAtLayer("Ring"));
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-requeststats"></a>
-## UO.RequestStats
-
-[Українська](UO-Topic-character-Part-3#uo-requeststats) · [Русский](RU-UO-Topic-character-Part-3#uo-requeststats) · [English](EN-UO-Topic-character-Part-3#uo-requeststats) · [Deutsch](DE-UO-Topic-character-Part-3#uo-requeststats) · [Français](FR-UO-Topic-character-Part-3#uo-requeststats) · [Italiano](IT-UO-Topic-character-Part-3#uo-requeststats) · [Español](ES-UO-Topic-character-Part-3#uo-requeststats) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-requeststats) · [日本語](JA-UO-Topic-character-Part-3#uo-requeststats) · [한국어](KO-UO-Topic-character-Part-3#uo-requeststats)
-
-<a name="uo-requeststats-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-void UO.RequestStats(object? arg0);
-```
-
-Solicita el estado del personaje vía serial.
-
-<a name="uo-requeststats-parámetros"></a>
-### Parámetros
-
-- `id` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
-- `ObjID` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
-- `serialOrName` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
-
-<a name="uo-requeststats-valor-devuelto"></a>
-### Valor devuelto
-
-void - sin valor. Llame en una línea separada; la finalización no confirma la acción del servidor.
-
-<a name="uo-requeststats-comportamiento"></a>
-### Comportamiento
-
-- RequestStats llama a RequestMobileStatus(_world, serial, true). La llamada no devuelve una serie de características y no espera una respuesta; A GetHP/GetStr le sigue la lectura del modelo local.
-- Bridge envía la solicitud en la transmisión del juego. Se aplican las reglas del servidor; No hay espera de confirmación incorporada.
-
-<a name="uo-requeststats-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-requeststats-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
-
-```csharp
-UO.Print("Calling UO.RequestStats");
-UO.RequestStats(UO.GetSerial("lasttarget"));
-```
-
-<a name="uo-requeststats-1-llamada-directa---guión-directo"></a>
-#### 1. Llamada directa - guión directo
-
-**Parámetros y flujo de ejecución:**
-
-- Solicita el estado del personaje vía serial.
-
-```csharp
-var id = UO.GetSerial("lasttarget");
-if (Truth(UO.Exists(id)))
-{
-    UO.RequestStats(id);
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-requeststats-2-opción-explícita-función-de-script"></a>
-#### 2. Opción explícita: función de script
-
-**Parámetros y flujo de ejecución:**
-
-- RequestStats llama a RequestMobileStatus(_world, serial, true). La llamada no devuelve una serie de características y no espera una respuesta; A GetHP/GetStr le sigue la lectura del modelo local.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var id = UO.GetSerial("self");
-    if (Truth(UO.Exists(id)))
-    {
-        UO.RequestStats(id);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-requeststats-3-función-auxiliar-completa-clase-de-script"></a>
-#### 3. Función auxiliar completa: clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- Bridge envía la solicitud en la transmisión del juego. Se aplican las reglas del servidor; No hay espera de confirmación incorporada.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        ApplyToLoaded(UO.GetSerial("lasttarget"));
-        return null;
-    }
-
-    void ApplyToLoaded(dynamic id)
-    {
-        if (Truth(UO.Exists(id)))
-        {
-            UO.RequestStats(id);
-        }
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-resistcold"></a>
-## UO.ResistCold
-
-[Українська](UO-Topic-character-Part-3#uo-resistcold) · [Русский](RU-UO-Topic-character-Part-3#uo-resistcold) · [English](EN-UO-Topic-character-Part-3#uo-resistcold) · [Deutsch](DE-UO-Topic-character-Part-3#uo-resistcold) · [Français](FR-UO-Topic-character-Part-3#uo-resistcold) · [Italiano](IT-UO-Topic-character-Part-3#uo-resistcold) · [Español](ES-UO-Topic-character-Part-3#uo-resistcold) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-resistcold) · [日本語](JA-UO-Topic-character-Part-3#uo-resistcold) · [한국어](KO-UO-Topic-character-Part-3#uo-resistcold)
-
-<a name="uo-resistcold-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-int UO.ResistCold();
-```
-
-Lee el campo de resistencia del personaje actual: frío.
-
-<a name="uo-resistcold-parámetros"></a>
-### Parámetros
-
-No hay parámetros.
-
-<a name="uo-resistcold-valor-devuelto"></a>
-### Valor devuelto
-
-int: valor de estado firmado, -32768..32767 en el modelo de cliente. El valor negativo se mantiene. 0 puede ser una resistencia real, falta de datos o un jugador perdido/destruido; GetResist también da 0 para un selector desconocido. Esto no es un límite bool, ID, de habilidad o resistencia. 1 significa un punto, no éxito.
-
-<a name="uo-resistcold-comportamiento"></a>
-### Comportamiento
-
-- El comando no acepta argumentos. Utilice las firmas exactas anteriores.
-- La lectura del hilo del juego requiere Jugador.ColdResistance si el Jugador actual existe y no ha sido destruido; en caso contrario 0. El equipo no se clasifica, las bonificaciones no se recalculan, no se solicita el estado y no hay que esperar actualizaciones. Un fantasma presente no es igual a un Jugador destruido.
-- Los campos elementales vienen en formato extendido CharacterStatus (0x11), type >= 4. El comando en sí no verifica la época del servidor. El estado compacto/antiguo sin estos campos deja el caché anterior; El nuevo jugador es inicialmente 0. La resistencia al veneno no es una bandera Poisoned; Tampoco es una habilidad de resistencia a hechizos.
-- CharacterStatus verifica el cuerpo requerido antes de cambiar el nombre, la salud y las características propias, luego traduce cada palabra de resistencia a un Int16 firmado. Un cuerpo obligatorio recortado no modifica los datos anteriores. La cola opcional type 6 conserva las mismas reglas; Los comandos de resistencia no leen los límites máximos.
-- Cada llamada lee los datos locales de nuevo. La variable almacena la instantánea; las lecturas individuales pueden recibir diferentes actualizaciones del servidor. Un resultado distinto de cero no prueba la conexión. Cero puede ser un valor o ningún dato.
-- RegisterCharacterGetterAliases agrega funciones faltantes sin argumentos y nombres en línea para el campo. Las ramas de compatibilidad existentes leen el mismo campo puente. El caso del nombre no es importante; intrínseco sin paréntesis se lee nuevamente si no es anulado por una variable.
-
-<a name="uo-resistcold-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-resistcold-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
-
-```csharp
-var result = UO.ResistCold();
-UO.Print("ResistCold: " + Convert.ToString(result));
-```
-
-<a name="uo-resistcold-1-imprimir-valor-guardado---script-directo"></a>
-#### 1. Imprimir valor guardado - script directo
-
-**Parámetros y flujo de ejecución:**
-
-- El valor almacena el resultado de una llamada. Convertir.ToString formatea el número del registro. No hay argumentos: puedes leer tu propio personaje.
-
-```csharp
-var value = UO.ResistCold();
-UO.Print("ColdResistance: " + Convert.ToString(value));
-```
-
-<a name="uo-resistcold-2-comparar-dos-imágenes---función-de-script"></a>
-#### 2. Comparar dos imágenes - función de script
-
-**Parámetros y flujo de ejecución:**
-
-- Entre antes y después hay UO.Wait(500) milisegundos; la diferencia puede ser negativa. Es posible que se pierdan actualizaciones provisionales. La pausa se refiere al ejemplo, no al retraso API.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.ResistCold();
-    await Delay(500);
-    var after = UO.ResistCold();
-    var difference = after - before;
-    UO.Print("Resistance change: " + Convert.ToString(difference));
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-```
-
-<a name="uo-resistcold-3-función-de-prueba-de-resistencia-mínima-completa-clase-de-script"></a>
-#### 3. Función de prueba de resistencia mínima completa: clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- mínimo=50 es un ejemplo de requisito, no de límite de clientes. ResistanceAtLeast rechaza al jugador que falta, lee un valor y devuelve bool: true o false si el valor >= mínimo. La resistencia en sí no es bool. La función se declara completamente a continuación.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(ResistanceAtLeast(50)) == true))
-        {
-            UO.Print("Local resistance requirement met");
-        }
-        else
-        {
-            UO.Print("Requirement not met or no player");
-        }
-
-        return null;
-    }
-
-    dynamic ResistanceAtLeast(dynamic minimum)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var value = UO.ResistCold();
-        return value >= minimum;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-resistenergy"></a>
-## UO.ResistEnergy
-
-[Українська](UO-Topic-character-Part-3#uo-resistenergy) · [Русский](RU-UO-Topic-character-Part-3#uo-resistenergy) · [English](EN-UO-Topic-character-Part-3#uo-resistenergy) · [Deutsch](DE-UO-Topic-character-Part-3#uo-resistenergy) · [Français](FR-UO-Topic-character-Part-3#uo-resistenergy) · [Italiano](IT-UO-Topic-character-Part-3#uo-resistenergy) · [Español](ES-UO-Topic-character-Part-3#uo-resistenergy) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-resistenergy) · [日本語](JA-UO-Topic-character-Part-3#uo-resistenergy) · [한국어](KO-UO-Topic-character-Part-3#uo-resistenergy)
-
-<a name="uo-resistenergy-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-int UO.ResistEnergy();
-```
-
-Lee el campo de resistencia del personaje actual: energía.
-
-<a name="uo-resistenergy-parámetros"></a>
-### Parámetros
-
-No hay parámetros.
-
-<a name="uo-resistenergy-valor-devuelto"></a>
-### Valor devuelto
-
-int: valor de estado firmado, -32768..32767 en el modelo de cliente. El valor negativo se mantiene. 0 puede ser una resistencia real, falta de datos o un jugador perdido/destruido; GetResist también da 0 para un selector desconocido. Esto no es un límite bool, ID, de habilidad o resistencia. 1 significa un punto, no éxito.
-
-<a name="uo-resistenergy-comportamiento"></a>
-### Comportamiento
-
-- El comando no acepta argumentos. Utilice las firmas exactas anteriores.
-- La lectura del hilo del juego requiere Jugador.EnergyResistance si el Jugador actual existe y no ha sido destruido; en caso contrario 0. El equipo no se clasifica, las bonificaciones no se recalculan, no se solicita el estado y no hay que esperar actualizaciones. Un fantasma presente no es igual a un Jugador destruido.
-- Los campos elementales vienen en formato extendido CharacterStatus (0x11), type >= 4. El comando en sí no verifica la época del servidor. El estado compacto/antiguo sin estos campos deja el caché anterior; El nuevo jugador es inicialmente 0. La resistencia al veneno no es una bandera Poisoned; Tampoco es una habilidad de resistencia a hechizos.
-- CharacterStatus verifica el cuerpo requerido antes de cambiar el nombre, la salud y las características propias, luego traduce cada palabra de resistencia a un Int16 firmado. Un cuerpo obligatorio recortado no modifica los datos anteriores. La cola opcional type 6 conserva las mismas reglas; Los comandos de resistencia no leen los límites máximos.
-- Cada llamada lee los datos locales de nuevo. La variable almacena la instantánea; las lecturas individuales pueden recibir diferentes actualizaciones del servidor. Un resultado distinto de cero no prueba la conexión. Cero puede ser un valor o ningún dato.
-- RegisterCharacterGetterAliases agrega funciones faltantes sin argumentos y nombres en línea para el campo. Las ramas de compatibilidad existentes leen el mismo campo puente. El caso del nombre no es importante; intrínseco sin paréntesis se lee nuevamente si no es anulado por una variable.
-
-<a name="uo-resistenergy-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-resistenergy-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
-
-```csharp
-var result = UO.ResistEnergy();
-UO.Print("ResistEnergy: " + Convert.ToString(result));
-```
-
-<a name="uo-resistenergy-1-imprimir-valor-guardado---script-directo"></a>
-#### 1. Imprimir valor guardado - script directo
-
-**Parámetros y flujo de ejecución:**
-
-- El valor almacena el resultado de una llamada. Convertir.ToString formatea el número del registro. No hay argumentos: puedes leer tu propio personaje.
-
-```csharp
-var value = UO.ResistEnergy();
-UO.Print("EnergyResistance: " + Convert.ToString(value));
-```
-
-<a name="uo-resistenergy-2-comparar-dos-imágenes---función-de-script"></a>
-#### 2. Comparar dos imágenes - función de script
-
-**Parámetros y flujo de ejecución:**
-
-- Entre antes y después hay UO.Wait(500) milisegundos; la diferencia puede ser negativa. Es posible que se pierdan actualizaciones provisionales. La pausa se refiere al ejemplo, no al retraso API.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.ResistEnergy();
-    await Delay(500);
-    var after = UO.ResistEnergy();
-    var difference = after - before;
-    UO.Print("Resistance change: " + Convert.ToString(difference));
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-```
-
-<a name="uo-resistenergy-3-función-de-prueba-de-resistencia-mínima-completa-clase-de-script"></a>
-#### 3. Función de prueba de resistencia mínima completa: clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- mínimo=50 es un ejemplo de requisito, no de límite de clientes. ResistanceAtLeast rechaza al jugador que falta, lee un valor y devuelve bool: true o false si el valor >= mínimo. La resistencia en sí no es bool. La función se declara completamente a continuación.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(ResistanceAtLeast(50)) == true))
-        {
-            UO.Print("Local resistance requirement met");
-        }
-        else
-        {
-            UO.Print("Requirement not met or no player");
-        }
-
-        return null;
-    }
-
-    dynamic ResistanceAtLeast(dynamic minimum)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var value = UO.ResistEnergy();
-        return value >= minimum;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-resistfire"></a>
-## UO.ResistFire
-
-[Українська](UO-Topic-character-Part-3#uo-resistfire) · [Русский](RU-UO-Topic-character-Part-3#uo-resistfire) · [English](EN-UO-Topic-character-Part-3#uo-resistfire) · [Deutsch](DE-UO-Topic-character-Part-3#uo-resistfire) · [Français](FR-UO-Topic-character-Part-3#uo-resistfire) · [Italiano](IT-UO-Topic-character-Part-3#uo-resistfire) · [Español](ES-UO-Topic-character-Part-3#uo-resistfire) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-resistfire) · [日本語](JA-UO-Topic-character-Part-3#uo-resistfire) · [한국어](KO-UO-Topic-character-Part-3#uo-resistfire)
-
-<a name="uo-resistfire-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-int UO.ResistFire();
-```
-
-Lee el campo de resistencia del personaje actual: fuego.
-
-<a name="uo-resistfire-parámetros"></a>
-### Parámetros
-
-No hay parámetros.
-
-<a name="uo-resistfire-valor-devuelto"></a>
-### Valor devuelto
-
-int: valor de estado firmado, -32768..32767 en el modelo de cliente. El valor negativo se mantiene. 0 puede ser una resistencia real, falta de datos o un jugador perdido/destruido; GetResist también da 0 para un selector desconocido. Esto no es un límite bool, ID, de habilidad o resistencia. 1 significa un punto, no éxito.
-
-<a name="uo-resistfire-comportamiento"></a>
-### Comportamiento
-
-- El comando no acepta argumentos. Utilice las firmas exactas anteriores.
-- La lectura del hilo del juego requiere Jugador.FireResistance si el Jugador actual existe y no ha sido destruido; en caso contrario 0. El equipo no se clasifica, las bonificaciones no se recalculan, no se solicita el estado y no hay que esperar actualizaciones. Un fantasma presente no es igual a un Jugador destruido.
-- Los campos elementales vienen en formato extendido CharacterStatus (0x11), type >= 4. El comando en sí no verifica la época del servidor. El estado compacto/antiguo sin estos campos deja el caché anterior; El nuevo jugador es inicialmente 0. La resistencia al veneno no es una bandera Poisoned; Tampoco es una habilidad de resistencia a hechizos.
-- CharacterStatus verifica el cuerpo requerido antes de cambiar el nombre, la salud y las características propias, luego traduce cada palabra de resistencia a un Int16 firmado. Un cuerpo obligatorio recortado no modifica los datos anteriores. La cola opcional type 6 conserva las mismas reglas; Los comandos de resistencia no leen los límites máximos.
-- Cada llamada lee los datos locales de nuevo. La variable almacena la instantánea; las lecturas individuales pueden recibir diferentes actualizaciones del servidor. Un resultado distinto de cero no prueba la conexión. Cero puede ser un valor o ningún dato.
-- RegisterCharacterGetterAliases agrega funciones faltantes sin argumentos y nombres en línea para el campo. Las ramas de compatibilidad existentes leen el mismo campo puente. El caso del nombre no es importante; intrínseco sin paréntesis se lee nuevamente si no es anulado por una variable.
-
-<a name="uo-resistfire-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-resistfire-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
-
-```csharp
-var result = UO.ResistFire();
-UO.Print("ResistFire: " + Convert.ToString(result));
-```
-
-<a name="uo-resistfire-1-imprimir-valor-guardado---script-directo"></a>
-#### 1. Imprimir valor guardado - script directo
-
-**Parámetros y flujo de ejecución:**
-
-- El valor almacena el resultado de una llamada. Convertir.ToString formatea el número del registro. No hay argumentos: puedes leer tu propio personaje.
-
-```csharp
-var value = UO.ResistFire();
-UO.Print("FireResistance: " + Convert.ToString(value));
-```
-
-<a name="uo-resistfire-2-comparar-dos-imágenes---función-de-script"></a>
-#### 2. Comparar dos imágenes - función de script
-
-**Parámetros y flujo de ejecución:**
-
-- Entre antes y después hay UO.Wait(500) milisegundos; la diferencia puede ser negativa. Es posible que se pierdan actualizaciones provisionales. La pausa se refiere al ejemplo, no al retraso API.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.ResistFire();
-    await Delay(500);
-    var after = UO.ResistFire();
-    var difference = after - before;
-    UO.Print("Resistance change: " + Convert.ToString(difference));
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-```
-
-<a name="uo-resistfire-3-función-de-prueba-de-resistencia-mínima-completa-clase-de-script"></a>
-#### 3. Función de prueba de resistencia mínima completa: clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- mínimo=50 es un ejemplo de requisito, no de límite de clientes. ResistanceAtLeast rechaza al jugador que falta, lee un valor y devuelve bool: true o false si el valor >= mínimo. La resistencia en sí no es bool. La función se declara completamente a continuación.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(ResistanceAtLeast(50)) == true))
-        {
-            UO.Print("Local resistance requirement met");
-        }
-        else
-        {
-            UO.Print("Requirement not met or no player");
-        }
-
-        return null;
-    }
-
-    dynamic ResistanceAtLeast(dynamic minimum)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var value = UO.ResistFire();
-        return value >= minimum;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-resistphysical"></a>
-## UO.ResistPhysical
-
-[Українська](UO-Topic-character-Part-3#uo-resistphysical) · [Русский](RU-UO-Topic-character-Part-3#uo-resistphysical) · [English](EN-UO-Topic-character-Part-3#uo-resistphysical) · [Deutsch](DE-UO-Topic-character-Part-3#uo-resistphysical) · [Français](FR-UO-Topic-character-Part-3#uo-resistphysical) · [Italiano](IT-UO-Topic-character-Part-3#uo-resistphysical) · [Español](ES-UO-Topic-character-Part-3#uo-resistphysical) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-resistphysical) · [日本語](JA-UO-Topic-character-Part-3#uo-resistphysical) · [한국어](KO-UO-Topic-character-Part-3#uo-resistphysical)
-
-<a name="uo-resistphysical-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-int UO.ResistPhysical();
-```
-
-Lee el campo de resistencia del personaje actual: armadura física/resistencia.
-
-<a name="uo-resistphysical-parámetros"></a>
-### Parámetros
-
-No hay parámetros.
-
-<a name="uo-resistphysical-valor-devuelto"></a>
-### Valor devuelto
-
-int: valor de estado firmado, -32768..32767 en el modelo de cliente. El valor negativo se mantiene. 0 puede ser una resistencia real, falta de datos o un jugador perdido/destruido; GetResist también da 0 para un selector desconocido. Esto no es un límite bool, ID, de habilidad o resistencia. 1 significa un punto, no éxito.
-
-<a name="uo-resistphysical-comportamiento"></a>
-### Comportamiento
-
-- El comando no acepta argumentos. Utilice las firmas exactas anteriores.
-- La lectura del hilo del juego requiere Jugador.PhysicalResistance si el Jugador actual existe y no ha sido destruido; en caso contrario 0. El equipo no se clasifica, las bonificaciones no se recalculan, no se solicita el estado y no hay que esperar actualizaciones. Un fantasma presente no es igual a un Jugador destruido.
-- PhysicalResistance - campo de armadura/estado del servidor: el servidor clásico puede transmitir la clasificación de armadura y las reglas con resistencias pueden transmitir resistencia física. API no convierte de uno a otro y no calcula el porcentaje de reducción de daño. Armor y los alias físicos leen el mismo campo.
-- CharacterStatus verifica el cuerpo requerido antes de cambiar el nombre, la salud y las características propias, luego traduce cada palabra de resistencia a un Int16 firmado. Un cuerpo obligatorio recortado no modifica los datos anteriores. La cola opcional type 6 conserva las mismas reglas; Los comandos de resistencia no leen los límites máximos.
-- Cada llamada lee los datos locales de nuevo. La variable almacena la instantánea; las lecturas individuales pueden recibir diferentes actualizaciones del servidor. Un resultado distinto de cero no prueba la conexión. Cero puede ser un valor o ningún dato.
-- RegisterCharacterGetterAliases agrega funciones faltantes sin argumentos y nombres en línea para el campo. Las ramas de compatibilidad existentes leen el mismo campo puente. El caso del nombre no es importante; intrínseco sin paréntesis se lee nuevamente si no es anulado por una variable.
-
-<a name="uo-resistphysical-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-resistphysical-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El resultado de una sola llamada se muestra en el diario. Un número no se convierte en `bool`; para un array se muestra su cantidad de elementos.
-
-```csharp
-var result = UO.ResistPhysical();
-UO.Print("ResistPhysical: " + Convert.ToString(result));
-```
-
-<a name="uo-resistphysical-1-imprimir-valor-guardado---script-directo"></a>
-#### 1. Imprimir valor guardado - script directo
-
-**Parámetros y flujo de ejecución:**
-
-- El valor almacena el resultado de una llamada. Convertir.ToString formatea el número del registro. No hay argumentos: puedes leer tu propio personaje.
-
-```csharp
-var value = UO.ResistPhysical();
-UO.Print("PhysicalResistance: " + Convert.ToString(value));
-```
-
-<a name="uo-resistphysical-2-comparar-dos-imágenes---función-de-script"></a>
-#### 2. Comparar dos imágenes - función de script
-
-**Parámetros y flujo de ejecución:**
-
-- Entre antes y después hay UO.Wait(500) milisegundos; la diferencia puede ser negativa. Es posible que se pierdan actualizaciones provisionales. La pausa se refiere al ejemplo, no al retraso API.
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.ResistPhysical();
-    await Delay(500);
-    var after = UO.ResistPhysical();
-    var difference = after - before;
-    UO.Print("Resistance change: " + Convert.ToString(difference));
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```csharp INTERNALIMPLEMENTATION
+case "maxstam": return new InjectionValue(bridge.MaxStamina);
 ```
 
-<a name="uo-resistphysical-3-función-de-prueba-de-resistencia-mínima-completa-clase-de-script"></a>
-#### 3. Función de prueba de resistencia mínima completa: clase de script
-
-**Parámetros y flujo de ejecución:**
-
-- mínimo=50 es un ejemplo de requisito, no de límite de clientes. ResistanceAtLeast rechaza al jugador que falta, lee un valor y devuelve bool: true o false si el valor >= mínimo. La resistencia en sí no es bool. La función se declara completamente a continuación.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(ResistanceAtLeast(50)) == true))
-        {
-            UO.Print("Local resistance requirement met");
-        }
-        else
-        {
-            UO.Print("Requirement not met or no player");
-        }
-
-        return null;
-    }
-
-    dynamic ResistanceAtLeast(dynamic minimum)
-    {
-        if (Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var value = UO.ResistPhysical();
-        return value >= minimum;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

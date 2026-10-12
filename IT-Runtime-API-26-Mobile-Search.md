@@ -14,7 +14,7 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 Cerca un personaggio caricato per distanza e maschera di notorietà. Restituisce serial o 0. Accetta argomenti da 2 a 32: distanza e valori di notorietà fino a 31. La maschera può anche essere passata come stringa o array; Vengono applicati i filtri di ricerca generali.
 
 <a id="api-uo-findmobile"></a>
-### [UO.FindMobile](IT-UO-Topic-search#uo-findmobile)
+### [UO.FindMobile](IT-UO-Topic-search-Part-2#uo-findmobile)
 
 Trova il personaggio/creatura caricato più vicino utilizzando filtri di stringhe congiunte. Escluso il giocatore stesso.
 

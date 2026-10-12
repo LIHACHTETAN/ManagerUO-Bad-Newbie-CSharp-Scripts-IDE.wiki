@@ -77,7 +77,7 @@ Efface la liste des messages de journal ignorés renseignée via AddJournalIgnor
 Supprime les propriétés spécifiées du jeu d'éléments ignorés spécifié pour la recherche.
 
 <a id="api-uo-getignorelist"></a>
-### [UO.GetIgnoreList](FR-UO-Topic-search#uo-getignorelist)
+### [UO.GetIgnoreList](FR-UO-Topic-search-Part-2#uo-getignorelist)
 
 [Rechercher](FR-UO-Topic-search)
 

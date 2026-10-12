@@ -119,21 +119,21 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 인수 없이 토지 또는 정적 타일을 선택할 수 있으며 선택한 타일에 대한 정보를 표시합니다. 아이템이나 캐릭터는 그러한 타일로 간주되지 않습니다. 좌표가 있는 양식에는 로그에 있는 현재 지도의 셀에 대한 정보가 표시됩니다. 대화형 선택이 없으면 캐릭터의 좌표가 사용됩니다.
 
 <a id="api-uo-isminetile"></a>
-### [UO.IsMineTile](KO-UO-Topic-world-geometry#uo-isminetile)
+### [UO.IsMineTile](KO-UO-Topic-world-geometry-Part-2#uo-isminetile)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-istreetile"></a>
-### [UO.IsTreeTile](KO-UO-Topic-world-geometry#uo-istreetile)
+### [UO.IsTreeTile](KO-UO-Topic-world-geometry-Part-2#uo-istreetile)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-iswatertile"></a>
-### [UO.IsWaterTile](KO-UO-Topic-world-geometry#uo-iswatertile)
+### [UO.IsWaterTile](KO-UO-Topic-world-geometry-Part-2#uo-iswatertile)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -147,14 +147,14 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-privategettile"></a>
-### [UO.PrivateGetTile](KO-UO-Topic-world-geometry#uo-privategettile)
+### [UO.PrivateGetTile](KO-UO-Topic-world-geometry-Part-2#uo-privategettile)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-readstaticsxy"></a>
-### [UO.ReadStaticsXY](KO-UO-Topic-world-geometry#uo-readstaticsxy)
+### [UO.ReadStaticsXY](KO-UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 

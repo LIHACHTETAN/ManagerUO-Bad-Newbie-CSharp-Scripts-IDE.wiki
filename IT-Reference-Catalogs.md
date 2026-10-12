@@ -21,7 +21,7 @@ Scegli cosa vuoi fare. Il catalogo contiene nomi e significati reali; segui il c
 - **Voglio indirizzare l'abilità a un personaggio:** [UseSkill](IT-UO-Topic-skills#uo-useskill) prende un nome; il bersaglio prepara WaitTargetObject separatamente.
 - **Voglio usare un incantesimo di movimento:** [Cast](IT-UO-Topic-magic#uo-cast) prende il nome da [catalogo degli incantesimi](IT-Spell-Catalog); Per la runa, imposta [bersaglio](IT-UO-Topic-targeting#uo-waittargetobject) separatamente.
 - **Voglio controllare il volo:** [Flying](IT-UO-Topic-character#uo-flying) legge lo stato; [ToggleFly](IT-UO-Topic-character-Part-4#uo-togglefly) richiede la commutazione.
-- **Voglio più notorietà contemporaneamente:** [FindNotoriety](IT-UO-Topic-search#uo-findnotoriety) spiega la maschera 5|6; Cast non accetta tali filtri.
+- **Voglio più notorietà contemporaneamente:** [FindNotoriety](IT-UO-Topic-search-Part-2#uo-findnotoriety) spiega la maschera 5|6; Cast non accetta tali filtri.
 
 
 [Home](IT-Home) · [C#](IT-CSharp-Language-Manual) · [IDE](IT-CSharp-IDE) · [API](IT-Runtime-API-Alphabetical-Index) · [Esempi](IT-Examples-and-Recipes)

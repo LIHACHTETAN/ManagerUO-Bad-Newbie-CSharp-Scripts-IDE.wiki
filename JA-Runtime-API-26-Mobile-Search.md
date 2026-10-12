@@ -14,7 +14,7 @@
 ロードされたキャラクターを距離と悪名マスクによって検索します。 serial または 0 を返します。 2 から 32 までの引数を受け入れます: 距離と最大 31 の知名度の値。マスクは文字列または配列として渡すこともできます。一般的な検索フィルターが適用されます。
 
 <a id="api-uo-findmobile"></a>
-### [UO.FindMobile](JA-UO-Topic-search#uo-findmobile)
+### [UO.FindMobile](JA-UO-Topic-search-Part-2#uo-findmobile)
 
 ジョイント文字列フィルターを使用して、ロードされた最も近い 1 つのキャラクター/クリーチャーを検索します。プレイヤー本人は対象外となります。
 

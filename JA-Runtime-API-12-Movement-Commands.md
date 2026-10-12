@@ -112,14 +112,14 @@ The getter returns the current bool state; the setter normalizes to 0/1. When tr
 The getter returns the configured non-negative weight; the setter clamps negative input to 0. MoveTo applies max(1,value). Optimized=true uses that weight in the A* remaining-distance cost; Optimized=false forces an effective value of 1 for that request.
 
 <a id="api-uo-moveitem"></a>
-### [UO.MoveItem](JA-UO-Topic-items#uo-moveitem)
+### [UO.MoveItem](JA-UO-Topic-items-Part-2#uo-moveitem)
 
 [アイテム](JA-UO-Topic-items)
 
 アイテムを指定されたコンテナまたは地面に移動します。
 
 <a id="api-uo-moveitems"></a>
-### [UO.MoveItems](JA-UO-Topic-items#uo-moveitems)
+### [UO.MoveItems](JA-UO-Topic-items-Part-2#uo-moveitems)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -168,21 +168,21 @@ The getter returns the stored non-negative cost; the setter clamps negative inpu
 3D 点 x、y、z に移動します。 accuracyXY — 水平許容値 (0 – 20)、accuracyZ — 垂直許容値 (0 – 255)、実行中 — 実行モード。両方の許容値に達した場合にのみ 1 を返します。拡張形式では、タイムアウトはミリ秒で指定され、maxSteps はステップ数を制限します。 0 は追加の制限がないことを意味します。省略された avoidMobiles/openDoors はランタイムから継承されます。
 
 <a id="api-uo-pmove"></a>
-### [UO.PMove](JA-UO-Topic-movement#uo-pmove)
+### [UO.PMove](JA-UO-Topic-movement-Part-2#uo-pmove)
 
 [移動](JA-UO-Topic-movement)
 
 従来の X、Y への順次移動: 方向を選択し、1 歩進み、75 ミリ秒待機し、ポイントに到達するか、30 秒になるまで繰り返します。フル A* は使用しません。 3 引数形式では z を受け入れますが、現在の実装ではそれを使用しません。高さや障害物を考慮するには、MoveXYZ を使用します。
 
 <a id="api-uo-predicteddirection"></a>
-### [UO.PredictedDirection](JA-UO-Topic-movement#uo-predicteddirection)
+### [UO.PredictedDirection](JA-UO-Topic-movement-Part-2#uo-predicteddirection)
 
 [移動](JA-UO-Topic-movement)
 
 現在のモーション パスに基づいて、キャラクターの予測された方向を返します。
 
 <a id="api-uo-removeearrings"></a>
-### [UO.RemoveEarrings](JA-UO-Topic-character-Part-3#uo-removeearrings)
+### [UO.RemoveEarrings](JA-UO-Topic-character-Part-4#uo-removeearrings)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -203,21 +203,21 @@ Removes the corresponding client-side overlay from `WorldMapGump` and from C# ru
 指定したモバイルをグループ（パーティ）から除外するリクエストを送信します。
 
 <a id="api-uo-removehat"></a>
-### [UO.RemoveHat](JA-UO-Topic-character-Part-3#uo-removehat)
+### [UO.RemoveHat](JA-UO-Topic-character-Part-4#uo-removehat)
 
 [キャラクター](JA-UO-Topic-character)
 
 Unequip を使用して Hat レイヤーからアイテムを削除します。結果は、アイテムの可用性と操作のサーバー権限によって異なります。
 
 <a id="api-uo-removeneckless"></a>
-### [UO.RemoveNeckless](JA-UO-Topic-character-Part-3#uo-removeneckless)
+### [UO.RemoveNeckless](JA-UO-Topic-character-Part-4#uo-removeneckless)
 
 [キャラクター](JA-UO-Topic-character)
 
 ネックレスを外す
 
 <a id="api-uo-removering"></a>
-### [UO.RemoveRing](JA-UO-Topic-character-Part-3#uo-removering)
+### [UO.RemoveRing](JA-UO-Topic-character-Part-4#uo-removering)
 
 [キャラクター](JA-UO-Topic-character)
 

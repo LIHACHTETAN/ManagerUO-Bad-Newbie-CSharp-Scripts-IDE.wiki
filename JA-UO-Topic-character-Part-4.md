@@ -6,9 +6,3448 @@
 
 ## リファレンスの各部
 
-[1](JA-UO-Topic-character) · [2](JA-UO-Topic-character-Part-2) · [3](JA-UO-Topic-character-Part-3) · [4](JA-UO-Topic-character-Part-4)
+[1](JA-UO-Topic-character) · [2](JA-UO-Topic-character-Part-2) · [3](JA-UO-Topic-character-Part-3) · [4](JA-UO-Topic-character-Part-4) · [5](JA-UO-Topic-character-Part-5)
 
 ## コマンドの完全なリファレンス
+
+---
+
+<a name="uo-maxstamina"></a>
+## UO.MaxStamina
+
+[Українська](UO-Topic-character-Part-4#uo-maxstamina) · [Русский](RU-UO-Topic-character-Part-4#uo-maxstamina) · [English](EN-UO-Topic-character-Part-4#uo-maxstamina) · [Deutsch](DE-UO-Topic-character-Part-4#uo-maxstamina) · [Français](FR-UO-Topic-character-Part-4#uo-maxstamina) · [Italiano](IT-UO-Topic-character-Part-4#uo-maxstamina) · [Español](ES-UO-Topic-character-Part-4#uo-maxstamina) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-maxstamina) · [日本語](JA-UO-Topic-character-Part-4#uo-maxstamina) · [한국어](KO-UO-Topic-character-Part-4#uo-maxstamina)
+
+<a name="uo-maxstamina-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.MaxStamina();
+```
+
+ローカル モデルから最大耐久性を読み取ります。
+
+<a name="uo-maxstamina-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-maxstamina-戻り値"></a>
+### 戻り値
+
+int は、パーセンテージや bool ではなく、StaminaMax フィールドの値です。 0 は、実際の値または欠損データを示す可能性があります。ゼロ最大値を除数として使用することはできません。他人のmobile の場合、意味がわからない可能性があります。 HP/HitsMax には、正確なポイントではなく相対的なサーバースケールが含まれる場合があります。 HP=0 は死亡を証明するものではありません。これには Dead/IsDead があります。
+
+<a name="uo-maxstamina-動作"></a>
+### 動作
+
+- このコマンドはステータスをオープンせず、サーバーの更新も要求しません。クライアントは、すでにロードされているデータのみを読み取ります。特性を変更せず、パケットを送信しません。
+- 結果は別の読み物になります。 Exists と次の挑戦の間に世界は変わるかもしれません。複数のクエリはアトミック スナップショットを形成しません。
+- オブジェクトを読み取るとき、World.Get は欠落しているものまたは IsDestroyed を拒否し、結果は 0 になります。 HP/HitsMax は、これらのフィールドを持つ項目を含めてエンティティから読み取られます。 Mana/Stamina - モバイル専用。引数なしでselfをお読みください。パラメーターのない同じ名前のバリアントには、必ずしも ID を持つバリアントがあるとは限りません: シグネチャを参照してください。
+- 引数なしで読み取ると、プレーヤーが見つからないか破壊された場合にも 0 が返されます。これは、World.Get 経由のフォームだけでなく、直接の Mana/Stamina とその最大値にも適用されます。死んだキャラクターが存在しても値を保持できます。
+
+<a name="uo-maxstamina-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-maxstamina-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.MaxStamina();
+UO.Print("MaxStamina: " + Convert.ToString(result));
+```
+
+<a name="uo-maxstamina-1キャラクターの値を出力します---直接スクリプト"></a>
+#### 1。キャラクターの値を出力します - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 引数なしの呼び出しは self となります。 value には 1 つの数値が格納されます。Convert.ToString はメッセージのみに変換されます。
+
+```csharp
+var value = UO.MaxStamina();
+UO.Print("MaxStamina: " + Convert.ToString(value));
+```
+
+<a name="uo-maxstamina-2チェックまたは計算に値を適用---スクリプト関数"></a>
+#### 2。チェックまたは計算に値を適用 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- このフィールドに適用されたしきい値または計算が表示されます。条件内の数値は設定例であり、サーバーの制限ではありません。最大値で割る前に、その正性がチェックされます。
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    var value = UO.MaxStamina();
+    if (Truth(value > 0))
+    {
+        UO.Print("Stamina percent: " + Convert.ToString(UO.Stamina() * 100 / value));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-maxstamina-3完全なヘルパー関数-readvalue---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 ReadValue - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- この名前には ID という形式はありません。パラメータなしの ReadValue は self を読み取ります。 2 つの呼び出しは UO.Wait(1000) によって区切られます。 2 つのスナップショットを比較すると、中間の変更が失われる可能性があります。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = ReadValue();
+        await Delay(1000);
+        var after = ReadValue();
+        UO.Print("Before: " + Convert.ToString(before) + "; after: " + Convert.ToString(after));
+        return null;
+    }
+
+    dynamic ReadValue()
+    {
+        return UO.MaxStamina();
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-maxstamina-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-maxstamina-uomaxstamina--uomaxstamina"></a>
+#### `UO.MaxStamina()` — `UO.MaxStamina()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [MaxStamina]`](JA-Runtime-Helpers-0#helper-0655e39bb02ac95f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxStamina`](JA-Runtime-Helpers-A#helper-a792123dee121e06): `bridge.MaxStamina`.
+
+呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.MaxStamina
+```
+
+**API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-maxweight"></a>
+## UO.MaxWeight
+
+[Українська](UO-Topic-character-Part-4#uo-maxweight) · [Русский](RU-UO-Topic-character-Part-4#uo-maxweight) · [English](EN-UO-Topic-character-Part-4#uo-maxweight) · [Deutsch](DE-UO-Topic-character-Part-4#uo-maxweight) · [Français](FR-UO-Topic-character-Part-4#uo-maxweight) · [Italiano](IT-UO-Topic-character-Part-4#uo-maxweight) · [Español](ES-UO-Topic-character-Part-4#uo-maxweight) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-maxweight) · [日本語](JA-UO-Topic-character-Part-4#uo-maxweight) · [한국어](KO-UO-Topic-character-Part-4#uo-maxweight)
+
+<a name="uo-maxweight-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.MaxWeight();
+```
+
+キャラクターのステータスカウンター（石の最大重量）を読み取ります。
+
+<a name="uo-maxweight-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-maxweight-戻り値"></a>
+### 戻り値
+
+int — 石の最大重量、クライアント モデルでは 0..65535。 0 は、実際の値である場合もあれば、データがない場合もあれば、紛失または破壊されたプレーヤーである場合もあります。これは数量であり、bool、ID、type ではありません。1 は 1 単位を意味し、成功ではありません。このコマンドはオブジェクトを反復処理せず、配列を返しません。
+
+<a name="uo-maxweight-動作"></a>
+### 動作
+
+- このコマンドには引数はかかりません。上記の正確な署名を使用してください。
+- 現在の Player が存在し、破棄されていない場合、ゲーム スレッドの読み取りには Player.WeightMax がかかります。それ以外の場合は、0。装備はソートされず、ボーナスは再計算されず、ステータスは要求されず、更新を待つこともありません。現在のゴーストは破壊されたプレイヤーと同等ではありません。
+- MaxWeight は WeightMax キャッシュを読み取ります。ネイティブ ステータス type >= 5 は、0 に等しい場合でも、サーバー制限を UInt16 に設定します。古い拡張ステータスは、受信時に一度計算します: プロトコル UO >= 5.0.0a - 7 * Floor(Strength / 2) + 40;古いものは Strength * 4 + 25 です。結果は UInt16 として保存されます。極値はモジュロ 65536 でラップされます。 Strength=101 は、それぞれ 390 または 429 を与えます。 Strengthを個別に変更する場合、ゲッター自体は制限を再計算しません。
+- CharacterStatus は更新前に必要な本体をチェックします。 Weight は独自の拡張ステータス、スロット - type 3、Luck - type 4、サーバー WeightMax - type 5 で利用可能です。オプションのカウンターのないコンパクト/古いパッケージは、以前のキャッシュを残します。新しいプレーヤーは最初から始まります。この呼び出しは、新しいステータスの受信を証明するものではありません。
+- これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。 C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+- 呼び出しごとに、ローカル データが新たに読み取られます。変数にはスナップショットが保存されます。個々の読み取りは異なるサーバー更新を受信する場合があります。ゼロ以外の結果は接続をテストしません。ゼロには値を指定することも、データを指定しないこともできます。
+
+<a name="uo-maxweight-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-maxweight-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.MaxWeight();
+UO.Print("MaxWeight: " + Convert.ToString(result));
+```
+
+<a name="uo-maxweight-1-display-saved-counter---direct-script"></a>
+#### 1。 Display saved counter - direct script
+
+**引数と実行の流れ：**
+
+- value には、それ自体の文字に対する引数なしの呼び出しが 1 つ格納されます。 Convert.ToString は、意味を変えずにログの番号をフォーマットします。
+
+```csharp
+var value = UO.MaxWeight();
+UO.Print("WeightMax: " + Convert.ToString(value));
+```
+
+<a name="uo-maxweight-2変化の観察---スクリプト関数"></a>
+#### 2。変化の観察 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- UO.Wait(500) は前後を 500 ミリ秒で区切ります。差は正、ゼロ、負のいずれかになります。暫定的な更新やキャラクターの変更はスキップされる場合があります。一時停止はその一例です。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.MaxWeight();
+    await Delay(500);
+    var after = UO.MaxWeight();
+    var difference = after - before;
+    UO.Print("Counter change: " + Convert.ToString(difference));
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```
+
+<a name="uo-maxweight-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- CanCarry(追加) 石の重量が追加されます。 10 は一例であり、スタック数ではありません。マイナスのエクストラ、プレーヤーなし、または最大値 <= 0 を拒否し、現在の重量と制限を読み取り、エクストラ <= 最大値 - 現在の値で bool: true または false を返します。減算により、電流と余分なオーバーフローが回避されます。オーバーロードすると、extra=0であっても結果はfalseになります。これはローカルの評価であり、サーバーの解決策ではありません。読み取りはアトミックではないため、ゼロの重みが不明である可能性があります。
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        if (Truth(Truth(CanCarry(10)) == true))
+        {
+            UO.Print("Local check passed");
+        }
+        else
+        {
+            UO.Print("Local check failed or data unavailable");
+        }
+
+        return null;
+    }
+
+    dynamic CanCarry(dynamic extra)
+    {
+        if (Truth(extra < 0) || Truth(UO.Self() == 0))
+        {
+            return false;
+        }
+
+        var current = UO.Weight();
+        var maximum = UO.MaxWeight();
+        if (Truth(maximum <= 0))
+        {
+            return false;
+        }
+
+        return extra <= maximum - current;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-maxweight-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-maxweight-uomaxweight--uomaxweight"></a>
+#### `UO.MaxWeight()` — `UO.MaxWeight()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.MaxWeight`](JA-Runtime-Helpers-7#helper-700ab046583b1c4f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxWeight`](JA-Runtime-Helpers-3#helper-3b0194126ceaafa7): `bridge.MaxWeight`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int MaxWeight() => bridge.MaxWeight;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-mount"></a>
+## UO.Mount
+
+[Українська](UO-Topic-character-Part-4#uo-mount) · [Русский](RU-UO-Topic-character-Part-4#uo-mount) · [English](EN-UO-Topic-character-Part-4#uo-mount) · [Deutsch](DE-UO-Topic-character-Part-4#uo-mount) · [Français](FR-UO-Topic-character-Part-4#uo-mount) · [Italiano](IT-UO-Topic-character-Part-4#uo-mount) · [Español](ES-UO-Topic-character-Part-4#uo-mount) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-mount) · [日本語](JA-UO-Topic-character-Part-4#uo-mount) · [한국어](KO-UO-Topic-character-Part-4#uo-mount)
+
+<a name="uo-mount-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.Mount();
+void UO.Mount(object? mount);
+```
+
+選択したマウント/アイテムのマウントを要求します。
+
+<a name="uo-mount-引数"></a>
+### 引数
+
+- `mount` - オプションのserial ターゲット。引数がなければ、LastTarget が採用されます。これはgraphic/typeではなく、IDです。生きている mobile をロードし、1 セル以上離れてはいけません。アイテムはキャラクターのインベントリ内にある必要があります (例: エーテルマウント)。インベントリ内の任意のアイテムがマウント可能になることはありません。サーバーが決定します。
+
+<a name="uo-mount-戻り値"></a>
+### 戻り値
+
+void - 戻り値はありません。別の回線として呼び出し、結果を 1/true と比較しないでください。サーバーが応答したら、25 レイヤーを確認します。
+
+<a name="uo-mount-動作"></a>
+### 動作
+
+- このコマンドは、マウス エミュレーションを行わずに、プロトコル オブジェクト UO (0x06) を使用するリクエストを送信します。これは、インターフェイスの一般的な double クリック ハンドラーをバイパスします。戦争モードでは、リクエストは攻撃に置き換えられません。
+- マウントの状態はレイヤー25から読み取られます。これはサーバーデータの後に変更されます。コマンドから戻っても、着陸/降車の完了は確認されません。
+- 繰り返されるマウント/マウント解除リクエストは一時的にマージされます。レイヤー変更、キャラクター変更、または 5 秒が経過するまで、新しいリクエストは送信されません。これにより、スクリプト間の重複が防止されます。
+- キャラクターが不在、ゲーム外、または死亡したキャラクターの場合、リクエストは送信されません。所有権、空き状況、座席に関する最終ルールはサーバーによって決定されます。
+- キャラクターがすでにマウントされている場合、ターゲットが 0/self である場合、破壊されている場合、死亡している場合、または指定された条件下で利用できない場合、リクエストは送信されません。地面にあるオブジェクトは拒否されます。
+
+<a name="uo-mount-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-mount-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.Mount");
+UO.Mount();
+```
+
+<a name="uo-mount-1パラメータなしで-lasttarget-に到達---直接スクリプト"></a>
+#### 1。パラメータなしで lasttarget に到達 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 引数なし: LastTarget が使用されます。 Print はサーバーの同意を確認しません。
+
+```csharp
+if (Truth(UO.GetSerial("lasttarget") == "0x00000000"))
+{
+    UO.Print("Mount target not selected");
+    return null;
+}
+UO.Mount();
+UO.Print("Mount request processed locally");
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-mount-2明示的な-id-を渡してレイヤーをチェックする---スクリプト関数"></a>
+#### 2。明示的な ID を渡してレイヤーをチェックする - スクリプト関数
+
+**引数と実行の流れ：**
+
+- mount=target, 番号 25 はカスタム キャラクター レイヤーを指します。すでにご乗車されている場合は、新たなお申込みは不要です。
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    var target = UO.GetSerial("lasttarget");
+    if (Truth(target == "0x00000000"))
+    {
+        return null;
+    }
+
+    if (Truth(UO.ObjAtLayer(25) == 0))
+    {
+        UO.Mount(target);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-mount-3制限付き待機を伴う完全な関数---スクリプト-クラス"></a>
+#### 3。制限付き待機を伴う完全な関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- ターゲット — ID ターゲット。 1 つのリクエストで、20 までは 50 ミリ秒待機します。 true/false はヘルパーを返し、UO.Mount 自体は Unit を返します。
+- false は、レイヤーがこの期間内に表示されなかったことを意味します。サーバーの応答が遅れる可能性は依然としてあります。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var mounted = await TryMount("lasttarget");
+        UO.Print("Mounted within one second: " + Convert.ToString(mounted));
+        return null;
+    }
+
+    async Task<dynamic> TryMount(dynamic target)
+    {
+        if (Truth(UO.ObjAtLayer(25) != 0))
+        {
+            return true;
+        }
+
+        if (Truth(target == "0x00000000"))
+        {
+            return false;
+        }
+
+        UO.Mount(target);
+        var attempts = 0;
+        while (Truth(attempts < 20))
+        {
+            if (Truth(UO.ObjAtLayer(25) != 0))
+            {
+                return true;
+            }
+
+            await Delay(50);
+            attempts = attempts + 1;
+        }
+
+        return false;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-mount-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-mount-uomount--uomount"></a>
+#### `UO.Mount()` — `UO.Mount()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-9#helper-94b034284585be47).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Mount`](JA-Runtime-Helpers-C#helper-c158e4d8b9491df4): `bridge.Mount(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "mount": bridge.Mount(Arg(0, bridge.LastTarget)); break;
+```
+
+<a name="uo-mount-uomountmount--uomountany"></a>
+#### `UO.Mount(mount)` — `UO.Mount(Any)`
+
+**引数:** `mount` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-9#helper-94b034284585be47).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Mount`](JA-Runtime-Helpers-C#helper-c158e4d8b9491df4): `bridge.Mount(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "mount": bridge.Mount(Arg(0, bridge.LastTarget)); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-objatlayer"></a>
+## UO.ObjAtLayer
+
+[Українська](UO-Topic-character-Part-4#uo-objatlayer) · [Русский](RU-UO-Topic-character-Part-4#uo-objatlayer) · [English](EN-UO-Topic-character-Part-4#uo-objatlayer) · [Deutsch](DE-UO-Topic-character-Part-4#uo-objatlayer) · [Français](FR-UO-Topic-character-Part-4#uo-objatlayer) · [Italiano](IT-UO-Topic-character-Part-4#uo-objatlayer) · [Español](ES-UO-Topic-character-Part-4#uo-objatlayer) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-objatlayer) · [日本語](JA-UO-Topic-character-Part-4#uo-objatlayer) · [한국어](KO-UO-Topic-character-Part-4#uo-objatlayer)
+
+<a name="uo-objatlayer-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.ObjAtLayer(object? layer);
+```
+
+自分のキャラクターの装備の指定されたレイヤーにあるアイテムを検索します。
+
+<a name="uo-objatlayer-引数"></a>
+### 引数
+
+- `layer` — 1 つの必須引数: レイヤー番号 1..29 または以下のリストの文字列名。番号 0 と名前 Invalid により 0 が与えられます。名前の大文字と小文字と末尾のスペースは無視されます。不明な文字列名はスクリプト エラーの原因となります。数値文字列「1」は数値1を置き換えません。
+
+<a name="uo-objatlayer-戻り値"></a>
+### 戻り値
+
+数値形式は、アイテムの場合は int - serial、空/無効なレイヤーの場合は 0 を返します。文字列形式は、項目が見つかった場合は "0x40001001" 形式の string を返し、それ以外の場合は int 0 を返します。これはアイテムの ID であり、レイヤー番号、graphic/type、または数量ではありません。メタデータ object?文字列形式は 2 つの可能な結果タイプを反映しています。
+
+<a name="uo-objatlayer-動作"></a>
+### 動作
+
+- ローカル クライアント モデルが読み取られます。サーバーへのリクエストはなく、待機や移動もありません。
+- 結果は読書の瞬間を指します。 UO.Wait またはその他のアクションの後、オブジェクトとそのフラグが変更される場合があります。
+- 機器データselfを確認します。チームはバッグを開けたり、アイテムを装着したり、検査リクエストを送ったりすることはありません。
+- 1..29 の外側の数値は、モジュロ変換なしで 0 256 を与えます。たとえば、257 は右手を選択できません。
+- サポートされているすべての数値レイヤーと文字列名:
+- 1 OneHanded/Rhand/RightHand; 2 TwoHanded/Lhand/LeftHand; 3 Shoes; 4 Pants; 5 Shirt; 6 Helmet/Hat; 7 Gloves; 8 Ring; 9 Talisman; 10 Necklace/Neck.
+- 11 Hair; 12 Waist; 13 Torso; 14 Bracelet/Brace; 15 Face; 16 Beard; 17 Tunic; 18 Earrings/Ear; 19 Arms; 20 Cloak.
+- 21 Backpack/Bpack/BackpackLayer; 22 Robe; 23 Skirt; 24 Legs; 25 Mount; 26 ShopBuyRestock/Rstk; 27 ShopBuy/NRstk; 28 ShopSell/Sell; 29 Bank.
+
+<a name="uo-objatlayer-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-objatlayer-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+```csharp
+object? item = UO.ObjAtLayer("Rhand");
+if (item is string serial) UO.Print("Equipped serial: " + serial);
+else UO.Print("The layer is empty");
+```
+
+<a name="uo-objatlayer-1レイヤー名ごとに右側の項目---直接スクリプト"></a>
+#### 1。レイヤー名ごとに右側の項目 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- Rhand はレイヤー 1 を選択します。成功した場合、hand は 16 進文字列になります。存在しない場合は、番号 0。
+- Convert.ToString を使用すると、可能な両方のタイプを出力できます。その結果を武器のgraphicとして受け取ることはできません。
+
+```csharp
+object? hand = UO.ObjAtLayer("Rhand");
+if (hand is string serial)
+{
+    UO.Print("Right hand serial: " + serial);
+}
+else
+{
+    UO.Print("Right hand is empty or unavailable");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-objatlayer-2番号レイヤーとアイテムのプロパティ---スクリプト関数"></a>
+#### 2。番号レイヤーとアイテムのプロパティ - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 番号 2 は TwoHanded を選択します。このフォームは常に int を返します。
+- Exists は、アイテムがそのプロパティを読み取ることができるかどうかを確認します。 GetGraphic は別の type を返します。
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    var item = UO.ObjAtLayer(2);
+    if (Truth(UO.Exists(item)))
+    {
+        UO.Print("Two-handed layer serial: " + Convert.ToString(item));
+        UO.Print("Graphic: " + UO.GetGraphic(item));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-objatlayer-3バックパックを取得し無効なレイヤーを確認します---スクリプト-クラス"></a>
+#### 3。バックパックを取得し、無効なレイヤーを確認します - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 21 - レイヤー Backpack;結果0は機器をロードする前に可能です。
+- 257 はリストの外にあり、常に 0 を与えます。これは、1 層の代替指定ではありません。
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        var bag = UO.ObjAtLayer(21);
+        var invalid = UO.ObjAtLayer(257);
+        UO.Print("Backpack serial: " + Convert.ToString(bag));
+        UO.Print("Invalid layer: " + Convert.ToString(invalid));
+        return null;
+    }
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-objatlayer-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-objatlayer-uoobjatlayerlayer--uoobjatlayerany"></a>
+#### `UO.ObjAtLayer(layer)` — `UO.ObjAtLayer(Any)`
+
+**引数:** `layer` (Any/String)
+
+**結果:** `dynamic` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-2#helper-28339a76fe87e261).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(ObjAtLayer(Text(0)))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ObjAtLayer`](JA-Runtime-Helpers-E#helper-e3833f35f4752c8a): `ObjAtLayer(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ObjAtLayer`](JA-Runtime-Helpers-D#helper-dc85d6b7f60a5bbd): `bridge.ObjAtLayer(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "objatlayer":
+
+                    return new InjectionValue(arguments[0].Kind == InjectionValueKind.String
+
+                        ? GetObject(ObjAtLayer(Text(0))) : bridge.ObjAtLayer(Arg(0)));
+```
+
+<a name="uo-objatlayer-uoobjatlayerlayer--uoobjatlayerstring"></a>
+#### `UO.ObjAtLayer(layer)` — `UO.ObjAtLayer(String)`
+
+**引数:** `layer` (Any/String)
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ObjAtLayer`](JA-Runtime-Helpers-E#helper-e3833f35f4752c8a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ObjAtLayer`](JA-Runtime-Helpers-D#helper-dc85d6b7f60a5bbd): `bridge.ObjAtLayer(ConvertLayer(layer))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertLayer`](JA-Runtime-Helpers-6#helper-690790caec713dac): `ConvertLayer(layer)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public InjectionValue ObjAtLayer(string layer)
+
+        {
+
+            var id = bridge.ObjAtLayer(ConvertLayer(layer));
+
+            if (id == 0)
+
+                return InjectionValue.Zero;
+
+
+
+            return new InjectionValue("0x" + id.ToString("X8"));
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-objatlayerex"></a>
+## UO.ObjAtLayerEx
+
+[Українська](UO-Topic-character-Part-4#uo-objatlayerex) · [Русский](RU-UO-Topic-character-Part-4#uo-objatlayerex) · [English](EN-UO-Topic-character-Part-4#uo-objatlayerex) · [Deutsch](DE-UO-Topic-character-Part-4#uo-objatlayerex) · [Français](FR-UO-Topic-character-Part-4#uo-objatlayerex) · [Italiano](IT-UO-Topic-character-Part-4#uo-objatlayerex) · [Español](ES-UO-Topic-character-Part-4#uo-objatlayerex) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex) · [日本語](JA-UO-Topic-character-Part-4#uo-objatlayerex) · [한국어](KO-UO-Topic-character-Part-4#uo-objatlayerex)
+
+<a name="uo-objatlayerex-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.ObjAtLayerEx(object? layerType, object? playerID);
+```
+
+指定されたロードされたキャラクターの指定されたレイヤー内のアイテム/コンテナを読み取ります。
+
+<a name="uo-objatlayerex-引数"></a>
+### 引数
+
+- `layerType` — レイヤー1..29 の数値。整数または数値文字列 (26 や "0x1A" など) を受け入れます。文字列名 Rhand/ShopBuyRestock と裸のレイヤー定数は、ここでは数値に変換されません。番号を使用します。
+- `playerID` — 文字シリアル/mobile、数値、16 進文字列、または解決可能なオブジェクト名 (「self」/「lasttarget」など)。アイテムのグラフィック/type またはコンテナ自体のID は適切ではありません。
+
+<a name="uo-objatlayerex-戻り値"></a>
+### 戻り値
+
+int: レイヤー上のアイテム/コンテナの serial、またはレイヤーが空/不明、番号が無効、またはモバイルがロードされていない場合は 0。これはbool やレイヤー番号ではありません。
+
+<a name="uo-objatlayerex-動作"></a>
+### 動作
+
+- 読み取りはローカルで、ターゲット、購入、コンテナーのオープン、およびネットワーク要求はありません。
+- 範囲 1..29 がチェックされます。不適切な文字列パラメータを変換すると、エラーが発生する可能性があります。任意のレイヤー名を数値の代わりに渡さないでください。
+- 文字列レイヤー名を持つカスタム キャラクターには、別の UO.ObjAtLayer が使用できます。レイヤーを、静的インデックスまたはガンプ座標である world Z と混同しないでください。
+
+<a name="uo-objatlayerex-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-objatlayerex-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.ObjAtLayerEx(26, UO.GetSerial("lasttarget"));
+UO.Print("ObjAtLayerEx: " + Convert.ToString(result));
+```
+
+<a name="uo-objatlayerex-1ストアコンテナを受け取り製品をリストする---直接スクリプト"></a>
+#### 1。ストアコンテナを受け取り、製品をリストする - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- LayerType=26; PlayerID=ベンダー;ショップ — serial コンテナ。 GetContent の場合、レイヤー番号ではなくショップが渡されます。
+- 配列には、0 から1 を引いた長さまでインデックスが付けられます。各要素は serial です。空の配列は、ロードされた即時要素がないことを意味します。購入は履行されません。
+
+```csharp
+var vendor = UO.GetSerial("lasttarget");
+if (Truth(vendor == "0x00000000"))
+{
+    UO.Print("Vendor not selected");
+    return null;
+}
+var shop = UO.ObjAtLayerEx(26, vendor);
+if (Truth(shop == 0))
+{
+    UO.Print("ShopBuyRestock container is not loaded");
+    return null;
+}
+UO.Print("Shop container ID: " + Convert.ToString(shop));
+var items = UO.GetContent(shop);
+var i = 0;
+while (Truth(i < ArrayLength(items)))
+{
+    var item = items[i];
+    UO.Print(UO.GetName(item) + " | ID: " + Convert.ToString(item));
+    UO.Print("Graphic: " + Convert.ToString(UO.GetType(item)));
+    i = i + 1;
+}
+UO.Print("Loaded entries: " + Convert.ToString(ArrayLength(items)));
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-objatlayerex-2希望のgraphicの商品を選択し個数をカウントします---スクリプト機能"></a>
+#### 2。希望のgraphicの商品を選択し、個数をカウントします - スクリプト機能
+
+**引数と実行の流れ：**
+
+- wantedTypeはgraphic、アイテムは個別アイテムのIDです。 stacks はレコード/スタックをカウントします。単位はそれらの数値を加算します。
+- これはすでに受け取った数量の読み取り値であり、将来の購入によって保証される残高ではありません。ここでは価格の指定はありません。
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    var vendor = UO.GetSerial("lasttarget");
+    if (Truth(vendor == "0x00000000"))
+    {
+        UO.Print("Vendor not selected");
+        return null;
+    }
+
+    var shop = UO.ObjAtLayerEx(26, vendor);
+    if (Truth(shop == 0))
+    {
+        UO.Print("Shop layer is not loaded");
+        return null;
+    }
+
+    var wantedType = 0x1766;
+    var stacks = 0;
+    var units = 0;
+    var items = UO.GetContent(shop);
+    var i = 0;
+    while (Truth(i < ArrayLength(items)))
+    {
+        var item = items[i];
+        if (Truth(UO.GetType(item) == wantedType))
+        {
+            stacks = stacks + 1;
+            units = units + UO.GetQuantity(item);
+        }
+
+        i = i + 1;
+    }
+
+    UO.Print("Stacks: " + Convert.ToString(stacks) + " | Units: " + Convert.ToString(units));
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-objatlayerex-3完全な手順を通じて-3-つの店舗レイヤーを比較---スクリプト-クラス"></a>
+#### 3。完全な手順を通じて 3 つの店舗レイヤーを比較 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- ShowVendorLayer は完全に宣言されます。ベンダー - ID NPC、layerNumber - 26/27/28、キャプション - 署名のみ。
+- コンテナはクライアントにとって未知である可能性があります。 0 は GetContent の前にチェックされます。明示的な GetContent(0) は、地上にあるアイテムを要求することを意味しますが、ここでは必要ありません。
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        var vendor = UO.GetSerial("lasttarget");
+        if (Truth(vendor == "0x00000000"))
+        {
+            UO.Print("Vendor not selected");
+            return null;
+        }
+
+        ShowVendorLayer(vendor, 26, "ShopBuyRestock / Rstk");
+        ShowVendorLayer(vendor, 27, "ShopBuy / NRstk");
+        ShowVendorLayer(vendor, 28, "ShopSell / Sell");
+        return null;
+    }
+
+    void ShowVendorLayer(dynamic vendor, dynamic layerNumber, dynamic caption)
+    {
+        var container = UO.ObjAtLayerEx(layerNumber, vendor);
+        if (Truth(container == 0))
+        {
+            UO.Print(caption + ": not loaded");
+            return;
+        }
+
+        var items = UO.GetContent(container);
+        UO.Print(caption + " | Container ID: " + Convert.ToString(container));
+        UO.Print("Loaded entries: " + Convert.ToString(ArrayLength(items)));
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-objatlayerex-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-objatlayerex-uoobjatlayerexlayertype-playerid--uoobjatlayerexanyany"></a>
+#### `UO.ObjAtLayerEx(layerType, playerID)` — `UO.ObjAtLayerEx(Any,Any)`
+
+**引数:** `layerType` (Any), `playerID` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-7#helper-7a35ccd56cf11be0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ObjAtLayerEx`](JA-Runtime-Helpers-4#helper-4c0cced5e4e97076): `bridge.ObjAtLayerEx(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "objatlayerex": return new InjectionValue(bridge.ObjAtLayerEx(Arg(0), Arg(1)));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-paralyzed"></a>
+## UO.Paralyzed
+
+[Українська](UO-Topic-character-Part-4#uo-paralyzed) · [Русский](RU-UO-Topic-character-Part-4#uo-paralyzed) · [English](EN-UO-Topic-character-Part-4#uo-paralyzed) · [Deutsch](DE-UO-Topic-character-Part-4#uo-paralyzed) · [Français](FR-UO-Topic-character-Part-4#uo-paralyzed) · [Italiano](IT-UO-Topic-character-Part-4#uo-paralyzed) · [Español](ES-UO-Topic-character-Part-4#uo-paralyzed) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-paralyzed) · [日本語](JA-UO-Topic-character-Part-4#uo-paralyzed) · [한국어](KO-UO-Topic-character-Part-4#uo-paralyzed)
+
+<a name="uo-paralyzed-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.Paralyzed();
+int UO.Paralyzed(object? value);
+```
+
+クライアントが認識しているキャラクターの麻痺フラグを確認します。
+
+<a name="uo-paralyzed-引数"></a>
+### 引数
+
+- `value` - オプションの serial/ID mobile: 数値、16 進文字列、self、lasttarget、またはその他の標準オブジェクト名または AddObject 名。これはgraphic/typeではありません。引数なしでは、self が使用されます。不明な名前は 0 で解決されています。ターゲットが開かない。
+
+<a name="uo-paralyzed-戻り値"></a>
+### 戻り値
+
+数値フラグ int: 1 (条件が満たされた) - ロードされた mobile にはフラグ IsParalyzed があります。 0 (条件が満たされていない) - フラグなし、mobile 不明、削除済み、またはオブジェクトがアイテムです。これは麻痺の時間ではなく、0 の結果として動ける能力を保証するものではありません。
+
+<a name="uo-paralyzed-動作"></a>
+### 動作
+
+- Paralyzed を使用して麻痺フラグを確認します。バリアント Is/Get、GetParalisa、Frozen、および GetLocked は同じフラグを読み取ります。
+- このコマンドはローカル データのみを読み取ります。麻痺を適用または解除したり、麻痺が終了するのを待ったり、サーバーに更新リクエストを送信したりすることはありません。
+- このコマンドの結果はタイプ int です: if (value != 0) または if (value == 0) を使用します。 true/false および C# の if (値) との直接比較は許可されません。値は数量や ID ではなく、フラグの意味を保持します。
+
+<a name="uo-paralyzed-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-paralyzed-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.Paralyzed();
+UO.Print("Paralyzed: " + Convert.ToString(result));
+```
+
+<a name="uo-paralyzed-1-true---直接スクリプトで自分自身をテストしてください"></a>
+#### 1。 true - 直接スクリプトで自分自身をテストしてください
+
+**引数と実行の流れ：**
+
+- 空の括弧は self を選択します。状態にはフラグの 1 つのスナップショットが保存されます。 true — 数値定数 1。
+- false という結果は、壁、スタミナ不足、またはその他の停止理由を排除するものではありません。
+
+```csharp
+var state = UO.Paralyzed();
+if (Truth(Truth(state) == true))
+{
+    UO.Print("Paralysis flag is set");
+}
+else
+{
+    UO.Print("Paralysis flag is absent or unavailable");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-paralyzed-2選択されたチェックmobile---スクリプト関数"></a>
+#### 2。選択されたチェックmobile - スクリプト関数
+
+**引数と実行の流れ：**
+
+- target には、最後のターゲットの 16 進文字列 serial が格納されます。 IsNpc は、プレーヤーを含むロードされた mobile であることを確認します。
+- 引数を指定したコマンドはターゲットを読み取ります。彼女は新しいキャラクターを選択したり、lasttarget を変更したりしません。
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    var target = UO.GetSerial("lasttarget");
+    if (Truth(UO.IsNPC(target)))
+    {
+        var state = UO.Paralyzed(target);
+        UO.Print("Selected mobile paralysis 1/0: " + Convert.ToString(state));
+    }
+    else
+    {
+        UO.Print("No loaded mobile selected");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-paralyzed-3麻痺が解除されるまでの待ち時間を制限---シナリオクラス"></a>
+#### 3。麻痺が解除されるまでの待ち時間を制限 - シナリオクラス
+
+**引数と実行の流れ：**
+
+- 10 の一時停止時間は 100 ミリ秒以内です。引数のない各呼び出しは、self を再度読み取ります。
+- ループの後、self の存在が個別にチェックされます。これはコマンドの実行に加えて約 1 秒間の観察であり、麻痺の解除を保証するものではありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var attempts = 0;
+        while (Truth(Truth(UO.Paralyzed()) == true) && Truth(attempts < 10))
+        {
+            await Delay(100);
+            attempts = attempts + 1;
+        }
+
+        if (Truth(UO.IsNPC("self")))
+        {
+            if (Truth(Truth(UO.Paralyzed()) == false))
+            {
+                UO.Print("Paralysis flag is clear");
+            }
+            else
+            {
+                UO.Print("Still paralyzed");
+            }
+        }
+        else
+        {
+            UO.Print("Self is unavailable");
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-paralyzed-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-paralyzed-uoparalyzed--uoparalyzed"></a>
+#### `UO.Paralyzed()` — `UO.Paralyzed()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-5#helper-54eaf71af84ac0d0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](JA-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "paralyzed": return new InjectionValue(bridge.GetLocked(bridge.Self));
+```
+
+<a name="uo-paralyzed-uoparalyzedvalue--uoparalyzedany"></a>
+#### `UO.Paralyzed(value)` — `UO.Paralyzed(Any)`
+
+**引数:** `value` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Paralyzed]`](JA-Runtime-Helpers-A#helper-ae0a936722d56b88).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](JA-Runtime-Helpers-3#helper-3af2b32770c25baa).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](JA-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
+
+呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+serial => bridge.GetLocked(serial)
+```
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+value => getter(GetObject(value))
+```
+
+**API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](JA-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-physicalresist"></a>
+## UO.PhysicalResist
+
+[Українська](UO-Topic-character-Part-4#uo-physicalresist) · [Русский](RU-UO-Topic-character-Part-4#uo-physicalresist) · [English](EN-UO-Topic-character-Part-4#uo-physicalresist) · [Deutsch](DE-UO-Topic-character-Part-4#uo-physicalresist) · [Français](FR-UO-Topic-character-Part-4#uo-physicalresist) · [Italiano](IT-UO-Topic-character-Part-4#uo-physicalresist) · [Español](ES-UO-Topic-character-Part-4#uo-physicalresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-physicalresist) · [日本語](JA-UO-Topic-character-Part-4#uo-physicalresist) · [한국어](KO-UO-Topic-character-Part-4#uo-physicalresist)
+
+<a name="uo-physicalresist-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.PhysicalResist();
+```
+
+現在のキャラクターの抵抗フィールド (物理的な鎧/抵抗) を読み取ります。
+
+<a name="uo-physicalresist-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-physicalresist-戻り値"></a>
+### 戻り値
+
+int は、クライアント モデルの署名付きステータス値 -32768..32767 です。負の値は保持されます。 0 は、実際のレジスタンス、データの欠如、プレーヤーの紛失/破壊である可能性があります。 GetResist は、不明なセレクターに対して 0 も与えます。 bool、ID、スキルや耐性の制限ではありません。 1 は成功ではなく、1 ポイントを意味します。
+
+<a name="uo-physicalresist-動作"></a>
+### 動作
+
+- このコマンドには引数はかかりません。上記の正確な署名を使用してください。
+- 現在の Player が存在し、破棄されていない場合、ゲーム スレッドの読み取りには Player.PhysicalResistance がかかります。それ以外の場合は、0。装備はソートされず、ボーナスは再計算されず、ステータスは要求されず、更新を待つこともありません。現在のゴーストは破壊されたプレイヤーと同等ではありません。
+- PhysicalResistance - サーバー アーマー/ステータス フィールド: クラシック サーバーはアーマー レーティングを送信でき、耐性のあるルールは物理耐性を送信できます。 API は一方から他方への変換を行わず、ダメージ軽減のパーセンテージを計算しません。 Armor と物理エイリアスは同じフィールドを読み取ります。
+- CharacterStatus は、名前、健康状態、自身の特性を変更する前に必要な本体をチェックし、各抵抗ワードを符号付き Int16 に変換します。トリミングされた必須ボディは以前のデータを変更しません。オプションの末尾 type 6 も同じルールを保持します。抵抗コマンドはそこから最大制限を読み取りません。
+- 呼び出しごとに、ローカル データが新たに読み取られます。変数にはスナップショットが保存されます。個々の読み取りは異なるサーバー更新を受信する場合があります。ゼロ以外の結果は接続をテストしません。ゼロには値を指定することも、データを指定しないこともできます。
+- これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。 C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-physicalresist-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-physicalresist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.PhysicalResist();
+UO.Print("PhysicalResist: " + Convert.ToString(result));
+```
+
+<a name="uo-physicalresist-1保存された値を印刷---直接スクリプト"></a>
+#### 1。保存された値を印刷 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- value には 1 回の呼び出しの結果が格納されます。 Convert.ToString はログの数値をフォーマットします。議論はありません。自分の文字を読み取ることができます。
+
+```csharp
+var value = UO.PhysicalResist();
+UO.Print("PhysicalResistance: " + Convert.ToString(value));
+```
+
+<a name="uo-physicalresist-2-2-つの画像を比較---スクリプト関数"></a>
+#### 2。 2 つの画像を比較 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 前後の間には UO.Wait(500) ミリ秒があります。差がマイナスになることもあります。中間更新が失われる可能性があります。一時停止は例を指しており、遅延 API ではありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.PhysicalResist();
+    await Delay(500);
+    var after = UO.PhysicalResist();
+    var difference = after - before;
+    UO.Print("Resistance change: " + Convert.ToString(difference));
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```
+
+<a name="uo-physicalresist-3完全な最小抵抗テスト関数---スクリプト-クラス"></a>
+#### 3。完全な最小抵抗テスト関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- minimum=50 は要件の一例であり、クライアントの制限ではありません。 ResistanceAtLeast は、見つからないプレーヤーを拒否し、値を 1 つ読み取り、値 >= 最小値の場合は bool: true または false を返します。抵抗自体はboolではありません。関数は以下で完全に宣言されています。
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        if (Truth(Truth(ResistanceAtLeast(50)) == true))
+        {
+            UO.Print("Local resistance requirement met");
+        }
+        else
+        {
+            UO.Print("Requirement not met or no player");
+        }
+
+        return null;
+    }
+
+    dynamic ResistanceAtLeast(dynamic minimum)
+    {
+        if (Truth(UO.Self() == 0))
+        {
+            return false;
+        }
+
+        var value = UO.PhysicalResist();
+        return value >= minimum;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-physicalresist-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-physicalresist-uophysicalresist--uophysicalresist"></a>
+#### `UO.PhysicalResist()` — `UO.PhysicalResist()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [PhysicalResist]`](JA-Runtime-Helpers-9#helper-9e236093848d6ce5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](JA-Runtime-Helpers-0#helper-0594a655f2413d4d): `bridge.Armor`.
+
+呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.Armor
+```
+
+**API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-poison"></a>
+## UO.Poison
+
+[Українська](UO-Topic-character-Part-4#uo-poison) · [Русский](RU-UO-Topic-character-Part-4#uo-poison) · [English](EN-UO-Topic-character-Part-4#uo-poison) · [Deutsch](DE-UO-Topic-character-Part-4#uo-poison) · [Français](FR-UO-Topic-character-Part-4#uo-poison) · [Italiano](IT-UO-Topic-character-Part-4#uo-poison) · [Español](ES-UO-Topic-character-Part-4#uo-poison) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-poison) · [日本語](JA-UO-Topic-character-Part-4#uo-poison) · [한국어](KO-UO-Topic-character-Part-4#uo-poison)
+
+<a name="uo-poison-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.Poison();
+void UO.Poison(object? target);
+```
+
+必要に応じて、特定のターゲットに毒スキルを使用します。
+
+<a name="uo-poison-引数"></a>
+### 引数
+
+- `target` - オプションの serial/ターゲットエイリアス。引数はありません - UseSkill(「中毒」) のみ。引数付き - UseSkillAtTarget(「中毒」、ターゲット)。
+
+<a name="uo-poison-戻り値"></a>
+### 戻り値
+
+void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
+
+<a name="uo-poison-動作"></a>
+### 動作
+
+- 登録されているレガシーコマンドは、毒耐性や毒ステータスのゲッターではありません。ブランチはスキルを召喚し、1/0を破棄します。
+- ターゲットのあるフォームでは、UseSkillAtTarget はポジティブな serial をチェックし、スキルを要求する前にターゲットを準備します。スキルが受け入れられなかった場合、ターゲットはキャンセルされます。サーバーによるターゲットの汚染は保証されません。
+
+<a name="uo-poison-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-poison-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.Poison");
+UO.Poison();
+```
+
+<a name="uo-poison-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 必要に応じて、特定のターゲットに毒スキルを使用します。
+
+```csharp
+UO.Poison();
+```
+
+<a name="uo-poison-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 登録されているレガシーコマンドは、毒耐性や毒ステータスのゲッターではありません。ブランチはスキルを召喚し、1/0を破棄します。
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    if (Truth(UO.Exists("lasttarget")))
+    {
+        UO.Poison("lasttarget");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-poison-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- ターゲットのあるフォームでは、UseSkillAtTarget はポジティブな serial をチェックし、スキルを要求する前にターゲットを準備します。スキルが受け入れられなかった場合、ターゲットはキャンセルされます。サーバーによるターゲットの汚染は保証されません。
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        var id = UO.GetSerial("lasttarget");
+        if (Truth(UO.Exists(id)))
+        {
+            UO.Poison(id);
+            UO.Print(UO.Waiting());
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-poison-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-poison-uopoison--uopoison"></a>
+#### `UO.Poison()` — `UO.Poison()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-F#helper-f777f9c0ed1a103c).
+- [`InjectionScript.Runtime.InjectionApiUO.UseSkillAtTarget`](JA-Runtime-Helpers-4#helper-488264956963e523): `UseSkillAtTarget(new InjectionValue("Poisoning"), arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.UseSkill`](JA-Runtime-Helpers-3#helper-3ebd18055033b48c): `UseSkill("Poisoning")`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "poison":
+
+                    if (arguments.Length > 0) UseSkillAtTarget(new InjectionValue("Poisoning"), arguments[0]);
+
+                    else UseSkill("Poisoning");
+
+                    break;
+```
+
+<a name="uo-poison-uopoisontarget--uopoisonany"></a>
+#### `UO.Poison(target)` — `UO.Poison(Any)`
+
+**引数:** `target` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-F#helper-f777f9c0ed1a103c).
+- [`InjectionScript.Runtime.InjectionApiUO.UseSkillAtTarget`](JA-Runtime-Helpers-4#helper-488264956963e523): `UseSkillAtTarget(new InjectionValue("Poisoning"), arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.UseSkill`](JA-Runtime-Helpers-3#helper-3ebd18055033b48c): `UseSkill("Poisoning")`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "poison":
+
+                    if (arguments.Length > 0) UseSkillAtTarget(new InjectionValue("Poisoning"), arguments[0]);
+
+                    else UseSkill("Poisoning");
+
+                    break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-poisonresist"></a>
+## UO.PoisonResist
+
+[Українська](UO-Topic-character-Part-4#uo-poisonresist) · [Русский](RU-UO-Topic-character-Part-4#uo-poisonresist) · [English](EN-UO-Topic-character-Part-4#uo-poisonresist) · [Deutsch](DE-UO-Topic-character-Part-4#uo-poisonresist) · [Français](FR-UO-Topic-character-Part-4#uo-poisonresist) · [Italiano](IT-UO-Topic-character-Part-4#uo-poisonresist) · [Español](ES-UO-Topic-character-Part-4#uo-poisonresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-poisonresist) · [日本語](JA-UO-Topic-character-Part-4#uo-poisonresist) · [한국어](KO-UO-Topic-character-Part-4#uo-poisonresist)
+
+<a name="uo-poisonresist-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.PoisonResist();
+```
+
+現在のキャラクターの抵抗フィールド「毒」を読み取ります。
+
+<a name="uo-poisonresist-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-poisonresist-戻り値"></a>
+### 戻り値
+
+int は、クライアント モデルの署名付きステータス値 -32768..32767 です。負の値は保持されます。 0 は、実際のレジスタンス、データの欠如、プレーヤーの紛失/破壊である可能性があります。 GetResist は、不明なセレクターに対して 0 も与えます。 bool、ID、スキルや耐性の制限ではありません。 1 は成功ではなく、1 ポイントを意味します。
+
+<a name="uo-poisonresist-動作"></a>
+### 動作
+
+- このコマンドには引数はかかりません。上記の正確な署名を使用してください。
+- 現在の Player が存在し、破棄されていない場合、ゲーム スレッドの読み取りには Player.PoisonResistance がかかります。それ以外の場合は、0。装備はソートされず、ボーナスは再計算されず、ステータスは要求されず、更新を待つこともありません。現在のゴーストは破壊されたプレイヤーと同等ではありません。
+- 要素フィールドは拡張 CharacterStatus (0x11)、type >= 4 になります。コマンド自体はサーバー エポックをチェックしません。これらのフィールドのないコンパクト/古いステータスは、以前のキャッシュを残します。新しいプレーヤーは最初は 0 です。毒耐性は Poisoned フラグではありません。また、これは Resisting Spells スキルでもありません。
+- CharacterStatus は、名前、健康状態、自身の特性を変更する前に必要な本体をチェックし、各抵抗ワードを符号付き Int16 に変換します。トリミングされた必須ボディは以前のデータを変更しません。オプションの末尾 type 6 も同じルールを保持します。抵抗コマンドはそこから最大制限を読み取りません。
+- 呼び出しごとに、ローカル データが新たに読み取られます。変数にはスナップショットが保存されます。個々の読み取りは異なるサーバー更新を受信する場合があります。ゼロ以外の結果は接続をテストしません。ゼロには値を指定することも、データを指定しないこともできます。
+- これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。 C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-poisonresist-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-poisonresist-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.PoisonResist();
+UO.Print("PoisonResist: " + Convert.ToString(result));
+```
+
+<a name="uo-poisonresist-1保存された値を印刷---直接スクリプト"></a>
+#### 1。保存された値を印刷 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- value には 1 回の呼び出しの結果が格納されます。 Convert.ToString はログの数値をフォーマットします。議論はありません。自分の文字を読み取ることができます。
+
+```csharp
+var value = UO.PoisonResist();
+UO.Print("PoisonResistance: " + Convert.ToString(value));
+```
+
+<a name="uo-poisonresist-2-2-つの画像を比較---スクリプト関数"></a>
+#### 2。 2 つの画像を比較 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 前後の間には UO.Wait(500) ミリ秒があります。差がマイナスになることもあります。中間更新が失われる可能性があります。一時停止は例を指しており、遅延 API ではありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.PoisonResist();
+    await Delay(500);
+    var after = UO.PoisonResist();
+    var difference = after - before;
+    UO.Print("Resistance change: " + Convert.ToString(difference));
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```
+
+<a name="uo-poisonresist-3完全な最小抵抗テスト関数---スクリプト-クラス"></a>
+#### 3。完全な最小抵抗テスト関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- minimum=50 は要件の一例であり、クライアントの制限ではありません。 ResistanceAtLeast は、見つからないプレーヤーを拒否し、値を 1 つ読み取り、値 >= 最小値の場合は bool: true または false を返します。抵抗自体はboolではありません。関数は以下で完全に宣言されています。
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        if (Truth(Truth(ResistanceAtLeast(50)) == true))
+        {
+            UO.Print("Local resistance requirement met");
+        }
+        else
+        {
+            UO.Print("Requirement not met or no player");
+        }
+
+        return null;
+    }
+
+    dynamic ResistanceAtLeast(dynamic minimum)
+    {
+        if (Truth(UO.Self() == 0))
+        {
+            return false;
+        }
+
+        var value = UO.PoisonResist();
+        return value >= minimum;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-poisonresist-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-poisonresist-uopoisonresist--uopoisonresist"></a>
+#### `UO.PoisonResist()` — `UO.PoisonResist()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#helper-a6a1e8c278b5c4b6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PoisonResistance`](JA-Runtime-Helpers-C#helper-c53f0f7e6b12691c): `bridge.PoisonResistance`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "poisonresist": return new InjectionValue(bridge.PoisonResistance);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-poisoned"></a>
+## UO.Poisoned
+
+[Українська](UO-Topic-character-Part-4#uo-poisoned) · [Русский](RU-UO-Topic-character-Part-4#uo-poisoned) · [English](EN-UO-Topic-character-Part-4#uo-poisoned) · [Deutsch](DE-UO-Topic-character-Part-4#uo-poisoned) · [Français](FR-UO-Topic-character-Part-4#uo-poisoned) · [Italiano](IT-UO-Topic-character-Part-4#uo-poisoned) · [Español](ES-UO-Topic-character-Part-4#uo-poisoned) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-poisoned) · [日本語](JA-UO-Topic-character-Part-4#uo-poisoned) · [한국어](KO-UO-Topic-character-Part-4#uo-poisoned)
+
+<a name="uo-poisoned-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.Poisoned();
+int UO.Poisoned(object? id);
+```
+
+キャラクターの毒状態をチェックします。
+
+<a name="uo-poisoned-引数"></a>
+### 引数
+
+- `id` — 次の形式のオプションのオブジェクト: 数値/16 進文字列による serial、self、lasttarget、または登録名 AddObject。これはtypeではありません。引数なしでselfをお読みください。フォームによっては不明なテキストがあると変換エラーが発生します。電話をかける前に名前を確認してください。
+
+<a name="uo-poisoned-戻り値"></a>
+### 戻り値
+
+数値フラグ int: 1 (条件が満たされた)、0 (条件が満たされていない)。これは数値フラグです: C# チェック結果 != 0 または結果 == 0。 int と true/false の直接比較、および if (結果) は許可されません。 1 - mobile には IsPoisoned があり、0 にはフラグがないか、mobile がありません。毒度や残り時間は返されません。
+
+コマンドの結果は数値フラグです。1 は条件が満たされたことを意味し、0 は条件が満たされていないことを意味します。 var result = command(...) の後、(result != 0) または (result == 0) を確認します。 1 回の呼び出しの結果を保存します。呼び出しを繰り返すと、アクションを再度実行したり、すでに変更された状態を読み取ることができます。
+
+<a name="uo-poisoned-動作"></a>
+### 動作
+
+- ローカル モデルを読み取ります。ターゲットを開いたり、ステータスを要求したり、フラグを変更したり、パケットを送信したりしません。破壊されたオブジェクトは、エントリが辞書から削除される前であっても、紛失したものとみなされます。
+- 結果は別の読み物になります。 Exists と次の挑戦の間に世界は変わるかもしれません。複数のクエリはアトミック スナップショットを形成しません。
+- Poisoned/Flying では、プロトコルのバージョンが考慮されます。7.0.0.0 までは、0x04 ビットはポイズンを意味します。 7.0.0.0で始まるのは飛行を意味し、毒は別に保管されます。フライトはZから計算されません。
+
+<a name="uo-poisoned-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-poisoned-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.Poisoned();
+UO.Print("Poisoned: " + Convert.ToString(result));
+```
+
+<a name="uo-poisoned-1自分の状態を確認する---直接スクリプト"></a>
+#### 1。自分の状態を確認する - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 空の括弧は self となります。 active は結果を 1 回保存します。 true と false は 2 つのブランチを定義します。 Print はメッセージの例のみを表示します。
+
+```csharp
+var active = UO.Poisoned();
+if (Truth(Truth(active) == true))
+{
+    UO.Print("State is active");
+}
+else
+{
+    UO.Print("State is inactive or unavailable");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-poisoned-2選択されたオブジェクトと全機能-readstate---スクリプト機能"></a>
+#### 2。選択されたオブジェクトと全機能 ReadState - スクリプト機能
+
+**引数と実行の流れ：**
+
+- lasttarget - 以前に選択したオブジェクト。 Exists は、その存在をチェックします。 obj は唯一のパラメータ ReadState です。この関数はコマンドの結果を変更せずに返します。その定義はコピーされたコードに含まれています。
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    if (Truth(UO.Exists("lasttarget")))
+    {
+        var observed = ReadState("lasttarget");
+        UO.Print("State 1/0: " + Convert.ToString(observed));
+    }
+
+    return null;
+}
+
+dynamic ReadState(dynamic obj)
+{
+    return UO.Poisoned(obj);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-poisoned-3-05-秒後の変化に注目してください---スクリプト-クラス"></a>
+#### 3。 0.5 秒後の変化に注目してください - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 引数なしの 2 つの呼び出しは、self を読み取り、UO.Wait(500) は 500 ミリ秒を設定します。 2 つの画像を比較します。中間の遷移はスキップされる場合があります。終わりのない待ち時間はありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.Poisoned();
+        await Delay(500);
+        var after = UO.Poisoned();
+        if (Truth(before != after))
+        {
+            UO.Print("State changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-poisoned-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-poisoned-uopoisoned--uopoisoned"></a>
+#### `UO.Poisoned()` — `UO.Poisoned()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Poisoned`](JA-Runtime-Helpers-A#helper-aebaaef72362cdc2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Poisoned`](JA-Runtime-Helpers-0#helper-09f03662cd669bce): `bridge.Poisoned(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int Poisoned() => bridge.Poisoned(bridge.Self);
+```
+
+<a name="uo-poisoned-uopoisonedid--uopoisonedany"></a>
+#### `UO.Poisoned(id)` — `UO.Poisoned(Any)`
+
+**引数:** `id` (Any)
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Poisoned`](JA-Runtime-Helpers-0#helper-0feaad28418eed56).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Poisoned`](JA-Runtime-Helpers-0#helper-09f03662cd669bce): `bridge.Poisoned(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int Poisoned(InjectionValue id) => bridge.Poisoned(GetObject(id));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-race"></a>
+## UO.Race
+
+[Українська](UO-Topic-character-Part-4#uo-race) · [Русский](RU-UO-Topic-character-Part-4#uo-race) · [English](EN-UO-Topic-character-Part-4#uo-race) · [Deutsch](DE-UO-Topic-character-Part-4#uo-race) · [Français](FR-UO-Topic-character-Part-4#uo-race) · [Italiano](IT-UO-Topic-character-Part-4#uo-race) · [Español](ES-UO-Topic-character-Part-4#uo-race) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-race) · [日本語](JA-UO-Topic-character-Part-4#uo-race) · [한국어](KO-UO-Topic-character-Part-4#uo-race)
+
+<a name="uo-race-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.Race();
+```
+
+クライアントモデルからキャラクターの種族を読み取ります。
+
+<a name="uo-race-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-race-戻り値"></a>
+### 戻り値
+
+int — クライアントモデルに応じて、1=人間、2=エルフ、3=ガーゴイル。 0 はキャラクターがロードされていないことを意味します。 body/graphic ではなく、serial でもありません。
+
+<a name="uo-race-動作"></a>
+### 動作
+
+- 受信済みのローカルデータを読み込みます。このリクエストはステータスをオープンせず、サーバーに更新の送信を強制しません。死亡、マップの遷移、またはオブジェクトの削除後、2 つの呼び出しの間で値が変化する可能性があります。
+- C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-race-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-race-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+object? result = UO.Race();
+UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
+```
+
+<a name="uo-race-1キャラクターの現在の値を表示---直接スクリプト"></a>
+#### 1。キャラクターの現在の値を表示 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 引数なしの呼び出しは、self を参照します。キャラクターの種族はvalueに格納されます。
+- Convert.ToString は出力する数値を変換するもので、結果の意味は変わりません。
+
+```csharp
+var value = UO.Race();
+UO.Print("Race: " + Convert.ToString(value));
+```
+
+<a name="uo-race-2アプリケーション検証での値の使用---スクリプト関数"></a>
+#### 2。アプリケーション検証での値の使用 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 値は引数なしで 1 回読み取られます。表示される計算や条件にはキャラクターの種族が使用されます。
+- 数値しきい値はスクリプト条件の例であり、新しいクライアントの制限ではありません。このフィールドには、上記のサーバー単位と制限が格納されます。
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    var value = UO.Race();
+    if (Truth(value == 3))
+    {
+        UO.Print("Player race is gargoyle");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-race-3変化を-1-秒で監視する---スクリプト-クラス"></a>
+#### 3。変化を 1 秒で監視する - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 引数なしの両方の呼び出しは、現在の値を読み取ります。 UO.Wait(1000) はショット間にミリ秒単位の一時停止を与えます。
+- 比較した変更点: キャラクターの種族。例は世界を変えることはなく、無限に待つこともありません。この 1 秒以内のイベントは見逃される可能性があります。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.Race();
+        await Delay(1000);
+        var after = UO.Race();
+        if (Truth(before != after))
+        {
+            UO.Print("Before: " + Convert.ToString(before) + "; after: " + Convert.ToString(after));
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-race-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-race-uorace--uorace"></a>
+#### `UO.Race()` — `UO.Race()`
+
+**引数:** 引数はありません。
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-4#helper-4716b8fce85d4337).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Race`](JA-Runtime-Helpers-7#helper-7b5a3501085f9747): `bridge.Race`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "race": return new InjectionValue(bridge.Race);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-removeearrings"></a>
+## UO.RemoveEarrings
+
+[Українська](UO-Topic-character-Part-4#uo-removeearrings) · [Русский](RU-UO-Topic-character-Part-4#uo-removeearrings) · [English](EN-UO-Topic-character-Part-4#uo-removeearrings) · [Deutsch](DE-UO-Topic-character-Part-4#uo-removeearrings) · [Français](FR-UO-Topic-character-Part-4#uo-removeearrings) · [Italiano](IT-UO-Topic-character-Part-4#uo-removeearrings) · [Español](ES-UO-Topic-character-Part-4#uo-removeearrings) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-removeearrings) · [日本語](JA-UO-Topic-character-Part-4#uo-removeearrings) · [한국어](KO-UO-Topic-character-Part-4#uo-removeearrings)
+
+<a name="uo-removeearrings-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.RemoveEarrings();
+```
+
+Ear レイヤーからのアイテムの削除を要求します。
+
+<a name="uo-removeearrings-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-removeearrings-戻り値"></a>
+### 戻り値
+
+void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
+
+<a name="uo-removeearrings-動作"></a>
+### 動作
+
+- ExecuteLegacyManualAlias は Unequip(「Ear」) を呼び出します。 ConvertLayer は数値レイヤー、ブリッジを選択します。 Unequip はバックパックへの転送を要求します。
+- 従来のコマンドの内部 Unequip (1/0) の結果は破棄されます。別の回線で電話してください。アイテム/バックパックがない場合、リクエストは実行されない場合があります。呼び出し後のObjAtLayer チェックでは、ローカル状態のみが読み取られます。
+
+<a name="uo-removeearrings-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-removeearrings-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.RemoveEarrings");
+UO.RemoveEarrings();
+```
+
+<a name="uo-removeearrings-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- Ear レイヤーからのアイテムの削除を要求します。
+
+```csharp
+UO.RemoveEarrings();
+```
+
+<a name="uo-removeearrings-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- ExecuteLegacyManualAlias は Unequip(「Ear」) を呼び出します。 ConvertLayer は数値レイヤー、ブリッジを選択します。 Unequip はバックパックへの転送を要求します。
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    UO.Print(UO.ObjAtLayer("Ear"));
+    UO.RemoveEarrings();
+    return null;
+}
+```
+
+<a name="uo-removeearrings-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 従来のコマンドの内部 Unequip (1/0) の結果は破棄されます。別の回線で電話してください。アイテム/バックパックがない場合、リクエストは実行されない場合があります。呼び出し後のObjAtLayer チェックでは、ローカル状態のみが読み取られます。
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        UO.RemoveEarrings();
+        UO.Wait(500);
+        UO.Print(UO.ObjAtLayer("Ear"));
+        return null;
+    }
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-removeearrings-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-removeearrings-uoremoveearrings--uoremoveearrings"></a>
+#### `UO.RemoveEarrings()` — `UO.RemoveEarrings()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-3#helper-3f06b7493510c8ef).
+- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](JA-Runtime-Helpers-A#helper-a5cd17d603d3b216): `Unequip("Ear")`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "removeearrings": Unequip("Ear"); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-removehat"></a>
+## UO.RemoveHat
+
+[Українська](UO-Topic-character-Part-4#uo-removehat) · [Русский](RU-UO-Topic-character-Part-4#uo-removehat) · [English](EN-UO-Topic-character-Part-4#uo-removehat) · [Deutsch](DE-UO-Topic-character-Part-4#uo-removehat) · [Français](FR-UO-Topic-character-Part-4#uo-removehat) · [Italiano](IT-UO-Topic-character-Part-4#uo-removehat) · [Español](ES-UO-Topic-character-Part-4#uo-removehat) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-removehat) · [日本語](JA-UO-Topic-character-Part-4#uo-removehat) · [한국어](KO-UO-Topic-character-Part-4#uo-removehat)
+
+<a name="uo-removehat-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.RemoveHat();
+```
+
+Hat レイヤーからの項目の削除を要求します。
+
+<a name="uo-removehat-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-removehat-戻り値"></a>
+### 戻り値
+
+void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
+
+<a name="uo-removehat-動作"></a>
+### 動作
+
+- ExecuteLegacyManualAlias は Unequip(「ハット」) を呼び出します。 ConvertLayer は数値レイヤー、ブリッジを選択します。 Unequip はバックパックへの転送を要求します。
+- 従来のコマンドの内部 Unequip (1/0) の結果は破棄されます。別の回線で電話してください。アイテム/バックパックがない場合、リクエストは実行されない場合があります。呼び出し後のObjAtLayer チェックでは、ローカル状態のみが読み取られます。
+
+<a name="uo-removehat-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-removehat-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.RemoveHat");
+UO.RemoveHat();
+```
+
+<a name="uo-removehat-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- Hat レイヤーからの項目の削除を要求します。
+
+```csharp
+UO.RemoveHat();
+```
+
+<a name="uo-removehat-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- ExecuteLegacyManualAlias は Unequip(「ハット」) を呼び出します。 ConvertLayer は数値レイヤー、ブリッジを選択します。 Unequip はバックパックへの転送を要求します。
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    UO.Print(UO.ObjAtLayer("Hat"));
+    UO.RemoveHat();
+    return null;
+}
+```
+
+<a name="uo-removehat-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 従来のコマンドの内部 Unequip (1/0) の結果は破棄されます。別の回線で電話してください。アイテム/バックパックがない場合、リクエストは実行されない場合があります。呼び出し後のObjAtLayer チェックでは、ローカル状態のみが読み取られます。
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        UO.RemoveHat();
+        UO.Wait(500);
+        UO.Print(UO.ObjAtLayer("Hat"));
+        return null;
+    }
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-removehat-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-removehat-uoremovehat--uoremovehat"></a>
+#### `UO.RemoveHat()` — `UO.RemoveHat()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-0#helper-0bcf51482e4989b8).
+- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](JA-Runtime-Helpers-A#helper-a5cd17d603d3b216): `Unequip("Hat")`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "removehat": Unequip("Hat"); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-removeneckless"></a>
+## UO.RemoveNeckless
+
+[Українська](UO-Topic-character-Part-4#uo-removeneckless) · [Русский](RU-UO-Topic-character-Part-4#uo-removeneckless) · [English](EN-UO-Topic-character-Part-4#uo-removeneckless) · [Deutsch](DE-UO-Topic-character-Part-4#uo-removeneckless) · [Français](FR-UO-Topic-character-Part-4#uo-removeneckless) · [Italiano](IT-UO-Topic-character-Part-4#uo-removeneckless) · [Español](ES-UO-Topic-character-Part-4#uo-removeneckless) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-removeneckless) · [日本語](JA-UO-Topic-character-Part-4#uo-removeneckless) · [한국어](KO-UO-Topic-character-Part-4#uo-removeneckless)
+
+<a name="uo-removeneckless-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.RemoveNeckless();
+```
+
+ネックレイヤーからアイテムを削除するようリクエストします。
+
+<a name="uo-removeneckless-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-removeneckless-戻り値"></a>
+### 戻り値
+
+void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
+
+<a name="uo-removeneckless-動作"></a>
+### 動作
+
+- ExecuteLegacyManualAlias は Unequip(「ネック」) を呼び出します。 ConvertLayer は数値レイヤー、ブリッジを選択します。 Unequip はバックパックへの転送を要求します。
+- 従来のコマンドの内部 Unequip (1/0) の結果は破棄されます。別の回線で電話してください。アイテム/バックパックがない場合、リクエストは実行されない場合があります。呼び出し後のObjAtLayer チェックでは、ローカル状態のみが読み取られます。
+
+<a name="uo-removeneckless-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-removeneckless-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.RemoveNeckless");
+UO.RemoveNeckless();
+```
+
+<a name="uo-removeneckless-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- ネックレイヤーからアイテムを削除するようリクエストします。
+
+```csharp
+UO.RemoveNeckless();
+```
+
+<a name="uo-removeneckless-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- ExecuteLegacyManualAlias は Unequip(「ネック」) を呼び出します。 ConvertLayer は数値レイヤー、ブリッジを選択します。 Unequip はバックパックへの転送を要求します。
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    UO.Print(UO.ObjAtLayer("Neck"));
+    UO.RemoveNeckless();
+    return null;
+}
+```
+
+<a name="uo-removeneckless-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 従来のコマンドの内部 Unequip (1/0) の結果は破棄されます。別の回線で電話してください。アイテム/バックパックがない場合、リクエストは実行されない場合があります。呼び出し後のObjAtLayer チェックでは、ローカル状態のみが読み取られます。
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        UO.RemoveNeckless();
+        UO.Wait(500);
+        UO.Print(UO.ObjAtLayer("Neck"));
+        return null;
+    }
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-removeneckless-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-removeneckless-uoremoveneckless--uoremoveneckless"></a>
+#### `UO.RemoveNeckless()` — `UO.RemoveNeckless()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-8#helper-84049abe4c67622d).
+- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](JA-Runtime-Helpers-A#helper-a5cd17d603d3b216): `Unequip("Neck")`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "removeneckless": Unequip("Neck"); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-removering"></a>
+## UO.RemoveRing
+
+[Українська](UO-Topic-character-Part-4#uo-removering) · [Русский](RU-UO-Topic-character-Part-4#uo-removering) · [English](EN-UO-Topic-character-Part-4#uo-removering) · [Deutsch](DE-UO-Topic-character-Part-4#uo-removering) · [Français](FR-UO-Topic-character-Part-4#uo-removering) · [Italiano](IT-UO-Topic-character-Part-4#uo-removering) · [Español](ES-UO-Topic-character-Part-4#uo-removering) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-removering) · [日本語](JA-UO-Topic-character-Part-4#uo-removering) · [한국어](KO-UO-Topic-character-Part-4#uo-removering)
+
+<a name="uo-removering-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.RemoveRing();
+```
+
+リングレイヤーからの項目の削除を要求します。
+
+<a name="uo-removering-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-removering-戻り値"></a>
+### 戻り値
+
+void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
+
+<a name="uo-removering-動作"></a>
+### 動作
+
+- ExecuteLegacyManualAlias は Unequip(「呼び出し音」) を呼び出します。 ConvertLayer は数値レイヤー、ブリッジを選択します。 Unequip はバックパックへの転送を要求します。
+- 従来のコマンドの内部 Unequip (1/0) の結果は破棄されます。別の回線で電話してください。アイテム/バックパックがない場合、リクエストは実行されない場合があります。呼び出し後のObjAtLayer チェックでは、ローカル状態のみが読み取られます。
+
+<a name="uo-removering-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-removering-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.RemoveRing");
+UO.RemoveRing();
+```
+
+<a name="uo-removering-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- リングレイヤーからの項目の削除を要求します。
+
+```csharp
+UO.RemoveRing();
+```
+
+<a name="uo-removering-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- ExecuteLegacyManualAlias は Unequip(「呼び出し音」) を呼び出します。 ConvertLayer は数値レイヤー、ブリッジを選択します。 Unequip はバックパックへの転送を要求します。
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    UO.Print(UO.ObjAtLayer("Ring"));
+    UO.RemoveRing();
+    return null;
+}
+```
+
+<a name="uo-removering-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 従来のコマンドの内部 Unequip (1/0) の結果は破棄されます。別の回線で電話してください。アイテム/バックパックがない場合、リクエストは実行されない場合があります。呼び出し後のObjAtLayer チェックでは、ローカル状態のみが読み取られます。
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        UO.RemoveRing();
+        UO.Wait(500);
+        UO.Print(UO.ObjAtLayer("Ring"));
+        return null;
+    }
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-removering-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-removering-uoremovering--uoremovering"></a>
+#### `UO.RemoveRing()` — `UO.RemoveRing()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-7#helper-785a24104a2d26a8).
+- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](JA-Runtime-Helpers-A#helper-a5cd17d603d3b216): `Unequip("Ring")`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "removering": Unequip("Ring"); break;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-requeststats"></a>
+## UO.RequestStats
+
+[Українська](UO-Topic-character-Part-4#uo-requeststats) · [Русский](RU-UO-Topic-character-Part-4#uo-requeststats) · [English](EN-UO-Topic-character-Part-4#uo-requeststats) · [Deutsch](DE-UO-Topic-character-Part-4#uo-requeststats) · [Français](FR-UO-Topic-character-Part-4#uo-requeststats) · [Italiano](IT-UO-Topic-character-Part-4#uo-requeststats) · [Español](ES-UO-Topic-character-Part-4#uo-requeststats) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-requeststats) · [日本語](JA-UO-Topic-character-Part-4#uo-requeststats) · [한국어](KO-UO-Topic-character-Part-4#uo-requeststats)
+
+<a name="uo-requeststats-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.RequestStats(object? objID);
+```
+
+serialでキャラクターのステータスをリクエストします。
+
+<a name="uo-requeststats-引数"></a>
+### 引数
+
+- `objID` — シリアル/ID オブジェクト: int、数値/16 進文字列、または確立されたエイリアス (例: "lasttarget")。これはgraphic/typeではありません。アクションを実行する前に、ロードされたオブジェクトを確認してください。
+
+<a name="uo-requeststats-戻り値"></a>
+### 戻り値
+
+void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
+
+<a name="uo-requeststats-動作"></a>
+### 動作
+
+- RequestStats は RequestMobileStatus(_world、serial、true) を呼び出します。この呼び出しは特性の配列を返さず、応答を待ちません。 GetHP/GetStr の後にローカル モデルを読み取ります。
+- Bridge はゲーム ストリームでリクエストを送信します。サーバールールが適用されます。確認を待つ組み込み機能はありません。
+
+<a name="uo-requeststats-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-requeststats-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
+
+```csharp
+UO.Print("Calling UO.RequestStats");
+UO.RequestStats(UO.GetSerial("lasttarget"));
+```
+
+<a name="uo-requeststats-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- serialでキャラクターのステータスをリクエストします。
+
+```csharp
+var id = UO.GetSerial("lasttarget");
+if (Truth(UO.Exists(id)))
+{
+    UO.RequestStats(id);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-requeststats-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- RequestStats は RequestMobileStatus(_world、serial、true) を呼び出します。この呼び出しは特性の配列を返さず、応答を待ちません。 GetHP/GetStr の後にローカル モデルを読み取ります。
+
+```csharp
+return  RunScenario();
+ object? RunScenario()
+{
+    var id = UO.GetSerial("self");
+    if (Truth(UO.Exists(id)))
+    {
+        UO.RequestStats(id);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-requeststats-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- Bridge はゲーム ストリームでリクエストを送信します。サーバールールが適用されます。確認を待つ組み込み機能はありません。
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        ApplyToLoaded(UO.GetSerial("lasttarget"));
+        return null;
+    }
+
+    void ApplyToLoaded(dynamic id)
+    {
+        if (Truth(UO.Exists(id)))
+        {
+            UO.RequestStats(id);
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-requeststats-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-requeststats-uorequeststatsobjid--uorequeststatsany"></a>
+#### `UO.RequestStats(objID)` — `UO.RequestStats(Any)`
+
+**引数:** `objID` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-4#helper-4a108fd7c54cfdd3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestStats`](JA-Runtime-Helpers-C#helper-c9d10f51d414e453): `bridge.RequestStats(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "requeststats": bridge.RequestStats(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-resistcold"></a>
+## UO.ResistCold
+
+[Українська](UO-Topic-character-Part-4#uo-resistcold) · [Русский](RU-UO-Topic-character-Part-4#uo-resistcold) · [English](EN-UO-Topic-character-Part-4#uo-resistcold) · [Deutsch](DE-UO-Topic-character-Part-4#uo-resistcold) · [Français](FR-UO-Topic-character-Part-4#uo-resistcold) · [Italiano](IT-UO-Topic-character-Part-4#uo-resistcold) · [Español](ES-UO-Topic-character-Part-4#uo-resistcold) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-resistcold) · [日本語](JA-UO-Topic-character-Part-4#uo-resistcold) · [한국어](KO-UO-Topic-character-Part-4#uo-resistcold)
+
+<a name="uo-resistcold-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.ResistCold();
+```
+
+現在のキャラクターの抵抗フィールド「冷気」を読み取ります。
+
+<a name="uo-resistcold-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-resistcold-戻り値"></a>
+### 戻り値
+
+int は、クライアント モデルの署名付きステータス値 -32768..32767 です。負の値は保持されます。 0 は、実際のレジスタンス、データの欠如、プレーヤーの紛失/破壊である可能性があります。 GetResist は、不明なセレクターに対して 0 も与えます。 bool、ID、スキルや耐性の制限ではありません。 1 は成功ではなく、1 ポイントを意味します。
+
+<a name="uo-resistcold-動作"></a>
+### 動作
+
+- このコマンドには引数はかかりません。上記の正確な署名を使用してください。
+- 現在の Player が存在し、破棄されていない場合、ゲーム スレッドの読み取りには Player.ColdResistance がかかります。それ以外の場合は、0。装備はソートされず、ボーナスは再計算されず、ステータスは要求されず、更新を待つこともありません。現在のゴーストは破壊されたプレイヤーと同等ではありません。
+- 要素フィールドは拡張 CharacterStatus (0x11)、type >= 4 になります。コマンド自体はサーバー エポックをチェックしません。これらのフィールドのないコンパクト/古いステータスは、以前のキャッシュを残します。新しいプレーヤーは最初は 0 です。毒耐性は Poisoned フラグではありません。また、これは Resisting Spells スキルでもありません。
+- CharacterStatus は、名前、健康状態、自身の特性を変更する前に必要な本体をチェックし、各抵抗ワードを符号付き Int16 に変換します。トリミングされた必須ボディは以前のデータを変更しません。オプションの末尾 type 6 も同じルールを保持します。抵抗コマンドはそこから最大制限を読み取りません。
+- 呼び出しごとに、ローカル データが新たに読み取られます。変数にはスナップショットが保存されます。個々の読み取りは異なるサーバー更新を受信する場合があります。ゼロ以外の結果は接続をテストしません。ゼロには値を指定することも、データを指定しないこともできます。
+- これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。 C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-resistcold-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-resistcold-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.ResistCold();
+UO.Print("ResistCold: " + Convert.ToString(result));
+```
+
+<a name="uo-resistcold-1保存された値を印刷---直接スクリプト"></a>
+#### 1。保存された値を印刷 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- value には 1 回の呼び出しの結果が格納されます。 Convert.ToString はログの数値をフォーマットします。議論はありません。自分の文字を読み取ることができます。
+
+```csharp
+var value = UO.ResistCold();
+UO.Print("ColdResistance: " + Convert.ToString(value));
+```
+
+<a name="uo-resistcold-2-2-つの画像を比較---スクリプト関数"></a>
+#### 2。 2 つの画像を比較 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 前後の間には UO.Wait(500) ミリ秒があります。差がマイナスになることもあります。中間更新が失われる可能性があります。一時停止は例を指しており、遅延 API ではありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.ResistCold();
+    await Delay(500);
+    var after = UO.ResistCold();
+    var difference = after - before;
+    UO.Print("Resistance change: " + Convert.ToString(difference));
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```
+
+<a name="uo-resistcold-3完全な最小抵抗テスト関数---スクリプト-クラス"></a>
+#### 3。完全な最小抵抗テスト関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- minimum=50 は要件の一例であり、クライアントの制限ではありません。 ResistanceAtLeast は、見つからないプレーヤーを拒否し、値を 1 つ読み取り、値 >= 最小値の場合は bool: true または false を返します。抵抗自体はboolではありません。関数は以下で完全に宣言されています。
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        if (Truth(Truth(ResistanceAtLeast(50)) == true))
+        {
+            UO.Print("Local resistance requirement met");
+        }
+        else
+        {
+            UO.Print("Requirement not met or no player");
+        }
+
+        return null;
+    }
+
+    dynamic ResistanceAtLeast(dynamic minimum)
+    {
+        if (Truth(UO.Self() == 0))
+        {
+            return false;
+        }
+
+        var value = UO.ResistCold();
+        return value >= minimum;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-resistcold-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-resistcold-uoresistcold--uoresistcold"></a>
+#### `UO.ResistCold()` — `UO.ResistCold()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [ResistCold]`](JA-Runtime-Helpers-2#helper-23d20c9b3caf4567).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ColdResistance`](JA-Runtime-Helpers-7#helper-7be00ad6a37ef491): `bridge.ColdResistance`.
+
+呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.ColdResistance
+```
+
+**API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-resistenergy"></a>
+## UO.ResistEnergy
+
+[Українська](UO-Topic-character-Part-4#uo-resistenergy) · [Русский](RU-UO-Topic-character-Part-4#uo-resistenergy) · [English](EN-UO-Topic-character-Part-4#uo-resistenergy) · [Deutsch](DE-UO-Topic-character-Part-4#uo-resistenergy) · [Français](FR-UO-Topic-character-Part-4#uo-resistenergy) · [Italiano](IT-UO-Topic-character-Part-4#uo-resistenergy) · [Español](ES-UO-Topic-character-Part-4#uo-resistenergy) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-resistenergy) · [日本語](JA-UO-Topic-character-Part-4#uo-resistenergy) · [한국어](KO-UO-Topic-character-Part-4#uo-resistenergy)
+
+<a name="uo-resistenergy-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.ResistEnergy();
+```
+
+現在のキャラクターの抵抗フィールド、つまりエネルギーを読み取ります。
+
+<a name="uo-resistenergy-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-resistenergy-戻り値"></a>
+### 戻り値
+
+int は、クライアント モデルの署名付きステータス値 -32768..32767 です。負の値は保持されます。 0 は、実際のレジスタンス、データの欠如、プレーヤーの紛失/破壊である可能性があります。 GetResist は、不明なセレクターに対して 0 も与えます。 bool、ID、スキルや耐性の制限ではありません。 1 は成功ではなく、1 ポイントを意味します。
+
+<a name="uo-resistenergy-動作"></a>
+### 動作
+
+- このコマンドには引数はかかりません。上記の正確な署名を使用してください。
+- 現在の Player が存在し、破棄されていない場合、ゲーム スレッドの読み取りには Player.EnergyResistance がかかります。それ以外の場合は、0。装備はソートされず、ボーナスは再計算されず、ステータスは要求されず、更新を待つこともありません。現在のゴーストは破壊されたプレイヤーと同等ではありません。
+- 要素フィールドは拡張 CharacterStatus (0x11)、type >= 4 になります。コマンド自体はサーバー エポックをチェックしません。これらのフィールドのないコンパクト/古いステータスは、以前のキャッシュを残します。新しいプレーヤーは最初は 0 です。毒耐性は Poisoned フラグではありません。また、これは Resisting Spells スキルでもありません。
+- CharacterStatus は、名前、健康状態、自身の特性を変更する前に必要な本体をチェックし、各抵抗ワードを符号付き Int16 に変換します。トリミングされた必須ボディは以前のデータを変更しません。オプションの末尾 type 6 も同じルールを保持します。抵抗コマンドはそこから最大制限を読み取りません。
+- 呼び出しごとに、ローカル データが新たに読み取られます。変数にはスナップショットが保存されます。個々の読み取りは異なるサーバー更新を受信する場合があります。ゼロ以外の結果は接続をテストしません。ゼロには値を指定することも、データを指定しないこともできます。
+- これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。 C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-resistenergy-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-resistenergy-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.ResistEnergy();
+UO.Print("ResistEnergy: " + Convert.ToString(result));
+```
+
+<a name="uo-resistenergy-1保存された値を印刷---直接スクリプト"></a>
+#### 1。保存された値を印刷 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- value には 1 回の呼び出しの結果が格納されます。 Convert.ToString はログの数値をフォーマットします。議論はありません。自分の文字を読み取ることができます。
+
+```csharp
+var value = UO.ResistEnergy();
+UO.Print("EnergyResistance: " + Convert.ToString(value));
+```
+
+<a name="uo-resistenergy-2-2-つの画像を比較---スクリプト関数"></a>
+#### 2。 2 つの画像を比較 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 前後の間には UO.Wait(500) ミリ秒があります。差がマイナスになることもあります。中間更新が失われる可能性があります。一時停止は例を指しており、遅延 API ではありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.ResistEnergy();
+    await Delay(500);
+    var after = UO.ResistEnergy();
+    var difference = after - before;
+    UO.Print("Resistance change: " + Convert.ToString(difference));
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```
+
+<a name="uo-resistenergy-3完全な最小抵抗テスト関数---スクリプト-クラス"></a>
+#### 3。完全な最小抵抗テスト関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- minimum=50 は要件の一例であり、クライアントの制限ではありません。 ResistanceAtLeast は、見つからないプレーヤーを拒否し、値を 1 つ読み取り、値 >= 最小値の場合は bool: true または false を返します。抵抗自体はboolではありません。関数は以下で完全に宣言されています。
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        if (Truth(Truth(ResistanceAtLeast(50)) == true))
+        {
+            UO.Print("Local resistance requirement met");
+        }
+        else
+        {
+            UO.Print("Requirement not met or no player");
+        }
+
+        return null;
+    }
+
+    dynamic ResistanceAtLeast(dynamic minimum)
+    {
+        if (Truth(UO.Self() == 0))
+        {
+            return false;
+        }
+
+        var value = UO.ResistEnergy();
+        return value >= minimum;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-resistenergy-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-resistenergy-uoresistenergy--uoresistenergy"></a>
+#### `UO.ResistEnergy()` — `UO.ResistEnergy()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [ResistEnergy]`](JA-Runtime-Helpers-2#helper-25fcdaebcdd0153b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnergyResistance`](JA-Runtime-Helpers-E#helper-e183783d59183dc5): `bridge.EnergyResistance`.
+
+呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.EnergyResistance
+```
+
+**API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-resistfire"></a>
+## UO.ResistFire
+
+[Українська](UO-Topic-character-Part-4#uo-resistfire) · [Русский](RU-UO-Topic-character-Part-4#uo-resistfire) · [English](EN-UO-Topic-character-Part-4#uo-resistfire) · [Deutsch](DE-UO-Topic-character-Part-4#uo-resistfire) · [Français](FR-UO-Topic-character-Part-4#uo-resistfire) · [Italiano](IT-UO-Topic-character-Part-4#uo-resistfire) · [Español](ES-UO-Topic-character-Part-4#uo-resistfire) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-resistfire) · [日本語](JA-UO-Topic-character-Part-4#uo-resistfire) · [한국어](KO-UO-Topic-character-Part-4#uo-resistfire)
+
+<a name="uo-resistfire-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.ResistFire();
+```
+
+現在のキャラクターの抵抗フィールド (火) を読み取ります。
+
+<a name="uo-resistfire-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-resistfire-戻り値"></a>
+### 戻り値
+
+int は、クライアント モデルの署名付きステータス値 -32768..32767 です。負の値は保持されます。 0 は、実際のレジスタンス、データの欠如、プレーヤーの紛失/破壊である可能性があります。 GetResist は、不明なセレクターに対して 0 も与えます。 bool、ID、スキルや耐性の制限ではありません。 1 は成功ではなく、1 ポイントを意味します。
+
+<a name="uo-resistfire-動作"></a>
+### 動作
+
+- このコマンドには引数はかかりません。上記の正確な署名を使用してください。
+- 現在の Player が存在し、破棄されていない場合、ゲーム スレッドの読み取りには Player.FireResistance がかかります。それ以外の場合は、0。装備はソートされず、ボーナスは再計算されず、ステータスは要求されず、更新を待つこともありません。現在のゴーストは破壊されたプレイヤーと同等ではありません。
+- 要素フィールドは拡張 CharacterStatus (0x11)、type >= 4 になります。コマンド自体はサーバー エポックをチェックしません。これらのフィールドのないコンパクト/古いステータスは、以前のキャッシュを残します。新しいプレーヤーは最初は 0 です。毒耐性は Poisoned フラグではありません。また、これは Resisting Spells スキルでもありません。
+- CharacterStatus は、名前、健康状態、自身の特性を変更する前に必要な本体をチェックし、各抵抗ワードを符号付き Int16 に変換します。トリミングされた必須ボディは以前のデータを変更しません。オプションの末尾 type 6 も同じルールを保持します。抵抗コマンドはそこから最大制限を読み取りません。
+- 呼び出しごとに、ローカル データが新たに読み取られます。変数にはスナップショットが保存されます。個々の読み取りは異なるサーバー更新を受信する場合があります。ゼロ以外の結果は接続をテストしません。ゼロには値を指定することも、データを指定しないこともできます。
+- これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。 C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-resistfire-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-resistfire-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.ResistFire();
+UO.Print("ResistFire: " + Convert.ToString(result));
+```
+
+<a name="uo-resistfire-1保存された値を印刷---直接スクリプト"></a>
+#### 1。保存された値を印刷 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- value には 1 回の呼び出しの結果が格納されます。 Convert.ToString はログの数値をフォーマットします。議論はありません。自分の文字を読み取ることができます。
+
+```csharp
+var value = UO.ResistFire();
+UO.Print("FireResistance: " + Convert.ToString(value));
+```
+
+<a name="uo-resistfire-2-2-つの画像を比較---スクリプト関数"></a>
+#### 2。 2 つの画像を比較 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 前後の間には UO.Wait(500) ミリ秒があります。差がマイナスになることもあります。中間更新が失われる可能性があります。一時停止は例を指しており、遅延 API ではありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.ResistFire();
+    await Delay(500);
+    var after = UO.ResistFire();
+    var difference = after - before;
+    UO.Print("Resistance change: " + Convert.ToString(difference));
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```
+
+<a name="uo-resistfire-3完全な最小抵抗テスト関数---スクリプト-クラス"></a>
+#### 3。完全な最小抵抗テスト関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- minimum=50 は要件の一例であり、クライアントの制限ではありません。 ResistanceAtLeast は、見つからないプレーヤーを拒否し、値を 1 つ読み取り、値 >= 最小値の場合は bool: true または false を返します。抵抗自体はboolではありません。関数は以下で完全に宣言されています。
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        if (Truth(Truth(ResistanceAtLeast(50)) == true))
+        {
+            UO.Print("Local resistance requirement met");
+        }
+        else
+        {
+            UO.Print("Requirement not met or no player");
+        }
+
+        return null;
+    }
+
+    dynamic ResistanceAtLeast(dynamic minimum)
+    {
+        if (Truth(UO.Self() == 0))
+        {
+            return false;
+        }
+
+        var value = UO.ResistFire();
+        return value >= minimum;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-resistfire-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-resistfire-uoresistfire--uoresistfire"></a>
+#### `UO.ResistFire()` — `UO.ResistFire()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [ResistFire]`](JA-Runtime-Helpers-9#helper-90f7fbb76b6d9fa1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FireResistance`](JA-Runtime-Helpers-5#helper-5f7dd6e1f7fb49cb): `bridge.FireResistance`.
+
+呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.FireResistance
+```
+
+**API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+---
+
+<a name="uo-resistphysical"></a>
+## UO.ResistPhysical
+
+[Українська](UO-Topic-character-Part-4#uo-resistphysical) · [Русский](RU-UO-Topic-character-Part-4#uo-resistphysical) · [English](EN-UO-Topic-character-Part-4#uo-resistphysical) · [Deutsch](DE-UO-Topic-character-Part-4#uo-resistphysical) · [Français](FR-UO-Topic-character-Part-4#uo-resistphysical) · [Italiano](IT-UO-Topic-character-Part-4#uo-resistphysical) · [Español](ES-UO-Topic-character-Part-4#uo-resistphysical) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-resistphysical) · [日本語](JA-UO-Topic-character-Part-4#uo-resistphysical) · [한국어](KO-UO-Topic-character-Part-4#uo-resistphysical)
+
+<a name="uo-resistphysical-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.ResistPhysical();
+```
+
+現在のキャラクターの抵抗フィールド (物理的な鎧/抵抗) を読み取ります。
+
+<a name="uo-resistphysical-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-resistphysical-戻り値"></a>
+### 戻り値
+
+int は、クライアント モデルの署名付きステータス値 -32768..32767 です。負の値は保持されます。 0 は、実際のレジスタンス、データの欠如、プレーヤーの紛失/破壊である可能性があります。 GetResist は、不明なセレクターに対して 0 も与えます。 bool、ID、スキルや耐性の制限ではありません。 1 は成功ではなく、1 ポイントを意味します。
+
+<a name="uo-resistphysical-動作"></a>
+### 動作
+
+- このコマンドには引数はかかりません。上記の正確な署名を使用してください。
+- 現在の Player が存在し、破棄されていない場合、ゲーム スレッドの読み取りには Player.PhysicalResistance がかかります。それ以外の場合は、0。装備はソートされず、ボーナスは再計算されず、ステータスは要求されず、更新を待つこともありません。現在のゴーストは破壊されたプレイヤーと同等ではありません。
+- PhysicalResistance - サーバー アーマー/ステータス フィールド: クラシック サーバーはアーマー レーティングを送信でき、耐性のあるルールは物理耐性を送信できます。 API は一方から他方への変換を行わず、ダメージ軽減のパーセンテージを計算しません。 Armor と物理エイリアスは同じフィールドを読み取ります。
+- CharacterStatus は、名前、健康状態、自身の特性を変更する前に必要な本体をチェックし、各抵抗ワードを符号付き Int16 に変換します。トリミングされた必須ボディは以前のデータを変更しません。オプションの末尾 type 6 も同じルールを保持します。抵抗コマンドはそこから最大制限を読み取りません。
+- 呼び出しごとに、ローカル データが新たに読み取られます。変数にはスナップショットが保存されます。個々の読み取りは異なるサーバー更新を受信する場合があります。ゼロ以外の結果は接続をテストしません。ゼロには値を指定することも、データを指定しないこともできます。
+- これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。 C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-resistphysical-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-resistphysical-簡単な例"></a>
+#### 簡単な例
+
+このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
+
+1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
+
+```csharp
+var result = UO.ResistPhysical();
+UO.Print("ResistPhysical: " + Convert.ToString(result));
+```
+
+<a name="uo-resistphysical-1保存された値を印刷---直接スクリプト"></a>
+#### 1。保存された値を印刷 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- value には 1 回の呼び出しの結果が格納されます。 Convert.ToString はログの数値をフォーマットします。議論はありません。自分の文字を読み取ることができます。
+
+```csharp
+var value = UO.ResistPhysical();
+UO.Print("PhysicalResistance: " + Convert.ToString(value));
+```
+
+<a name="uo-resistphysical-2-2-つの画像を比較---スクリプト関数"></a>
+#### 2。 2 つの画像を比較 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 前後の間には UO.Wait(500) ミリ秒があります。差がマイナスになることもあります。中間更新が失われる可能性があります。一時停止は例を指しており、遅延 API ではありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.ResistPhysical();
+    await Delay(500);
+    var after = UO.ResistPhysical();
+    var difference = after - before;
+    UO.Print("Resistance change: " + Convert.ToString(difference));
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```
+
+<a name="uo-resistphysical-3完全な最小抵抗テスト関数---スクリプト-クラス"></a>
+#### 3。完全な最小抵抗テスト関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- minimum=50 は要件の一例であり、クライアントの制限ではありません。 ResistanceAtLeast は、見つからないプレーヤーを拒否し、値を 1 つ読み取り、値 >= 最小値の場合は bool: true または false を返します。抵抗自体はboolではありません。関数は以下で完全に宣言されています。
+
+```csharp
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+     public object? RunScenario()
+    {
+        if (Truth(Truth(ResistanceAtLeast(50)) == true))
+        {
+            UO.Print("Local resistance requirement met");
+        }
+        else
+        {
+            UO.Print("Requirement not met or no player");
+        }
+
+        return null;
+    }
+
+    dynamic ResistanceAtLeast(dynamic minimum)
+    {
+        if (Truth(UO.Self() == 0))
+        {
+            return false;
+        }
+
+        var value = UO.ResistPhysical();
+        return value >= minimum;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-resistphysical-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-resistphysical-uoresistphysical--uoresistphysical"></a>
+#### `UO.ResistPhysical()` — `UO.ResistPhysical()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [ResistPhysical]`](JA-Runtime-Helpers-8#helper-8e30cdfdb2e0e596).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](JA-Runtime-Helpers-0#helper-0594a655f2413d4d): `bridge.Armor`.
+
+呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.Armor
+```
+
+**API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -44,7 +3483,7 @@ int は、クライアント モデルの署名付きステータス値 -32768..
 - 要素フィールドは拡張 CharacterStatus (0x11)、type >= 4 になります。コマンド自体はサーバー エポックをチェックしません。これらのフィールドのないコンパクト/古いステータスは、以前のキャッシュを残します。新しいプレーヤーは最初は 0 です。毒耐性は Poisoned フラグではありません。また、これは Resisting Spells スキルでもありません。
 - CharacterStatus は、名前、健康状態、自身の特性を変更する前に必要な本体をチェックし、各抵抗ワードを符号付き Int16 に変換します。トリミングされた必須ボディは以前のデータを変更しません。オプションの末尾 type 6 も同じルールを保持します。抵抗コマンドはそこから最大制限を読み取りません。
 - 呼び出しごとに、ローカル データが新たに読み取られます。変数にはスナップショットが保存されます。個々の読み取りは異なるサーバー更新を受信する場合があります。ゼロ以外の結果は接続をテストしません。ゼロには値を指定することも、データを指定しないこともできます。
-- RegisterCharacterGetterAliases は、欠落している引数なしの関数とフィールドのインライン名を追加します。既存の互換性ブランチは同じブリッジ フィールドを読み取ります。名前の大文字と小文字は重要ではありません。括弧のない組み込み関数は、変数によってオーバーライドされない場合、再度読み取られます。
+- これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。 C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
 
 <a name="uo-resistpoison-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -105,7 +3544,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - minimum=50 は要件の一例であり、クライアントの制限ではありません。 ResistanceAtLeast は、見つからないプレーヤーを拒否し、値を 1 つ読み取り、値 >= 最小値の場合は bool: true または false を返します。抵抗自体はboolではありません。関数は以下で完全に宣言されています。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -122,7 +3561,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(ResistanceAtLeast(50)) == true))
         {
@@ -150,6 +3589,36 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-resistpoison-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-resistpoison-uoresistpoison--uoresistpoison"></a>
+#### `UO.ResistPoison()` — `UO.ResistPoison()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [ResistPoison]`](JA-Runtime-Helpers-9#helper-9888fd1f6e282d98).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PoisonResistance`](JA-Runtime-Helpers-C#helper-c53f0f7e6b12691c): `bridge.PoisonResistance`.
+
+呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.PoisonResistance
+```
+
+**API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -250,7 +3719,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 候補者 - ID LastTarget が保存されました。 IsOwnSerial(候補)は 1 つの serial を受け取り、bool: true を現在の非ゼロの自身の ID に対して、それ以外の場合は false を返します。関数定義は完全に示されています。目標は変わりません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -267,7 +3736,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var candidate = UO.LastTarget();
         if (Truth(Truth(IsOwnSerial(candidate)) == true))
@@ -292,6 +3761,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-self-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-self-uoself--uoself"></a>
+#### `UO.Self()` — `UO.Self()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#helper-ac9022e71a13c767).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "self": return new InjectionValue(bridge.Self);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setarextparams"></a>
@@ -304,9 +3798,9 @@ class ScriptScenario
 
 ```csharp
 void UO.SetARExtParams();
-void UO.SetARExtParams(object? arg0);
-void UO.SetARExtParams(object? arg0, object? arg1);
-void UO.SetARExtParams(object? arg0, object? arg1, object? arg2);
+void UO.SetARExtParams(object? shardName);
+void UO.SetARExtParams(object? shardName, object? charName);
+void UO.SetARExtParams(object? shardName, object? charName, object? useAtEveryConnect);
 ```
 
 シャードのリストからサーバーを指定し、以降のログイン用の文字を指定します。同じアカウントの特定のキャラクターによってスクリプトを再接続する必要がある場合に便利です。
@@ -314,9 +3808,9 @@ void UO.SetARExtParams(object? arg0, object? arg1, object? arg2);
 <a name="uo-setarextparams-引数"></a>
 ### 引数
 
-- `ShardName` — IP やポートではなく、ログイン リストからのサーバーのオプションの表示名。空の値または欠損値は、現在の ShardName によって取得されます。端の周りの空白が削除されます。
-- `CharName` - 既存のアカウントキャラクターのオプションの名前。空の値または欠損値は、既知の場合は self という名前になります。これは名前であり、スロット番号や serial ではありません。空でない名前はプロファイル スロットより優先されます。
-- `UseAtEveryConnect` - オプションのフラグ: デフォルトでは false/0 - 1 回限りの選択。 true/1 またはその他のゼロ以外の整数 - このセッションでの将来のログインのために選択内容を保存します。
+- `shardName` — IP やポートではなく、ログイン リストからのサーバーのオプションの表示名。空の値または欠損値は、現在の ShardName によって取得されます。端の周りの空白が削除されます。
+- `charName` - 既存のアカウントキャラクターのオプションの名前。空の値または欠損値は、既知の場合は self という名前になります。これは名前であり、スロット番号や serial ではありません。空でない名前はプロファイル スロットより優先されます。
+- `useAtEveryConnect` - オプションのフラグ: デフォルトでは false/0 - 1 回限りの選択。 true/1 またはその他のゼロ以外の整数 - このセッションでの将来のログインのために選択内容を保存します。
 
 <a name="uo-setarextparams-戻り値"></a>
 ### 戻り値
@@ -373,8 +3867,8 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 2 番目の例では、この名前が実際の GetCharsListForShard にある場合にのみサンプル文字を選択します。配列には 0 というインデックスが付けられます。 ToLowerInvariant は、大文字と小文字を区別しない方法で名前を比較します。 false は入力が 1 回成功したことを意味し、設定後、自動再接続が有効になり、Disconnect が呼び出されます。名前をあなたの名前に置き換えます。名前がない場合、接続は維持されます。自動一時停止により、接続が復元されるまで復帰が遅れる場合があります。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (!(Truth(UO.Connected())))
     {
@@ -412,7 +3906,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 3 番目の例は、実行中のオフライン スクリプトから起動されます。サンプル シャードとサンプル キャラクターは明示的に指定されています。それらを実際の名前に置き換えます。 SetARStatus の true は選択を保持し、false は自動再試行を無効にし、Connect は 1 つの入力を要求します。保存されたアカウントの詳細が必要です。 Connect は世界の準備が整うのを待ちません。自動的に一時停止されたスクリプトは、再開しないとこれらの行に到達しません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -429,7 +3923,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Connected()))
         {
@@ -446,6 +3940,206 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setarextparams-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-setarextparams-uosetarextparams--uosetarextparams"></a>
+#### `UO.SetARExtParams()` — `UO.SetARExtParams()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#helper-f18b689d444fc74d).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](JA-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(bridge.Self)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(2)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetReconnectSelection`](JA-Runtime-Helpers-5#helper-5ddb2300bf4f8b93): `bridge.SetReconnectSelection(state.AutoReconnectShard, state.AutoReconnectCharacter, useAtEveryConnect)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](JA-Runtime-Helpers-5#helper-5684d2f5dc1b72c2): `bridge.ShardName`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "setarextparams":
+
+                {
+
+                    string requestedShard = arguments.Length > 0 ? Text(0) : string.Empty;
+
+                    string requestedCharacter = arguments.Length > 1 ? Text(1) : string.Empty;
+
+                    state.AutoReconnectShard = string.IsNullOrWhiteSpace(requestedShard)
+
+                        ? bridge.ShardName
+
+                        : requestedShard;
+
+                    state.AutoReconnectCharacter = string.IsNullOrWhiteSpace(requestedCharacter)
+
+                        ? bridge.GetName(bridge.Self) ?? string.Empty
+
+                        : requestedCharacter;
+
+                    int useAtEveryConnect = arguments.Length > 2 ? Arg(2) : 0;
+
+                    bridge.SetReconnectSelection(state.AutoReconnectShard, state.AutoReconnectCharacter, useAtEveryConnect);
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<a name="uo-setarextparams-uosetarextparamsshardname--uosetarextparamsany"></a>
+#### `UO.SetARExtParams(shardName)` — `UO.SetARExtParams(Any)`
+
+**引数:** `shardName` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#helper-f18b689d444fc74d).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](JA-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(bridge.Self)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(2)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetReconnectSelection`](JA-Runtime-Helpers-5#helper-5ddb2300bf4f8b93): `bridge.SetReconnectSelection(state.AutoReconnectShard, state.AutoReconnectCharacter, useAtEveryConnect)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](JA-Runtime-Helpers-5#helper-5684d2f5dc1b72c2): `bridge.ShardName`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "setarextparams":
+
+                {
+
+                    string requestedShard = arguments.Length > 0 ? Text(0) : string.Empty;
+
+                    string requestedCharacter = arguments.Length > 1 ? Text(1) : string.Empty;
+
+                    state.AutoReconnectShard = string.IsNullOrWhiteSpace(requestedShard)
+
+                        ? bridge.ShardName
+
+                        : requestedShard;
+
+                    state.AutoReconnectCharacter = string.IsNullOrWhiteSpace(requestedCharacter)
+
+                        ? bridge.GetName(bridge.Self) ?? string.Empty
+
+                        : requestedCharacter;
+
+                    int useAtEveryConnect = arguments.Length > 2 ? Arg(2) : 0;
+
+                    bridge.SetReconnectSelection(state.AutoReconnectShard, state.AutoReconnectCharacter, useAtEveryConnect);
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<a name="uo-setarextparams-uosetarextparamsshardname-charname--uosetarextparamsanyany"></a>
+#### `UO.SetARExtParams(shardName, charName)` — `UO.SetARExtParams(Any,Any)`
+
+**引数:** `shardName` (Any), `charName` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#helper-f18b689d444fc74d).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](JA-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(bridge.Self)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(2)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetReconnectSelection`](JA-Runtime-Helpers-5#helper-5ddb2300bf4f8b93): `bridge.SetReconnectSelection(state.AutoReconnectShard, state.AutoReconnectCharacter, useAtEveryConnect)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](JA-Runtime-Helpers-5#helper-5684d2f5dc1b72c2): `bridge.ShardName`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "setarextparams":
+
+                {
+
+                    string requestedShard = arguments.Length > 0 ? Text(0) : string.Empty;
+
+                    string requestedCharacter = arguments.Length > 1 ? Text(1) : string.Empty;
+
+                    state.AutoReconnectShard = string.IsNullOrWhiteSpace(requestedShard)
+
+                        ? bridge.ShardName
+
+                        : requestedShard;
+
+                    state.AutoReconnectCharacter = string.IsNullOrWhiteSpace(requestedCharacter)
+
+                        ? bridge.GetName(bridge.Self) ?? string.Empty
+
+                        : requestedCharacter;
+
+                    int useAtEveryConnect = arguments.Length > 2 ? Arg(2) : 0;
+
+                    bridge.SetReconnectSelection(state.AutoReconnectShard, state.AutoReconnectCharacter, useAtEveryConnect);
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<a name="uo-setarextparams-uosetarextparamsshardname-charname-useateveryconnect--uosetarextparamsanyanyany"></a>
+#### `UO.SetARExtParams(shardName, charName, useAtEveryConnect)` — `UO.SetARExtParams(Any,Any,Any)`
+
+**引数:** `shardName` (Any), `charName` (Any), `useAtEveryConnect` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#helper-f18b689d444fc74d).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](JA-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(bridge.Self)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(2)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetReconnectSelection`](JA-Runtime-Helpers-5#helper-5ddb2300bf4f8b93): `bridge.SetReconnectSelection(state.AutoReconnectShard, state.AutoReconnectCharacter, useAtEveryConnect)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](JA-Runtime-Helpers-5#helper-5684d2f5dc1b72c2): `bridge.ShardName`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "setarextparams":
+
+                {
+
+                    string requestedShard = arguments.Length > 0 ? Text(0) : string.Empty;
+
+                    string requestedCharacter = arguments.Length > 1 ? Text(1) : string.Empty;
+
+                    state.AutoReconnectShard = string.IsNullOrWhiteSpace(requestedShard)
+
+                        ? bridge.ShardName
+
+                        : requestedShard;
+
+                    state.AutoReconnectCharacter = string.IsNullOrWhiteSpace(requestedCharacter)
+
+                        ? bridge.GetName(bridge.Self) ?? string.Empty
+
+                        : requestedCharacter;
+
+                    int useAtEveryConnect = arguments.Length > 2 ? Arg(2) : 0;
+
+                    bridge.SetReconnectSelection(state.AutoReconnectShard, state.AutoReconnectCharacter, useAtEveryConnect);
+
+                    return InjectionValue.Unit;
+
+                }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setarstatus"></a>
@@ -457,7 +4151,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.SetARStatus(object? arg0);
+void UO.SetARStatus(object? value);
 ```
 
 自動再接続を有効または無効にします。
@@ -465,7 +4159,7 @@ void UO.SetARStatus(object? arg0);
 <a name="uo-setarstatus-引数"></a>
 ### 引数
 
-- `Value` - 0 がオフになります。ゼロ以外の整数にはすべてが含まれます。
+- `value` - 0 がオフになります。ゼロ以外の整数にはすべてが含まれます。
 
 <a name="uo-setarstatus-戻り値"></a>
 ### 戻り値
@@ -514,8 +4208,8 @@ UO.SetARStatus(1);
 - Bridge.SetAutoReconnect は自動再接続設定を変更します。値は有効であると解釈されます != 0;サーバーへの即時のログイン/ログアウトはありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetARStatus(0);
     return null;
@@ -530,7 +4224,7 @@ async Task<object?> RunScenarioAsync()
 - クライアントの設定を変更します。この値は接続テストの結果ではなく、サーバーによる処理を確認するものではありません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -547,7 +4241,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyMode(1);
         return null;
@@ -560,6 +4254,32 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setarstatus-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-setarstatus-uosetarstatusvalue--uosetarstatusany"></a>
+#### `UO.SetARStatus(value)` — `UO.SetARStatus(Any)`
+
+**引数:** `value` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-C#helper-c6ffe5e0aa185b36).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoReconnect`](JA-Runtime-Helpers-C#helper-ccaa8e29ddc5215f): `bridge.SetAutoReconnect(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "setarstatus": bridge.SetAutoReconnect(Arg(0)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setarm"></a>
@@ -571,7 +4291,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.SetArm(object? arg0);
+void UO.SetArm(object? name);
 ```
 
 名前付きセット内の現在の武器と盾を記憶します。
@@ -631,8 +4351,8 @@ UO.SetArm("battle");
 - 異なるリポジトリで同じ名前が使用されます。 SetDress() は、名前のないセットも個別に保存します。これは、以前に記録された名前を選択したものではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetArm("battle");
     UO.SetDress("battle");
@@ -648,7 +4368,7 @@ async Task<object?> RunScenarioAsync()
 - SaveIfReady はコントロール層をチェックします: 3 - 服の場合は靴、1 - 武器の場合は右手。空の場合、スナップショットは上書きされません。返された 1/0 は、SetDress/SetArm ではなく、ヘルパーに属します。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -665,7 +4385,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return SaveIfReady("battle");
         return null;
@@ -686,6 +4406,33 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setarm-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-setarm-uosetarmname--uosetarmstring"></a>
+#### `UO.SetArm(name)` — `UO.SetArm(String)`
+
+**引数:** `name` (String)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetArm`](JA-Runtime-Helpers-6#helper-6bf1c344a711cfab).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEquip`](JA-Runtime-Helpers-3#helper-3f3fc06f0774abbf): `SetEquip(name, armSets, weaponLayers, "Arm set.")`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void SetArm(string name)
+
+            => SetEquip(name, armSets, weaponLayers, "Arm set.");
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setdress"></a>
@@ -698,7 +4445,7 @@ class ScriptScenario
 
 ```csharp
 void UO.SetDress();
-void UO.SetDress(object? arg0);
+void UO.SetDress(object? name);
 ```
 
 現在着用している衣服や鎧を後で修復するために記憶します。
@@ -758,8 +4505,8 @@ UO.SetDress("travel");
 - 異なるリポジトリで同じ名前が使用されます。 SetDress() は、名前のないセットも個別に保存します。これは、以前に記録された名前を選択したものではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetArm("battle");
     UO.SetDress("battle");
@@ -776,7 +4523,7 @@ async Task<object?> RunScenarioAsync()
 - SaveIfReady はコントロール層をチェックします: 3 - 服の場合は靴、1 - 武器の場合は右手。空の場合、スナップショットは上書きされません。返された 1/0 は、SetDress/SetArm ではなく、ヘルパーに属します。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -793,7 +4540,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         return SaveIfReady("travel");
         return null;
@@ -814,6 +4561,50 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setdress-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-setdress-uosetdress--uosetdress"></a>
+#### `UO.SetDress()` — `UO.SetDress()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-1#helper-14d3025f2415c2b5).
+- [`InjectionScript.Runtime.InjectionApiUO.SetDress`](JA-Runtime-Helpers-C#helper-c9f216be81e799dd): `SetDress("__stealth_saved_set__")`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "setdress": SetDress("__stealth_saved_set__"); return InjectionValue.Unit;
+```
+
+<a name="uo-setdress-uosetdressname--uosetdressstring"></a>
+#### `UO.SetDress(name)` — `UO.SetDress(String)`
+
+**引数:** `name` (String)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetDress`](JA-Runtime-Helpers-C#helper-c9f216be81e799dd).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEquip`](JA-Runtime-Helpers-3#helper-3f3fc06f0774abbf): `SetEquip(name, dressSets, dressLayers, "Clothing set.")`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void SetDress(string name)
+
+            => SetEquip(name, dressSets, dressLayers, "Clothing set.");
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setdressspeed"></a>
@@ -825,7 +4616,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.SetDressSpeed(object? arg0);
+void UO.SetDressSpeed(object? delayms);
 ```
 
 着替えのリクエストの間に一時停止を設定します。
@@ -883,8 +4674,8 @@ UO.SetDressSpeed(250);
 - SetDressSpeed は状態を保存します。DressSpeed = max(10, min(10000, latems))。保存セットの操作はこれを利用します。サーバーによって許可されるアクションの速度は変わりません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.SetDressSpeed(0);
     UO.Print(UO.DressSpeed());
@@ -900,7 +4691,7 @@ async Task<object?> RunScenarioAsync()
 - 10 より小さい値は 10 になり、10000 より大きい値は 10000 になります。チームはアイテムの着脱を行いません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -917,7 +4708,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.SetDressSpeed(20000);
         UO.Print(UO.DressSpeed());
@@ -925,6 +4716,30 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setdressspeed-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-setdressspeed-uosetdressspeeddelayms--uosetdressspeedinteger"></a>
+#### `UO.SetDressSpeed(delayms)` — `UO.SetDressSpeed(Integer)`
+
+**引数:** `delayms` (Integer)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.SetDressSpeed`](JA-Runtime-Helpers-C#helper-c1620738aec3f638).
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public void SetDressSpeed(int delayms) => state.DressSpeed = Math.Max(10, Math.Min(10_000, delayms));
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -937,7 +4752,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.SetStatLockState(object? arg0, object? arg1);
+void UO.SetStatLockState(object? statNum, object? statState);
 ```
 
 特性モードへの変更を要求します。
@@ -999,8 +4814,8 @@ UO.Print(Convert.ToString(UO.GetStatLockState(selector)));
 - しきい値 95.1 とモード 0/1/2 は例として示されています。 −1はモードを変更する前にチェックされます。書き込み後は、ローカル コピーのみが読み取られます。サーバーの応答を待っているわけではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var selector = 0;
     var before = UO.GetStatLockState(selector);
@@ -1024,7 +4839,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - すべてのヘルパー コードは Main の下に示されています。セレクターはスキル/特性を選択し、モードは記録モードを設定します。 ReadValue/ReadMode 元の番号を返します。 ApplyMode は引数をチェックし、アクションを実行しますが、値を返しません。読み取り例のUO.Wait(1000) は 2 つの画像を分離します。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1041,7 +4856,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyMode(0, 2);
         return null;
@@ -1066,6 +4881,34 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setstatlockstate-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-setstatlockstate-uosetstatlockstatestatnum-statstate--uosetstatlockstateanyany"></a>
+#### `UO.SetStatLockState(statNum, statState)` — `UO.SetStatLockState(Any,Any)`
+
+**引数:** `statNum` (Any), `statState` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#helper-ab5aff54196d1699).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetStatLockState`](JA-Runtime-Helpers-0#helper-0ef80484f0dfc9e0): `bridge.SetStatLockState(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "setstatlockstate":
+
+                case "setstatstate": bridge.SetStatLockState(Arg(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-setstatstate"></a>
@@ -1077,7 +4920,7 @@ class ScriptScenario
 ### C# のシグネチャ
 
 ```csharp
-void UO.SetStatState(object? arg0, object? arg1);
+void UO.SetStatState(object? statNum, object? statState);
 ```
 
 特性モードへの変更を要求します。
@@ -1139,8 +4982,8 @@ UO.Print(Convert.ToString(UO.GetStatLockState(selector)));
 - しきい値 95.1 とモード 0/1/2 は例として示されています。 −1はモードを変更する前にチェックされます。書き込み後は、ローカル コピーのみが読み取られます。サーバーの応答を待っているわけではありません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var selector = 0;
     var before = UO.GetStatLockState(selector);
@@ -1164,7 +5007,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - すべてのヘルパー コードは Main の下に示されています。セレクターはスキル/特性を選択し、モードは記録モードを設定します。 ReadValue/ReadMode 元の番号を返します。 ApplyMode は引数をチェックし、アクションを実行しますが、値を返しません。読み取り例のUO.Wait(1000) は 2 つの画像を分離します。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1181,7 +5024,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         ApplyMode(0, 2);
         return null;
@@ -1205,6 +5048,34 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-setstatstate-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-setstatstate-uosetstatstatestatnum-statstate--uosetstatstateanyany"></a>
+#### `UO.SetStatState(statNum, statState)` — `UO.SetStatState(Any,Any)`
+
+**引数:** `statNum` (Any), `statState` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-D#helper-d00762d3636a1d0e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetStatLockState`](JA-Runtime-Helpers-0#helper-0ef80484f0dfc9e0): `bridge.SetStatLockState(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "setstatlockstate":
+
+                case "setstatstate": bridge.SetStatLockState(Arg(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1236,7 +5107,7 @@ int - 互換性のあるコード: 0=人間男性、1=人間女性、2=エルフ
 ### 動作
 
 - 受信済みのローカルデータを読み込みます。このリクエストはステータスをオープンせず、サーバーに更新の送信を強制しません。死亡、マップの遷移、またはオブジェクトの削除後、2 つの呼び出しの間で値が変化する可能性があります。
-- これらは読み取り関数です。結果を変数に代入すると、スナップショットが保存されます。キャラクターの特性は変わりません。名前では大文字と小文字が区別されません。必要な数の引数を指定して、示されている形式を正確に使用してください。
+- C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
 
 <a name="uo-sex-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -1277,8 +5148,8 @@ UO.Print("Sex: " + Convert.ToString(value));
 - 数値しきい値はスクリプト条件の例であり、新しいクライアントの制限ではありません。このフィールドには、上記のサーバー単位と制限が格納されます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.Sex();
     if (Truth(value == 4) || Truth(value == 5))
@@ -1335,6 +5206,31 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-sex-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-sex-uosex--uosex"></a>
+#### `UO.Sex()` — `UO.Sex()`
+
+**引数:** 引数はありません。
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#helper-a943393601a7ed0b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Sex`](JA-Runtime-Helpers-1#helper-1d76d6b205b0b213): `bridge.Sex`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "sex": return new InjectionValue(bridge.Sex);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1407,8 +5303,8 @@ UO.Print("Stam: " + Convert.ToString(value));
 - このフィールドに適用されたしきい値または計算が表示されます。条件内の数値は設定例であり、サーバーの制限ではありません。最大値で割る前に、その正性がチェックされます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.Stam();
     if (Truth(value < 15))
@@ -1464,6 +5360,31 @@ class ScriptScenario
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-stam-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-stam-uostam--uostam"></a>
+#### `UO.Stam()` — `UO.Stam()`
+
+**引数:** 引数はありません。
+
+**結果:** `dynamic` / `Any`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-C#helper-c9871fdc0f4a45d2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](JA-Runtime-Helpers-E#helper-eb1c328eaa78d880): `bridge.Stamina`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "stam": return new InjectionValue(bridge.Stamina);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1536,8 +5457,8 @@ UO.Print("Stamina: " + Convert.ToString(value));
 - このフィールドに適用されたしきい値または計算が表示されます。条件内の数値は設定例であり、サーバーの制限ではありません。最大値で割る前に、その正性がチェックされます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     var value = UO.Stamina();
     if (Truth(value < 15))
@@ -1593,6 +5514,36 @@ class ScriptScenario
     Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-stamina-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-stamina-uostamina--uostamina"></a>
+#### `UO.Stamina()` — `UO.Stamina()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Stamina]`](JA-Runtime-Helpers-6#helper-6e3f4347ce17cca1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](JA-Runtime-Helpers-E#helper-eb1c328eaa78d880): `bridge.Stamina`.
+
+呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.Stamina
+```
+
+**API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1689,7 +5640,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - minimum=80 は要件の一例であり、クライアントの制限ではありません。 AttributeAtLeast(最小) は欠落文字を拒否し、特性を 1 回読み取って bool: true または false (>= 最小の場合) を返します。論理的な意味は、特性自体ではなく、比較によって与えられます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1706,7 +5657,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(AttributeAtLeast(80)) == true))
         {
@@ -1735,6 +5686,31 @@ class ScriptScenario
 }
 ```
 
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-str-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-str-uostr--uostr"></a>
+#### `UO.Str()` — `UO.Str()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-9#helper-95a87c2c1cd4184f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Strength`](JA-Runtime-Helpers-1#helper-126cfe9679ef7bc9): `bridge.Strength`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "str": return new InjectionValue(bridge.Strength);
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
 ---
 
 <a name="uo-strength"></a>
@@ -1749,7 +5725,7 @@ class ScriptScenario
 int UO.Strength();
 ```
 
-キャラクターの現在のパワー（Strength、Convert.ToString）を読み取ります。
+キャラクターの現在のパワー（Strength、Str）を読み取ります。
 
 <a name="uo-strength-引数"></a>
 ### 引数
@@ -1769,7 +5745,7 @@ int — 現在のステータス ポイント、クライアント モデルの 
 - GetStr/GetInt/GetDex は ObjID を受け入れます。 PlayerMobile データは self でのみ利用可能です。別の serial - 0、ロードされた mobile であっても。他人の特性を置き換えたり推測したりすることはありません。
 - スクリプトによって待機をキャンセルする機能を備えたゲーム ストリームの読み取りを呼び出します。ステータスを問い合わせたり、ターゲットをオープンしたり、パケットを送信したり、特性を変更したり、遅延を追加したりしません。
 - 呼び出しごとに、ローカル データが新たに読み取られます。変数にはスナップショットが保存されます。個々の読み取りは異なるサーバー更新を受信する場合があります。ゼロ以外の結果は接続をテストしません。ゼロには値を指定することも、データを指定しないこともできます。
-- UO と同等の特性名。これがない場合は、大文字と小文字が区別されません: `Convert.ToString Strength GetStr GetStrength`。
+- C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。 `UO.Str()`, `UO.Strength()`, `UO.GetStr()`, `UO.GetStrength()`.
 
 <a name="uo-strength-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -1830,7 +5806,7 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 - minimum=80 は要件の一例であり、クライアントの制限ではありません。 AttributeAtLeast(最小) は欠落文字を拒否し、特性を 1 回読み取って bool: true または false (>= 最小の場合) を返します。論理的な意味は、特性自体ではなく、比較によって与えられます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1847,7 +5823,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(Truth(AttributeAtLeast(80)) == true))
         {
@@ -1875,6 +5851,36 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-strength-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-strength-uostrength--uostrength"></a>
+#### `UO.Strength()` — `UO.Strength()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Strength]`](JA-Runtime-Helpers-6#helper-6d2d251fa027ae36).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Strength`](JA-Runtime-Helpers-1#helper-126cfe9679ef7bc9): `bridge.Strength`.
+
+呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+() => bridge.Strength
+```
+
+**API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1944,8 +5950,8 @@ UO.Print(UO.TicksDead());
 - 各呼び出しで、bridge.Dead()!=0 および ticksDead==0 の場合、Timer() が保存されます。それ以外の場合は、前の ticksDead を返します。復活後、この方法ではフィールドはリセットされません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsDead()))
     {
@@ -1967,7 +5973,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - これは、観察された死亡時の最初の呼び出し TicksDead のマークであり、サーバー イベントの正確な時刻ではありません。最初の 10 分の 1 秒で、0 の値をリセットできます。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -1984,7 +5990,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         var before = UO.TicksDead();
         UO.Wait(500);
@@ -1993,6 +5999,42 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-ticksdead-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-ticksdead-uoticksdead--uoticksdead"></a>
+#### `UO.TicksDead()` — `UO.TicksDead()`
+
+**引数:** 引数はありません。
+
+**結果:** `int` / `Integer`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.TicksDead`](JA-Runtime-Helpers-4#helper-41d6f60b1ca1b7a9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dead`](JA-Runtime-Helpers-C#helper-c9210c4308db32c5): `bridge.Dead()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](JA-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+public int TicksDead()
+
+        {
+
+            if (bridge.Dead() != 0 && ticksDead == 0)
+
+                ticksDead = Timer();
+
+            return ticksDead;
+
+        }
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2140,7 +6182,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 1 つの切り替え要求に対して Main をキーに割り当てます。これは EnsureFlight ではありません: 飛行中にもう一度押すと着陸が要求されます。キーの繰り返しまたは 2 つの並列スクリプトで複数のリクエストを送信できます。ここにはリミッターは設置されていません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -2157,7 +6199,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         if (Truth(UO.Connected()) && !(Truth(UO.Dead())))
         {
@@ -2171,1342 +6213,27 @@ class ScriptScenario
 }
 ```
 
----
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-togglefly-コマンドの実装"></a>
+### コマンドの実装
 
-<a name="uo-undress"></a>
-## UO.Undress
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
 
-[Українська](UO-Topic-character-Part-4#uo-undress) · [Русский](RU-UO-Topic-character-Part-4#uo-undress) · [English](EN-UO-Topic-character-Part-4#uo-undress) · [Deutsch](DE-UO-Topic-character-Part-4#uo-undress) · [Français](FR-UO-Topic-character-Part-4#uo-undress) · [Italiano](IT-UO-Topic-character-Part-4#uo-undress) · [Español](ES-UO-Topic-character-Part-4#uo-undress) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-undress) · [日本語](JA-UO-Topic-character-Part-4#uo-undress) · [한국어](KO-UO-Topic-character-Part-4#uo-undress)
+<a name="uo-togglefly-uotogglefly--uotogglefly"></a>
+#### `UO.ToggleFly()` — `UO.ToggleFly()`
 
-<a name="uo-undress-c-のシグネチャ"></a>
-### C# のシグネチャ
+**引数:** 引数はありません。
 
-```csharp
-int UO.Undress();
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-2#helper-2e386a3a55928f91).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ToggleFly`](JA-Runtime-Helpers-B#helper-b22f68177b160b13): `bridge.ToggleFly()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "togglefly": bridge.ToggleFly(); return InjectionValue.Unit;
 ```
 
-レイヤー3,4,5,6,7,8,10,12,13,14,17,18,19,20,22,23,24から衣服と鎧を削除します。手、髪の毛、ひげ、バックパック、マウント、銀行には影響しません。
-
-<a name="uo-undress-引数"></a>
-### 引数
-
-パラメータはありません。
-
-<a name="uo-undress-戻り値"></a>
-### 戻り値
-
-数値フラグ int: 1 (条件が満たされた) - ローカル操作が受け入れられ、0 (条件が満たされていない) - 拒否。これはサーバーの確認、ID、数量ではありません。後でサーバーに障害が発生する可能性があります。回答後、実機を確認してください。
-
-コマンドの結果は数値フラグです。1 は条件が満たされたことを意味し、0 は条件が満たされていないことを意味します。 var result = command(...) の後、(result != 0) または (result == 0) を確認します。 1 回の呼び出しの結果を保存します。呼び出しを繰り返すと、アクションを再度実行したり、すでに変更された状態を読み取ることができます。
-
-<a name="uo-undress-動作"></a>
-### 動作
-
-- アイテムをロードし、フリーハンドでドラッグする必要があります。取り外す場合は、実際のバックパック self が必要です。スペアの GrabBag は使用されません。不明なもの、壊れたもの、不適切なものは拒否されます。他の人のアイテムは、UnequipItems から削除することはできません。セットはアトミックなトランザクションではありません。
-- EquipItems/UnequipItems は、受け入れられた操作の後、次の要素の前に DressSpeed を適用します。 Disarm/Undress - 各占有レイヤー後。キャリーが受け入れられた場合、引き出しはさらに DropDelay を尊重します。他のランタイムの同じ設定は変更されません。高速化はサーバーの制限をオーバーライドしません。
-- 不正な呼び出し形式、不明なレイヤー名、または数値に変換できない値により、0 ではなくスクリプト エラーが発生する可能性があります。機器のスナップショットには、すでにロードされているデータのみが含まれます。アシスタントでは、ChangeAndConfirm レイヤー=1 が右手です。別のこととして、実際のレイヤーを渡します。
-- 配列の場合、1 は、リストされたすべての操作が受け入れられることを意味します。拒否された場合は、0 が返されます。残りの要素は引き続き処理され、ロールバックは行われません。空の配列では、アクションなしで 1 が生成されます。 Disarm/Undress は、必要なレイヤーがすでに空の場合にも 1 を与えます。部分的な失敗は0を与えます。
-- [UO.EquipItems](JA-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](JA-UO-Topic-character-Part-4#uo-unequipitems) · [UO.DressSpeed](JA-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](JA-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](JA-UO-Topic-character-Part-3#uo-objatlayerex)
-
-<a name="uo-undress-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-undress-簡単な例"></a>
-#### 簡単な例
-
-このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
-
-1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
-
-```csharp
-var result = UO.Undress();
-UO.Print("Undress: " + Convert.ToString(result));
-```
-
-<a name="uo-undress-1-undress---選択された-1-つのアイテムまたはレイヤー---直接スクリプト"></a>
-#### 1。 Undress - 選択された 1 つのアイテムまたはレイヤー - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- まず、ゲーム内で適切なアイテムを選択します: lasttarget - その ID。 Equip/WearItem の例では、1 レイヤーにはオフハンド武器が必要です。 Unequip(1) は右手を削除します。 Disarm/Undress は独自の固定レイヤーで動作します。拒否後の自動再実行はありません。
-
-```csharp
-return UO.Undress();
-```
-
-<a name="uo-undress-2-undress---2-つの項目と保存済み-id---スクリプト関数"></a>
-#### 2。 Undress - 2 つの項目と保存済み ID - スクリプト関数
-
-**引数と実行の流れ：**
-
-- 装備方法は、0x0F5Eは剣の例、0x1B76は盾の例です。 FindType はバックパックに積まれているアイテムの中からそれらを探し、ASC は返されたヘックスをID に変換します。削除の場合、自身の現在のレイヤーが読み取られます。必要な項目が利用できない場合、スクリプトは終了します。アレイには 2 つの ID が格納されます。各項目は完全に転送されます。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var first = UO.ObjAtLayerEx(5, UO.Self());
-    var second = UO.ObjAtLayerEx(4, UO.Self());
-    if (Truth(first == 0) || Truth(second == 0))
-    {
-        return 0;
-    }
-
-    UO.AddObject("saved_first", first);
-    UO.AddObject("saved_second", second);
-    return UO.Undress();
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-undress-3-undress---待ち時間を制限した全機能---スクリプト-クラス"></a>
-#### 3。 Undress - 待ち時間を制限した全機能 - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- ChangeAndConfirm はコマンドを 1 回実行します。次に、100 ミリ秒の一時停止を挟んで、実際の状態を最大 20 回チェックします。 1 - チェックは予期した状態を確認しました。 0 - 失敗または待機期限が切れました。これはヘルパーの結果であり、新しい組み込みコマンドではありません。オペレーション自体の呼び出しにも時間がかかる場合があります。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        return ChangeAndConfirm();
-        return null;
-    }
-
-    dynamic ChangeAndConfirm()
-    {
-        if (!(Truth(UO.Undress())))
-        {
-            return 0;
-        }
-
-        dynamic[] layers = new dynamic[checked((int)(16) + 1)];
-        layers[0] = 3;
-        layers[1] = 4;
-        layers[2] = 5;
-        layers[3] = 6;
-        layers[4] = 7;
-        layers[5] = 8;
-        layers[6] = 10;
-        layers[7] = 12;
-        layers[8] = 13;
-        layers[9] = 14;
-        layers[10] = 17;
-        layers[11] = 18;
-        layers[12] = 19;
-        layers[13] = 20;
-        layers[14] = 22;
-        layers[15] = 23;
-        layers[16] = 24;
-        for (int attempt = (int)(1); attempt <= 20; attempt += (int)(1))
-        {
-            dynamic empty = true;
-            for (int i = (int)(0); i <= ArrayLength(layers) - 1; i += (int)(1))
-            {
-                if (Truth(UO.ObjAtLayerEx(layers[i], UO.Self()) != 0))
-                {
-                    empty = false;
-                }
-            }
-
-            if (Truth(empty))
-            {
-                return 1;
-            }
-
-            UO.Wait(100);
-        }
-
-        return 0;
-    }
-
-    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-unequip"></a>
-## UO.Unequip
-
-[Українська](UO-Topic-character-Part-4#uo-unequip) · [Русский](RU-UO-Topic-character-Part-4#uo-unequip) · [English](EN-UO-Topic-character-Part-4#uo-unequip) · [Deutsch](DE-UO-Topic-character-Part-4#uo-unequip) · [Français](FR-UO-Topic-character-Part-4#uo-unequip) · [Italiano](IT-UO-Topic-character-Part-4#uo-unequip) · [Español](ES-UO-Topic-character-Part-4#uo-unequip) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-unequip) · [日本語](JA-UO-Topic-character-Part-4#uo-unequip) · [한국어](KO-UO-Topic-character-Part-4#uo-unequip)
-
-<a name="uo-unequip-c-のシグネチャ"></a>
-### C# のシグネチャ
-
-```csharp
-int UO.Unequip(object? arg0);
-```
-
-指定されたレイヤーから自分のアイテムを自分のバックパックに削除します。
-
-<a name="uo-unequip-引数"></a>
-### 引数
-
-- `layer` - レイヤー番号。たとえば、1 - 右手、2 - 左手。 Equip と Unequip は、「Rhand」などのレイヤー名も受け入れます。 WearItem はナンバーレイヤーを使用します。レイヤーはアイテムのウェアラブルレイヤーと一致する必要があります。 graphic でも ID でもありません。
-- `Layer` - レイヤー番号。たとえば、1 - 右手、2 - 左手。 Equip と Unequip は、「Rhand」などのレイヤー名も受け入れます。 WearItem はナンバーレイヤーを使用します。レイヤーはアイテムのウェアラブルレイヤーと一致する必要があります。 graphic でも ID でもありません。
-
-<a name="uo-unequip-戻り値"></a>
-### 戻り値
-
-数値フラグ int: 1 (条件が満たされた) - ローカル操作が受け入れられ、0 (条件が満たされていない) - 拒否。これはサーバーの確認、ID、数量ではありません。後でサーバーに障害が発生する可能性があります。回答後、実機を確認してください。
-
-コマンドの結果は数値フラグです。1 は条件が満たされたことを意味し、0 は条件が満たされていないことを意味します。 var result = command(...) の後、(result != 0) または (result == 0) を確認します。 1 回の呼び出しの結果を保存します。呼び出しを繰り返すと、アクションを再度実行したり、すでに変更された状態を読み取ることができます。
-
-<a name="uo-unequip-動作"></a>
-### 動作
-
-- アイテムをロードし、フリーハンドでドラッグする必要があります。取り外す場合は、実際のバックパック self が必要です。スペアの GrabBag は使用されません。不明なもの、壊れたもの、不適切なものは拒否されます。他の人のアイテムは、UnequipItems から削除することはできません。セットはアトミックなトランザクションではありません。
-- EquipItems/UnequipItems は、受け入れられた操作の後、次の要素の前に DressSpeed を適用します。 Disarm/Undress - 各占有レイヤー後。キャリーが受け入れられた場合、引き出しはさらに DropDelay を尊重します。他のランタイムの同じ設定は変更されません。高速化はサーバーの制限をオーバーライドしません。
-- 不正な呼び出し形式、不明なレイヤー名、または数値に変換できない値により、0 ではなくスクリプト エラーが発生する可能性があります。機器のスナップショットには、すでにロードされているデータのみが含まれます。アシスタントでは、ChangeAndConfirm レイヤー=1 が右手です。別のこととして、実際のレイヤーを渡します。
-- [UO.EquipItems](JA-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](JA-UO-Topic-character-Part-4#uo-unequipitems) · [UO.DressSpeed](JA-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](JA-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](JA-UO-Topic-character-Part-3#uo-objatlayerex)
-
-<a name="uo-unequip-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-unequip-簡単な例"></a>
-#### 簡単な例
-
-このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
-
-1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
-
-```csharp
-var result = UO.Unequip(1);
-UO.Print("Unequip: " + Convert.ToString(result));
-```
-
-<a name="uo-unequip-1-unequip---選択された-1-つのアイテムまたはレイヤー---直接スクリプト"></a>
-#### 1。 Unequip - 選択された 1 つのアイテムまたはレイヤー - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- まず、ゲーム内で適切なアイテムを選択します: lasttarget - その ID。 Equip/WearItem の例では、1 レイヤーにはオフハンド武器が必要です。 Unequip(1) は右手を削除します。 Disarm/Undress は独自の固定レイヤーで動作します。拒否後の自動再実行はありません。
-
-```csharp
-return UO.Unequip(1);
-```
-
-<a name="uo-unequip-2-unequip---2-つの項目と保存済み-id---スクリプト関数"></a>
-#### 2。 Unequip - 2 つの項目と保存済み ID - スクリプト関数
-
-**引数と実行の流れ：**
-
-- 装備方法は、0x0F5Eは剣の例、0x1B76は盾の例です。 FindType はバックパックに積まれているアイテムの中からそれらを探し、ASC は返されたヘックスをID に変換します。削除の場合、自身の現在のレイヤーが読み取られます。必要な項目が利用できない場合、スクリプトは終了します。アレイには 2 つの ID が格納されます。各項目は完全に転送されます。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var first = UO.ObjAtLayerEx(1, UO.Self());
-    var second = UO.ObjAtLayerEx(2, UO.Self());
-    if (Truth(first == 0) || Truth(second == 0))
-    {
-        return 0;
-    }
-
-    UO.AddObject("saved_first", first);
-    UO.AddObject("saved_second", second);
-    var firstOk = UO.Unequip(1);
-    var secondOk = UO.Unequip(2);
-    return firstOk != 0 && secondOk != 0;
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-unequip-3-unequip---待ち時間を制限した全機能---スクリプト-クラス"></a>
-#### 3。 Unequip - 待ち時間を制限した全機能 - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- ChangeAndConfirm はコマンドを 1 回実行します。次に、100 ミリ秒の一時停止を挟んで、実際の状態を最大 20 回チェックします。 1 - チェックは予期した状態を確認しました。 0 - 失敗または待機期限が切れました。これはヘルパーの結果であり、新しい組み込みコマンドではありません。オペレーション自体の呼び出しにも時間がかかる場合があります。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var item = UO.ObjAtLayerEx(1, UO.Self());
-        return ChangeAndConfirm(1, item);
-        return null;
-    }
-
-    dynamic ChangeAndConfirm(dynamic layer, dynamic item)
-    {
-        if (Truth(item == 0))
-        {
-            return 0;
-        }
-
-        if (Truth(UO.ObjAtLayerEx(layer, UO.Self()) != item))
-        {
-            return 0;
-        }
-
-        if (!(Truth(UO.Unequip(layer))))
-        {
-            return 0;
-        }
-
-        for (int attempt = (int)(1); attempt <= 20; attempt += (int)(1))
-        {
-            if (Truth(UO.ObjAtLayerEx(layer, UO.Self()) == 0))
-            {
-                return 1;
-            }
-
-            UO.Wait(100);
-        }
-
-        return 0;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-unequipitems"></a>
-## UO.UnequipItems
-
-[Українська](UO-Topic-character-Part-4#uo-unequipitems) · [Русский](RU-UO-Topic-character-Part-4#uo-unequipitems) · [English](EN-UO-Topic-character-Part-4#uo-unequipitems) · [Deutsch](DE-UO-Topic-character-Part-4#uo-unequipitems) · [Français](FR-UO-Topic-character-Part-4#uo-unequipitems) · [Italiano](IT-UO-Topic-character-Part-4#uo-unequipitems) · [Español](ES-UO-Topic-character-Part-4#uo-unequipitems) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-unequipitems) · [日本語](JA-UO-Topic-character-Part-4#uo-unequipitems) · [한국어](KO-UO-Topic-character-Part-4#uo-unequipitems)
-
-<a name="uo-unequipitems-c-のシグネチャ"></a>
-### C# のシグネチャ
-
-```csharp
-dynamic UO.UnequipItems(object? arg0);
-```
-
-リストされた私物をバックパックに入れます。他の人のアイテムの ID は、同じレイヤーからあなたのアイテムを削除しません。
-
-<a name="uo-unequipitems-引数"></a>
-### 引数
-
-- `Items` - 必須の ID または項目の配列 ID。配列要素は数値または 16 進数値文字列です。単一の引数には、「lasttarget」/name AddObject も受け入れられます。配列の場合、インデックス 0 と 1 の 2 つの要素に対して変数宣言 items[1] を使用します。レイヤー番号やtypeではなく、物事が送信されます。
-
-<a name="uo-unequipitems-戻り値"></a>
-### 戻り値
-
-数値フラグ int: 1 (条件が満たされた) - ローカル操作が受け入れられ、0 (条件が満たされていない) - 拒否。これはサーバーの確認、ID、数量ではありません。後でサーバーに障害が発生する可能性があります。回答後、実機を確認してください。
-
-コマンドの結果は数値フラグです。1 は条件が満たされたことを意味し、0 は条件が満たされていないことを意味します。 var result = command(...) の後、(result != 0) または (result == 0) を確認します。 1 回の呼び出しの結果を保存します。呼び出しを繰り返すと、アクションを再度実行したり、すでに変更された状態を読み取ることができます。
-
-<a name="uo-unequipitems-動作"></a>
-### 動作
-
-- アイテムをロードし、フリーハンドでドラッグする必要があります。取り外す場合は、実際のバックパック self が必要です。スペアの GrabBag は使用されません。不明なもの、壊れたもの、不適切なものは拒否されます。他の人のアイテムは、UnequipItems から削除することはできません。セットはアトミックなトランザクションではありません。
-- EquipItems/UnequipItems は、受け入れられた操作の後、次の要素の前に DressSpeed を適用します。 Disarm/Undress - 各占有レイヤー後。キャリーが受け入れられた場合、引き出しはさらに DropDelay を尊重します。他のランタイムの同じ設定は変更されません。高速化はサーバーの制限をオーバーライドしません。
-- 不正な呼び出し形式、不明なレイヤー名、または数値に変換できない値により、0 ではなくスクリプト エラーが発生する可能性があります。機器のスナップショットには、すでにロードされているデータのみが含まれます。アシスタントでは、ChangeAndConfirm レイヤー=1 が右手です。別のこととして、実際のレイヤーを渡します。
-- 配列の場合、1 は、リストされたすべての操作が受け入れられることを意味します。拒否された場合は、0 が返されます。残りの要素は引き続き処理され、ロールバックは行われません。空の配列では、アクションなしで 1 が生成されます。 Disarm/Undress は、必要なレイヤーがすでに空の場合にも 1 を与えます。部分的な失敗は0を与えます。
-- [UO.EquipItems](JA-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](JA-UO-Topic-character-Part-4#uo-unequipitems) · [UO.DressSpeed](JA-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](JA-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](JA-UO-Topic-character-Part-3#uo-objatlayerex)
-
-<a name="uo-unequipitems-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-unequipitems-簡単な例"></a>
-#### 簡単な例
-
-このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
-
-1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
-
-```csharp
-object? result = UO.UnequipItems(UO.ObjAtLayerEx(1, "self"));
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
-
-<a name="uo-unequipitems-1-unequipitems---選択された-1-つのアイテムまたはレイヤー---直接スクリプト"></a>
-#### 1。 UnequipItems - 選択された 1 つのアイテムまたはレイヤー - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- まず、ゲーム内で適切なアイテムを選択します: lasttarget - その ID。 Equip/WearItem の例では、1 レイヤーにはオフハンド武器が必要です。 Unequip(1) は右手を削除します。 Disarm/Undress は独自の固定レイヤーで動作します。拒否後の自動再実行はありません。
-
-```csharp
-var item = Asc(UO.GetSerial("lasttarget"), 0);
-if (Truth(item == 0))
-{
-    return 0;
-}
-return UO.UnequipItems(item);
-
-int Asc(object? value, int fallback = 0) { string text = Convert.ToString(value) ?? ""; if (text.StartsWith("0x", StringComparison.OrdinalIgnoreCase)) return int.TryParse(text[2..], System.Globalization.NumberStyles.HexNumber, System.Globalization.CultureInfo.InvariantCulture, out int hex) ? hex : fallback; return int.TryParse(text, out int number) ? number : fallback; }
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-unequipitems-2-unequipitems---2-つの項目と保存済み-id---スクリプト関数"></a>
-#### 2。 UnequipItems - 2 つの項目と保存済み ID - スクリプト関数
-
-**引数と実行の流れ：**
-
-- 装備方法は、0x0F5Eは剣の例、0x1B76は盾の例です。 FindType はバックパックに積まれているアイテムの中からそれらを探し、ASC は返されたヘックスをID に変換します。削除の場合、自身の現在のレイヤーが読み取られます。必要な項目が利用できない場合、スクリプトは終了します。アレイには 2 つの ID が格納されます。各項目は完全に転送されます。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var first = UO.ObjAtLayerEx(1, UO.Self());
-    var second = UO.ObjAtLayerEx(2, UO.Self());
-    if (Truth(first == 0) || Truth(second == 0))
-    {
-        return 0;
-    }
-
-    UO.AddObject("saved_first", first);
-    UO.AddObject("saved_second", second);
-    dynamic[] items = new dynamic[checked((int)(1) + 1)];
-    items[0] = first;
-    items[1] = second;
-    return UO.UnequipItems(items);
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-unequipitems-3-unequipitems---待ち時間を制限した全機能---スクリプト-クラス"></a>
-#### 3。 UnequipItems - 待ち時間を制限した全機能 - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- ChangeAndConfirm はコマンドを 1 回実行します。次に、100 ミリ秒の一時停止を挟んで、実際の状態を最大 20 回チェックします。 1 - チェックは予期した状態を確認しました。 0 - 失敗または待機期限が切れました。これはヘルパーの結果であり、新しい組み込みコマンドではありません。オペレーション自体の呼び出しにも時間がかかる場合があります。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var item = Asc(UO.GetSerial("lasttarget"), 0);
-        if (Truth(item == 0))
-        {
-            return 0;
-        }
-
-        return ChangeAndConfirm(1, item);
-        return null;
-    }
-
-    dynamic ChangeAndConfirm(dynamic layer, dynamic item)
-    {
-        if (Truth(item == 0))
-        {
-            return 0;
-        }
-
-        if (Truth(UO.ObjAtLayerEx(layer, UO.Self()) != item))
-        {
-            return 0;
-        }
-
-        if (!(Truth(UO.UnequipItems(item))))
-        {
-            return 0;
-        }
-
-        for (int attempt = (int)(1); attempt <= 20; attempt += (int)(1))
-        {
-            if (Truth(UO.ObjAtLayerEx(layer, UO.Self()) == 0))
-            {
-                return 1;
-            }
-
-            UO.Wait(100);
-        }
-
-        return 0;
-    }
-
-    int Asc(object? value, int fallback = 0)
-    {
-        string text = Convert.ToString(value) ?? "";
-        if (text.StartsWith("0x", StringComparison.OrdinalIgnoreCase))
-            return int.TryParse(text[2..], System.Globalization.NumberStyles.HexNumber, System.Globalization.CultureInfo.InvariantCulture, out int hex) ? hex : fallback;
-        return int.TryParse(text, out int number) ? number : fallback;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-unsetarm"></a>
-## UO.UnsetArm
-
-[Українська](UO-Topic-character-Part-4#uo-unsetarm) · [Русский](RU-UO-Topic-character-Part-4#uo-unsetarm) · [English](EN-UO-Topic-character-Part-4#uo-unsetarm) · [Deutsch](DE-UO-Topic-character-Part-4#uo-unsetarm) · [Français](FR-UO-Topic-character-Part-4#uo-unsetarm) · [Italiano](IT-UO-Topic-character-Part-4#uo-unsetarm) · [Español](ES-UO-Topic-character-Part-4#uo-unsetarm) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-unsetarm) · [日本語](JA-UO-Topic-character-Part-4#uo-unsetarm) · [한국어](KO-UO-Topic-character-Part-4#uo-unsetarm)
-
-<a name="uo-unsetarm-c-のシグネチャ"></a>
-### C# のシグネチャ
-
-```csharp
-void UO.UnsetArm(object? arg0);
-```
-
-キャラクターの武装を解除せずに、名前付き武器セットのエントリを削除します。
-
-<a name="uo-unsetarm-引数"></a>
-### 引数
-
-- `name` — 「travel」や「battle」などのセットの文字列名。名前では大文字と小文字が区別されません。衣服と武器のセットは別々に保存されます。両方に同じ名前を使用できます。これは ID のものやファイル名ではありません。 SetDress のみが名前の不在を許可します。その場合、DressSavedSet/EquipDressSet に対して別のセットが記録されます。
-
-<a name="uo-unsetarm-戻り値"></a>
-### 戻り値
-
-void - 値なし。別の回線で電話してください。結果を割り当てたり、true と比較したりしないでください。保存および削除すると、機器ではなくエントリが変更されます。
-
-<a name="uo-unsetarm-動作"></a>
-### 動作
-
-- 服装: レイヤー3,4,5,6,7,8,10,12,13,14,17,18,19,20,22,23,24。武器: 1 と 2 のみ。髪、ひげ、バックパック、動物、銀行はこれらのセットには含まれません。
-- すでにロードされている特定のserial は独自のレイヤーに記録されます。同じ名前を再度保存すると、エントリが置き換えられます。空のレイヤーも意味があります。復元すると、対応する占有レイヤーが独自のバックパックに解放されます。したがって、完全に空のセットを保存すると、そのレイヤーからオブジェクトが削除されます。
-- セットは実行時の状態で保存されます。呼び出し自体はファイルを作成せず、セットが別のプロファイルまたは新しいランタイムに転送されることを保証しません。まず、目的のセットを使用済みの状態で保存します。クライアントの一般的な状態のロード/保存は別のメカニズムです。
-- 削除は、選択した名前の入力にのみ影響します。アイテムはキャラクター上に残り、他の名前や他のタイプのセットには影響しません。欠落しているエントリを再削除することは許容されます。 UnsetDress と UnsetArm には名前が必要です。
-- [UO.SetDress](JA-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](JA-UO-Topic-character#uo-dress) · [UO.DressSavedSet](JA-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](JA-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](JA-UO-Topic-character#uo-arm) · [UO.DressSpeed](JA-UO-Topic-character#uo-dressspeed)
-- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
-
-<a name="uo-unsetarm-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-unsetarm-簡単な例"></a>
-#### 簡単な例
-
-このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
-
-コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
-
-```csharp
-UO.Print("Calling UO.UnsetArm");
-UO.UnsetArm("battle");
-```
-
-<a name="uo-unsetarm-1直接使用---直接スクリプト"></a>
-#### 1。直接使用 - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- 指定したエントリのみが削除されます。衣服や武器は取り外しできません。
-
-```csharp
-UO.UnsetArm("battle");
-```
-
-<a name="uo-unsetarm-2名前とクエリモード---スクリプト関数"></a>
-#### 2。名前とクエリモード - スクリプト関数
-
-**引数と実行の流れ：**
-
-- 旅行と戦闘の名前は別々に削除されます。異なるタイプのセットの同じ名前は保持されます。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    UO.UnsetArm("travel");
-    UO.UnsetArm("battle");
-    return null;
-}
-```
-
-<a name="uo-unsetarm-3完全なヘルパー-スクリプト---スクリプト-クラス"></a>
-#### 3。完全なヘルパー スクリプト - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- CleanupSets は、2 つの固有名をクリーンアップするための完全に宣言されたプロシージャです。 prefix はファイル パスではなくエントリ名を生成します。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        CleanupSets("mine_");
-        return null;
-    }
-
-    void CleanupSets(dynamic prefix)
-    {
-        UO.UnsetArm(prefix + "travel");
-        UO.UnsetArm(prefix + "battle");
-    }
-}
-```
-
----
-
-<a name="uo-unsetdress"></a>
-## UO.UnsetDress
-
-[Українська](UO-Topic-character-Part-4#uo-unsetdress) · [Русский](RU-UO-Topic-character-Part-4#uo-unsetdress) · [English](EN-UO-Topic-character-Part-4#uo-unsetdress) · [Deutsch](DE-UO-Topic-character-Part-4#uo-unsetdress) · [Français](FR-UO-Topic-character-Part-4#uo-unsetdress) · [Italiano](IT-UO-Topic-character-Part-4#uo-unsetdress) · [Español](ES-UO-Topic-character-Part-4#uo-unsetdress) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-unsetdress) · [日本語](JA-UO-Topic-character-Part-4#uo-unsetdress) · [한국어](KO-UO-Topic-character-Part-4#uo-unsetdress)
-
-<a name="uo-unsetdress-c-のシグネチャ"></a>
-### C# のシグネチャ
-
-```csharp
-void UO.UnsetDress(object? arg0);
-```
-
-アイテムを削除せずに、名前付きの服のセットのエントリを削除します。
-
-<a name="uo-unsetdress-引数"></a>
-### 引数
-
-- `name` — 「travel」や「battle」などのセットの文字列名。名前では大文字と小文字が区別されません。衣服と武器のセットは別々に保存されます。両方に同じ名前を使用できます。これは ID のものやファイル名ではありません。 SetDress のみが名前の不在を許可します。その場合、DressSavedSet/EquipDressSet に対して別のセットが記録されます。
-
-<a name="uo-unsetdress-戻り値"></a>
-### 戻り値
-
-void - 値なし。別の回線で電話してください。結果を割り当てたり、true と比較したりしないでください。保存および削除すると、機器ではなくエントリが変更されます。
-
-<a name="uo-unsetdress-動作"></a>
-### 動作
-
-- 服装: レイヤー3,4,5,6,7,8,10,12,13,14,17,18,19,20,22,23,24。武器: 1 と 2 のみ。髪、ひげ、バックパック、動物、銀行はこれらのセットには含まれません。
-- すでにロードされている特定のserial は独自のレイヤーに記録されます。同じ名前を再度保存すると、エントリが置き換えられます。空のレイヤーも意味があります。復元すると、対応する占有レイヤーが独自のバックパックに解放されます。したがって、完全に空のセットを保存すると、そのレイヤーからオブジェクトが削除されます。
-- セットは実行時の状態で保存されます。呼び出し自体はファイルを作成せず、セットが別のプロファイルまたは新しいランタイムに転送されることを保証しません。まず、目的のセットを使用済みの状態で保存します。クライアントの一般的な状態のロード/保存は別のメカニズムです。
-- 削除は、選択した名前の入力にのみ影響します。アイテムはキャラクター上に残り、他の名前や他のタイプのセットには影響しません。欠落しているエントリを再削除することは許容されます。 UnsetDress と UnsetArm には名前が必要です。
-- [UO.SetDress](JA-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](JA-UO-Topic-character#uo-dress) · [UO.DressSavedSet](JA-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](JA-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](JA-UO-Topic-character#uo-arm) · [UO.DressSpeed](JA-UO-Topic-character#uo-dressspeed)
-- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
-
-<a name="uo-unsetdress-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-unsetdress-簡単な例"></a>
-#### 簡単な例
-
-このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
-
-コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
-
-```csharp
-UO.Print("Calling UO.UnsetDress");
-UO.UnsetDress("travel");
-```
-
-<a name="uo-unsetdress-1直接使用---直接スクリプト"></a>
-#### 1。直接使用 - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- 指定したエントリのみが削除されます。衣服や武器は取り外しできません。
-
-```csharp
-UO.UnsetDress("travel");
-```
-
-<a name="uo-unsetdress-2名前とクエリモード---スクリプト関数"></a>
-#### 2。名前とクエリモード - スクリプト関数
-
-**引数と実行の流れ：**
-
-- 旅行と戦闘の名前は別々に削除されます。異なるタイプのセットの同じ名前は保持されます。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    UO.UnsetDress("travel");
-    UO.UnsetDress("battle");
-    return null;
-}
-```
-
-<a name="uo-unsetdress-3完全なヘルパー-スクリプト---スクリプト-クラス"></a>
-#### 3。完全なヘルパー スクリプト - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- CleanupSets は、2 つの固有名をクリーンアップするための完全に宣言されたプロシージャです。 prefix はファイル パスではなくエントリ名を生成します。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        CleanupSets("mine_");
-        return null;
-    }
-
-    void CleanupSets(dynamic prefix)
-    {
-        UO.UnsetDress(prefix + "travel");
-        UO.UnsetDress(prefix + "battle");
-    }
-}
-```
-
----
-
-<a name="uo-useotherpaperdollscroll"></a>
-## UO.UseOtherPaperdollScroll
-
-[Українська](UO-Topic-character-Part-4#uo-useotherpaperdollscroll) · [Русский](RU-UO-Topic-character-Part-4#uo-useotherpaperdollscroll) · [English](EN-UO-Topic-character-Part-4#uo-useotherpaperdollscroll) · [Deutsch](DE-UO-Topic-character-Part-4#uo-useotherpaperdollscroll) · [Français](FR-UO-Topic-character-Part-4#uo-useotherpaperdollscroll) · [Italiano](IT-UO-Topic-character-Part-4#uo-useotherpaperdollscroll) · [Español](ES-UO-Topic-character-Part-4#uo-useotherpaperdollscroll) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-useotherpaperdollscroll) · [日本語](JA-UO-Topic-character-Part-4#uo-useotherpaperdollscroll) · [한국어](KO-UO-Topic-character-Part-4#uo-useotherpaperdollscroll)
-
-<a name="uo-useotherpaperdollscroll-c-のシグネチャ"></a>
-### C# のシグネチャ
-
-```csharp
-void UO.UseOtherPaperdollScroll(object? arg0);
-```
-
-ブリッジUseObject を介して指定された serial を使用し、通常はキャラクターのペーパードールを開きます。
-
-<a name="uo-useotherpaperdollscroll-引数"></a>
-### 引数
-
-- `id` — シリアル/ID オブジェクト: int、数値/16 進文字列、または確立されたエイリアス (例: "lasttarget")。これはgraphic/typeではありません。アクションを実行する前に、ロードされたオブジェクトを確認してください。
-- `ObjID` — シリアル/ID オブジェクト: int、数値/16 進文字列、または確立されたエイリアス (例: "lasttarget")。これはgraphic/typeではありません。アクションを実行する前に、ロードされたオブジェクトを確認してください。
-- `serialOrName` — シリアル/ID オブジェクト: int、数値/16 進文字列、または確立されたエイリアス (例: "lasttarget")。これはgraphic/typeではありません。アクションを実行する前に、ロードされたオブジェクトを確認してください。
-
-<a name="uo-useotherpaperdollscroll-戻り値"></a>
-### 戻り値
-
-void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
-
-<a name="uo-useotherpaperdollscroll-動作"></a>
-### 動作
-
-- ObjID は、ID スクロール ボタンではなく、キャラクターを指します。この呼び出しはペーパードール構造を読み取らず、それが開くのを待ちません。
-- Bridge はゲーム ストリームでリクエストを送信します。サーバールールが適用されます。確認を待つ組み込み機能はありません。
-
-<a name="uo-useotherpaperdollscroll-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-useotherpaperdollscroll-簡単な例"></a>
-#### 簡単な例
-
-このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
-
-コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
-
-```csharp
-UO.Print("Calling UO.UseOtherPaperdollScroll");
-UO.UseOtherPaperdollScroll(UO.GetSerial("lasttarget"));
-```
-
-<a name="uo-useotherpaperdollscroll-1直接呼び出し---直接スクリプト"></a>
-#### 1。直接呼び出し - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- ブリッジUseObject を介して指定された serial を使用し、通常はキャラクターのペーパードールを開きます。
-
-```csharp
-var id = UO.GetSerial("lasttarget");
-if (Truth(UO.Exists(id)))
-{
-    UO.UseOtherPaperdollScroll(id);
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-useotherpaperdollscroll-2明示的なオプション---スクリプト関数"></a>
-#### 2。明示的なオプション - スクリプト関数
-
-**引数と実行の流れ：**
-
-- ObjID は、ID スクロール ボタンではなく、キャラクターを指します。この呼び出しはペーパードール構造を読み取らず、それが開くのを待ちません。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var id = UO.GetSerial("self");
-    if (Truth(UO.Exists(id)))
-    {
-        UO.UseOtherPaperdollScroll(id);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-useotherpaperdollscroll-3完全なヘルパー関数---スクリプト-クラス"></a>
-#### 3。完全なヘルパー関数 - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- Bridge はゲーム ストリームでリクエストを送信します。サーバールールが適用されます。確認を待つ組み込み機能はありません。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        ApplyToLoaded(UO.GetSerial("lasttarget"));
-        return null;
-    }
-
-    void ApplyToLoaded(dynamic id)
-    {
-        if (Truth(UO.Exists(id)))
-        {
-            UO.UseOtherPaperdollScroll(id);
-        }
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-useselfpaperdollscroll"></a>
-## UO.UseSelfPaperdollScroll
-
-[Українська](UO-Topic-character-Part-4#uo-useselfpaperdollscroll) · [Русский](RU-UO-Topic-character-Part-4#uo-useselfpaperdollscroll) · [English](EN-UO-Topic-character-Part-4#uo-useselfpaperdollscroll) · [Deutsch](DE-UO-Topic-character-Part-4#uo-useselfpaperdollscroll) · [Français](FR-UO-Topic-character-Part-4#uo-useselfpaperdollscroll) · [Italiano](IT-UO-Topic-character-Part-4#uo-useselfpaperdollscroll) · [Español](ES-UO-Topic-character-Part-4#uo-useselfpaperdollscroll) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-useselfpaperdollscroll) · [日本語](JA-UO-Topic-character-Part-4#uo-useselfpaperdollscroll) · [한국어](KO-UO-Topic-character-Part-4#uo-useselfpaperdollscroll)
-
-<a name="uo-useselfpaperdollscroll-c-のシグネチャ"></a>
-### C# のシグネチャ
-
-```csharp
-void UO.UseSelfPaperdollScroll();
-```
-
-現在のキャラクターを使用し、通常はペーパードールを開きます。
-
-<a name="uo-useselfpaperdollscroll-引数"></a>
-### 引数
-
-パラメータはありません。
-
-<a name="uo-useselfpaperdollscroll-戻り値"></a>
-### 戻り値
-
-void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
-
-<a name="uo-useselfpaperdollscroll-動作"></a>
-### 動作
-
-- ExecuteClientApiCompatibility は、bridge.UseObject(bridge.Self) を呼び出します。 Paperdoll 要素を個別に読み取ったりクリックしたりする必要はありません。これは、self に対する通常のリクエスト UseObject です。
-- 例では、UO.Wait はスクリプトの一時停止のみを指定します。一時停止が終了しても、サーバーがリクエストを完了したことは証明されません。
-
-<a name="uo-useselfpaperdollscroll-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-useselfpaperdollscroll-簡単な例"></a>
-#### 簡単な例
-
-このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
-
-コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
-
-```csharp
-UO.Print("Calling UO.UseSelfPaperdollScroll");
-UO.UseSelfPaperdollScroll();
-```
-
-<a name="uo-useselfpaperdollscroll-1直接呼び出し---直接スクリプト"></a>
-#### 1。直接呼び出し - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- 現在のキャラクターを使用し、通常はペーパードールを開きます。
-
-```csharp
-UO.UseSelfPaperdollScroll();
-```
-
-<a name="uo-useselfpaperdollscroll-2明示的なオプション---スクリプト関数"></a>
-#### 2。明示的なオプション - スクリプト関数
-
-**引数と実行の流れ：**
-
-- ExecuteClientApiCompatibility は、bridge.UseObject(bridge.Self) を呼び出します。 Paperdoll 要素を個別に読み取ったりクリックしたりする必要はありません。これは、self に対する通常のリクエスト UseObject です。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    if (Truth(UO.Self() != 0))
-    {
-        UO.UseSelfPaperdollScroll();
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-useselfpaperdollscroll-3完全なヘルパー関数---スクリプト-クラス"></a>
-#### 3。完全なヘルパー関数 - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- 例では、UO.Wait はスクリプトの一時停止のみを指定します。一時停止が終了しても、サーバーがリクエストを完了したことは証明されません。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        UO.UseSelfPaperdollScroll();
-        UO.Wait(500);
-        UO.Print(UO.Name());
-        return null;
-    }
-}
-```
-
----
-
-<a name="uo-wearitem"></a>
-## UO.WearItem
-
-[Українська](UO-Topic-character-Part-4#uo-wearitem) · [Русский](RU-UO-Topic-character-Part-4#uo-wearitem) · [English](EN-UO-Topic-character-Part-4#uo-wearitem) · [Deutsch](DE-UO-Topic-character-Part-4#uo-wearitem) · [Français](FR-UO-Topic-character-Part-4#uo-wearitem) · [Italiano](IT-UO-Topic-character-Part-4#uo-wearitem) · [Español](ES-UO-Topic-character-Part-4#uo-wearitem) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-wearitem) · [日本語](JA-UO-Topic-character-Part-4#uo-wearitem) · [한국어](KO-UO-Topic-character-Part-4#uo-wearitem)
-
-<a name="uo-wearitem-c-のシグネチャ"></a>
-### C# のシグネチャ
-
-```csharp
-dynamic UO.WearItem(object? arg0, object? arg1);
-```
-
-選択したアイテムをキャラクターのナンバーレイヤーに装備します。
-
-<a name="uo-wearitem-引数"></a>
-### 引数
-
-- `layer` - レイヤー番号。たとえば、1 - 右手、2 - 左手。 Equip と Unequip は、「Rhand」などのレイヤー名も受け入れます。 WearItem はナンバーレイヤーを使用します。レイヤーはアイテムのウェアラブルレイヤーと一致する必要があります。 graphic でも ID でもありません。
-- `Layer` - レイヤー番号。たとえば、1 - 右手、2 - 左手。 Equip と Unequip は、「Rhand」などのレイヤー名も受け入れます。 WearItem はナンバーレイヤーを使用します。レイヤーはアイテムのウェアラブルレイヤーと一致する必要があります。 graphic でも ID でもありません。
-- ロードされた特定のものの `id` - ID: 整数、16 進文字列、「lasttarget」または名前 AddObject。これはtypeではありません。 0x0F5Eが最初にgraphicの剣を探し、IDがそれを入手する例。
-- ロードされた特定のものの `ObjID` - ID: 整数、16 進文字列、「lasttarget」または名前 AddObject。これはtypeではありません。 0x0F5Eが最初にgraphicの剣を探し、IDがそれを入手する例。
-
-<a name="uo-wearitem-戻り値"></a>
-### 戻り値
-
-数値フラグ int: 1 (条件が満たされた) - ローカル操作が受け入れられ、0 (条件が満たされていない) - 拒否。これはサーバーの確認、ID、数量ではありません。後でサーバーに障害が発生する可能性があります。回答後、実機を確認してください。
-
-コマンドの結果は数値フラグです。1 は条件が満たされたことを意味し、0 は条件が満たされていないことを意味します。 var result = command(...) の後、(result != 0) または (result == 0) を確認します。 1 回の呼び出しの結果を保存します。呼び出しを繰り返すと、アクションを再度実行したり、すでに変更された状態を読み取ることができます。
-
-<a name="uo-wearitem-動作"></a>
-### 動作
-
-- アイテムをロードし、フリーハンドでドラッグする必要があります。取り外す場合は、実際のバックパック self が必要です。スペアの GrabBag は使用されません。不明なもの、壊れたもの、不適切なものは拒否されます。他の人のアイテムは、UnequipItems から削除することはできません。セットはアトミックなトランザクションではありません。
-- EquipItems/UnequipItems は、受け入れられた操作の後、次の要素の前に DressSpeed を適用します。 Disarm/Undress - 各占有レイヤー後。キャリーが受け入れられた場合、引き出しはさらに DropDelay を尊重します。他のランタイムの同じ設定は変更されません。高速化はサーバーの制限をオーバーライドしません。
-- 不正な呼び出し形式、不明なレイヤー名、または数値に変換できない値により、0 ではなくスクリプト エラーが発生する可能性があります。機器のスナップショットには、すでにロードされているデータのみが含まれます。アシスタントでは、ChangeAndConfirm レイヤー=1 が右手です。別のこととして、実際のレイヤーを渡します。
-- [UO.EquipItems](JA-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](JA-UO-Topic-character-Part-4#uo-unequipitems) · [UO.DressSpeed](JA-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](JA-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](JA-UO-Topic-character-Part-3#uo-objatlayerex)
-
-<a name="uo-wearitem-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-wearitem-簡単な例"></a>
-#### 簡単な例
-
-このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
-
-```csharp
-int item = UO.LastTarget();
-if (item != 0)
-    UO.Print("Accepted flag: " + Convert.ToString(UO.WearItem(1, item)));
-```
-
-<a name="uo-wearitem-1-wearitem---選択された-1-つのアイテムまたはレイヤー---直接スクリプト"></a>
-#### 1。 WearItem - 選択された 1 つのアイテムまたはレイヤー - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- まず、ゲーム内で適切なアイテムを選択します: lasttarget - その ID。 Equip/WearItem の例では、1 レイヤーにはオフハンド武器が必要です。 Unequip(1) は右手を削除します。 Disarm/Undress は独自の固定レイヤーで動作します。拒否後の自動再実行はありません。
-
-```csharp
-var item = Asc(UO.GetSerial("lasttarget"), 0);
-if (Truth(item == 0))
-{
-    return 0;
-}
-return UO.WearItem(1, item);
-
-int Asc(object? value, int fallback = 0) { string text = Convert.ToString(value) ?? ""; if (text.StartsWith("0x", StringComparison.OrdinalIgnoreCase)) return int.TryParse(text[2..], System.Globalization.NumberStyles.HexNumber, System.Globalization.CultureInfo.InvariantCulture, out int hex) ? hex : fallback; return int.TryParse(text, out int number) ? number : fallback; }
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-wearitem-2-wearitem---2-つの項目と保存済み-id---スクリプト関数"></a>
-#### 2。 WearItem - 2 つの項目と保存済み ID - スクリプト関数
-
-**引数と実行の流れ：**
-
-- 装備方法は、0x0F5Eは剣の例、0x1B76は盾の例です。 FindType はバックパックに積まれているアイテムの中からそれらを探し、ASC は返されたヘックスをID に変換します。削除の場合、自身の現在のレイヤーが読み取られます。必要な項目が利用できない場合、スクリプトは終了します。アレイには 2 つの ID が格納されます。各項目は完全に転送されます。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var first = Asc(UO.FindType(0x0F5E, -1, "backpack"), 0);
-    var second = Asc(UO.FindType(0x1B76, -1, "backpack"), 0);
-    if (Truth(first == 0) || Truth(second == 0))
-    {
-        return 0;
-    }
-
-    UO.AddObject("saved_first", first);
-    UO.AddObject("saved_second", second);
-    var firstOk = UO.WearItem(1, first);
-    var secondOk = UO.WearItem(2, second);
-    return firstOk != 0 && secondOk != 0;
-    return null;
-}
-
-int Asc(object? value, int fallback = 0)
-{
-    string text = Convert.ToString(value) ?? "";
-    if (text.StartsWith("0x", StringComparison.OrdinalIgnoreCase))
-        return int.TryParse(text[2..], System.Globalization.NumberStyles.HexNumber, System.Globalization.CultureInfo.InvariantCulture, out int hex) ? hex : fallback;
-    return int.TryParse(text, out int number) ? number : fallback;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-wearitem-3-wearitem---待ち時間を制限した全機能---スクリプト-クラス"></a>
-#### 3。 WearItem - 待ち時間を制限した全機能 - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- ChangeAndConfirm はコマンドを 1 回実行します。次に、100 ミリ秒の一時停止を挟んで、実際の状態を最大 20 回チェックします。 1 - チェックは予期した状態を確認しました。 0 - 失敗または待機期限が切れました。これはヘルパーの結果であり、新しい組み込みコマンドではありません。オペレーション自体の呼び出しにも時間がかかる場合があります。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var item = Asc(UO.GetSerial("lasttarget"), 0);
-        if (Truth(item == 0))
-        {
-            return 0;
-        }
-
-        return ChangeAndConfirm(1, item);
-        return null;
-    }
-
-    dynamic ChangeAndConfirm(dynamic layer, dynamic item)
-    {
-        if (Truth(item == 0))
-        {
-            return 0;
-        }
-
-        if (!(Truth(UO.WearItem(layer, item))))
-        {
-            return 0;
-        }
-
-        for (int attempt = (int)(1); attempt <= 20; attempt += (int)(1))
-        {
-            if (Truth(UO.ObjAtLayerEx(layer, UO.Self()) == item))
-            {
-                return 1;
-            }
-
-            UO.Wait(100);
-        }
-
-        return 0;
-    }
-
-    int Asc(object? value, int fallback = 0)
-    {
-        string text = Convert.ToString(value) ?? "";
-        if (text.StartsWith("0x", StringComparison.OrdinalIgnoreCase))
-            return int.TryParse(text[2..], System.Globalization.NumberStyles.HexNumber, System.Globalization.CultureInfo.InvariantCulture, out int hex) ? hex : fallback;
-        return int.TryParse(text, out int number) ? number : fallback;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
----
-
-<a name="uo-weight"></a>
-## UO.Weight
-
-[Українська](UO-Topic-character-Part-4#uo-weight) · [Русский](RU-UO-Topic-character-Part-4#uo-weight) · [English](EN-UO-Topic-character-Part-4#uo-weight) · [Deutsch](DE-UO-Topic-character-Part-4#uo-weight) · [Français](FR-UO-Topic-character-Part-4#uo-weight) · [Italiano](IT-UO-Topic-character-Part-4#uo-weight) · [Español](ES-UO-Topic-character-Part-4#uo-weight) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-weight) · [日本語](JA-UO-Topic-character-Part-4#uo-weight) · [한국어](KO-UO-Topic-character-Part-4#uo-weight)
-
-<a name="uo-weight-c-のシグネチャ"></a>
-### C# のシグネチャ
-
-```csharp
-int UO.Weight();
-```
-
-キャラクターのステータスカウンター、つまり現在の石の重量を読み取ります。
-
-<a name="uo-weight-引数"></a>
-### 引数
-
-パラメータはありません。
-
-<a name="uo-weight-戻り値"></a>
-### 戻り値
-
-int — 現在の石の重量、クライアント モデルの 0..65535。 0 は、実際の値である場合もあれば、データがない場合もあれば、紛失または破壊されたプレーヤーである場合もあります。これは数量であり、bool、ID、type ではありません。1 は 1 単位を意味し、成功ではありません。このコマンドはオブジェクトを反復処理せず、配列を返しません。
-
-<a name="uo-weight-動作"></a>
-### 動作
-
-- このコマンドには引数はかかりません。上記の正確な署名を使用してください。
-- 現在の Player が存在し、破棄されていない場合、ゲーム スレッドの読み取りには Player.Weight がかかります。それ以外の場合は、0。装備はソートされず、ボーナスは再計算されず、ステータスは要求されず、更新を待つこともありません。現在のゴーストは破壊されたプレイヤーと同等ではありません。
-- Weight は、サーバーによって報告された石単位の総重量を読み取ります。身体、装備品、同封されているバッグの重量が金額に含まれるかどうかは、シャードのルールによって決まります。チームはコンテナ内を調べたり、アイテムの重量を合計したり、閉じたバッグを更新したりすることはありません。これは、個々のアイテムの Weight プロパティでも、アイテムの数でもありません。
-- CharacterStatus は更新前に必要な本体をチェックします。 Weight は独自の拡張ステータス、スロット - type 3、Luck - type 4、サーバー WeightMax - type 5 で利用可能です。オプションのカウンターのないコンパクト/古いパッケージは、以前のキャッシュを残します。新しいプレーヤーは最初から始まります。この呼び出しは、新しいステータスの受信を証明するものではありません。
-- RegisterCharacterGetterAliases は、欠落している引数なしの関数とフィールドのインライン名を追加します。既存の互換性ブランチは同じブリッジ フィールドを読み取ります。名前の大文字と小文字は重要ではありません。括弧のない組み込み関数は、変数によってオーバーライドされない場合、再度読み取られます。
-- 呼び出しごとに、ローカル データが新たに読み取られます。変数にはスナップショットが保存されます。個々の読み取りは異なるサーバー更新を受信する場合があります。ゼロ以外の結果は接続をテストしません。ゼロには値を指定することも、データを指定しないこともできます。
-
-<a name="uo-weight-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-weight-簡単な例"></a>
-#### 簡単な例
-
-このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
-
-1 回の呼び出し結果をジャーナルに表示します。数値は `bool` に変換されません。配列の場合は要素数を表示します。
-
-```csharp
-var result = UO.Weight();
-UO.Print("Weight: " + Convert.ToString(result));
-```
-
-<a name="uo-weight-1-display-saved-counter---direct-script"></a>
-#### 1。 Display saved counter - direct script
-
-**引数と実行の流れ：**
-
-- value には、それ自体の文字に対する引数なしの呼び出しが 1 つ格納されます。 Convert.ToString は、意味を変えずにログの番号をフォーマットします。
-
-```csharp
-var value = UO.Weight();
-UO.Print("Weight: " + Convert.ToString(value));
-```
-
-<a name="uo-weight-2変化の観察---スクリプト関数"></a>
-#### 2。変化の観察 - スクリプト関数
-
-**引数と実行の流れ：**
-
-- UO.Wait(500) は前後を 500 ミリ秒で区切ります。差は正、ゼロ、負のいずれかになります。暫定的な更新やキャラクターの変更はスキップされる場合があります。一時停止はその一例です。
-
-```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
-{
-    var before = UO.Weight();
-    await Delay(500);
-    var after = UO.Weight();
-    var difference = after - before;
-    UO.Print("Counter change: " + Convert.ToString(difference));
-    return null;
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-```
-
-<a name="uo-weight-3完全なヘルパー関数---スクリプト-クラス"></a>
-#### 3。完全なヘルパー関数 - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- CanCarry(追加) 石の重量が追加されます。 10 は一例であり、スタック数ではありません。マイナスのエクストラ、プレーヤーなし、または最大値 <= 0 を拒否し、現在の重量と制限を読み取り、エクストラ <= 最大値 - 現在の値で bool: true または false を返します。減算により、電流と余分なオーバーフローが回避されます。オーバーロードすると、extra=0であっても結果はfalseになります。これはローカルの評価であり、サーバーの解決策ではありません。読み取りはアトミックではないため、ゼロの重みが不明である可能性があります。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        if (Truth(Truth(CanCarry(10)) == true))
-        {
-            UO.Print("Local check passed");
-        }
-        else
-        {
-            UO.Print("Local check failed or data unavailable");
-        }
-
-        return null;
-    }
-
-    dynamic CanCarry(dynamic extra)
-    {
-        if (Truth(extra < 0) || Truth(UO.Self() == 0))
-        {
-            return false;
-        }
-
-        var current = UO.Weight();
-        var maximum = UO.MaxWeight();
-        if (Truth(maximum <= 0))
-        {
-            return false;
-        }
-
-        return extra <= maximum - current;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

@@ -287,21 +287,21 @@ Reads, filters or emits speech/journal data through the registered ClassicUO run
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-waitingforjournaltext"></a>
-### [UO.WaitingForJournalText](KO-UO-Topic-journal#uo-waitingforjournaltext)
+### [UO.WaitingForJournalText](KO-UO-Topic-journal-Part-2#uo-waitingforjournaltext)
 
 [Journal](KO-UO-Topic-journal)
 
 Scans retained journal entries whose `JournalTimer(index)` timestamp is at or after `startTime`, newest first, and waits up to `maxDelay` for a match. Pipe-separated alternatives are checked in order. A successful match stores both the journal line index and the zero-based alternative ID used by `GetFoundedText*`/`FoundedParamId`.
 
 <a id="api-uo-waitjournalline"></a>
-### [UO.WaitJournalLine](KO-UO-Topic-journal#uo-waitjournalline)
+### [UO.WaitJournalLine](KO-UO-Topic-journal-Part-2#uo-waitjournalline)
 
 [Journal](KO-UO-Topic-journal)
 
 시간 초과가 발생할 때까지 로그에서 일치하는 항목을 기다립니다. 통화 중에는 초기 시간 제한이 고정되어 있으며 폴링 중에는 이동하지 않습니다. 시스템 양식은 시스템 기록을 추가로 필터링합니다. 더 자세히 읽으려면 찾은 문자열의 결과를 사용하여 대기가 일치로 끝나는지 확인하세요.
 
 <a id="api-uo-waitjournallinesystem"></a>
-### [UO.WaitJournalLineSystem](KO-UO-Topic-journal#uo-waitjournallinesystem)
+### [UO.WaitJournalLineSystem](KO-UO-Topic-journal-Part-2#uo-waitjournallinesystem)
 
 [Journal](KO-UO-Topic-journal)
 

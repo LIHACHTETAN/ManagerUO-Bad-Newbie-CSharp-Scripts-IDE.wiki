@@ -287,21 +287,21 @@ Reads, filters or emits speech/journal data through the registered ClassicUO run
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-waitingforjournaltext"></a>
-### [UO.WaitingForJournalText](FR-UO-Topic-journal#uo-waitingforjournaltext)
+### [UO.WaitingForJournalText](FR-UO-Topic-journal-Part-2#uo-waitingforjournaltext)
 
 [Journal](FR-UO-Topic-journal)
 
 Scans retained journal entries whose `JournalTimer(index)` timestamp is at or after `startTime`, newest first, and waits up to `maxDelay` for a match. Pipe-separated alternatives are checked in order. A successful match stores both the journal line index and the zero-based alternative ID used by `GetFoundedText*`/`FoundedParamId`.
 
 <a id="api-uo-waitjournalline"></a>
-### [UO.WaitJournalLine](FR-UO-Topic-journal#uo-waitjournalline)
+### [UO.WaitJournalLine](FR-UO-Topic-journal-Part-2#uo-waitjournalline)
 
 [Journal](FR-UO-Topic-journal)
 
 Attend une correspondance dans le journal jusqu'à ce que le délai d'attente se produise. Le délai initial est fixé lors de l'appel et ne bouge pas pendant le scrutin. Le formulaire système filtre en outre les enregistrements système. Pour une lecture plus approfondie, utilisez le résultat de la chaîne trouvée et vérifiez que l'attente se termine par une correspondance.
 
 <a id="api-uo-waitjournallinesystem"></a>
-### [UO.WaitJournalLineSystem](FR-UO-Topic-journal#uo-waitjournallinesystem)
+### [UO.WaitJournalLineSystem](FR-UO-Topic-journal-Part-2#uo-waitjournallinesystem)
 
 [Journal](FR-UO-Topic-journal)
 

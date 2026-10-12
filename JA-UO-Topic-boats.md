@@ -53,7 +53,7 @@ UO.StopBoat();
 ### C# のシグネチャ
 
 ```csharp
-void UO.MoveBoat(object? arg0, object? arg1);
+void UO.MoveBoat(object? direction, object? speed);
 ```
 
 ボートの方向と速度を要求します。
@@ -61,8 +61,8 @@ void UO.MoveBoat(object? arg0, object? arg1);
 <a name="uo-moveboat-引数"></a>
 ### 引数
 
-- `Direction` - int、下位 3 ビットは方向 0..7: N、NE、E、SE、S、SW、W、NW を指定します。
-- `Speed` - int、0..255 に制限され、byte に削減されます。 0—停止リクエスト。セル/秒単位の速度ではなく、プロトコル コード。
+- `direction` - int、下位 3 ビットは方向 0..7: N、NE、E、SE、S、SW、W、NW を指定します。
+- `speed` - int、0..255 に制限され、byte に削減されます。 0—停止リクエスト。セル/秒単位の速度ではなく、プロトコル コード。
 
 <a name="uo-moveboat-戻り値"></a>
 ### 戻り値
@@ -111,8 +111,8 @@ UO.MoveBoat(0, 1);
 - Bridge.MoveBoat は BoatMovingManager.MoveRequest((Direction)(方向&7)、クランプ(速度,0,255))を呼び出します。現在のボートおよび制御権はクライアント/サーバーによって決定されます。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     UO.MoveBoat(2, 1);
     UO.Wait(500);
@@ -129,7 +129,7 @@ async Task<object?> RunScenarioAsync()
 - パスファインダーを介してキャラクターを移動したり、ステップを待機したり、ボートの座標を返したりしません。サーバーがリクエストを拒否する可能性があります。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -146,13 +146,39 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.MoveBoat(0, 0);
         return null;
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-moveboat-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-moveboat-uomoveboatdirection-speed--uomoveboatanyany"></a>
+#### `UO.MoveBoat(direction, speed)` — `UO.MoveBoat(Any,Any)`
+
+**引数:** `direction` (Any), `speed` (Any)
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-7#helper-7779ba0956bfcc20).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MoveBoat`](JA-Runtime-Helpers-3#helper-325b0fc7a7004202): `bridge.MoveBoat(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "moveboat": bridge.MoveBoat(Arg(0), Arg(1)); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -222,8 +248,8 @@ UO.StopBoat();
 - StopBoat は、Player.Direction (または Player なしの北)、speed=0 を指定して BoatMovingManager.MoveRequest を呼び出します。このリクエストはボートのサーバー位置を返しません。
 
 ```csharp
-return await RunScenarioAsync();
-async Task<object?> RunScenarioAsync()
+return  RunScenario();
+ object? RunScenario()
 {
     if (Truth(UO.IsOnline()))
     {
@@ -244,7 +270,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 - 例では、UO.Wait はスクリプトの一時停止のみを指定します。一時停止が終了しても、サーバーがリクエストを完了したことは証明されません。
 
 ```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
 class ScriptScenario
 {
     private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
@@ -261,7 +287,7 @@ class ScriptScenario
         Checkpoint = checkpoint;
     }
 
-    async public Task<object?> RunScenarioAsync()
+     public object? RunScenario()
     {
         UO.StopBoat();
         UO.Wait(250);
@@ -270,3 +296,28 @@ class ScriptScenario
     }
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+<a name="uo-stopboat-コマンドの実装"></a>
+### コマンドの実装
+
+C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
+
+<a name="uo-stopboat-uostopboat--uostopboat"></a>
+#### `UO.StopBoat()` — `UO.StopBoat()`
+
+**引数:** 引数はありません。
+
+**結果:** `void` / `Unit`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-E#helper-e460f47bf939d01c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopBoat`](JA-Runtime-Helpers-3#helper-37051420ade6521c): `bridge.StopBoat()`.
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+case "stopboat": bridge.StopBoat(); return InjectionValue.Unit;
+```
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

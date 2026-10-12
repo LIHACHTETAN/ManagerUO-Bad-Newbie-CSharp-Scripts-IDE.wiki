@@ -21,14 +21,14 @@ Restituisce la coordinata X di un oggetto o mobile con l'ObjID specificato.
 Restituisce la coordinata Y di un oggetto o mobile con l'ObjID specificato.
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](IT-UO-Topic-character-Part-2#uo-getyellowbar)
+### [UO.GetYellowBar](IT-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [Carattere](IT-UO-Topic-character)
 
 Restituisce 1 se il personaggio caricato ha un flag giallo sulla barra della salute impostato (IsYellowHits), 0 altrimenti. Si tratta di un flag del client e non di una prova indipendente dell'invulnerabilità del server.
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](IT-UO-Topic-world-geometry#uo-getz)
+### [UO.GetZ](IT-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 

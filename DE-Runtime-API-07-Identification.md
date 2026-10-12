@@ -35,7 +35,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
 
 <a id="api-uo-getsex"></a>
-### [UO.GetSex](DE-UO-Topic-character-Part-2#uo-getsex)
+### [UO.GetSex](DE-UO-Topic-character-Part-3#uo-getsex)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -56,7 +56,7 @@ Ermöglicht ohne Argument die lokale Ausrichtung zur Auswahl eines geladenen Geg
 Protokolliert die Farbe des Objekts im Hexadezimalformat 0xHHHH. Ohne Argument wird lasttarget verwendet; Es gibt keinen Rückgabewert.
 
 <a id="api-uo-race"></a>
-### [UO.Race](DE-UO-Topic-character-Part-3#uo-race)
+### [UO.Race](DE-UO-Topic-character-Part-4#uo-race)
 
 [Charakter](DE-UO-Topic-character)
 

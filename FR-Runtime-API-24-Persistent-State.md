@@ -462,14 +462,14 @@ Renvoie la valeur de la variable globale EasyUO par son numéro d'index.
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-getflying"></a>
-### [UO.GetFlying](FR-UO-Topic-character#uo-getflying)
+### [UO.GetFlying](FR-UO-Topic-character-Part-2#uo-getflying)
 
 [Personnage](FR-UO-Topic-character)
 
 Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
 
 <a id="api-uo-getfrozen"></a>
-### [UO.GetFrozen](FR-UO-Topic-character#uo-getfrozen)
+### [UO.GetFrozen](FR-UO-Topic-character-Part-2#uo-getfrozen)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -595,14 +595,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Renvoie un paramètre de l'objet (par défaut - le personnage du joueur) - s'il est en cours d'exécution.
 
 <a id="api-uo-getstatlockstate"></a>
-### [UO.GetStatLockState](FR-UO-Topic-character-Part-2#uo-getstatlockstate)
+### [UO.GetStatLockState](FR-UO-Topic-character-Part-3#uo-getstatlockstate)
 
 [Personnage](FR-UO-Topic-character)
 
 Renvoie l'état de verrouillage de la caractéristique spécifiée.
 
 <a id="api-uo-getstr"></a>
-### [UO.GetStr](FR-UO-Topic-character-Part-2#uo-getstr)
+### [UO.GetStr](FR-UO-Topic-character-Part-3#uo-getstr)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -616,7 +616,7 @@ Reads Strength from `PlayerMobile`. `UO.GetStr()` is equivalent to reading the a
 Renvoie la hauteur moyenne de la surface (Z) des tuiles de paysage à un point de carte spécifié.
 
 <a id="api-uo-gettitle"></a>
-### [UO.GetTitle](FR-UO-Topic-character-Part-2#uo-gettitle)
+### [UO.GetTitle](FR-UO-Topic-character-Part-3#uo-gettitle)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -735,7 +735,7 @@ Convertit 32-bit serial en notation littérale de base 26 (A=0). Serial=0 donne 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-int"></a>
-### [UO.Int](FR-UO-Topic-character-Part-2#uo-int)
+### [UO.Int](FR-UO-Topic-character-Part-3#uo-int)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -861,7 +861,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Renvoie le nom du locuteur de la dernière entrée de journal trouvée.
 
 <a id="api-uo-losoptions"></a>
-### [UO.LOSOptions](FR-UO-Topic-world-geometry#uo-losoptions)
+### [UO.LOSOptions](FR-UO-Topic-world-geometry-Part-2#uo-losoptions)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
@@ -896,14 +896,14 @@ Modifie le corps de votre personnage selon le type spécifié.
 Produit du texte sur le serveur.
 
 <a id="api-uo-opendoor"></a>
-### [UO.OpenDoor](FR-UO-Topic-movement#uo-opendoor)
+### [UO.OpenDoor](FR-UO-Topic-movement-Part-2#uo-opendoor)
 
 [Mouvement](FR-UO-Topic-movement)
 
 Envoie une demande au serveur pour ouvrir la porte au personnage.
 
 <a id="api-uo-paralyzed"></a>
-### [UO.Paralyzed](FR-UO-Topic-character-Part-3#uo-paralyzed)
+### [UO.Paralyzed](FR-UO-Topic-character-Part-4#uo-paralyzed)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -938,7 +938,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-picking"></a>
-### [UO.Picking](FR-UO-Topic-items#uo-picking)
+### [UO.Picking](FR-UO-Topic-items-Part-2#uo-picking)
 
 [Objets](FR-UO-Topic-items)
 
@@ -952,21 +952,21 @@ Renvoie 1 si le curseur du client tient un élément sélectionné, 0 sinon. Il 
 Lit le fichier WAV de manière asynchrone.
 
 <a id="api-uo-predictedx"></a>
-### [UO.PredictedX](FR-UO-Topic-movement#uo-predictedx)
+### [UO.PredictedX](FR-UO-Topic-movement-Part-2#uo-predictedx)
 
 [Mouvement](FR-UO-Topic-movement)
 
 Renvoie la coordonnée X prédite d'un personnage en fonction de la trajectoire de mouvement actuelle.
 
 <a id="api-uo-predictedy"></a>
-### [UO.PredictedY](FR-UO-Topic-movement#uo-predictedy)
+### [UO.PredictedY](FR-UO-Topic-movement-Part-2#uo-predictedy)
 
 [Mouvement](FR-UO-Topic-movement)
 
 Renvoie la coordonnée Y prédite d'un personnage en fonction de la trajectoire de mouvement actuelle.
 
 <a id="api-uo-predictedz"></a>
-### [UO.PredictedZ](FR-UO-Topic-movement#uo-predictedz)
+### [UO.PredictedZ](FR-UO-Topic-movement-Part-2#uo-predictedz)
 
 [Mouvement](FR-UO-Topic-movement)
 
@@ -1022,7 +1022,7 @@ Envoie une demande pour renommer le personnage mobile en newName. Le serveur dé
 Envoie une demande au serveur pour renommer le mobile spécifié.
 
 <a id="api-uo-requeststats"></a>
-### [UO.RequestStats](FR-UO-Topic-character-Part-3#uo-requeststats)
+### [UO.RequestStats](FR-UO-Topic-character-Part-4#uo-requeststats)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -1232,7 +1232,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Renvoie l’étiquette Timer stockée en dixièmes de seconde. Dans cette implémentation, il est mis à jour notamment lorsque la vérification Move() réussit. Il ne s'agit pas d'un compteur d'images d'animation distinct.
 
 <a id="api-uo-ticksuse"></a>
-### [UO.TicksUse](FR-UO-Topic-items#uo-ticksuse)
+### [UO.TicksUse](FR-UO-Topic-items-Part-2#uo-ticksuse)
 
 [Objets](FR-UO-Topic-items)
 
@@ -1246,7 +1246,7 @@ Renvoie l'étiquette stockée UO.Timer pour appliquer l'objet. L'unité est le d
 Change le mode de vol du personnage Gargouille.
 
 <a id="api-uo-unsetarm"></a>
-### [UO.UnsetArm](FR-UO-Topic-character-Part-4#uo-unsetarm)
+### [UO.UnsetArm](FR-UO-Topic-character-Part-5#uo-unsetarm)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -1260,14 +1260,14 @@ Supprime l'ensemble d'armes stocké Name de la mémoire.
 Réinitialise le "sac de capture" actuel.
 
 <a id="api-uo-usefromground"></a>
-### [UO.UseFromGround](FR-UO-Topic-items#uo-usefromground)
+### [UO.UseFromGround](FR-UO-Topic-items-Part-2#uo-usefromground)
 
 [Objets](FR-UO-Topic-items)
 
 Recherche un objet du type et de la couleur spécifiés sur le sol, puis double-clique dessus.
 
 <a id="api-uo-useotherpaperdollscroll"></a>
-### [UO.UseOtherPaperdollScroll](FR-UO-Topic-character-Part-4#uo-useotherpaperdollscroll)
+### [UO.UseOtherPaperdollScroll](FR-UO-Topic-character-Part-5#uo-useotherpaperdollscroll)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -1288,7 +1288,7 @@ Compatibility query for proxy mode. The current ClassicUO/C# embedded runtime do
 Replays the command and typed arguments stored by the `UO.SetRec()` recorder through the same legacy compatibility dispatcher. Replay does not consume the recording, so the same action can be executed repeatedly. If no valid recording exists, `UO.UseRec()` performs no action and reports the missing recording in a connected client.
 
 <a id="api-uo-useselfpaperdollscroll"></a>
-### [UO.UseSelfPaperdollScroll](FR-UO-Topic-character-Part-4#uo-useselfpaperdollscroll)
+### [UO.UseSelfPaperdollScroll](FR-UO-Topic-character-Part-5#uo-useselfpaperdollscroll)
 
 [Personnage](FR-UO-Topic-character)
 

@@ -14,7 +14,7 @@ Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos indepe
 Devuelve la ruta completa al archivo de script con índice ScriptIndex.
 
 <a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](ES-UO-Topic-movement#uo-newmovexy)
+### [UO.NewMoveXY](ES-UO-Topic-movement-Part-2#uo-newmovexy)
 
 [Movimiento](ES-UO-Topic-movement)
 

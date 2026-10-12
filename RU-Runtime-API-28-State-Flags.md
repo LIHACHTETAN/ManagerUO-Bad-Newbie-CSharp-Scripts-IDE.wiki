@@ -49,7 +49,7 @@
 Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](RU-UO-Topic-character-Part-2#uo-hidden)
+### [UO.Hidden](RU-UO-Topic-character-Part-3#uo-hidden)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -84,14 +84,14 @@
 мобайл is poisoned, false otherwise.
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](RU-UO-Topic-character-Part-3#uo-poison)
+### [UO.Poison](RU-UO-Topic-character-Part-4#uo-poison)
 
 [Персонаж](RU-UO-Topic-character)
 
 Применяет Skill Poisoning к бутылке яда и обьекту.
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](RU-UO-Topic-character-Part-3#uo-poisoned)
+### [UO.Poisoned](RU-UO-Topic-character-Part-4#uo-poisoned)
 
 [Персонаж](RU-UO-Topic-character)
 

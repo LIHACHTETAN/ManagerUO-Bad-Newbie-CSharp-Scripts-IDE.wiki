@@ -49,7 +49,7 @@
 讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](ZH-TW-UO-Topic-character-Part-2#uo-hidden)
+### [UO.Hidden](ZH-TW-UO-Topic-character-Part-3#uo-hidden)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -84,14 +84,14 @@
 手機中毒，否則false。
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](ZH-TW-UO-Topic-character-Part-3#uo-poison)
+### [UO.Poison](ZH-TW-UO-Topic-character-Part-4#uo-poison)
 
 [人物](ZH-TW-UO-Topic-character)
 
 對毒瓶和物品施加技能中毒。
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](ZH-TW-UO-Topic-character-Part-3#uo-poisoned)
+### [UO.Poisoned](ZH-TW-UO-Topic-character-Part-4#uo-poisoned)
 
 [人物](ZH-TW-UO-Topic-character)
 

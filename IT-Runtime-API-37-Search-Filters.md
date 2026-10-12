@@ -77,7 +77,7 @@ Cancella l'elenco dei messaggi di registro ignorati popolato tramite AddJournalI
 Rimuove le proprietà specificate dal set da ignorare specificato per la ricerca.
 
 <a id="api-uo-getignorelist"></a>
-### [UO.GetIgnoreList](IT-UO-Topic-search#uo-getignorelist)
+### [UO.GetIgnoreList](IT-UO-Topic-search-Part-2#uo-getignorelist)
 
 [Cerca](IT-UO-Topic-search)
 

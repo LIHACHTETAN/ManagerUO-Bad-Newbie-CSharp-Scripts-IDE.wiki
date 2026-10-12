@@ -49,7 +49,7 @@
 現在のキャラクター/クライアントの状態またはランタイムの登録値を読み取ります。タイプは署名で指定されます。書き込むには、適切な Set メソッドが登録されている場合はそれを使用します。
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](JA-UO-Topic-character-Part-2#uo-hidden)
+### [UO.Hidden](JA-UO-Topic-character-Part-3#uo-hidden)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -84,14 +84,14 @@
 携帯電話は汚染されています。そうでない場合は、false です。
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](JA-UO-Topic-character-Part-3#uo-poison)
+### [UO.Poison](JA-UO-Topic-character-Part-4#uo-poison)
 
 [キャラクター](JA-UO-Topic-character)
 
 毒瓶とオブジェクトにスキル毒を適用します。
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](JA-UO-Topic-character-Part-3#uo-poisoned)
+### [UO.Poisoned](JA-UO-Topic-character-Part-4#uo-poisoned)
 
 [キャラクター](JA-UO-Topic-character)
 

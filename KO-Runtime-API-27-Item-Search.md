@@ -63,49 +63,49 @@ FindType , FindTypeEx 또는 FindTypesArrayEx 에 대한 마지막 호출 이후
 런타임 상태에서 생성된 명명된 목록을 확인한 다음 FindType/FindNotoriety에서 사용하는 것과 동일한 검색 코어를 실행합니다. 목록 이름은 숫자 type string로 처리되지 않습니다.
 
 <a id="api-uo-findman"></a>
-### [UO.FindMan](KO-UO-Topic-search#uo-findman)
+### [UO.FindMan](KO-UO-Topic-search-Part-2#uo-findman)
 
 [검색](KO-UO-Topic-search)
 
 Scans loaded mobiles only and applies notoriety, distance, nearest, Z/body/color/self and Ignore filters supported by the selected overload.
 
 <a id="api-uo-findnotoriety"></a>
-### [UO.FindNotoriety](KO-UO-Topic-search#uo-findnotoriety)
+### [UO.FindNotoriety](KO-UO-Topic-search-Part-2#uo-findnotoriety)
 
 [검색](KO-UO-Topic-search)
 
 Scans loaded World.Mobiles using the real Mobile.Notoriety field, body/type, distance/Z and Ignore rules. The registered result uses first-match semantics unless nearest ordering is requested.
 
 <a id="api-uo-findquantity"></a>
-### [UO.FindQuantity](KO-UO-Topic-search#uo-findquantity)
+### [UO.FindQuantity](KO-UO-Topic-search-Part-2#uo-findquantity)
 
 [검색](KO-UO-Topic-search)
 
 발견된 마지막 항목의 스택 크기(개수)를 반환합니다.
 
 <a id="api-uo-findtype"></a>
-### [UO.FindType](KO-UO-Topic-search#uo-findtype)
+### [UO.FindType](KO-UO-Topic-search-Part-2#uo-findtype)
 
 [검색](KO-UO-Topic-search)
 
 요청된 type/color/container 및 선택적 거리/악명/가장 가까운 필터에 대해 공유 검색 코어를 실행합니다. Ignore, FindDistance 및 FindVertical은 오버로드가 명시적으로 대체되지 않는 경우 존중됩니다.
 
 <a id="api-uo-findtypeex"></a>
-### [UO.FindTypeEx](KO-UO-Topic-search#uo-findtypeex)
+### [UO.FindTypeEx](KO-UO-Topic-search-Part-2#uo-findtypeex)
 
 [검색](KO-UO-Topic-search)
 
 지정된 컨테이너에서 지정된 유형 ObjType 및 색상 Color 를 가진 객체를 검색합니다.
 
 <a id="api-uo-findvertical"></a>
-### [UO.FindVertical](KO-UO-Topic-search#uo-findvertical)
+### [UO.FindVertical](KO-UO-Topic-search-Part-2#uo-findvertical)
 
 [검색](KO-UO-Topic-search)
 
 오버로드가 자체 명시적인 Z 제한을 제공하지 않는 경우 `FindType`, `FindTypeEx` 및 `FindTypesArrayEx`와 같은 ground 기반 검색 핵심 작업에서 사용되는 공유 수직 허용 오차를 가져오거나 설정합니다. 기본 프로필/런타임 값은 **2**입니다.
 
 <a id="api-uo-getfindedlist"></a>
-### [UO.GetFindedList](KO-UO-Topic-search#uo-getfindedlist)
+### [UO.GetFindedList](KO-UO-Topic-search-Part-2#uo-getfindedlist)
 
 [검색](KO-UO-Topic-search)
 

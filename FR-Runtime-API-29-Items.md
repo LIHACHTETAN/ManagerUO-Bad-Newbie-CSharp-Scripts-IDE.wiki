@@ -56,7 +56,7 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 Décode l'entrée de lettre EasyUO en un identifiant numérique. Les deux commandes utilisent DecodeEasyUoId ; le résultat est int, pas une chaîne hexadécimale.
 
 <a id="api-uo-getfounditems"></a>
-### [UO.GetFoundItems](FR-UO-Topic-search#uo-getfounditems)
+### [UO.GetFoundItems](FR-UO-Topic-search-Part-2#uo-getfounditems)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -126,7 +126,7 @@ Renvoie le code de type de la dernière entrée de journal trouvée.
 Creates or updates a **local client-side ground `Item`** through the ClassicUO `World` item collection. The item is made drawable, receives the requested graphic/hue/count and world coordinates, and uses the current player's Z coordinate. When `serial=0`, C# allocates a free local item serial automatically.
 
 <a id="api-uo-receiveobjectname"></a>
-### [UO.ReceiveObjectName](FR-UO-Topic-items#uo-receiveobjectname)
+### [UO.ReceiveObjectName](FR-UO-Topic-items-Part-2#uo-receiveobjectname)
 
 [Objets](FR-UO-Topic-items)
 

@@ -42,14 +42,14 @@ Reads the actual loaded ClassicUO multi/house component collection. Each returne
 셀 x, y에 토지, 정적 및 로드된 세계 항목의 레코드 배열을 반환합니다. 지도가 없으면 현재 지도가 사용됩니다. 각 항목은 레이어 유형, serial, graphic, 좌표, 색상 및 타일 데이터 속성을 설명합니다. 문자열 serial이 아닌 레코드 배열입니다.
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](KO-UO-Topic-search#uo-getworlditems)
+### [UO.GetWorldItems](KO-UO-Topic-search-Part-2#uo-getworlditems)
 
 [검색](KO-UO-Topic-search)
 
 Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](KO-UO-Topic-world-geometry#uo-isworldcellpassable)
+### [UO.IsWorldCellPassable](KO-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 

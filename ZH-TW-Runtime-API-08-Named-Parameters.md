@@ -70,7 +70,7 @@ Operates on the active C#/ClassicUO runtime, network or profile state through th
 讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](ZH-TW-UO-Topic-character#uo-getgold)
+### [UO.GetGold](ZH-TW-UO-Topic-character-Part-2#uo-getgold)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -98,7 +98,7 @@ Operates on the active C#/ClassicUO runtime, network or profile state through th
 讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](ZH-TW-UO-Topic-character-Part-2#uo-gold)
+### [UO.Gold](ZH-TW-UO-Topic-character-Part-3#uo-gold)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -140,7 +140,7 @@ Operates on the active C#/ClassicUO runtime, network or profile state through th
 讀取目前角色的移動狀態：1 - 移動，0 - 不移動。閱讀本身不會引發運動。
 
 <a id="api-uo-name"></a>
-### [UO.Name](ZH-TW-UO-Topic-items#uo-name)
+### [UO.Name](ZH-TW-UO-Topic-items-Part-2#uo-name)
 
 [物品](ZH-TW-UO-Topic-items)
 

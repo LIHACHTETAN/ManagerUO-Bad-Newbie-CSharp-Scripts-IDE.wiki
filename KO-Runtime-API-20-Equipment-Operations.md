@@ -63,7 +63,7 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 Finds the first matching item type in the backpack and equips it. With a named/string layer the general C# overload performs the action and returns Unit. With two exact int arguments the legacy Equipt compatibility overload returns 1 on successful equip and 0 when no item is found or equip fails.
 
 <a id="api-uo-getequipment"></a>
-### [UO.GetEquipment](KO-UO-Topic-character#uo-getequipment)
+### [UO.GetEquipment](KO-UO-Topic-character-Part-2#uo-getequipment)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -98,14 +98,14 @@ ObjID가 포함된 모바일 상태 문자열을 반환합니다.
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-objatlayer"></a>
-### [UO.ObjAtLayer](KO-UO-Topic-character-Part-3#uo-objatlayer)
+### [UO.ObjAtLayer](KO-UO-Topic-character-Part-4#uo-objatlayer)
 
 [캐릭터](KO-UO-Topic-character)
 
 Looks up the item occupying the requested equipment layer. The direct C# compatibility return is deliberately dynamic: 0 when empty, otherwise a hex serial string.
 
 <a id="api-uo-objatlayerex"></a>
-### [UO.ObjAtLayerEx](KO-UO-Topic-character-Part-3#uo-objatlayerex)
+### [UO.ObjAtLayerEx](KO-UO-Topic-character-Part-4#uo-objatlayerex)
 
 지정된 로드된 캐릭터에 대해 지정된 레이어의 항목/컨테이너를 읽습니다.
 
@@ -126,35 +126,35 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-undress"></a>
-### [UO.Undress](KO-UO-Topic-character-Part-4#uo-undress)
+### [UO.Undress](KO-UO-Topic-character-Part-5#uo-undress)
 
 [캐릭터](KO-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-unequip"></a>
-### [UO.Unequip](KO-UO-Topic-character-Part-4#uo-unequip)
+### [UO.Unequip](KO-UO-Topic-character-Part-5#uo-unequip)
 
 [캐릭터](KO-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-unequipitems"></a>
-### [UO.UnequipItems](KO-UO-Topic-character-Part-4#uo-unequipitems)
+### [UO.UnequipItems](KO-UO-Topic-character-Part-5#uo-unequipitems)
 
 [캐릭터](KO-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-unsetdress"></a>
-### [UO.UnsetDress](KO-UO-Topic-character-Part-4#uo-unsetdress)
+### [UO.UnsetDress](KO-UO-Topic-character-Part-5#uo-unsetdress)
 
 [캐릭터](KO-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-wearitem"></a>
-### [UO.WearItem](KO-UO-Topic-character-Part-4#uo-wearitem)
+### [UO.WearItem](KO-UO-Topic-character-Part-5#uo-wearitem)
 
 [캐릭터](KO-UO-Topic-character)
 

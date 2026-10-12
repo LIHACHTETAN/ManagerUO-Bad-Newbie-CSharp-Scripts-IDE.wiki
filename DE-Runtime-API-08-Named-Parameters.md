@@ -70,7 +70,7 @@ Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuel
 Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](DE-UO-Topic-character#uo-getgold)
+### [UO.GetGold](DE-UO-Topic-character-Part-2#uo-getgold)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -98,7 +98,7 @@ Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuel
 Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](DE-UO-Topic-character-Part-2#uo-gold)
+### [UO.Gold](DE-UO-Topic-character-Part-3#uo-gold)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -140,7 +140,7 @@ Gibt die Seriennummer (ID) des letzten Zielobjekts oder Mobiltelefons zurück.
 Liest den Bewegungsstatus des aktuellen Charakters: 1 – bewegt sich, 0 – bewegt sich nicht. Das Lesen selbst löst keine Bewegung aus.
 
 <a id="api-uo-name"></a>
-### [UO.Name](DE-UO-Topic-items#uo-name)
+### [UO.Name](DE-UO-Topic-items-Part-2#uo-name)
 
 [Gegenstände](DE-UO-Topic-items)
 

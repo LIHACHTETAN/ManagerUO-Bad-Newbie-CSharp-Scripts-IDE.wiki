@@ -119,21 +119,21 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 引数を指定しないと、土地または静的タイルの選択が可能になり、選択されたタイルに関する情報が表示されます。アイテムやキャラクターはそのようなタイルとは見なされません。座標を含むフォームには、ログ内の現在のマップのセルに関する情報が表示されます。インタラクティブな選択を行わない場合は、キャラクターの座標が使用されます。
 
 <a id="api-uo-isminetile"></a>
-### [UO.IsMineTile](JA-UO-Topic-world-geometry#uo-isminetile)
+### [UO.IsMineTile](JA-UO-Topic-world-geometry-Part-2#uo-isminetile)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-istreetile"></a>
-### [UO.IsTreeTile](JA-UO-Topic-world-geometry#uo-istreetile)
+### [UO.IsTreeTile](JA-UO-Topic-world-geometry-Part-2#uo-istreetile)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-iswatertile"></a>
-### [UO.IsWaterTile](JA-UO-Topic-world-geometry#uo-iswatertile)
+### [UO.IsWaterTile](JA-UO-Topic-world-geometry-Part-2#uo-iswatertile)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -147,14 +147,14 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-privategettile"></a>
-### [UO.PrivateGetTile](JA-UO-Topic-world-geometry#uo-privategettile)
+### [UO.PrivateGetTile](JA-UO-Topic-world-geometry-Part-2#uo-privategettile)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-readstaticsxy"></a>
-### [UO.ReadStaticsXY](JA-UO-Topic-world-geometry#uo-readstaticsxy)
+### [UO.ReadStaticsXY](JA-UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 

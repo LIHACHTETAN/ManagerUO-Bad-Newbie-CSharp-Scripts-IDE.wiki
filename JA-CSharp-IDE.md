@@ -37,3 +37,13 @@ Monaco エディタは Eclipse Theia シェルで実行されます。 Roslyn �
 <!-- CSharp-ENTRY-START -->
 通常の `.cs` または `.csproj` では、アセンブリに `ICSharpScript` が含まれていても `Main` またはトップレベルステートメントが優先されます。実行可能なエントリポイントがない場合は、パブリックで非抽象、パブリックな引数なしコンストラクターを持つ `ICSharpScript` クラスを 1 つ提供してください。通常のコードでは渡されたコンテキストまたは `CSharpScriptContext.Current` 経由でゲーム API を使用し、未宣言のグローバル変数 `UO` は提供されません。
 <!-- CSharp-ENTRY-END -->
+
+<!-- CSHARP-ARTIFACT-GUIDES -->
+
+- [C# のコンパイルと逆コンパイル](JA-CSharp-Compile-and-Decompile)
+- [保護された C# スクリプトとパスワード](JA-CSharp-Protected-Scripts)
+
+
+<!-- SHARED_CSHARP_SESSION -->
+
+Client と Full_Client は C# スクリプトと AutoLoad に対応し、Manager と同じゲームセッションを共有します。ゲーム画面を閉じて再度開いても、接続と実行中のスクリプトは維持されます。組み込みの C# Scripts IDE は Full_Client で利用できます。通常の Client では Manager と Macros からスクリプトを操作し、Bad Newbie で C# と AutoLoad を有効または無効にできます。

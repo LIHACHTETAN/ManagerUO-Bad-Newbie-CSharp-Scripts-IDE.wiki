@@ -77,7 +77,7 @@ AddJournalIgnore 를 통해 채워진 무시된 로그 메시지 목록을 지�
 검색에 대해 지정된 무시 집합에서 지정된 속성을 제거합니다.
 
 <a id="api-uo-getignorelist"></a>
-### [UO.GetIgnoreList](KO-UO-Topic-search#uo-getignorelist)
+### [UO.GetIgnoreList](KO-UO-Topic-search-Part-2#uo-getignorelist)
 
 [검색](KO-UO-Topic-search)
 

@@ -21,7 +21,7 @@
 - **Хочу направити навичку на персонажа:** [UseSkill](UO-Topic-skills#uo-useskill) приймає одну назву; ціль окремо готує WaitTargetObject.
 - **Хочу застосувати заклинання переміщення:** [Cast](UO-Topic-magic#uo-cast) приймає назву з [каталогу заклинань](Spell-Catalog); для руни окремо задайте [мету](UO-Topic-targeting#uo-waittargetobject).
 - **Хочу перевірити політ:** [Flying](UO-Topic-character#uo-flying) читає стан; [ToggleFly](UO-Topic-character-Part-4#uo-togglefly) запитує перемикання.
-- **Хочу кілька notoriety одночасно:** [FindNotoriety](UO-Topic-search#uo-findnotoriety) пояснює маску 5|6; Cast такі фільтри не приймає.
+- **Хочу кілька notoriety одночасно:** [FindNotoriety](UO-Topic-search-Part-2#uo-findnotoriety) пояснює маску 5|6; Cast такі фільтри не приймає.
 
 
 [Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)

@@ -462,14 +462,14 @@ Reads Dexterity from `PlayerMobile`. `UO.GetDex()` is equivalent to reading the 
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-getflying"></a>
-### [UO.GetFlying](UO-Topic-character#uo-getflying)
+### [UO.GetFlying](UO-Topic-character-Part-2#uo-getflying)
 
 [Персонаж](UO-Topic-character)
 
 Читає зареєстроване значення поточного стану персонажа/клієнта чи runtime. Тип вказаний у сигнатурі; для запису використовуйте відповідний Set-метод, якщо він зареєстрований.
 
 <a id="api-uo-getfrozen"></a>
-### [UO.GetFrozen](UO-Topic-character#uo-getfrozen)
+### [UO.GetFrozen](UO-Topic-character-Part-2#uo-getfrozen)
 
 [Персонаж](UO-Topic-character)
 
@@ -595,14 +595,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Повертає параметр об'єкта (за замовчуванням – персонажа гравця) – чи біжить він.
 
 <a id="api-uo-getstatlockstate"></a>
-### [UO.GetStatLockState](UO-Topic-character-Part-2#uo-getstatlockstate)
+### [UO.GetStatLockState](UO-Topic-character-Part-3#uo-getstatlockstate)
 
 [Персонаж](UO-Topic-character)
 
 Повертає стан блокування вказаної характеристики.
 
 <a id="api-uo-getstr"></a>
-### [UO.GetStr](UO-Topic-character-Part-2#uo-getstr)
+### [UO.GetStr](UO-Topic-character-Part-3#uo-getstr)
 
 [Персонаж](UO-Topic-character)
 
@@ -616,7 +616,7 @@ Reads Strength from `PlayerMobile`. `UO.GetStr()` is equivalent to reading the a
 Повертає середню висоту поверхні (Z) ландшафтних тайлів у вказаній точці карти.
 
 <a id="api-uo-gettitle"></a>
-### [UO.GetTitle](UO-Topic-character-Part-2#uo-gettitle)
+### [UO.GetTitle](UO-Topic-character-Part-3#uo-gettitle)
 
 [Персонаж](UO-Topic-character)
 
@@ -735,7 +735,7 @@ Operates on the active C#/ClassicUO runtime, network or profile state through th
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-int"></a>
-### [UO.Int](UO-Topic-character-Part-2#uo-int)
+### [UO.Int](UO-Topic-character-Part-3#uo-int)
 
 [Персонаж](UO-Topic-character)
 
@@ -861,7 +861,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Повертає ім'я того, хто говорить з останнього знайденого запису журналу.
 
 <a id="api-uo-losoptions"></a>
-### [UO.LOSOptions](UO-Topic-world-geometry#uo-losoptions)
+### [UO.LOSOptions](UO-Topic-world-geometry-Part-2#uo-losoptions)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -896,14 +896,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Виводить текст на сервер.
 
 <a id="api-uo-opendoor"></a>
-### [UO.OpenDoor](UO-Topic-movement#uo-opendoor)
+### [UO.OpenDoor](UO-Topic-movement-Part-2#uo-opendoor)
 
 [Рух](UO-Topic-movement)
 
 Надсилає серверу запит на відкриття дверей перед персонажем.
 
 <a id="api-uo-paralyzed"></a>
-### [UO.Paralyzed](UO-Topic-character-Part-3#uo-paralyzed)
+### [UO.Paralyzed](UO-Topic-character-Part-4#uo-paralyzed)
 
 [Персонаж](UO-Topic-character)
 
@@ -938,7 +938,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-picking"></a>
-### [UO.Picking](UO-Topic-items#uo-picking)
+### [UO.Picking](UO-Topic-items-Part-2#uo-picking)
 
 [Предмети](UO-Topic-items)
 
@@ -952,21 +952,21 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Відтворює WAV-файл асинхронно.
 
 <a id="api-uo-predictedx"></a>
-### [UO.PredictedX](UO-Topic-movement#uo-predictedx)
+### [UO.PredictedX](UO-Topic-movement-Part-2#uo-predictedx)
 
 [Рух](UO-Topic-movement)
 
 Повертає прогнозовану координату X персонажа на основі поточної траєкторії руху.
 
 <a id="api-uo-predictedy"></a>
-### [UO.PredictedY](UO-Topic-movement#uo-predictedy)
+### [UO.PredictedY](UO-Topic-movement-Part-2#uo-predictedy)
 
 [Рух](UO-Topic-movement)
 
 Повертає прогнозовану координату Y персонажа на основі поточної траєкторії руху.
 
 <a id="api-uo-predictedz"></a>
-### [UO.PredictedZ](UO-Topic-movement#uo-predictedz)
+### [UO.PredictedZ](UO-Topic-movement-Part-2#uo-predictedz)
 
 [Рух](UO-Topic-movement)
 
@@ -1022,7 +1022,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Надсилає серверу запит на перейменування вказаного мобайла.
 
 <a id="api-uo-requeststats"></a>
-### [UO.RequestStats](UO-Topic-character-Part-3#uo-requeststats)
+### [UO.RequestStats](UO-Topic-character-Part-4#uo-requeststats)
 
 [Персонаж](UO-Topic-character)
 
@@ -1232,7 +1232,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Повертає збережену мітку Timer у десятих частках секунди. У цій реалізації вона оновлюється, зокрема, за умови успішної перевірки Move(). Це не окремий лічильник кадрів анімації.
 
 <a id="api-uo-ticksuse"></a>
-### [UO.TicksUse](UO-Topic-items#uo-ticksuse)
+### [UO.TicksUse](UO-Topic-items-Part-2#uo-ticksuse)
 
 [Предмети](UO-Topic-items)
 
@@ -1246,7 +1246,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Перемикає режим польоту для персонажа Гаргульї.
 
 <a id="api-uo-unsetarm"></a>
-### [UO.UnsetArm](UO-Topic-character-Part-4#uo-unsetarm)
+### [UO.UnsetArm](UO-Topic-character-Part-5#uo-unsetarm)
 
 [Персонаж](UO-Topic-character)
 
@@ -1260,14 +1260,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Скидає поточний "catch bag".
 
 <a id="api-uo-usefromground"></a>
-### [UO.UseFromGround](UO-Topic-items#uo-usefromground)
+### [UO.UseFromGround](UO-Topic-items-Part-2#uo-usefromground)
 
 [Предмети](UO-Topic-items)
 
 Шукає об'єкт зазначеного типу та кольору на землі, потім використовує (double-click) його.
 
 <a id="api-uo-useotherpaperdollscroll"></a>
-### [UO.UseOtherPaperdollScroll](UO-Topic-character-Part-4#uo-useotherpaperdollscroll)
+### [UO.UseOtherPaperdollScroll](UO-Topic-character-Part-5#uo-useotherpaperdollscroll)
 
 [Персонаж](UO-Topic-character)
 
@@ -1288,7 +1288,7 @@ Compatibility query for proxy mode. The current ClassicUO/C# embedded runtime do
 Replays the command and typed arguments stored by the `UO.SetRec()` recorder through the same legacy compatibility dispatcher. Replay does not consume the recording, so the same action can be executed repeatedly. If no valid recording exists, `UO.UseRec()` performs no action and reports the missing recording in a connected client.
 
 <a id="api-uo-useselfpaperdollscroll"></a>
-### [UO.UseSelfPaperdollScroll](UO-Topic-character-Part-4#uo-useselfpaperdollscroll)
+### [UO.UseSelfPaperdollScroll](UO-Topic-character-Part-5#uo-useselfpaperdollscroll)
 
 [Персонаж](UO-Topic-character)
 

@@ -37,3 +37,13 @@ Monaco 編輯器在 Eclipse Theia shell 中運作。 Roslyn 提供編譯檢查�
 <!-- CSharp-ENTRY-START -->
 一般 `.cs` 或 `.csproj` 程式碼以 `Main` 或最上層陳述式為優先，即使組件也包含 `ICSharpScript`。若沒有可執行的進入點，必須提供一個公開、非抽象且有公開無參數建構函式的 `ICSharpScript` 類別。一般程式碼透過傳入的內容或 `CSharpScriptContext.Current` 存取遊戲 API，不會自動取得未宣告的全域 `UO` 變數。
 <!-- CSharp-ENTRY-END -->
+
+<!-- CSHARP-ARTIFACT-GUIDES -->
+
+- [C# 編譯與反編譯](ZH-TW-CSharp-Compile-and-Decompile)
+- [受保護的 C# 腳本與密碼](ZH-TW-CSharp-Protected-Scripts)
+
+
+<!-- SHARED_CSHARP_SESSION -->
+
+Client 和 Full_Client 都支援 C# 腳本及 AutoLoad，並與 Manager 共用遊戲工作階段。關閉並重新開啟遊戲視窗後，連線和執行中的腳本仍會保留。內建 C# Scripts IDE 位於 Full_Client。一般 Client 可透過 Manager 和 Macros 管理腳本，並在 Bad Newbie 中啟用或停用 C# 與 AutoLoad。

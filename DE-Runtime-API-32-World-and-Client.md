@@ -42,14 +42,14 @@ Gibt ein Array serial geladener Weltobjekte zurück, für die der Client IsHouse
 Gibt ein Array von Datensätzen von Land-, statischen und geladenen Weltelementen in Zelle x,y zurück. Ohne Karte wird die aktuelle Karte verwendet. Jeder Eintrag beschreibt den Layertyp, serial, graphic, Koordinaten, Farbe und Kacheldateneigenschaften; Es handelt sich um ein Array von Datensätzen, nicht um eine Zeichenfolge serial.
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](DE-UO-Topic-search#uo-getworlditems)
+### [UO.GetWorldItems](DE-UO-Topic-search-Part-2#uo-getworlditems)
 
 [Suchen](DE-UO-Topic-search)
 
 Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](DE-UO-Topic-world-geometry#uo-isworldcellpassable)
+### [UO.IsWorldCellPassable](DE-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [Welt & Geometrie](DE-UO-Topic-world-geometry)
 

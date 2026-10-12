@@ -14,7 +14,7 @@ Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusie
 Renvoie le chemin complet du fichier de script avec l'index ScriptIndex .
 
 <a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](FR-UO-Topic-movement#uo-newmovexy)
+### [UO.NewMoveXY](FR-UO-Topic-movement-Part-2#uo-newmovexy)
 
 [Mouvement](FR-UO-Topic-movement)
 

@@ -462,14 +462,14 @@ Reads Dexterity from `PlayerMobile`. `UO.GetDex()` is equivalent to reading the 
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-getflying"></a>
-### [UO.GetFlying](KO-UO-Topic-character#uo-getflying)
+### [UO.GetFlying](KO-UO-Topic-character-Part-2#uo-getflying)
 
 [캐릭터](KO-UO-Topic-character)
 
 현재 캐릭터/클라이언트 상태 또는 런타임의 등록된 값을 읽습니다. 유형은 서명에 지정됩니다. 쓰려면 등록된 경우 적절한 Set 메서드를 사용하세요.
 
 <a id="api-uo-getfrozen"></a>
-### [UO.GetFrozen](KO-UO-Topic-character#uo-getfrozen)
+### [UO.GetFrozen](KO-UO-Topic-character-Part-2#uo-getfrozen)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -595,14 +595,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 개체(기본적으로 플레이어 캐릭터)의 매개변수를 반환합니다(실행 중인지 여부).
 
 <a id="api-uo-getstatlockstate"></a>
-### [UO.GetStatLockState](KO-UO-Topic-character-Part-2#uo-getstatlockstate)
+### [UO.GetStatLockState](KO-UO-Topic-character-Part-3#uo-getstatlockstate)
 
 [캐릭터](KO-UO-Topic-character)
 
 지정된 특성의 잠금 상태를 반환합니다.
 
 <a id="api-uo-getstr"></a>
-### [UO.GetStr](KO-UO-Topic-character-Part-2#uo-getstr)
+### [UO.GetStr](KO-UO-Topic-character-Part-3#uo-getstr)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -616,7 +616,7 @@ Reads Strength from `PlayerMobile`. `UO.GetStr()` is equivalent to reading the a
 지정된 지도 지점에서 조경 타일의 평균 표면 높이(Z)를 반환합니다.
 
 <a id="api-uo-gettitle"></a>
-### [UO.GetTitle](KO-UO-Topic-character-Part-2#uo-gettitle)
+### [UO.GetTitle](KO-UO-Topic-character-Part-3#uo-gettitle)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -735,7 +735,7 @@ Operates on the active C#/ClassicUO runtime, network or profile state through th
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-int"></a>
-### [UO.Int](KO-UO-Topic-character-Part-2#uo-int)
+### [UO.Int](KO-UO-Topic-character-Part-3#uo-int)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -861,7 +861,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 발견된 마지막 로그 항목에서 발표자 이름을 반환합니다.
 
 <a id="api-uo-losoptions"></a>
-### [UO.LOSOptions](KO-UO-Topic-world-geometry#uo-losoptions)
+### [UO.LOSOptions](KO-UO-Topic-world-geometry-Part-2#uo-losoptions)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -896,14 +896,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 서버에 텍스트를 출력합니다.
 
 <a id="api-uo-opendoor"></a>
-### [UO.OpenDoor](KO-UO-Topic-movement#uo-opendoor)
+### [UO.OpenDoor](KO-UO-Topic-movement-Part-2#uo-opendoor)
 
 [이동](KO-UO-Topic-movement)
 
 캐릭터의 문을 열어달라고 서버에 요청을 보냅니다.
 
 <a id="api-uo-paralyzed"></a>
-### [UO.Paralyzed](KO-UO-Topic-character-Part-3#uo-paralyzed)
+### [UO.Paralyzed](KO-UO-Topic-character-Part-4#uo-paralyzed)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -938,7 +938,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-picking"></a>
-### [UO.Picking](KO-UO-Topic-items#uo-picking)
+### [UO.Picking](KO-UO-Topic-items-Part-2#uo-picking)
 
 [아이템](KO-UO-Topic-items)
 
@@ -952,21 +952,21 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 WAV 파일을 비동기적으로 재생합니다.
 
 <a id="api-uo-predictedx"></a>
-### [UO.PredictedX](KO-UO-Topic-movement#uo-predictedx)
+### [UO.PredictedX](KO-UO-Topic-movement-Part-2#uo-predictedx)
 
 [이동](KO-UO-Topic-movement)
 
 현재 모션 경로를 기반으로 캐릭터의 예측된 X 좌표를 반환합니다.
 
 <a id="api-uo-predictedy"></a>
-### [UO.PredictedY](KO-UO-Topic-movement#uo-predictedy)
+### [UO.PredictedY](KO-UO-Topic-movement-Part-2#uo-predictedy)
 
 [이동](KO-UO-Topic-movement)
 
 현재 모션 경로를 기반으로 캐릭터의 예측된 Y 좌표를 반환합니다.
 
 <a id="api-uo-predictedz"></a>
-### [UO.PredictedZ](KO-UO-Topic-movement#uo-predictedz)
+### [UO.PredictedZ](KO-UO-Topic-movement-Part-2#uo-predictedz)
 
 [이동](KO-UO-Topic-movement)
 
@@ -1022,7 +1022,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 지정된 모바일의 이름을 바꾸라는 요청을 서버에 보냅니다.
 
 <a id="api-uo-requeststats"></a>
-### [UO.RequestStats](KO-UO-Topic-character-Part-3#uo-requeststats)
+### [UO.RequestStats](KO-UO-Topic-character-Part-4#uo-requeststats)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -1232,7 +1232,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 10분의 1초 안에 저장된 라벨 Timer을 반환합니다. 이 구현에서는 특히 Move() 테스트가 성공할 때 업데이트됩니다. 이는 별도의 애니메이션 프레임 카운터가 아닙니다.
 
 <a id="api-uo-ticksuse"></a>
-### [UO.TicksUse](KO-UO-Topic-items#uo-ticksuse)
+### [UO.TicksUse](KO-UO-Topic-items-Part-2#uo-ticksuse)
 
 [아이템](KO-UO-Topic-items)
 
@@ -1246,7 +1246,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 가고일 캐릭터의 비행 모드를 전환합니다.
 
 <a id="api-uo-unsetarm"></a>
-### [UO.UnsetArm](KO-UO-Topic-character-Part-4#uo-unsetarm)
+### [UO.UnsetArm](KO-UO-Topic-character-Part-5#uo-unsetarm)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -1260,14 +1260,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 현재의 "캐치백"을 재설정합니다.
 
 <a id="api-uo-usefromground"></a>
-### [UO.UseFromGround](KO-UO-Topic-items#uo-usefromground)
+### [UO.UseFromGround](KO-UO-Topic-items-Part-2#uo-usefromground)
 
 [아이템](KO-UO-Topic-items)
 
 지면에서 지정된 종류와 색상의 물체를 찾아 사용(double-클릭)합니다.
 
 <a id="api-uo-useotherpaperdollscroll"></a>
-### [UO.UseOtherPaperdollScroll](KO-UO-Topic-character-Part-4#uo-useotherpaperdollscroll)
+### [UO.UseOtherPaperdollScroll](KO-UO-Topic-character-Part-5#uo-useotherpaperdollscroll)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -1288,7 +1288,7 @@ Compatibility query for proxy mode. The current ClassicUO/C# embedded runtime do
 Replays the command and typed arguments stored by the `UO.SetRec()` recorder through the same legacy compatibility dispatcher. Replay does not consume the recording, so the same action can be executed repeatedly. If no valid recording exists, `UO.UseRec()` performs no action and reports the missing recording in a connected client.
 
 <a id="api-uo-useselfpaperdollscroll"></a>
-### [UO.UseSelfPaperdollScroll](KO-UO-Topic-character-Part-4#uo-useselfpaperdollscroll)
+### [UO.UseSelfPaperdollScroll](KO-UO-Topic-character-Part-5#uo-useselfpaperdollscroll)
 
 [캐릭터](KO-UO-Topic-character)
 

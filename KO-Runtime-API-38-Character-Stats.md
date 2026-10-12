@@ -70,7 +70,7 @@ Returns the **actual character names received from the server's character-select
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-gethp"></a>
-### [UO.GetHP](KO-UO-Topic-character#uo-gethp)
+### [UO.GetHP](KO-UO-Topic-character-Part-2#uo-gethp)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -154,42 +154,42 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-getstam"></a>
-### [UO.GetStam](KO-UO-Topic-character-Part-2#uo-getstam)
+### [UO.GetStam](KO-UO-Topic-character-Part-3#uo-getstam)
 
 [캐릭터](KO-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getstamina"></a>
-### [UO.GetStamina](KO-UO-Topic-character-Part-2#uo-getstamina)
+### [UO.GetStamina](KO-UO-Topic-character-Part-3#uo-getstamina)
 
 [캐릭터](KO-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getstatus"></a>
-### [UO.GetStatus](KO-UO-Topic-character-Part-2#uo-getstatus)
+### [UO.GetStatus](KO-UO-Topic-character-Part-3#uo-getstatus)
 
 [캐릭터](KO-UO-Topic-character)
 
 p>생물의 상태에 대한 요청을 보냅니다.
 
 <a id="api-uo-getstrength"></a>
-### [UO.GetStrength](KO-UO-Topic-character-Part-2#uo-getstrength)
+### [UO.GetStrength](KO-UO-Topic-character-Part-3#uo-getstrength)
 
 [캐릭터](KO-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getweight"></a>
-### [UO.GetWeight](KO-UO-Topic-character-Part-2#uo-getweight)
+### [UO.GetWeight](KO-UO-Topic-character-Part-3#uo-getweight)
 
 [캐릭터](KO-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-hp"></a>
-### [UO.HP](KO-UO-Topic-character-Part-2#uo-hp)
+### [UO.HP](KO-UO-Topic-character-Part-3#uo-hp)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -273,14 +273,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-maxstamina"></a>
-### [UO.MaxStamina](KO-UO-Topic-character-Part-3#uo-maxstamina)
+### [UO.MaxStamina](KO-UO-Topic-character-Part-4#uo-maxstamina)
 
 [캐릭터](KO-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-maxweight"></a>
-### [UO.MaxWeight](KO-UO-Topic-character-Part-3#uo-maxweight)
+### [UO.MaxWeight](KO-UO-Topic-character-Part-4#uo-maxweight)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -322,7 +322,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-weight"></a>
-### [UO.Weight](KO-UO-Topic-character-Part-4#uo-weight)
+### [UO.Weight](KO-UO-Topic-character-Part-5#uo-weight)
 
 [캐릭터](KO-UO-Topic-character)
 

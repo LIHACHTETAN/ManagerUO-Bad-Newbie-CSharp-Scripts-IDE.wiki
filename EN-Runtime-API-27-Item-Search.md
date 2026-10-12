@@ -63,49 +63,49 @@ Returns the total number of items found since the last search, including the con
 Resolves the named list created in runtime state, then executes the same Search Core used by FindType/FindNotoriety. The list name is not treated as a numeric type string.
 
 <a id="api-uo-findman"></a>
-### [UO.FindMan](EN-UO-Topic-search#uo-findman)
+### [UO.FindMan](EN-UO-Topic-search-Part-2#uo-findman)
 
 [Search](EN-UO-Topic-search)
 
 Scans loaded mobiles only and applies notoriety, distance, nearest, Z/body/color/self and Ignore filters supported by the selected overload.
 
 <a id="api-uo-findnotoriety"></a>
-### [UO.FindNotoriety](EN-UO-Topic-search#uo-findnotoriety)
+### [UO.FindNotoriety](EN-UO-Topic-search-Part-2#uo-findnotoriety)
 
 [Search](EN-UO-Topic-search)
 
 Scans loaded World.Mobiles using the real Mobile.Notoriety field, body/type, distance/Z and Ignore rules. The registered result uses first-match semantics unless nearest ordering is requested.
 
 <a id="api-uo-findquantity"></a>
-### [UO.FindQuantity](EN-UO-Topic-search#uo-findquantity)
+### [UO.FindQuantity](EN-UO-Topic-search-Part-2#uo-findquantity)
 
 [Search](EN-UO-Topic-search)
 
 Returns the stack size (count) of the last item found.
 
 <a id="api-uo-findtype"></a>
-### [UO.FindType](EN-UO-Topic-search#uo-findtype)
+### [UO.FindType](EN-UO-Topic-search-Part-2#uo-findtype)
 
 [Search](EN-UO-Topic-search)
 
 Runs the shared Search Core against the requested type/color/container and optional distance/notoriety/nearest filters. Ignore, FindDistance and FindVertical are respected when the overload does not replace them explicitly.
 
 <a id="api-uo-findtypeex"></a>
-### [UO.FindTypeEx](EN-UO-Topic-search#uo-findtypeex)
+### [UO.FindTypeEx](EN-UO-Topic-search-Part-2#uo-findtypeex)
 
 [Search](EN-UO-Topic-search)
 
 Searches for objects with the specified type ObjType and color Color in the given Container .
 
 <a id="api-uo-findvertical"></a>
-### [UO.FindVertical](EN-UO-Topic-search#uo-findvertical)
+### [UO.FindVertical](EN-UO-Topic-search-Part-2#uo-findvertical)
 
 [Search](EN-UO-Topic-search)
 
 Gets or sets the shared vertical tolerance used by ground-based Search Core operations such as `FindType`, `FindTypeEx` and `FindTypesArrayEx` when an overload does not provide its own explicit Z limit. Default profile/runtime value is **2**.
 
 <a id="api-uo-getfindedlist"></a>
-### [UO.GetFindedList](EN-UO-Topic-search#uo-getfindedlist)
+### [UO.GetFindedList](EN-UO-Topic-search-Part-2#uo-getfindedlist)
 
 [Search](EN-UO-Topic-search)
 

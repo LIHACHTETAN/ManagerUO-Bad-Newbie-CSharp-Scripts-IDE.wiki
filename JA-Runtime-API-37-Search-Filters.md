@@ -77,7 +77,7 @@ AddJournalIgnore を介して設定された無視されたログ メッセー�
 指定された検索用の無視セットから指定されたプロパティを削除します。
 
 <a id="api-uo-getignorelist"></a>
-### [UO.GetIgnoreList](JA-UO-Topic-search#uo-getignorelist)
+### [UO.GetIgnoreList](JA-UO-Topic-search-Part-2#uo-getignorelist)
 
 [検索](JA-UO-Topic-search)
 

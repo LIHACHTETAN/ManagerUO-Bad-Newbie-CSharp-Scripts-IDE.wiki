@@ -14,7 +14,7 @@
 按距離和知名度遮罩搜尋已載入的角色。返回serial或0。接受 2 到 32 參數：距離和最多 31 知名度值。掩碼也可以作為字串或陣列傳遞；套用一般搜尋過濾器。
 
 <a id="api-uo-findmobile"></a>
-### [UO.FindMobile](ZH-TW-UO-Topic-search#uo-findmobile)
+### [UO.FindMobile](ZH-TW-UO-Topic-search-Part-2#uo-findmobile)
 
 使用聯合字串過濾器尋找一個最接近的載入角色/生物。球員本人被排除在外。
 

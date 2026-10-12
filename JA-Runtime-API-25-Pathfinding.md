@@ -14,7 +14,7 @@
 インデックス ScriptIndex を持つスクリプト ファイルへの完全パスを返します。
 
 <a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](JA-UO-Topic-movement#uo-newmovexy)
+### [UO.NewMoveXY](JA-UO-Topic-movement-Part-2#uo-newmovexy)
 
 [移動](JA-UO-Topic-movement)
 

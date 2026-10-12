@@ -21,7 +21,7 @@ Elige lo que quieres hacer. El catálogo contiene nombres y significados reales;
 - **Quiero dirigir la habilidad a un personaje:** [UseSkill](ES-UO-Topic-skills#uo-useskill) toma un nombre; el objetivo prepara WaitTargetObject por separado.
 - **Quiero usar un hechizo de movimiento:** [Cast](ES-UO-Topic-magic#uo-cast) toma el nombre de [catálogo de hechizos](ES-Spell-Catalog); Para la runa, configure [objetivo](ES-UO-Topic-targeting#uo-waittargetobject) por separado.
 - **Quiero verificar el vuelo:** [Flying](ES-UO-Topic-character#uo-flying) lee el estado; [ToggleFly](ES-UO-Topic-character-Part-4#uo-togglefly) solicita el cambio.
-- **Quiero varias notoriedad al mismo tiempo:** [FindNotoriety](ES-UO-Topic-search#uo-findnotoriety) explica la máscara 5|6; Cast no acepta este tipo de filtros.
+- **Quiero varias notoriedad al mismo tiempo:** [FindNotoriety](ES-UO-Topic-search-Part-2#uo-findnotoriety) explica la máscara 5|6; Cast no acepta este tipo de filtros.
 
 
 [Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [API](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes)

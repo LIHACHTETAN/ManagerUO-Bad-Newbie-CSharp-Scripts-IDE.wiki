@@ -70,7 +70,7 @@ Reads the registered value of the current character/client state or runtime. The
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](EN-UO-Topic-character#uo-getgold)
+### [UO.GetGold](EN-UO-Topic-character-Part-2#uo-getgold)
 
 [Character](EN-UO-Topic-character)
 
@@ -98,7 +98,7 @@ Reads the registered value of the current character/client state or runtime. The
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](EN-UO-Topic-character-Part-2#uo-gold)
+### [UO.Gold](EN-UO-Topic-character-Part-3#uo-gold)
 
 [Character](EN-UO-Topic-character)
 
@@ -140,7 +140,7 @@ Returns the serial number (ID) of the last object or mobile that was targeted.
 Reads the current character's movement state: 1 - moving, 0 - not moving. Reading itself does not trigger movement.
 
 <a id="api-uo-name"></a>
-### [UO.Name](EN-UO-Topic-items#uo-name)
+### [UO.Name](EN-UO-Topic-items-Part-2#uo-name)
 
 [Items](EN-UO-Topic-items)
 
