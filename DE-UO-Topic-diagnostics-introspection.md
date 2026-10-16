@@ -1288,966 +1288,495 @@ case "help": SystemMessage("C# Scripts IDE: use UO.* in scripts or the configure
 <a name="uo-info"></a>
 ## UO.Info
 
-[Українська](UO-Topic-diagnostics-introspection#uo-info) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-info) · [English](EN-UO-Topic-diagnostics-introspection#uo-info) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-info) · [Français](FR-UO-Topic-diagnostics-introspection#uo-info) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-info) · [Español](ES-UO-Topic-diagnostics-introspection#uo-info) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-info) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-info) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-info)
-
-<a name="uo-info-c-signaturen"></a>
-### C#-Signaturen
+## C#-Signaturen
 
 ```csharp
-void UO.Info();
-void UO.Info(object? @object);
+string UO.Info();
+string UO.Info(object? serial);
+string UO.Info(object? type, object? x, object? y);
+string UO.Info(object? type, object? x, object? y, object? z);
 ```
 
-Zeigt Informationen zum geladenen Gegenstand oder Charakter an: serial, graphic/type, Farbe, Koordinaten und Eigenschaften des Objekts.
+### Verhalten und Ergebnis
 
-<a name="uo-info-parameter"></a>
+Info-Abfragen geben Daten an das Skript zurück und öffnen bei vorhandenem Spielfenster zusätzlich eine Tabelle mit getrennten Feldern und Werten, Trennlinien, Auswahl, Ctrl+C und Scrollen. Ohne Renderer werden keine Fenster erstellt. Nur dem Client bekannte Daten sind verfügbar.
+
+Info untersucht Gegenstände oder Charaktere; InfoTile Land und Statics; InfoGump ein Serverfenster; InfoGumps alle aktiven Serverfenster. Info und InfoTile ohne Argumente bieten im Spielfenster ein Ziel an. Ohne Fenster sind serial oder Koordinaten erforderlich; der Rückgabetext ohne Argumente ist die Zielaufforderung.
+
 ### Parameter
 
-- `object` – Seriennummer eines bestimmten Elements/Zeichens: Zahl, Hexadezimal-/Dezimalzeichenfolge, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus oder gespeicherter Name AddObject. Das ist nicht type. Das Objekt muss geladen sein; Überprüfen Sie vor der Aktion Exists. In der Form ohne Argumente verwendet das normale Verfahren lasttarget; Der interaktive Befehl fordert Sie auf, ein Objekt mit der Maus auszuwählen.
+- `serial` — Seriennummer des Objekts oder gespeicherter Alias.
+- `type` — Grafik-ID; -1 steht für jeden Typ an der Position.
+- `x` — X-Weltkoordinate.
+- `y` — Y-Weltkoordinate.
+- `z` — Z-Höhe; die Kurzform verwendet 0.
 
+Das Präfix wird in C# Scripts IDE festgelegt; # ist hier ein Beispiel. Parameter werden durch Leerzeichen getrennt, Text durch Anführungszeichen zusammengefasst. id bedeutet serial, type bedeutet graphic. xy x y [z] wählt das erste geladene Objekt am Ort; type allein den ersten passenden Treffer. Bei InfoTile(x,y,map) ist das dritte Argument die Karte, nicht Z.
+
+### Chatbefehle
+
+```text
+#info
+#UO.Info id 0x40001234
+#info type 0x0EED
+#info xy 1450 1690
+#info type 0x0EED xy 1450 1690 0
+```
+
+### Vollständige C#-Beispiele
+
+Jeder Block ist eine vollständige .csx-Datei. Ersetzen Sie Beispiel-serials, Typen und Koordinaten. Parameterreihenfolge und benannte C#-Argumente folgen der Signatur.
+
+### 1
+
+```csharp
+string report = UO.Info(0x40001234);
+UO.Print(report);
+```
+
+### 2
+
+```csharp
+string InspectSelf() => UO.Info("self");
+UO.Print(InspectSelf());
+```
+
+### 3
+
+```csharp
+foreach (int serial in new[] { 0x40001234, 0x40005678 })
+{
+    string report = UO.Info(serial);
+    UO.Print(report);
+}
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        string report = api.Info(0x40001234);
+        api.Print(report);
+    }
+}
+```
+
+### Interne Aufrufe
+
+```text
+CSharpGameApi.Info
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.Info
+```
+
+```text
+ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+
+<a name="uo-info-c-signaturen"></a>
+<a name="uo-info-parameter"></a>
 <a name="uo-info-rückgabewert"></a>
-### Rückgabewert
-
-void – kein Rückgabewert. Das Ergebnis kann nicht als serial, graphic/type, Menge oder true/false zugeordnet werden. Die Informationen werden an die Schnittstelle/das Protokoll ausgegeben und nicht an das Skript zurückgegeben.
-
 <a name="uo-info-verhalten"></a>
-### Verhalten
-
-- Der Objekttyp bestimmt zusätzliche Felder: Das Element hat Container, Ebene, Menge; Der Charakter hat HP/Mana/Stamina, Bekanntheit und andere Zustände. Ein unzugängliches Objekt gibt eine Nachricht aus, keine Informationen über ein anderes Objekt.
-- Info bezieht sich auf Objekte; InfoGump/InfoGumps – zu Serverfenstern, InfoTile – zu Erde/statisch.
-
 <a name="uo-info-eigenständige-c-skripte"></a>
-### Eigenständige C#-Skripte
-
-Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
-
 <a name="uo-info-einfaches-beispiel"></a>
-#### Einfaches Beispiel
-
-Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
-
-Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
-
-```csharp
-UO.Print("Calling UO.Info");
-UO.Info();
-```
-
 <a name="uo-info-1-angaben-zu-ihrer-person-aus-dem-drehbuch--direktskript"></a>
-#### 1. Angaben zu Ihrer Person aus dem Drehbuch – Direktskript
-
-**Parameter und Ablauf:**
-
-- object=self – eigener Charakter.
-- Der Text wird im Journal ausgegeben. Info hat keine Rückgabezeichenfolge.
-
-```csharp
-UO.Info("self");
-```
-
 <a name="uo-info-2-überprüfen-sie-benanntes-objekt--skriptfunktion"></a>
-#### 2. Überprüfen Sie „Benanntes Objekt – Skriptfunktion“.
-
-**Parameter und Ablauf:**
-
-- Brust muss über AddObject angegeben werden; Dies ist serial der Brust.
-- Exists verhindert die Abfrage von Informationen zu einem fehlenden Objekt.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    if (Truth(UO.Exists("chest")))
-    {
-        UO.Info("chest");
-    }
-    else
-    {
-        UO.Print("Chest is not loaded");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
 <a name="uo-info-3-letztes-ziel-und-separate-lesung-type--szenarioklasse"></a>
-#### 3. Letztes Ziel und separate Lesung type – Szenarioklasse
-
-**Parameter und Ablauf:**
-
-- Info() wählt in diesem Verfahren lasttarget aus.
-- GetGraphic gibt separat die numerischen Werte graphic/type zurück. Info selbst gibt nichts zurück.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        if (Truth(UO.Exists("lasttarget")))
-        {
-            UO.Info();
-            var graphic = UO.GetGraphic("lasttarget");
-            UO.Print(UO.Int2Hex(graphic));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-info-implementierung-des-befehls"></a>
-### Implementierung des Befehls
-
-C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
-
 <a name="uo-info-uoinfo--uoinfo"></a>
-#### `UO.Info()` — `UO.Info()`
-
-**Parameter:** Keine Parameter.
-
-**Ergebnis:** `void` / `Unit`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-5#helper-54cae32392deeaea).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveObjectInfoTarget`](DE-Runtime-Helpers-D#helper-d3d5c7d77981178f): `bridge.RequestInteractiveObjectInfoTarget()`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](DE-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](DE-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetObjectInfoText(id))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetObjectInfoText`](DE-Runtime-Helpers-5#helper-5cb77a1da579a5be): `bridge.GetObjectInfoText(id)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](DE-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-case "info":
-
-                {
-
-                    if (arguments.Length == 0 && bridge.RequestInteractiveObjectInfoTarget() != 0)
-
-                        break;
-
-                    int id = Arg(0, bridge.LastTarget);
-
-                    SystemMessage(bridge.GetObjectInfoText(id));
-
-                    break;
-
-                }
-```
-
 <a name="uo-info-uoinfoobject--uoinfoany"></a>
-#### `UO.Info(object)` — `UO.Info(Any)`
-
-**Parameter:** `object` (Any)
-
-**Ergebnis:** `void` / `Unit`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-5#helper-54cae32392deeaea).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveObjectInfoTarget`](DE-Runtime-Helpers-D#helper-d3d5c7d77981178f): `bridge.RequestInteractiveObjectInfoTarget()`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](DE-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](DE-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetObjectInfoText(id))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetObjectInfoText`](DE-Runtime-Helpers-5#helper-5cb77a1da579a5be): `bridge.GetObjectInfoText(id)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](DE-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-case "info":
-
-                {
-
-                    if (arguments.Length == 0 && bridge.RequestInteractiveObjectInfoTarget() != 0)
-
-                        break;
-
-                    int id = Arg(0, bridge.LastTarget);
-
-                    SystemMessage(bridge.GetObjectInfoText(id));
-
-                    break;
-
-                }
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
 <a name="uo-infocolor"></a>
 ## UO.InfoColor
 
-[Українська](UO-Topic-diagnostics-introspection#uo-infocolor) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-infocolor) · [English](EN-UO-Topic-diagnostics-introspection#uo-infocolor) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-infocolor) · [Français](FR-UO-Topic-diagnostics-introspection#uo-infocolor) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-infocolor) · [Español](ES-UO-Topic-diagnostics-introspection#uo-infocolor) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-infocolor) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-infocolor) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-infocolor)
-
-<a name="uo-infocolor-c-signaturen"></a>
-### C#-Signaturen
+## C#-Signaturen
 
 ```csharp
-void UO.InfoColor();
-void UO.InfoColor(object? @object);
+string UO.InfoColor();
+string UO.InfoColor(object? serial);
 ```
 
-Druckt das bekannte hue-Objekt.
+### Verhalten und Ergebnis
 
-<a name="uo-infocolor-parameter"></a>
+Info-Abfragen geben Daten an das Skript zurück und öffnen bei vorhandenem Spielfenster zusätzlich eine Tabelle mit getrennten Feldern und Werten, Trennlinien, Auswahl, Ctrl+C und Scrollen. Ohne Renderer werden keine Fenster erstellt. Nur dem Client bekannte Daten sind verfügbar.
+
+Info untersucht Gegenstände oder Charaktere; InfoTile Land und Statics; InfoGump ein Serverfenster; InfoGumps alle aktiven Serverfenster. Info und InfoTile ohne Argumente bieten im Spielfenster ein Ziel an. Ohne Fenster sind serial oder Koordinaten erforderlich; der Rückgabetext ohne Argumente ist die Zielaufforderung.
+
 ### Parameter
 
-- `object` – Optional serial/Alias. Ohne Argument - Brücke.LastTarget, nicht self.
+- `serial` — Seriennummer des Objekts oder gespeicherter Alias.
 
+Das Präfix wird in C# Scripts IDE festgelegt; # ist hier ein Beispiel. Parameter werden durch Leerzeichen getrennt, Text durch Anführungszeichen zusammengefasst. id bedeutet serial, type bedeutet graphic. xy x y [z] wählt das erste geladene Objekt am Ort; type allein den ersten passenden Treffer. Bei InfoTile(x,y,map) ist das dritte Argument die Karte, nicht Z.
+
+### Chatbefehle
+
+```text
+#infocolor 0x40001234
+```
+
+### Vollständige C#-Beispiele
+
+Jeder Block ist eine vollständige .csx-Datei. Ersetzen Sie Beispiel-serials, Typen und Koordinaten. Parameterreihenfolge und benannte C#-Argumente folgen der Signatur.
+
+### 1
+
+```csharp
+UO.Print(UO.InfoColor(0x40001234));
+```
+
+### 2
+
+```csharp
+string report = UO.InfoColor();
+UO.Print(report);
+```
+
+### 3
+
+```csharp
+foreach (int serial in new[] { 0x40001234, 0x40005678 })
+    UO.Print(UO.InfoColor(serial));
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        api.Print(api.InfoColor(0x40001234));
+    }
+}
+```
+
+### Interne Aufrufe
+
+```text
+CSharpGameApi.InfoColor
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.InfoColor
+```
+
+```text
+ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+
+<a name="uo-infocolor-c-signaturen"></a>
+<a name="uo-infocolor-parameter"></a>
 <a name="uo-infocolor-rückgabewert"></a>
-### Rückgabewert
-
-void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt nicht die Aktion des Servers.
-
 <a name="uo-infocolor-verhalten"></a>
-### Verhalten
-
-- ExecuteLegacyManualAlias liest Bridge.GetColor, formatiert 0x von X4 und gibt über SystemMessage aus. Für den Wert int verwenden Sie GetColor; Das Ergebnis dieses Befehls gibt nicht hue zurück.
-- Lokale Farbe ist lesbar; Das unbekannte Objekt gibt gemäß den Brückenregeln den Wert GetColor an (normalerweise 0). Ein Nullwert hue allein beweist nicht die Abwesenheit eines Objekts.
-
 <a name="uo-infocolor-eigenständige-c-skripte"></a>
-### Eigenständige C#-Skripte
-
-Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
-
 <a name="uo-infocolor-einfaches-beispiel"></a>
-#### Einfaches Beispiel
-
-Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
-
-Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
-
-```csharp
-UO.Print("Calling UO.InfoColor");
-UO.InfoColor();
-```
-
 <a name="uo-infocolor-1-direkter-aufruf--direktes-skript"></a>
-#### 1. Direkter Aufruf – direktes Skript
-
-**Parameter und Ablauf:**
-
-- Druckt das bekannte hue-Objekt.
-
-```csharp
-UO.InfoColor();
-```
-
 <a name="uo-infocolor-2-explizite-option--skriptfunktion"></a>
-#### 2. Explizite Option – Skriptfunktion
-
-**Parameter und Ablauf:**
-
-- ExecuteLegacyManualAlias liest Bridge.GetColor, formatiert 0x von X4 und gibt über SystemMessage aus. Für den Wert int verwenden Sie GetColor; Das Ergebnis dieses Befehls gibt nicht hue zurück.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.InfoColor("self");
-    return null;
-}
-```
-
 <a name="uo-infocolor-3-vollständige-hilfsfunktion--skriptklasse"></a>
-#### 3. Vollständige Hilfsfunktion – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- Lokale Farbe ist lesbar; Das unbekannte Objekt gibt gemäß den Brückenregeln den Wert GetColor an (normalerweise 0). Ein Nullwert hue allein beweist nicht die Abwesenheit eines Objekts.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        if (Truth(UO.Exists("lasttarget")))
-        {
-            UO.InfoColor("lasttarget");
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-infocolor-implementierung-des-befehls"></a>
-### Implementierung des Befehls
-
-C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
-
 <a name="uo-infocolor-uoinfocolor--uoinfocolor"></a>
-#### `UO.InfoColor()` — `UO.InfoColor()`
-
-**Parameter:** Keine Parameter.
-
-**Ergebnis:** `void` / `Unit`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-0#helper-05c2dd646293f10e).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](DE-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"0x{bridge.GetColor(Arg(0, bridge.LastTarget)):X4}")`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetColor`](DE-Runtime-Helpers-1#helper-1ed7aa08d9d714bb): `bridge.GetColor(Arg(0, bridge.LastTarget))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](DE-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](DE-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-case "infocolor": SystemMessage($"0x{bridge.GetColor(Arg(0, bridge.LastTarget)):X4}"); break;
-```
-
 <a name="uo-infocolor-uoinfocolorobject--uoinfocolorany"></a>
-#### `UO.InfoColor(object)` — `UO.InfoColor(Any)`
-
-**Parameter:** `object` (Any)
-
-**Ergebnis:** `void` / `Unit`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-0#helper-05c2dd646293f10e).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](DE-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"0x{bridge.GetColor(Arg(0, bridge.LastTarget)):X4}")`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetColor`](DE-Runtime-Helpers-1#helper-1ed7aa08d9d714bb): `bridge.GetColor(Arg(0, bridge.LastTarget))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](DE-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](DE-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-case "infocolor": SystemMessage($"0x{bridge.GetColor(Arg(0, bridge.LastTarget)):X4}"); break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
 <a name="uo-infogump"></a>
 ## UO.InfoGump
 
-[Українська](UO-Topic-diagnostics-introspection#uo-infogump) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-infogump) · [English](EN-UO-Topic-diagnostics-introspection#uo-infogump) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-infogump) · [Français](FR-UO-Topic-diagnostics-introspection#uo-infogump) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-infogump) · [Español](ES-UO-Topic-diagnostics-introspection#uo-infogump) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-infogump) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-infogump) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-infogump)
-
-<a name="uo-infogump-c-signaturen"></a>
-### C#-Signaturen
+## C#-Signaturen
 
 ```csharp
-void UO.InfoGump();
-void UO.InfoGump(object? gump);
+string UO.InfoGump();
+string UO.InfoGump(object? gump);
 ```
 
-Öffnet einen detaillierten Textinspektor des Server-Gumps.
+### Verhalten und Ergebnis
 
-<a name="uo-infogump-parameter"></a>
+Info-Abfragen geben Daten an das Skript zurück und öffnen bei vorhandenem Spielfenster zusätzlich eine Tabelle mit getrennten Feldern und Werten, Trennlinien, Auswahl, Ctrl+C und Scrollen. Ohne Renderer werden keine Fenster erstellt. Nur dem Client bekannte Daten sind verfügbar.
+
+InfoGump() sowie InfoGump last / Info Gump Last Gump lesen das letzte aktive Serverfenster. Eine ID wählt ein bestimmtes Fenster. Der Inspektor ersetzt das letzte Server-gump nicht. InfoGumps liefert die Liste und öffnet bei angehängtem Renderer ihre Tabelle.
+
 ### Parameter
 
-- `gump` – Optionaler Fensterwähler. int oder numerische Zeichenfolge: Sucht zuerst nach einer genauen GumpID/serial-Übereinstimmung, dann nach dem Index mit 0. -1 ist der Gump, der von diesem Skript ausgewählt wird, und wenn er nicht vorhanden ist, der letzte in der aktuellen Liste. Andere negative int behalten das 32-Bit ID. Dies ist ein Selektor, im Gegensatz zum strikten GumpIndex in NumGump*.
+- `gump` — Serverfenster-ID oder Index; -1 wählt das letzte aktive.
 
+Das Präfix wird in C# Scripts IDE festgelegt; # ist hier ein Beispiel. Parameter werden durch Leerzeichen getrennt, Text durch Anführungszeichen zusammengefasst. id bedeutet serial, type bedeutet graphic. xy x y [z] wählt das erste geladene Objekt am Ort; type allein den ersten passenden Treffer. Bei InfoTile(x,y,map) ist das dritte Argument die Karte, nicht Z.
+
+### Chatbefehle
+
+```text
+#infogump
+#infogump last
+#info gump last gump
+#infogump 0x12345678
+```
+
+### Vollständige C#-Beispiele
+
+Jeder Block ist eine vollständige .csx-Datei. Ersetzen Sie Beispiel-serials, Typen und Koordinaten. Parameterreihenfolge und benannte C#-Argumente folgen der Signatur.
+
+### 1
+
+```csharp
+string report = UO.InfoGump();
+UO.Print(report);
+```
+
+### 2
+
+```csharp
+UO.Print(UO.InfoGump(0x12345678));
+```
+
+### 3
+
+```csharp
+string ReadLatestWindow() => UO.InfoGump();
+UO.Print(ReadLatestWindow());
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        string report = api.InfoGump();
+        api.Print(report);
+    }
+}
+```
+
+### Interne Aufrufe
+
+```text
+CSharpGameApi.InfoGump
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.InfoGump
+```
+
+```text
+ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+
+<a name="uo-infogump-c-signaturen"></a>
+<a name="uo-infogump-parameter"></a>
 <a name="uo-infogump-rückgabewert"></a>
-### Rückgabewert
-
-void – gibt nichts zurück. Das Ergebnis sollte nicht als Bestätigung des Servers oder bool interpretiert werden.
-
 <a name="uo-infogump-verhalten"></a>
-### Verhalten
-
-- Funktioniert mit aktiven Server-Gumps. Rucksack, Karte, Einstellungen und andere lokale Fenster sind in dieser Liste nicht enthalten. Ein Aufruf liest Daten im Spielthread; Verschiedene Anrufe können unterschiedliche Zustände der Liste sehen.
-- Der Inspektor zeigt serial/GumpID, Position, Abmessungen, Seiten, Schaltflächen und deren Schaltflächen-ID, Schalter, Eingabefelder und Kontrollbaum. Text kann ausgewählt und kopiert werden.
-- InfoGump ohne Argumente verwendet das ausgewählte/letzte Fenster. InfoGumps ohne Argumente zeigt die Tabelle der Indizes und ID aller Fenster. Das Argument für beide Befehle öffnet einen detaillierten Inspektor eines Fensters.
-- Durch Öffnen des detaillierten Inspektors wird der untersuchte Zahn für SendGumpSelect (buttonId) ausgewählt. Wenn kein Fenster vorhanden ist, wird eine Meldung angezeigt. Dies gibt keinen bool zurück.
-
 <a name="uo-infogump-eigenständige-c-skripte"></a>
-### Eigenständige C#-Skripte
-
-Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
-
 <a name="uo-infogump-einfaches-beispiel"></a>
-#### Einfaches Beispiel
-
-Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
-
-Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
-
-```csharp
-UO.Print("Calling UO.InfoGump");
-UO.InfoGump();
-```
-
 <a name="uo-infogump-1-inspektor-öffnen--direktes-skript"></a>
-#### 1. Inspektor öffnen – direktes Skript
-
-**Parameter und Ablauf:**
-
-- Es gibt keine Argumente: InfoGump zeigt das ausgewählte/letzte Fenster, InfoGumps zeigt die Liste der Fenster.
-
-```csharp
-UO.InfoGump();
-```
-
 <a name="uo-infogump-2-entdecken-sie-spezifische-id---skriptfunktionen"></a>
-#### 2. Entdecken Sie spezifische ID - Skriptfunktionen
-
-**Parameter und Ablauf:**
-
-- 0x87654321 ist ein Beispiel für ID mit dem höchstwertigen Bit. Es wird genau verglichen und nicht durch das letzte Fenster ersetzt.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.InfoGump(0x87654321);
-    return null;
-}
-```
-
 <a name="uo-infogump-3-sehen-sie-sich-die-liste-und-dann-ein-bestimmtes-fenster-an--eine-skriptklasse"></a>
-#### 3. Sehen Sie sich die Liste und dann ein bestimmtes Fenster an – eine Skriptklasse
-
-**Parameter und Ablauf:**
-
-- Beim ersten Aufruf wird die Liste angezeigt. Anschließend wird die GumpID des ersten Fensters gelesen und der Detailinspektor geöffnet; Wenn ID gleich sind, wird die erste Übereinstimmung ausgewählt.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.InfoGumps();
-        if (Truth(UO.GetGumpsCount() > 0))
-        {
-            var id = UO.GetGumpID(0);
-            UO.InfoGump(id);
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-infogump-implementierung-des-befehls"></a>
-### Implementierung des Befehls
-
-C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
-
 <a name="uo-infogump-uoinfogump--uoinfogump"></a>
-#### `UO.InfoGump()` — `UO.InfoGump()`
-
-**Parameter:** Keine Parameter.
-
-**Ergebnis:** `void` / `Unit`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.InfoGump`](DE-Runtime-Helpers-B#helper-b0c886a7947b6eac).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowGumpInspector`](DE-Runtime-Helpers-B#helper-b1c7dda230ac9f72): `bridge.ShowGumpInspector(-1)`.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-public void InfoGump()
-
-        {
-
-            // Action command: no active server gump is a normal no-op/error-report case,
-
-            // not a runtime exception. The ClassicUO bridge reports the condition.
-
-            bridge.ShowGumpInspector(-1);
-
-        }
-```
-
 <a name="uo-infogump-uoinfogumpgump--uoinfogumpany"></a>
-#### `UO.InfoGump(gump)` — `UO.InfoGump(Any)`
-
-**Parameter:** `gump` (Any)
-
-**Ergebnis:** `void` / `Unit`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.InfoGump`](DE-Runtime-Helpers-A#helper-ad9dcd551330f98d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowGumpInspector`](DE-Runtime-Helpers-B#helper-b1c7dda230ac9f72): `bridge.ShowGumpInspector(NumberConversions.ToInt(gump))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(gump)`.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-public void InfoGump(InjectionValue gump)
-
-        {
-
-            bridge.ShowGumpInspector(NumberConversions.ToInt(gump));
-
-        }
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
 <a name="uo-infogumps"></a>
 ## UO.InfoGumps
 
-[Українська](UO-Topic-diagnostics-introspection#uo-infogumps) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-infogumps) · [English](EN-UO-Topic-diagnostics-introspection#uo-infogumps) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-infogumps) · [Français](FR-UO-Topic-diagnostics-introspection#uo-infogumps) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-infogumps) · [Español](ES-UO-Topic-diagnostics-introspection#uo-infogumps) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-infogumps) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-infogumps) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-infogumps)
-
-<a name="uo-infogumps-c-signaturen"></a>
-### C#-Signaturen
+## C#-Signaturen
 
 ```csharp
-void UO.InfoGumps();
-void UO.InfoGumps(object? gump);
+string UO.InfoGumps();
+string UO.InfoGumps(object? gump);
 ```
 
-Öffnet ohne Argument eine Liste der aktiven Server-Gumps; mit einem Argument - ein detaillierter Inspektor des ausgewählten Gumps.
+### Verhalten und Ergebnis
 
-<a name="uo-infogumps-parameter"></a>
+Info-Abfragen geben Daten an das Skript zurück und öffnen bei vorhandenem Spielfenster zusätzlich eine Tabelle mit getrennten Feldern und Werten, Trennlinien, Auswahl, Ctrl+C und Scrollen. Ohne Renderer werden keine Fenster erstellt. Nur dem Client bekannte Daten sind verfügbar.
+
+InfoGump() sowie InfoGump last / Info Gump Last Gump lesen das letzte aktive Serverfenster. Eine ID wählt ein bestimmtes Fenster. Der Inspektor ersetzt das letzte Server-gump nicht. InfoGumps liefert die Liste und öffnet bei angehängtem Renderer ihre Tabelle.
+
 ### Parameter
 
-- `gump` – Optionaler Fensterwähler. int oder numerische Zeichenfolge: Sucht zuerst nach einer genauen GumpID/serial-Übereinstimmung, dann nach dem Index mit 0. -1 ist der Gump, der von diesem Skript ausgewählt wird, und wenn er nicht vorhanden ist, der letzte in der aktuellen Liste. Andere negative int behalten das 32-Bit ID. Dies ist ein Selektor, im Gegensatz zum strikten GumpIndex in NumGump*.
+- `gump` — Serverfenster-ID oder Index; -1 wählt das letzte aktive.
 
+Das Präfix wird in C# Scripts IDE festgelegt; # ist hier ein Beispiel. Parameter werden durch Leerzeichen getrennt, Text durch Anführungszeichen zusammengefasst. id bedeutet serial, type bedeutet graphic. xy x y [z] wählt das erste geladene Objekt am Ort; type allein den ersten passenden Treffer. Bei InfoTile(x,y,map) ist das dritte Argument die Karte, nicht Z.
+
+### Chatbefehle
+
+```text
+#infogumps
+```
+
+### Vollständige C#-Beispiele
+
+Jeder Block ist eine vollständige .csx-Datei. Ersetzen Sie Beispiel-serials, Typen und Koordinaten. Parameterreihenfolge und benannte C#-Argumente folgen der Signatur.
+
+### 1
+
+```csharp
+UO.Print(UO.InfoGumps());
+```
+
+### 2
+
+```csharp
+string report = UO.InfoGumps(0x12345678);
+UO.Print(report);
+```
+
+### 3
+
+```csharp
+string ReadAllWindows() => UO.InfoGumps();
+UO.Print(ReadAllWindows());
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        api.Print(api.InfoGumps());
+    }
+}
+```
+
+### Interne Aufrufe
+
+```text
+CSharpGameApi.InfoGumps
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.InfoGumps
+```
+
+```text
+ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+
+<a name="uo-infogumps-c-signaturen"></a>
+<a name="uo-infogumps-parameter"></a>
 <a name="uo-infogumps-rückgabewert"></a>
-### Rückgabewert
-
-void – gibt nichts zurück. Das Ergebnis sollte nicht als Bestätigung des Servers oder bool interpretiert werden.
-
 <a name="uo-infogumps-verhalten"></a>
-### Verhalten
-
-- Funktioniert mit aktiven Server-Gumps. Rucksack, Karte, Einstellungen und andere lokale Fenster sind in dieser Liste nicht enthalten. Ein Aufruf liest Daten im Spielthread; Verschiedene Anrufe können unterschiedliche Zustände der Liste sehen.
-- Der Inspektor zeigt serial/GumpID, Position, Abmessungen, Seiten, Schaltflächen und deren Schaltflächen-ID, Schalter, Eingabefelder und Kontrollbaum. Text kann ausgewählt und kopiert werden.
-- InfoGump ohne Argumente verwendet das ausgewählte/letzte Fenster. InfoGumps ohne Argumente zeigt die Tabelle der Indizes und ID aller Fenster. Das Argument für beide Befehle öffnet einen detaillierten Inspektor eines Fensters.
-- Durch Öffnen des detaillierten Inspektors wird der untersuchte Zahn für SendGumpSelect (buttonId) ausgewählt. Wenn kein Fenster vorhanden ist, wird eine Meldung angezeigt. Dies gibt keinen bool zurück.
-
 <a name="uo-infogumps-eigenständige-c-skripte"></a>
-### Eigenständige C#-Skripte
-
-Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
-
 <a name="uo-infogumps-einfaches-beispiel"></a>
-#### Einfaches Beispiel
-
-Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
-
-Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
-
-```csharp
-UO.Print("Calling UO.InfoGumps");
-UO.InfoGumps();
-```
-
 <a name="uo-infogumps-1-inspektor-öffnen--direktes-skript"></a>
-#### 1. Inspektor öffnen – direktes Skript
-
-**Parameter und Ablauf:**
-
-- Es gibt keine Argumente: InfoGump zeigt das ausgewählte/letzte Fenster, InfoGumps zeigt die Liste der Fenster.
-
-```csharp
-UO.InfoGumps();
-```
-
 <a name="uo-infogumps-2-entdecken-sie-spezifische-id---skriptfunktionen"></a>
-#### 2. Entdecken Sie spezifische ID - Skriptfunktionen
-
-**Parameter und Ablauf:**
-
-- 0x87654321 ist ein Beispiel für ID mit dem höchstwertigen Bit. Es wird genau verglichen und nicht durch das letzte Fenster ersetzt.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.InfoGumps(0x87654321);
-    return null;
-}
-```
-
 <a name="uo-infogumps-3-sehen-sie-sich-die-liste-und-dann-ein-bestimmtes-fenster-an--eine-skriptklasse"></a>
-#### 3. Sehen Sie sich die Liste und dann ein bestimmtes Fenster an – eine Skriptklasse
-
-**Parameter und Ablauf:**
-
-- Beim ersten Aufruf wird die Liste angezeigt. Anschließend wird die GumpID des ersten Fensters gelesen und der Detailinspektor geöffnet; Wenn ID gleich sind, wird die erste Übereinstimmung ausgewählt.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.InfoGumps();
-        if (Truth(UO.GetGumpsCount() > 0))
-        {
-            var id = UO.GetGumpID(0);
-            UO.InfoGump(id);
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-infogumps-implementierung-des-befehls"></a>
-### Implementierung des Befehls
-
-C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
-
 <a name="uo-infogumps-uoinfogumps--uoinfogumps"></a>
-#### `UO.InfoGumps()` — `UO.InfoGumps()`
-
-**Parameter:** Keine Parameter.
-
-**Ergebnis:** `void` / `Unit`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.InfoGumps`](DE-Runtime-Helpers-9#helper-96d2eb31215f3f66).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowGumpListInspector`](DE-Runtime-Helpers-5#helper-563d21afbbedb0dc): `bridge.ShowGumpListInspector()`.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-public void InfoGumps()
-
-        {
-
-            bridge.ShowGumpListInspector();
-
-        }
-```
-
 <a name="uo-infogumps-uoinfogumpsgump--uoinfogumpsany"></a>
-#### `UO.InfoGumps(gump)` — `UO.InfoGumps(Any)`
-
-**Parameter:** `gump` (Any)
-
-**Ergebnis:** `void` / `Unit`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.InfoGumps`](DE-Runtime-Helpers-E#helper-e8282a0c2d91c7a6).
-- [`InjectionScript.Runtime.InjectionApiUO.InfoGump`](DE-Runtime-Helpers-A#helper-ad9dcd551330f98d): `InfoGump(gump)`.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-public void InfoGumps(InjectionValue gump)
-
-        {
-
-            InfoGump(gump);
-
-        }
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
 <a name="uo-infotile"></a>
 ## UO.InfoTile
 
-[Українська](UO-Topic-diagnostics-introspection#uo-infotile) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-infotile) · [English](EN-UO-Topic-diagnostics-introspection#uo-infotile) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-infotile) · [Français](FR-UO-Topic-diagnostics-introspection#uo-infotile) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-infotile) · [Español](ES-UO-Topic-diagnostics-introspection#uo-infotile) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-infotile) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-infotile) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-infotile)
-
-<a name="uo-infotile-c-signaturen"></a>
-### C#-Signaturen
+## C#-Signaturen
 
 ```csharp
-void UO.InfoTile();
-void UO.InfoTile(object? x);
-void UO.InfoTile(object? x, object? y);
+string UO.InfoTile();
+string UO.InfoTile(object? x);
+string UO.InfoTile(object? x, object? y);
+string UO.InfoTile(object? x, object? y, object? map);
+string UO.InfoTile(object? type, object? x, object? y, object? z);
+string UO.InfoTile(object? type, object? x, object? y, object? z, object? map);
 ```
 
-Zeigt Informationen zum Land/statischen Objekt der aktuellen Karte an.
+### Verhalten und Ergebnis
 
-<a name="uo-infotile-parameter"></a>
+Info-Abfragen geben Daten an das Skript zurück und öffnen bei vorhandenem Spielfenster zusätzlich eine Tabelle mit getrennten Feldern und Werten, Trennlinien, Auswahl, Ctrl+C und Scrollen. Ohne Renderer werden keine Fenster erstellt. Nur dem Client bekannte Daten sind verfügbar.
+
+Info untersucht Gegenstände oder Charaktere; InfoTile Land und Statics; InfoGump ein Serverfenster; InfoGumps alle aktiven Serverfenster. Info und InfoTile ohne Argumente bieten im Spielfenster ein Ziel an. Ohne Fenster sind serial oder Koordinaten erforderlich; der Rückgabetext ohne Argumente ist die Zielaufforderung.
+
 ### Parameter
 
-- `x` – Weltkoordinate X. In der Ein-Argument-Form wird Y aus dem Zeichen übernommen.
-- `y` – Weltkoordinate Y. Zwei Argumente geben X/Y an; Dieser Befehl hat keine Z- oder Map-Parameter.
+- `map` — Kartennummer; sonst aktuelle Karte.
+- `type` — Grafik-ID; -1 steht für jeden Typ an der Position.
+- `x` — X-Weltkoordinate.
+- `y` — Y-Weltkoordinate.
+- `z` — Z-Höhe; die Kurzform verwendet 0.
 
+Das Präfix wird in C# Scripts IDE festgelegt; # ist hier ein Beispiel. Parameter werden durch Leerzeichen getrennt, Text durch Anführungszeichen zusammengefasst. id bedeutet serial, type bedeutet graphic. xy x y [z] wählt das erste geladene Objekt am Ort; type allein den ersten passenden Treffer. Bei InfoTile(x,y,map) ist das dritte Argument die Karte, nicht Z.
+
+### Chatbefehle
+
+```text
+#infotile
+#info tile xy 1450 1690
+#infotile 1450 1690 0
+#infotile type 0x0EED 1450 1690 0 0
+```
+
+### Vollständige C#-Beispiele
+
+Jeder Block ist eine vollständige .csx-Datei. Ersetzen Sie Beispiel-serials, Typen und Koordinaten. Parameterreihenfolge und benannte C#-Argumente folgen der Signatur.
+
+### 1
+
+```csharp
+UO.Print(UO.InfoTile(1450, 1690));
+```
+
+### 2
+
+```csharp
+string report = UO.InfoTile(1450, 1690, 0);
+UO.Print(report);
+```
+
+### 3
+
+```csharp
+UO.Print(UO.InfoTile(0x0EED, 1450, 1690, 0, 0));
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        api.Print(api.InfoTile(1450, 1690));
+    }
+}
+```
+
+### Interne Aufrufe
+
+```text
+CSharpGameApi.InfoTile
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.InfoTile
+```
+
+```text
+ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+
+<a name="uo-infotile-c-signaturen"></a>
+<a name="uo-infotile-parameter"></a>
 <a name="uo-infotile-rückgabewert"></a>
-### Rückgabewert
-
-void – kein Rückgabewert. Das Ergebnis kann nicht als serial, graphic/type, Menge oder true/false zugeordnet werden. Die Informationen werden an die Schnittstelle/das Protokoll ausgegeben und nicht an das Skript zurückgegeben.
-
 <a name="uo-infotile-verhalten"></a>
-### Verhalten
-
-- Ein interaktiver Befehl ohne Argumente öffnet den Bereich für Ground/Static; Die Wahl des Gegenstands oder Charakters wird abgelehnt. Die ausgewählte Kachel wird im Fenster und Journal angezeigt.
-- Ein normales Skript ohne Argumente liest die X/Y-Werte des Zeichens ohne Gültigkeitsbereich. Koordinatenformen suchen speziell nach dem Land der angegebenen Zelle: Sie wählen keine statische Z-Ebene aus.
-- Im Befehlsmodus wird auch das gefundene Land im Fenster angezeigt. In einem normalen Skript werden Informationen im Protokoll ausgegeben. Um statische Datensätze in einem Array zu lesen, verwenden Sie GetStaticTileData/GetWorldCell.
-- Die Karte muss geladen sein. Wenn kein Land vorhanden ist, gibt es kein zurückgegebenes Objekt – eine Meldung wird angezeigt.
-
 <a name="uo-infotile-eigenständige-c-skripte"></a>
-### Eigenständige C#-Skripte
-
-Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
-
 <a name="uo-infotile-einfaches-beispiel"></a>
-#### Einfaches Beispiel
-
-Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
-
-Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
-
-```csharp
-UO.Print("Calling UO.InfoTile");
-UO.InfoTile();
-```
-
 <a name="uo-infotile-1-der-boden-unter-der-figur--direktes-drehbuch"></a>
-#### 1. Der Boden unter der Figur – direktes Drehbuch
-
-**Parameter und Ablauf:**
-
-- Es gibt keine Argumente; In der Prozedur wird X/Y vom Zeichen übernommen.
-- Dies ist eine Informationsausgabe, keine Array- oder Layer-Nummer.
-
-```csharp
-UO.InfoTile();
-```
-
 <a name="uo-infotile-2-eine-bestimmte-zelle-ist-eine-skriptfunktion"></a>
-#### 2. Eine bestimmte Zelle ist eine Skriptfunktion
-
-**Parameter und Ablauf:**
-
-- x=1445, y=1690 – Zelle der aktuellen Karte.
-- Der Befehl beschreibt den Boden dieser Zelle; Für ein statisches Objekt benötigen Sie eine interaktive Auswahl oder API read static.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.InfoTile(1445, 1690);
-    return null;
-}
-```
-
 <a name="uo-infotile-3-benachbarte-zelle-entlang-x--szenarioklasse"></a>
-#### 3. Benachbarte Zelle entlang X – Szenarioklasse
-
-**Parameter und Ablauf:**
-
-- Es wird nur x übertragen; Y bleibt die Koordinate des Zeichens.
-- Höhe und Karte werden nicht als Argumente angegeben.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var x = UO.GetX() + 1;
-        UO.InfoTile(x);
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-infotile-implementierung-des-befehls"></a>
-### Implementierung des Befehls
-
-C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
-
 <a name="uo-infotile-uoinfotile--uoinfotile"></a>
-#### `UO.InfoTile()` — `UO.InfoTile()`
-
-**Parameter:** Keine Parameter.
-
-**Ergebnis:** `void` / `Unit`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-3#helper-30393936340ab850).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveTileInfoTarget`](DE-Runtime-Helpers-F#helper-fd3614fee3c8d926): `bridge.RequestInteractiveTileInfoTarget()`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](DE-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileInfoText`](DE-Runtime-Helpers-A#helper-ab39ba7d19f5ec47): `bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](DE-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](DE-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](DE-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](DE-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](DE-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-case "infotile":
-
-                    if (arguments.Length == 0 && bridge.RequestInteractiveTileInfoTarget() != 0)
-
-                        break;
-
-                    SystemMessage(bridge.GetTileInfoText(
-
-                        arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self),
-
-                        arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self),
-
-                        bridge.WorldNumber));
-
-                    break;
-```
-
 <a name="uo-infotile-uoinfotilex--uoinfotileany"></a>
-#### `UO.InfoTile(x)` — `UO.InfoTile(Any)`
-
-**Parameter:** `x` (Any)
-
-**Ergebnis:** `void` / `Unit`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-3#helper-30393936340ab850).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveTileInfoTarget`](DE-Runtime-Helpers-F#helper-fd3614fee3c8d926): `bridge.RequestInteractiveTileInfoTarget()`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](DE-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileInfoText`](DE-Runtime-Helpers-A#helper-ab39ba7d19f5ec47): `bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](DE-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](DE-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](DE-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](DE-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](DE-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-case "infotile":
-
-                    if (arguments.Length == 0 && bridge.RequestInteractiveTileInfoTarget() != 0)
-
-                        break;
-
-                    SystemMessage(bridge.GetTileInfoText(
-
-                        arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self),
-
-                        arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self),
-
-                        bridge.WorldNumber));
-
-                    break;
-```
-
 <a name="uo-infotile-uoinfotilex-y--uoinfotileanyany"></a>
-#### `UO.InfoTile(x, y)` — `UO.InfoTile(Any,Any)`
-
-**Parameter:** `x` (Any), `y` (Any)
-
-**Ergebnis:** `void` / `Unit`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-3#helper-30393936340ab850).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveTileInfoTarget`](DE-Runtime-Helpers-F#helper-fd3614fee3c8d926): `bridge.RequestInteractiveTileInfoTarget()`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](DE-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileInfoText`](DE-Runtime-Helpers-A#helper-ab39ba7d19f5ec47): `bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](DE-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](DE-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](DE-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](DE-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](DE-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-case "infotile":
-
-                    if (arguments.Length == 0 && bridge.RequestInteractiveTileInfoTarget() != 0)
-
-                        break;
-
-                    SystemMessage(bridge.GetTileInfoText(
-
-                        arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self),
-
-                        arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self),
-
-                        bridge.WorldNumber));
-
-                    break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 

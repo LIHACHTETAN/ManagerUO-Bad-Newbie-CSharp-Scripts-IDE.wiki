@@ -48,4 +48,3 @@ UO.Print($"Enabled={enabled}, health={checkHealth}");
 Для інтерфейсу використовуйте зрозумілі стани. Значення `Completed` описує ваш стан алгоритму і автоматично не підтверджує відповідь ігрового сервера.
 
 Офіційна документація: [Перерахування та бітові прапори – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum).
-

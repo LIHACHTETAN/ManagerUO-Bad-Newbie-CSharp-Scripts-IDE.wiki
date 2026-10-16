@@ -52,4 +52,3 @@ UO.Print($"{value.Name}: {value.Amount}");
 反射和動態不提供對客戶端未收到的遊戲資料的存取。透過dynamic呼叫未知成員時，運行時出錯；常規類型的程式碼通常會在執行之前檢測到它。
 
 官方文件：[屬性、反射和動態 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/)。
-

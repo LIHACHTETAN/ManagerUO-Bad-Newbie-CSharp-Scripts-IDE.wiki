@@ -11,298 +11,340 @@
 
 [Journal](KO-UO-Topic-journal)
 
-SystemMessage/client 브리지를 통해 전송된 텍스트를 인쇄합니다. ClassicUO에 나열된 명령은 하나의 클라이언트 로그를 사용합니다.
+스크립트 진행 또는 중지 조건에 대한 로컬 메시지를 표시합니다. 보시다시피 다른 플레이어는 아닙니다.
+
 
 <a id="api-uo-addtosystemjournal"></a>
 ### [UO.AddToSystemJournal](KO-UO-Topic-journal#uo-addtosystemjournal)
 
 [Journal](KO-UO-Topic-journal)
 
-SystemMessage/client 브리지를 통해 전송된 텍스트를 인쇄합니다. ClassicUO에 나열된 명령은 하나의 클라이언트 로그를 사용합니다.
+스크립트 진행 또는 중지 조건에 대한 로컬 메시지를 표시합니다. 보시다시피 다른 플레이어는 아닙니다.
+
 
 <a id="api-uo-addtosystemjournalex"></a>
 ### [UO.AddToSystemJournalEx](KO-UO-Topic-journal#uo-addtosystemjournalex)
 
 [Journal](KO-UO-Topic-journal)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+게임 창에 로컬 라인을 출력하고 지정된 디자인의 대략적인 표시를 기록합니다. 구별 가능한 스크립트 진단 메시지에 유용합니다.
+
 
 <a id="api-uo-changejournallength"></a>
 ### [UO.ChangeJournalLength](KO-UO-Topic-journal#uo-changejournallength)
 
 [Journal](KO-UO-Topic-journal)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+유지되는 클라이언트 로그 기록 제한을 변경합니다.
+
 
 <a id="api-uo-clearjournal"></a>
 ### [UO.ClearJournal](KO-UO-Topic-journal#uo-clearjournal)
 
 [Journal](KO-UO-Topic-journal)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+공유 로컬 로그에서 줄을 제거합니다.
+
 
 <a id="api-uo-clearsystemjournal"></a>
 ### [UO.ClearSystemJournal](KO-UO-Topic-journal#uo-clearsystemjournal)
 
 [Journal](KO-UO-Topic-journal)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+작성자 이름이 System인 줄을 제거합니다.
+
 
 <a id="api-uo-clientprint"></a>
 ### [UO.ClientPrint](KO-UO-Topic-client-ui#uo-clientprint)
 
 [Client UI](KO-UO-Topic-client-ui)
 
-SystemMessage/client 브리지를 통해 전송된 텍스트를 인쇄합니다. ClassicUO에 나열된 명령은 하나의 클라이언트 로그를 사용합니다.
+스크립트 진행 또는 중지 조건에 대한 로컬 메시지를 표시합니다. 보시다시피 다른 플레이어는 아닙니다.
+
 
 <a id="api-uo-colorprint"></a>
 ### [UO.ColorPrint](KO-UO-Topic-client-ui#uo-colorprint)
 
 [Client UI](KO-UO-Topic-client-ui)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+스크립트 진행 또는 중지 조건에 대한 로컬 메시지를 표시합니다. 보시다시피 다른 플레이어는 아닙니다.
+
 
 <a id="api-uo-consoleprint"></a>
 ### [UO.ConsolePrint](KO-UO-Topic-client-ui#uo-consoleprint)
 
 [Client UI](KO-UO-Topic-client-ui)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+스크립트 진행 또는 중지 조건에 대한 로컬 메시지를 표시합니다. 보시다시피 다른 플레이어는 아닙니다.
+
 
 <a id="api-uo-deletejournal"></a>
 ### [UO.DeleteJournal](KO-UO-Topic-journal#uo-deletejournal)
 
 [Journal](KO-UO-Topic-journal)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+공유 로컬 로그에서 줄을 제거합니다.
+
 
 <a id="api-uo-getgumptextlines"></a>
 ### [UO.GetGumpTextLines](KO-UO-Topic-gumps#uo-getgumptextlines)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+레이블, HTML, 입력 필드 및 서버 검프 스위치 레이블의 비어 있지 않은 텍스트를 반환합니다.
+
 
 <a id="api-uo-getjournal"></a>
 ### [UO.GetJournal](KO-UO-Topic-journal#uo-getjournal)
 
 [Journal](KO-UO-Topic-journal)
 
-저장된 로그 라인의 텍스트를 반환합니다. 색인 0 - 최신 줄, 그 다음에는 과거 줄입니다. 인덱스를 사용할 수 없는 경우 빈 문자열을 반환합니다.
+현재 인덱스에 있는 줄의 텍스트를 읽고 GetFoundedText/Line*에 대한 해당 항목을 선택합니다.
+
 
 <a id="api-uo-getjournalcolor"></a>
 ### [UO.GetJournalColor](KO-UO-Topic-journal#uo-getjournalcolor)
 
 [Journal](KO-UO-Topic-journal)
 
-저장된 로그 줄의 색상을 인덱스별로 반환합니다. 0는 최신 라인입니다. GetJournal 및 GetJournalSerial와 함께 사용하세요.
+선택한 항목을 변경하지 않고 현재 인덱스에 있는 행의 hue 필드를 읽습니다.
+
 
 <a id="api-uo-getjournalserial"></a>
 ### [UO.GetJournalSerial](KO-UO-Topic-journal#uo-getjournalserial)
 
 [Journal](KO-UO-Topic-journal)
 
-serial 로그 라인 소스를 인덱스별로 반환합니다. 0는 최신 라인입니다. 이는 메시지 색인이 아닌 보낸 사람의 serial입니다.
+선택한 항목을 변경하지 않고 현재 인덱스에 있는 행의 serial 필드를 읽습니다.
+
 
 <a id="api-uo-globalchatactivechannel"></a>
 ### [UO.GlobalChatActiveChannel](KO-UO-Topic-speech-chat#uo-globalchatactivechannel)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+ChatManager.CurrentChannelName을 읽습니다.
+
 
 <a id="api-uo-globalchatchannelslist"></a>
 ### [UO.GlobalChatChannelsList](KO-UO-Topic-speech-chat#uo-globalchatchannelslist)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다.
+
 
 <a id="api-uo-globalchatjoinchannel"></a>
 ### [UO.GlobalChatJoinChannel](KO-UO-Topic-speech-chat#uo-globalchatjoinchannel)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+글로벌 채팅 채널에 입장을 요청합니다.
+
 
 <a id="api-uo-globalchatleavechannel"></a>
 ### [UO.GlobalChatLeaveChannel](KO-UO-Topic-speech-chat#uo-globalchatleavechannel)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+글로벌 채팅 채널 탈퇴를 요청합니다.
+
 
 <a id="api-uo-globalchatsendmsg"></a>
 ### [UO.GlobalChatSendMsg](KO-UO-Topic-speech-chat#uo-globalchatsendmsg)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+글로벌 채팅에 메시지를 보냅니다.
+
 
 <a id="api-uo-highjournal"></a>
 ### [UO.HighJournal](KO-UO-Topic-journal#uo-highjournal)
 
 [Journal](KO-UO-Topic-journal)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+사용 가능한 최대 로그 인덱스를 반환합니다.
+
 
 <a id="api-uo-injournal"></a>
 ### [UO.InJournal](KO-UO-Topic-journal#uo-injournal)
 
 [Journal](KO-UO-Topic-journal)
 
-런타임에 설정된 저널 커서를 고려하여 현재 주입 저널을 최신 라인부터 오래된 라인까지 검색합니다. 기본적으로 하위 문자열 일치는 **대소문자를 구분**합니다. 성공하면 런타임은 일치하는 저널 라인과 `GetFoundedText*`, `FoundedParamId` 및 `Line*` 접근자에 대한 0 기반 일치 대안 ID을 저장합니다.
+로컬 로그에서 메시지를 검색하고 찾은 레코드를 해당 필드와 함께 저장합니다.
+
 
 <a id="api-uo-injournalbetweentimes"></a>
 ### [UO.InJournalBetweenTimes](KO-UO-Topic-journal#uo-injournalbetweentimes)
 
 [Journal](KO-UO-Topic-journal)
 
-Converts the absolute `Now()` timestamps to the current journal time window and searches only entries in that interval. The order of `startTime` and `endTime` is normalized by the bridge. On success the matched line and matched pipe-alternative index are stored for `GetFoundedText*`, `FoundedParamId` and `Line*`.
+두 실행 타임스탬프 사이의 문자열을 검색하고 일치하는 최신 항목을 저장합니다.
+
 
 <a id="api-uo-journal"></a>
 ### [UO.Journal](KO-UO-Topic-journal#uo-journal)
 
 [Journal](KO-UO-Topic-journal)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+현재 인덱스에 있는 줄의 텍스트를 읽고 GetFoundedText/Line*에 대한 해당 항목을 선택합니다.
+
 
 <a id="api-uo-journalcolor"></a>
 ### [UO.JournalColor](KO-UO-Topic-journal#uo-journalcolor)
 
 [Journal](KO-UO-Topic-journal)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+선택한 항목을 변경하지 않고 현재 인덱스에 있는 행의 hue 필드를 읽습니다.
+
 
 <a id="api-uo-journalserial"></a>
 ### [UO.JournalSerial](KO-UO-Topic-journal#uo-journalserial)
 
 [Journal](KO-UO-Topic-journal)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+선택한 항목을 변경하지 않고 현재 인덱스에 있는 행의 serial 필드를 읽습니다.
+
 
 <a id="api-uo-journaltimer"></a>
 ### [UO.JournalTimer](KO-UO-Topic-journal#uo-journaltimer)
 
 [Journal](KO-UO-Topic-journal)
 
-Returns the timestamp captured for the journal entry, converted to the same millisecond epoch used by global `Now()`. It does **not** return the age of the message.
+선택한 항목을 변경하지 않고 현재 인덱스에 있는 행의 타임스탬프 필드를 읽습니다.
+
 
 <a id="api-uo-lastjournalmessage"></a>
 ### [UO.LastJournalMessage](KO-UO-Topic-journal#uo-lastjournalmessage)
 
 [Journal](KO-UO-Topic-journal)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+최신 로컬 로그 항목의 텍스트를 읽습니다.
+
 
 <a id="api-uo-lastmessage"></a>
 ### [UO.LastMessage](KO-UO-Topic-journal#uo-lastmessage)
 
 [Journal](KO-UO-Topic-journal)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+최신 로컬 로그 항목의 텍스트를 읽습니다.
+
 
 <a id="api-uo-linetextcolor"></a>
 ### [UO.LineTextColor](KO-UO-Topic-journal#uo-linetextcolor)
 
 [Journal](KO-UO-Topic-journal)
 
-마지막으로 발견된 로그 항목의 텍스트 색상(음영)을 반환합니다.
+선택한 로그 항목의 숫자 색상을 반환합니다.
+
 
 <a id="api-uo-linetextfont"></a>
 ### [UO.LineTextFont](KO-UO-Topic-journal#uo-linetextfont)
 
 [Journal](KO-UO-Topic-journal)
 
-발견된 마지막 로그 항목의 ID 글꼴을 반환합니다.
+선택한 로그 항목의 글꼴을 반환합니다.
+
 
 <a id="api-uo-lowjournal"></a>
 ### [UO.LowJournal](KO-UO-Topic-journal#uo-lowjournal)
 
 [Journal](KO-UO-Topic-journal)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+사용 가능한 최소 로그 인덱스를 반환합니다.
+
 
 <a id="api-uo-partyprivatemessageto"></a>
 ### [UO.PartyPrivateMessageTo](KO-UO-Topic-party#uo-partyprivatemessageto)
 
 [파티](KO-UO-Topic-party)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+그룹 구성원에게 비공개 메시지를 보냅니다.
+
 
 <a id="api-uo-print"></a>
 ### [UO.Print](KO-UO-Topic-client-ui#uo-print)
 
 [Client UI](KO-UO-Topic-client-ui)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+스크립트 진행 또는 중지 조건에 대한 로컬 메시지를 표시합니다. 보시다시피 다른 플레이어는 아닙니다.
+
 
 <a id="api-uo-sayu"></a>
 ### [UO.SayU](KO-UO-Topic-speech-chat#uo-sayu)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+캐릭터의 일반적인 말을 서버에 보냅니다. 예를 들어 은행원에게 주소를 보내거나 애완동물에게 명령을 보냅니다.
+
 
 <a id="api-uo-serverprint"></a>
 ### [UO.ServerPrint](KO-UO-Topic-client-ui#uo-serverprint)
 
 [Client UI](KO-UO-Topic-client-ui)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+스크립트 진행 또는 중지 조건에 대한 로컬 메시지를 표시합니다. 보시다시피 다른 플레이어는 아닙니다.
+
 
 <a id="api-uo-setjournalline"></a>
 ### [UO.SetJournalLine](KO-UO-Topic-journal#uo-setjournalline)
 
 [Journal](KO-UO-Topic-journal)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+줄의 텍스트를 변경합니다. 별도의 단일 인수 형식은 검색의 하한을 지정합니다.
+
 
 <a id="api-uo-showjournal"></a>
 ### [UO.ShowJournal](KO-UO-Topic-client-ui#uo-showjournal)
 
 [Client UI](KO-UO-Topic-client-ui)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+로컬 클라이언트 로그 창을 엽니다.
+
 
 <a id="api-uo-textprint"></a>
 ### [UO.TextPrint](KO-UO-Topic-client-ui#uo-textprint)
 
 [Client UI](KO-UO-Topic-client-ui)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+로컬 텍스트 창에 줄을 추가하고 엽니다.
+
 
 <a id="api-uo-uoamessage"></a>
 ### [UO.UOAMessage](KO-UO-Topic-speech-chat#uo-uoamessage)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+hue를 UO.FontColor로 설정하여 ClassicUO에 로컬 메시지를 인쇄합니다. 재고, 경로 상태 또는 단계 완료에 대한 스크립트 알림에 적합합니다.
+
 
 <a id="api-uo-uosaycolor"></a>
 ### [UO.UOSayColor](KO-UO-Topic-speech-chat#uo-uosaycolor)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+캐릭터의 일반적인 말을 서버에 보냅니다. 예를 들어 은행원에게 주소를 보내거나 애완동물에게 명령을 보냅니다.
+
 
 <a id="api-uo-waitingforjournaltext"></a>
 ### [UO.WaitingForJournalText](KO-UO-Topic-journal-Part-2#uo-waitingforjournaltext)
 
 [Journal](KO-UO-Topic-journal)
 
-Scans retained journal entries whose `JournalTimer(index)` timestamp is at or after `startTime`, newest first, and waits up to `maxDelay` for a match. Pipe-separated alternatives are checked in order. A successful match stores both the journal line index and the zero-based alternative ID used by `GetFoundedText*`/`FoundedParamId`.
+추가 비교 모드와 선택적 스킬/아이템 실행이 포함된 텍스트가 필요합니다.
+
 
 <a id="api-uo-waitjournalline"></a>
 ### [UO.WaitJournalLine](KO-UO-Topic-journal-Part-2#uo-waitjournalline)
 
 [Journal](KO-UO-Topic-journal)
 
-시간 초과가 발생할 때까지 로그에서 일치하는 항목을 기다립니다. 통화 중에는 초기 시간 제한이 고정되어 있으며 폴링 중에는 이동하지 않습니다. 시스템 양식은 시스템 기록을 추가로 필터링합니다. 더 자세히 읽으려면 찾은 문자열의 결과를 사용하여 대기가 일치로 끝나는지 확인하세요.
+로컬 로그에서 적절한 메시지를 기다립니다.
+
 
 <a id="api-uo-waitjournallinesystem"></a>
 ### [UO.WaitJournalLineSystem](KO-UO-Topic-journal-Part-2#uo-waitjournallinesystem)
 
 [Journal](KO-UO-Topic-journal)
 
-시간 초과가 발생할 때까지 로그에서 일치하는 항목을 기다립니다. 통화 중에는 초기 시간 제한이 고정되어 있으며 폴링 중에는 이동하지 않습니다. 시스템 양식은 시스템 기록을 추가로 필터링합니다. 더 자세히 읽으려면 찾은 문자열의 결과를 사용하여 대기가 일치로 끝나는지 확인하세요.
+작성자 시스템의 이름이 포함된 적절한 메시지를 기다립니다.

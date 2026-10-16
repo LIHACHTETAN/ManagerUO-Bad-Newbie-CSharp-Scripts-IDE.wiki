@@ -58,4 +58,3 @@ UO.Print(store.Count.ToString());
 `in` y `out` para interfaces genéricas y delegados expresan contravarianza y covarianza; este es un uso de palabras diferente al de los parámetros del método `in`/`out`. Especifican conversiones válidas de tipos de referencia compatibles.
 
 Documentación oficial: [Tipo genéricos y restricciones - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generics).
-

@@ -11,53 +11,60 @@
 
 [Контейнеры](RU-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Читает непосредственного родителя предмета.
+
 
 <a id="api-uo-containeroff"></a>
 ### [UO.ContainerOff](RU-UO-Topic-containers#uo-containeroff)
 
 [Контейнеры](RU-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Сбрасывает назначенный получающий контейнер runtime.
+
 
 <a id="api-uo-emptycontainer"></a>
 ### [UO.EmptyContainer](RU-UO-Topic-items#uo-emptycontainer)
 
 [Предметы](RU-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Переносит всё прямое содержимое сундука, сумки или трупа в заданный контейнер. Первый параметр всегда задержка в миллисекундах. Если источник не указан, появляется локальный прицел: выберите исходный контейнер. Назначение по умолчанию — рюкзак текущего персонажа.
+
 
 <a id="api-uo-iscontainer"></a>
 ### [UO.IsContainer](RU-UO-Topic-containers#uo-iscontainer)
 
 [Контейнеры](RU-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Проверяет флаг Container в tiledata графического типа загруженного предмета.
+
 
 <a id="api-uo-lastcontainer"></a>
 ### [UO.LastContainer](RU-UO-Topic-containers#uo-lastcontainer)
 
 [Контейнеры](RU-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Читает serial последнего контейнера.
+
 
 <a id="api-uo-opencontainer"></a>
 ### [UO.OpenContainer](RU-UO-Topic-containers#uo-opencontainer)
 
 [Контейнеры](RU-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Запрашивает открытие контейнера.
+
 
 <a id="api-uo-setreceivingcontainer"></a>
 ### [UO.SetReceivingContainer](RU-UO-Topic-containers#uo-setreceivingcontainer)
 
 [Контейнеры](RU-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Задаёт контейнер приёма для будущего Grab.
+
 
 <a id="api-uo-unsetreceivingcontainer"></a>
 ### [UO.UnsetReceivingContainer](RU-UO-Topic-containers#uo-unsetreceivingcontainer)
 
 [Контейнеры](RU-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Очищает сохранённый контейнер приёма.

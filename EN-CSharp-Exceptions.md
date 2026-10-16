@@ -58,4 +58,3 @@ UO.Print(RequirePositive(3).ToString());
 Don't intercept cancellation without the intention of ending the script. Cleaning should free up its own resources; a canceled game call to `finally` may throw an exception again. The compilation error is detected before execution and is not a normal error within `try` the executing code.
 
 Official documentation: [Exceptions, try/catch/finally and throw - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/).
-

@@ -11,130 +11,148 @@
 
 [아이템](KO-UO-Topic-items)
 
-유형 목록은 개체 유형 탭에 있습니다.
+항목 또는 본문 그래픽 유형 mobile에 대한 친숙한 이름을 저장합니다. 예를 들어, UO.AddType("bandage", 0x0E21) 뒤에는 각 줄에 숫자 type를 반복하지 않고도 "bandage"라는 이름을 통해 bandages를 검색하거나 사용할 수 있습니다. 이는 이름 설정 → 그래픽 매핑이며, 항목을 생성하거나 특정 항목을 기억하는 것이 아닙니다(ID).
+
 
 <a id="api-uo-count"></a>
 ### [UO.Count](KO-UO-Topic-search#uo-count)
 
 [검색](KO-UO-Topic-search)
 
-캐릭터의 배낭에서 ObjType 유형의 항목을 검색하고(최상위 레벨만, 하위 컨테이너 없음) 스택을 포함한 총 개수를 반환합니다( FindFullQuantity ).
+검색을 수행하고 찾은 항목의 단위를 요약합니다.
+
 
 <a id="api-uo-countex"></a>
 ### [UO.CountEx](KO-UO-Topic-search#uo-countex)
 
 [검색](KO-UO-Topic-search)
 
-지정된 컨테이너(최상위 수준만, 하위 컨테이너 없음)에서 유형이 ObjType이고 색상이 Color인 항목을 검색하고 스택( FindFullQuantity )을 포함한 총 개수를 반환합니다.
+검색을 수행하고 찾은 항목의 단위를 요약합니다.
+
 
 <a id="api-uo-countground"></a>
 ### [UO.CountGround](KO-UO-Topic-search#uo-countground)
 
 [검색](KO-UO-Topic-search)
 
-지상에 있는 ObjType 유형의 아이템을 검색하고 스택( FindFullQuantity )을 포함한 총 개수를 반환합니다.
+검색을 수행하고 찾은 항목의 단위를 요약합니다.
+
 
 <a id="api-uo-deleteobject"></a>
 ### [UO.DeleteObject](KO-UO-Topic-items#uo-deleteobject)
 
 [아이템](KO-UO-Topic-items)
 
-런타임 테이블에서 저장된 개체 이름을 제거합니다. 게임 세계에서 아이템을 제거하지 않습니다. 이름이 없으면 이를 보고합니다.
+런타임 테이블에서 저장된 개체 이름을 제거합니다.
+
 
 <a id="api-uo-dragitem"></a>
 ### [UO.DragItem](KO-UO-Topic-items#uo-dragitem)
 
 [아이템](KO-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+특정 항목을 선택하고 이번 런타임 동안 DropItem 동안 기억합니다.
+
 
 <a id="api-uo-euo2type"></a>
 ### [UO.EUO2Type](KO-UO-Topic-conversion-compatibility#uo-euo2type)
 
 [변환 및 호환성](KO-UO-Topic-conversion-compatibility)
 
-문자 항목 EasyUO를 숫자 식별자로 디코딩합니다. 두 명령 모두 DecodeEasyUoId를 사용합니다. 결과는 16진수 문자열이 아닌 int입니다.
+A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니다.
+
 
 <a id="api-uo-getfounditems"></a>
 ### [UO.GetFoundItems](KO-UO-Topic-search-Part-2#uo-getfounditems)
 
 [검색](KO-UO-Topic-search)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+마지막 일반 검색 목록 ID의 복사본을 만듭니다.
+
 
 <a id="api-uo-getserial"></a>
 ### [UO.GetSerial](KO-UO-Topic-items#uo-getserial)
 
 [아이템](KO-UO-Topic-items)
 
-개체 매개변수(기본적으로 플레이어 캐릭터) - 시리즈를 반환합니다.
+개체 이름을 serial로 확인하고 serial 형식을 16진수 문자열로 지정합니다.
+
 
 <a id="api-uo-gettype"></a>
 ### [UO.GetType](KO-UO-Topic-items#uo-gettype)
 
 [아이템](KO-UO-Topic-items)
 
-지정된 ObjID를 가진 객체의 아트 유형(art ID)을 반환합니다.
+항목의 숫자 graphic 또는 문자의 body를 읽습니다.
+
 
 <a id="api-uo-getwordcount"></a>
 ### [UO.GetWordCount](KO-UO-Topic-files-json-data#uo-getwordcount)
 
 [파일 / JSON / 데이터](KO-UO-Topic-files-json-data)
 
-문자열에서 비어 있지 않은 부분의 수를 반환합니다. 구분 기호가 없으면 구분 기호는 공백 문자입니다. 명시적으로 지정된 비어 있지 않은 문자열이 정확한 구분 기호로 사용됩니다.
+비어 있지 않은 텍스트 필드의 수를 셉니다. 구문 분석하기 전에 좌표 수를 확인하고 목록 열거 범위를 결정할 수 있습니다.
+
 
 <a id="api-uo-isobjectexists"></a>
 ### [UO.IsObjectExists](KO-UO-Topic-items#uo-isobjectexists)
 
 [아이템](KO-UO-Topic-items)
 
-지정된 ID를 가진 객체가 로컬 객체 캐시에 있으면 true를 반환하고, 그렇지 않으면 false를 반환합니다.
+클라이언트의 로컬 세계에 삭제되지 않은 개체가 있는지 확인합니다.
+
 
 <a id="api-uo-lastobject"></a>
 ### [UO.LastObject](KO-UO-Topic-items#uo-lastobject)
 
 [아이템](KO-UO-Topic-items)
 
-UseObject, UseType 또는 유사한 방법을 통해 사용된 마지막 객체의 일련번호(ID)를 반환합니다.
+마지막으로 사용한 객체의 serial를 읽습니다.
+
 
 <a id="api-uo-linecount"></a>
 ### [UO.LineCount](KO-UO-Topic-journal#uo-linecount)
 
 [Journal](KO-UO-Topic-journal)
 
-InJournal 또는 InJournalBetweenTimes 에 대한 마지막 호출에서 찾은 일치 항목 수를 반환합니다.
+마지막 검색에서 일치하는 행 수를 읽습니다.
+
 
 <a id="api-uo-linemsgtype"></a>
 ### [UO.LineMsgType](KO-UO-Topic-journal#uo-linemsgtype)
 
 [Journal](KO-UO-Topic-journal)
 
-발견된 마지막 로그 항목의 메시지 유형을 반환합니다.
+선택한 로그 항목의 네트워크 메시지 유형을 반환합니다.
+
 
 <a id="api-uo-linetype"></a>
 ### [UO.LineType](KO-UO-Topic-journal#uo-linetype)
 
 [Journal](KO-UO-Topic-journal)
 
-발견된 마지막 로그 항목의 유형 코드를 반환합니다.
+선택한 로그 항목의 텍스트 카테고리를 반환합니다.
+
 
 <a id="api-uo-makefakeitem"></a>
 ### [UO.MakeFakeItem](KO-UO-Topic-items#uo-makefakeitem)
 
 [아이템](KO-UO-Topic-items)
 
-Creates or updates a **local client-side ground `Item`** through the ClassicUO `World` item collection. The item is made drawable, receives the requested graphic/hue/count and world coordinates, and uses the current player's Z coordinate. When `serial=0`, C# allocates a free local item serial automatically.
+로컬 클라이언트 항목만 생성하거나 수정합니다.
+
 
 <a id="api-uo-receiveobjectname"></a>
 ### [UO.ReceiveObjectName](KO-UO-Topic-items-Part-2#uo-receiveobjectname)
 
 [아이템](KO-UO-Topic-items)
 
-개체를 한 번 클릭하여 이름을 요청합니다. 시간 초과가 지정되면 이 기간까지 비어 있지 않은 이름이 나타날 때까지 기다립니다. 최소 25ms를 확인합니다. 시간 초과(밀리초) 두 번째 인수가 없으면 오래 기다릴 필요가 없습니다. 이 명령은 아무것도 반환하지 않습니다. GetName로 이름을 읽어보세요.
+원클릭 요청으로 객체의 이름을 요청합니다.
+
 
 <a id="api-uo-setbadobject"></a>
 ### [UO.SetBadObject](KO-UO-Topic-search-Part-2#uo-setbadobject)
 
 [검색](KO-UO-Topic-search)
 
-경로 찾기 시스템에 대해 지정된 반경 내에서 통과할 수 없는 것으로 지정된 유형 및 색상의 객체를 표시합니다.
+다음 경로에서 제외하고 graphic 및 hue에 의해 선택된 로드된 세계 개체 주변의 셀 경로를 쿼리합니다.

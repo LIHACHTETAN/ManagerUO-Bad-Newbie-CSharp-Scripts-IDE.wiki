@@ -65,4 +65,3 @@ do
 무한 백그라운드 스크립트에는 외부 상태를 기다릴 때 명확한 중지 및 대기 조건이 있어야 합니다. `goto`는 언어에 존재하지만 일반적으로 일반 루프와 메서드가 더 명확합니다.
 
 공식 문서: [루프, 중단, 계속 및 반환 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements).
-

@@ -18,4 +18,4 @@ Propose de monter le cheval en précisant la "selle" réalisée par l'équipe Di
 
 [Magasins et vendeurs](FR-UO-Topic-shops-vendors)
 
-Au nom du fournisseur, suppliername ajoute le mot-clé sales du fichier injection.xml (généralement sell) et prononce cette phrase, après quoi il vend des choses selon la liste listname dans le menu des ventes, que le vendeur affichera.
+Crée, met à jour ou supprime une règle de vente automatique dans la liste principale par défaut du profil Bad Newbie actuel. La commande configure le traitement futur de l'offre du vendeur NPC ; ne dit pas acheter/vendre, n'ouvre pas de magasin et ne confirme pas la transaction. Procédure complète : [listes des magasins](FR-Shop-Lists).

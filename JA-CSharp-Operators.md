@@ -58,4 +58,3 @@ UO.Print($"Mask={flags}, enabled={hasFlag}");
 ```
 
 公式ドキュメント: [オペレーターと評価 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)。
-

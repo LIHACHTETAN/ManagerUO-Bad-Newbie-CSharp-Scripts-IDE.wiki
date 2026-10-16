@@ -11,60 +11,68 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 
 [Fähigkeiten](DE-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das vom Server empfangene Skill-Limit.
+
 
 <a id="api-uo-getskillcurrentvalue"></a>
 ### [UO.GetSkillCurrentValue](DE-UO-Topic-skills#uo-getskillcurrentvalue)
 
 [Fähigkeiten](DE-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest den effektiven Wert der Fertigkeit mit Modifikatoren.
+
 
 <a id="api-uo-getskilllockstate"></a>
 ### [UO.GetSkillLockState](DE-UO-Topic-skills#uo-getskilllockstate)
 
 [Fähigkeiten](DE-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest den lokalen Skill-Änderungsmodus.
+
 
 <a id="api-uo-getskillvalue"></a>
 ### [UO.GetSkillValue](DE-UO-Topic-skills#uo-getskillvalue)
 
 [Fähigkeiten](DE-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest den Basiswert der Fertigkeit ohne Modifikatoren.
+
 
 <a id="api-uo-setskilllockstate"></a>
 ### [UO.SetSkillLockState](DE-UO-Topic-skills#uo-setskilllockstate)
 
 [Fähigkeiten](DE-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Fordert eine Änderung des Skill-Modus an.
+
 
 <a id="api-uo-skilllockstate"></a>
 ### [UO.SkillLockState](DE-UO-Topic-skills#uo-skilllockstate)
 
 [Fähigkeiten](DE-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Fordert eine Änderung des Skill-Modus an.
+
 
 <a id="api-uo-skillval"></a>
 ### [UO.SkillVal](DE-UO-Topic-skills#uo-skillval)
 
 [Fähigkeiten](DE-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest den Legacy-Wert einer Fertigkeit oder ihren Modus/Wachstum.
+
 
 <a id="api-uo-ticksskill"></a>
 ### [UO.TicksSkill](DE-UO-Topic-skills#uo-ticksskill)
 
 [Fähigkeiten](DE-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest die gespeicherte Marke TicksSkill.
+
 
 <a id="api-uo-useskill"></a>
 ### [UO.UseSkill](DE-UO-Topic-skills#uo-useskill)
 
 [Fähigkeiten](DE-UO-Topic-skills)
 
-Sendet eine Anfrage zur Verwendung eines Zaubers/einer Fertigkeit. Die Zeichenfolgenform mit einem Argument gibt 1 zurück, wenn der Client die Anfrage akzeptiert, und 0, wenn der Name unbekannt ist oder abgelehnt wird. Dies ist keine Bestätigung einer erfolgreichen Wirkung auf dem Server. Das Formular mit dem Ziel stellt das Ziel zunächst in die Warteschlange und löst dann die Aktion aus. Kompakte Formulare mit target=0/-1 Suche nach einem Zeichen mithilfe von Filtern; explizit serial wird direkt verwendet. Das letzte Flag UO.Wait/waitTarget ermöglicht das Warten auf die Belegung der Zielwarteschlange bis zu 1000 ms; Wenn die Zeitüberschreitung auftritt, wird 0 zurückgegeben und die Warteschlange gelöscht. Das Flag ist keine Dauer in Millisekunden.
+Fordert den Server auf, den Skill namentlich zu verwenden. Genau ein Parameter: skillName. UO.UseSkill("Hiding") versucht, seinen eigenen Charakter zu verbergen. Wenn die Fertigkeit ein Ziel benötigt, wählen Sie es mit dem Visier oder im Voraus mit einem separaten Befehl WaitTargetObject aus.

@@ -61,4 +61,3 @@ signal.Raise();
 Questi esempi descrivono eventi delle rispettive classi C#. Gli eventi di gioco sono forniti separatamente dall'host API; i loro nomi, argomenti e cicli di vita devono corrispondere alla documentazione dell'evento specifico.
 
 Documentazione ufficiale: [Eventi e gestori - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/).
-

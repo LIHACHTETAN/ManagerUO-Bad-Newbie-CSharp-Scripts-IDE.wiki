@@ -49,4 +49,3 @@ UO.Print($"Grid={grid[1, 2]}, group={groups[0].Length}");
 `^1` bezeichnet das letzte Element, der Bereich von `start..end` umfasst nicht `end`. Überprüfen Sie bei Arrays mit unbekanntem Inhalt zunächst die Länge und greifen Sie dann auf das Element zu. Durch das Erstellen eines Array-Bereichs wird ein neues Array erstellt.
 
 Offizielle Dokumentation: [Arrays, Indizes und Bereiche – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays).
-

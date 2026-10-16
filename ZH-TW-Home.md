@@ -27,3 +27,6 @@
 ## Age of Power
 
 - [遊戲伺服器指南](ZH-TW-Age-of-Power)
+
+
+[Info / Hide / Mount / Global](ZH-TW-Information-and-Shared-Globals)

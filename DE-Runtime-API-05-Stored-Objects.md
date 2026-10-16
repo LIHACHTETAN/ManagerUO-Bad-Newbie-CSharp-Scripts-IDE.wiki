@@ -11,18 +11,20 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 
 [Gegenstände](DE-UO-Topic-items)
 
-Die Liste der Objekte befindet sich auf der Registerkarte „Objekte“.
+Speichert ein benanntes serial-Objekt zur späteren Verwendung durch Skripte. Die Form mit zwei Argumenten gibt das Objekt sofort an; Ein Argument löst die Auswahl eines Objekts durch den Cursor aus.
+
 
 <a id="api-uo-easyobject"></a>
 ### [UO.EasyObject](DE-UO-Topic-items#uo-easyobject)
 
 [Gegenstände](DE-UO-Topic-items)
 
-Gibt die Seriennummer des Objekts im EasyUO-Format aus.
+Speichert den Objektnamen ohne interaktive Zielabfrage.
+
 
 <a id="api-uo-userobject"></a>
 ### [UO.UserObject](DE-UO-Topic-items-Part-2#uo-userobject)
 
 [Gegenstände](DE-UO-Topic-items)
 
-Löst serial oder den gespeicherten Namen auf und wendet dann das Objekt über UseObject an (Doppelklick). UseWorldObject ist ein Alias ​​von UserObject. Dies ist nicht die Schaffung eines neuen Weltobjekts.
+Aktiviert serialOrName bis GetObject und ruft UseObject auf. Der Stringname ist ein Objektalias, nicht der Name graphic/type.

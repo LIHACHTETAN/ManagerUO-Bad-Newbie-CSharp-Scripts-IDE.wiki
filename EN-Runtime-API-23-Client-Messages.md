@@ -11,144 +11,164 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 [Books](EN-UO-Topic-books)
 
-Clears all pages of the currently open editable ClassicUO book through the same real page-update packet path used by `BookSetPageText`.
+Removes text from all pages of an open editable book, preserving the title and author.
+
 
 <a id="api-uo-bookgetpagetext"></a>
 ### [UO.BookGetPageText](EN-UO-Topic-books#uo-bookgetpagetext)
 
 [Books](EN-UO-Topic-books)
 
-Reads page text from the currently open `ModernBookGump` first. If no live page text is available, the C# compatibility buffer is used as a fallback.
+Reads the text of one page of the last opened book.
+
 
 <a id="api-uo-booksetpagetext"></a>
 ### [UO.BookSetPageText](EN-UO-Topic-books#uo-booksetpagetext)
 
 [Books](EN-UO-Topic-books)
 
-Writes a page into the currently open editable `ModernBookGump`, updates the page buffer/UI and sends `Send_BookPageData` for that page.
+Replaces the text of one page of an open editable book.
+
 
 <a id="api-uo-booksettext"></a>
 ### [UO.BookSetText](EN-UO-Topic-books#uo-booksettext)
 
 [Books](EN-UO-Topic-books)
 
-Updates the currently open editable book rather than only storing a C#-side string. Without explicit form-feed separators, lines are divided automatically into groups of up to ten lines per page. Each affected page is updated locally and sent to the server.
+Writes text from the first page of an open editable book.
+
 
 <a id="api-uo-clearcontextmenu"></a>
 ### [UO.ClearContextMenu](EN-UO-Topic-menus-context-menus#uo-clearcontextmenu)
 
 [Menus & Context Menus](EN-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Removes the current local context menu model.
+
 
 <a id="api-uo-clientprintex"></a>
 ### [UO.ClientPrintEx](EN-UO-Topic-client-ui#uo-clientprintex)
 
 [Client UI](EN-UO-Topic-client-ui)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Creates an inscription visible only to you above the loaded object: for example, a mark of the selected target or a warning above your character. This is not the character's speech or the message at the bottom of the game window.
+
 
 <a id="api-uo-getcontextmenu"></a>
 ### [UO.GetContextMenu](EN-UO-Topic-menus-context-menus#uo-getcontextmenu)
 
 [Menus & Context Menus](EN-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Reads the item strings of the current context menu model.
+
 
 <a id="api-uo-getfoundedtext"></a>
 ### [UO.GetFoundedText](EN-UO-Topic-journal#uo-getfoundedtext)
 
 [Journal](EN-UO-Topic-journal)
 
-Returns the text of the last log line found by the search. If there is no index found, returns an empty string. This is not the same as GetJournal(0), which reads the newest line.
+Returns the text of the selected log entry.
+
 
 <a id="api-uo-getfoundedtextcolor"></a>
 ### [UO.GetFoundedTextColor](EN-UO-Topic-journal#uo-getfoundedtextcolor)
 
 [Journal](EN-UO-Topic-journal)
 
-Returns the color of the last found log line as a hex string. If no string is found, returns "0x0000".
+Returns the color of the selected log entry.
+
 
 <a id="api-uo-getfoundedtextid"></a>
 ### [UO.GetFoundedTextID](EN-UO-Topic-journal#uo-getfoundedtextid)
 
 [Journal](EN-UO-Topic-journal)
 
-Reads the pattern ID saved by the last successful journal search. For the search text `'first|second|third'`, a match on `second` returns `1`.
+Returns the number of the matched search pattern alternative.
+
 
 <a id="api-uo-getfoundedtextindex"></a>
 ### [UO.GetFoundedTextIndex](EN-UO-Topic-journal#uo-getfoundedtextindex)
 
 [Journal](EN-UO-Topic-journal)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Returns the current index of the selected entry, if it is still stored in the log.
+
 
 <a id="api-uo-getfoundedtextserial"></a>
 ### [UO.GetFoundedTextSerial](EN-UO-Topic-journal#uo-getfoundedtextserial)
 
 [Journal](EN-UO-Topic-journal)
 
-Returns the serial source of the last found log line as a hex string. If no string is found, returns "0x00000000".
+Returns serial of the author of the selected log entry.
+
 
 <a id="api-uo-getfoundedtexttimer"></a>
 ### [UO.GetFoundedTextTimer](EN-UO-Topic-journal#uo-getfoundedtexttimer)
 
 [Journal](EN-UO-Topic-journal)
 
-Returns the same timestamp contract as `UO.JournalTimer(index)`, but for the line stored by the most recent successful journal search/UO.Wait operation.
+Returns the millisecond timestamp of the selected log entry.
+
 
 <a id="api-uo-gumpautotextentry"></a>
 ### [UO.GumpAutoTextEntry](EN-UO-Topic-gumps#uo-gumpautotextentry)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Sets the value of the element once in the first suitable server gump; if the element does not exist yet, saves the wait.
+
 
 <a id="api-uo-numgumptextentry"></a>
 ### [UO.NumGumpTextEntry](EN-UO-Topic-gumps#uo-numgumptextentry)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Sets the text of the input field in the server gump by index.
+
 
 <a id="api-uo-requestcontextmenu"></a>
 ### [UO.RequestContextMenu](EN-UO-Topic-menus-context-menus#uo-requestcontextmenu)
 
 [Menus & Context Menus](EN-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Requests the object's context menu.
+
 
 <a id="api-uo-setcontextmenuhook"></a>
 ### [UO.SetContextMenuHook](EN-UO-Topic-menus-context-menus#uo-setcontextmenuhook)
 
 [Menus & Context Menus](EN-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Registers a one-time selection of a context menu item.
+
 
 <a id="api-uo-textclear"></a>
 ### [UO.TextClear](EN-UO-Topic-client-ui#uo-textclear)
 
 [Client UI](EN-UO-Topic-client-ui)
 
-Clears a text window opened using Injection or the TextOpen command.
+Clears the local text window's buffer.
+
 
 <a id="api-uo-textclose"></a>
 ### [UO.TextClose](EN-UO-Topic-client-ui#uo-textclose)
 
 [Client UI](EN-UO-Topic-client-ui)
 
-Closes a text window opened using Injection or the TextOpen command.
+Closes the local text window, saving the buffer.
+
 
 <a id="api-uo-textopen"></a>
 ### [UO.TextOpen](EN-UO-Topic-client-ui#uo-textopen)
 
 [Client UI](EN-UO-Topic-client-ui)
 
-Opens a text window.
+Opens a local text window.
+
 
 <a id="api-uo-waittextentry"></a>
 ### [UO.WaitTextEntry](EN-UO-Topic-menus-context-menus#uo-waittextentry)
 
 [Menus & Context Menus](EN-UO-Topic-menus-context-menus)
 
-Searches for and responds to the current pending text input dialog; if there is none, it sets a trap for the next incoming one.
+Tries to write text to the textentry of the current gump.

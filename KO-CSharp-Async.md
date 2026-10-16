@@ -54,4 +54,3 @@ UO.Print(results.Sum().ToString());
 `Task.WhenAll`는 모든 작업을 기다리고, `WhenAny`는 첫 번째 완료된 작업을 기다립니다. `WhenAny` 아래의 다른 작업은 자동으로 취소되지 않습니다. `ValueTask`는 특수 API에 유용하며 재대기 제한이 있습니다. 비동기 체인에서는 `.Wait()` 및 `.Result`를 피하세요. `await`에서 기대됩니다.
 
 공식 문서: [비동기, 대기, 작업 및 ValueTask - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/).
-

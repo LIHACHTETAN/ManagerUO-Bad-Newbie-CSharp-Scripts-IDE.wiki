@@ -11,35 +11,40 @@
 
 [人物](ZH-TW-UO-Topic-character)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+讀出角色的標題。
+
 
 <a id="api-uo-charname"></a>
 ### [UO.CharName](ZH-TW-UO-Topic-character#uo-charname)
 
 [人物](ZH-TW-UO-Topic-character)
 
-傳回目前角色的名稱。
+讀出角色的名字。
+
 
 <a id="api-uo-chartitle"></a>
 ### [UO.CharTitle](ZH-TW-UO-Topic-character#uo-chartitle)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+讀出角色的標題。
+
 
 <a id="api-uo-getrace"></a>
 ### [UO.GetRace](ZH-TW-UO-Topic-character-Part-2#uo-getrace)
 
 [人物](ZH-TW-UO-Topic-character)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+從客戶端模型讀取角色的種族。
+
 
 <a id="api-uo-getsex"></a>
 ### [UO.GetSex](ZH-TW-UO-Topic-character-Part-3#uo-getsex)
 
 [人物](ZH-TW-UO-Topic-character)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+從客戶端模型中讀取性別和種族代碼。
+
 
 <a id="api-uo-info"></a>
 ### [UO.Info](ZH-TW-UO-Topic-diagnostics-introspection#uo-info)
@@ -60,11 +65,12 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 
 [人物](ZH-TW-UO-Topic-character)
 
-以數值形式傳回角色的種族（來自擴展狀態資訊）。
+從客戶端模型讀取角色的種族。
+
 
 <a id="api-uo-sex"></a>
 ### [UO.Sex](ZH-TW-UO-Topic-character-Part-4#uo-sex)
 
 [人物](ZH-TW-UO-Topic-character)
 
-傳回目前角色的性別。
+從客戶端模型中讀取性別和種族代碼。

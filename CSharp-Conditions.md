@@ -62,4 +62,3 @@ UO.Print(label);
 ```
 
 Офіційна документація: [Умови та switch - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements).
-

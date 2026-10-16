@@ -47,3 +47,6 @@
 <!-- SHARED_CSHARP_SESSION -->
 
 Client і Full_Client містять C#-скрипти та AutoLoad і працюють у спільному сеансі з Manager. Закриття та повторне відкриття ігрового вікна зберігає з'єднання і працюючі скрипти. Вбудований C# Scripts IDE доступний у Full_Client. У звичайному Client скриптами можна керувати через Manager і Macros; у Bad Newbie можна увімкнути або вимкнути C# та AutoLoad.
+
+
+[Info / Hide / Mount / Global](Information-and-Shared-Globals)

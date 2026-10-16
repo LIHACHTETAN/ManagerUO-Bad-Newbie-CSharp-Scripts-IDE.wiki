@@ -11,46 +11,52 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 
 [Welt & Geometrie](DE-UO-Topic-world-geometry)
 
-Gibt die X-Koordinate eines Objekts oder Mobilgeräts mit der angegebenen ObjID zurück.
+Liest das X-Feld des geladenen Objekts oder des aktuellen Zeichens.
+
 
 <a id="api-uo-gety"></a>
 ### [UO.GetY](DE-UO-Topic-world-geometry#uo-gety)
 
 [Welt & Geometrie](DE-UO-Topic-world-geometry)
 
-Gibt die Y-Koordinate eines Objekts oder Mobilgeräts mit der angegebenen ObjID zurück.
+Liest das Y-Feld des geladenen Objekts oder des aktuellen Zeichens.
+
 
 <a id="api-uo-getyellowbar"></a>
 ### [UO.GetYellowBar](DE-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [Charakter](DE-UO-Topic-character)
 
-Gibt 1 zurück, wenn für das geladene Zeichen ein gelbes Gesundheitsbalken-Flag gesetzt ist (IsYellowHits), andernfalls 0. Dies ist ein Client-Flag und kein unabhängiger Beweis für die Unverwundbarkeit des Servers.
+Überprüft die gelbe Gesundheitsbalkenflagge mobile.
+
 
 <a id="api-uo-getz"></a>
 ### [UO.GetZ](DE-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [Welt & Geometrie](DE-UO-Topic-world-geometry)
 
-Gibt die Z-Koordinate (Höhe) eines Objekts oder Mobilgeräts mit der angegebenen ObjID zurück.
+Liest das Z-Feld des geladenen Objekts oder des aktuellen Zeichens.
+
 
 <a id="api-uo-lasttargetx"></a>
 ### [UO.LastTargetX](DE-UO-Topic-targeting#uo-lasttargetx)
 
 [Targeting](DE-UO-Topic-targeting)
 
-Gibt die Spiel-X-Koordinate des geladenen Objekts LastTarget zurück.
+Liest die X-Koordinate, die bei der letzten Auswahl des Ziels gespeichert wurde.
+
 
 <a id="api-uo-lasttargety"></a>
 ### [UO.LastTargetY](DE-UO-Topic-targeting#uo-lasttargety)
 
 [Targeting](DE-UO-Topic-targeting)
 
-Gibt die Spiel-Y-Koordinate des geladenen Objekts LastTarget zurück.
+Liest die Y-Koordinate, die bei der letzten Auswahl des Ziels gespeichert wurde.
+
 
 <a id="api-uo-waittargetxyz"></a>
 ### [UO.WaitTargetXYZ](DE-UO-Topic-targeting#uo-waittargetxyz)
 
 [Targeting](DE-UO-Topic-targeting)
 
-Platziert X-, Y- und Z-Koordinaten in der Antwortwarteschlange des Serverziels mit graphic/type=0. Es werden Spielkartenkoordinaten verwendet, keine Bildschirmpixel.
+Bereitet ein Koordinatenziel mit graphic=0 für die nächste Serversicht vor.

@@ -11,35 +11,40 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 
 [Carattere](IT-UO-Topic-character)
 
-Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
+Legge il titolo del personaggio.
+
 
 <a id="api-uo-charname"></a>
 ### [UO.CharName](IT-UO-Topic-character#uo-charname)
 
 [Carattere](IT-UO-Topic-character)
 
-Restituisce il nome del carattere corrente.
+Legge il nome del personaggio.
+
 
 <a id="api-uo-chartitle"></a>
 ### [UO.CharTitle](IT-UO-Topic-character#uo-chartitle)
 
 [Carattere](IT-UO-Topic-character)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Legge il titolo del personaggio.
+
 
 <a id="api-uo-getrace"></a>
 ### [UO.GetRace](IT-UO-Topic-character-Part-2#uo-getrace)
 
 [Carattere](IT-UO-Topic-character)
 
-Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
+Legge la razza del personaggio dal modello client.
+
 
 <a id="api-uo-getsex"></a>
 ### [UO.GetSex](IT-UO-Topic-character-Part-3#uo-getsex)
 
 [Carattere](IT-UO-Topic-character)
 
-Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
+Legge il sesso e il codice razziale dal modello client.
+
 
 <a id="api-uo-info"></a>
 ### [UO.Info](IT-UO-Topic-diagnostics-introspection#uo-info)
@@ -60,11 +65,12 @@ Registra il colore dell'oggetto in formato esadecimale 0xHHHH. Senza argomenti, 
 
 [Carattere](IT-UO-Topic-character)
 
-Restituisce la razza del personaggio come valore numerico (dalle informazioni estese sullo stato).
+Legge la razza del personaggio dal modello client.
+
 
 <a id="api-uo-sex"></a>
 ### [UO.Sex](IT-UO-Topic-character-Part-4#uo-sex)
 
 [Carattere](IT-UO-Topic-character)
 
-Restituisce il sesso del carattere corrente.
+Legge il sesso e il codice razziale dal modello client.

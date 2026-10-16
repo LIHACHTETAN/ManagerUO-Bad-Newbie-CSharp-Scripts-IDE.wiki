@@ -64,4 +64,3 @@ await foreach (int tick in Ticks())
 Geben Sie keine Sequenz außerhalb des aktiven Skripts zurück, die später auf ihr abspielbares API zugreift. Beim Aufzählen können sich die Quelldaten bereits geändert haben; `ToArray` nimmt das Foto auf.
 
 Offizielle Dokumentation: [Iteratoren, Yield und asynchrone Sequenzen – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/iterators).
-

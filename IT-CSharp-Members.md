@@ -68,4 +68,3 @@ UO.Print(counters["items"].ToString());
 `required` richiede che un membro venga popolato quando viene creato un oggetto. Gli inizializzatori di oggetti e raccolte non sostituiscono il controllo dei valori di gioco validi. I tipi parziali `partial` combinano più dichiarazioni durante la compilazione di un singolo progetto.
 
 Documentazione ufficiale: [Campi, proprietà, indicizzatori e modificatori - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties).
-

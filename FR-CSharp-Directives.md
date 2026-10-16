@@ -53,4 +53,3 @@ Un projet typique définit `TargetFramework`, `LangVersion`, `Nullable`, `AllowU
 Parmi les fonctionnalités modernes de C#, les chaînes brutes, les expressions de collection, les constructeurs principaux, les modèles de liste, `required`, les capacités de référence avancées, les extensions et les propriétés avec `field` sont importantes. Pour connaître les termes exacts d'une version particulière, utilisez l'histoire officielle de la langue ; les capacités de prévisualisation sont activées par un paramètre de projet distinct.
 
 Documentation officielle : [Directives, version linguistique et options de compilation - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/preprocessor-directives).
-

@@ -62,4 +62,3 @@ for (int i = 0; i < 3; i++)
 官方文件：[取消、暫停和後台腳本 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/cancel-an-async-task-or-a-list-of-tasks)。
 
 取消請求是合作的。 `Task.Delay`無`Cancellation`傳輸，等待第三方任務及函式庫呼叫無取消支援可按`Stop`後繼續。一旦提出取消請求，該執行的進一步遊戲活動將被禁止；這不會強制任何 .NET 代碼立即終止。
-

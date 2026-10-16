@@ -50,4 +50,3 @@ UO.Print($"{x}, {y}");
 Un tuple regroupe plusieurs valeurs sans déclaration de classe distincte. Ses noms d’éléments améliorent la lisibilité, mais ne créent pas de nouveau type indépendant. Pour les types natifs, faites la distinction entre l'égalité de référence, `Equals`, et l'opérateur surchargé `==`.
 
 Documentation officielle : [Structures, enregistrements, tuples et comparaison - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/record).
-

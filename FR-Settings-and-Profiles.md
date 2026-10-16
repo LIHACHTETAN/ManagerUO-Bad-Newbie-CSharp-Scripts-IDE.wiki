@@ -41,3 +41,13 @@ Sur les pages de paramètres, **Appliquer** devrait :
 Avant la mise à jour, copiez le répertoire des paramètres et vos propres scripts. Ne publiez pas votre profil sans l'effacer : il peut contenir le nom du personnage, l'adresse du serveur, les chemins et les macros personnalisées.
 
 [Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [API](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes)
+
+<!-- MANAGER-PORTABLE -->
+<a name="manager-data"></a>
+## Manager : suppression et données locales
+
+Sélectionnez une fiche puis Supprimer le profil, ou un groupe puis Supprimer. La confirmation nomme l’élément. Supprimer un groupe supprime aussi ses profils ; les fichiers de scripts restent sur disque.
+
+Arrêtez d’abord les sessions actives. Manager refuse de supprimer un profil ou son groupe tant que ses sessions fonctionnent. Annuler conserve les données.
+
+Le dossier Game Manager voisin de Manager contient les profils, paramètres, dispositions, données WebView2 et nouveaux identifiants. Credentials conserve les mots de passe chiffrés par Windows DPAPI. Un autre compte Windows ou ordinateur nécessite une nouvelle saisie. Les anciennes entrées Windows Credential Manager restent lisibles jusqu’à leur remplacement.

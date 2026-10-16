@@ -2,6 +2,16 @@
 
 # Runtime API — Lists and globals
 
+## Shared persistent globals
+
+
+Both forms of `UO.SetGlobal` and `UO.GetGlobal` use one persistent cross-process store. Scripts, C# macros, and chat commands in every Manager, Full_Client, and Client profile see the same values.
+
+Manager stores it at `Manager/Game Manager/CSharp/globals.json`. A standalone client uses a sibling `Manager` folder when present, otherwise `<client folder>/Game Manager/CSharp/globals.json`. Writes are atomic and every read obtains fresh data.
+
+Key case matters. The short form and `(globalRegion, varName)` form are distinct keys in the same store. A missing key returns `"N/A"` in either form; restoring a checkpoint cannot roll back a newer value from another profile.
+
+
 [Home](EN-Home) · [C#](EN-CSharp-Language-Manual) · [IDE](EN-CSharp-IDE) · [UO API](EN-UO-API-by-Topic) · [A–Z](EN-Runtime-API-Alphabetical-Index) · [Examples](EN-Examples-and-Recipes) · [Languages](EN-Languages)
 
 Each team opens a card with C#-signatures, parameters and several independent examples.
@@ -11,14 +21,16 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 [Search](EN-UO-Topic-search)
 
-Clears the list of impassable points used by pathfinder.
+Deletes all pairs saved by SetBadLocation.
+
 
 <a id="api-uo-clearbadobjectlist"></a>
 ### [UO.ClearBadObjectList](EN-UO-Topic-search#uo-clearbadobjectlist)
 
 [Search](EN-UO-Topic-search)
 
-Clears the list of impassable objects used by pathfinder.
+Removes all type/hue/radius rules added by SetBadObject in the current runtime.
+
 
 <a id="api-uo-getglobal"></a>
 ### [UO.GetGlobal](EN-UO-Topic-profiles-configuration#uo-getglobal)
@@ -32,49 +44,56 @@ Returns the value of the global variable VarName from the specified GlobalRegion
 
 [Profiles & Configuration](EN-UO-Topic-profiles-configuration)
 
-Clears the local list of name/value pairs for the given runtime. Does not clear game containers or global variables of other processes.
+Clears the entire temporary list before a new series of actions.
+
 
 <a id="api-uo-glistget"></a>
 ### [UO.GListGet](EN-UO-Topic-profiles-configuration#uo-glistget)
 
 [Profiles & Configuration](EN-UO-Topic-profiles-configuration)
 
-Returns a value by name from the local GList, comparing names in a case-insensitive manner. If there is no name, returns 0.
+Reads a value from a temporary list by rule or counter name.
+
 
 <a id="api-uo-glistposname"></a>
 ### [UO.GListPosName](EN-UO-Topic-profiles-configuration#uo-glistposname)
 
 [Profiles & Configuration](EN-UO-Topic-profiles-configuration)
 
-Returns the name of the GList element at index from 0. An unreachable index returns an empty string.
+Reads the record name by its position to enumerate the rules.
+
 
 <a id="api-uo-glistposvalue"></a>
 ### [UO.GListPosValue](EN-UO-Topic-profiles-configuration#uo-glistposvalue)
 
 [Profiles & Configuration](EN-UO-Topic-profiles-configuration)
 
-Returns the value of the GList element at index from 0. An unreachable index returns 0.
+Reads the value of an entry by position, for example graphic, from a pre-populated list.
+
 
 <a id="api-uo-glistset"></a>
 ### [UO.GListSet](EN-UO-Topic-profiles-configuration#uo-glistset)
 
 [Profiles & Configuration](EN-UO-Topic-profiles-configuration)
 
-Adds a name/value pair to the local GList or replaces the value of an existing name. Name comparison is case-insensitive.
+Writes a named value to a temporary list: for example, graphic loot rules or a counter for processed items.
+
 
 <a id="api-uo-glistsize"></a>
 ### [UO.GListSize](EN-UO-Topic-profiles-configuration#uo-glistsize)
 
 [Profiles & Configuration](EN-UO-Topic-profiles-configuration)
 
-Returns the number of name/value pairs in the local GList.
+Counts named entries in a temporary list to check for emptiness or limit brute force.
+
 
 <a id="api-uo-partymemberslist"></a>
 ### [UO.PartyMembersList](EN-UO-Topic-party#uo-partymemberslist)
 
 [Party](EN-UO-Topic-party)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Bridge filters out non-empty Party.Members entries and stores them serial in list order.
+
 
 <a id="api-uo-setglobal"></a>
 ### [UO.SetGlobal](EN-UO-Topic-profiles-configuration#uo-setglobal)
@@ -82,3 +101,9 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 [Profiles & Configuration](EN-UO-Topic-profiles-configuration)
 
 Sets the value of a global variable in the specified scope.
+
+
+[UO.SetGlobalShared](EN-API-UO-SetGlobalShared)
+
+
+[UO.GetGlobalShared](EN-API-UO-GetGlobalShared)

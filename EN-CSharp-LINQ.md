@@ -57,4 +57,3 @@ foreach (var total in totals)
 `First` throws an exception if there is no element; `FirstOrDefault` returns the default value. Re-enumerating a deferred request may again read the changed data, so take a snapshot of the game list carefully.
 
 Official Documentation: [LINQ, Data Retrieval and Transformation - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/linq/).
-

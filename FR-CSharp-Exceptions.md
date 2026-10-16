@@ -58,4 +58,3 @@ UO.Print(RequirePositive(3).ToString());
 N'interceptez pas l'annulation sans l'intention de mettre fin au script. Le nettoyage doit libérer ses propres ressources ; un appel de jeu annulé à `finally` peut à nouveau lever une exception. L'erreur de compilation est détectée avant l'exécution et n'est pas une erreur normale dans `try` le code en cours d'exécution.
 
 Documentation officielle : [Exceptions, try/catch/finally et throw - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/).
-

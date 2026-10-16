@@ -50,3 +50,6 @@ Sélectionnez un objet ou une action. Chaque lien vers une équipe révèle sa s
 
 - UO.Equipt
 - UO.IsNPC
+
+
+[Info / Hide / Mount / Global](FR-Information-and-Shared-Globals)

@@ -11,46 +11,52 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 [Combat](EN-UO-Topic-combat)
 
-Attacks a mobile phone with the specified ObjID.
+Directs an attack request to a specific serial. Suitable when the target has already been selected by the user or found by another team; There is no independent search by clothing/distance here.
+
 
 <a id="api-uo-attacknearest"></a>
 ### [UO.AttackNearest](EN-UO-Topic-combat#uo-attacknearest)
 
 [Combat](EN-UO-Topic-combat)
 
-Selects a character by notoriety and additional filters distance, body, maxZ, nearest, color, classMask, aliveOnly, visibleOnly, then sends an attack request. classMask selects custom rules for equipped equipment and their priority; rules are created via UO.SetClassMask. The returned non-zero value is the selected serial; 0 - no suitable target. Supports 1–9 arguments.
+Selects one suitable combat target and passes it to the attack handler. Filters limit acceptable characters; custom classMask sets equipment and class priority, nearest — choice within a class.
+
 
 <a id="api-uo-iswarmode"></a>
 ### [UO.IsWarMode](EN-UO-Topic-combat#uo-iswarmode)
 
 [Combat](EN-UO-Topic-combat)
 
-true, if the selected character or creature is in combat mode; otherwise false.
+Checks mobile's fighting stance.
+
 
 <a id="api-uo-lastattack"></a>
 ### [UO.LastAttack](EN-UO-Topic-combat#uo-lastattack)
 
 [Combat](EN-UO-Topic-combat)
 
-Returns the serial number (ID) of the last mobile that the character attacked.
+Reads the serial of the last attack target.
+
 
 <a id="api-uo-setwarmode"></a>
 ### [UO.SetWarMode](EN-UO-Topic-combat#uo-setwarmode)
 
 [Combat](EN-UO-Topic-combat)
 
-Enables or disables the character's war mode (combat stance).
+Requests the character's combat or peaceful mode.
+
 
 <a id="api-uo-warmode"></a>
 ### [UO.WarMode](EN-UO-Topic-combat#uo-warmode)
 
 [Combat](EN-UO-Topic-combat)
 
-Turns on 1, turns off 0, or toggles flip combat mode.
+Reads or queries the character's combat mode.
+
 
 <a id="api-uo-wartargetid"></a>
 ### [UO.WarTargetID](EN-UO-Topic-combat#uo-wartargetid)
 
 [Combat](EN-UO-Topic-combat)
 
-Returns serial (ID) of the current combat target (the mobile that is currently being attacked).
+Reads the serial of the last attack target.

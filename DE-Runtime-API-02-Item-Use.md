@@ -11,18 +11,20 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 
 [Gegenstände](DE-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Bereitet das Ziel des Charakters vor und verwendet den Gegenstand.
+
 
 <a id="api-uo-useobject"></a>
 ### [UO.UseObject](DE-UO-Topic-items-Part-2#uo-useobject)
 
 [Gegenstände](DE-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Fordert die Verwendung eines Objekts durch serial an. Bridge-Aufrufe GameActions.DoubleClick; Der Artikel wird nicht nach type gesucht.
+
 
 <a id="api-uo-usetype"></a>
 ### [UO.UseType](DE-UO-Topic-items-Part-2#uo-usetype)
 
 [Gegenstände](DE-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Findet ein Element des gewünschten graphic/type und wendet es an. Trinken Sie beispielsweise einen Trank aus einem Rucksack, öffnen Sie einen Rucksack in der Nähe oder verwenden Sie einen Gegenstand aus einem ausgewählten Behälter. Dieser Befehl sucht nicht nach dem Zeichen und verschiebt es auch nicht. Wenn für ein Element ein Umfang erforderlich ist, muss das Ziel separat vorbereitet werden.

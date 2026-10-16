@@ -11,39 +11,44 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 
 [Oggetti](IT-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Esegue un trasferimento completo dell'oggetto specificato, per impostazione predefinita al suolo sotto il personaggio.
+
 
 <a id="api-uo-dropcheckcoord"></a>
 ### [UO.DropCheckCoord](IT-UO-Topic-items#uo-dropcheckcoord)
 
 [Oggetti](IT-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Legge o modifica il controllo della portata delle coordinate quando si lasciano cadere oggetti a terra.
+
 
 <a id="api-uo-dropdelay"></a>
 ### [UO.DropDelay](IT-UO-Topic-items#uo-dropdelay)
 
 [Oggetti](IT-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Legge o modifica il ritardo di runtime GrabDelay utilizzato dai trasferimenti di articoli.
+
 
 <a id="api-uo-drophere"></a>
 ### [UO.DropHere](IT-UO-Topic-items#uo-drophere)
 
 [Oggetti](IT-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Trasferisce l'intero oggetto/pila specificato a terra nel punto attuale del personaggio.
+
 
 <a id="api-uo-dropitem"></a>
 ### [UO.DropItem](IT-UO-Topic-items#uo-dropitem)
 
 [Oggetti](IT-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Reimposta un elemento precedentemente raccolto con successo tramite Drag/DragItem nello stesso runtime.
+
 
 <a id="api-uo-grab"></a>
 ### [UO.Grab](IT-UO-Topic-items#uo-grab)
 
 [Oggetti](IT-UO-Topic-items)
 
-Raccogli l'oggetto specificato e lo sposta nello zaino tramite il percorso C#/ClassicUO Grab.
+Trasferisce un articolo nel contenitore specificato/ricevente oppure apre la selezione degli articoli.

@@ -57,4 +57,3 @@ UO.Print(queue.Dequeue());
 Do not modify a regular collection during its `foreach` without a suitable algorithm. For simultaneous operation of threads, there are separate concurrent collections; they do not make game operations thread safe on their own.
 
 Official Documentation: [List, Dictionary, HashSet, Queues and Stacks - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/collections).
-

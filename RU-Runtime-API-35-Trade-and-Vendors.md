@@ -11,109 +11,124 @@
 
 [Торговля](RU-UO-Topic-trade)
 
-Отменяет окно обмена с индексом TradeNum из списка активных обменов.
+Отменяет выбранный обмен и закрывает его окно.
+
 
 <a id="api-uo-clearshoplist"></a>
 ### [UO.ClearShopList](RU-UO-Topic-shops-vendors#uo-clearshoplist)
 
 [Магазины и продавцы](RU-UO-Topic-shops-vendors)
 
-Очищает сохранённое содержимое списка товаров вендора.
+Удаляет правила автоматической покупки и продажи активного профиля.
+
 
 <a id="api-uo-confirmtrade"></a>
 ### [UO.ConfirmTrade](RU-UO-Topic-trade#uo-confirmtrade)
 
 [Торговля](RU-UO-Topic-trade)
 
-Подтверждает обмен, устанавливая флажок подтверждения для обмена с индексом TradeNum в списке активных обменов.
+Устанавливает собственный флажок согласия в выбранном обмене.
+
 
 <a id="api-uo-getshoplist"></a>
 ### [UO.GetShopList](RU-UO-Topic-shops-vendors#uo-getshoplist)
 
 [Магазины и продавцы](RU-UO-Topic-shops-vendors)
 
-Возвращает содержимое последнего списка товаров вендора в виде массива строк.
+Читает товары последнего активного предложения NPC-продавца. Позволяет проверить тип, количество и цену перед покупкой или продажей.
+
 
 <a id="api-uo-gettradecontainer"></a>
 ### [UO.GetTradeContainer](RU-UO-Topic-trade#uo-gettradecontainer)
 
 [Торговля](RU-UO-Topic-trade)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Возвращает числовой serial одного из двух контейнеров обмена.
+
 
 <a id="api-uo-gettradeopponent"></a>
 ### [UO.GetTradeOpponent](RU-UO-Topic-trade#uo-gettradeopponent)
 
 [Торговля](RU-UO-Topic-trade)
 
-Возвращает серийный номер (ID) оппонента в указанном окне безопасного обмена.
+Возвращает числовой serial персонажа-партнёра.
+
 
 <a id="api-uo-gettradeopponentname"></a>
 ### [UO.GetTradeOpponentName](RU-UO-Topic-trade#uo-gettradeopponentname)
 
 [Торговля](RU-UO-Topic-trade)
 
-Возвращает имя оппонента в указанном окне безопасного обмена.
+Возвращает имя партнёра, полученное вместе с окном обмена.
+
 
 <a id="api-uo-istrade"></a>
 ### [UO.IsTrade](RU-UO-Topic-trade#uo-istrade)
 
 [Торговля](RU-UO-Topic-trade)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Проверяет наличие открытого окна безопасного обмена.
+
 
 <a id="api-uo-sendshopreply"></a>
 ### [UO.SendShopReply](RU-UO-Topic-shops-vendors#uo-sendshopreply)
 
 [Магазины и продавцы](RU-UO-Topic-shops-vendors)
 
-Передаёт строку ответа последнему открытому окну магазина. Если окна магазина нет, сообщает об ошибке. Строка должна соответствовать контракту SendYokoShopReply текущего окна; это не обычная реплика NPC.
+Отправляет выбор товаров последнему активному предложению NPC-продавца. Направление сделки определяется предложением: покупка у NPC или продажа ему.
+
 
 <a id="api-uo-shop"></a>
 ### [UO.Shop](RU-UO-Topic-shops-vendors#uo-shop)
 
 [Магазины и продавцы](RU-UO-Topic-shops-vendors)
 
-Открывает меню редактора списков покупки и продажи.
+Печатает локальный список торговых строк.
+
 
 <a id="api-uo-tradecheck"></a>
 ### [UO.TradeCheck](RU-UO-Topic-trade#uo-tradecheck)
 
 [Торговля](RU-UO-Topic-trade)
 
-Возвращает состояние «галочки» (принятия) участника окна безопасной торговли.
+Читает флажки согласия; трёхпараметровая форма также изменяет собственный флажок.
+
 
 <a id="api-uo-tradecontainer"></a>
 ### [UO.TradeContainer](RU-UO-Topic-trade#uo-tradecontainer)
 
 [Торговля](RU-UO-Topic-trade)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Возвращает serial своего контейнера обмена как hex-строку.
+
 
 <a id="api-uo-tradecount"></a>
 ### [UO.TradeCount](RU-UO-Topic-trade#uo-tradecount)
 
 [Торговля](RU-UO-Topic-trade)
 
-Возвращает количество активных окон безопасной торговли.
+Возвращает количество открытых окон обмена.
+
 
 <a id="api-uo-tradename"></a>
 ### [UO.TradeName](RU-UO-Topic-trade#uo-tradename)
 
 [Торговля](RU-UO-Topic-trade)
 
-Возвращает имя другой стороны из активного окна обмена по индексу окна от 0. Это данные клиентского окна, а не поиск персонажа по миру.
+Возвращает имя партнёра из окна обмена по индексу от нуля.
+
 
 <a id="api-uo-tradeopponent"></a>
 ### [UO.TradeOpponent](RU-UO-Topic-trade#uo-tradeopponent)
 
 [Торговля](RU-UO-Topic-trade)
 
-Возвращает serial другой стороны активного окна обмена как hex-строку. Аргумент — индекс активного окна от 0.
+Возвращает serial контейнера партнёра как hex-строку; это не ID персонажа.
+
 
 <a id="api-uo-vendormenu"></a>
 ### [UO.VendorMenu](RU-UO-Topic-shops-vendors#uo-vendormenu)
 
 [Магазины и продавцы](RU-UO-Topic-shops-vendors)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Использует продавца либо регистрирует постоянный menu hook.

@@ -50,4 +50,3 @@ UO.Print($"{graphic}, {mask}, {large}, {letter}, {ready}");
 ```
 
 Official documentation: [Syntax, comments and names - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/).
-

@@ -11,46 +11,52 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
-Restituisce la coordinata X di un oggetto o mobile con l'ObjID specificato.
+Legge il campo X dell'oggetto caricato o del carattere corrente.
+
 
 <a id="api-uo-gety"></a>
 ### [UO.GetY](IT-UO-Topic-world-geometry#uo-gety)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
-Restituisce la coordinata Y di un oggetto o mobile con l'ObjID specificato.
+Legge il campo Y dell'oggetto caricato o del carattere corrente.
+
 
 <a id="api-uo-getyellowbar"></a>
 ### [UO.GetYellowBar](IT-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [Carattere](IT-UO-Topic-character)
 
-Restituisce 1 se il personaggio caricato ha un flag giallo sulla barra della salute impostato (IsYellowHits), 0 altrimenti. Si tratta di un flag del client e non di una prova indipendente dell'invulnerabilità del server.
+Controlla il flag giallo della barra della salute mobile.
+
 
 <a id="api-uo-getz"></a>
 ### [UO.GetZ](IT-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
-Restituisce la coordinata Z (altezza) di un oggetto o mobile con l'ObjID specificato.
+Legge il campo Z dell'oggetto caricato o del carattere corrente.
+
 
 <a id="api-uo-lasttargetx"></a>
 ### [UO.LastTargetX](IT-UO-Topic-targeting#uo-lasttargetx)
 
 [Targeting](IT-UO-Topic-targeting)
 
-Restituisce la coordinata X del gioco dell'oggetto caricato LastTarget.
+Legge la coordinata X salvata quando è stato selezionato l'ultimo target.
+
 
 <a id="api-uo-lasttargety"></a>
 ### [UO.LastTargetY](IT-UO-Topic-targeting#uo-lasttargety)
 
 [Targeting](IT-UO-Topic-targeting)
 
-Restituisce la coordinata Y del gioco dell'oggetto caricato LastTarget.
+Legge la coordinata Y salvata quando è stato selezionato l'ultimo target.
+
 
 <a id="api-uo-waittargetxyz"></a>
 ### [UO.WaitTargetXYZ](IT-UO-Topic-targeting#uo-waittargetxyz)
 
 [Targeting](IT-UO-Topic-targeting)
 
-Inserisce le coordinate x,y,z nella coda di risposta al server con graphic/type=0. Vengono utilizzate le coordinate della mappa di gioco, non i pixel dello schermo.
+Prepara un bersaglio coordinato con graphic=0 per la prossima vista del server.

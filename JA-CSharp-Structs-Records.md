@@ -50,4 +50,3 @@ UO.Print($"{x}, {y}");
 タプルは、個別のクラス宣言を行わずに複数の値をグループ化します。要素名により可読性が向上しますが、独立した新しい型は作成されません。ネイティブ型の場合、参照等価性 `Equals` とオーバーロードされた演算子 `==` を区別してください。
 
 公式ドキュメント: [構造、レコード、タプル、および比較 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/record)。
-

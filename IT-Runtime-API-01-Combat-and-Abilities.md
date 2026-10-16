@@ -11,46 +11,52 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 
 [Combattimento](IT-UO-Topic-combat)
 
-Attacca un telefono cellulare con l'ObjID specificato.
+Dirige una richiesta di attacco a uno specifico serial. Adatto quando il bersaglio è già stato selezionato dall'utente o trovato da un'altra squadra; Qui non esiste una ricerca indipendente per abbigliamento/distanza.
+
 
 <a id="api-uo-attacknearest"></a>
 ### [UO.AttackNearest](IT-UO-Topic-combat#uo-attacknearest)
 
 [Combattimento](IT-UO-Topic-combat)
 
-Seleziona un personaggio in base alla notorietà e ai filtri aggiuntivi: distanza, body, maxZ, più vicino, colore, classMask, aliveOnly, visibleOnly, quindi invia una richiesta di attacco. classMask seleziona le regole personalizzate per le attrezzature equipaggiate e la loro priorità; le regole vengono create tramite UO.SetClassMask. Valore restituito diverso da zero - selezionato serial; 0 - nessun bersaglio adatto. Supporta argomenti 1–9.
+Seleziona un bersaglio di combattimento adatto e lo passa al gestore dell'attacco. I filtri limitano i caratteri accettabili; personalizzato classMask imposta la priorità dell'attrezzatura e della classe, la scelta più vicina all'interno di una classe.
+
 
 <a id="api-uo-iswarmode"></a>
 ### [UO.IsWarMode](IT-UO-Topic-combat#uo-iswarmode)
 
 [Combattimento](IT-UO-Topic-combat)
 
-true, se il personaggio o la creatura selezionata è in modalità combattimento; altrimenti false.
+Controlla la posizione di combattimento mobile.
+
 
 <a id="api-uo-lastattack"></a>
 ### [UO.LastAttack](IT-UO-Topic-combat#uo-lastattack)
 
 [Combattimento](IT-UO-Topic-combat)
 
-Restituisce il numero di serie (ID) dell'ultimo cellulare che il personaggio ha attaccato.
+Legge serial dell'ultimo bersaglio dell'attacco.
+
 
 <a id="api-uo-setwarmode"></a>
 ### [UO.SetWarMode](IT-UO-Topic-combat#uo-setwarmode)
 
 [Combattimento](IT-UO-Topic-combat)
 
-Abilita o disabilita la modalità guerra del personaggio (posizione di combattimento).
+Richiede la modalità di combattimento o pacifica del personaggio.
+
 
 <a id="api-uo-warmode"></a>
 ### [UO.WarMode](IT-UO-Topic-combat#uo-warmode)
 
 [Combattimento](IT-UO-Topic-combat)
 
-Attiva 1, disattiva 0 o attiva/disattiva la modalità di combattimento ribaltato.
+Legge o interroga la modalità di combattimento del personaggio.
+
 
 <a id="api-uo-wartargetid"></a>
 ### [UO.WarTargetID](IT-UO-Topic-combat#uo-wartargetid)
 
 [Combattimento](IT-UO-Topic-combat)
 
-Restituisce serial (ID) dell'attuale bersaglio di combattimento (il cellulare che viene attualmente attaccato).
+Legge serial dell'ultimo bersaglio dell'attacco.

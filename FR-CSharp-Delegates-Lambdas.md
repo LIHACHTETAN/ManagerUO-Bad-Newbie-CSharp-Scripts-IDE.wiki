@@ -47,4 +47,3 @@ UO.Print($"Count={count}");
 Une méthode peut être transmise en tant que groupe de méthodes lorsque sa signature correspond au délégué. `static`-lambda ne capture pas le contexte local. Pour un lambda renvoyant une tâche, utilisez `Func<Task>` ou `Func<T,Task>` et attendez la tâche ; `async void` est laissé aux gestionnaires d'événements nécessitant `void`.
 
 Documentation officielle : [Délégués, Lambdas et fermetures - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions).
-

@@ -72,4 +72,3 @@ UO.Print(new TimedJob("Search").Report());
 介面描述的是合同，而不是已完成的遊戲操作。介面的明確實作可讓您分隔同名的成員。現代C#支援適當的通用合約中介面的預設實作和靜態抽象成員。
 
 官方文件：[繼承、介面和多態性 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/inheritance)。
-

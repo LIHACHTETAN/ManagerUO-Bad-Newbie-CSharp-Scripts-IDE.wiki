@@ -62,4 +62,3 @@ UO.Print(label);
 ```
 
 公式ドキュメント: [条件とスイッチ - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements)。
-

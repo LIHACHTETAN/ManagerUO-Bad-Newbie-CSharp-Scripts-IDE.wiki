@@ -53,4 +53,3 @@ UO.Print("Regular configuration");
 C# の最新機能のうち、生の文字列、コレクション式、一次コンストラクター、リスト パターン、`required`、高度な ref 機能、拡張機能、`field` のプロパティが重要です。特定のバージョンの正確な用語については、その言語の公式履歴を使用してください。プレビュー機能は、別のプロジェクト パラメータによって有効になります。
 
 公式ドキュメント: [ディレクティブ、言語バージョン、およびコンパイル オプション - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/preprocessor-directives)。
-

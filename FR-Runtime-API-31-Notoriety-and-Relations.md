@@ -11,11 +11,12 @@ Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusie
 
 [Personnages et créatures](FR-UO-Topic-mobiles)
 
-Renvoie la valeur du notaire mobile avec ObjID (voir.
+Lit la réputation du personnage à partir du modèle client.
+
 
 <a id="api-uo-notoriety"></a>
 ### [UO.Notoriety](FR-UO-Topic-mobiles#uo-notoriety)
 
 [Personnages et créatures](FR-UO-Topic-mobiles)
 
-Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+Lit la réputation du personnage à partir du modèle client.

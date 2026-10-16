@@ -11,39 +11,44 @@
 
 [아이템](KO-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+기본적으로 지정된 아이템을 캐릭터 아래의 지면으로 완전히 전송합니다.
+
 
 <a id="api-uo-dropcheckcoord"></a>
 ### [UO.DropCheckCoord](KO-UO-Topic-items#uo-dropcheckcoord)
 
 [아이템](KO-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+아이템을 땅에 떨어뜨릴 때 좌표 범위 확인을 읽거나 변경합니다.
+
 
 <a id="api-uo-dropdelay"></a>
 ### [UO.DropDelay](KO-UO-Topic-items#uo-dropdelay)
 
 [아이템](KO-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+아이템 전송에 사용되는 GrabDelay 런타임 지연을 읽거나 변경합니다.
+
 
 <a id="api-uo-drophere"></a>
 ### [UO.DropHere](KO-UO-Topic-items#uo-drophere)
 
 [아이템](KO-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+지정된 아이템/스택 전체를 캐릭터의 현재 지점에 있는 지면으로 옮깁니다.
+
 
 <a id="api-uo-dropitem"></a>
 ### [UO.DropItem](KO-UO-Topic-items#uo-dropitem)
 
 [아이템](KO-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+동일한 런타임에서 이전에 Drag/DragItem로 선택한 항목을 재설정합니다.
+
 
 <a id="api-uo-grab"></a>
 ### [UO.Grab](KO-UO-Topic-items#uo-grab)
 
 [아이템](KO-UO-Topic-items)
 
-지정된 아이템을 집어 C#/ClassicUO Grab 경로를 통해 배낭으로 옮깁니다.
+지정된/수신 컨테이너로 항목을 전송하거나 항목 선택을 엽니다.

@@ -62,4 +62,3 @@ Ne remplacez pas l'arrêt du script par une interception infinie `OperationCance
 Documentation officielle : [Scripts d'annulation, de pause et d'arrière-plan - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/cancel-an-async-task-or-a-list-of-tasks).
 
 La demande d'annulation est coopérative. `Task.Delay` sans transfert `Cancellation`, l'attente d'une tâche tierce et d'un appel de bibliothèque sans prise en charge d'annulation peut continuer après avoir appuyé sur `Stop`. Une fois qu'une demande d'annulation est faite, les autres activités de jeu de cette exécution sont interdites ; cela n'oblige aucun code .NET à se terminer immédiatement.
-

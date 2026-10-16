@@ -11,193 +11,220 @@
 
 [容器](ZH-TW-UO-Topic-containers)
 
-返回目前角色背包的ID。
+返回目前角色裝備背包的ID。
+
 
 <a id="api-uo-connected"></a>
 ### [UO.Connected](ZH-TW-UO-Topic-client-connection#uo-connected)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+檢查當前會話是否在遊戲世界中以及其遊戲連線是否開啟。在角色動作之前或等待輸入時使用。
+
 
 <a id="api-uo-dir"></a>
 ### [UO.Dir](ZH-TW-UO-Topic-movement#uo-dir)
 
 [運動](ZH-TW-UO-Topic-movement)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+從客戶端模型讀取字元方向。
+
 
 <a id="api-uo-direction"></a>
 ### [UO.Direction](ZH-TW-UO-Topic-movement#uo-direction)
 
 [運動](ZH-TW-UO-Topic-movement)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+從客戶端模型讀取字元方向。
+
 
 <a id="api-uo-finditem"></a>
 ### [UO.FindItem](ZH-TW-UO-Topic-search#uo-finditem)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-返回透過 FindType 、 FindTypeEx 或 FindTypesArrayEx 找到的最後一個物件的 ID 。
+讀取上次常規搜尋的第一個結果的serial。
+
 
 <a id="api-uo-followers"></a>
 ### [UO.Followers](ZH-TW-UO-Topic-mobiles#uo-followers)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+幫助提前決定角色是否有足夠的空間容納下一個馴服或召喚的生物。 Followers 顯示佔用的控制槽位，FollowersMax 是其總限制。這不是附近動物的數量或移動命令Follow。
+
 
 <a id="api-uo-followersmax"></a>
 ### [UO.FollowersMax](ZH-TW-UO-Topic-mobiles#uo-followersmax)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+幫助提前決定角色是否有足夠的空間容納下一個馴服或召喚的生物。 Followers 顯示佔用的控制槽位，FollowersMax 是其總限制。這不是附近動物的數量或移動命令Follow。
+
 
 <a id="api-uo-getfollowers"></a>
 ### [UO.GetFollowers](ZH-TW-UO-Topic-mobiles#uo-getfollowers)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+幫助提前決定角色是否有足夠的空間容納下一個馴服或召喚的生物。 Followers 顯示佔用的控制槽位，FollowersMax 是其總限制。這不是附近動物的數量或移動命令Follow。
+
 
 <a id="api-uo-getfollowersmax"></a>
 ### [UO.GetFollowersMax](ZH-TW-UO-Topic-mobiles#uo-getfollowersmax)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+幫助提前決定角色是否有足夠的空間容納下一個馴服或召喚的生物。 Followers 顯示佔用的控制槽位，FollowersMax 是其總限制。這不是附近動物的數量或移動命令Follow。
+
 
 <a id="api-uo-getgold"></a>
 ### [UO.GetGold](ZH-TW-UO-Topic-character-Part-2#uo-getgold)
 
 [人物](ZH-TW-UO-Topic-character)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+從目前角色的狀態讀取金幣數量。
+
 
 <a id="api-uo-getpetscurrent"></a>
 ### [UO.GetPetsCurrent](ZH-TW-UO-Topic-mobiles#uo-getpetscurrent)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+幫助提前決定角色是否有足夠的空間容納下一個馴服或召喚的生物。 Followers 顯示佔用的控制槽位，FollowersMax 是其總限制。這不是附近動物的數量或移動命令Follow。
+
 
 <a id="api-uo-getpetsmax"></a>
 ### [UO.GetPetsMax](ZH-TW-UO-Topic-mobiles#uo-getpetsmax)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+幫助提前決定角色是否有足夠的空間容納下一個馴服或召喚的生物。 Followers 顯示佔用的控制槽位，FollowersMax 是其總限制。這不是附近動物的數量或移動命令Follow。
+
 
 <a id="api-uo-getworldnum"></a>
 ### [UO.GetWorldNum](ZH-TW-UO-Topic-world-geometry#uo-getworldnum)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+從客戶端型號讀取目前卡號。
+
 
 <a id="api-uo-gold"></a>
 ### [UO.Gold](ZH-TW-UO-Topic-character-Part-3#uo-gold)
 
 [人物](ZH-TW-UO-Topic-character)
 
-傳回角色目前的金幣數量（如狀態視窗中顯示）。
+從目前角色的狀態讀取金幣數量。
+
 
 <a id="api-uo-ismoving"></a>
 ### [UO.IsMoving](ZH-TW-UO-Topic-movement#uo-ismoving)
 
 [運動](ZH-TW-UO-Topic-movement)
 
-讀取目前角色的移動狀態：1 - 移動，0 - 不移動。閱讀本身不會引發運動。
+檢查角色的動作。
+
 
 <a id="api-uo-isonline"></a>
 ### [UO.IsOnline](ZH-TW-UO-Topic-client-connection#uo-isonline)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+檢查當前會話是否在遊戲世界中以及其遊戲連線是否開啟。在角色動作之前或等待輸入時使用。
+
 
 <a id="api-uo-laststatus"></a>
 ### [UO.LastStatus](ZH-TW-UO-Topic-character-Part-3#uo-laststatus)
 
 [人物](ZH-TW-UO-Topic-character)
 
-傳回獲取狀態的最後一個行動裝置或物件的序號 (ID)。
+傳回客戶端接受狀態的最後一個物件的serial。
+
 
 <a id="api-uo-lasttarget"></a>
 ### [UO.LastTarget](ZH-TW-UO-Topic-targeting#uo-lasttarget)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
-傳回最後一個目標物件或行動裝置的序號 (ID)。
+讀取最後儲存的目標物件的serial。
+
 
 <a id="api-uo-moving"></a>
 ### [UO.Moving](ZH-TW-UO-Topic-movement#uo-moving)
 
 [運動](ZH-TW-UO-Topic-movement)
 
-讀取目前角色的移動狀態：1 - 移動，0 - 不移動。閱讀本身不會引發運動。
+檢查角色的動作。
+
 
 <a id="api-uo-name"></a>
 ### [UO.Name](ZH-TW-UO-Topic-items-Part-2#uo-name)
 
 [物品](ZH-TW-UO-Topic-items)
 
-若要設定「Buy」、「Sell」指令的購買和銷售清單的名稱、「Dress」、「Arm」指令的服裝項目清單、單一類型和物件、指令AddObject、AddType，使用使用者提出的名稱。
+讀出角色的名字。
+
 
 <a id="api-uo-online"></a>
 ### [UO.Online](ZH-TW-UO-Topic-client-connection#uo-online)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+檢查當前會話是否在遊戲世界中以及其遊戲連線是否開啟。在角色動作之前或等待輸入時使用。
+
 
 <a id="api-uo-petscurrent"></a>
 ### [UO.PetsCurrent](ZH-TW-UO-Topic-mobiles#uo-petscurrent)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
-傳回角色目前的寵物/追隨者數量。
+幫助提前決定角色是否有足夠的空間容納下一個馴服或召喚的生物。 Followers 顯示佔用的控制槽位，FollowersMax 是其總限制。這不是附近動物的數量或移動命令Follow。
+
 
 <a id="api-uo-petsmax"></a>
 ### [UO.PetsMax](ZH-TW-UO-Topic-mobiles#uo-petsmax)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
-傳回角色可以擁有的寵物/追隨者的最大數量。
+幫助提前決定角色是否有足夠的空間容納下一個馴服或召喚的生物。 Followers 顯示佔用的控制槽位，FollowersMax 是其總限制。這不是附近動物的數量或移動命令Follow。
+
 
 <a id="api-uo-self"></a>
 ### [UO.Self](ZH-TW-UO-Topic-character-Part-4#uo-self)
 
 [人物](ZH-TW-UO-Topic-character)
 
-返回目前角色（玩家）的serial（ID）。
+傳回目前字元的ID。
+
 
 <a id="api-uo-worldnum"></a>
 ### [UO.WorldNum](ZH-TW-UO-Topic-world-geometry-Part-2#uo-worldnum)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
-傳回角色所在的當前世界（facet）的編號。
+從客戶端型號讀取目前卡號。
+
 
 <a id="api-uo-x"></a>
 ### [UO.X](ZH-TW-UO-Topic-world-geometry-Part-2#uo-x)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+從客戶端模型讀取 X 座標。
+
 
 <a id="api-uo-y"></a>
 ### [UO.Y](ZH-TW-UO-Topic-world-geometry-Part-2#uo-y)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+從客戶端模型讀取 Y 座標。
+
 
 <a id="api-uo-z"></a>
 ### [UO.Z](ZH-TW-UO-Topic-world-geometry-Part-2#uo-z)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+從客戶端模型讀取 Z 高度。

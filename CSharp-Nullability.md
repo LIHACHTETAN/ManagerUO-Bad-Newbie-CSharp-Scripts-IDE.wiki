@@ -49,4 +49,3 @@ if (amount is int value)
 Оператор `!` пригнічує попередження аналізу null, але не запобігає виключенню. Для nullable-типу значення перевіряйте `HasValue`, використовуйте шаблон або `GetValueOrDefault`. Відсутній об'єкт та числовий нуль – різні стани.
 
 Офіційна документація: [null, nullable-типи та перевірки – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/nullable-references).
-

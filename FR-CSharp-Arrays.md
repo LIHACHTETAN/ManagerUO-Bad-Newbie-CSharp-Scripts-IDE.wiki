@@ -49,4 +49,3 @@ UO.Print($"Grid={grid[1, 2]}, group={groups[0].Length}");
 `^1` désigne le dernier élément, la plage de `start..end` n'inclut pas `end`. Pour les tableaux dont le contenu est inconnu, vérifiez d'abord la longueur, puis accédez à l'élément. La création d'une plage de tableau crée un nouveau tableau.
 
 Documentation officielle : [Tableaux, index et plages - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays).
-

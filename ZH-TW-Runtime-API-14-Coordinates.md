@@ -11,46 +11,52 @@
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
-傳回具有指定 ObjID 的物件或行動裝置的 X 座標。
+讀取已載入物件或目前字元的 X 欄位。
+
 
 <a id="api-uo-gety"></a>
 ### [UO.GetY](ZH-TW-UO-Topic-world-geometry#uo-gety)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
-傳回具有指定 ObjID 的物件或行動裝置的 Y 座標。
+讀取已載入物件或目前字元的 Y 欄位。
+
 
 <a id="api-uo-getyellowbar"></a>
 ### [UO.GetYellowBar](ZH-TW-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [人物](ZH-TW-UO-Topic-character)
 
-如果載入的角色設定了黃色生命條標誌（IsYellowHits），則回傳1，否則回傳0。這是一個客戶端標誌，而不是伺服器無懈可擊的獨立證明。
+檢查黃色生命條標誌 mobile。
+
 
 <a id="api-uo-getz"></a>
 ### [UO.GetZ](ZH-TW-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
-傳回具有指定 ObjID 的物件或行動裝置的 Z 座標（高度）。
+讀取已載入物件或目前字元的 Z 欄位。
+
 
 <a id="api-uo-lasttargetx"></a>
 ### [UO.LastTargetX](ZH-TW-UO-Topic-targeting#uo-lasttargetx)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
-傳回載入物件LastTarget的遊戲座標X。
+讀取選擇最後一個目標時儲存的 X 座標。
+
 
 <a id="api-uo-lasttargety"></a>
 ### [UO.LastTargetY](ZH-TW-UO-Topic-targeting#uo-lasttargety)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
-傳回載入物件LastTarget的遊戲座標Y。
+讀取選擇最後一個目標時儲存的 Y 座標。
+
 
 <a id="api-uo-waittargetxyz"></a>
 ### [UO.WaitTargetXYZ](ZH-TW-UO-Topic-targeting#uo-waittargetxyz)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
-將 x,y,z 座標放入伺服器目標回應佇列中，其中graphic/type=0。使用遊戲地圖座標，而不是螢幕像素。
+為下一個伺服器視線準備一個座標目標graphic=0。

@@ -48,4 +48,3 @@ UO.Print($"Enabled={enabled}, health={checkHealth}");
 인터페이스의 경우 명확한 상태 이름을 사용하십시오. `Completed` 값은 알고리즘 상태를 설명하며 게임 서버의 응답을 자동으로 확인하지 않습니다.
 
 공식 문서: [열거형 및 비트 플래그 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum).
-

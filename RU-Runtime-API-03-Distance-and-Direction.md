@@ -11,18 +11,20 @@
 
 [Движение](RU-UO-Topic-movement)
 
-Вычисляет направление для шага из точки ( Xfrom , Yfrom ) в точку ( Xto , Yto ).
+Вычисляет направление от одной мировой точки к другой. Персонаж при этом не передвигается.
+
 
 <a id="api-uo-finddistance"></a>
 ### [UO.FindDistance](RU-UO-Topic-search#uo-finddistance)
 
 [Поиск](RU-UO-Topic-search)
 
-Задаёт горизонтальный радиус поиска (в тайлах) для поиска на земле методами FindType , FindTypeEx , FindTypesArrayEx и связанными.
+Читает или изменяет горизонтальный радиус поиска по умолчанию.
+
 
 <a id="api-uo-getdistance"></a>
 ### [UO.GetDistance](RU-UO-Topic-world-geometry#uo-getdistance)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Calculates tile distance. The 4-coordinate overload consumes both coordinate pairs; object forms resolve the object from the currently loaded world.
+Измеряет расстояние в клетках по максимуму разностей X/Y. Это геометрическая оценка без поиска пути.

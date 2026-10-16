@@ -11,18 +11,20 @@
 
 [物品](ZH-TW-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+準備角色的目標並使用該物品。
+
 
 <a id="api-uo-useobject"></a>
 ### [UO.UseObject](ZH-TW-UO-Topic-items-Part-2#uo-useobject)
 
 [物品](ZH-TW-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+請求serial使用物件。橋接呼叫GameActions.DoubleClick；未搜尋該項目type。
+
 
 <a id="api-uo-usetype"></a>
 ### [UO.UseType](ZH-TW-UO-Topic-items-Part-2#uo-usetype)
 
 [物品](ZH-TW-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+找到所需的graphic/type中的一項並應用它。例如，喝背包中的藥水、打開附近的背包或使用選定容器中的物品。該指令不會搜尋或移動角色。如果某個項目需要範圍，則必須單獨準備目標。

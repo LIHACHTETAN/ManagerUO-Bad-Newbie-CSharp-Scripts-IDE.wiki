@@ -3244,215 +3244,102 @@ case "helprequest": bridge.HelpRequest(); return InjectionValue.Unit;
 <a name="uo-hide"></a>
 ## UO.Hide
 
-[Українська](UO-Topic-client-ui#uo-hide) · [Русский](RU-UO-Topic-client-ui#uo-hide) · [English](EN-UO-Topic-client-ui#uo-hide) · [Deutsch](DE-UO-Topic-client-ui#uo-hide) · [Français](FR-UO-Topic-client-ui#uo-hide) · [Italiano](IT-UO-Topic-client-ui#uo-hide) · [Español](ES-UO-Topic-client-ui#uo-hide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-hide) · [日本語](JA-UO-Topic-client-ui#uo-hide) · [한국어](KO-UO-Topic-client-ui#uo-hide)
-
-<a name="uo-hide-c-signatures"></a>
-### C# signatures
+## C# signatures
 
 ```csharp
 void UO.Hide();
 void UO.Hide(object? serial);
+string UO.Hide(object? type, object? x, object? y);
+string UO.Hide(object? type, object? x, object? y, object? z);
 ```
 
-Removes a loaded item or other character from the ClassicUO screen. Helps remove interfering objects; works with items inside containers and trade, equipped items on the paperdoll and in its small equipment slots.
+### Behavior and result
 
-<a name="uo-hide-parameters"></a>
+Hide changes local visibility of a loaded object. It does not invoke the Hiding skill. Hiding the player is refused. No arguments request a target; a serial hides directly; type and coordinates select a matching object.
+
 ### Parameters
 
-- `serial` — Numeric serial or its hex/decimal string. This is not type. For a named object, first obtain the numeric string via GetSerial(name). Without an argument, a local target appears.
+- `serial` — Object serial number or a saved alias.
+- `type` — Item graphic ID; -1 matches any type at the specified position.
+- `x` — World X coordinate.
+- `y` — World Y coordinate.
+- `z` — Z elevation; the shorter overload uses 0.
 
+Configure the prefix in C# Scripts IDE; # below is an example. Separate parameters with spaces; quotes keep text in one argument. id means serial and type means graphic. xy x y [z] selects the first loaded object at the point; type alone resolves the first matching loaded object. The third argument of InfoTile(x,y,map) is a map number, not Z.
+
+### Chat commands
+
+```text
+#hide
+#hide id 0x40001234
+#hide type 0x0EED
+#hide xy 1450 1690
+#hide type 0x0EED xy 1450 1690 0
+```
+
+### Complete C# examples
+
+Each block is a complete standalone .csx. Replace demonstration serials, types and coordinates. Arguments follow the signature order; named C# arguments make their roles explicit.
+
+### 1
+
+```csharp
+UO.Hide(0x40001234);
+```
+
+### 2
+
+```csharp
+UO.Print(UO.Hide(0x0EED, 1450, 1690, 0));
+```
+
+### 3
+
+```csharp
+foreach (int serial in new[] { 0x40001234, 0x40005678 })
+    UO.Hide(serial);
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        api.Hide(0x40001234);
+    }
+}
+```
+
+### Internal calls
+
+```text
+CSharpGameApi.Hide
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.Hide
+```
+
+```text
+ClassicUOInjectionApiBridge -> target / serial / type-position selection
+  -> local hidden-object state -> renderer visibility
+```
+
+<a name="uo-hide-c-signatures"></a>
+<a name="uo-hide-parameters"></a>
 <a name="uo-hide-return-value"></a>
-### Return value
-
-void - no return value. The result cannot be assigned as serial, graphic/type, quantity or true/false. The information is output to the interface/log rather than returned to the script.
-
 <a name="uo-hide-behavior"></a>
-### Behavior
-
-- Hide() opens a local crosshair and immediately returns control to the script. Click on an item on the paperdoll, an item in an open container, or an object in the world. Escape cancels the selection.
-- Hide(serial) acts immediately on a known loaded object. Pass serial of a specific stack/item, not graphic/type. The selected stack is hidden entirely, regardless of Amount.
-- The item remains in the container: quantity, owner, contents and server state do not change. FindType/GetContent can still find it. Hiding is not a search filter, carryover, deletion, Hiding skill, or server-side invisibility.
-- The normal container, trade window and loot grid do not draw the hidden item and do not accept clicks/drags on it. The flag persists when the window is rebuilt and reopened while the same loaded object is in use.
-- The equipped item disappears from the paperdoll, from the small slot and from the character image. It remains equipped: the layer, armor and state on the server do not change. The hidden robe no longer overlaps the underwear. The character image in the manager is updated using the same flag; the list of actual equipment remains available.
-- Hide does not hide his own character, land and static. A non-existent serial gives a message. Hiding the bag itself does not close the contents window that is already open, nor does it automatically hide each item that is included.
-- There is no separate Unhide command in the current API. Hiding belongs to the loaded object instance: removing it from the client world and loading it again (for example, when reconnecting) resets the flag. Simply closing/opening a chest is not a guaranteed way to return an item.
-
 <a name="uo-hide-standalone-c-scripts"></a>
-### Standalone C# scripts
-
-Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
-
 <a name="uo-hide-simple-example"></a>
-#### Simple example
-
-Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
-
-The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
-
-```csharp
-UO.Print("Calling UO.Hide");
-UO.Hide();
-```
-
 <a name="uo-hide-1-hide-an-item-in-an-open-chest---direct-script"></a>
-#### 1. Hide an item in an open chest - direct script
-
-**Parameters and execution flow:**
-
-- There are no parameters. After clicking, only the selected item disappears; The contents of the chest on the server do not change.
-
-```csharp
-UO.Hide();
-UO.Print("Select an item to hide locally");
-```
-
 <a name="uo-hide-2-hide-found-stack-in-backpack---script-function"></a>
-#### 2. Hide found stack in backpack - script function
-
-**Parameters and execution flow:**
-
-- Hide gets ID of the search result, not 0x0EED. If there is no result, the call is not executed. Unit from Hide cannot be compared with true/false.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    var item = UO.FindType(0x0EED, -1, "backpack");
-    if (Truth(item == ""))
-    {
-        UO.Print("No loaded matching item");
-        return null;
-    }
-
-    UO.Hide(item);
-    UO.Print("Stack amount: " + Convert.ToString(UO.GetQuantity(item)));
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
 <a name="uo-hide-3-hide-a-specific-item-from-a-saved-object---script-class"></a>
-#### 3. Hide a specific item from a saved object - script class
-
-**Parameters and execution flow:**
-
-- The named object is first resolved via GetSerial. The Exists check means presence in memory, not successful hiding or availability for migration.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var item = UO.GetSerial("decoration");
-        if (Truth(UO.Exists(item)) && Truth(item != UO.GetSerial("self")))
-        {
-            UO.Hide(item);
-        }
-        else
-        {
-            UO.Print("Select a loaded object other than self");
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
 <a name="uo-hide-4-remove-the-robe-from-the-image-leaving-it-on---direct-script"></a>
-#### 4. Remove the robe from the image, leaving it on - direct script
-
-**Parameters and execution flow:**
-
-- 22 is the layer number, not serial or type. First ObjAtLayer gets serial, then Hide hides the image of that particular thing. Removal and transfer of the item are not performed; reopening paperdoll does not unhide it.
-
-```csharp
-var robe = UO.ObjAtLayer(22);
-if (Truth(robe == 0))
-{
-    UO.Print("No robe equipped");
-    return null;
-}
-UO.Hide(robe);
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-hide-command-implementation"></a>
-### Command implementation
-
-C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
-
 <a name="uo-hide-uohide--uohide"></a>
-#### `UO.Hide()` — `UO.Hide()`
-
-**Parameters:** No parameters.
-
-**Result:** `void` / `Unit`.
-
-**During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Hide`](EN-Runtime-Helpers-1#helper-1f4b2be49b03433e).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveHideTarget`](EN-Runtime-Helpers-B#helper-bfd98aef92996327): `bridge.RequestInteractiveHideTarget()`.
-
-Internal implementation code; this is not a standalone script.
-
-```csharp INTERNALIMPLEMENTATION
-public void Hide()
-
-        {
-
-            // Action command: the bridge owns UI/error reporting. A missing/non-interactive
-
-            // target surface must not turn a void compatibility command into a script failure.
-
-            bridge.RequestInteractiveHideTarget();
-
-        }
-```
-
 <a name="uo-hide-uohideserial--uohideany"></a>
-#### `UO.Hide(serial)` — `UO.Hide(Any)`
-
-**Parameters:** `serial` (Any)
-
-**Result:** `void` / `Unit`.
-
-**During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Hide`](EN-Runtime-Helpers-1#helper-1e0b78a06ab57ff9).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientHide`](EN-Runtime-Helpers-2#helper-207c56325672a43e): `bridge.ClientHide(NumberConversions.ToInt(serial))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(serial)`.
-
-Internal implementation code; this is not a standalone script.
-
-```csharp INTERNALIMPLEMENTATION
-public void Hide(InjectionValue serial)
-
-        {
-
-            bridge.ClientHide(NumberConversions.ToInt(serial));
-
-        }
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 

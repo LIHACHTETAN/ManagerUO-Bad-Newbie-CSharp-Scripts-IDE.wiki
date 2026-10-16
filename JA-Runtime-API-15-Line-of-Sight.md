@@ -11,11 +11,12 @@
 
 [Client UI](JA-UO-Topic-client-ui)
 
-Closes a supported ClassicUO client window matching UIWindowType and ID. The bridge maps 0 to PaperDollGump, 1 to StatusGumpBase, 2 to ProfileGump, and 3 to ContainerGump; unsupported type values match null.
+特定のオブジェクトの指定されたタイプのローカル クライアント ウィンドウを閉じます。たとえば、キャラクターの紙人形、ステータス、バックパックのウィンドウを削除できます。このコマンドはゲーム クライアントを閉じず、サーバーのガンプ ボタンにも応答しません。
+
 
 <a id="api-uo-closehandle"></a>
 ### [UO.CloseHandle](JA-UO-Topic-client-ui#uo-closehandle)
 
 [Client UI](JA-UO-Topic-client-ui)
 
-Ultima Online クライアント ウィンドウを閉じます。
+Client.Game.Exit を介して現在のクライアント アプリケーションを終了するように要求します。

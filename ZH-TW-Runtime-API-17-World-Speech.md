@@ -11,18 +11,20 @@
 
 [隊伍](ZH-TW-UO-Topic-party)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+向整個群組發送訊息。
+
 
 <a id="api-uo-say"></a>
 ### [UO.Say](ZH-TW-UO-Topic-speech-chat#uo-say)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+將角色的正常語音傳送到伺服器：例如，向銀行家發送地址或向寵物發送命令。
+
 
 <a id="api-uo-uosay"></a>
 ### [UO.UOSay](ZH-TW-UO-Topic-speech-chat#uo-uosay)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+將角色的正常語音傳送到伺服器：例如，向銀行家發送地址或向寵物發送命令。

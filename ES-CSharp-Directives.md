@@ -53,4 +53,3 @@ Un proyecto típico define `TargetFramework`, `LangVersion`, `Nullable`, `AllowU
 De las características modernas de C#, son importantes las cadenas sin formato, expresiones de colección, constructores primarios, patrones de lista, `required`, capacidades de referencia avanzadas, extensiones y propiedades con `field`. Para conocer los términos exactos de una versión particular, utilice la historia oficial del idioma; Las capacidades de vista previa se habilitan mediante un parámetro de proyecto independiente.
 
 Documentación oficial: [Directivas, versión de idioma y opciones de compilación - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/preprocessor-directives).
-

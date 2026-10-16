@@ -46,4 +46,3 @@ UO.Print($"UTC: {now:O}; interval: {interval.TotalMilliseconds} ms");
 Für periodisches asynchrones Warten gibt es `PeriodicTimer`. Lassen Sie den Timer los, wenn das Skript abgeschlossen ist, und übertragen Sie `Cancellation` an `WaitForNextTickAsync`. Eine Pause im Drehbuch und der Ablauf von Echtzeit sind zwei verschiedene Dinge.
 
 Offizielle Dokumentation: [Datum, Uhrzeit, Intervalle und Timer – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/task-asynchronous-programming-model).
-

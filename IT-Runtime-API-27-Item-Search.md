@@ -11,105 +11,120 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 
 [Cerca](IT-UO-Topic-search)
 
-Aggiunge le proprietà dell'elemento da cercare all'elenco specificato.
+Aggiunge la regola type/hue all'insieme denominato per UO.FindList. Il set consente di cercare ripetutamente diversi tipi di oggetti o cellulari e di impostare la priorità dei tipi in base all'ordine di aggiunta.
+
 
 <a id="api-uo-clearfindlist"></a>
 ### [UO.ClearFindList](IT-UO-Topic-search#uo-clearfindlist)
 
 [Cerca](IT-UO-Topic-search)
 
-Cancella il set di ricerca specificato.
+Rimuove le definizioni di un set di ricerca denominato o di tutti i set AddFindList del runtime corrente. Utilizzato prima di riconfigurare i filtri per evitare che le regole si accumulino.
+
 
 <a id="api-uo-deletefindlist"></a>
 ### [UO.DeleteFindList](IT-UO-Topic-search#uo-deletefindlist)
 
 [Cerca](IT-UO-Topic-search)
 
-Rimuove le proprietà specificate dal set di ricerca specificato.
+Rimuove tutte le definizioni che corrispondono al prefisso list, list/type o list/type/color specificato. Ti permette di rimuovere un tipo di oggetto o uno specifico hue, mantenendo il resto delle regole impostate.
+
 
 <a id="api-uo-findanytype"></a>
 ### [UO.FindAnyType](IT-UO-Topic-search#uo-findanytype)
 
 [Cerca](IT-UO-Topic-search)
 
-Searches for the nearest loaded CHARACTER (mobile) by one or more body/graphic. This implementation does not sort through items, gold, and container contents. Returns serial, or 0 if there is no result. Accepts 2 to 32 arguments: distance and up to 31 values ​​type; è supportata una maschera combinata in una stringa/array. Distance and Ignore are taken into account, results are sorted by distance and serial; il tuo personaggio non viene automaticamente escluso. Questa non è una serie di risultati.
+Trova il mobile caricato più vicino con uno dei corpi graphic indicati. Utilizzato per cercare un tipo specifico di creatura. Questa squadra non cerca oggetti nel baule o per terra: richiedono FindType/FindList.
+
 
 <a id="api-uo-findatcoord"></a>
 ### [UO.FindAtCoord](IT-UO-Topic-search#uo-findatcoord)
 
 [Cerca](IT-UO-Topic-search)
 
-Cerca tutti gli oggetti alle coordinate mondiali specificate ( X , Y ) e restituisce ID dell'ultimo oggetto trovato.
+Cerca gli oggetti del mondo caricati su un esatto riquadro X/Y della mappa corrente.
+
 
 <a id="api-uo-findcount"></a>
 ### [UO.FindCount](IT-UO-Topic-search#uo-findcount)
 
 [Cerca](IT-UO-Topic-search)
 
-Restituisce il numero di elementi trovati dall'ultima chiamata a FindType , FindTypeEx o FindTypesArrayEx .
+Legge il numero di uno nello stack specificato se viene passato ID. La forma senza argomenti mantiene un significato separato: il numero di oggetti dell'ultima ricerca.
+
 
 <a id="api-uo-findfullquantity"></a>
 ### [UO.FindFullQuantity](IT-UO-Topic-search#uo-findfullquantity)
 
 [Cerca](IT-UO-Topic-search)
 
-Restituisce il numero totale di elementi trovati dall'ultima ricerca, incluso il contenuto degli stack.
+Legge il numero totale di unità nell'ultima istantanea di ricerca.
+
 
 <a id="api-uo-findlist"></a>
 ### [UO.FindList](IT-UO-Topic-search#uo-findlist)
 
 [Cerca](IT-UO-Topic-search)
 
-Risolve l'elenco denominato creato nello stato di runtime, quindi esegue lo stesso Search Core utilizzato da FindType/FindNotoriety. Il nome dell'elenco non viene trattato come un numero type string.
+Cerca elementi scaricati o cellulari su più type/hue. Restituisce il primo serial come stringa e memorizza l'intero risultato ordinato per FindItem, FindCount e GetFoundItems.
+
 
 <a id="api-uo-findman"></a>
 ### [UO.FindMan](IT-UO-Topic-search-Part-2#uo-findman)
 
 [Cerca](IT-UO-Topic-search)
 
-Scans loaded mobiles only and applies notoriety, distance, nearest, Z/body/color/self and Ignore filters supported by the selected overload.
+Trova uno serial per notorietà, distanza, altezza, corpo e hue. Utilizzato per preselezionare un bersaglio senza attacco automatico.
+
 
 <a id="api-uo-findnotoriety"></a>
 ### [UO.FindNotoriety](IT-UO-Topic-search-Part-2#uo-findnotoriety)
 
 [Cerca](IT-UO-Topic-search)
 
-Scans loaded World.Mobiles using the real Mobile.Notoriety field, body/type, distance/Z and Ignore rules. The registered result uses first-match semantics unless nearest ordering is requested.
+Cerca un altro mobile uno per uno body/type e notorietà consentita. Adatto quando serve un certo tipo di carattere con l'atteggiamento giusto; le forme avanzate ti consentono di vincolare raggio, altezza e hue. Questa è solo una selezione di oggetti, non un attacco.
+
 
 <a id="api-uo-findquantity"></a>
 ### [UO.FindQuantity](IT-UO-Topic-search-Part-2#uo-findquantity)
 
 [Cerca](IT-UO-Topic-search)
 
-Restituisce la dimensione dello stack (conteggio) dell'ultimo elemento trovato.
+Legge la quantità corrente nel primo risultato della ricerca.
+
 
 <a id="api-uo-findtype"></a>
 ### [UO.FindType](IT-UO-Topic-search-Part-2#uo-findtype)
 
 [Cerca](IT-UO-Topic-search)
 
-Esegue il Search Core condiviso rispetto al type/colore/contenitore richiesto e ai filtri opzionali distanza/notorietà/più vicino. Ignore, FindDistance e FindVertical vengono rispettati quando il sovraccarico non li sostituisce esplicitamente.
+Cerca tra oggetti e personaggi già scaricati dal client. Puoi effettuare la ricerca per tipologia, colore, contenitore, distanza e filtri aggiuntivi. Il risultato è la stringa esadecimale serial dell'oggetto selezionato; una stringa vuota indica nessuna corrispondenza. Il comando stesso non apre i contenitori, non raccoglie oggetti e non attacca il bersaglio trovato.
+
 
 <a id="api-uo-findtypeex"></a>
 ### [UO.FindTypeEx](IT-UO-Topic-search-Part-2#uo-findtypeex)
 
 [Cerca](IT-UO-Topic-search)
 
-Cerca oggetti con il tipo specificato ObjType e il colore Color nel contenitore specificato.
+Cerca un grafico e un colore in un contenitore o per terra e restituisce quello trovato ID.
+
 
 <a id="api-uo-findvertical"></a>
 ### [UO.FindVertical](IT-UO-Topic-search-Part-2#uo-findvertical)
 
 [Cerca](IT-UO-Topic-search)
 
-Ottiene o imposta la tolleranza verticale condivisa utilizzata dalle operazioni Search Core basate su ground come `FindType`, `FindTypeEx` e `FindTypesArrayEx` quando un sovraccarico non fornisce il proprio limite Z esplicito. Il valore predefinito del profilo/runtime è **2**.
+Legge o modifica il dislivello consentito nella ricerca predefinita.
+
 
 <a id="api-uo-getfindedlist"></a>
 ### [UO.GetFindedList](IT-UO-Topic-search-Part-2#uo-getfindedlist)
 
 [Cerca](IT-UO-Topic-search)
 
-Returns the found-list data directly as a C# Array. This adapts the historical Pascal var/out parameter instead of pretending to mutate an input argument.
+Crea una copia della lista ID dell'ultima ricerca normale.
+
 
 <a id="api-uo-infofindlist"></a>
 ### [UO.InfoFindList](IT-UO-Topic-search-Part-2#uo-infofindlist)

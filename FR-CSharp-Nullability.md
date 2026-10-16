@@ -49,4 +49,3 @@ if (amount is int value)
 L'opérateur `!` supprime l'avertissement d'analyse null, mais n'empêche pas l'exception. Pour un type de valeur nullable, cochez `HasValue`, utilisez un caractère générique ou `GetValueOrDefault`. Un objet manquant et un zéro numérique sont des états différents.
 
 Documentation officielle : [null, types et contrôles nullables - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/nullable-references).
-

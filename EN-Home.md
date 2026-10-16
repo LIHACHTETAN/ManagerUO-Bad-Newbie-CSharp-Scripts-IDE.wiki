@@ -27,3 +27,6 @@
 ## Age of Power
 
 - [Shard guide](EN-Age-of-Power)
+
+
+[Info / Hide / Mount / Global](EN-Information-and-Shared-Globals)

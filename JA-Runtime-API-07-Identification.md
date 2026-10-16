@@ -11,35 +11,40 @@
 
 [キャラクター](JA-UO-Topic-character)
 
-現在のキャラクター/クライアントの状態またはランタイムの登録値を読み取ります。タイプは署名で指定されます。書き込むには、適切な Set メソッドが登録されている場合はそれを使用します。
+キャラクターのタイトルを読み上げます。
+
 
 <a id="api-uo-charname"></a>
 ### [UO.CharName](JA-UO-Topic-character#uo-charname)
 
 [キャラクター](JA-UO-Topic-character)
 
-現在のキャラクターの名前を返します。
+キャラクターの名前を読み上げます。
+
 
 <a id="api-uo-chartitle"></a>
 ### [UO.CharTitle](JA-UO-Topic-character#uo-chartitle)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+キャラクターのタイトルを読み上げます。
+
 
 <a id="api-uo-getrace"></a>
 ### [UO.GetRace](JA-UO-Topic-character-Part-2#uo-getrace)
 
 [キャラクター](JA-UO-Topic-character)
 
-現在のキャラクター/クライアントの状態またはランタイムの登録値を読み取ります。タイプは署名で指定されます。書き込むには、適切な Set メソッドが登録されている場合はそれを使用します。
+クライアントモデルからキャラクターの種族を読み取ります。
+
 
 <a id="api-uo-getsex"></a>
 ### [UO.GetSex](JA-UO-Topic-character-Part-3#uo-getsex)
 
 [キャラクター](JA-UO-Topic-character)
 
-現在のキャラクター/クライアントの状態またはランタイムの登録値を読み取ります。タイプは署名で指定されます。書き込むには、適切な Set メソッドが登録されている場合はそれを使用します。
+クライアントモデルから性別と人種のコードを読み取ります。
+
 
 <a id="api-uo-info"></a>
 ### [UO.Info](JA-UO-Topic-diagnostics-introspection#uo-info)
@@ -60,11 +65,12 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 
 [キャラクター](JA-UO-Topic-character)
 
-(拡張ステータス情報から) キャラクターの種族を数値で返します。
+クライアントモデルからキャラクターの種族を読み取ります。
+
 
 <a id="api-uo-sex"></a>
 ### [UO.Sex](JA-UO-Topic-character-Part-4#uo-sex)
 
 [キャラクター](JA-UO-Topic-character)
 
-現在のキャラクターの性別を返します。
+クライアントモデルから性別と人種のコードを読み取ります。

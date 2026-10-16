@@ -2,6 +2,16 @@
 
 # ランタイム API — リストとグローバル
 
+## 共有される永続グローバル値
+
+
+`UO.SetGlobal` と `UO.GetGlobal` の両方の形式は、同じプロセス間の永続ストアを使用します。すべての Manager、Full_Client、Client プロファイルのスクリプト、C# マクロ、チャットコマンドから同じ値を参照できます。
+
+Manager は `Manager/Game Manager/CSharp/globals.json` に保存します。単体クライアントは隣接する `Manager` フォルダーがあればそれを使い、なければ `<クライアントフォルダー>/Game Manager/CSharp/globals.json` を使います。書き込みはアトミックで、読み取りは常に最新データです。
+
+キーは大文字小文字を区別します。短い形式と `(globalRegion, varName)` は同じストア内でも別のキーです。存在しないキーはどちらの形式でも `"N/A"` を返し、checkpoint は別プロファイルの新しい値を巻き戻しません。
+
+
 [家](JA-Home) · [C#](JA-CSharp-Language-Manual) · [IDE](JA-CSharp-IDE) · [UO API](JA-UO-API-by-Topic) · [A–Z](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes) · [Languages](JA-Languages)
 
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
@@ -11,14 +21,16 @@
 
 [検索](JA-UO-Topic-search)
 
-パスファインダーで使用される通行不可能なポイントのリストをクリアします。
+SetBadLocation によって保存されたすべてのペアを削除します。
+
 
 <a id="api-uo-clearbadobjectlist"></a>
 ### [UO.ClearBadObjectList](JA-UO-Topic-search#uo-clearbadobjectlist)
 
 [検索](JA-UO-Topic-search)
 
-パスファインダーによって使用される通行不可能なオブジェクトのリストをクリアします。
+現在のランタイムで SetBadObject によって追加されたすべての type/hue/radius ルールを削除します。
+
 
 <a id="api-uo-getglobal"></a>
 ### [UO.GetGlobal](JA-UO-Topic-profiles-configuration#uo-getglobal)
@@ -32,49 +44,56 @@
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
-指定されたランタイムの名前と値のペアのローカル リストをクリアします。ゲームコンテナや他のプロセスのグローバル変数はクリアされません。
+新しい一連のアクションの前に、一時リスト全体をクリアします。
+
 
 <a id="api-uo-glistget"></a>
 ### [UO.GListGet](JA-UO-Topic-profiles-configuration#uo-glistget)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
-大文字と小文字を区別しない方法で名前を比較し、ローカル GList から名前による値を返します。名前がない場合は、0 を返します。
+ルールまたはカウンター名によって一時リストから値を読み取ります。
+
 
 <a id="api-uo-glistposname"></a>
 ### [UO.GListPosName](JA-UO-Topic-profiles-configuration#uo-glistposname)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
-0 のインデックスにある GList 要素の名前を返します。到達できないインデックスは空の文字列を返します。
+レコード名をその位置で読み取り、ルールを列挙します。
+
 
 <a id="api-uo-glistposvalue"></a>
 ### [UO.GListPosValue](JA-UO-Topic-profiles-configuration#uo-glistposvalue)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
-0 のインデックスにある GList 要素の値を返します。到達できないインデックスは 0 を返します。
+事前に設定されたリストから、graphic などの位置に基づいてエントリの値を読み取ります。
+
 
 <a id="api-uo-glistset"></a>
 ### [UO.GListSet](JA-UO-Topic-profiles-configuration#uo-glistset)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
-名前と値のペアをローカル GList に追加するか、既存の名前の値を置き換えます。名前の比較では大文字と小文字が区別されません。
+名前付きの値を一時リストに書き込みます: 例: graphic 戦利品ルールやアイテム処理カウンター。
+
 
 <a id="api-uo-glistsize"></a>
 ### [UO.GListSize](JA-UO-Topic-profiles-configuration#uo-glistsize)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
-ローカル GList 内の名前と値のペアの数を返します。
+一時リスト内の名前付きエントリをカウントして、空かどうかを確認したり、ブルート フォースを制限したりします。
+
 
 <a id="api-uo-partymemberslist"></a>
 ### [UO.PartyMembersList](JA-UO-Topic-party#uo-partymemberslist)
 
 [パーティー](JA-UO-Topic-party)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Bridge は空ではない Party.Members エントリをフィルタリングして除外し、リスト順に serial を保存します。
+
 
 <a id="api-uo-setglobal"></a>
 ### [UO.SetGlobal](JA-UO-Topic-profiles-configuration#uo-setglobal)
@@ -82,3 +101,9 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
 指定されたスコープ内のグローバル変数の値を設定します。
+
+
+[UO.SetGlobalShared](JA-API-UO-SetGlobalShared)
+
+
+[UO.GetGlobalShared](JA-API-UO-GetGlobalShared)

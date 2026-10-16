@@ -2035,176 +2035,99 @@ public int Disarm()
 <a name="uo-dismount"></a>
 ## UO.Dismount
 
-[Українська](UO-Topic-character#uo-dismount) · [Русский](RU-UO-Topic-character#uo-dismount) · [English](EN-UO-Topic-character#uo-dismount) · [Deutsch](DE-UO-Topic-character#uo-dismount) · [Français](FR-UO-Topic-character#uo-dismount) · [Italiano](IT-UO-Topic-character#uo-dismount) · [Español](ES-UO-Topic-character#uo-dismount) · [繁體中文](ZH-TW-UO-Topic-character#uo-dismount) · [日本語](JA-UO-Topic-character#uo-dismount) · [한국어](KO-UO-Topic-character#uo-dismount)
-
-<a name="uo-dismount-firmas-de-c"></a>
-### Firmas de C#
+## Firmas C#
 
 ```csharp
-void UO.Dismount();
+int UO.Dismount();
 ```
 
-Solicita desmontar si el personaje está actualmente montado.
+### Comportamiento y resultado
 
-<a name="uo-dismount-parámetros"></a>
+Mount y Dismount envían una solicitud de uso sin doble clic manual ni ataque en modo combate. int es el serial actual del objeto de la capa Mount, no una señal de éxito. La respuesta del servidor es asíncrona: Mount puede devolver todavía 0 y Dismount el serial anterior a la retirada. Consulte después ObjAtLayer("Mount").
+
 ### Parámetros
 
-No hay parámetros.
+Sin parámetros.
 
+Cada bloque es un .csx completo. Sustituya serials, tipos y coordenadas de ejemplo. El orden y los argumentos C# con nombre siguen la firma.
+
+### Comandos del chat
+
+```text
+#dismount
+```
+
+### Ejemplos C# completos
+
+Cada bloque es un .csx completo. Sustituya serials, tipos y coordenadas de ejemplo. El orden y los argumentos C# con nombre siguen la firma.
+
+### 1
+
+```csharp
+int mountLayerSerial = UO.Dismount();
+UO.Print(UO.Int2Hex(mountLayerSerial));
+```
+
+### 2
+
+```csharp
+var before = UO.ObjAtLayer("Mount");
+int currentSerial = UO.Dismount();
+UO.Print($"{before} -> {UO.Int2Hex(currentSerial)}");
+```
+
+### 3
+
+```csharp
+UO.Dismount();
+await WaitAsync(250);
+UO.Print(Convert.ToString(UO.ObjAtLayer("Mount")));
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        int mountLayerSerial = api.Dismount();
+        api.Print(api.Int2Hex(mountLayerSerial));
+    }
+}
+```
+
+### Llamadas internas
+
+```text
+CSharpGameApi.Dismount
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.Dismount
+```
+
+```text
+ClassicUOInjectionApiBridge -> NativeMountController.Request
+  -> OutgoingPackets.Send_UseObjectRequest (0x06)
+  -> MountedLayerSerialUnsafe -> Player.FindItemByLayer(Layer.Mount)
+```
+
+### Fuentes
+
+[ClassicUO](https://github.com/ClassicUO/ClassicUO/blob/main/src/ClassicUO.Client/Network/OutgoingPackets.cs) · [ServUO BaseMount](https://github.com/ServUO/ServUO/blob/pub57/Scripts/Mobiles/Normal/BaseMount.cs)
+
+<a name="uo-dismount-firmas-de-c"></a>
+<a name="uo-dismount-parámetros"></a>
 <a name="uo-dismount-valor-devuelto"></a>
-### Valor devuelto
-
-void: sin valor de retorno. Llame como una línea separada, no compare el resultado con 1/true. Verifique la capa 25 después de que el servidor responda.
-
 <a name="uo-dismount-comportamiento"></a>
-### Comportamiento
-
-- El comando envía una solicitud para utilizar el objeto de protocolo UO (0x06), sin emulación de mouse. Omite el controlador común de clic double de la interfaz: en modo guerra, la solicitud no es reemplazada por un ataque.
-- El estado de la montura se lee desde la capa 25. Cambia después de los datos del servidor; regresar del comando no confirma la finalización del aterrizaje/desmontaje.
-- Las solicitudes repetidas de montaje/desmontaje se fusionan temporalmente: no se envía ninguna solicitud nueva hasta que hayan pasado un cambio de capa, un cambio de carácter o 5 segundos. Esto protege contra la duplicación entre scripts.
-- Si el personaje está ausente, fuera del juego o por un personaje muerto, la solicitud no se envía. Las reglas finales de propiedad, disponibilidad y asientos las determina el servidor.
-- Si la capa 25 está vacía, no aparece ningún mensaje y Paperdoll no se abre. Un artículo de barco de servicio con graphic 0x3E96 no cuenta como una montura normal para ese equipo.
-- UO.Exec("dismount") llama al mismo controlador y utiliza la misma protección de reproducción. No puede pasar parámetros en la línea de desmontaje: un argumento adicional provoca un error y no envía la solicitud.
-
 <a name="uo-dismount-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
 <a name="uo-dismount-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
-
-```csharp
-UO.Print("Calling UO.Dismount");
-UO.Dismount();
-```
-
 <a name="uo-dismount-1-solicitar-desmontaje---script-directo"></a>
-#### 1. Solicitar desmontaje - script directo
-
-**Parámetros y flujo de ejecución:**
-
-- No hay parámetros. Tampoco hay valor de retorno.
-
-```csharp
-UO.Dismount();
-```
-
 <a name="uo-dismount-2-verificar-la-presencia-del-elemento-montado-antes-de-la-solicitud-función-de-script"></a>
-#### 2. Verificar la presencia del elemento montado antes de la solicitud: función de script
-
-**Parámetros y flujo de ejecución:**
-
-- montado: ID del elemento de capa, no el objetivo para llamar a Mount nuevamente. Dismount no toma argumentos.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    var ridden = UO.ObjAtLayer(25);
-    if (Truth(ridden == 0))
-    {
-        UO.Print("No loaded mount layer");
-        return null;
-    }
-
-    UO.Print("Mounted item ID: " + Convert.ToString(ridden));
-    UO.Dismount();
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
 <a name="uo-dismount-3-función-de-espera-de-capa-vacía-completa-clase-de-secuencia-de-comandos"></a>
-#### 3. Función de espera de capa vacía completa: clase de secuencia de comandos
-
-**Parámetros y flujo de ejecución:**
-
-- El ayudante devuelve true si la capa ya está vacía o quedó vacía dentro de lo esperado. No envía más de una solicitud.
-- Esta es una verificación del estado del cliente después de la respuesta del servidor, no del valor de retorno de UO.Dismount.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var dismounted = await TryDismount();
-        UO.Print("Mount layer empty: " + Convert.ToString(dismounted));
-        return null;
-    }
-
-    async Task<dynamic> TryDismount()
-    {
-        if (Truth(UO.ObjAtLayer(25) == 0))
-        {
-            return true;
-        }
-
-        UO.Dismount();
-        var attempts = 0;
-        while (Truth(attempts < 20))
-        {
-            if (Truth(UO.ObjAtLayer(25) == 0))
-            {
-                return true;
-            }
-
-            await Delay(50);
-            attempts = attempts + 1;
-        }
-
-        return false;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-dismount-implementación-del-comando"></a>
-### Implementación del comando
-
-C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
-
 <a name="uo-dismount-uodismount--uodismount"></a>
-#### `UO.Dismount()` — `UO.Dismount()`
-
-**Parámetros:** Sin parámetros.
-
-**Resultado:** `void` / `Unit`.
-
-**Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-E#helper-e2f033803e88ec43).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dismount`](ES-Runtime-Helpers-2#helper-25c0883e925315b4): `bridge.Dismount()`.
-
-Código interno de implementación; no es un script independiente.
-
-```csharp INTERNALIMPLEMENTATION
-case "dismount": bridge.Dismount(); break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 

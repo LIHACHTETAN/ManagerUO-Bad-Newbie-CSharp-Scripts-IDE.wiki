@@ -58,4 +58,3 @@ UO.Print(RequirePositive(3).ToString());
 スクリプトを終了する意図なしにキャンセルを傍受しないでください。クリーニングによって独自のリソースが解放されるはずです。キャンセルされたゲームチャレンジ `finally` 再び例外がスローされる可能性があります。コンパイル エラーは起動前に検出され、通常の内部エラーではありません。 `try` 実行可能コード。
 
 公式ドキュメント: [例外、try/catch/finally と throw - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/)。
-

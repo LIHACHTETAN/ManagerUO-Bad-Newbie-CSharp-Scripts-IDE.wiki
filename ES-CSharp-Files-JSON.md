@@ -58,4 +58,3 @@ UO.Print(restored?.Mode ?? "missing");
 La ruta relativa depende del directorio de trabajo del proceso. JSON almacena datos y no ejecuta el código C#. Elija una serialización que se adapte a sus propiedades, constructores y configuración de nombres.
 
 Documentación oficial: [Archivos, transmisiones y JSON - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/file-system/).
-

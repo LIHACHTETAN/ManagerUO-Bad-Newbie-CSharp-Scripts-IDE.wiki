@@ -46,4 +46,3 @@ UO.Print($"UTC: {now:O}; interval: {interval.TotalMilliseconds} ms");
 Pour l'attente asynchrone périodique, il y a `PeriodicTimer`. Relâchez le minuteur lorsque le script est terminé et transférez `Cancellation` vers `WaitForNextTickAsync`. Une pause dans le scénario et le passage du temps réel sont deux choses différentes.
 
 Documentation officielle : [Date, heure, intervalles et minuteries - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/task-asynchronous-programming-model).
-

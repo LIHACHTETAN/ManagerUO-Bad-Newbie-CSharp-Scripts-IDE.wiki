@@ -52,4 +52,3 @@ UO.Print($"{value.Name}: {value.Amount}");
 리플렉션 및 동적은 클라이언트가 수신하지 않은 게임 데이터에 대한 액세스를 제공하지 않습니다. 동적을 통해 알 수 없는 멤버를 호출하면 런타임에 오류가 발생합니다. 일반 유형의 코드는 실행 전에 이를 감지하는 경우가 많습니다.
 
 공식 문서: [속성, 리플렉션 및 동적 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/).
-

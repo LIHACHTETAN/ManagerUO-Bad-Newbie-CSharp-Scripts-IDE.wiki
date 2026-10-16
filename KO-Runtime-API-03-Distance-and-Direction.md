@@ -11,18 +11,20 @@
 
 [이동](KO-UO-Topic-movement)
 
-점(Xfrom, Yfrom)에서 점(Xto, Yto)까지의 단계 방향을 계산합니다.
+한 세계 지점에서 다른 세계 지점으로의 방향을 계산합니다. 캐릭터가 움직이지 않습니다.
+
 
 <a id="api-uo-finddistance"></a>
 ### [UO.FindDistance](KO-UO-Topic-search#uo-finddistance)
 
 [검색](KO-UO-Topic-search)
 
-FindType , FindTypeEx , FindTypesArrayEx 및 관련 방법을 사용하여 지상 검색을 위한 수평 검색 반경(타일 단위)을 설정합니다.
+기본 수평 검색 반경을 읽거나 수정합니다.
+
 
 <a id="api-uo-getdistance"></a>
 ### [UO.GetDistance](KO-UO-Topic-world-geometry#uo-getdistance)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Calculates tile distance. The 4-coordinate overload consumes both coordinate pairs; object forms resolve the object from the currently loaded world.
+최대 X/Y 차이를 기준으로 셀 내 거리를 측정합니다. 이는 길찾기가 없는 기하학적 추정입니다.

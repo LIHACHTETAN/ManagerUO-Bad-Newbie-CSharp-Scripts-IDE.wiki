@@ -59,4 +59,3 @@ public static class PointerExample
 ```
 
 Official documentation: [Memory: `ref`, `Span`, `ref struct` and `unsafe` - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/unsafe-code).
-

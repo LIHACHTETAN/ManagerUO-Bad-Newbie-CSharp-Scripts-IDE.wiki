@@ -2051,215 +2051,97 @@ public string GetEasyUO(InjectionValue number) => bridge.GetEasyUO(NumberConvers
 <a name="uo-getglobal"></a>
 ## UO.GetGlobal
 
-[Українська](UO-Topic-profiles-configuration#uo-getglobal) · [Русский](RU-UO-Topic-profiles-configuration#uo-getglobal) · [English](EN-UO-Topic-profiles-configuration#uo-getglobal) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-getglobal) · [Français](FR-UO-Topic-profiles-configuration#uo-getglobal) · [Italiano](IT-UO-Topic-profiles-configuration#uo-getglobal) · [Español](ES-UO-Topic-profiles-configuration#uo-getglobal) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-getglobal) · [日本語](JA-UO-Topic-profiles-configuration#uo-getglobal) · [한국어](KO-UO-Topic-profiles-configuration#uo-getglobal)
-
-<a name="uo-getglobal-c-시그니처"></a>
-### C# 시그니처
+## C# 시그니처
 
 ```csharp
 string UO.GetGlobal(object? name);
 dynamic UO.GetGlobal(object? globalRegion, object? varName);
 ```
 
-<a name="uo-getglobal-매개변수"></a>
+### 동작 및 반환값
+
+SetGlobal과 GetGlobal은 모든 스크립트, 프로필과 Full Client/Client 프로세스에서 공유합니다. 값은 문자열이고 없는 키는 "N/A"입니다. 키는 대소문자를 구분하며 region 형식은 region/name 쌍입니다. Manager/Game Manager/CSharp/globals.json을 프로세스 간 잠금으로 새로 읽고 재시작 후에도 보존합니다. Shared 형식도 같은 저장소입니다.
+
 ### 매개변수
 
-- `name` — 짧은 형식의 이름입니다. 대소문자가 중요합니다. "Loot"와 "loot"는 서로 다른 키입니다. 이것은 파일 경로가 아닙니다.
-- `globalRegion` - GlobalRegion - 사용자 정의 영역 라벨, VarName - 내부 이름; 둘 다 문자열로 변환됩니다. 이 형식에서는 두 부분의 경우가 모두 중요하지 않습니다. 0 및 1 라벨은 유효하지만 프로필 간 공유를 활성화하지 않으며 서버 저장소를 선택하지 않습니다. 이러한 이름에는 U+001F 제어 구분 기호를 사용하지 마십시오.
-- `varName` - GlobalRegion - 사용자 정의 영역 라벨, VarName - 내부 이름; 둘 다 문자열로 변환됩니다. 이 형식에서는 두 부분의 경우가 모두 중요하지 않습니다. 0 및 1 라벨은 유효하지만 프로필 간 공유를 활성화하지 않으며 서버 저장소를 선택하지 않습니다. 이러한 이름에는 U+001F 제어 구분 기호를 사용하지 마십시오.
+- `globalRegion` — 키 이름과 결합하는 네임스페이스.
+- `name` — 대소문자를 구분하는 공유 키 이름.
+- `varName` — 대소문자를 구분하는 공유 키 이름.
 
+각 코드 블록은 완전한 독립 .csx입니다. 예시 serial, type과 좌표를 바꾸세요. 인수 순서와 C# 명명된 인수는 시그니처를 따릅니다.
+
+### 채팅 명령
+
+```text
+#getglobal team.target
+#get global team.message
+```
+
+### 완전한 C# 예제
+
+각 코드 블록은 완전한 독립 .csx입니다. 예시 serial, type과 좌표를 바꾸세요. 인수 순서와 C# 명명된 인수는 시그니처를 따릅니다.
+
+### 1
+
+```csharp
+string value = UO.GetGlobal("team.target");
+UO.Print(value);
+```
+
+### 2
+
+```csharp
+string value = UO.GetGlobal("team.delay");
+if (int.TryParse(value, out int milliseconds))
+    UO.Print(milliseconds.ToString());
+```
+
+### 3
+
+```csharp
+UO.Print(Convert.ToString(UO.GetGlobal("team", "delay")));
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        string value = api.GetGlobal("team.target");
+        api.Print(value);
+    }
+}
+```
+
+### 내부 호출
+
+```text
+CSharpGameApi.GetGlobal
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.RegisterClientApiCompatibility
+  -> InjectionScript.Runtime.State.Globals.GetGlobal
+```
+
+```text
+Globals -> SharedGlobalStore -> named mutex -> atomic JSON replacement
+```
+
+<a name="uo-getglobal-c-시그니처"></a>
+<a name="uo-getglobal-매개변수"></a>
 <a name="uo-getglobal-반환값"></a>
-### 반환값
-
-항상 string: GetGlobal(name)은 저장된 문자열을 반환하거나 키가 누락된 경우 "N/A"를 반환합니다. GetGlobal(GlobalRegion, VarName)는 object?로 등록되어 있지만 실제로는 문자열을 반환하거나 없으면 ""를 반환합니다. bool 또는 자동으로 복구된 번호가 아닙니다.
-
 <a name="uo-getglobal-동작"></a>
-### 동작
-
-- 약식 형식과 영역 형식은 현재 런타임 상태에서 두 개의 독립적인 저장소입니다. SetGlobal("x", value)는 GetGlobal(0, "x")에 쓰지 않습니다. 스냅샷에는 두 저장소가 모두 포함되어 있지만 호출 자체는 파일을 저장하지 않습니다. 디스크에 쓰는 작업은 프로필 저장 메커니즘을 통해 수행됩니다. 다른 프로필은 이러한 값을 자동으로 받지 않습니다. 전역 var/변수 선언과 GList는 별도의 메커니즘입니다.
-- 유지된 "N/A"(약식) 및 ""(지역 형식)은 하나의 GetGlobal가 없는 것과 구별할 수 없습니다. 설정은 부재 표시 이외의 유효한 값을 선택하거나 별도의 현재 상태 키를 생성하세요. 먼저 문자열을 확인한 후 숫자를 변환하세요.
-- [UO.GetGlobal](KO-UO-Topic-profiles-configuration#uo-getglobal) · [UO.SetGlobal](KO-UO-Topic-profiles-configuration#uo-setglobal) · [UO.GListGet](KO-UO-Topic-profiles-configuration#uo-glistget)
-
 <a name="uo-getglobal-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
 <a name="uo-getglobal-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-한 번의 호출 결과를 저널에 표시합니다. 숫자를 `bool`로 변환하지 않으며, 배열이면 요소 수를 표시합니다.
-
-```csharp
-var result = UO.GetGlobal("manual.delay");
-UO.Print("GetGlobal: " + Convert.ToString(result));
-```
-
 <a name="uo-getglobal-1-getglobal---1---직접-스크립트"></a>
-#### 1. GetGlobal - 1 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 지연: manual.delay - 이름; 350/600 - 밀리초. GetGlobal는 줄을 읽고, IsNumeric는 Val보다 먼저 확인합니다. UO.Wait는 이 스크립트만 일시 중지합니다. 이 예에서는 네트워크 속도를 변경하지 않습니다.
-
-```csharp
-var text = UO.GetGlobal("manual.delay");
-var delayMs = 350;
-if (Truth(text != "N/A") && Truth(IsNumeric(text)))
-{
-    var parsed = Val(text);
-    if (Truth(parsed >= 50) && Truth(parsed <= 5000))
-    {
-        delayMs = checked((int)parsed);
-    }
-}
-await Delay(delayMs);
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-bool IsNumeric(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out _);
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-double Val(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var number) ? number : 0;
-```
-
 <a name="uo-getglobal-2-getglobal--2--스크립트-기능"></a>
-#### 2. GetGlobal — 2 — 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 모드: 수동 및 수집 - 다른 영역 라벨; 모드 - 키. MANUAL/MODE를 읽으면 수동/모드를 찾습니다. 숨기기 모드에서만 숨기기 스킬이 발동됩니다. SetGlobal 자체는 게임에서 아무 것도 하지 않습니다.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.SetGlobal("manual", "mode", "hide");
-    UO.SetGlobal("gather", "mode", "idle");
-    var mode = UO.GetGlobal("MANUAL", "MODE");
-    if (Truth(mode == "hide"))
-    {
-        UO.UseSkill("Hiding");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
 <a name="uo-getglobal-3-getglobal---3---시나리오-수업"></a>
-#### 3. GetGlobal - 3 - 시나리오 수업
-
-**매개변수와 실행 흐름:**
-
-- ReadDelay(이름, 대체)가 전체로 표시됩니다. 누락되었거나 숫자가 아니거나 50–5000 설정 범위를 벗어난 경우 예비 350ms를 반환합니다. 주기는 무한이 아닌 3번의 대기 시도로 제한됩니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        for (int attempt = (int)(1); attempt <= 3; attempt += (int)(1))
-        {
-            await Delay(ReadDelay("manual.delay", 350));
-        }
-
-        return null;
-    }
-
-    dynamic ReadDelay(dynamic name, dynamic fallback)
-    {
-        var text = UO.GetGlobal(name);
-        if (Truth(text == "N/A"))
-        {
-            return fallback;
-        }
-
-        if (!(Truth(IsNumeric(text))))
-        {
-            return fallback;
-        }
-
-        var value = Val(text);
-        if (Truth(value < 50) || Truth(value > 5000))
-        {
-            return fallback;
-        }
-
-        return value;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool IsNumeric(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out _);
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-    double Val(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var number) ? number : 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getglobal-명령-구현"></a>
-### 명령 구현
-
-C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
-
 <a name="uo-getglobal-uogetglobalname--uogetglobalstring"></a>
-#### `UO.GetGlobal(name)` — `UO.GetGlobal(String)`
-
-**매개변수:** `name` (String)
-
-**결과:** `string` / `String`.
-
-**호출 시:**
-- [`InjectionScript.Runtime.State.Globals.GetGlobal`](KO-Runtime-Helpers-6#helper-61d113cb989c02d8).
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-public string GetGlobal(string name)
-        {
-            lock (globalsLock)
-                return globals.TryGetValue(name, out var value) ? value : "N/A";
-        }
-```
-
 <a name="uo-getglobal-uogetglobalglobalregion-varname--uogetglobalanyany"></a>
-#### `UO.GetGlobal(globalRegion, varName)` — `UO.GetGlobal(Any,Any)`
-
-**매개변수:** `globalRegion` (Any), `varName` (Any)
-
-**결과:** `dynamic` / `Any`.
-
-**호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-A#helper-a666d9f923c5829a).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-case "getglobal":
-
-                    return new InjectionValue(state.GlobalVariables.TryGetValue(Text(0) + "\u001F" + Text(1), out string globalValue)
-
-                        ? globalValue : string.Empty);
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3935,249 +3817,101 @@ public void SetEasyUO(InjectionValue number, InjectionValue value)
 <a name="uo-setglobal"></a>
 ## UO.SetGlobal
 
-[Українська](UO-Topic-profiles-configuration#uo-setglobal) · [Русский](RU-UO-Topic-profiles-configuration#uo-setglobal) · [English](EN-UO-Topic-profiles-configuration#uo-setglobal) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-setglobal) · [Français](FR-UO-Topic-profiles-configuration#uo-setglobal) · [Italiano](IT-UO-Topic-profiles-configuration#uo-setglobal) · [Español](ES-UO-Topic-profiles-configuration#uo-setglobal) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-setglobal) · [日本語](JA-UO-Topic-profiles-configuration#uo-setglobal) · [한국어](KO-UO-Topic-profiles-configuration#uo-setglobal)
-
-<a name="uo-setglobal-c-시그니처"></a>
-### C# 시그니처
+## C# 시그니처
 
 ```csharp
 void UO.SetGlobal(object? name, object? value);
 void UO.SetGlobal(object? globalRegion, object? varName, object? varValue);
 ```
 
-UO.GetGlobal를 통해 나중에 읽을 수 있도록 명명된 스크립트 설정을 작성합니다. 반복되는 항목은 동일한 키의 값을 대체합니다.
+### 동작 및 반환값
 
-<a name="uo-setglobal-매개변수"></a>
+SetGlobal과 GetGlobal은 모든 스크립트, 프로필과 Full Client/Client 프로세스에서 공유합니다. 값은 문자열이고 없는 키는 "N/A"입니다. 키는 대소문자를 구분하며 region 형식은 region/name 쌍입니다. Manager/Game Manager/CSharp/globals.json을 프로세스 간 잠금으로 새로 읽고 재시작 후에도 보존합니다. Shared 형식도 같은 저장소입니다.
+
 ### 매개변수
 
-- `name` — 짧은 형식의 이름입니다. 대소문자가 중요합니다. "Loot"와 "loot"는 서로 다른 키입니다. 이것은 파일 경로가 아닙니다.
-- `globalRegion` - GlobalRegion - 사용자 정의 영역 라벨, VarName - 내부 이름; 둘 다 문자열로 변환됩니다. 이 형식에서는 두 부분의 경우가 모두 중요하지 않습니다. 0 및 1 라벨은 유효하지만 프로필 간 공유를 활성화하지 않으며 서버 저장소를 선택하지 않습니다. 이러한 이름에는 U+001F 제어 구분 기호를 사용하지 마십시오.
-- `varName` - GlobalRegion - 사용자 정의 영역 라벨, VarName - 내부 이름; 둘 다 문자열로 변환됩니다. 이 형식에서는 두 부분의 경우가 모두 중요하지 않습니다. 0 및 1 라벨은 유효하지만 프로필 간 공유를 활성화하지 않으며 서버 저장소를 선택하지 않습니다. 이러한 이름에는 U+001F 제어 구분 기호를 사용하지 마십시오.
+- `globalRegion` — 키 이름과 결합하는 네임스페이스.
+- `name` — 대소문자를 구분하는 공유 키 이름.
+- `value` — 텍스트로 저장되는 값.
+- `varName` — 대소문자를 구분하는 공유 키 이름.
+- `varValue` — 텍스트로 저장되는 값.
 
+각 코드 블록은 완전한 독립 .csx입니다. 예시 serial, type과 좌표를 바꾸세요. 인수 순서와 C# 명명된 인수는 시그니처를 따릅니다.
+
+### 채팅 명령
+
+```text
+#setglobal team.target 0x40001234
+#set global team.message Привіт усім
+```
+
+### 완전한 C# 예제
+
+각 코드 블록은 완전한 독립 .csx입니다. 예시 serial, type과 좌표를 바꾸세요. 인수 순서와 C# 명명된 인수는 시그니처를 따릅니다.
+
+### 1
+
+```csharp
+UO.SetGlobal("team.target", 0x40001234);
+UO.Print(UO.GetGlobal("team.target"));
+```
+
+### 2
+
+```csharp
+UO.SetGlobal("team.message", "Привіт");
+UO.Print(UO.GetGlobal("team.message"));
+```
+
+### 3
+
+```csharp
+UO.SetGlobal("team", "delay", "350");
+UO.Print(Convert.ToString(UO.GetGlobal("team", "delay")));
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        api.SetGlobal("team.target", 0x40001234);
+        api.Print(api.GetGlobal("team.target"));
+    }
+}
+```
+
+### 내부 호출
+
+```text
+CSharpGameApi.SetGlobal
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.RegisterClientApiCompatibility
+  -> InjectionScript.Runtime.State.Globals.SetGlobal
+```
+
+```text
+Globals -> SharedGlobalStore -> named mutex -> atomic JSON replacement
+```
+
+<a name="uo-setglobal-c-시그니처"></a>
+<a name="uo-setglobal-매개변수"></a>
 <a name="uo-setglobal-반환값"></a>
-### 반환값
-
-void - 반환 값이 없습니다. 결과를 할당하고 true와 비교하지 않고 별도의 회선으로 호출합니다.
-
 <a name="uo-setglobal-동작"></a>
-### 동작
-
-- 약식 형식과 영역 형식은 현재 런타임 상태에서 두 개의 독립적인 저장소입니다. SetGlobal("x", value)는 GetGlobal(0, "x")에 쓰지 않습니다. 스냅샷에는 두 저장소가 모두 포함되어 있지만 호출 자체는 파일을 저장하지 않습니다. 디스크에 쓰는 작업은 프로필 저장 메커니즘을 통해 수행됩니다. 다른 프로필은 이러한 값을 자동으로 받지 않습니다. 전역 var/변수 선언과 GList는 별도의 메커니즘입니다.
-- 유지된 "N/A"(약식) 및 ""(지역 형식)은 하나의 GetGlobal가 없는 것과 구별할 수 없습니다. 설정은 부재 표시 이외의 유효한 값을 선택하거나 별도의 현재 상태 키를 생성하세요. 먼저 문자열을 확인한 후 숫자를 변환하세요.
-- [UO.GetGlobal](KO-UO-Topic-profiles-configuration#uo-getglobal) · [UO.SetGlobal](KO-UO-Topic-profiles-configuration#uo-setglobal) · [UO.GListGet](KO-UO-Topic-profiles-configuration#uo-glistget)
-- 일반 클라이언트 호스트에서 이 상태 데이터는 GetPersistentState 관리자에서 가져오며 동일한 월드/프로필의 스크립트/채팅/매크로에 공통되며 하나의 스크립트에 속하지 않습니다. 다른 프로세스 또는 명백히 별도의 InjectionRuntimeState가 다른 상태를 갖습니다. 프로필을 로드/삭제하면 프로필을 대체할 수 있습니다. 저장된 serial는 여전히 로드된 세계와 비교하여 확인됩니다.
-
 <a name="uo-setglobal-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
 <a name="uo-setglobal-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
-
-```csharp
-UO.Print("Calling UO.SetGlobal");
-UO.SetGlobal("manual.delay", 350);
-```
-
 <a name="uo-setglobal-1-setglobal---1---직접-스크립트"></a>
-#### 1. SetGlobal - 1 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 지연: manual.delay - 이름; 350/600 - 밀리초. GetGlobal는 줄을 읽고, IsNumeric는 Val보다 먼저 확인합니다. UO.Wait는 이 스크립트만 일시 중지합니다. 이 예에서는 네트워크 속도를 변경하지 않습니다.
-
-```csharp
-UO.SetGlobal("manual.delay", 350);
-UO.SetGlobal("manual.delay", 600);
-var text = UO.GetGlobal("manual.delay");
-if (Truth(IsNumeric(text)))
-{
-    await Delay(Val(text));
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-bool IsNumeric(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out _);
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-double Val(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var number) ? number : 0;
-```
-
 <a name="uo-setglobal-2-setglobal--2--스크립트-기능"></a>
-#### 2. SetGlobal — 2 — 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 모드: 수동 및 수집 - 다른 영역 라벨; 모드 - 키. MANUAL/MODE를 읽으면 수동/모드를 찾습니다. 숨기기 모드에서만 숨기기 스킬이 발동됩니다. SetGlobal 자체는 게임에서 아무 것도 하지 않습니다.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.SetGlobal("manual", "mode", "idle");
-    UO.SetGlobal("gather", "mode", "hide");
-    UO.SetGlobal("MANUAL", "MODE", "hide");
-    if (Truth(UO.GetGlobal("manual", "mode") == "hide"))
-    {
-        UO.UseSkill("Hiding");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
 <a name="uo-setglobal-3-setglobal---3---시나리오-수업"></a>
-#### 3. SetGlobal - 3 - 시나리오 수업
-
-**매개변수와 실행 흐름:**
-
-- ReadDelay(이름, 대체)가 전체로 표시됩니다. 누락되었거나 숫자가 아니거나 50–5000 설정 범위를 벗어난 경우 예비 350ms를 반환합니다. 주기는 무한이 아닌 3번의 대기 시도로 제한됩니다.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        UO.SetGlobal("manual.delay", "invalid");
-        for (int attempt = (int)(1); attempt <= 3; attempt += (int)(1))
-        {
-            await Delay(ReadDelay("manual.delay", 350));
-        }
-
-        return null;
-    }
-
-    dynamic ReadDelay(dynamic name, dynamic fallback)
-    {
-        var text = UO.GetGlobal(name);
-        if (Truth(text == "N/A"))
-        {
-            return fallback;
-        }
-
-        if (!(Truth(IsNumeric(text))))
-        {
-            return fallback;
-        }
-
-        var value = Val(text);
-        if (Truth(value < 50) || Truth(value > 5000))
-        {
-            return fallback;
-        }
-
-        return value;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool IsNumeric(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out _);
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-    double Val(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var number) ? number : 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-setglobal-명령-구현"></a>
-### 명령 구현
-
-C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
-
 <a name="uo-setglobal-uosetglobalname-value--uosetglobalstringdecimal"></a>
-#### `UO.SetGlobal(name, value)` — `UO.SetGlobal(String,Decimal)`
-
-**매개변수:** `name` (String), `value` (Decimal/Integer/String)
-
-**결과:** `void` / `Unit`.
-
-**호출 시:**
-- [`InjectionScript.Runtime.State.Globals.SetGlobal`](KO-Runtime-Helpers-9#helper-98cdec48a161e9fc).
-- [`InjectionScript.Runtime.State.Globals.SetGlobal`](KO-Runtime-Helpers-E#helper-e96b85587a5d39f9): `SetGlobal(name, value.ToString())`.
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-public void SetGlobal(string name, double value) => SetGlobal(name, value.ToString());
-```
-
 <a name="uo-setglobal-uosetglobalname-value--uosetglobalstringinteger"></a>
-#### `UO.SetGlobal(name, value)` — `UO.SetGlobal(String,Integer)`
-
-**매개변수:** `name` (String), `value` (Decimal/Integer/String)
-
-**결과:** `void` / `Unit`.
-
-**호출 시:**
-- [`InjectionScript.Runtime.State.Globals.SetGlobal`](KO-Runtime-Helpers-8#helper-8e4e8203568b126e).
-- [`InjectionScript.Runtime.State.Globals.SetGlobal`](KO-Runtime-Helpers-E#helper-e96b85587a5d39f9): `SetGlobal(name, value.ToString())`.
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-public void SetGlobal(string name, int value) => SetGlobal(name, value.ToString());
-```
-
 <a name="uo-setglobal-uosetglobalname-value--uosetglobalstringstring"></a>
-#### `UO.SetGlobal(name, value)` — `UO.SetGlobal(String,String)`
-
-**매개변수:** `name` (String), `value` (Decimal/Integer/String)
-
-**결과:** `void` / `Unit`.
-
-**호출 시:**
-- [`InjectionScript.Runtime.State.Globals.SetGlobal`](KO-Runtime-Helpers-E#helper-e96b85587a5d39f9).
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-public void SetGlobal(string name, string value)
-        {
-            lock (globalsLock)
-                globals[name] = value;
-        }
-```
-
 <a name="uo-setglobal-uosetglobalglobalregion-varname-varvalue--uosetglobalanyanyany"></a>
-#### `UO.SetGlobal(globalRegion, varName, varValue)` — `UO.SetGlobal(Any,Any,Any)`
-
-**매개변수:** `globalRegion` (Any), `varName` (Any), `varValue` (Any)
-
-**결과:** `void` / `Unit`.
-
-**호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-F#helper-fdb48d3c8e2796ee).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-case "setglobal":
-
-                    state.GlobalVariables[Text(0) + "\u001F" + Text(1)] = Text(2);
-
-                    return InjectionValue.Unit;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 

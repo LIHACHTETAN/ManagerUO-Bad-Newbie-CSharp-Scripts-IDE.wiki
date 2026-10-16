@@ -11,46 +11,52 @@
 
 [전투](KO-UO-Topic-combat)
 
-클라이언트 능력 카탈로그를 통해 무기 능력의 이름을 숫자 ID로 확인합니다. 역변환의 경우 GetAbilityName를 사용하세요.
+ID 클라이언트 디렉터리에서 무기 능력 이름이나 숫자 문자열을 확인합니다.
+
 
 <a id="api-uo-getabilityname"></a>
 ### [UO.GetAbilityName](KO-UO-Topic-combat#uo-getabilityname)
 
 [전투](KO-UO-Topic-combat)
 
-ID에서 1로 시작하는 무기 능력의 이름을 반환합니다. 알 수 없음 ID은 빈 문자열을 반환합니다.
+ID 디렉토리에서 무기 능력의 이름을 반환합니다.
+
 
 <a id="api-uo-getactiveability"></a>
 ### [UO.GetActiveAbility](KO-UO-Topic-combat#uo-getactiveability)
 
 [전투](KO-UO-Topic-combat)
 
-캐릭터의 현재 활성화된 전투 능력의 이름을 문자열로 반환합니다.
+캐릭터가 활성화한 전투 능력의 이름을 읽습니다.
+
 
 <a id="api-uo-getweaponabilities"></a>
 ### [UO.GetWeaponAbilities](KO-UO-Topic-combat#uo-getweaponabilities)
 
 [전투](KO-UO-Topic-combat)
 
-현재 캐릭터의 긍정적인 ID 무기 능력 배열을 반환합니다. ID에서 활성 능력 플래그가 제거되었습니다. 캐릭터/능력이 없으면 배열은 비어 있습니다.
+Bridge는 Player.Abilities를 읽고 ((byte)값 & 0x7F)를 적용하고 양수 ID를 원래 순서대로 저장합니다.
+
 
 <a id="api-uo-useability"></a>
 ### [UO.UseAbility](KO-UO-Topic-combat#uo-useability)
 
 [전투](KO-UO-Topic-combat)
 
-이름이나 숫자 ID로 무기 능력을 활성화합니다. CastAbility은 UseAbility의 별칭입니다. ID가 유효하지 않거나 문자가 없으면 0를 반환합니다. 요청을 수락한다고 해서 서버에서의 적중 성공이 보장되는 것은 아닙니다.
+현재 무기에 사용할 수 있는 능력을 요청합니다.
+
 
 <a id="api-uo-useprimaryability"></a>
 ### [UO.UsePrimaryAbility](KO-UO-Topic-combat#uo-useprimaryability)
 
 [전투](KO-UO-Topic-combat)
 
-현재 장착하고 있는 무기의 주 무기 능력을 활성화합니다.
+무기의 주요 능력을 소환합니다.
+
 
 <a id="api-uo-usesecondaryability"></a>
 ### [UO.UseSecondaryAbility](KO-UO-Topic-combat#uo-usesecondaryability)
 
 [전투](KO-UO-Topic-combat)
 
-현재 장착 중인 무기의 보조 무기 능력을 활성화합니다.
+추가 무기 능력을 소환합니다.

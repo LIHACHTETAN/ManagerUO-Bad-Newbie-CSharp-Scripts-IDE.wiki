@@ -18,4 +18,4 @@
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
-對於供應商名稱，vendorname 新增injection.xml 檔案中的sales 關鍵字（通常是sell）並發音該短語，之後它根據銷售選單中的listname 清單出售商品，供應商將顯示該清單。
+在目前設定檔Bad Newbie的主預設清單中建立、更新或刪除自動銷售規則。團隊配置NPC-賣家報價的未來處理；不說買/賣，不開店，也不確認交易。完整程序：[商店列表](ZH-TW-Shop-Lists)。

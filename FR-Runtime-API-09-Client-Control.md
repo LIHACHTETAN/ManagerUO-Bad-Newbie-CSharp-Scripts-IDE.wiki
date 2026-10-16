@@ -11,21 +11,24 @@ Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusie
 
 [Souris et clavier](FR-UO-Topic-mouse-keyboard)
 
-Effectue un simple clic (à ne pas confondre avec l'utilisation d'un réticule) sur un objet, ce qui fait généralement apparaître le nom de l'objet.
+Envoie un simple clic sur un objet via GameActions.SingleClick.
+
 
 <a id="api-uo-clickonobject"></a>
 ### [UO.ClickOnObject](FR-UO-Topic-items#uo-clickonobject)
 
 [Objets](FR-UO-Topic-items)
 
-Envoie un simple clic sur un objet avec l'ObjID spécifié.
+Envoie un simple clic sur un objet via GameActions.SingleClick.
+
 
 <a id="api-uo-clienthide"></a>
 ### [UO.ClientHide](FR-UO-Topic-client-ui#uo-clienthide)
 
 [Client UI](FR-UO-Topic-client-ui)
 
-Entraîne le masquage local du serial spécifié via le pont client. Renvoie 1 après l'appel, donc ce résultat ne prouve pas que l'objet existait ou était masqué. Pour une sélection interactive, utilisez Hide().
+Masque serial un objet chargé ou un autre personnage dans l'affichage ClassicUO uniquement, y compris les conteneurs, les poupées en papier et les objets équipés.
+
 
 <a id="api-uo-hide"></a>
 ### [UO.Hide](FR-UO-Topic-client-ui#uo-hide)
@@ -39,25 +42,28 @@ Sans argument, permet à un réticule de masquer localement un élément ou un p
 
 [Souris et clavier](FR-UO-Topic-mouse-keyboard)
 
-Déplace le pointeur vers x,y et émule un simple/double clic gauche/droite en fonction du nom de la commande. Les coordonnées font référence à la fenêtre client et non aux cellules du monde du jeu.
+Synthétise un simple clic de souris : bouton gauche.
+
 
 <a id="api-uo-ldblclick"></a>
 ### [UO.LDblClick](FR-UO-Topic-mouse-keyboard#uo-ldblclick)
 
 [Souris et clavier](FR-UO-Topic-mouse-keyboard)
 
-Déplace le pointeur vers x,y et émule un simple/double clic gauche/droite en fonction du nom de la commande. Les coordonnées font référence à la fenêtre client et non aux cellules du monde du jeu.
+Synthétise un double clic de souris : bouton gauche.
+
 
 <a id="api-uo-rclick"></a>
 ### [UO.RClick](FR-UO-Topic-mouse-keyboard#uo-rclick)
 
 [Souris et clavier](FR-UO-Topic-mouse-keyboard)
 
-Déplace le pointeur vers x,y et émule un simple/double clic gauche/droite en fonction du nom de la commande. Les coordonnées font référence à la fenêtre client et non aux cellules du monde du jeu.
+Synthétise un simple clic de souris : bouton droit.
+
 
 <a id="api-uo-rdblclick"></a>
 ### [UO.RDblClick](FR-UO-Topic-mouse-keyboard#uo-rdblclick)
 
 [Souris et clavier](FR-UO-Topic-mouse-keyboard)
 
-Déplace le pointeur vers x,y et émule un simple/double clic gauche/droite en fonction du nom de la commande. Les coordonnées font référence à la fenêtre client et non aux cellules du monde du jeu.
+Synthétise un double clic de souris : bouton droit.

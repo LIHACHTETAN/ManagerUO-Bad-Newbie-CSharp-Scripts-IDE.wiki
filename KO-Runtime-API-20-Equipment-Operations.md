@@ -11,98 +11,112 @@
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+이전에 저장한 이름의 의류 세트를 복원합니다.
+
 
 <a id="api-uo-dresssavedset"></a>
 ### [UO.DressSavedSet](KO-UO-Topic-character#uo-dresssavedset)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+이름 없이 UO.SetDress()를 호출하여 저장한 옷 세트를 복원합니다.
+
 
 <a id="api-uo-dressspeed"></a>
 ### [UO.DressSpeed](KO-UO-Topic-character#uo-dressspeed)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+현재 런타임에서 옷 입기/벗기 작업 사이의 일시 중지를 읽거나 설정합니다. 서버 규칙에 대해 일련의 작업을 너무 빨리 보내는 것을 방지하는 데 도움이 됩니다.
+
 
 <a id="api-uo-equip"></a>
 ### [UO.Equip](KO-UO-Topic-character#uo-equip)
 
 [캐릭터](KO-UO-Topic-character)
 
-아이템 이동 전 레이어를 확인하며, 아이템의 실제 장비 레이어와 일치해야 합니다. 부적합한 물건은 픽업되지 않습니다.
+선택한 아이템을 캐릭터의 지정된 레이어에 장착합니다.
+
 
 <a id="api-uo-equipdressset"></a>
 ### [UO.EquipDressSet](KO-UO-Topic-character#uo-equipdressset)
 
 [캐릭터](KO-UO-Topic-character)
 
-Applies the saved compatibility dress set using the current C# equip route and configured dress speed. The command no longer returns unconditional `true` when no dress set exists.
+대체 이름 DressSavedSet: 이름이 지정되지 않은 동일한 옷 세트를 복원합니다.
+
 
 <a id="api-uo-equipitems"></a>
 ### [UO.EquipItems](KO-UO-Topic-character#uo-equipitems)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+하나의 아이템 또는 여러 아이템을 장착하세요. 각 아이템의 레이어는 웨어러블 데이터에 따라 결정되므로 백팩에도 착용할 수 있습니다.
+
 
 <a id="api-uo-equiplastweapon"></a>
 ### [UO.EquipLastWeapon](KO-UO-Topic-character#uo-equiplastweapon)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+마지막으로 저장된 오른손, 왼손 아이템의 재장착을 요청합니다.
+
 
 <a id="api-uo-equipt"></a>
 ### [UO.EquipT](KO-UO-Topic-character#uo-equipt)
 
 [캐릭터](KO-UO-Topic-character)
 
-Finds the first matching item type in the backpack and equips it. With a named/string layer the general C# overload performs the action and returns Unit. With two exact int arguments the legacy Equipt compatibility overload returns 1 on successful equip and 0 when no item is found or equip fails.
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+
 
 <a id="api-uo-getequipment"></a>
 ### [UO.GetEquipment](KO-UO-Topic-character-Part-2#uo-getequipment)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+0이 아닌 객체 레이어의 장비 목록을 읽습니다.
+
 
 <a id="api-uo-getlayer"></a>
 ### [UO.GetLayer](KO-UO-Topic-items#uo-getlayer)
 
 [아이템](KO-UO-Topic-items)
 
-ObjID를 가진 객체가 위치한 장비 레이어를 반환합니다.
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+
 
 <a id="api-uo-getlayercount"></a>
 ### [UO.GetLayerCount](KO-UO-Topic-world-geometry#uo-getlayercount)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-월드 WorldNum 에서 지정된 지도 위치( X , Y )에 있는 정적 레이어 수를 반환합니다.
+하나의 셀에 있는 비지구 기하학 기록을 계산합니다.
+
 
 <a id="api-uo-getplayerstatustext"></a>
 ### [UO.GetPlayerStatusText](KO-UO-Topic-character-Part-2#uo-getplayerstatustext)
 
 [캐릭터](KO-UO-Topic-character)
 
-ObjID가 포함된 모바일 상태 문자열을 반환합니다.
+개체의 이름과 상태에 대한 짧은 텍스트를 생성합니다.
+
 
 <a id="api-uo-gettilelayer"></a>
 ### [UO.GetTileLayer](KO-UO-Topic-world-geometry#uo-gettilelayer)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+타일데이터 항목에서 장비 레이어 번호를 읽습니다.
+
 
 <a id="api-uo-objatlayer"></a>
 ### [UO.ObjAtLayer](KO-UO-Topic-character-Part-4#uo-objatlayer)
 
 [캐릭터](KO-UO-Topic-character)
 
-Looks up the item occupying the requested equipment layer. The direct C# compatibility return is deliberately dynamic: 0 when empty, otherwise a hex serial string.
+자신의 캐릭터 장비 중 지정된 레이어에 있는 아이템을 찾습니다.
+
 
 <a id="api-uo-objatlayerex"></a>
 ### [UO.ObjAtLayerEx](KO-UO-Topic-character-Part-4#uo-objatlayerex)
@@ -116,46 +130,52 @@ Looks up the item occupying the requested equipment layer. The direct C# compati
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+이후의 복원을 위해 현재 착용하고 있는 의복과 갑옷을 기억합니다.
+
 
 <a id="api-uo-setdressspeed"></a>
 ### [UO.SetDressSpeed](KO-UO-Topic-character-Part-4#uo-setdressspeed)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+옷 갈아입기 요청 사이에 일시 중지를 설정합니다.
+
 
 <a id="api-uo-undress"></a>
 ### [UO.Undress](KO-UO-Topic-character-Part-5#uo-undress)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+레이어에서 옷과 갑옷을 제거합니다 3,4,5,6,7,8,10,12,13,14,17,18,19,20,22,23,24. 손, 머리카락, 수염, 배낭, 탈것, 뱅크는 영향을 받지 않습니다.
+
 
 <a id="api-uo-unequip"></a>
 ### [UO.Unequip](KO-UO-Topic-character-Part-5#uo-unequip)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+지정된 레이어의 항목을 자신의 배낭으로 제거합니다.
+
 
 <a id="api-uo-unequipitems"></a>
 ### [UO.UnequipItems](KO-UO-Topic-character-Part-5#uo-unequipitems)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+나열된 개인 물품을 배낭에 넣습니다. 다른 사람의 항목 ID은 동일한 레이어에 있는 항목을 제거하지 않습니다.
+
 
 <a id="api-uo-unsetdress"></a>
 ### [UO.UnsetDress](KO-UO-Topic-character-Part-5#uo-unsetdress)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+항목을 제거하지 않고 명명된 옷 세트에 대한 항목을 삭제합니다.
+
 
 <a id="api-uo-wearitem"></a>
 ### [UO.WearItem](KO-UO-Topic-character-Part-5#uo-wearitem)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+선택한 아이템을 캐릭터의 넘버 레이어에 장착합니다.

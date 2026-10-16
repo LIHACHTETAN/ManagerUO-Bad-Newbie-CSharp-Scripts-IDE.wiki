@@ -54,4 +54,3 @@ UO.Print(results.Sum().ToString());
 `Task.WhenAll` wartet auf alle Aufgaben, `WhenAny` auf die erste erledigte. Andere Aufgaben unter `WhenAny` werden nicht automatisch abgebrochen. `ValueTask` ist in speziellen API nützlich und unterliegt Einschränkungen beim erneuten Warten. Vermeiden Sie `.Wait()` und `.Result` in einer asynchronen Kette; erwarten Sie in `await`.
 
 Offizielle Dokumentation: [async, waiting, Task und ValueTask – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/).
-

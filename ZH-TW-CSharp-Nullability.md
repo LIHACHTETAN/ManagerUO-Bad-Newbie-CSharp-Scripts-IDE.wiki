@@ -49,4 +49,3 @@ if (amount is int value)
 `!` 運算子會抑制空解析警告，但不會阻止異常。對於可為 null 的值類型，請檢查 `HasValue`、使用通配符或 `GetValueOrDefault`。遺失的物件和數字零是不同的狀態。
 
 官方文件：[null，可空類型和檢查 - Microsoft 學習](https://learn.microsoft.com/en-us/dotnet/csharp/nullable-references)。
-

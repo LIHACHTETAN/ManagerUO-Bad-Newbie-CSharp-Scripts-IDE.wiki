@@ -53,4 +53,3 @@ UO.Print("Regular configuration");
 З сучасних можливостей C# важливі raw-рядки, collection expressions, primary constructors, list patterns, `required`, розширені ref-можливості, розширення та властивості з `field`. Для точних умов конкретної версії використовуйте офіційну історію мови; preview-можливості включаються окремим параметром проекту.
 
 Офіційна документація: [Директиви, версія мови та параметри компіляції – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/preprocessor-directives).
-

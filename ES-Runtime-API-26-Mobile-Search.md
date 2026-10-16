@@ -11,7 +11,8 @@ Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos indepe
 
 [Buscar](ES-UO-Topic-search)
 
-Busca un personaje cargado por distancia y máscara de notoriedad. Devuelve serial o 0. Acepta argumentos de 2 a 32: distancia y valores de notoriedad hasta 31. La máscara también se puede pasar como una cadena o una matriz; Se aplican filtros de búsqueda generales.
+Encuentra el otro personaje más cercano/NPC con uno de los estados de notoriedad especificados. Útil cuando primero necesitas seleccionar un enemigo, aliado u objetivo observado, y solo entonces decidir por separado si atacarlo o seguirlo.
+
 
 <a id="api-uo-findmobile"></a>
 ### [UO.FindMobile](ES-UO-Topic-search-Part-2#uo-findmobile)

@@ -11,53 +11,60 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 
 [Contenitori](IT-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Legge il genitore immediato dell'elemento.
+
 
 <a id="api-uo-containeroff"></a>
 ### [UO.ContainerOff](IT-UO-Topic-containers#uo-containeroff)
 
 [Contenitori](IT-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Reimposta il contenitore di runtime di ricezione designato.
+
 
 <a id="api-uo-emptycontainer"></a>
 ### [UO.EmptyContainer](IT-UO-Topic-items#uo-emptycontainer)
 
 [Oggetti](IT-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Trasferisce tutto il contenuto diretto di una cassa, una borsa o un cadavere nel contenitore specificato. Il primo parametro è sempre il ritardo in millisecondi. Se non viene specificata alcuna origine, viene visualizzato un ambito locale: selezionare il contenitore di origine. La destinazione predefinita è lo zaino del personaggio attuale.
+
 
 <a id="api-uo-iscontainer"></a>
 ### [UO.IsContainer](IT-UO-Topic-containers#uo-iscontainer)
 
 [Contenitori](IT-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Controlla il flag Contenitore nei Tiledata del tipo grafico dell'oggetto caricato.
+
 
 <a id="api-uo-lastcontainer"></a>
 ### [UO.LastContainer](IT-UO-Topic-containers#uo-lastcontainer)
 
 [Contenitori](IT-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Legge serial dell'ultimo contenitore.
+
 
 <a id="api-uo-opencontainer"></a>
 ### [UO.OpenContainer](IT-UO-Topic-containers#uo-opencontainer)
 
 [Contenitori](IT-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Richieste di apertura di un contenitore.
+
 
 <a id="api-uo-setreceivingcontainer"></a>
 ### [UO.SetReceivingContainer](IT-UO-Topic-containers#uo-setreceivingcontainer)
 
 [Contenitori](IT-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Imposta il contenitore di ricezione per il futuro Grab.
+
 
 <a id="api-uo-unsetreceivingcontainer"></a>
 ### [UO.UnsetReceivingContainer](IT-UO-Topic-containers#uo-unsetreceivingcontainer)
 
 [Contenitori](IT-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Cancella il contenitore di ricezione salvato.

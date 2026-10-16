@@ -11,46 +11,52 @@
 
 [戦闘](JA-UO-Topic-combat)
 
-クライアントの能力カタログを介して、武器の能力の名前をその数値 ID に解決します。逆変換にはGetAbilityNameを使用します。
+ID クライアントディレクトリ内の武器能力名または数値文字列を解決します。
+
 
 <a id="api-uo-getabilityname"></a>
 ### [UO.GetAbilityName](JA-UO-Topic-combat#uo-getabilityname)
 
 [戦闘](JA-UO-Topic-combat)
 
-1 で始まる、ID の武器の能力の名前を返します。不明な ID は空の文字列を返します。
+ID ディレクトリから武器の能力の名前を返します。
+
 
 <a id="api-uo-getactiveability"></a>
 ### [UO.GetActiveAbility](JA-UO-Topic-combat#uo-getactiveability)
 
 [戦闘](JA-UO-Topic-combat)
 
-キャラクターの現在アクティブな戦闘能力の名前を文字列として返します。
+キャラクターの有効化された戦闘能力の名前を読み取ります。
+
 
 <a id="api-uo-getweaponabilities"></a>
 ### [UO.GetWeaponAbilities](JA-UO-Topic-combat#uo-getweaponabilities)
 
 [戦闘](JA-UO-Topic-combat)
 
-現在のキャラクターの正の ID 武器能力の配列を返します。アクティブアビリティフラグはIDから削除されます。キャラクター/アビリティがない場合、配列は空になります。
+Bridge は Player.Abilities を読み取り、((byte)value & 0x7F) ​​を適用し、正の ID を元の順序で保存します。
+
 
 <a id="api-uo-useability"></a>
 ### [UO.UseAbility](JA-UO-Topic-combat#uo-useability)
 
 [戦闘](JA-UO-Topic-combat)
 
-名前または数値 ID によって武器の能力を有効にします。 CastAbility は UseAbility のエイリアスです。 ID が無効または文字がない場合は 0 を返します。リクエストを受け入れても、サーバーへのヒットが成功するとは限りません。
+現在の武器で利用可能な能力をリクエストします。
+
 
 <a id="api-uo-useprimaryability"></a>
 ### [UO.UsePrimaryAbility](JA-UO-Topic-combat#uo-useprimaryability)
 
 [戦闘](JA-UO-Topic-combat)
 
-現在装備されている武器の主な武器能力を有効にします。
+武器の主な能力を召喚します。
+
 
 <a id="api-uo-usesecondaryability"></a>
 ### [UO.UseSecondaryAbility](JA-UO-Topic-combat#uo-usesecondaryability)
 
 [戦闘](JA-UO-Topic-combat)
 
-現在装備している武器の二次武器能力を有効にします。
+追加の武器能力を召喚します。

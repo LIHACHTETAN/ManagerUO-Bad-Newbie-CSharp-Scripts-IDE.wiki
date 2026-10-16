@@ -11,21 +11,24 @@ Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos indepe
 
 [Ratón y teclado](ES-UO-Topic-mouse-keyboard)
 
-Hace un solo clic (que no debe confundirse con el uso de una mira) en un objeto, lo que generalmente muestra el nombre del objeto.
+Envía un solo clic en un objeto a través de GameActions.SingleClick.
+
 
 <a id="api-uo-clickonobject"></a>
 ### [UO.ClickOnObject](ES-UO-Topic-items#uo-clickonobject)
 
 [Objetos](ES-UO-Topic-items)
 
-Envía un solo clic en un objeto con el ObjID especificado.
+Envía un solo clic en un objeto a través de GameActions.SingleClick.
+
 
 <a id="api-uo-clienthide"></a>
 ### [UO.ClientHide](ES-UO-Topic-client-ui#uo-clienthide)
 
 [Client UI](ES-UO-Topic-client-ui)
 
-Hace que el serial especificado se oculte localmente a través del puente del cliente. Devuelve 1 después de la llamada, por lo que este resultado no prueba que el objeto existiera o estuviera oculto. Para selección interactiva, use Hide().
+Oculta serial un artículo cargado u otro personaje solo en la pantalla ClassicUO, incluidos contenedores, muñecos de papel y artículos equipados.
+
 
 <a id="api-uo-hide"></a>
 ### [UO.Hide](ES-UO-Topic-client-ui#uo-hide)
@@ -39,25 +42,28 @@ Sin argumento, habilita una mira para ocultar localmente un elemento o personaje
 
 [Ratón y teclado](ES-UO-Topic-mouse-keyboard)
 
-Mueve el puntero a x,y y emula un clic simple/doble izquierdo/derecho según el nombre del comando. Las coordenadas se refieren a la ventana del cliente, no a las celdas del mundo del juego.
+Sintetiza con un solo clic del ratón: botón izquierdo.
+
 
 <a id="api-uo-ldblclick"></a>
 ### [UO.LDblClick](ES-UO-Topic-mouse-keyboard#uo-ldblclick)
 
 [Ratón y teclado](ES-UO-Topic-mouse-keyboard)
 
-Mueve el puntero a x,y y emula un clic simple/doble izquierdo/derecho según el nombre del comando. Las coordenadas se refieren a la ventana del cliente, no a las celdas del mundo del juego.
+Sintetiza un doble clic del ratón: botón izquierdo.
+
 
 <a id="api-uo-rclick"></a>
 ### [UO.RClick](ES-UO-Topic-mouse-keyboard#uo-rclick)
 
 [Ratón y teclado](ES-UO-Topic-mouse-keyboard)
 
-Mueve el puntero a x,y y emula un clic simple/doble izquierdo/derecho según el nombre del comando. Las coordenadas se refieren a la ventana del cliente, no a las celdas del mundo del juego.
+Sintetiza con un solo clic del ratón: botón derecho.
+
 
 <a id="api-uo-rdblclick"></a>
 ### [UO.RDblClick](ES-UO-Topic-mouse-keyboard#uo-rdblclick)
 
 [Ratón y teclado](ES-UO-Topic-mouse-keyboard)
 
-Mueve el puntero a x,y y emula un clic simple/doble izquierdo/derecho según el nombre del comando. Las coordenadas se refieren a la ventana del cliente, no a las celdas del mundo del juego.
+Sintetiza un doble clic del ratón: botón derecho.

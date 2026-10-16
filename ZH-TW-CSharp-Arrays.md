@@ -49,4 +49,3 @@ UO.Print($"Grid={grid[1, 2]}, group={groups[0].Length}");
 `^1`表示最後一個元素，`start..end`的範圍不包括`end`。對於內容未知的數組，先檢查長度，然後存取元素。建立數組範圍會建立一個新數組。
 
 官方文件：[陣列、索引和範圍 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays)。
-

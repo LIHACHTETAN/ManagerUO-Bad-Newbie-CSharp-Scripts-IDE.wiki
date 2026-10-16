@@ -11,46 +11,52 @@ Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusie
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
-Renvoie le chemin complet du fichier de script avec l'index ScriptIndex .
+Lit le chemin du fichier source de démarrage actif.
+
 
 <a id="api-uo-newmovexy"></a>
 ### [UO.NewMoveXY](FR-UO-Topic-movement-Part-2#uo-newmovexy)
 
 [Mouvement](FR-UO-Topic-movement)
 
-Utilise la même recherche A* que MoveXY et renvoie 1 uniquement lorsqu'un point dans la tolérance spécifiée est atteint. Facultatif StepCallback - une chaîne avec le nom de la procédure/fonction ou 0 ; appelé après que les coordonnées ont réellement changé, le retour de 0 arrête le mouvement. Paramètres supplémentaires : délai d'attente en ms, maxSteps, maxDistance (0 - sans limitation supplémentaire), AccuracyZ (par défaut 255), avoidMobiles et openDoors (en cas d'omission, les paramètres d'exécution s'appliquent), stopOnStuck (par défaut 0). La tolérance XY est limitée à 0–20, Z à 0–255.
+Déplace le personnage vers X/Y, attend la fin et vérifie l'atteinte de l'objectif ; prend en charge des restrictions et des rappels supplémentaires.
+
 
 <a id="api-uo-setmulpath"></a>
 ### [UO.SetMulPath](FR-UO-Topic-profiles-configuration#uo-setmulpath)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 
-Stocke la chaîne mulPath dans cet état d'exécution. Ce champ n'est pas utilisé pour basculer les données du jeu : la commande ne recharge pas MUL et ne modifie pas settings.json. Configurez le chemin d'accès au jeu via la configuration du client.
+Enregistre la chaîne de chemin mulPath au moment de l'exécution.
+
 
 <a id="api-uo-shardpath"></a>
 ### [UO.ShardPath](FR-UO-Topic-client-connection#uo-shardpath)
 
 [Client et connexion](FR-UO-Topic-client-connection)
 
-Renvoie le chemin du système de fichiers vers le répertoire de données d'application pour la partition.
+Lit le chemin du profil actuel.
+
 
 <a id="api-uo-stealthpath"></a>
 ### [UO.ClientPath](FR-UO-Topic-profiles-configuration#uo-clientpath)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 
-Un nom compatible pour le chemin d'installation du client ClassicUO actuel (bridge.ClientPath). Le chemin est lu à partir du client actuel.
+Renvoie le répertoire d'installation/exécutable du client.
+
 
 <a id="api-uo-stealthprofilepath"></a>
 ### [UO.ClientProfilePath](FR-UO-Topic-profiles-configuration#uo-clientprofilepath)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 
-Un nom compatible pour le répertoire du profil ClassicUO actuel (bridge.CurrentProfilePath). Le chemin fait référence au profil ClassicUO actif.
+Renvoie le répertoire du profil client actuel.
+
 
 <a id="api-uo-track"></a>
 ### [UO.Track](FR-UO-Topic-skills#uo-track)
 
 [Compétences](FR-UO-Topic-skills)
 
-Inclut une flèche de quête dans le client aux coordonnées spécifiées.
+Crée ou supprime une flèche locale vers les coordonnées. Aide à marquer le lieu de retour. Ne déclenche pas la compétence Pistage, ne recherche pas de créatures et ne déplace pas le personnage.

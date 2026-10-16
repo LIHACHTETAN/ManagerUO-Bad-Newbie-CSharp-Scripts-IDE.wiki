@@ -53,4 +53,3 @@ UO.Print("Regular configuration");
 在 C# 的現代功能中，原始字串、集合表達式、主建構子、列表模式、`required`、進階引用功能、`field` 的擴展和屬性都很重要。要了解特定版本的確切術語，請使用該語言的官方歷史；預覽功能由單獨的項目參數啟用。
 
 官方文件：[指令、語言版本和編譯選項 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/preprocessor-directives)。
-

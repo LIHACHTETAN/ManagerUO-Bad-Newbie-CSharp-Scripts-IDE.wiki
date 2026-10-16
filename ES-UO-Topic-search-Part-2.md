@@ -3615,171 +3615,92 @@ public void IgnoreReset() => bridge.IgnoreReset();
 <a name="uo-infofindlist"></a>
 ## UO.InfoFindList
 
-[Українська](UO-Topic-search-Part-2#uo-infofindlist) · [Русский](RU-UO-Topic-search-Part-2#uo-infofindlist) · [English](EN-UO-Topic-search-Part-2#uo-infofindlist) · [Deutsch](DE-UO-Topic-search-Part-2#uo-infofindlist) · [Français](FR-UO-Topic-search-Part-2#uo-infofindlist) · [Italiano](IT-UO-Topic-search-Part-2#uo-infofindlist) · [Español](ES-UO-Topic-search-Part-2#uo-infofindlist) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-infofindlist) · [日本語](JA-UO-Topic-search-Part-2#uo-infofindlist) · [한국어](KO-UO-Topic-search-Part-2#uo-infofindlist)
-
-<a name="uo-infofindlist-firmas-de-c"></a>
-### Firmas de C#
+## Firmas C#
 
 ```csharp
-void UO.InfoFindList();
+string UO.InfoFindList();
 ```
 
-Envía las definiciones guardadas AddFindList al registro local del cliente. Útil para verificar el nombre, el orden, type y hue después de agregar o eliminar reglas. No muestra objetos encontrados en el mundo.
+### Comportamiento y resultado
 
-<a name="uo-infofindlist-parámetros"></a>
+Las consultas Info devuelven datos al script y, con la ventana del juego conectada, abren además una tabla con campos y valores separados, divisores, selección, Ctrl+C y desplazamiento. Sin renderizador no crean controles gráficos. Solo se muestran datos disponibles en el cliente.
+
+Info inspecciona objetos o personajes; InfoTile terreno y estáticos; InfoGump una ventana del servidor; InfoGumps todas las ventanas activas. Sin argumentos Info e InfoTile solicitan un objetivo gráfico. Sin ventana indique serial o coordenadas; el texto sin argumentos es la solicitud de objetivo.
+
 ### Parámetros
 
-No hay parámetros.
+Sin parámetros.
 
+Configure el prefijo en C# Scripts IDE; # es un ejemplo. Separe parámetros con espacios y use comillas para un solo texto. id significa serial, type significa graphic. xy x y [z] elige el primer objeto cargado en el punto; type solo el primer resultado. El tercer argumento de InfoTile(x,y,map) es el mapa, no Z.
+
+### Comandos del chat
+
+```text
+#infofindlist
+```
+
+### Ejemplos C# completos
+
+Cada bloque es un .csx completo. Sustituya serials, tipos y coordenadas de ejemplo. El orden y los argumentos C# con nombre siguen la firma.
+
+### 1
+
+```csharp
+UO.Print(UO.InfoFindList());
+```
+
+### 2
+
+```csharp
+string ReadDefinitions() => UO.InfoFindList();
+UO.Print(ReadDefinitions());
+```
+
+### 3
+
+```csharp
+string report = UO.InfoFindList();
+foreach (string line in report.Split('\n'))
+    UO.Print(line);
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        api.Print(api.InfoFindList());
+    }
+}
+```
+
+### Llamadas internas
+
+```text
+CSharpGameApi.InfoFindList
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.InfoFindList
+```
+
+```text
+ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+
+<a name="uo-infofindlist-firmas-de-c"></a>
+<a name="uo-infofindlist-parámetros"></a>
 <a name="uo-infofindlist-valor-devuelto"></a>
-### Valor devuelto
-
-void: Sin valor de retorno. No asigne la llamada a una variable y no la pruebe en true/1. Se puede inferir el estado de las definiciones UO.InfoFindList(); la búsqueda en sí se inicia por separado a través de UO.FindList().
-
 <a name="uo-infofindlist-comportamiento"></a>
-### Comportamiento
-
-- No acepta argumentos; imprime todos los conjuntos del tiempo de ejecución actual en una línea.
-- La lista de entradas|type|color no tiene color si se llamó a AddFindList con dos argumentos. "|" se utiliza entre entradas. Los literales numéricos se muestran en texto decimal; El pedido corresponde a la adición.
-- No ejecuta FindList y no cambia FindItem/FindCount. Para una tienda vacía, se pasa una cadena vacía al canal de mensajes; Este no es un mensaje explícito de "la lista está vacía".
-- Las definiciones están en el estado del tiempo de ejecución del script dado. Un otro tiempo de ejecución independiente tiene su propio conjunto; cerrar la ventana IDE no borra estas reglas. Este no es un archivo de configuración ni una lista de objetos globales del juego.
-- AddFindList agrega la entrada al final; las repeticiones no se eliminan. Para reaprovisionar su kit, primero llame a ClearFindList("nombre"). Cambiar las definiciones no borra FindItem/FindCount/GetFoundItems que ya se han recibido.
-- El registro almacena campos de texto. El literal numérico 0x0EED se almacena como "3821", la cadena "0x0EED" se almacena como "0x0EED". La búsqueda convierte ambas opciones en un número y DeleteFindList compara el texto almacenado. Utilice el mismo formulario al agregar y eliminar.
-- El nombre desconocido en FindList no es un conjunto registrado vacío: el motor intenta analizarlo como una lista de tipos numéricos. Un nombre no numérico provoca un error de conversión. Después de eliminar la última entrada, cree un nuevo conjunto antes de buscar ese nombre.
-- En un host de cliente normal, estos datos de estado se toman del administrador GetPersistentState y son comunes a los scripts/chat/macros del mismo mundo/perfil, y no pertenecen a un solo script. Otro proceso o un InjectionRuntimeState aparentemente separado tiene un estado diferente. Cargar/borrar un perfil puede reemplazarlo; guardados serial todavía se comparan con el mundo cargado.
-
 <a name="uo-infofindlist-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
 <a name="uo-infofindlist-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
-
-```csharp
-UO.Print("Calling UO.InfoFindList");
-UO.InfoFindList();
-```
-
 <a name="uo-infofindlist-1-verificar-reglas-creadas---script-directo"></a>
-#### 1. Verificar reglas creadas - script directo
-
-**Parámetros y flujo de ejecución:**
-
-- Para esto, configure el botín de línea|3821|-1 | botín|3962|-1: 3821 = 0x0EED, 3962 = 0x0F7A. Esto es type, no serial de lo encontrado.
-
-```csharp
-BuildLoot();
-UO.InfoFindList();
-
-void BuildLoot()
-{
-    UO.ClearFindList("loot");
-    UO.AddFindList("loot", 0x0EED, -1);
-    UO.AddFindList("loot", 0x0F7A, -1);
-}
-```
-
 <a name="uo-infofindlist-2-comparar-definiciones-antes-y-después-de-la-eliminación-función-de-script"></a>
-#### 2. Comparar definiciones antes y después de la eliminación: función de script
-
-**Parámetros y flujo de ejecución:**
-
-- La salida Antes/Después le permite ver la eliminación de un solo color; También se mostrarán otros conjuntos con nombre, si existen.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.ClearFindList("check");
-    UO.AddFindList("check", 0x0EED, 0);
-    UO.AddFindList("check", 0x0EED, 0x0044);
-    UO.Print("Before:");
-    UO.InfoFindList();
-    UO.DeleteFindList("check", 0x0EED, 0x0044);
-    UO.Print("After:");
-    UO.InfoFindList();
-    return null;
-}
-```
-
 <a name="uo-infofindlist-3-distinguir-entre-reglas-y-la-presencia-real-de-las-cosas---clase-de-escenario"></a>
-#### 3. Distinguir entre reglas y la presencia real de las cosas - clase de escenario
-
-**Parámetros y flujo de ejecución:**
-
-- La presencia de stock|3821 confirma la regla, pero no la presencia de oro. El número de serial y la suma de unidades se leen después de una búsqueda exitosa.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.ClearFindList("stock");
-        UO.AddFindList("stock", 0x0EED);
-        UO.InfoFindList();
-        var first = UO.FindList("stock", "backpack");
-        if (Truth(first == ""))
-        {
-            UO.Print("Rule exists, but no matching item is loaded");
-        }
-        else
-        {
-            UO.Print("Objects: " + Convert.ToString(UO.FindCount()));
-            UO.Print("Units: " + Convert.ToString(UO.FindFullQuantity()));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-infofindlist-implementación-del-comando"></a>
-### Implementación del comando
-
-C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
-
 <a name="uo-infofindlist-uoinfofindlist--uoinfofindlist"></a>
-#### `UO.InfoFindList()` — `UO.InfoFindList()`
-
-**Parámetros:** Sin parámetros.
-
-**Resultado:** `void` / `Unit`.
-
-**Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-C#helper-c09f3f2ebc4b068c).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ES-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(string.Join(" | ", LegacyList("AddFindList")))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](ES-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList("AddFindList")`.
-
-Código interno de implementación; no es un script independiente.
-
-```csharp INTERNALIMPLEMENTATION
-case "infofindlist": SystemMessage(string.Join(" | ", LegacyList("AddFindList"))); break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 

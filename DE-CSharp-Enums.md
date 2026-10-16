@@ -48,4 +48,3 @@ UO.Print($"Enabled={enabled}, health={checkHealth}");
 Verwenden Sie für die Schnittstelle eindeutige Statusnamen. Der `Completed`-Wert beschreibt Ihren Algorithmusstatus und bestätigt nicht automatisch die Antwort des Spieleservers.
 
 Offizielle Dokumentation: [Aufzählungen und Bitflags – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum).
-

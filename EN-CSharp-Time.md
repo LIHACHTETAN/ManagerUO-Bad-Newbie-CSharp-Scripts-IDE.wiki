@@ -46,4 +46,3 @@ UO.Print($"UTC: {now:O}; interval: {interval.TotalMilliseconds} ms");
 For periodic async wait there is `PeriodicTimer`. Release the timer when the script completes and transfer `Cancellation` to `WaitForNextTickAsync`. A pause in the script and the passage of real time are two different things.
 
 Official documentation: [Date, time, intervals and timers - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/task-asynchronous-programming-model).
-

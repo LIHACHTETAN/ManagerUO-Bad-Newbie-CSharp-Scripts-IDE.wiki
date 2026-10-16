@@ -11,21 +11,24 @@
 
 [マウスとキーボード](JA-UO-Topic-mouse-keyboard)
 
-オブジェクトを 1 回クリックすると (十字線の​​使用と混同しないでください)、通常はオブジェクトの名前が表示されます。
+GameActions.SingleClick 経由でオブジェクトのシングルクリックを送信します。
+
 
 <a id="api-uo-clickonobject"></a>
 ### [UO.ClickOnObject](JA-UO-Topic-items#uo-clickonobject)
 
 [アイテム](JA-UO-Topic-items)
 
-指定された ObjID を持つオブジェクトをシングルクリックして送信します。
+GameActions.SingleClick 経由でオブジェクトのシングルクリックを送信します。
+
 
 <a id="api-uo-clienthide"></a>
 ### [UO.ClientHide](JA-UO-Topic-client-ui#uo-clienthide)
 
 [Client UI](JA-UO-Topic-client-ui)
 
-指定された serial がクライアント ブリッジ経由でローカルに非表示になります。呼び出し後に 1 が返されるため、この結果はオブジェクトが存在したこと、またはオブジェクトが非表示であったことを証明するものではありません。インタラクティブに選択するには、Hide() を使用します。
+serial のロード済みアイテムまたはその他のキャラクター (コンテナ、ペーパードール、装備アイテムなど) を ClassicUO 表示のみで非表示にします。
+
 
 <a id="api-uo-hide"></a>
 ### [UO.Hide](JA-UO-Topic-client-ui#uo-hide)
@@ -39,25 +42,28 @@
 
 [マウスとキーボード](JA-UO-Topic-mouse-keyboard)
 
-ポインタを x、y に移動し、コマンド名に従って左/右のシングル/ダブル クリックをエミュレートします。座標は、ゲーム世界のセルではなく、クライアント ウィンドウを参照します。
+マウスの 1 回のクリック (左ボタン) を合成します。
+
 
 <a id="api-uo-ldblclick"></a>
 ### [UO.LDblClick](JA-UO-Topic-mouse-keyboard#uo-ldblclick)
 
 [マウスとキーボード](JA-UO-Topic-mouse-keyboard)
 
-ポインタを x、y に移動し、コマンド名に従って左/右のシングル/ダブル クリックをエミュレートします。座標は、ゲーム世界のセルではなく、クライアント ウィンドウを参照します。
+マウスのダブルクリック: 左ボタンを合成します。
+
 
 <a id="api-uo-rclick"></a>
 ### [UO.RClick](JA-UO-Topic-mouse-keyboard#uo-rclick)
 
 [マウスとキーボード](JA-UO-Topic-mouse-keyboard)
 
-ポインタを x、y に移動し、コマンド名に従って左/右のシングル/ダブル クリックをエミュレートします。座標は、ゲーム世界のセルではなく、クライアント ウィンドウを参照します。
+マウスの 1 回のクリック、つまり右ボタンを合成します。
+
 
 <a id="api-uo-rdblclick"></a>
 ### [UO.RDblClick](JA-UO-Topic-mouse-keyboard#uo-rdblclick)
 
 [マウスとキーボード](JA-UO-Topic-mouse-keyboard)
 
-ポインタを x、y に移動し、コマンド名に従って左/右のシングル/ダブル クリックをエミュレートします。座標は、ゲーム世界のセルではなく、クライアント ウィンドウを参照します。
+マウスのダブルクリック、つまり右ボタンを合成します。

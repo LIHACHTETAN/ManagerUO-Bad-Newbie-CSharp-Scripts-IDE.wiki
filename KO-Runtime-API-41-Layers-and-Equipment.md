@@ -18,4 +18,4 @@ Dismount 팀이 만든 "안장"을 지정하여 말을 탈 것을 제안합니�
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
-Vendorname은 Vendor 이름에 주입.xml 파일의 sales 키워드(보통 Sell)를 추가하고 이 문구를 발음한 후 Vendor가 보여줄 판매 메뉴의 listname 목록에 따라 물건을 판매합니다.
+현재 Bad Newbie 프로필의 기본 기본 목록에서 자동 판매 규칙을 생성, 업데이트 또는 삭제합니다. 이 명령은 NPC 판매자 제안의 향후 처리를 구성합니다. 구매/판매를 말하지 않으며, 매장을 열지도 않고, 거래를 확인하지도 않습니다. 전체 절차: [스토어 목록](KO-Shop-Lists).

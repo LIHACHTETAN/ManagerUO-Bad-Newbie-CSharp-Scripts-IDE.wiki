@@ -47,3 +47,6 @@ Monaco 編輯器在 Eclipse Theia shell 中運作。 Roslyn 提供編譯檢查�
 <!-- SHARED_CSHARP_SESSION -->
 
 Client 和 Full_Client 都支援 C# 腳本及 AutoLoad，並與 Manager 共用遊戲工作階段。關閉並重新開啟遊戲視窗後，連線和執行中的腳本仍會保留。內建 C# Scripts IDE 位於 Full_Client。一般 Client 可透過 Manager 和 Macros 管理腳本，並在 Bad Newbie 中啟用或停用 C# 與 AutoLoad。
+
+
+[Info / Hide / Mount / Global](ZH-TW-Information-and-Shared-Globals)

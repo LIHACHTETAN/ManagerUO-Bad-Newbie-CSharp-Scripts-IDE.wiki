@@ -11,11 +11,12 @@
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
-ObjID가 포함된 모바일 공증인 값을 반환합니다(참조:
+클라이언트 모델에서 캐릭터의 평판을 읽습니다.
+
 
 <a id="api-uo-notoriety"></a>
 ### [UO.Notoriety](KO-UO-Topic-mobiles#uo-notoriety)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
-현재 캐릭터/클라이언트 상태 또는 런타임의 등록된 값을 읽습니다. 유형은 서명에 지정됩니다. 쓰려면 등록된 경우 적절한 Set 메서드를 사용하세요.
+클라이언트 모델에서 캐릭터의 평판을 읽습니다.

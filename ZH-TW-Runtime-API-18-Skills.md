@@ -11,60 +11,68 @@
 
 [技能](ZH-TW-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取從伺服器收到的技能限制。
+
 
 <a id="api-uo-getskillcurrentvalue"></a>
 ### [UO.GetSkillCurrentValue](ZH-TW-UO-Topic-skills#uo-getskillcurrentvalue)
 
 [技能](ZH-TW-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取帶有修飾符的技能的有效值。
+
 
 <a id="api-uo-getskilllockstate"></a>
 ### [UO.GetSkillLockState](ZH-TW-UO-Topic-skills#uo-getskilllockstate)
 
 [技能](ZH-TW-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取本地技能變更模式。
+
 
 <a id="api-uo-getskillvalue"></a>
 ### [UO.GetSkillValue](ZH-TW-UO-Topic-skills#uo-getskillvalue)
 
 [技能](ZH-TW-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取沒有修飾符的技能的基礎值。
+
 
 <a id="api-uo-setskilllockstate"></a>
 ### [UO.SetSkillLockState](ZH-TW-UO-Topic-skills#uo-setskilllockstate)
 
 [技能](ZH-TW-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+請求更改技能模式。
+
 
 <a id="api-uo-skilllockstate"></a>
 ### [UO.SkillLockState](ZH-TW-UO-Topic-skills#uo-skilllockstate)
 
 [技能](ZH-TW-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+請求更改技能模式。
+
 
 <a id="api-uo-skillval"></a>
 ### [UO.SkillVal](ZH-TW-UO-Topic-skills#uo-skillval)
 
 [技能](ZH-TW-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取技能或其模式/成長的遺留價值。
+
 
 <a id="api-uo-ticksskill"></a>
 ### [UO.TicksSkill](ZH-TW-UO-Topic-skills#uo-ticksskill)
 
 [技能](ZH-TW-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取保存的標記TicksSkill。
+
 
 <a id="api-uo-useskill"></a>
 ### [UO.UseSkill](ZH-TW-UO-Topic-skills#uo-useskill)
 
 [技能](ZH-TW-UO-Topic-skills)
 
-發送使用咒語/技能的請求。如果用戶端接受請求，則帶有一個參數的字串形式傳回 1；如果名稱未知或被拒絕，則傳回 0。這並不是對伺服器成功生效的確認。帶有目標的表單首先將目標排隊，然後調度操作。帶有 target=0/-1 的緊湊形式使用過濾器搜尋字元；直接使用顯式serial。最後一個標誌UO.Wait/waitTarget允許等待目標隊列被消耗長達1000毫秒；超時則回傳0，並清空隊列。該標誌不是以毫秒為單位的持續時間。
+要求伺服器按名稱使用該技能。僅有一個參數：skillName。 UO.UseSkill("Hiding")試圖隱藏自己的性格。如果技能需要目標，請透過遊戲瞄準器選擇它，或提前使用單獨的命令WaitTargetObject選擇它。

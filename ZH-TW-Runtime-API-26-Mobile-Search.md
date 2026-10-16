@@ -11,7 +11,8 @@
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-按距離和知名度遮罩搜尋已載入的角色。返回serial或0。接受 2 到 32 參數：距離和最多 31 知名度值。掩碼也可以作為字串或陣列傳遞；套用一般搜尋過濾器。
+尋找具有指定惡名狀態之一的最接近的其他角色/NPC。當您需要先選擇敵人、盟友或觀察目標，然後再分別決定是攻擊還是跟隨它時，這很有用。
+
 
 <a id="api-uo-findmobile"></a>
 ### [UO.FindMobile](ZH-TW-UO-Topic-search-Part-2#uo-findmobile)

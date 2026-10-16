@@ -11,161 +11,184 @@
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+영구 메뉴 후크 등록: 적절한 캡션이 있는 서버 메뉴가 나타나면 클라이언트는 적절한 항목을 선택합니다. 호출은 메뉴를 열지 않으며 동기적으로 기다리지 않습니다.
+
 
 <a id="api-uo-cancelallmenuhooks"></a>
 ### [UO.CancelAllMenuHooks](KO-UO-Topic-menus-context-menus#uo-cancelallmenuhooks)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+이전 클라이언트 서버 메뉴에서 등록된 모든 자동 후크를 제거합니다.
+
 
 <a id="api-uo-cancelgump"></a>
 ### [UO.CancelGump](KO-UO-Topic-gumps#uo-cancelgump)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+호환 가능한 리졸버 CloseSimpleGump를 통해 선택한 서버 Gump를 닫습니다.
+
 
 <a id="api-uo-cancelmenu"></a>
 ### [UO.CancelMenu](KO-UO-Topic-menus-context-menus#uo-cancelmenu)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+이전 클라이언트 서버 메뉴에서 등록된 모든 자동 후크를 제거합니다.
+
 
 <a id="api-uo-closeclientgump"></a>
 ### [UO.CloseClientGump](KO-UO-Topic-gumps#uo-closeclientgump)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-연결된 클라이언트에서 지정된 ID로 Gump를 닫습니다.
+ServerSerial가 전달된 ID와 일치하는 로컬 서버 검프를 제거합니다.
+
 
 <a id="api-uo-closemenu"></a>
 ### [UO.CloseMenu](KO-UO-Topic-menus-context-menus#uo-closemenu)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
-CancelForYoko을 통해 클라이언트의 모든 활성 MenuGump을 취소합니다. 이는 인터페이스 창이 아닌 기존 서버 메뉴입니다.
+CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니다.
+
 
 <a id="api-uo-closesimplegump"></a>
 ### [UO.CloseSimpleGump](KO-UO-Topic-client-ui#uo-closesimplegump)
 
 [Client UI](KO-UO-Topic-client-ui)
 
-ResolveGumpUnsafe를 통해 서버 창 선택기를 활성화하고 마우스 오른쪽 버튼 클릭 닫기가 활성화된 경우에만 로컬로 닫습니다(CanCloseWithRightClick). 임의의 ButtonID를 보내지 않습니다. 서버 버튼에 응답하려면 SendGumpSelect를 사용하세요.
+엄격한 인덱스에 의해 닫힐 수 있는 서버 검프를 로컬에서 닫습니다.
+
 
 <a id="api-uo-getgump"></a>
 ### [UO.GetGump](KO-UO-Topic-gumps#uo-getgump)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+선택한 서버 Gump의 한 필드를 읽습니다. 창 선택기를 명시적으로 설정할 수 있습니다.
+
 
 <a id="api-uo-getgumpbuttonsdescription"></a>
 ### [UO.GetGumpButtonsDescription](KO-UO-Topic-gumps#uo-getgumpbuttonsdescription)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+일반 서버 검프 버튼에 대한 설명을 반환합니다.
+
 
 <a id="api-uo-getgumpcount"></a>
 ### [UO.GetGumpCount](KO-UO-Topic-gumps#uo-getgumpcount)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+짧은 버전 GetGumpsCount: 활성 서버 검프 수.
+
 
 <a id="api-uo-getgumpfulllines"></a>
 ### [UO.GetGumpFullLines](KO-UO-Topic-gumps#uo-getgumpfulllines)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+중첩된 서버 검프를 포함하여 모든 살아있는 요소에 대한 설명을 반환합니다.
+
 
 <a id="api-uo-getgumpid"></a>
 ### [UO.GetGumpID](KO-UO-Topic-gumps#uo-getgumpid)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+서버 검프 인덱스에서 GumpID 창 유형 ID를 읽습니다.
+
 
 <a id="api-uo-getgumpinfo"></a>
 ### [UO.GetGumpInfo](KO-UO-Topic-gumps#uo-getgumpinfo)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+단일 서버 Gump의 식별자 및 요소에 대한 일관된 스냅샷을 반환합니다.
+
 
 <a id="api-uo-getgumpscount"></a>
 ### [UO.GetGumpsCount](KO-UO-Topic-gumps#uo-getgumpscount)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+활성 서버 검프 수를 반환합니다.
+
 
 <a id="api-uo-getgumpserial"></a>
 ### [UO.GetGumpSerial](KO-UO-Topic-gumps#uo-getgumpserial)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+서버 검프 인덱스로 serial 인스턴스/창 소유자를 읽습니다.
+
 
 <a id="api-uo-getgumpshortlines"></a>
 ### [UO.GetGumpShortLines](KO-UO-Topic-gumps#uo-getgumpshortlines)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+서버 Gump의 텍스트 요소 및 버튼에 대한 설명을 반환합니다.
+
 
 <a id="api-uo-getlastmenuitems"></a>
 ### [UO.GetLastMenuItems](KO-UO-Topic-menus-context-menus#uo-getlastmenuitems)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+이미 열려 있는 기존 서버 메뉴의 항목을 읽어옵니다.
+
 
 <a id="api-uo-getmenuitems"></a>
 ### [UO.GetMenuItems](KO-UO-Topic-menus-context-menus#uo-getmenuitems)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+이미 열려 있는 기존 서버 메뉴의 항목을 읽어옵니다.
+
 
 <a id="api-uo-getmenuitemsex"></a>
 ### [UO.GetMenuItemsEx](KO-UO-Topic-menus-context-menus#uo-getmenuitemsex)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+이미 열려 있는 기존 서버 메뉴의 항목을 읽어옵니다.
+
 
 <a id="api-uo-gumpautocheckbox"></a>
 ### [UO.GumpAutoCheckBox](KO-UO-Topic-gumps#uo-gumpautocheckbox)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+첫 번째 적합한 서버 검프에서 요소의 값을 한 번 설정합니다. 요소가 아직 존재하지 않으면 대기 시간을 저장합니다.
+
 
 <a id="api-uo-gumpautoradiobutton"></a>
 ### [UO.GumpAutoRadiobutton](KO-UO-Topic-gumps#uo-gumpautoradiobutton)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+첫 번째 적합한 서버 검프에서 요소의 값을 한 번 설정합니다. 요소가 아직 존재하지 않으면 대기 시간을 저장합니다.
+
 
 <a id="api-uo-gumpexists"></a>
 ### [UO.GumpExists](KO-UO-Topic-gumps#uo-gumpexists)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+하나의 선택기 또는 정확한 쌍 serial/GumpID를 사용하여 서버 Gump가 있는지 확인합니다.
+
 
 <a id="api-uo-gumpobject"></a>
 ### [UO.GumpObject](KO-UO-Topic-gumps#uo-gumpobject)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+후속 호출을 위해 기존 서버 Gump를 선택합니다.
+
 
 <a id="api-uo-infogump"></a>
 ### [UO.InfoGump](KO-UO-Topic-diagnostics-introspection#uo-infogump)
@@ -186,123 +209,140 @@ GumpID, 일련번호, 위치, 크기, 페이지, 버튼 및 ButtonID, 텍스트,
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+활성 서버 검프가 하나 이상 있는지 확인합니다.
+
 
 <a id="api-uo-isgumpcanbeclosed"></a>
 ### [UO.IsGumpCanBeClosed](KO-UO-Topic-gumps#uo-isgumpcanbeclosed)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-지정된 인덱스에 있는 검프를 사용자가 닫을 수 있으면 true를 반환하고, 닫을 수 없는 것으로 표시된 경우에는 false를 반환합니다.
+서버 검프의 로컬 마우스 오른쪽 버튼 클릭 닫기가 허용되는지 확인합니다.
+
 
 <a id="api-uo-lastgump"></a>
 ### [UO.LastGump](KO-UO-Topic-gumps#uo-lastgump)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+선택한 서버 Gump의 한 필드를 읽습니다. 이 스크립트에 의해 선택된 창이나 현재 목록의 마지막 요소를 사용합니다.
+
 
 <a id="api-uo-menuhookpresent"></a>
 ### [UO.MenuHookPresent](KO-UO-Topic-menus-context-menus#uo-menuhookpresent)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+등록된 메뉴 후크의 존재를 읽습니다.
+
 
 <a id="api-uo-menupresent"></a>
 ### [UO.MenuPresent](KO-UO-Topic-menus-context-menus#uo-menupresent)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+MenuPresent가 WaitingMenu에게 직접 전화를 겁니다.
+
 
 <a id="api-uo-numgumpbutton"></a>
 ### [UO.NumGumpButton](KO-UO-Topic-gumps#uo-numgumpbutton)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+엄격한 창 인덱스와 정확한 ButtonID를 기반으로 기존 서버 검프 버튼을 활성화합니다.
+
 
 <a id="api-uo-numgumpcheckbox"></a>
 ### [UO.NumGumpCheckBox](KO-UO-Topic-gumps#uo-numgumpcheckbox)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+서버 검프의 플래그 상태를 인덱스별로 설정합니다.
+
 
 <a id="api-uo-numgumpradiobutton"></a>
 ### [UO.NumGumpRadiobutton](KO-UO-Topic-gumps#uo-numgumpradiobutton)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+인덱스별로 서버 검프의 라디오 버튼 상태를 설정합니다.
+
 
 <a id="api-uo-reqvirtuesgump"></a>
 ### [UO.ReqVirtuesGump](KO-UO-Topic-quests-virtues#uo-reqvirtuesgump)
 
 [퀘스트와 미덕](KO-UO-Topic-quests-virtues)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+캐릭터의 미덕 창을 요청합니다.
+
 
 <a id="api-uo-selectgump"></a>
 ### [UO.SelectGump](KO-UO-Topic-gumps#uo-selectgump)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+후속 호출을 위해 기존 서버 Gump를 선택합니다.
+
 
 <a id="api-uo-sendgumpselect"></a>
 ### [UO.SendGumpSelect](KO-UO-Topic-gumps#uo-sendgumpselect)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+선택한 서버 Gump의 ButtonID를 보냅니다.
+
 
 <a id="api-uo-setgump"></a>
 ### [UO.SetGump](KO-UO-Topic-gumps#uo-setgump)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+기존 서버 검프의 필드를 변경합니다.
+
 
 <a id="api-uo-waitgump"></a>
 ### [UO.WaitGump](KO-UO-Topic-gumps#uo-waitgump)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+버튼에 대한 일련의 일회성 응답을 등록합니다. 스크립트는 즉시 계속 실행됩니다. 창이 없어도 30초 지연이 발생하지 않습니다.
+
 
 <a id="api-uo-waitgumpcheck"></a>
 ### [UO.WaitGumpCheck](KO-UO-Topic-gumps#uo-waitgumpcheck)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+현재 검프의 체크박스 필드를 최대 3개까지 변경합니다.
+
 
 <a id="api-uo-waitgumpentry"></a>
 ### [UO.WaitGumpEntry](KO-UO-Topic-gumps#uo-waitgumpentry)
 
 [Gump 창](KO-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+현재 검프의 텍스트 입력 필드를 최대 3개까지 변경합니다.
+
 
 <a id="api-uo-waitingformenu"></a>
 ### [UO.WaitingForMenu](KO-UO-Topic-menus-context-menus#uo-waitingformenu)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
-Waits for a server menu and returns 1 only when the requested occurrence/name is satisfied. menuCount selects the ordinal distinct menu appearance; menuName is matched case-sensitively. blockMenu=true sends the menu cancel/right-click response and closes the matched menu. skillOrSerial optionally uses a skill or object before the UO.Wait starts.
+필요한 서버 메뉴 표시 횟수는 제한되어 있습니다.
+
 
 <a id="api-uo-waitingmenu"></a>
 ### [UO.WaitingMenu](KO-UO-Topic-menus-context-menus#uo-waitingmenu)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+_world.ServerMenus.Snapshot().Length != 0을 읽습니다.
+
 
 <a id="api-uo-waitmenu"></a>
 ### [UO.WaitMenu](KO-UO-Topic-menus-context-menus#uo-waitmenu)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+일회성 메뉴 후크를 최대 3개까지 등록합니다.

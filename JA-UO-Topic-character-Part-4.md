@@ -346,212 +346,109 @@ public int MaxWeight() => bridge.MaxWeight;
 <a name="uo-mount"></a>
 ## UO.Mount
 
-[Українська](UO-Topic-character-Part-4#uo-mount) · [Русский](RU-UO-Topic-character-Part-4#uo-mount) · [English](EN-UO-Topic-character-Part-4#uo-mount) · [Deutsch](DE-UO-Topic-character-Part-4#uo-mount) · [Français](FR-UO-Topic-character-Part-4#uo-mount) · [Italiano](IT-UO-Topic-character-Part-4#uo-mount) · [Español](ES-UO-Topic-character-Part-4#uo-mount) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-mount) · [日本語](JA-UO-Topic-character-Part-4#uo-mount) · [한국어](KO-UO-Topic-character-Part-4#uo-mount)
-
-<a name="uo-mount-c-のシグネチャ"></a>
-### C# のシグネチャ
+## C# シグネチャ
 
 ```csharp
-void UO.Mount();
-void UO.Mount(object? mount);
+int UO.Mount();
+int UO.Mount(object? mount);
 ```
 
-選択したマウント/アイテムのマウントを要求します。
+### 動作と戻り値
 
-<a name="uo-mount-引数"></a>
+Mount と Dismount は手動ダブルクリックや戦闘モードの攻撃処理を使わず、使用要求を送ります。int は Mount レイヤー上の現在のアイテム serial であり、成功フラグではありません。応答は非同期なので Mount はまだ 0、Dismount は取り外し前の serial を返す場合があります。応答後に ObjAtLayer("Mount") を確認してください。
+
 ### 引数
 
-- `mount` - オプションのserial ターゲット。引数がなければ、LastTarget が採用されます。これはgraphic/typeではなく、IDです。生きている mobile をロードし、1 セル以上離れてはいけません。アイテムはキャラクターのインベントリ内にある必要があります (例: エーテルマウント)。インベントリ内の任意のアイテムがマウント可能になることはありません。サーバーが決定します。
+- `mount` — 騎乗生物のシリアル番号。省略時は最後のターゲット。
 
+各コードブロックは独立した完全な .csx です。例の serial、type、座標を置き換えてください。引数順序と C# の名前付き引数はシグネチャに従います。
+
+### チャットコマンド
+
+```text
+#mount 0x00001234
+#mount
+```
+
+### 完全な C# の例
+
+各コードブロックは独立した完全な .csx です。例の serial、type、座標を置き換えてください。引数順序と C# の名前付き引数はシグネチャに従います。
+
+### 1
+
+```csharp
+int mountLayerSerial = UO.Mount(0x00001234);
+UO.Print(UO.Int2Hex(mountLayerSerial));
+```
+
+### 2
+
+```csharp
+int currentSerial = UO.Mount();
+UO.Print(UO.Int2Hex(currentSerial));
+```
+
+### 3
+
+```csharp
+UO.Mount(0x00001234);
+for (int attempt = 0; attempt < 40; attempt++)
+{
+    var serial = UO.ObjAtLayer("Mount");
+    if (Convert.ToString(serial) != "0" && Convert.ToString(serial) != "0x00000000")
+    {
+        UO.Print(Convert.ToString(serial));
+        break;
+    }
+    await WaitAsync(50);
+}
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        int mountLayerSerial = api.Mount(0x00001234);
+        api.Print(api.Int2Hex(mountLayerSerial));
+    }
+}
+```
+
+### 内部呼び出し
+
+```text
+CSharpGameApi.Mount
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.Mount
+```
+
+```text
+ClassicUOInjectionApiBridge -> NativeMountController.Request
+  -> OutgoingPackets.Send_UseObjectRequest (0x06)
+  -> MountedLayerSerialUnsafe -> Player.FindItemByLayer(Layer.Mount)
+```
+
+### 参照元
+
+[ClassicUO](https://github.com/ClassicUO/ClassicUO/blob/main/src/ClassicUO.Client/Network/OutgoingPackets.cs) · [ServUO BaseMount](https://github.com/ServUO/ServUO/blob/pub57/Scripts/Mobiles/Normal/BaseMount.cs)
+
+<a name="uo-mount-c-のシグネチャ"></a>
+<a name="uo-mount-引数"></a>
 <a name="uo-mount-戻り値"></a>
-### 戻り値
-
-void - 戻り値はありません。別の回線として呼び出し、結果を 1/true と比較しないでください。サーバーが応答したら、25 レイヤーを確認します。
-
 <a name="uo-mount-動作"></a>
-### 動作
-
-- このコマンドは、マウス エミュレーションを行わずに、プロトコル オブジェクト UO (0x06) を使用するリクエストを送信します。これは、インターフェイスの一般的な double クリック ハンドラーをバイパスします。戦争モードでは、リクエストは攻撃に置き換えられません。
-- マウントの状態はレイヤー25から読み取られます。これはサーバーデータの後に変更されます。コマンドから戻っても、着陸/降車の完了は確認されません。
-- 繰り返されるマウント/マウント解除リクエストは一時的にマージされます。レイヤー変更、キャラクター変更、または 5 秒が経過するまで、新しいリクエストは送信されません。これにより、スクリプト間の重複が防止されます。
-- キャラクターが不在、ゲーム外、または死亡したキャラクターの場合、リクエストは送信されません。所有権、空き状況、座席に関する最終ルールはサーバーによって決定されます。
-- キャラクターがすでにマウントされている場合、ターゲットが 0/self である場合、破壊されている場合、死亡している場合、または指定された条件下で利用できない場合、リクエストは送信されません。地面にあるオブジェクトは拒否されます。
-
 <a name="uo-mount-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
 <a name="uo-mount-簡単な例"></a>
-#### 簡単な例
-
-このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
-
-コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
-
-```csharp
-UO.Print("Calling UO.Mount");
-UO.Mount();
-```
-
 <a name="uo-mount-1パラメータなしで-lasttarget-に到達---直接スクリプト"></a>
-#### 1。パラメータなしで lasttarget に到達 - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- 引数なし: LastTarget が使用されます。 Print はサーバーの同意を確認しません。
-
-```csharp
-if (Truth(UO.GetSerial("lasttarget") == "0x00000000"))
-{
-    UO.Print("Mount target not selected");
-    return null;
-}
-UO.Mount();
-UO.Print("Mount request processed locally");
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
 <a name="uo-mount-2明示的な-id-を渡してレイヤーをチェックする---スクリプト関数"></a>
-#### 2。明示的な ID を渡してレイヤーをチェックする - スクリプト関数
-
-**引数と実行の流れ：**
-
-- mount=target, 番号 25 はカスタム キャラクター レイヤーを指します。すでにご乗車されている場合は、新たなお申込みは不要です。
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    var target = UO.GetSerial("lasttarget");
-    if (Truth(target == "0x00000000"))
-    {
-        return null;
-    }
-
-    if (Truth(UO.ObjAtLayer(25) == 0))
-    {
-        UO.Mount(target);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
 <a name="uo-mount-3制限付き待機を伴う完全な関数---スクリプト-クラス"></a>
-#### 3。制限付き待機を伴う完全な関数 - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- ターゲット — ID ターゲット。 1 つのリクエストで、20 までは 50 ミリ秒待機します。 true/false はヘルパーを返し、UO.Mount 自体は Unit を返します。
-- false は、レイヤーがこの期間内に表示されなかったことを意味します。サーバーの応答が遅れる可能性は依然としてあります。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var mounted = await TryMount("lasttarget");
-        UO.Print("Mounted within one second: " + Convert.ToString(mounted));
-        return null;
-    }
-
-    async Task<dynamic> TryMount(dynamic target)
-    {
-        if (Truth(UO.ObjAtLayer(25) != 0))
-        {
-            return true;
-        }
-
-        if (Truth(target == "0x00000000"))
-        {
-            return false;
-        }
-
-        UO.Mount(target);
-        var attempts = 0;
-        while (Truth(attempts < 20))
-        {
-            if (Truth(UO.ObjAtLayer(25) != 0))
-            {
-                return true;
-            }
-
-            await Delay(50);
-            attempts = attempts + 1;
-        }
-
-        return false;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-mount-コマンドの実装"></a>
-### コマンドの実装
-
-C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
-
 <a name="uo-mount-uomount--uomount"></a>
-#### `UO.Mount()` — `UO.Mount()`
-
-**引数:** 引数はありません。
-
-**結果:** `void` / `Unit`.
-
-**呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-9#helper-94b034284585be47).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Mount`](JA-Runtime-Helpers-C#helper-c158e4d8b9491df4): `bridge.Mount(Arg(0, bridge.LastTarget))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
-
-内部実装のコードです。単独のスクリプトとして実行できません。
-
-```csharp INTERNALIMPLEMENTATION
-case "mount": bridge.Mount(Arg(0, bridge.LastTarget)); break;
-```
-
 <a name="uo-mount-uomountmount--uomountany"></a>
-#### `UO.Mount(mount)` — `UO.Mount(Any)`
-
-**引数:** `mount` (Any)
-
-**結果:** `void` / `Unit`.
-
-**呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-9#helper-94b034284585be47).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Mount`](JA-Runtime-Helpers-C#helper-c158e4d8b9491df4): `bridge.Mount(Arg(0, bridge.LastTarget))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
-
-内部実装のコードです。単独のスクリプトとして実行できません。
-
-```csharp INTERNALIMPLEMENTATION
-case "mount": bridge.Mount(Arg(0, bridge.LastTarget)); break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 

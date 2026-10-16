@@ -54,4 +54,3 @@ UO.Print(results.Sum().ToString());
 `Task.WhenAll` чекає на всі завдання, `WhenAny` — першу, що завершилася. Інші завдання при `WhenAny` не скасовуються автоматично. `ValueTask` корисний у спеціальних API і має обмеження на повторне очікування. Уникайте `.Wait()` та `.Result` в асинхронному ланцюжку; чекайте через `await`.
 
 Офіційна документація: [async, await, Task та ValueTask — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/).
-

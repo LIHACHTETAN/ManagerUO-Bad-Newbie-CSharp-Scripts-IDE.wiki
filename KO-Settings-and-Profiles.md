@@ -41,3 +41,13 @@
 업데이트하기 전에 설정 디렉터리와 사용자 고유의 스크립트를 복사하세요. 프로필을 삭제하지 않고 게시하지 마세요. 프로필에는 캐릭터 이름, 서버 주소, 경로 및 사용자 정의 매크로가 포함될 수 있습니다.
 
 [홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)
+
+<!-- MANAGER-PORTABLE -->
+<a name="manager-data"></a>
+## 관리자: 삭제 및 로컬 데이터
+
+프로필 카드에서 프로필 삭제를 선택하거나 그룹을 선택하고 삭제를 누르세요. 확인 창에 대상 이름이 표시됩니다. 그룹을 삭제하면 소속 프로필도 삭제되며 스크립트 파일은 디스크에 남습니다.
+
+활성 세션을 먼저 중지하세요. 실행 중인 세션이 있으면 해당 프로필이나 그룹을 삭제할 수 없습니다. 확인을 취소하면 데이터가 유지됩니다.
+
+기본 Game Manager 폴더는 Manager 프로그램 옆에 있으며 프로필, 설정, 레이아웃, WebView2 데이터와 새 인증 정보를 저장합니다. Credentials의 암호는 Windows DPAPI로 암호화됩니다. 다른 Windows 사용자나 컴퓨터에서는 다시 입력해야 합니다. 이전 Windows Credential Manager 기록은 교체할 때까지 읽을 수 있습니다.

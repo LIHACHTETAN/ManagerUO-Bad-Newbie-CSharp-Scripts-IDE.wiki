@@ -11,109 +11,124 @@
 
 [交易](ZH-TW-UO-Topic-trade)
 
-從活躍交易所清單取消索引為TradeNum的交易視窗。
+取消選定的交換並關閉其視窗。
+
 
 <a id="api-uo-clearshoplist"></a>
 ### [UO.ClearShopList](ZH-TW-UO-Topic-shops-vendors#uo-clearshoplist)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
-清除供應商產品清單的保存內容。
+刪除自動購買和出售活動設定檔的規則。
+
 
 <a id="api-uo-confirmtrade"></a>
 ### [UO.ConfirmTrade](ZH-TW-UO-Topic-trade#uo-confirmtrade)
 
 [交易](ZH-TW-UO-Topic-trade)
 
-透過選取活動交易所清單中索引為TradeNum的交易所的確認複選框來確認交易所。
+在選定的交易所上設定自訂同意標誌。
+
 
 <a id="api-uo-getshoplist"></a>
 ### [UO.GetShopList](ZH-TW-UO-Topic-shops-vendors#uo-getshoplist)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
-以字串陣列形式傳回供應商最新產品清單的內容。
+讀取NPC賣家最後有效報價的商品。讓您在購買或出售之前檢查類型、數量和價格。
+
 
 <a id="api-uo-gettradecontainer"></a>
 ### [UO.GetTradeContainer](ZH-TW-UO-Topic-trade#uo-gettradecontainer)
 
 [交易](ZH-TW-UO-Topic-trade)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+傳回兩個交換容器之一的數字 serial。
+
 
 <a id="api-uo-gettradeopponent"></a>
 ### [UO.GetTradeOpponent](ZH-TW-UO-Topic-trade#uo-gettradeopponent)
 
 [交易](ZH-TW-UO-Topic-trade)
 
-傳回指定安全交換視窗內對手的序號（ID）。
+傳回夥伴角色的數字 serial。
+
 
 <a id="api-uo-gettradeopponentname"></a>
 ### [UO.GetTradeOpponentName](ZH-TW-UO-Topic-trade#uo-gettradeopponentname)
 
 [交易](ZH-TW-UO-Topic-trade)
 
-傳回指定安全交換視窗中對手的名稱。
+傳回隨交換視窗一起收到的合作夥伴名稱。
+
 
 <a id="api-uo-istrade"></a>
 ### [UO.IsTrade](ZH-TW-UO-Topic-trade#uo-istrade)
 
 [交易](ZH-TW-UO-Topic-trade)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+檢查是否有開放的安全交換窗口。
+
 
 <a id="api-uo-sendshopreply"></a>
 ### [UO.SendShopReply](ZH-TW-UO-Topic-shops-vendors#uo-sendshopreply)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
-將回應字串傳遞到最後開啟的商店視窗。如果沒有商店窗口，則報告錯誤。該字串必須與目前視窗的合約SendYokoShopReply相符；這不是普通的NPC複製品。
+將產品選擇發送到NPC賣家的最後一個有效報價。交易方向由報價決定：從NPC買進或賣給他。
+
 
 <a id="api-uo-shop"></a>
 ### [UO.Shop](ZH-TW-UO-Topic-shops-vendors#uo-shop)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
-開啟買賣清單編輯器選單。
+列印本地貿易線路清單。
+
 
 <a id="api-uo-tradecheck"></a>
 ### [UO.TradeCheck](ZH-TW-UO-Topic-trade#uo-tradecheck)
 
 [交易](ZH-TW-UO-Topic-trade)
 
-傳回安全交易視窗中參與者的「檢查」（接受）狀態。
+讀取同意標誌；三參數形式也修改自己的複選框。
+
 
 <a id="api-uo-tradecontainer"></a>
 ### [UO.TradeContainer](ZH-TW-UO-Topic-trade#uo-tradecontainer)
 
 [交易](ZH-TW-UO-Topic-trade)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+以十六進位字串形式傳回其交換容器的serial。
+
 
 <a id="api-uo-tradecount"></a>
 ### [UO.TradeCount](ZH-TW-UO-Topic-trade#uo-tradecount)
 
 [交易](ZH-TW-UO-Topic-trade)
 
-傳回活動安全交易視窗的數量。
+傳回開啟的交換視窗的數量。
+
 
 <a id="api-uo-tradename"></a>
 ### [UO.TradeName](ZH-TW-UO-Topic-trade#uo-tradename)
 
 [交易](ZH-TW-UO-Topic-trade)
 
-從0的視窗索引處返回活動交換視窗中對方的名稱。這是客戶端視窗數據，而不是在世界中搜尋角色。
+透過從零開始的索引從交換視窗傳回合作夥伴的名稱。
+
 
 <a id="api-uo-tradeopponent"></a>
 ### [UO.TradeOpponent](ZH-TW-UO-Topic-trade#uo-tradeopponent)
 
 [交易](ZH-TW-UO-Topic-trade)
 
-以十六進位字串形式傳回活動交換視窗另一側的serial。參數是來自0的活動視窗的索引。
+以十六進位字串形式傳回夥伴容器的serial；這不是 ID 角色。
+
 
 <a id="api-uo-vendormenu"></a>
 ### [UO.VendorMenu](ZH-TW-UO-Topic-shops-vendors#uo-vendormenu)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+使用賣家或註冊永久選單掛鉤。

@@ -43,4 +43,3 @@ System.Console.WriteLine(System.Math.Abs(-3));
 `.csx` スクリプトの場合、アセンブリ参照用の `#r` ディレクティブと、ホストによって構成されている場合はソース スクリプト用の `#load` があります。ゲームAPIの接続方法とユーザープロジェクトの入力箇所はIDEのテンプレートに別途記載されています。ライブラリ内に 2 番目の独立したゲーム セッション オブジェクトを作成しないでください。
 
 公式ドキュメント: [ライブラリ、プロジェクト、および NuGet - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/)。
-

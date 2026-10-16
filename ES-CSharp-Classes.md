@@ -62,4 +62,3 @@ writer.Send("A class uses the current session API");
 ```
 
 Documentación oficial: [Clases, objetos y constructores - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/classes).
-

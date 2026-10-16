@@ -50,3 +50,6 @@
 
 - UO.Equipt
 - UO.IsNPC
+
+
+[Info / Hide / Mount / Global](JA-Information-and-Shared-Globals)

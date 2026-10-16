@@ -11,18 +11,20 @@ Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos indepe
 
 [Objetos](ES-UO-Topic-items)
 
-La lista de objetos se encuentra en la pestaña Objetos.
+Almacena un objeto serial con nombre para que los scripts lo utilicen más adelante. La forma de dos argumentos especifica el objeto inmediatamente; un argumento desencadena la selección de un objeto por el cursor.
+
 
 <a id="api-uo-easyobject"></a>
 ### [UO.EasyObject](ES-UO-Topic-items#uo-easyobject)
 
 [Objetos](ES-UO-Topic-items)
 
-Genera la serie del objeto en formato EasyUO.
+Almacena el nombre del objeto sin una consulta de destino interactiva.
+
 
 <a id="api-uo-userobject"></a>
 ### [UO.UserObject](ES-UO-Topic-items-Part-2#uo-userobject)
 
 [Objetos](ES-UO-Topic-items)
 
-Resuelve serial o el nombre guardado, luego aplica el objeto mediante UseObject (doble clic). UseWorldObject es un alias de UserObject. Esta no es la creación de un nuevo objeto mundial.
+Habilita serialOrName hasta GetObject y llama a UseObject. El nombre de la cadena es un alias de objeto, no el nombre graphic/type.

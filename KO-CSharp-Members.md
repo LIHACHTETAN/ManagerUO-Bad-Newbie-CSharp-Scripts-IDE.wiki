@@ -68,4 +68,3 @@ UO.Print(counters["items"].ToString());
 `required`에서는 객체가 생성될 때 멤버를 채워야 합니다. 개체 및 컬렉션 초기화 프로그램은 유효한 게임 값 확인을 대체하지 않습니다. 부분 유형 `partial`은 단일 프로젝트를 컴파일할 때 여러 선언을 결합합니다.
 
 공식 문서: [필드, 속성, 인덱서 및 수정자 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties).
-

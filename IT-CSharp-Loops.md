@@ -65,4 +65,3 @@ do
 Gli script in background infiniti dovrebbero avere una chiara condizione di arresto e attesa quando attendono uno stato esterno. `goto` esiste nel linguaggio, ma i cicli e i metodi regolari sono generalmente più chiari.
 
 Documentazione ufficiale: [Loop, break, continue e return - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements).
-

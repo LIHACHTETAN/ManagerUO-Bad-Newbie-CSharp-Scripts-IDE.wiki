@@ -53,4 +53,3 @@ Un tipico progetto definisce `TargetFramework`, `LangVersion`, `Nullable`, `Allo
 Tra le caratteristiche moderne di C#, sono importanti le stringhe grezze, le espressioni di raccolta, i costruttori primari, i modelli di elenco, `required`, le capacità di riferimento avanzate, le estensioni e le proprietà con `field`. Per i termini esatti di una versione particolare, utilizzare la storia ufficiale della lingua; le funzionalità di anteprima sono abilitate da un parametro di progetto separato.
 
 Documentazione ufficiale: [Direttive, versione linguistica e opzioni di compilazione - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/preprocessor-directives).
-

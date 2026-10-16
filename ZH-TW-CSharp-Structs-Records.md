@@ -50,4 +50,3 @@ UO.Print($"{x}, {y}");
 元組將多個值分組，無需單獨的類別聲明。它的元素名稱提高了可讀性，但沒有創建獨立的新類型。對於本機類型，區分引用相等、`Equals`和重載運算子`==`。
 
 官方文件：[結構、記錄、元組和比較 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/record)。
-

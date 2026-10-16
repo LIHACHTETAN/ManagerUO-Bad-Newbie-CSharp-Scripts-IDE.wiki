@@ -11,39 +11,44 @@
 
 [物品](ZH-TW-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+執行指定物品的完整傳送，預設傳送到角色下方的地面。
+
 
 <a id="api-uo-dropcheckcoord"></a>
 ### [UO.DropCheckCoord](ZH-TW-UO-Topic-items#uo-dropcheckcoord)
 
 [物品](ZH-TW-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+將物品掉落在地面上時讀取或更改座標範圍檢查。
+
 
 <a id="api-uo-dropdelay"></a>
 ### [UO.DropDelay](ZH-TW-UO-Topic-items#uo-dropdelay)
 
 [物品](ZH-TW-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+讀取或更改專案傳輸使用的GrabDelay運行時延遲。
+
 
 <a id="api-uo-drophere"></a>
 ### [UO.DropHere](ZH-TW-UO-Topic-items#uo-drophere)
 
 [物品](ZH-TW-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+將整個指定的物品/堆疊轉移到角色目前位置的地面上。
+
 
 <a id="api-uo-dropitem"></a>
 ### [UO.DropItem](ZH-TW-UO-Topic-items#uo-dropitem)
 
 [物品](ZH-TW-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+重置之前在同一運行時間內透過 Drag/DragItem 成功拾取的項目。
+
 
 <a id="api-uo-grab"></a>
 ### [UO.Grab](ZH-TW-UO-Topic-items#uo-grab)
 
 [物品](ZH-TW-UO-Topic-items)
 
-拾取指定物品並經由路線C#/ClassicUOGrab移動到背包中。
+將項目傳輸到指定/接收容器，或開啟項目選擇。

@@ -52,4 +52,3 @@ UO.Print($"{value.Name}: {value.Amount}");
 リフレクションとダイナミックでは、クライアントが受信しなかったゲーム データへのアクセスは提供されません。動的経由で不明なメンバーを呼び出すと、実行時にエラーが発生します。通常の型付きコードでは、実行前にそれが検出されることがよくあります。
 
 公式ドキュメント: [属性、リフレクション、ダイナミック - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/)。
-

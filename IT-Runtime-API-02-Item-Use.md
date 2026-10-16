@@ -11,18 +11,20 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 
 [Oggetti](IT-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Prepara il bersaglio del personaggio e usa l'oggetto.
+
 
 <a id="api-uo-useobject"></a>
 ### [UO.UseObject](IT-UO-Topic-items-Part-2#uo-useobject)
 
 [Oggetti](IT-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Richiede l'utilizzo di un oggetto da serial. Chiamate del bridge GameActions.DoubleClick; L'elemento non è stato cercato type.
+
 
 <a id="api-uo-usetype"></a>
 ### [UO.UseType](IT-UO-Topic-items-Part-2#uo-usetype)
 
 [Oggetti](IT-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Trova un elemento del graphic/type desiderato e lo applica. Ad esempio, bevi una pozione da uno zaino, apri uno zaino vicino o usa un oggetto da un contenitore selezionato. Questo comando non cerca né sposta il personaggio. Se un elemento richiede un ambito, l'obiettivo deve essere preparato separatamente.

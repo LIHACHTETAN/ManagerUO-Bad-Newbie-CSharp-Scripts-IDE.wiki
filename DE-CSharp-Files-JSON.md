@@ -58,4 +58,3 @@ UO.Print(restored?.Mode ?? "missing");
 Der relative Pfad hängt vom Arbeitsverzeichnis des Prozesses ab. JSON speichert Daten und führt keinen C#-Code aus. Wählen Sie eine Serialisierung, die Ihren Eigenschaften, Konstruktoren und Benennungseinstellungen entspricht.
 
 Offizielle Dokumentation: [Dateien, Streams und JSON – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/file-system/).
-

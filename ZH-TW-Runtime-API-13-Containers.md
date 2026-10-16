@@ -11,53 +11,60 @@
 
 [容器](ZH-TW-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+讀取該項目的直接父項。
+
 
 <a id="api-uo-containeroff"></a>
 ### [UO.ContainerOff](ZH-TW-UO-Topic-containers#uo-containeroff)
 
 [容器](ZH-TW-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+重設指定的接收運行時容器。
+
 
 <a id="api-uo-emptycontainer"></a>
 ### [UO.EmptyContainer](ZH-TW-UO-Topic-items#uo-emptycontainer)
 
 [物品](ZH-TW-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+將箱子、袋子或屍體的所有直接內容物轉移到指定的容器中。第一個參數始終是延遲（以毫秒為單位）。如果未指定來源，則會出現本機範圍：選擇來源容器。預設目的地是當前角色的背包。
+
 
 <a id="api-uo-iscontainer"></a>
 ### [UO.IsContainer](ZH-TW-UO-Topic-containers#uo-iscontainer)
 
 [容器](ZH-TW-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+檢查已載入項目的圖形類型的tiledata中的Container標誌。
+
 
 <a id="api-uo-lastcontainer"></a>
 ### [UO.LastContainer](ZH-TW-UO-Topic-containers#uo-lastcontainer)
 
 [容器](ZH-TW-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+讀取最後一個容器的serial。
+
 
 <a id="api-uo-opencontainer"></a>
 ### [UO.OpenContainer](ZH-TW-UO-Topic-containers#uo-opencontainer)
 
 [容器](ZH-TW-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+請求打開容器。
+
 
 <a id="api-uo-setreceivingcontainer"></a>
 ### [UO.SetReceivingContainer](ZH-TW-UO-Topic-containers#uo-setreceivingcontainer)
 
 [容器](ZH-TW-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+設定未來 Grab 的接收容器。
+
 
 <a id="api-uo-unsetreceivingcontainer"></a>
 ### [UO.UnsetReceivingContainer](ZH-TW-UO-Topic-containers#uo-unsetreceivingcontainer)
 
 [容器](ZH-TW-UO-Topic-containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+清除保存的接收容器。

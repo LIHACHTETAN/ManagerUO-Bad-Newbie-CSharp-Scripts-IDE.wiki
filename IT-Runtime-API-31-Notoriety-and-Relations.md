@@ -11,11 +11,12 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
-Restituisce il valore notarile mobile con ObjID (vedi.
+Legge la reputazione del personaggio dal modello cliente.
+
 
 <a id="api-uo-notoriety"></a>
 ### [UO.Notoriety](IT-UO-Topic-mobiles#uo-notoriety)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
-Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
+Legge la reputazione del personaggio dal modello cliente.

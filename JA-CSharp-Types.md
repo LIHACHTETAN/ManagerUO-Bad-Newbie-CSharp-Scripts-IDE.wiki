@@ -63,4 +63,3 @@ UO.Print(restored.ToString());
 ```
 
 公式ドキュメント: [すべての組み込み型 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/built-in-types)。
-

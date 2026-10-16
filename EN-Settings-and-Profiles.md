@@ -41,3 +41,13 @@ On the settings pages, **Apply** should:
 Before updating, copy the settings directory and your own scripts. Do not post your profile without clearing it: it may contain character name, server address, paths and custom macros.
 
 [Home](EN-Home) · [C#](EN-CSharp-Language-Manual) · [IDE](EN-CSharp-IDE) · [API](EN-Runtime-API-Alphabetical-Index) · [Examples](EN-Examples-and-Recipes)
+
+<!-- MANAGER-PORTABLE -->
+<a name="manager-data"></a>
+## Manager: deletion and local data
+
+Select a profile card and choose Delete profile, or select a group and choose Delete. Confirmation names the selected item. Deleting a group also removes its profiles; script files remain on disk.
+
+Stop active profile sessions first. Manager rejects deletion of a profile or group while its sessions are running. Canceling confirmation preserves the data.
+
+The default Game Manager folder beside Manager contains profiles, settings, layouts, WebView2 data and new credentials. Credentials stores Windows DPAPI encrypted passwords; another Windows user or computer requires entering passwords again. Previous Windows Credential Manager entries remain readable until replaced.

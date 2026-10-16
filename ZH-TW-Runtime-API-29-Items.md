@@ -11,130 +11,148 @@
 
 [物品](ZH-TW-UO-Topic-items)
 
-類型清單位於「物件類型」標籤中。
+儲存項目或正文圖形類型mobile的友善名稱。例如，在UO.AddType("bandage", 0x0E21)之後，您可以透過名稱「bandage」搜尋或使用繃帶，而無需在每行重複數字type。這是設定一個名稱→圖形映射，而不是建立一個專案或記住一個特定的ID。
+
 
 <a id="api-uo-count"></a>
 ### [UO.Count](ZH-TW-UO-Topic-search#uo-count)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-在角色背包中搜尋 ObjType 類型的物品（僅限頂層，無子容器）並傳回包含堆疊在內的總計數 ( FindFullQuantity )。
+執行搜尋並彙總找到的項目的單位。
+
 
 <a id="api-uo-countex"></a>
 ### [UO.CountEx](ZH-TW-UO-Topic-search#uo-countex)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-在指定容器（僅限頂層，無子容器）中搜尋類型為 ObjType 且顏色為 Color 的項目，並傳回包括堆疊 ( FindFullQuantity ) 在內的總計數。
+執行搜尋並彙總找到的項目的單位。
+
 
 <a id="api-uo-countground"></a>
 ### [UO.CountGround](ZH-TW-UO-Topic-search#uo-countground)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-搜尋地面上類型為 ObjType 的物品並返回包括堆疊在內的總計數 ( FindFullQuantity )。
+執行搜尋並彙總找到的項目的單位。
+
 
 <a id="api-uo-deleteobject"></a>
 ### [UO.DeleteObject](ZH-TW-UO-Topic-items#uo-deleteobject)
 
 [物品](ZH-TW-UO-Topic-items)
 
-從運行時表中刪除儲存的物件名稱。物品不會從遊戲世界中刪除。如果沒有名稱，則會報告此情況。
+從運行時表中刪除儲存的物件名稱。
+
 
 <a id="api-uo-dragitem"></a>
 ### [UO.DragItem](ZH-TW-UO-Topic-items#uo-dragitem)
 
 [物品](ZH-TW-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+拾取特定項目並在運行時記住 DropItem。
+
 
 <a id="api-uo-euo2type"></a>
 ### [UO.EUO2Type](ZH-TW-UO-Topic-conversion-compatibility#uo-euo2type)
 
 [轉換與相容性](ZH-TW-UO-Topic-conversion-compatibility)
 
-將字母條目 EasyUO 解碼為數字標識符。兩個指令都使用DecodeEasyUoId；結果是 int，而不是十六進位字串。
+以 A=0 解碼基數 26 中的 EasyUO 文字表示法。
+
 
 <a id="api-uo-getfounditems"></a>
 ### [UO.GetFoundItems](ZH-TW-UO-Topic-search-Part-2#uo-getfounditems)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+建立上次正常搜尋的清單ID的副本。
+
 
 <a id="api-uo-getserial"></a>
 ### [UO.GetSerial](ZH-TW-UO-Topic-items#uo-getserial)
 
 [物品](ZH-TW-UO-Topic-items)
 
-傳回物件參數（預設 - 玩家角色） - 系列。
+將物件名稱解析為其 serial 並將 serial 格式化為十六進位字串。
+
 
 <a id="api-uo-gettype"></a>
 ### [UO.GetType](ZH-TW-UO-Topic-items#uo-gettype)
 
 [物品](ZH-TW-UO-Topic-items)
 
-傳回具有指定 ObjID 的物件的藝術類型 (art ID)。
+讀取項目的數字 graphic 或字元的 body。
+
 
 <a id="api-uo-getwordcount"></a>
 ### [UO.GetWordCount](ZH-TW-UO-Topic-files-json-data#uo-getwordcount)
 
 [檔案/JSON/資料](ZH-TW-UO-Topic-files-json-data)
 
-傳回字串中非空部分的數量。不帶分隔符號時，分隔符號為空白字元；明確指定的非空字串用作確切的分隔符號。
+計算非空白文字欄位的數量。允许您在解析之前检查坐标数并确定列表枚举的边界。
+
 
 <a id="api-uo-isobjectexists"></a>
 ### [UO.IsObjectExists](ZH-TW-UO-Topic-items#uo-isobjectexists)
 
 [物品](ZH-TW-UO-Topic-items)
 
-如果本機物件快取中存在指定 ID 的對象，則傳回 true ，否則傳回 false 。
+檢查客戶端本地世界中是否存在未刪除的物件。
+
 
 <a id="api-uo-lastobject"></a>
 ### [UO.LastObject](ZH-TW-UO-Topic-items#uo-lastobject)
 
 [物品](ZH-TW-UO-Topic-items)
 
-傳回透過 UseObject、UseType 或類似方法所使用的最後一個物件的序號 (ID)。
+讀取上次使用的物件的serial。
+
 
 <a id="api-uo-linecount"></a>
 ### [UO.LineCount](ZH-TW-UO-Topic-journal#uo-linecount)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
-傳回上次呼叫 InJournal 或 InJournalBetweenTimes 找到的匹配項數。
+讀取上次搜尋中符合的行數。
+
 
 <a id="api-uo-linemsgtype"></a>
 ### [UO.LineMsgType](ZH-TW-UO-Topic-journal#uo-linemsgtype)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
-傳回找到的最後一個日誌條目的訊息類型。
+傳回所選日誌條目的網路訊息類型。
+
 
 <a id="api-uo-linetype"></a>
 ### [UO.LineType](ZH-TW-UO-Topic-journal#uo-linetype)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
-傳回找到的最後一個日誌條目的類型代碼。
+傳回所選日誌條目的文字類別。
+
 
 <a id="api-uo-makefakeitem"></a>
 ### [UO.MakeFakeItem](ZH-TW-UO-Topic-items#uo-makefakeitem)
 
 [物品](ZH-TW-UO-Topic-items)
 
-Creates or updates a **local client-side ground `Item`** through the ClassicUO `World` item collection. The item is made drawable, receives the requested graphic/hue/count and world coordinates, and uses the current player's Z coordinate. When `serial=0`, C# allocates a free local item serial automatically.
+僅建立或修改本機客戶端專案。
+
 
 <a id="api-uo-receiveobjectname"></a>
 ### [UO.ReceiveObjectName](ZH-TW-UO-Topic-items-Part-2#uo-receiveobjectname)
 
 [物品](ZH-TW-UO-Topic-items)
 
-發送對物件的點擊以請求名稱。如果指定超時，則等待非空名稱出現，直到這段時間，檢查至少25 ms；超時（以毫秒為單位）。沒有第二個參數就沒有漫長的等待。該指令不回傳任何內容；用GetName讀出名字。
+透過點選請求來請求物件的名稱。
+
 
 <a id="api-uo-setbadobject"></a>
 ### [UO.SetBadObject](ZH-TW-UO-Topic-search-Part-2#uo-setbadobject)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-將給定類型和顏色的物件標記為在尋路系統的指定半徑內不可通行。
+從以下路徑中排除並查詢由graphic和hue所選的載入世界物件周圍的單元格路徑。

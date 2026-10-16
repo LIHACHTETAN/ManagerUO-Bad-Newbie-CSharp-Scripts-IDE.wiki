@@ -64,4 +64,3 @@ await foreach (int tick in Ticks())
 後で再生可能な API にアクセスするアクティブなスクリプトの外部にあるシーケンスを返さないでください。列挙するときに、ソース データがすでに変更されている可能性があります。 `ToArray` が写真をキャプチャします。
 
 公式ドキュメント: [反復子、yield、および非同期シーケンス - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/iterators)。
-

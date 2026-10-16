@@ -58,4 +58,3 @@ UO.Print(restored?.Mode ?? "missing");
 Le chemin relatif dépend du répertoire de travail du processus. JSON stocke les données et n'exécute pas le code C#. Choisissez une sérialisation adaptée à vos propriétés, constructeurs et paramètres de dénomination.
 
 Documentation officielle : [Fichiers, flux et JSON - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/file-system/).
-

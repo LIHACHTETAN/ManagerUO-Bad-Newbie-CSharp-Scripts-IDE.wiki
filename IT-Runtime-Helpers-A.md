@@ -1,4 +1,4 @@
-[uk](Runtime-Helpers-A) · [ru](RU-Runtime-Helpers-A) · [en](EN-Runtime-Helpers-A) · [de](DE-Runtime-Helpers-A) · [fr](FR-Runtime-Helpers-A) · [it](IT-Runtime-Helpers-A) · [es](ES-Runtime-Helpers-A) · [zh-tw](ZH-TW-Runtime-Helpers-A) · [ja](JA-Runtime-Helpers-A) · [ko](KO-Runtime-Helpers-A)
+[Українська](Runtime-Helpers-A) · [Русский](RU-Runtime-Helpers-A) · [English](EN-Runtime-Helpers-A) · [Deutsch](DE-Runtime-Helpers-A) · [Français](FR-Runtime-Helpers-A) · [Italiano](IT-Runtime-Helpers-A) · [Español](ES-Runtime-Helpers-A) · [繁體中文](ZH-TW-Runtime-Helpers-A) · [日本語](JA-Runtime-Helpers-A) · [한국어](KO-Runtime-Helpers-A)
 
 # Funzioni ausiliarie A
 
@@ -301,7 +301,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:585`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:590`.
 
 `public int AlwaysRun()`
 
@@ -328,7 +328,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:172`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:177`.
 
 `public string CharacterTitle`
 
@@ -355,7 +355,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `control`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3952`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4198`.
 
 `private static string ControlTypeName(Control control)`
 
@@ -378,7 +378,7 @@ Esegue le chiamate e le modifiche di stato mostrate.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1945`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2150`.
 
 `public void DeleteSystemJournal()`
 
@@ -427,7 +427,7 @@ Esegue le chiamate e le modifiche di stato mostrate.
 
 **Parametri:** `fromX`, `fromY`, `toX`, `toY`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1381`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1548`.
 
 `public void Drag(int fromX, int fromY, int toX, int toY)`
 
@@ -466,7 +466,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `id`, `amount`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1203`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1370`.
 
 `public int DragItem(int id, int amount)`
 
@@ -511,17 +511,33 @@ public int DragItem(int id, int amount)
 <a id="helper-abbe6621ced40f26"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindJournal`
 
-Restituisce il valore dell’espressione seguente.
+Esegue le chiamate e le modifiche di stato mostrate.
 
-**Parametri:** `pattern`, `start`, `end`, `limit`, `systemOnly`, `ignoreCase`, `serial`, `color`, `newestOnly`
+**Parametri:** `string pattern, DateTime? start, DateTime? end, int limit, bool systemOnly, bool ignoreCase, int serial = -1, int color = -1, bool newestOnly = false`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3672`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3918`.
 
 `private int FindJournal(string pattern, DateTime? start, DateTime? end, int limit, bool systemOnly, bool ignoreCase, int serial = -1, int color = -1, bool newestOnly = false)`
 
 **Risultato:** `int`.
 
-**Chiamate:** `SplitPatterns`, `Invoke`.
+**Condizioni:**
+
+- `start.HasValue && entry.Time < start.Value || end.HasValue && entry.Time > end.Value`
+- `limit >= 0 && examined++ >= limit`
+- `systemOnly && !string.Equals(entry.Name, "System", StringComparison.OrdinalIgnoreCase)`
+- `serial != -1 && entry.Serial != unchecked((uint)serial)`
+
+**Chiamate:**
+
+- `SplitPatterns`
+- `Invoke`
+- `Math.Clamp`
+- `string.Equals`
+- `Matches`
+- `CaptureJournalEntry`
+
+Il file di origine contiene il codice completo; seguono estratti esatti.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -534,8 +550,6 @@ private int FindJournal(string pattern, DateTime? start, DateTime? end, int limi
                 int first = Math.Clamp(_journalLine, 0, JournalManager.Entries.Count);
                 int examined = 0;
                 int firstMatch = 0;
-                _journalMatchCount = 0;
-                _lastJournalMatch = null;
 // …
                     if (start.HasValue && entry.Time < start.Value || end.HasValue && entry.Time > end.Value)
 // …
@@ -552,12 +566,16 @@ private int FindJournal(string pattern, DateTime? start, DateTime? end, int limi
                         if (firstMatch == 0)
 // …
                         if (newestOnly)
-// …
+                        {
+                            break;
+                        }
+                    }
+                }
                 return firstMatch;
-// …
+            });
+        }
 ```
 
-Il file di origine contiene il codice completo; seguono estratti esatti.
 
 <a id="helper-ab512bc96574676c"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindSkillUnsafe`
@@ -566,7 +584,7 @@ Verifica le condizioni seguenti e restituisce il risultato mostrato.
 
 **Parametri:** `name`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3975`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4221`.
 
 `private Skill FindSkillUnsafe(string name)`
 
@@ -609,7 +627,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `id`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2729`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2934`.
 
 `public int GetLayer(int id)`
 
@@ -636,7 +654,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `id`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:598`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:603`.
 
 `public int GetRun(int id)`
 
@@ -664,7 +682,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `index`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:316`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:321`.
 
 `public int GetScriptState(int index)`
 
@@ -690,7 +708,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `x`, `y`, `map`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1010`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1042`.
 
 `public string GetTileInfoText(int x, int y, int map)`
 
@@ -747,7 +765,7 @@ Verifica le condizioni seguenti e restituisce il risultato mostrato.
 
 **Parametri:** `objectId`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2381`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2586`.
 
 `public string GetTooltip(int objectId)`
 
@@ -841,7 +859,7 @@ Esegue le chiamate e le modifiche di stato mostrate.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1563`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1730`.
 
 `public void GlobalChatLeave()`
 
@@ -866,7 +884,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `id`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:241`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:246`.
 
 `public int IsMovable(int id)`
 
@@ -897,7 +915,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:869`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:890`.
 
 `public int IsTargeting()`
 
@@ -924,7 +942,7 @@ Verifica le condizioni seguenti e restituisce il risultato mostrato.
 
 **Parametri:** `fileName`, `arguments`, `workingDirectory`, `hidden`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1709`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1914`.
 
 `public int Launch(string fileName, string arguments, string workingDirectory, bool hidden)`
 
@@ -1016,7 +1034,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:159`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:164`.
 
 `public int MaxStamina`
 
@@ -1043,7 +1061,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:634`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:639`.
 
 `public int Picking()`
 
@@ -1070,7 +1088,7 @@ Esegue le chiamate e le modifiche di stato mostrate.
 
 **Parametri:** `sound`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1675`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1880`.
 
 `public void PlaySound(int sound)`
 
@@ -1096,7 +1114,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:174`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:179`.
 
 `public string ProfileName`
 
@@ -1125,7 +1143,7 @@ Analizza o risolve l’argomento secondo le regole mostrate nel codice.
 
 **Parametri:** `range`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3761`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4007`.
 
 `private int ResolveFindRange(int range)`
 
@@ -1148,7 +1166,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:180`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:185`.
 
 `public string RuntimeProductName`
 
@@ -1169,7 +1187,7 @@ Esegue le chiamate e le modifiche di stato mostrate.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3664`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3910`.
 
 `public void SaveHotkeys()`
 
@@ -1194,7 +1212,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3925`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4171`.
 
 `private List<Gump> ServerGumpsUnsafe()`
 
@@ -1217,7 +1235,7 @@ Esegue le chiamate e le modifiche di stato mostrate.
 
 **Parametri:** `message`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1823`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2028`.
 
 `public void ServerPrint(string message)`
 
@@ -1241,7 +1259,7 @@ Esegue le chiamate e le modifiche di stato mostrate.
 
 **Parametri:** `value`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:204`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:209`.
 
 `public void SetDropDelay(int value)`
 
@@ -1262,7 +1280,7 @@ Verifica le condizioni seguenti e restituisce il risultato mostrato.
 
 **Parametri:** `direction`, `running`, `timeoutMs`, `queue`, `waitForAck`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3202`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3448`.
 
 `public int StepControlled(int direction, bool running, int timeoutMs, bool queue, bool waitForAck)`
 
@@ -1371,7 +1389,7 @@ Esegue le chiamate e le modifiche di stato mostrate.
 
 **Parametri:** `targetKey`, `serial`, `targetType`, `type`, `x`, `y`, `z`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:839`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:860`.
 
 `public void Target(int targetKey, int serial, int targetType, int type, int x, int y, int z)`
 
@@ -1455,7 +1473,7 @@ Esegue le chiamate e le modifiche di stato mostrate.
 
 **Parametri:** `id`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:832`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:853`.
 
 `public void TargetToObject(int id)`
 
@@ -1480,7 +1498,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `gumpId`, `identifier`, `key`, `state`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2950`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3155`.
 
 `public int TrySetGumpValue(int gumpId, string identifier, int key, string state)`
 
@@ -1510,7 +1528,7 @@ Esegue le chiamate e le modifiche di stato mostrate.
 
 **Parametri:** `id`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2705`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2910`.
 
 `public void Unignore(int id)`
 
@@ -1531,7 +1549,7 @@ Verifica le condizioni seguenti e restituisce il risultato mostrato.
 
 **Parametri:** `maxWaitMs`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:911`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:932`.
 
 `public int WaitForClientTargetResponse(int maxWaitMs)`
 
@@ -1577,7 +1595,7 @@ Verifica le condizioni seguenti e restituisce il risultato mostrato.
 
 **Parametri:** `maxWaitMs`
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:870`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:891`.
 
 `public int WaitUntilTargeting(int maxWaitMs)`
 
@@ -1624,7 +1642,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:674`.
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:679`.
 
 `public int WaitingMenu()`
 
@@ -1771,7 +1789,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3772`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3872`.
 
 `public int AlwaysRun()`
 
@@ -1797,7 +1815,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `group`, `tileId`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2377`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2402`.
 
 `private InjectionValue BuildTileData(int group, int tileId)`
 
@@ -1855,7 +1873,7 @@ Verifica le condizioni seguenti e restituisce il risultato mostrato.
 
 **Parametri:** `values`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4916`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5016`.
 
 `private InjectionValue CompactGetMobiles(InjectionValue[] values)`
 
@@ -1922,7 +1940,7 @@ Verifica le condizioni seguenti e restituisce il risultato mostrato.
 
 **Parametri:** `values`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2219`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2244`.
 
 `private int CompactNewMoveXY(InjectionValue[] values)`
 
@@ -2007,7 +2025,7 @@ Verifica le condizioni seguenti e restituisce il risultato mostrato.
 
 **Parametri:** `skillName`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6586`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6686`.
 
 `private int? ConvertSkillName(string skillName)`
 
@@ -2311,10 +2329,7 @@ Codice interno di implementazione; non è uno script autonomo.
 
 ```csharp INTERNALIMPLEMENTATION
 case "getglobal":
-
-                    return new InjectionValue(state.GlobalVariables.TryGetValue(Text(0) + "\u001F" + Text(1), out string globalValue)
-
-                        ? globalValue : string.Empty);
+    return new InjectionValue(globals.GetGlobal(Text(0) + "\u001F" + Text(1)));
 ```
 
 <a id="helper-af1b3c5f8d25a804"></a>
@@ -3124,7 +3139,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `stateFilter`, `rangeFilter`, `verticalFilter`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3661`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3761`.
 
 `public int FindMobile(InjectionValue stateFilter, InjectionValue rangeFilter, InjectionValue verticalFilter)`
 
@@ -3152,7 +3167,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `index`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3285`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3385`.
 
 `public InjectionValue GListPosValue(int index)`
 
@@ -3173,7 +3188,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3618`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3718`.
 
 `public string GetColor()`
 
@@ -3200,7 +3215,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `id`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3571`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3671`.
 
 `public int GetDistance(string id)`
 
@@ -3227,7 +3242,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3226`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3326`.
 
 `public int GetGumpCount()`
 
@@ -3253,7 +3268,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `x`, `y`, `map`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6191`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6291`.
 
 `public InjectionValue GetLandTileAt(InjectionValue x, InjectionValue y, InjectionValue map)`
 
@@ -3299,7 +3314,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6277`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6377`.
 
 `public InjectionValue GetUserStatics()`
 
@@ -3332,7 +3347,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5895`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5995`.
 
 `public InjectionValue GetWeaponAbilities()`
 
@@ -3358,7 +3373,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `id`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3781`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3881`.
 
 `public int GetYellowBar(InjectionValue id)`
 
@@ -3385,7 +3400,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `value`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3786`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3886`.
 
 `public int Hex2Int(InjectionValue value)`
 
@@ -3409,31 +3424,41 @@ public int Hex2Int(InjectionValue value) => NumberConversions.ToInt(value);
 
 Esegue le chiamate e le modifiche di stato mostrate.
 
-**Parametri:** `gump`
+**Parametri:** `InjectionValue gump`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3203`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3297`.
 
-`public void InfoGump(InjectionValue gump)`
+`public string InfoGump(InjectionValue gump)`
 
-**Risultato:** `void`.
-
-**Chiamate:** `bridge.ShowGumpInspector`, `NumberConversions.ToInt`.
+**Risultato:** `string`.
 
 **Chiamate:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowGumpInspector`](IT-Runtime-Helpers-B#helper-b1c7dda230ac9f72): `bridge.ShowGumpInspector(NumberConversions.ToInt(gump))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(gump)`.
+
+- `NumberConversions.ToInt`
+- `bridge.GetGumpInspectorText`
+- `document.StartsWith`
+- `bridge.ShowGumpInspector`
 
 Codice interno di implementazione; non è uno script autonomo.
 
 ```csharp INTERNALIMPLEMENTATION
-public void InfoGump(InjectionValue gump)
+public string InfoGump(InjectionValue gump)
 
         {
 
-            bridge.ShowGumpInspector(NumberConversions.ToInt(gump));
+            int id = NumberConversions.ToInt(gump);
+
+            string document = bridge.GetGumpInspectorText(id);
+
+            if (!document.StartsWith("UO.InfoGump:", StringComparison.Ordinal))
+
+                bridge.ShowGumpInspector(id);
+
+            return document;
 
         }
 ```
+
 
 <a id="helper-a7aa0244cda16d72"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.LastTargetX`
@@ -3442,7 +3467,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3795`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3895`.
 
 `public int LastTargetX()`
 
@@ -3469,7 +3494,7 @@ Verifica le condizioni seguenti e restituisce il risultato mostrato.
 
 **Parametri:** `index`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4328`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4428`.
 
 `public int LastTile(InjectionValue index)`
 
@@ -3514,7 +3539,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3769`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3869`.
 
 `public int Poisoned()`
 
@@ -3541,7 +3566,7 @@ Esegue le chiamate e le modifiche di stato mostrate.
 
 **Parametri:** `key`, `count`, `delay`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5275`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5375`.
 
 `public void Press(int key, int count, int delay)`
 
@@ -3565,7 +3590,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `max`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5940`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6040`.
 
 `public int Random(int max)`
 
@@ -3594,7 +3619,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3904`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4004`.
 
 `private InjectionValue ReadGoldValue()`
 
@@ -3632,7 +3657,7 @@ Esegue le chiamate e le modifiche di stato mostrate.
 
 **Parametri:** `reply`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6340`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6440`.
 
 `public void SendShopReply(InjectionValue reply)`
 
@@ -3657,7 +3682,7 @@ Esegue le chiamate e le modifiche di stato mostrate.
 
 **Parametri:** `name`, `valueStr`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3553`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3653`.
 
 `public void Set(string name, string valueStr)`
 
@@ -3690,7 +3715,7 @@ Esegue le chiamate e le modifiche di stato mostrate.
 
 **Parametri:** `number`, `value`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3791`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3891`.
 
 `public void SetEasyUO(InjectionValue number, InjectionValue value)`
 
@@ -3718,7 +3743,7 @@ Esegue le chiamate e le modifiche di stato mostrate.
 
 **Parametri:** `gumpId`, `identifier`, `key`, `stateValue`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3240`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3340`.
 
 `public void SetGump(InjectionValue gumpId, InjectionValue identifier, InjectionValue key, InjectionValue stateValue)`
 
@@ -3748,7 +3773,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** Nessun parametro.
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5933`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6033`.
 
 `public int Time()`
 
@@ -3777,7 +3802,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `windowIndex`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3291`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3391`.
 
 `public string TradeName(InjectionValue windowIndex)`
 
@@ -3804,7 +3829,7 @@ Verifica le condizioni seguenti e restituisce il risultato mostrato.
 
 **Parametri:** `field`, `value`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2758`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2784`.
 
 `private static bool TryDeserializeRecordedValue(string field, out InjectionValue value)`
 
@@ -3907,7 +3932,7 @@ Restituisce il valore dell’espressione seguente.
 
 **Parametri:** `layer`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5716`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5816`.
 
 `public int Unequip(string layer)`
 
@@ -4036,7 +4061,7 @@ Verifica le condizioni seguenti e restituisce il risultato mostrato.
 
 **Parametri:** `arguments`, `systemOnly`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2485`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2510`.
 
 `private InjectionValue WaitJournalLine(InjectionValue[] arguments, bool systemOnly)`
 
@@ -4124,7 +4149,7 @@ Esegue le chiamate e le modifiche di stato mostrate.
 
 **Parametri:** `type`, `x`, `y`, `z`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4205`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4305`.
 
 `public void WaitTargetTile(InjectionValue type, InjectionValue x, InjectionValue y, InjectionValue z)`
 
@@ -4161,7 +4186,7 @@ Esegue le chiamate e le modifiche di stato mostrate.
 
 **Parametri:** `startTime`, `maxDelay`, `text`, `equals`, `ignoreCase`, `skillNameOrObjectId`
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5423`.
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5523`.
 
 `public void WaitingForJournalText(int startTime, int maxDelay, string text, int equals, int ignoreCase, InjectionValue skillNameOrObjectId)`
 
@@ -4498,4 +4523,63 @@ Codice interno di implementazione; non è uno script autonomo.
 
 ```csharp INTERNALIMPLEMENTATION
 () => getter(bridge.Self)
+```
+
+<a id="helper-a777730657afb62d"></a>
+## `ClassicUO.Game.Managers.NativeMountController.Clear`
+
+Esegue le chiamate e le modifiche di stato mostrate.
+
+**Parametri:** `Nessun parametro.`
+
+**Origine:** `Project_Full/src/ClassicUO.Client/Game/Managers/NativeMountController.cs:18`.
+
+`internal void Clear()`
+
+**Risultato:** `void`.
+
+**Chiamate:**
+
+—
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+internal void Clear()
+        {
+            _pendingPlayer = null;
+            _pendingLayer = 0;
+            _pendingUntil = 0;
+        }
+```
+
+<a id="helper-a3b47afdacf8e42b"></a>
+## `InjectionScript.Runtime.State.SharedGlobalStore.Snapshot`
+
+Esegue le chiamate e le modifiche di stato mostrate.
+
+**Parametri:** `Nessun parametro.`
+
+**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/State/Globals.cs:114`.
+
+`public Dictionary<string, string> Snapshot()`
+
+**Risultato:** `Dictionary<string, string>`.
+
+**Chiamate:**
+
+- `WithLock`
+
+Codice interno di implementazione; non è uno script autonomo.
+
+```csharp INTERNALIMPLEMENTATION
+public Dictionary<string, string> Snapshot()
+
+        {
+
+            if (filePath == null) { lock (memoryLock) return new Dictionary<string, string>(memory, StringComparer.Ordinal); }
+
+            return WithLock(Read);
+
+        }
 ```

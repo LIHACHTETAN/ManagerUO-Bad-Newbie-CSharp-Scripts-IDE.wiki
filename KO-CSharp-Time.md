@@ -46,4 +46,3 @@ UO.Print($"UTC: {now:O}; interval: {interval.TotalMilliseconds} ms");
 주기적 비동기 대기의 경우 `PeriodicTimer`가 있습니다. 스크립트가 완료되면 타이머를 해제하고 `Cancellation`를 `WaitForNextTickAsync`로 전송합니다. 대본의 일시 정지와 실시간의 흐름은 서로 다른 것입니다.
 
 공식 문서: [날짜, 시간, 간격 및 타이머 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/task-asynchronous-programming-model).
-

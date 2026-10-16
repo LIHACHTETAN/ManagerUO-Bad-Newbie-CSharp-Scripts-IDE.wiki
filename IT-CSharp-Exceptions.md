@@ -58,4 +58,3 @@ UO.Print(RequirePositive(3).ToString());
 Non intercettare la cancellazione senza l'intenzione di terminare la sceneggiatura. La pulizia dovrebbe liberare le proprie risorse; una chiamata di gioco annullata a `finally` può generare nuovamente un'eccezione. L'errore di compilazione viene rilevato prima dell'esecuzione e non è un errore normale all'interno di `try` il codice in esecuzione.
 
 Documentazione ufficiale: [Eccezioni, prova/cattura/finalmente e lancia - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/).
-

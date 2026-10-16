@@ -346,212 +346,109 @@ public int MaxWeight() => bridge.MaxWeight;
 <a name="uo-mount"></a>
 ## UO.Mount
 
-[Українська](UO-Topic-character-Part-4#uo-mount) · [Русский](RU-UO-Topic-character-Part-4#uo-mount) · [English](EN-UO-Topic-character-Part-4#uo-mount) · [Deutsch](DE-UO-Topic-character-Part-4#uo-mount) · [Français](FR-UO-Topic-character-Part-4#uo-mount) · [Italiano](IT-UO-Topic-character-Part-4#uo-mount) · [Español](ES-UO-Topic-character-Part-4#uo-mount) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-mount) · [日本語](JA-UO-Topic-character-Part-4#uo-mount) · [한국어](KO-UO-Topic-character-Part-4#uo-mount)
-
-<a name="uo-mount-c-сигнатуры"></a>
-### C#-сигнатуры
+## Сигнатуры C#
 
 ```csharp
-void UO.Mount();
-void UO.Mount(object? mount);
+int UO.Mount();
+int UO.Mount(object? mount);
 ```
 
-Запрашивает посадку на выбранное верховое животное/предмет.
+### Поведение и результат
 
-<a name="uo-mount-параметры"></a>
+Mount и Dismount отправляют протокольный запрос использования объекта без ручного двойного клика и без превращения действия в атаку в war mode. Результат int — текущий serial предмета слоя Mount, а не признак успеха. Ответ сервера асинхронен: после Mount результат ещё может быть 0, а Dismount может вернуть serial до подтверждения снятия. Проверяйте ObjAtLayer("Mount") после ответа сервера.
+
 ### Параметры
 
-- `mount` — Необязательный serial цели. Без аргумента берётся LastTarget. Это ID, не graphic/type. Живой mobile должен быть загружен и находиться не дальше одной клетки; предмет должен находиться в инвентаре персонажа (например, ethereal mount). Произвольный предмет в инвентаре не становится ездовым: решает сервер.
+- `mount` — Серийный номер ездового существа; без параметра — последний target.
 
+Каждый блок — полный отдельный .csx. Замените демонстрационные serial, type и координаты своими. Параметры идут в порядке сигнатуры; именованные параметры C# позволяют явно указать их назначение.
+
+### Команды чата
+
+```text
+#mount 0x00001234
+#mount
+```
+
+### Самостоятельные примеры C#
+
+Каждый блок — полный отдельный .csx. Замените демонстрационные serial, type и координаты своими. Параметры идут в порядке сигнатуры; именованные параметры C# позволяют явно указать их назначение.
+
+### 1
+
+```csharp
+int mountLayerSerial = UO.Mount(0x00001234);
+UO.Print(UO.Int2Hex(mountLayerSerial));
+```
+
+### 2
+
+```csharp
+int currentSerial = UO.Mount();
+UO.Print(UO.Int2Hex(currentSerial));
+```
+
+### 3
+
+```csharp
+UO.Mount(0x00001234);
+for (int attempt = 0; attempt < 40; attempt++)
+{
+    var serial = UO.ObjAtLayer("Mount");
+    if (Convert.ToString(serial) != "0" && Convert.ToString(serial) != "0x00000000")
+    {
+        UO.Print(Convert.ToString(serial));
+        break;
+    }
+    await WaitAsync(50);
+}
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        int mountLayerSerial = api.Mount(0x00001234);
+        api.Print(api.Int2Hex(mountLayerSerial));
+    }
+}
+```
+
+### Внутренние вызовы
+
+```text
+CSharpGameApi.Mount
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.Mount
+```
+
+```text
+ClassicUOInjectionApiBridge -> NativeMountController.Request
+  -> OutgoingPackets.Send_UseObjectRequest (0x06)
+  -> MountedLayerSerialUnsafe -> Player.FindItemByLayer(Layer.Mount)
+```
+
+### Источники
+
+[ClassicUO](https://github.com/ClassicUO/ClassicUO/blob/main/src/ClassicUO.Client/Network/OutgoingPackets.cs) · [ServUO BaseMount](https://github.com/ServUO/ServUO/blob/pub57/Scripts/Mobiles/Normal/BaseMount.cs)
+
+<a name="uo-mount-c-сигнатуры"></a>
+<a name="uo-mount-параметры"></a>
 <a name="uo-mount-возвращает"></a>
-### Возвращает
-
-void — возвращаемого значения нет. Вызывайте отдельной строкой, не сравнивайте результат с 1/true. Проверяйте слой 25 после ответа сервера.
-
 <a name="uo-mount-поведение"></a>
-### Поведение
-
-- Команда отправляет запрос использования объекта протокола UO (0x06), без эмуляции мыши. Она обходит общий обработчик double-click интерфейса: в war mode запрос не заменяется атакой.
-- Состояние верхового животного читается из слоя 25. Оно меняется после данных сервера; возврат из команды не подтверждает завершение посадки/спешивания.
-- Повторные mount/dismount запросы временно объединяются: до изменения слоя, смены персонажа или истечения 5 секунд новый запрос не отправляется. Это защищает от дублирования между скриптами.
-- При отсутствии персонажа, вне игры или для мёртвого персонажа запрос не отправляется. Окончательные правила владения, доступности и посадки определяет сервер.
-- Если персонаж уже верхом, цель равна 0/self, уничтожена, мертва или недоступна по указанным условиям, запрос не отправляется. Предмет на земле отвергается.
-
 <a name="uo-mount-самостоятельные-c-скрипты"></a>
-### Самостоятельные C#-скрипты
-
-Каждый пример можно сохранить отдельным файлом `.csx` и запускать в IDE. Объект `UO` и функции ожидания предоставляет host текущей игровой сессии. Демонстрационные serial, имена, координаты и адреса замените своими.
-
 <a name="uo-mount-простой-пример"></a>
-#### Простой пример
-
-Выполните этот код как отдельный файл `.csx`. Аргументы видны прямо в вызове; демонстрационные имена, serial и адреса замените своими.
-
-Команда вызывается отдельной строкой. Сообщение перед ней показывает начало вызова, а не подтверждение действия сервера.
-
-```csharp
-UO.Print("Calling UO.Mount");
-UO.Mount();
-```
-
 <a name="uo-mount-1-посадка-на-lasttarget-без-параметров--прямой-скрипт"></a>
-#### 1. Посадка на lasttarget без параметров — прямой скрипт
-
-**Параметры и ход выполнения:**
-
-- Аргументов нет: используется LastTarget. Print не подтверждает согласие сервера.
-
-```csharp
-if (Truth(UO.GetSerial("lasttarget") == "0x00000000"))
-{
-    UO.Print("Mount target not selected");
-    return null;
-}
-UO.Mount();
-UO.Print("Mount request processed locally");
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
 <a name="uo-mount-2-передать-явный-id-и-проверить-слой--функция-сценария"></a>
-#### 2. Передать явный ID и проверить слой — функция сценария
-
-**Параметры и ход выполнения:**
-
-- mount=target, номер 25 относится к слою собственного персонажа. Если уже верхом, новый запрос не требуется.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    var target = UO.GetSerial("lasttarget");
-    if (Truth(target == "0x00000000"))
-    {
-        return null;
-    }
-
-    if (Truth(UO.ObjAtLayer(25) == 0))
-    {
-        UO.Mount(target);
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
 <a name="uo-mount-3-полная-функция-с-ограниченным-ожиданием--класс-сценария"></a>
-#### 3. Полная функция с ограниченным ожиданием — класс сценария
-
-**Параметры и ход выполнения:**
-
-- target — ID цели. Один запрос, затем до 20 ожиданий по 50 мс. true/false возвращает наш helper, сама UO.Mount возвращает Unit.
-- false означает, что слой не появился за этот срок; запоздалый ответ сервера всё ещё возможен.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var mounted = await TryMount("lasttarget");
-        UO.Print("Mounted within one second: " + Convert.ToString(mounted));
-        return null;
-    }
-
-    async Task<dynamic> TryMount(dynamic target)
-    {
-        if (Truth(UO.ObjAtLayer(25) != 0))
-        {
-            return true;
-        }
-
-        if (Truth(target == "0x00000000"))
-        {
-            return false;
-        }
-
-        UO.Mount(target);
-        var attempts = 0;
-        while (Truth(attempts < 20))
-        {
-            if (Truth(UO.ObjAtLayer(25) != 0))
-            {
-                return true;
-            }
-
-            await Delay(50);
-            attempts = attempts + 1;
-        }
-
-        return false;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-mount-реализация-команды"></a>
-### Реализация команды
-
-C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
-
 <a name="uo-mount-uomount--uomount"></a>
-#### `UO.Mount()` — `UO.Mount()`
-
-**Параметры:** Параметров нет.
-
-**Результат:** `void` / `Unit`.
-
-**При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](RU-Runtime-Helpers-9#helper-94b034284585be47).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Mount`](RU-Runtime-Helpers-C#helper-c158e4d8b9491df4): `bridge.Mount(Arg(0, bridge.LastTarget))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](RU-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](RU-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
-
-Внутренний код реализации, не самостоятельный скрипт.
-
-```csharp INTERNALIMPLEMENTATION
-case "mount": bridge.Mount(Arg(0, bridge.LastTarget)); break;
-```
-
 <a name="uo-mount-uomountmount--uomountany"></a>
-#### `UO.Mount(mount)` — `UO.Mount(Any)`
-
-**Параметры:** `mount` (Any)
-
-**Результат:** `void` / `Unit`.
-
-**При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](RU-Runtime-Helpers-9#helper-94b034284585be47).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Mount`](RU-Runtime-Helpers-C#helper-c158e4d8b9491df4): `bridge.Mount(Arg(0, bridge.LastTarget))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](RU-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](RU-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
-
-Внутренний код реализации, не самостоятельный скрипт.
-
-```csharp INTERNALIMPLEMENTATION
-case "mount": bridge.Mount(Arg(0, bridge.LastTarget)); break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 

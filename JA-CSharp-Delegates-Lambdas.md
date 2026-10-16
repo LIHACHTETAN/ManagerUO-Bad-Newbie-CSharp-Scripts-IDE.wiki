@@ -47,4 +47,3 @@ UO.Print($"Count={count}");
 メソッドの署名がデリゲートと一致する場合、メソッドをメソッド グループとして渡すことができます。 `static`-lambda はローカル コンテキストをキャプチャしません。タスクを返すラムダの場合は、`Func<Task>` または `Func<T,Task>` を使用してタスクを待ちます。 `async void` は、`void` を必要とするイベント ハンドラーに任せられます。
 
 公式ドキュメント: [デリゲート、ラムダ、クロージャ - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions)。
-

@@ -1288,966 +1288,495 @@ case "help": SystemMessage("C# Scripts IDE: use UO.* in scripts or the configure
 <a name="uo-info"></a>
 ## UO.Info
 
-[Українська](UO-Topic-diagnostics-introspection#uo-info) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-info) · [English](EN-UO-Topic-diagnostics-introspection#uo-info) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-info) · [Français](FR-UO-Topic-diagnostics-introspection#uo-info) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-info) · [Español](ES-UO-Topic-diagnostics-introspection#uo-info) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-info) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-info) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-info)
-
-<a name="uo-info-c-시그니처"></a>
-### C# 시그니처
+## C# 시그니처
 
 ```csharp
-void UO.Info();
-void UO.Info(object? @object);
+string UO.Info();
+string UO.Info(object? serial);
+string UO.Info(object? type, object? x, object? y);
+string UO.Info(object? type, object? x, object? y, object? z);
 ```
 
-로드된 아이템이나 캐릭터에 대한 정보를 표시합니다: serial, graphic/type, 색상, 객체의 좌표 및 속성.
+### 동작 및 반환값
 
-<a name="uo-info-매개변수"></a>
+Info 쿼리는 데이터를 스크립트에 반환하며 게임 창이 열려 있으면 필드 이름과 값을 분리한 표도 엽니다. 구분선, 선택, Ctrl+C와 스크롤을 지원합니다. 그래픽 창이 없으면 GUI를 만들지 않습니다. 클라이언트가 아는 정보만 제공하며 서버의 비공개 상태는 조회할 수 없습니다.
+
+Info는 아이템이나 캐릭터, InfoTile은 지형과 정적 개체, InfoGump는 지정 서버 창, InfoGumps는 활성 서버 창 목록을 조사합니다. Info와 InfoTile에 인수가 없으면 그래픽 대상 커서를 요청합니다. 창이 없으면 serial 또는 좌표를 지정하세요. 인수 없는 반환 문자열은 대상 선택 안내입니다.
+
 ### 매개변수
 
-- `object` — 특정 항목/문자의 일련번호: 숫자, 16진수/10진수 문자열, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus 또는 저장된 이름 AddObject. 이것은 type이 아닙니다. 개체를 로드해야 합니다. 작업 전에 Exists를 확인하세요. 인수 없는 형식의 일반 절차에서는 lasttarget를 사용합니다. 대화형 명령은 마우스로 개체를 선택하라는 메시지를 표시합니다.
+- `serial` — 객체 시리얼 번호 또는 저장된 별칭.
+- `type` — 아이템 그래픽 ID. -1은 지정 위치의 모든 종류와 일치.
+- `x` — 월드 X 좌표.
+- `y` — 월드 Y 좌표.
+- `z` — Z 높이. 짧은 형식은 0 사용.
 
+접두사는 C# Scripts IDE에서 설정하며 #은 예시입니다. 인수는 공백으로 구분하고 따옴표 안의 텍스트는 하나의 인수입니다. id는 serial, type은 graphic입니다. xy x y [z]는 해당 위치의 첫 로드 개체, type만 쓰면 첫 일치 개체를 선택합니다. InfoTile(x,y,map)의 세 번째 인수는 Z가 아니라 지도입니다.
+
+### 채팅 명령
+
+```text
+#info
+#UO.Info id 0x40001234
+#info type 0x0EED
+#info xy 1450 1690
+#info type 0x0EED xy 1450 1690 0
+```
+
+### 완전한 C# 예제
+
+각 코드 블록은 완전한 독립 .csx입니다. 예시 serial, type과 좌표를 바꾸세요. 인수 순서와 C# 명명된 인수는 시그니처를 따릅니다.
+
+### 1
+
+```csharp
+string report = UO.Info(0x40001234);
+UO.Print(report);
+```
+
+### 2
+
+```csharp
+string InspectSelf() => UO.Info("self");
+UO.Print(InspectSelf());
+```
+
+### 3
+
+```csharp
+foreach (int serial in new[] { 0x40001234, 0x40005678 })
+{
+    string report = UO.Info(serial);
+    UO.Print(report);
+}
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        string report = api.Info(0x40001234);
+        api.Print(report);
+    }
+}
+```
+
+### 내부 호출
+
+```text
+CSharpGameApi.Info
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.Info
+```
+
+```text
+ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+
+<a name="uo-info-c-시그니처"></a>
+<a name="uo-info-매개변수"></a>
 <a name="uo-info-반환값"></a>
-### 반환값
-
-void - 반환 값이 없습니다. 결과는 serial, graphic/type, 수량 또는 true/false로 할당될 수 없습니다. 정보는 스크립트로 반환되지 않고 인터페이스/로그로 출력됩니다.
-
 <a name="uo-info-동작"></a>
-### 동작
-
-- 개체 유형에 따라 추가 필드가 결정됩니다. 항목에는 컨테이너, 레이어, 금액이 있습니다. 캐릭터는 HP/Mana/Stamina, 악명 및 기타 상태를 갖습니다. 접근할 수 없는 개체는 다른 개체에 대한 정보가 아닌 메시지를 제공합니다.
-- Info는 객체를 나타냅니다. InfoGump/InfoGumps - 서버 창으로, InfoTile - 지상/고정으로.
-
 <a name="uo-info-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
 <a name="uo-info-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
-
-```csharp
-UO.Print("Calling UO.Info");
-UO.Info();
-```
-
 <a name="uo-info-1-스크립트에서-자신에-대한-정보---직접-스크립트"></a>
-#### 1. 스크립트에서 자신에 대한 정보 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- object=self - 자신의 캐릭터.
-- 텍스트가 저널로 출력됩니다. Info에는 반환 문자열이 없습니다.
-
-```csharp
-UO.Info("self");
-```
-
 <a name="uo-info-2-명명된-개체-확인---스크립트-기능"></a>
-#### 2. 명명된 개체 확인 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 가슴은 AddObject를 통해 지정되어야 합니다. 가슴의 serial 입니다.
-- Exists는 누락된 개체에 대한 정보를 요청하는 것을 방지합니다.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    if (Truth(UO.Exists("chest")))
-    {
-        UO.Info("chest");
-    }
-    else
-    {
-        UO.Print("Chest is not loaded");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
 <a name="uo-info-3-마지막-타겟과-별도의-독서-type---시나리오-수업"></a>
-#### 3. 마지막 타겟과 별도의 독서 type - 시나리오 수업
-
-**매개변수와 실행 흐름:**
-
-- 이 절차에서 Info()는 lasttarget을 선택합니다.
-- GetGraphic는 숫자 graphic/type를 별도로 반환합니다. Info 자체는 아무것도 반환하지 않습니다.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        if (Truth(UO.Exists("lasttarget")))
-        {
-            UO.Info();
-            var graphic = UO.GetGraphic("lasttarget");
-            UO.Print(UO.Int2Hex(graphic));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-info-명령-구현"></a>
-### 명령 구현
-
-C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
-
 <a name="uo-info-uoinfo--uoinfo"></a>
-#### `UO.Info()` — `UO.Info()`
-
-**매개변수:** 매개변수가 없습니다.
-
-**결과:** `void` / `Unit`.
-
-**호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-5#helper-54cae32392deeaea).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveObjectInfoTarget`](KO-Runtime-Helpers-D#helper-d3d5c7d77981178f): `bridge.RequestInteractiveObjectInfoTarget()`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetObjectInfoText(id))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetObjectInfoText`](KO-Runtime-Helpers-5#helper-5cb77a1da579a5be): `bridge.GetObjectInfoText(id)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](KO-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-case "info":
-
-                {
-
-                    if (arguments.Length == 0 && bridge.RequestInteractiveObjectInfoTarget() != 0)
-
-                        break;
-
-                    int id = Arg(0, bridge.LastTarget);
-
-                    SystemMessage(bridge.GetObjectInfoText(id));
-
-                    break;
-
-                }
-```
-
 <a name="uo-info-uoinfoobject--uoinfoany"></a>
-#### `UO.Info(object)` — `UO.Info(Any)`
-
-**매개변수:** `object` (Any)
-
-**결과:** `void` / `Unit`.
-
-**호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-5#helper-54cae32392deeaea).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveObjectInfoTarget`](KO-Runtime-Helpers-D#helper-d3d5c7d77981178f): `bridge.RequestInteractiveObjectInfoTarget()`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetObjectInfoText(id))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetObjectInfoText`](KO-Runtime-Helpers-5#helper-5cb77a1da579a5be): `bridge.GetObjectInfoText(id)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](KO-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-case "info":
-
-                {
-
-                    if (arguments.Length == 0 && bridge.RequestInteractiveObjectInfoTarget() != 0)
-
-                        break;
-
-                    int id = Arg(0, bridge.LastTarget);
-
-                    SystemMessage(bridge.GetObjectInfoText(id));
-
-                    break;
-
-                }
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
 <a name="uo-infocolor"></a>
 ## UO.InfoColor
 
-[Українська](UO-Topic-diagnostics-introspection#uo-infocolor) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-infocolor) · [English](EN-UO-Topic-diagnostics-introspection#uo-infocolor) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-infocolor) · [Français](FR-UO-Topic-diagnostics-introspection#uo-infocolor) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-infocolor) · [Español](ES-UO-Topic-diagnostics-introspection#uo-infocolor) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-infocolor) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-infocolor) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-infocolor)
-
-<a name="uo-infocolor-c-시그니처"></a>
-### C# 시그니처
+## C# 시그니처
 
 ```csharp
-void UO.InfoColor();
-void UO.InfoColor(object? @object);
+string UO.InfoColor();
+string UO.InfoColor(object? serial);
 ```
 
-알려진 hue 객체를 인쇄합니다.
+### 동작 및 반환값
 
-<a name="uo-infocolor-매개변수"></a>
+Info 쿼리는 데이터를 스크립트에 반환하며 게임 창이 열려 있으면 필드 이름과 값을 분리한 표도 엽니다. 구분선, 선택, Ctrl+C와 스크롤을 지원합니다. 그래픽 창이 없으면 GUI를 만들지 않습니다. 클라이언트가 아는 정보만 제공하며 서버의 비공개 상태는 조회할 수 없습니다.
+
+Info는 아이템이나 캐릭터, InfoTile은 지형과 정적 개체, InfoGump는 지정 서버 창, InfoGumps는 활성 서버 창 목록을 조사합니다. Info와 InfoTile에 인수가 없으면 그래픽 대상 커서를 요청합니다. 창이 없으면 serial 또는 좌표를 지정하세요. 인수 없는 반환 문자열은 대상 선택 안내입니다.
+
 ### 매개변수
 
-- `object` - 선택사항 serial/별칭. 인수 없음 - 브리지.LastTarget, self 아님.
+- `serial` — 객체 시리얼 번호 또는 저장된 별칭.
 
+접두사는 C# Scripts IDE에서 설정하며 #은 예시입니다. 인수는 공백으로 구분하고 따옴표 안의 텍스트는 하나의 인수입니다. id는 serial, type은 graphic입니다. xy x y [z]는 해당 위치의 첫 로드 개체, type만 쓰면 첫 일치 개체를 선택합니다. InfoTile(x,y,map)의 세 번째 인수는 Z가 아니라 지도입니다.
+
+### 채팅 명령
+
+```text
+#infocolor 0x40001234
+```
+
+### 완전한 C# 예제
+
+각 코드 블록은 완전한 독립 .csx입니다. 예시 serial, type과 좌표를 바꾸세요. 인수 순서와 C# 명명된 인수는 시그니처를 따릅니다.
+
+### 1
+
+```csharp
+UO.Print(UO.InfoColor(0x40001234));
+```
+
+### 2
+
+```csharp
+string report = UO.InfoColor();
+UO.Print(report);
+```
+
+### 3
+
+```csharp
+foreach (int serial in new[] { 0x40001234, 0x40005678 })
+    UO.Print(UO.InfoColor(serial));
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        api.Print(api.InfoColor(0x40001234));
+    }
+}
+```
+
+### 내부 호출
+
+```text
+CSharpGameApi.InfoColor
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.InfoColor
+```
+
+```text
+ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+
+<a name="uo-infocolor-c-시그니처"></a>
+<a name="uo-infocolor-매개변수"></a>
 <a name="uo-infocolor-반환값"></a>
-### 반환값
-
-void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
-
 <a name="uo-infocolor-동작"></a>
-### 동작
-
-- ExecuteLegacyManualAlias는 브리지를 읽습니다.GetColor, X4에서 0x 형식을 지정하고 SystemMessage를 통해 출력합니다. int 값의 경우 GetColor를 사용하세요. 이 명령의 결과는 hue를 반환하지 않습니다.
-- 로컬 색상을 읽을 수 있습니다. 알 수 없는 개체는 브리지 규칙(보통 0)에 따라 GetColor 값을 제공합니다. null hue 자체는 객체가 없음을 증명하지 않습니다.
-
 <a name="uo-infocolor-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
 <a name="uo-infocolor-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
-
-```csharp
-UO.Print("Calling UO.InfoColor");
-UO.InfoColor();
-```
-
 <a name="uo-infocolor-1-직접-통화---직접-스크립트"></a>
-#### 1. 직접 통화 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 알려진 hue 객체를 인쇄합니다.
-
-```csharp
-UO.InfoColor();
-```
-
 <a name="uo-infocolor-2-명시적-옵션---스크립트-기능"></a>
-#### 2. 명시적 옵션 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- ExecuteLegacyManualAlias는 브리지를 읽습니다.GetColor, X4에서 0x 형식을 지정하고 SystemMessage를 통해 출력합니다. int 값의 경우 GetColor를 사용하세요. 이 명령의 결과는 hue를 반환하지 않습니다.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.InfoColor("self");
-    return null;
-}
-```
-
 <a name="uo-infocolor-3-전체-도우미-기능---스크립트-클래스"></a>
-#### 3. 전체 도우미 기능 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- 로컬 색상을 읽을 수 있습니다. 알 수 없는 개체는 브리지 규칙(보통 0)에 따라 GetColor 값을 제공합니다. null hue 자체는 객체가 없음을 증명하지 않습니다.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        if (Truth(UO.Exists("lasttarget")))
-        {
-            UO.InfoColor("lasttarget");
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-infocolor-명령-구현"></a>
-### 명령 구현
-
-C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
-
 <a name="uo-infocolor-uoinfocolor--uoinfocolor"></a>
-#### `UO.InfoColor()` — `UO.InfoColor()`
-
-**매개변수:** 매개변수가 없습니다.
-
-**결과:** `void` / `Unit`.
-
-**호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-0#helper-05c2dd646293f10e).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"0x{bridge.GetColor(Arg(0, bridge.LastTarget)):X4}")`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetColor`](KO-Runtime-Helpers-1#helper-1ed7aa08d9d714bb): `bridge.GetColor(Arg(0, bridge.LastTarget))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](KO-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-case "infocolor": SystemMessage($"0x{bridge.GetColor(Arg(0, bridge.LastTarget)):X4}"); break;
-```
-
 <a name="uo-infocolor-uoinfocolorobject--uoinfocolorany"></a>
-#### `UO.InfoColor(object)` — `UO.InfoColor(Any)`
-
-**매개변수:** `object` (Any)
-
-**결과:** `void` / `Unit`.
-
-**호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-0#helper-05c2dd646293f10e).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"0x{bridge.GetColor(Arg(0, bridge.LastTarget)):X4}")`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetColor`](KO-Runtime-Helpers-1#helper-1ed7aa08d9d714bb): `bridge.GetColor(Arg(0, bridge.LastTarget))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](KO-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-case "infocolor": SystemMessage($"0x{bridge.GetColor(Arg(0, bridge.LastTarget)):X4}"); break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
 <a name="uo-infogump"></a>
 ## UO.InfoGump
 
-[Українська](UO-Topic-diagnostics-introspection#uo-infogump) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-infogump) · [English](EN-UO-Topic-diagnostics-introspection#uo-infogump) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-infogump) · [Français](FR-UO-Topic-diagnostics-introspection#uo-infogump) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-infogump) · [Español](ES-UO-Topic-diagnostics-introspection#uo-infogump) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-infogump) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-infogump) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-infogump)
-
-<a name="uo-infogump-c-시그니처"></a>
-### C# 시그니처
+## C# 시그니처
 
 ```csharp
-void UO.InfoGump();
-void UO.InfoGump(object? gump);
+string UO.InfoGump();
+string UO.InfoGump(object? gump);
 ```
 
-서버 Gump의 자세한 텍스트 검사기를 엽니다.
+### 동작 및 반환값
 
-<a name="uo-infogump-매개변수"></a>
+Info 쿼리는 데이터를 스크립트에 반환하며 게임 창이 열려 있으면 필드 이름과 값을 분리한 표도 엽니다. 구분선, 선택, Ctrl+C와 스크롤을 지원합니다. 그래픽 창이 없으면 GUI를 만들지 않습니다. 클라이언트가 아는 정보만 제공하며 서버의 비공개 상태는 조회할 수 없습니다.
+
+InfoGump()와 InfoGump last / Info Gump Last Gump는 마지막 활성 서버 창을 읽습니다. 명시적 ID로 특정 창을 선택할 수 있습니다. 정보 창은 마지막 서버 gump를 대체하지 않습니다. InfoGumps는 목록을 반환하고 그래픽 창이 있으면 표로 표시합니다.
+
 ### 매개변수
 
-- `gump` - 선택적 창 선택기. int 또는 숫자 문자열: 먼저 정확한 GumpID/serial 일치를 찾은 다음 0와 색인을 찾습니다. -1은 이 스크립트에서 선택한 Gump이고, 없으면 현재 목록의 마지막 Gump입니다. 다른 부정 int은 32 비트 ID을 유지합니다. 이는 NumGump*의 엄격한 GumpIndex와 반대되는 선택기입니다.
+- `gump` — 서버 창 ID 또는 인덱스. -1은 마지막 활성 창.
 
+접두사는 C# Scripts IDE에서 설정하며 #은 예시입니다. 인수는 공백으로 구분하고 따옴표 안의 텍스트는 하나의 인수입니다. id는 serial, type은 graphic입니다. xy x y [z]는 해당 위치의 첫 로드 개체, type만 쓰면 첫 일치 개체를 선택합니다. InfoTile(x,y,map)의 세 번째 인수는 Z가 아니라 지도입니다.
+
+### 채팅 명령
+
+```text
+#infogump
+#infogump last
+#info gump last gump
+#infogump 0x12345678
+```
+
+### 완전한 C# 예제
+
+각 코드 블록은 완전한 독립 .csx입니다. 예시 serial, type과 좌표를 바꾸세요. 인수 순서와 C# 명명된 인수는 시그니처를 따릅니다.
+
+### 1
+
+```csharp
+string report = UO.InfoGump();
+UO.Print(report);
+```
+
+### 2
+
+```csharp
+UO.Print(UO.InfoGump(0x12345678));
+```
+
+### 3
+
+```csharp
+string ReadLatestWindow() => UO.InfoGump();
+UO.Print(ReadLatestWindow());
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        string report = api.InfoGump();
+        api.Print(report);
+    }
+}
+```
+
+### 내부 호출
+
+```text
+CSharpGameApi.InfoGump
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.InfoGump
+```
+
+```text
+ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+
+<a name="uo-infogump-c-시그니처"></a>
+<a name="uo-infogump-매개변수"></a>
 <a name="uo-infogump-반환값"></a>
-### 반환값
-
-void - 아무것도 반환하지 않습니다. 결과는 서버의 확인이나 bool로 해석되어서는 안 됩니다.
-
 <a name="uo-infogump-동작"></a>
-### 동작
-
-- 활성 서버 검프와 함께 작동합니다. 배낭, 지도, 설정 및 기타 로컬 창은 이 목록에 포함되지 않습니다. 한 번의 호출은 게임 스레드의 데이터를 읽습니다. 통화마다 목록의 상태가 다를 수 있습니다.
-- 검사기는 serial/GumpID, 위치, 크기, 페이지, 버튼 및 해당 ButtonID, 스위치, 입력 필드 및 컨트롤 트리를 표시합니다. 텍스트를 선택하고 복사할 수 있습니다.
-- InfoGump 인수가 없으면 선택한/마지막 창을 사용합니다. 인수가 없는 InfoGumps는 모든 창의 인덱스 테이블과 ID를 보여줍니다. 두 명령에 대한 인수는 하나의 창에 대한 자세한 검사기를 엽니다.
-- 세부 검사기를 열면 검사 중인 검프가 SendGumpSelect(buttonId)에 선택됩니다. 창이 없으면 메시지가 표시됩니다. 이는 bool를 반환하지 않습니다.
-
 <a name="uo-infogump-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
 <a name="uo-infogump-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
-
-```csharp
-UO.Print("Calling UO.InfoGump");
-UO.InfoGump();
-```
-
 <a name="uo-infogump-1-검사기-열기---직접-스크립트"></a>
-#### 1. 검사기 열기 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 인수가 없습니다. InfoGump는 선택한/마지막 창을 표시하고, InfoGumps는 창 목록을 표시합니다.
-
-```csharp
-UO.InfoGump();
-```
-
 <a name="uo-infogump-2-특정-id-탐색---스크립트-기능"></a>
-#### 2. 특정 ID 탐색 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 0x87654321은 최상위 비트가 있는 ID의 예입니다. 정확하게 비교되며 마지막 창으로 대체되지 않습니다.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.InfoGump(0x87654321);
-    return null;
-}
-```
-
 <a name="uo-infogump-3-목록을-본-다음-특정-창을-봅니다---스크립트-클래스"></a>
-#### 3. 목록을 본 다음 특정 창을 봅니다 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- 첫 번째 호출에서는 목록이 표시됩니다. 그런 다음 첫 번째 창의 GumpID를 읽고 세부 검사기가 열립니다. ID가 동일하면 첫 번째 일치 항목이 선택됩니다.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.InfoGumps();
-        if (Truth(UO.GetGumpsCount() > 0))
-        {
-            var id = UO.GetGumpID(0);
-            UO.InfoGump(id);
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-infogump-명령-구현"></a>
-### 명령 구현
-
-C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
-
 <a name="uo-infogump-uoinfogump--uoinfogump"></a>
-#### `UO.InfoGump()` — `UO.InfoGump()`
-
-**매개변수:** 매개변수가 없습니다.
-
-**결과:** `void` / `Unit`.
-
-**호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.InfoGump`](KO-Runtime-Helpers-B#helper-b0c886a7947b6eac).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowGumpInspector`](KO-Runtime-Helpers-B#helper-b1c7dda230ac9f72): `bridge.ShowGumpInspector(-1)`.
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-public void InfoGump()
-
-        {
-
-            // Action command: no active server gump is a normal no-op/error-report case,
-
-            // not a runtime exception. The ClassicUO bridge reports the condition.
-
-            bridge.ShowGumpInspector(-1);
-
-        }
-```
-
 <a name="uo-infogump-uoinfogumpgump--uoinfogumpany"></a>
-#### `UO.InfoGump(gump)` — `UO.InfoGump(Any)`
-
-**매개변수:** `gump` (Any)
-
-**결과:** `void` / `Unit`.
-
-**호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.InfoGump`](KO-Runtime-Helpers-A#helper-ad9dcd551330f98d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowGumpInspector`](KO-Runtime-Helpers-B#helper-b1c7dda230ac9f72): `bridge.ShowGumpInspector(NumberConversions.ToInt(gump))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(gump)`.
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-public void InfoGump(InjectionValue gump)
-
-        {
-
-            bridge.ShowGumpInspector(NumberConversions.ToInt(gump));
-
-        }
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
 <a name="uo-infogumps"></a>
 ## UO.InfoGumps
 
-[Українська](UO-Topic-diagnostics-introspection#uo-infogumps) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-infogumps) · [English](EN-UO-Topic-diagnostics-introspection#uo-infogumps) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-infogumps) · [Français](FR-UO-Topic-diagnostics-introspection#uo-infogumps) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-infogumps) · [Español](ES-UO-Topic-diagnostics-introspection#uo-infogumps) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-infogumps) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-infogumps) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-infogumps)
-
-<a name="uo-infogumps-c-시그니처"></a>
-### C# 시그니처
+## C# 시그니처
 
 ```csharp
-void UO.InfoGumps();
-void UO.InfoGumps(object? gump);
+string UO.InfoGumps();
+string UO.InfoGumps(object? gump);
 ```
 
-인수 없이 활성 서버 검프 목록을 엽니다. 인수 포함 - 선택한 검프의 상세한 검사관.
+### 동작 및 반환값
 
-<a name="uo-infogumps-매개변수"></a>
+Info 쿼리는 데이터를 스크립트에 반환하며 게임 창이 열려 있으면 필드 이름과 값을 분리한 표도 엽니다. 구분선, 선택, Ctrl+C와 스크롤을 지원합니다. 그래픽 창이 없으면 GUI를 만들지 않습니다. 클라이언트가 아는 정보만 제공하며 서버의 비공개 상태는 조회할 수 없습니다.
+
+InfoGump()와 InfoGump last / Info Gump Last Gump는 마지막 활성 서버 창을 읽습니다. 명시적 ID로 특정 창을 선택할 수 있습니다. 정보 창은 마지막 서버 gump를 대체하지 않습니다. InfoGumps는 목록을 반환하고 그래픽 창이 있으면 표로 표시합니다.
+
 ### 매개변수
 
-- `gump` - 선택적 창 선택기. int 또는 숫자 문자열: 먼저 정확한 GumpID/serial 일치를 찾은 다음 0와 색인을 찾습니다. -1은 이 스크립트에서 선택한 Gump이고, 없으면 현재 목록의 마지막 Gump입니다. 다른 부정 int은 32 비트 ID을 유지합니다. 이는 NumGump*의 엄격한 GumpIndex와 반대되는 선택기입니다.
+- `gump` — 서버 창 ID 또는 인덱스. -1은 마지막 활성 창.
 
+접두사는 C# Scripts IDE에서 설정하며 #은 예시입니다. 인수는 공백으로 구분하고 따옴표 안의 텍스트는 하나의 인수입니다. id는 serial, type은 graphic입니다. xy x y [z]는 해당 위치의 첫 로드 개체, type만 쓰면 첫 일치 개체를 선택합니다. InfoTile(x,y,map)의 세 번째 인수는 Z가 아니라 지도입니다.
+
+### 채팅 명령
+
+```text
+#infogumps
+```
+
+### 완전한 C# 예제
+
+각 코드 블록은 완전한 독립 .csx입니다. 예시 serial, type과 좌표를 바꾸세요. 인수 순서와 C# 명명된 인수는 시그니처를 따릅니다.
+
+### 1
+
+```csharp
+UO.Print(UO.InfoGumps());
+```
+
+### 2
+
+```csharp
+string report = UO.InfoGumps(0x12345678);
+UO.Print(report);
+```
+
+### 3
+
+```csharp
+string ReadAllWindows() => UO.InfoGumps();
+UO.Print(ReadAllWindows());
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        api.Print(api.InfoGumps());
+    }
+}
+```
+
+### 내부 호출
+
+```text
+CSharpGameApi.InfoGumps
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.InfoGumps
+```
+
+```text
+ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+
+<a name="uo-infogumps-c-시그니처"></a>
+<a name="uo-infogumps-매개변수"></a>
 <a name="uo-infogumps-반환값"></a>
-### 반환값
-
-void - 아무것도 반환하지 않습니다. 결과는 서버의 확인이나 bool로 해석되어서는 안 됩니다.
-
 <a name="uo-infogumps-동작"></a>
-### 동작
-
-- 활성 서버 검프와 함께 작동합니다. 배낭, 지도, 설정 및 기타 로컬 창은 이 목록에 포함되지 않습니다. 한 번의 호출은 게임 스레드의 데이터를 읽습니다. 통화마다 목록의 상태가 다를 수 있습니다.
-- 검사기는 serial/GumpID, 위치, 크기, 페이지, 버튼 및 해당 ButtonID, 스위치, 입력 필드 및 컨트롤 트리를 표시합니다. 텍스트를 선택하고 복사할 수 있습니다.
-- InfoGump 인수가 없으면 선택한/마지막 창을 사용합니다. 인수가 없는 InfoGumps는 모든 창의 인덱스 테이블과 ID를 보여줍니다. 두 명령에 대한 인수는 하나의 창에 대한 자세한 검사기를 엽니다.
-- 세부 검사기를 열면 검사 중인 검프가 SendGumpSelect(buttonId)에 선택됩니다. 창이 없으면 메시지가 표시됩니다. 이는 bool를 반환하지 않습니다.
-
 <a name="uo-infogumps-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
 <a name="uo-infogumps-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
-
-```csharp
-UO.Print("Calling UO.InfoGumps");
-UO.InfoGumps();
-```
-
 <a name="uo-infogumps-1-검사기-열기---직접-스크립트"></a>
-#### 1. 검사기 열기 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- 인수가 없습니다. InfoGump는 선택한/마지막 창을 표시하고, InfoGumps는 창 목록을 표시합니다.
-
-```csharp
-UO.InfoGumps();
-```
-
 <a name="uo-infogumps-2-특정-id-탐색---스크립트-기능"></a>
-#### 2. 특정 ID 탐색 - 스크립트 기능
-
-**매개변수와 실행 흐름:**
-
-- 0x87654321은 최상위 비트가 있는 ID의 예입니다. 정확하게 비교되며 마지막 창으로 대체되지 않습니다.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.InfoGumps(0x87654321);
-    return null;
-}
-```
-
 <a name="uo-infogumps-3-목록을-본-다음-특정-창을-봅니다---스크립트-클래스"></a>
-#### 3. 목록을 본 다음 특정 창을 봅니다 - 스크립트 클래스
-
-**매개변수와 실행 흐름:**
-
-- 첫 번째 호출에서는 목록이 표시됩니다. 그런 다음 첫 번째 창의 GumpID를 읽고 세부 검사기가 열립니다. ID가 동일하면 첫 번째 일치 항목이 선택됩니다.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.InfoGumps();
-        if (Truth(UO.GetGumpsCount() > 0))
-        {
-            var id = UO.GetGumpID(0);
-            UO.InfoGump(id);
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-infogumps-명령-구현"></a>
-### 명령 구현
-
-C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
-
 <a name="uo-infogumps-uoinfogumps--uoinfogumps"></a>
-#### `UO.InfoGumps()` — `UO.InfoGumps()`
-
-**매개변수:** 매개변수가 없습니다.
-
-**결과:** `void` / `Unit`.
-
-**호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.InfoGumps`](KO-Runtime-Helpers-9#helper-96d2eb31215f3f66).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowGumpListInspector`](KO-Runtime-Helpers-5#helper-563d21afbbedb0dc): `bridge.ShowGumpListInspector()`.
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-public void InfoGumps()
-
-        {
-
-            bridge.ShowGumpListInspector();
-
-        }
-```
-
 <a name="uo-infogumps-uoinfogumpsgump--uoinfogumpsany"></a>
-#### `UO.InfoGumps(gump)` — `UO.InfoGumps(Any)`
-
-**매개변수:** `gump` (Any)
-
-**결과:** `void` / `Unit`.
-
-**호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.InfoGumps`](KO-Runtime-Helpers-E#helper-e8282a0c2d91c7a6).
-- [`InjectionScript.Runtime.InjectionApiUO.InfoGump`](KO-Runtime-Helpers-A#helper-ad9dcd551330f98d): `InfoGump(gump)`.
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-public void InfoGumps(InjectionValue gump)
-
-        {
-
-            InfoGump(gump);
-
-        }
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
 <a name="uo-infotile"></a>
 ## UO.InfoTile
 
-[Українська](UO-Topic-diagnostics-introspection#uo-infotile) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-infotile) · [English](EN-UO-Topic-diagnostics-introspection#uo-infotile) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-infotile) · [Français](FR-UO-Topic-diagnostics-introspection#uo-infotile) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-infotile) · [Español](ES-UO-Topic-diagnostics-introspection#uo-infotile) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-infotile) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-infotile) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-infotile)
-
-<a name="uo-infotile-c-시그니처"></a>
-### C# 시그니처
+## C# 시그니처
 
 ```csharp
-void UO.InfoTile();
-void UO.InfoTile(object? x);
-void UO.InfoTile(object? x, object? y);
+string UO.InfoTile();
+string UO.InfoTile(object? x);
+string UO.InfoTile(object? x, object? y);
+string UO.InfoTile(object? x, object? y, object? map);
+string UO.InfoTile(object? type, object? x, object? y, object? z);
+string UO.InfoTile(object? type, object? x, object? y, object? z, object? map);
 ```
 
-현재 지도의 토지/정적 개체에 대한 정보를 표시합니다.
+### 동작 및 반환값
 
-<a name="uo-infotile-매개변수"></a>
+Info 쿼리는 데이터를 스크립트에 반환하며 게임 창이 열려 있으면 필드 이름과 값을 분리한 표도 엽니다. 구분선, 선택, Ctrl+C와 스크롤을 지원합니다. 그래픽 창이 없으면 GUI를 만들지 않습니다. 클라이언트가 아는 정보만 제공하며 서버의 비공개 상태는 조회할 수 없습니다.
+
+Info는 아이템이나 캐릭터, InfoTile은 지형과 정적 개체, InfoGump는 지정 서버 창, InfoGumps는 활성 서버 창 목록을 조사합니다. Info와 InfoTile에 인수가 없으면 그래픽 대상 커서를 요청합니다. 창이 없으면 serial 또는 좌표를 지정하세요. 인수 없는 반환 문자열은 대상 선택 안내입니다.
+
 ### 매개변수
 
-- `x` — 세계 좌표 X. 단일 인수 형식에서는 Y가 문자에서 가져옵니다.
-- `y` — 세계 좌표 Y. 두 인수는 X/Y를 지정합니다. 이 명령에는 Z 또는 지도 매개변수가 없습니다.
+- `map` — 맵 번호. 생략하면 현재 맵 사용.
+- `type` — 아이템 그래픽 ID. -1은 지정 위치의 모든 종류와 일치.
+- `x` — 월드 X 좌표.
+- `y` — 월드 Y 좌표.
+- `z` — Z 높이. 짧은 형식은 0 사용.
 
+접두사는 C# Scripts IDE에서 설정하며 #은 예시입니다. 인수는 공백으로 구분하고 따옴표 안의 텍스트는 하나의 인수입니다. id는 serial, type은 graphic입니다. xy x y [z]는 해당 위치의 첫 로드 개체, type만 쓰면 첫 일치 개체를 선택합니다. InfoTile(x,y,map)의 세 번째 인수는 Z가 아니라 지도입니다.
+
+### 채팅 명령
+
+```text
+#infotile
+#info tile xy 1450 1690
+#infotile 1450 1690 0
+#infotile type 0x0EED 1450 1690 0 0
+```
+
+### 완전한 C# 예제
+
+각 코드 블록은 완전한 독립 .csx입니다. 예시 serial, type과 좌표를 바꾸세요. 인수 순서와 C# 명명된 인수는 시그니처를 따릅니다.
+
+### 1
+
+```csharp
+UO.Print(UO.InfoTile(1450, 1690));
+```
+
+### 2
+
+```csharp
+string report = UO.InfoTile(1450, 1690, 0);
+UO.Print(report);
+```
+
+### 3
+
+```csharp
+UO.Print(UO.InfoTile(0x0EED, 1450, 1690, 0, 0));
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        api.Print(api.InfoTile(1450, 1690));
+    }
+}
+```
+
+### 내부 호출
+
+```text
+CSharpGameApi.InfoTile
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.InfoTile
+```
+
+```text
+ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+
+<a name="uo-infotile-c-시그니처"></a>
+<a name="uo-infotile-매개변수"></a>
 <a name="uo-infotile-반환값"></a>
-### 반환값
-
-void - 반환 값이 없습니다. 결과는 serial, graphic/type, 수량 또는 true/false로 할당될 수 없습니다. 정보는 스크립트로 반환되지 않고 인터페이스/로그로 출력됩니다.
-
 <a name="uo-infotile-동작"></a>
-### 동작
-
-- 인수가 없는 대화형 명령은 접지/정적 범위를 엽니다. 아이템이나 캐릭터 선택이 거부됩니다. 선택한 타일이 창과 일지에 표시됩니다.
-- 인수가 없는 일반 스크립트는 범위가 없는 문자의 X/Y을 읽습니다. 좌표 모양은 지정된 셀의 랜드를 구체적으로 찾습니다. Z의 정적 레이어를 선택하지 않습니다.
-- 명령 모드에서는 발견한 토지도 창에 표시됩니다. 일반 스크립트에서는 정보가 로그에 출력됩니다. 배열의 정적 레코드를 읽으려면 GetStaticTileData/GetWorldCell를 사용하세요.
-- 지도를 로드해야 합니다. 토지가 없으면 반환된 개체가 없습니다. 메시지가 표시됩니다.
-
 <a name="uo-infotile-독립-실행-c-스크립트"></a>
-### 독립 실행 C# 스크립트
-
-각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
-
 <a name="uo-infotile-간단한-예제"></a>
-#### 간단한 예제
-
-이 코드를 별도의 `.csx` 파일로 실행하세요. 인수는 호출에 직접 표시됩니다. 예제의 이름, serial, 주소를 자신의 값으로 바꾸세요.
-
-명령은 독립된 문입니다. 앞의 메시지는 호출 시작을 나타내며 서버 동작의 완료를 확인하지 않습니다.
-
-```csharp
-UO.Print("Calling UO.InfoTile");
-UO.InfoTile();
-```
-
 <a name="uo-infotile-1-캐릭터-밑바닥---직접-대본"></a>
-#### 1. 캐릭터 밑바닥 - 직접 대본
-
-**매개변수와 실행 흐름:**
-
-- 논쟁이 없습니다. 이 과정에서 X/Y는 캐릭터에서 가져옵니다.
-- 이는 어레이 또는 레이어 번호가 아닌 정보의 출력입니다.
-
-```csharp
-UO.InfoTile();
-```
-
 <a name="uo-infotile-2-주어진-셀은-스크립트-함수입니다"></a>
-#### 2. 주어진 셀은 스크립트 함수입니다.
-
-**매개변수와 실행 흐름:**
-
-- x=1445, y=1690 — 현재 카드의 셀.
-- 명령은 이 셀의 접지를 설명합니다. 정적 개체의 경우 대화형 선택이 필요하거나 API 정적 읽기가 필요합니다.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.InfoTile(1445, 1690);
-    return null;
-}
-```
-
 <a name="uo-infotile-3-x의-이웃-셀시나리오-클래스"></a>
-#### 3. X의 이웃 셀—시나리오 클래스
-
-**매개변수와 실행 흐름:**
-
-- x만 전송됩니다. Y는 캐릭터의 좌표로 유지됩니다.
-- 높이와 지도는 인수로 지정되지 않습니다.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var x = UO.GetX() + 1;
-        UO.InfoTile(x);
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-infotile-명령-구현"></a>
-### 명령 구현
-
-C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. 숫자 플래그는 0과 비교하고 반환 형식이 bool일 때만 bool을 사용하세요.
-
 <a name="uo-infotile-uoinfotile--uoinfotile"></a>
-#### `UO.InfoTile()` — `UO.InfoTile()`
-
-**매개변수:** 매개변수가 없습니다.
-
-**결과:** `void` / `Unit`.
-
-**호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-3#helper-30393936340ab850).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveTileInfoTarget`](KO-Runtime-Helpers-F#helper-fd3614fee3c8d926): `bridge.RequestInteractiveTileInfoTarget()`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileInfoText`](KO-Runtime-Helpers-A#helper-ab39ba7d19f5ec47): `bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](KO-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](KO-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](KO-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-case "infotile":
-
-                    if (arguments.Length == 0 && bridge.RequestInteractiveTileInfoTarget() != 0)
-
-                        break;
-
-                    SystemMessage(bridge.GetTileInfoText(
-
-                        arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self),
-
-                        arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self),
-
-                        bridge.WorldNumber));
-
-                    break;
-```
-
 <a name="uo-infotile-uoinfotilex--uoinfotileany"></a>
-#### `UO.InfoTile(x)` — `UO.InfoTile(Any)`
-
-**매개변수:** `x` (Any)
-
-**결과:** `void` / `Unit`.
-
-**호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-3#helper-30393936340ab850).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveTileInfoTarget`](KO-Runtime-Helpers-F#helper-fd3614fee3c8d926): `bridge.RequestInteractiveTileInfoTarget()`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileInfoText`](KO-Runtime-Helpers-A#helper-ab39ba7d19f5ec47): `bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](KO-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](KO-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](KO-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-case "infotile":
-
-                    if (arguments.Length == 0 && bridge.RequestInteractiveTileInfoTarget() != 0)
-
-                        break;
-
-                    SystemMessage(bridge.GetTileInfoText(
-
-                        arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self),
-
-                        arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self),
-
-                        bridge.WorldNumber));
-
-                    break;
-```
-
 <a name="uo-infotile-uoinfotilex-y--uoinfotileanyany"></a>
-#### `UO.InfoTile(x, y)` — `UO.InfoTile(Any,Any)`
-
-**매개변수:** `x` (Any), `y` (Any)
-
-**결과:** `void` / `Unit`.
-
-**호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-3#helper-30393936340ab850).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveTileInfoTarget`](KO-Runtime-Helpers-F#helper-fd3614fee3c8d926): `bridge.RequestInteractiveTileInfoTarget()`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileInfoText`](KO-Runtime-Helpers-A#helper-ab39ba7d19f5ec47): `bridge.GetTileInfoText( arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self), arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self), bridge.WorldNumber)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](KO-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](KO-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](KO-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-case "infotile":
-
-                    if (arguments.Length == 0 && bridge.RequestInteractiveTileInfoTarget() != 0)
-
-                        break;
-
-                    SystemMessage(bridge.GetTileInfoText(
-
-                        arguments.Length > 0 ? Arg(0) : bridge.GetX(bridge.Self),
-
-                        arguments.Length > 1 ? Arg(1) : bridge.GetY(bridge.Self),
-
-                        bridge.WorldNumber));
-
-                    break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 

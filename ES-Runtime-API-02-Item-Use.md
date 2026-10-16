@@ -11,18 +11,20 @@ Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos indepe
 
 [Objetos](ES-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Prepara el objetivo del personaje y usa el objeto.
+
 
 <a id="api-uo-useobject"></a>
 ### [UO.UseObject](ES-UO-Topic-items-Part-2#uo-useobject)
 
 [Objetos](ES-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Solicita el uso de un objeto por serial. Llamadas de puente GameActions.DoubleClick; El artículo no se busca type.
+
 
 <a id="api-uo-usetype"></a>
 ### [UO.UseType](ES-UO-Topic-items-Part-2#uo-usetype)
 
 [Objetos](ES-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Encuentra un elemento del graphic/type deseado y lo aplica. Por ejemplo, bebe una poción de una mochila, abre una mochila cercana o usa un artículo de un contenedor seleccionado. Este comando no busca ni mueve el personaje. Si un elemento requiere un alcance, el objetivo debe prepararse por separado.

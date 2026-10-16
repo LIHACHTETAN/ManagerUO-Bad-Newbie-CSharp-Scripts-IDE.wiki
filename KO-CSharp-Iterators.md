@@ -64,4 +64,3 @@ await foreach (int tick in Ticks())
 나중에 재생 가능한 API에 액세스할 활성 스크립트 외부의 시퀀스를 반환하지 마세요. 열거할 때 소스 데이터가 이미 변경되었을 수 있습니다. `ToArray`가 사진을 캡처합니다.
 
 공식 문서: [반복자, 산출량 및 비동기 시퀀스 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/iterators).
-

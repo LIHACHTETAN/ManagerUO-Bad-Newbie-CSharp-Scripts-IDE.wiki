@@ -57,4 +57,3 @@ foreach (var total in totals)
 `First` löst eine Ausnahme aus, wenn kein Element vorhanden ist; `FirstOrDefault` gibt den Standardwert zurück. Durch die erneute Aufzählung einer zurückgestellten Anfrage werden die geänderten Daten möglicherweise erneut gelesen. Erstellen Sie daher sorgfältig einen Schnappschuss der Spieleliste.
 
 Offizielle Dokumentation: [LINQ, Datenabruf und -transformation – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/linq/).
-

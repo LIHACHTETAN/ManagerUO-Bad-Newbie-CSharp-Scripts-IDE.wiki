@@ -47,4 +47,3 @@ UO.Print(values["items"].ToString());
 `lock` 保護同步部分，`SemaphoreSlim.WaitAsync` - 非同步等待訪問，`Interlocked` - 單獨的原子操作。不要在長時間的外部工作期間保持鎖定，並且不要在腳本完成後執行訪問會話的被遺忘的任務。
 
 官方文件：[執行緒、任務和同步 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/async-scenarios)。
-

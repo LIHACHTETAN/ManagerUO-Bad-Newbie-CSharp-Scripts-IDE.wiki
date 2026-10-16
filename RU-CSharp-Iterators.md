@@ -64,4 +64,3 @@ await foreach (int tick in Ticks())
 Не возвращайте за пределы активного сценария последовательность, которая позже обратится к его игровому API. При перечислении данные источника могут уже измениться; `ToArray` фиксирует снимок.
 
 Официальная документация: [Итераторы, yield и async-последовательности — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/iterators).
-

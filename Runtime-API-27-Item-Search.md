@@ -11,105 +11,120 @@
 
 [Пошук](UO-Topic-search)
 
-Додає властивості предмета до пошуку у вказаний список.
+Додає правило type/hue до іменованого набору для UO.FindList. Набір дозволяє повторно шукати кілька видів предметів або тіл mobiles і задавати пріоритет типів порядку додавання.
+
 
 <a id="api-uo-clearfindlist"></a>
 ### [UO.ClearFindList](UO-Topic-search#uo-clearfindlist)
 
 [Пошук](UO-Topic-search)
 
-Очищає набір для пошуку.
+Видаляє визначення одного найменованого набору пошуку або всіх наборів AddFindList поточного runtime. Використовується перед повторним налаштуванням фільтрів, щоб правила не накопичувалися.
+
 
 <a id="api-uo-deletefindlist"></a>
 ### [UO.DeleteFindList](UO-Topic-search#uo-deletefindlist)
 
 [Пошук](UO-Topic-search)
 
-Видаляє зазначені властивості із вказаного набору для пошуку.
+Видаляє всі визначення, що збігаються із зазначеним префіксом list, list/type або list/type/color. Дозволяє усунути один вид предметів або конкретний hue, зберігши інші правила набору.
+
 
 <a id="api-uo-findanytype"></a>
 ### [UO.FindAnyType](UO-Topic-search#uo-findanytype)
 
 [Пошук](UO-Topic-search)
 
-Шукає найближчого завантаженого ПЕРСОНАЖУ (mobile) за однією або декількома body/graphic. Предмети, золото та вміст контейнерів ця реалізація не перебирає. Повертає serial, або 0 за відсутності результату. Приймає від 2 до 32 аргументів: distance і до 31 значення type; підтримується об'єднана маска у рядку/масиві. Враховуються відстань та Ignore, результати сортуються по відстані та serial; свій персонаж не виключається автоматично. Це не масив результатів.
+Знаходить найближчого завантаженого mobile з одним із заданих graphic тіла. Застосовується для пошуку певного виду істоти. Предмети в скрині чи землі ця команда не шукає: їм потрібні FindType/FindList.
+
 
 <a id="api-uo-findatcoord"></a>
 ### [UO.FindAtCoord](UO-Topic-search#uo-findatcoord)
 
 [Пошук](UO-Topic-search)
 
-Шукає всі об'єкти у зазначених світових координатах ( X , Y ) і повертає ID останнього знайденого об'єкта.
+Шукає завантажені об'єкти світу на одній точній клітинці X/Y поточної картки.
+
 
 <a id="api-uo-findcount"></a>
 ### [UO.FindCount](UO-Topic-search#uo-findcount)
 
 [Пошук](UO-Topic-search)
 
-Повертає кількість знайдених предметів після останнього виклику FindType , FindTypeEx або FindTypesArrayEx .
+Читає кількість одиниць у зазначеній стопці, якщо передано ID. Форма без аргументів зберігає окреме значення: кількість об'єктів останнього пошуку.
+
 
 <a id="api-uo-findfullquantity"></a>
 ### [UO.FindFullQuantity](UO-Topic-search#uo-findfullquantity)
 
 [Пошук](UO-Topic-search)
 
-Повертає загальну кількість знайдених предметів після останнього пошуку, включаючи вміст стеків.
+Читає загальну кількість одиниць у знімку останнього пошуку.
+
 
 <a id="api-uo-findlist"></a>
 ### [UO.FindList](UO-Topic-search#uo-findlist)
 
 [Пошук](UO-Topic-search)
 
-Вирішує іменований список, створений у стані виконання, а потім виконує те саме ядро ​​пошуку, яке використовується FindType/FindNotoriety. Назва списку не розглядається як число type string.
+Шукає завантажені предмети або mobiles за декількома type/hue. Повертає перший serial рядком та зберігає весь упорядкований результат для FindItem, FindCount та GetFoundItems.
+
 
 <a id="api-uo-findman"></a>
 ### [UO.FindMan](UO-Topic-search-Part-2#uo-findman)
 
 [Пошук](UO-Topic-search)
 
-Scans loaded mobiles only and applies notoriety, distance, nearest, Z/body/color/self and Ignore filters supported by the selected overload.
+Знаходить один serial по notoriety, відстані, висоті, тілу та hue. Застосовується попереднього вибору мети без автоматичної атаки.
+
 
 <a id="api-uo-findnotoriety"></a>
 ### [UO.FindNotoriety](UO-Topic-search-Part-2#uo-findnotoriety)
 
 [Пошук](UO-Topic-search)
 
-Scans loaded World.Mobiles using the real Mobile.Notoriety field, body/type, distance/Z and Ignore rules. The registered result uses first-match semantics unless nearest ordering is requested.
+Шукає іншого mobile по одному body/type та дозволеної notoriety. Підходить, коли потрібний певний вид персонажа з необхідним ставленням; розширені форми дозволяють обмежити радіус, висоту та hue. Це лише вибір об'єкта, не атака.
+
 
 <a id="api-uo-findquantity"></a>
 ### [UO.FindQuantity](UO-Topic-search-Part-2#uo-findquantity)
 
 [Пошук](UO-Topic-search)
 
-Повертає розмір стека (кількість) останнього знайденого предмета.
+Читає поточну кількість у першому результаті пошуку.
+
 
 <a id="api-uo-findtype"></a>
 ### [UO.FindType](UO-Topic-search-Part-2#uo-findtype)
 
 [Пошук](UO-Topic-search)
 
-Запускає спільне ядро ​​пошуку за запитом type/колір/контейнер і додаткові фільтри відстані/відомості/найближчого. Ignore, FindDistance та FindVertical дотримуються, якщо перевантаження не замінює їх явно.
+Шукає серед уже завантажених клієнтом предметів та персонажів. Можна шукати за типом, кольором, контейнером, відстанню та додатковими фільтрами. Результат - hex-рядок serial вибраного об'єкта; порожній рядок означає відсутність збігу. Команда сама не відкриває контейнери, не підбирає предмет та не атакує знайдену мету.
+
 
 <a id="api-uo-findtypeex"></a>
 ### [UO.FindTypeEx](UO-Topic-search-Part-2#uo-findtypeex)
 
 [Пошук](UO-Topic-search)
 
-Шукає об'єкти із зазначеним типом ObjType та кольором Color у заданому контейнері Container.
+Шукає одну графіку і колір у контейнері або землі і повертає один знайдений ID.
+
 
 <a id="api-uo-findvertical"></a>
 ### [UO.FindVertical](UO-Topic-search-Part-2#uo-findvertical)
 
 [Пошук](UO-Topic-search)
 
-Отримує або встановлює спільний вертикальний допуск, який використовується операціями Search Core на основі ground, наприклад `FindType`, `FindTypeEx` та `FindTypesArrayEx`, коли перевантаження не забезпечує власного явного обмеження Z. Значення профілю/часу виконання за замовчуванням — **2**.
+Читає або змінює допустиму різницю висоти під час пошуку за промовчанням.
+
 
 <a id="api-uo-getfindedlist"></a>
 ### [UO.GetFindedList](UO-Topic-search-Part-2#uo-getfindedlist)
 
 [Пошук](UO-Topic-search)
 
-Returns the found-list data directly as a C# Array. This adapts the historical Pascal var/out parameter instead of pretending to mutate an input argument.
+Створює копію списку ID останнього звичайного пошуку.
+
 
 <a id="api-uo-infofindlist"></a>
 ### [UO.InfoFindList](UO-Topic-search-Part-2#uo-infofindlist)

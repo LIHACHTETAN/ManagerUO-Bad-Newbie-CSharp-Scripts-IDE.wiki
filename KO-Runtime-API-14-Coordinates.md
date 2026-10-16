@@ -11,46 +11,52 @@
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-지정된 ObjID를 가진 객체 또는 모바일의 X 좌표를 반환합니다.
+로드된 개체 또는 현재 문자의 X 필드를 읽습니다.
+
 
 <a id="api-uo-gety"></a>
 ### [UO.GetY](KO-UO-Topic-world-geometry#uo-gety)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-지정된 ObjID를 가진 객체 또는 모바일의 Y 좌표를 반환합니다.
+로드된 개체 또는 현재 문자의 Y 필드를 읽습니다.
+
 
 <a id="api-uo-getyellowbar"></a>
 ### [UO.GetYellowBar](KO-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [캐릭터](KO-UO-Topic-character)
 
-로드된 캐릭터에 노란색 체력 표시줄 플래그가 설정되어 있으면(IsYellowHits) 1를 반환하고, 그렇지 않으면 0를 반환합니다. 이는 클라이언트 플래그이며, 서버 무적성에 대한 독립적인 증거가 아닙니다.
+노란색 체력 바 플래그 mobile를 확인합니다.
+
 
 <a id="api-uo-getz"></a>
 ### [UO.GetZ](KO-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-지정된 ObjID를 가진 객체 또는 모바일의 Z 좌표(높이)를 반환합니다.
+로드된 개체 또는 현재 문자의 Z 필드를 읽습니다.
+
 
 <a id="api-uo-lasttargetx"></a>
 ### [UO.LastTargetX](KO-UO-Topic-targeting#uo-lasttargetx)
 
 [Targeting](KO-UO-Topic-targeting)
 
-로드된 객체 LastTarget의 게임 X 좌표를 반환합니다.
+마지막 대상을 선택했을 때 저장된 X 좌표를 읽어옵니다.
+
 
 <a id="api-uo-lasttargety"></a>
 ### [UO.LastTargetY](KO-UO-Topic-targeting#uo-lasttargety)
 
 [Targeting](KO-UO-Topic-targeting)
 
-로드된 객체 LastTarget의 게임 Y 좌표를 반환합니다.
+마지막 대상을 선택했을 때 저장된 Y 좌표를 읽어옵니다.
+
 
 <a id="api-uo-waittargetxyz"></a>
 ### [UO.WaitTargetXYZ](KO-UO-Topic-targeting#uo-waittargetxyz)
 
 [Targeting](KO-UO-Topic-targeting)
 
-graphic/type=0를 사용하여 서버 시야에 대한 응답 대기열의 x,y,z 좌표를 배치합니다. 화면 픽셀이 아닌 게임 맵 좌표가 사용됩니다.
+다음 서버 시각을 위해 graphic=0로 좌표 대상을 준비합니다.

@@ -11,137 +11,156 @@
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的抵抗力場：冷。
+
 
 <a id="api-uo-energyresist"></a>
 ### [UO.EnergyResist](ZH-TW-UO-Topic-character#uo-energyresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的阻力場：能量。
+
 
 <a id="api-uo-fireresist"></a>
 ### [UO.FireResist](ZH-TW-UO-Topic-character#uo-fireresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的抵抗力場：火。
+
 
 <a id="api-uo-getcoldresist"></a>
 ### [UO.GetColdResist](ZH-TW-UO-Topic-character#uo-getcoldresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的抵抗力場：冷。
+
 
 <a id="api-uo-getenergyresist"></a>
 ### [UO.GetEnergyResist](ZH-TW-UO-Topic-character#uo-getenergyresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的阻力場：能量。
+
 
 <a id="api-uo-getfireresist"></a>
 ### [UO.GetFireResist](ZH-TW-UO-Topic-character-Part-2#uo-getfireresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的抵抗力場：火。
+
 
 <a id="api-uo-getphysicalresist"></a>
 ### [UO.GetPhysicalResist](ZH-TW-UO-Topic-character-Part-2#uo-getphysicalresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的抵抗力場：物理護甲/抵抗力。
+
 
 <a id="api-uo-getpoisonresist"></a>
 ### [UO.GetPoisonResist](ZH-TW-UO-Topic-character-Part-2#uo-getpoisonresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的抗性場：毒。
+
 
 <a id="api-uo-getresistcold"></a>
 ### [UO.GetResistCold](ZH-TW-UO-Topic-character-Part-2#uo-getresistcold)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的抵抗力場：冷。
+
 
 <a id="api-uo-getresistenergy"></a>
 ### [UO.GetResistEnergy](ZH-TW-UO-Topic-character-Part-2#uo-getresistenergy)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的阻力場：能量。
+
 
 <a id="api-uo-getresistfire"></a>
 ### [UO.GetResistFire](ZH-TW-UO-Topic-character-Part-2#uo-getresistfire)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的抵抗力場：火。
+
 
 <a id="api-uo-getresistphysical"></a>
 ### [UO.GetResistPhysical](ZH-TW-UO-Topic-character-Part-2#uo-getresistphysical)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的抵抗力場：物理護甲/抵抗力。
+
 
 <a id="api-uo-getresistpoison"></a>
 ### [UO.GetResistPoison](ZH-TW-UO-Topic-character-Part-2#uo-getresistpoison)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的抗性場：毒。
+
 
 <a id="api-uo-physicalresist"></a>
 ### [UO.PhysicalResist](ZH-TW-UO-Topic-character-Part-4#uo-physicalresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的抵抗力場：物理護甲/抵抗力。
+
 
 <a id="api-uo-poisonresist"></a>
 ### [UO.PoisonResist](ZH-TW-UO-Topic-character-Part-4#uo-poisonresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的抗性場：毒。
+
 
 <a id="api-uo-resistcold"></a>
 ### [UO.ResistCold](ZH-TW-UO-Topic-character-Part-4#uo-resistcold)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的抵抗力場：冷。
+
 
 <a id="api-uo-resistenergy"></a>
 ### [UO.ResistEnergy](ZH-TW-UO-Topic-character-Part-4#uo-resistenergy)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的阻力場：能量。
+
 
 <a id="api-uo-resistfire"></a>
 ### [UO.ResistFire](ZH-TW-UO-Topic-character-Part-4#uo-resistfire)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的抵抗力場：火。
+
 
 <a id="api-uo-resistphysical"></a>
 ### [UO.ResistPhysical](ZH-TW-UO-Topic-character-Part-4#uo-resistphysical)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的抵抗力場：物理護甲/抵抗力。
+
 
 <a id="api-uo-resistpoison"></a>
 ### [UO.ResistPoison](ZH-TW-UO-Topic-character-Part-4#uo-resistpoison)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+讀取目前角色的抗性場：毒。

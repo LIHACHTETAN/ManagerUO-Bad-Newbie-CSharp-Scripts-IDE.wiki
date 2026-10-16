@@ -11,105 +11,120 @@
 
 [Поиск](RU-UO-Topic-search)
 
-Добавляет свойства предмета для поиска в указанный список.
+Добавляет правило type/hue в именованный набор для UO.FindList. Набор позволяет повторно искать несколько видов предметов или тел mobiles и задавать приоритет типов порядком добавления.
+
 
 <a id="api-uo-clearfindlist"></a>
 ### [UO.ClearFindList](RU-UO-Topic-search#uo-clearfindlist)
 
 [Поиск](RU-UO-Topic-search)
 
-Очищает указанный набор для поиска.
+Удаляет определения одного именованного набора поиска или всех наборов AddFindList текущего runtime. Используется перед повторной настройкой фильтров, чтобы правила не накапливались.
+
 
 <a id="api-uo-deletefindlist"></a>
 ### [UO.DeleteFindList](RU-UO-Topic-search#uo-deletefindlist)
 
 [Поиск](RU-UO-Topic-search)
 
-Удаляет указанные свойства из указанного набора для поиска.
+Удаляет все определения, совпадающие с указанным префиксом list, list/type или list/type/color. Позволяет убрать один вид предметов или конкретный hue, сохранив остальные правила набора.
+
 
 <a id="api-uo-findanytype"></a>
 ### [UO.FindAnyType](RU-UO-Topic-search#uo-findanytype)
 
 [Поиск](RU-UO-Topic-search)
 
-Ищет ближайшего загруженного ПЕРСОНАЖА (mobile) по одной или нескольким body/graphic. Предметы, золото и содержимое контейнеров эта реализация не перебирает. Возвращает serial, либо 0 при отсутствии результата. Принимает от 2 до 32 аргументов: distance и до 31 значения type; поддерживается объединённая маска в строке/массиве. Учитываются расстояние и Ignore, результаты сортируются по расстоянию и serial; свой персонаж не исключается автоматически. Это не массив результатов.
+Находит ближайшего загруженного mobile с одним из заданных graphic тела. Применяется для поиска определённого вида существа. Предметы в сундуке или на земле эта команда не ищет: для них нужны FindType/FindList.
+
 
 <a id="api-uo-findatcoord"></a>
 ### [UO.FindAtCoord](RU-UO-Topic-search#uo-findatcoord)
 
 [Поиск](RU-UO-Topic-search)
 
-Ищет все объекты в указанных мировых координатах ( X , Y ) и возвращает ID последнего найденного объекта.
+Ищет загруженные объекты мира на одной точной клетке X/Y текущей карты.
+
 
 <a id="api-uo-findcount"></a>
 ### [UO.FindCount](RU-UO-Topic-search#uo-findcount)
 
 [Поиск](RU-UO-Topic-search)
 
-Возвращает количество найденных предметов после последнего вызова FindType , FindTypeEx или FindTypesArrayEx .
+Читает количество единиц в указанной стопке, если передан ID. Форма без аргументов сохраняет отдельный смысл: число объектов последнего поиска.
+
 
 <a id="api-uo-findfullquantity"></a>
 ### [UO.FindFullQuantity](RU-UO-Topic-search#uo-findfullquantity)
 
 [Поиск](RU-UO-Topic-search)
 
-Возвращает общее количество найденных предметов после последнего поиска, включая содержимое стеков.
+Читает общее количество единиц в снимке последнего поиска.
+
 
 <a id="api-uo-findlist"></a>
 ### [UO.FindList](RU-UO-Topic-search#uo-findlist)
 
 [Поиск](RU-UO-Topic-search)
 
-Разрешает именованный список, созданный в состоянии выполнения, затем выполняет то же ядро ​​поиска, которое используется FindType/FindNotoriety. Имя списка не рассматривается как числовое значение type string.
+Ищет загруженные предметы или mobiles по нескольким type/hue. Возвращает первый serial строкой и сохраняет весь упорядоченный результат для FindItem, FindCount и GetFoundItems.
+
 
 <a id="api-uo-findman"></a>
 ### [UO.FindMan](RU-UO-Topic-search-Part-2#uo-findman)
 
 [Поиск](RU-UO-Topic-search)
 
-Scans loaded mobiles only and applies notoriety, distance, nearest, Z/body/color/self and Ignore filters supported by the selected overload.
+Находит один serial по notoriety, расстоянию, высоте, телу и hue. Применяется для предварительного выбора цели без автоматической атаки.
+
 
 <a id="api-uo-findnotoriety"></a>
 ### [UO.FindNotoriety](RU-UO-Topic-search-Part-2#uo-findnotoriety)
 
 [Поиск](RU-UO-Topic-search)
 
-Scans loaded World.Mobiles using the real Mobile.Notoriety field, body/type, distance/Z and Ignore rules. The registered result uses first-match semantics unless nearest ordering is requested.
+Ищет другого mobile по одному body/type и разрешённой notoriety. Подходит, когда нужен определённый вид персонажа с нужным отношением; расширенные формы позволяют ограничить радиус, высоту и hue. Это только выбор объекта, не атака.
+
 
 <a id="api-uo-findquantity"></a>
 ### [UO.FindQuantity](RU-UO-Topic-search-Part-2#uo-findquantity)
 
 [Поиск](RU-UO-Topic-search)
 
-Возвращает размер стека (количество) последнего найденного предмета.
+Читает текущее количество в первом результате поиска.
+
 
 <a id="api-uo-findtype"></a>
 ### [UO.FindType](RU-UO-Topic-search-Part-2#uo-findtype)
 
 [Поиск](RU-UO-Topic-search)
 
-Запускает общее ядро ​​поиска с учетом запрошенного type/цвета/контейнера и дополнительных фильтров расстояния/известности/ближайших. Ignore, FindDistance и FindVertical учитываются, когда перегрузка не заменяет их явно.
+Ищет среди уже загруженных клиентом предметов и персонажей. Можно искать по типу, цвету, контейнеру, расстоянию и дополнительным фильтрам. Результат — hex-строка serial выбранного объекта; пустая строка означает отсутствие совпадения. Команда сама не открывает контейнеры, не подбирает предмет и не атакует найденную цель.
+
 
 <a id="api-uo-findtypeex"></a>
 ### [UO.FindTypeEx](RU-UO-Topic-search-Part-2#uo-findtypeex)
 
 [Поиск](RU-UO-Topic-search)
 
-Ищет объекты с указанным типом ObjType и цветом Color в заданном контейнере Container .
+Ищет одну графику и цвет в контейнере либо на земле и возвращает один найденный ID.
+
 
 <a id="api-uo-findvertical"></a>
 ### [UO.FindVertical](RU-UO-Topic-search-Part-2#uo-findvertical)
 
 [Поиск](RU-UO-Topic-search)
 
-Получает или задает общий вертикальный допуск, используемый операциями ядра поиска на основе ground, такими как `FindType`, `FindTypeEx` и `FindTypesArrayEx`, когда перегрузка не предоставляет свой собственный явный предел Z. Значение профиля/времени выполнения по умолчанию — **2**.
+Читает или изменяет допустимую разницу высоты при поиске по умолчанию.
+
 
 <a id="api-uo-getfindedlist"></a>
 ### [UO.GetFindedList](RU-UO-Topic-search-Part-2#uo-getfindedlist)
 
 [Поиск](RU-UO-Topic-search)
 
-Returns the found-list data directly as a C# Array. This adapts the historical Pascal var/out parameter instead of pretending to mutate an input argument.
+Создаёт копию списка ID последнего обычного поиска.
+
 
 <a id="api-uo-infofindlist"></a>
 ### [UO.InfoFindList](RU-UO-Topic-search-Part-2#uo-infofindlist)

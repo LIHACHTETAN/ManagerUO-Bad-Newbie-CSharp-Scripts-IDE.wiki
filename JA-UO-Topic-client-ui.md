@@ -3244,215 +3244,102 @@ case "helprequest": bridge.HelpRequest(); return InjectionValue.Unit;
 <a name="uo-hide"></a>
 ## UO.Hide
 
-[Українська](UO-Topic-client-ui#uo-hide) · [Русский](RU-UO-Topic-client-ui#uo-hide) · [English](EN-UO-Topic-client-ui#uo-hide) · [Deutsch](DE-UO-Topic-client-ui#uo-hide) · [Français](FR-UO-Topic-client-ui#uo-hide) · [Italiano](IT-UO-Topic-client-ui#uo-hide) · [Español](ES-UO-Topic-client-ui#uo-hide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-hide) · [日本語](JA-UO-Topic-client-ui#uo-hide) · [한국어](KO-UO-Topic-client-ui#uo-hide)
-
-<a name="uo-hide-c-のシグネチャ"></a>
-### C# のシグネチャ
+## C# シグネチャ
 
 ```csharp
 void UO.Hide();
 void UO.Hide(object? serial);
+string UO.Hide(object? type, object? x, object? y);
+string UO.Hide(object? type, object? x, object? y, object? z);
 ```
 
-ロードされたアイテムまたは他の文字を ClassicUO 画面から削除します。干渉する物体の除去に役立ちます。コンテナ内のアイテムを操作して取引し、紙人形やその小さな機器スロットに装備されたアイテムを操作します。
+### 動作と戻り値
 
-<a name="uo-hide-引数"></a>
+Hide は読み込み済みオブジェクトをクライアント内だけで隠します。Hiding スキルは使用せず、自分のキャラクターは隠せません。引数なしではターゲット、serial では直接操作、type と座標では一致する対象を使用します。
+
 ### 引数
 
-- `serial` — 数値 serial またはその 16 進数/10 進数の文字列。ここはtypeではありません。名前付きオブジェクトの場合は、まず GetSerial(name) を介して数値文字列を取得します。引数を指定しないと、ローカル ターゲットが表示されます。
+- `serial` — オブジェクトのシリアル番号または保存済み別名。
+- `type` — アイテムの画像 ID。-1 は指定位置のすべての種類に一致。
+- `x` — ワールドの X 座標。
+- `y` — ワールドの Y 座標。
+- `z` — Z 高度。短い形式では 0。
 
+プレフィックスは C# Scripts IDE で設定し、# は例です。引数は空白区切りで、引用符内の文字列は一つの引数です。id は serial、type は graphic です。xy x y [z] は位置にある最初の読み込み済み対象、type のみは最初の一致対象です。InfoTile(x,y,map) の第3引数は Z ではなくマップです。
+
+### チャットコマンド
+
+```text
+#hide
+#hide id 0x40001234
+#hide type 0x0EED
+#hide xy 1450 1690
+#hide type 0x0EED xy 1450 1690 0
+```
+
+### 完全な C# の例
+
+各コードブロックは独立した完全な .csx です。例の serial、type、座標を置き換えてください。引数順序と C# の名前付き引数はシグネチャに従います。
+
+### 1
+
+```csharp
+UO.Hide(0x40001234);
+```
+
+### 2
+
+```csharp
+UO.Print(UO.Hide(0x0EED, 1450, 1690, 0));
+```
+
+### 3
+
+```csharp
+foreach (int serial in new[] { 0x40001234, 0x40005678 })
+    UO.Hide(serial);
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        api.Hide(0x40001234);
+    }
+}
+```
+
+### 内部呼び出し
+
+```text
+CSharpGameApi.Hide
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.Hide
+```
+
+```text
+ClassicUOInjectionApiBridge -> target / serial / type-position selection
+  -> local hidden-object state -> renderer visibility
+```
+
+<a name="uo-hide-c-のシグネチャ"></a>
+<a name="uo-hide-引数"></a>
 <a name="uo-hide-戻り値"></a>
-### 戻り値
-
-void - 戻り値はありません。結果を serial、graphic/type、数量、または true/false として割り当てることはできません。情報はスクリプトに返されるのではなく、インターフェイス/ログに出力されます。
-
 <a name="uo-hide-動作"></a>
-### 動作
-
-- Hide() はローカル十字線を開き、すぐに制御をスクリプトに返します。ペーパードール上のアイテム、開いたコンテナ内のアイテム、またはワールド内のオブジェクトをクリックします。エスケープすると選択がキャンセルされます。
-- Hide(serial) ​​は、読み込まれた既知のオブジェクトに対して即座に動作します。 graphic/type ではなく、特定のスタック/アイテムの serial を渡します。選択したスタックは、量に関係なく完全に非表示になります。
-- アイテムはコンテナ内に残ります。数量、所有者、内容、サーバーの状態は変わりません。 FindType/GetContent はまだ見つけることができます。非表示は、検索フィルター、引き継ぎ、削除、非表示スキル、またはサーバー側の非表示ではありません。
-- 通常のコンテナ、取引ウィンドウ、および戦利品グリッドは、非表示のアイテムを描画せず、そのアイテムのクリック/ドラッグを受け入れません。このフラグは、ロードされた同じオブジェクトの使用中にウィンドウが再構築されて再度開かれた場合にも保持されます。
-- 装備したアイテムはペーパードール、小さなスロット、キャラクター画像から消えます。装備されたままになります。サーバー上のレイヤー、アーマー、状態は変わりません。隠されたローブが下着と重ならなくなりました。マネージャー内のキャラクター画像は同じフラグを使用して更新されます。実際の機器のリストは引き続き利用可能です。
-- Hide は自分のキャラクター、土地、スタティックを隠しません。存在しないserialがメッセージを発します。バッグ自体を非表示にしても、すでに開いている内容ウィンドウは閉じられません。また、含まれている各アイテムが自動的に非表示になることもありません。
-- 現在の API には個別の再表示コマンドはありません。非表示は、ロードされたオブジェクト インスタンスに属します。クライアント ワールドからオブジェクト インスタンスを削除し、再ロードすると (たとえば、再接続するとき)、フラグがリセットされます。チェストを閉じたり開いたりするだけでは、アイテムの返品が保証されません。
-
 <a name="uo-hide-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
 <a name="uo-hide-簡単な例"></a>
-#### 簡単な例
-
-このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
-
-コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
-
-```csharp
-UO.Print("Calling UO.Hide");
-UO.Hide();
-```
-
 <a name="uo-hide-1開いたチェストにアイテムを隠す---直接スクリプト"></a>
-#### 1。開いたチェストにアイテムを隠す - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- パラメータはありません。クリックすると、選択した項目のみが消えます。サーバー上のチェストの内容は変わりません。
-
-```csharp
-UO.Hide();
-UO.Print("Select an item to hide locally");
-```
-
 <a name="uo-hide-2見つかったスタックをバックパックに隠す---スクリプト関数"></a>
-#### 2。見つかったスタックをバックパックに隠す - スクリプト関数
-
-**引数と実行の流れ：**
-
-- Hide は、検索結果の 0x0EED ではなく、ID を取得します。結果がない場合、呼び出しは実行されません。 Hide からのユニットは true/false で比較できません。
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    var item = UO.FindType(0x0EED, -1, "backpack");
-    if (Truth(item == ""))
-    {
-        UO.Print("No loaded matching item");
-        return null;
-    }
-
-    UO.Hide(item);
-    UO.Print("Stack amount: " + Convert.ToString(UO.GetQuantity(item)));
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
 <a name="uo-hide-3保存されたオブジェクトから特定の項目を非表示にする---スクリプト-クラス"></a>
-#### 3。保存されたオブジェクトから特定の項目を非表示にする - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- 名前付きオブジェクトは、最初に GetSerial によって解決されます。 Exists チェックは、メモリ内に存在することを意味しますが、非表示に成功したり、移行が可能ではないことを意味します。
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var item = UO.GetSerial("decoration");
-        if (Truth(UO.Exists(item)) && Truth(item != UO.GetSerial("self")))
-        {
-            UO.Hide(item);
-        }
-        else
-        {
-            UO.Print("Select a loaded object other than self");
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
 <a name="uo-hide-4画像からローブを削除し着用したままにします---直接スクリプト"></a>
-#### 4。画像からローブを削除し、着用したままにします - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- 22 はレイヤー番号であり、serial や type ではありません。まず、ObjAtLayer が serial を受け取り、次に Hide がその特定のものの画像を非表示にします。商品の撤去や譲渡は行っておりません。ペーパードールを再度開いても再表示されません。
-
-```csharp
-var robe = UO.ObjAtLayer(22);
-if (Truth(robe == 0))
-{
-    UO.Print("No robe equipped");
-    return null;
-}
-UO.Hide(robe);
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-hide-コマンドの実装"></a>
-### コマンドの実装
-
-C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
-
 <a name="uo-hide-uohide--uohide"></a>
-#### `UO.Hide()` — `UO.Hide()`
-
-**引数:** 引数はありません。
-
-**結果:** `void` / `Unit`.
-
-**呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Hide`](JA-Runtime-Helpers-1#helper-1f4b2be49b03433e).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveHideTarget`](JA-Runtime-Helpers-B#helper-bfd98aef92996327): `bridge.RequestInteractiveHideTarget()`.
-
-内部実装のコードです。単独のスクリプトとして実行できません。
-
-```csharp INTERNALIMPLEMENTATION
-public void Hide()
-
-        {
-
-            // Action command: the bridge owns UI/error reporting. A missing/non-interactive
-
-            // target surface must not turn a void compatibility command into a script failure.
-
-            bridge.RequestInteractiveHideTarget();
-
-        }
-```
-
 <a name="uo-hide-uohideserial--uohideany"></a>
-#### `UO.Hide(serial)` — `UO.Hide(Any)`
-
-**引数:** `serial` (Any)
-
-**結果:** `void` / `Unit`.
-
-**呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Hide`](JA-Runtime-Helpers-1#helper-1e0b78a06ab57ff9).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientHide`](JA-Runtime-Helpers-2#helper-207c56325672a43e): `bridge.ClientHide(NumberConversions.ToInt(serial))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(serial)`.
-
-内部実装のコードです。単独のスクリプトとして実行できません。
-
-```csharp INTERNALIMPLEMENTATION
-public void Hide(InjectionValue serial)
-
-        {
-
-            bridge.ClientHide(NumberConversions.ToInt(serial));
-
-        }
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 

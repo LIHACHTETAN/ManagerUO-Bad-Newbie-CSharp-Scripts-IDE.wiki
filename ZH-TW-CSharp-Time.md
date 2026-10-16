@@ -46,4 +46,3 @@ UO.Print($"UTC: {now:O}; interval: {interval.TotalMilliseconds} ms");
 對於週期性非同步等待，有`PeriodicTimer`。腳本完成後釋放計時器並將`Cancellation`傳送到`WaitForNextTickAsync`。劇本中的停頓和現實時間的流逝是兩件不同的事情。
 
 官方文件：[日期、時間、間隔和計時器 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/task-asynchronous-programming-model)。
-

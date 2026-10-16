@@ -11,95 +11,108 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 
 [Charakter](DE-UO-Topic-character)
 
-Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
+Überprüft das Vorhandensein eines Objekts ohne Todeszeichen.
+
 
 <a id="api-uo-dead"></a>
 ### [UO.Dead](DE-UO-Topic-character#uo-dead)
 
 [Charakter](DE-UO-Topic-character)
 
-Gibt true zurück, wenn der Charakter tot ist, andernfalls false.
+Überprüft den Tod eines Charakters.
+
 
 <a id="api-uo-getalive"></a>
 ### [UO.GetAlive](DE-UO-Topic-character#uo-getalive)
 
 [Charakter](DE-UO-Topic-character)
 
-Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
+Überprüft das Vorhandensein eines Objekts ohne Todeszeichen.
+
 
 <a id="api-uo-getdead"></a>
 ### [UO.GetDead](DE-UO-Topic-character#uo-getdead)
 
 [Charakter](DE-UO-Topic-character)
 
-Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
+Überprüft den Tod eines Charakters.
+
 
 <a id="api-uo-gethidden"></a>
 ### [UO.GetHidden](DE-UO-Topic-character-Part-2#uo-gethidden)
 
 [Charakter](DE-UO-Topic-character)
 
-Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
+Testet die Tarnung des Charakters.
+
 
 <a id="api-uo-getpoisoned"></a>
 ### [UO.GetPoisoned](DE-UO-Topic-character-Part-2#uo-getpoisoned)
 
 [Charakter](DE-UO-Topic-character)
 
-Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
+Überprüft die Vergiftung des Charakters.
+
 
 <a id="api-uo-hidden"></a>
 ### [UO.Hidden](DE-UO-Topic-character-Part-3#uo-hidden)
 
 [Charakter](DE-UO-Topic-character)
 
-Wenn das Mobiltelefon ausgeblendet ist, verwenden Sie IsHidden .
+Testet die Tarnung des Charakters.
+
 
 <a id="api-uo-isalive"></a>
 ### [UO.IsAlive](DE-UO-Topic-character-Part-3#uo-isalive)
 
 [Charakter](DE-UO-Topic-character)
 
-Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
+Überprüft das Vorhandensein eines Objekts ohne Todeszeichen.
+
 
 <a id="api-uo-isdead"></a>
 ### [UO.IsDead](DE-UO-Topic-character-Part-3#uo-isdead)
 
 [Charakter](DE-UO-Topic-character)
 
-Handy ist tot, false otherwise.
+Überprüft den Tod eines Charakters.
+
 
 <a id="api-uo-ishidden"></a>
 ### [UO.IsHidden](DE-UO-Topic-character-Part-3#uo-ishidden)
 
 [Charakter](DE-UO-Topic-character)
 
-mobile ist versteckt (unsichtbar), false otherwise.
+Testet die Tarnung des Charakters.
+
 
 <a id="api-uo-ispoisoned"></a>
 ### [UO.IsPoisoned](DE-UO-Topic-character-Part-3#uo-ispoisoned)
 
 [Charakter](DE-UO-Topic-character)
 
-Handy ist vergiftet, false otherwise.
+Überprüft die Vergiftung des Charakters.
+
 
 <a id="api-uo-poison"></a>
 ### [UO.Poison](DE-UO-Topic-character-Part-4#uo-poison)
 
 [Charakter](DE-UO-Topic-character)
 
-Fügt der Giftflasche und dem Giftgegenstand eine Fertigkeitsvergiftung zu.
+Verwendet bei Bedarf die Fertigkeit „Vergiftung“ auf ein bestimmtes Ziel.
+
 
 <a id="api-uo-poisoned"></a>
 ### [UO.Poisoned](DE-UO-Topic-character-Part-4#uo-poisoned)
 
 [Charakter](DE-UO-Topic-character)
 
-Gibt true zurück, wenn der eigene Charakter derzeit vergiftet ist, andernfalls false .
+Überprüft die Vergiftung des Charakters.
+
 
 <a id="api-uo-ticksdead"></a>
 ### [UO.TicksDead](DE-UO-Topic-character-Part-4#uo-ticksdead)
 
 [Charakter](DE-UO-Topic-character)
 
-Speichert beim ersten Lesen im Todeszustand UO.Timer und gibt diese Bezeichnung zurück. Dabei handelt es sich um Zehntelsekunden, nicht um die Dauer vom Augenblick des Todes an; Das Fehlen eines registrierten Todesfalls ergibt 0.
+Liest oder markiert zum ersten Mal einen bemerkten Todesfall.

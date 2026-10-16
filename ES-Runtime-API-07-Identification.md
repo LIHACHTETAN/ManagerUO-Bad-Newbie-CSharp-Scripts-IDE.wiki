@@ -11,35 +11,40 @@ Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos indepe
 
 [Personaje](ES-UO-Topic-character)
 
-Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
+Lee el título del personaje.
+
 
 <a id="api-uo-charname"></a>
 ### [UO.CharName](ES-UO-Topic-character#uo-charname)
 
 [Personaje](ES-UO-Topic-character)
 
-Devuelve el nombre del personaje actual.
+Lee el nombre del personaje.
+
 
 <a id="api-uo-chartitle"></a>
 ### [UO.CharTitle](ES-UO-Topic-character#uo-chartitle)
 
 [Personaje](ES-UO-Topic-character)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Lee el título del personaje.
+
 
 <a id="api-uo-getrace"></a>
 ### [UO.GetRace](ES-UO-Topic-character-Part-2#uo-getrace)
 
 [Personaje](ES-UO-Topic-character)
 
-Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
+Lee la raza del personaje del modelo del cliente.
+
 
 <a id="api-uo-getsex"></a>
 ### [UO.GetSex](ES-UO-Topic-character-Part-3#uo-getsex)
 
 [Personaje](ES-UO-Topic-character)
 
-Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
+Lee el código de género y raza del modelo del cliente.
+
 
 <a id="api-uo-info"></a>
 ### [UO.Info](ES-UO-Topic-diagnostics-introspection#uo-info)
@@ -60,11 +65,12 @@ Registra el color del objeto en hexadecimal 0xHHHH. Sin argumento, se utiliza la
 
 [Personaje](ES-UO-Topic-character)
 
-Devuelve la raza del personaje como un valor numérico (de la información de estado extendida).
+Lee la raza del personaje del modelo del cliente.
+
 
 <a id="api-uo-sex"></a>
 ### [UO.Sex](ES-UO-Topic-character-Part-4#uo-sex)
 
 [Personaje](ES-UO-Topic-character)
 
-Devuelve el género del personaje actual.
+Lee el código de género y raza del modelo del cliente.

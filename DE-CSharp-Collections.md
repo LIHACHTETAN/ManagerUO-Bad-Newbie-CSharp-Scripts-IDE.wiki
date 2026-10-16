@@ -57,4 +57,3 @@ UO.Print(queue.Dequeue());
 Ändern Sie eine reguläre Sammlung während ihres `foreach` nicht ohne einen geeigneten Algorithmus. Für den gleichzeitigen Betrieb von Threads gibt es separate gleichzeitige Sammlungen. Sie allein machen den Spielbetrieb nicht threadsicher.
 
 Offizielle Dokumentation: [Liste, Wörterbuch, HashSet, Warteschlangen und Stapel – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/collections).
-

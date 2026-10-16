@@ -53,4 +53,3 @@ Ein typisches Projekt definiert `TargetFramework`, `LangVersion`, `Nullable`, `A
 Von den modernen Funktionen von C# sind Rohzeichenfolgen, Sammlungsausdrücke, primäre Konstruktoren, Listenmuster, `required`, erweiterte Ref-Funktionen, Erweiterungen und Eigenschaften mit `field` wichtig. Für genaue Begriffe einer bestimmten Version verwenden Sie die offizielle Geschichte der Sprache. Vorschaufunktionen werden durch einen separaten Projektparameter aktiviert.
 
 Offizielle Dokumentation: [Anweisungen, Sprachversion und Kompilierungsoptionen – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/preprocessor-directives).
-

@@ -72,4 +72,3 @@ UO.Print(new TimedJob("Search").Report());
 Les interfaces décrivent un contrat et non une opération de jeu terminée. L'implémentation explicite de l'interface vous permet de séparer les membres du même nom. Le C# moderne prend en charge les implémentations par défaut et les membres abstraits statiques des interfaces dans les contrats génériques appropriés.
 
 Documentation officielle : [Héritage, interfaces et polymorphisme - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/inheritance).
-

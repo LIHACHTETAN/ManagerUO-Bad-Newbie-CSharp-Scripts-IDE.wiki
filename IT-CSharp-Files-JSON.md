@@ -58,4 +58,3 @@ UO.Print(restored?.Mode ?? "missing");
 Il percorso relativo dipende dalla directory di lavoro del processo. JSON memorizza i dati e non esegue il codice C#. Scegli una serializzazione adatta alle tue proprietà, ai costruttori e alle impostazioni di denominazione.
 
 Documentazione ufficiale: [File, flussi e JSON - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/file-system/).
-

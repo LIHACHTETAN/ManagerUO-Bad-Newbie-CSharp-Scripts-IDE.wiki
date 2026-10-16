@@ -58,4 +58,3 @@ UO.Print(counter.Value.ToString());
 ```
 
 Offizielle Dokumentation: [Operatorüberladung und Teiltypen – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/operator-overloading).
-

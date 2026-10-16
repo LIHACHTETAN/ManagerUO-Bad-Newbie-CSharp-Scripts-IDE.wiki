@@ -64,4 +64,3 @@ await foreach (int tick in Ticks())
 不要返回活動腳本之外的序列，該腳本稍後將訪問其可播放的API。枚舉時，來源資料可能已變更； `ToArray` 拍攝照片。
 
 官方文件：[迭代器、yield 和非同步序列 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/iterators)。
-

@@ -18,4 +18,4 @@ Bietet an, auf das Pferd zu steigen und zeigt dabei den „Sattel“ an, der dur
 
 [Geschäfte und Händler](DE-UO-Topic-shops-vendors)
 
-Vendorname fügt dem Vendor-Namen das Schlüsselwort „sales“ aus der Datei „injection.xml“ (normalerweise „sell“) hinzu und spricht diesen Satz aus. Anschließend werden die Dinge gemäß der Liste „listname“ im Verkaufsmenü verkauft, die der Vendor anzeigt.
+Erstellt, aktualisiert oder löscht eine automatische Verkaufsregel in der Hauptstandardliste des aktuellen Bad Newbie-Profils. Der Befehl konfiguriert die zukünftige Verarbeitung des Angebots des NPC-Verkäufers; sagt nicht „Kaufen/Verkaufen“, eröffnet kein Geschäft und bestätigt die Transaktion nicht. Vollständiger Vorgang: [Einträge speichern](DE-Shop-Lists).

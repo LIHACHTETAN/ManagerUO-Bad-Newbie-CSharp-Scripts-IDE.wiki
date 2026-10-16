@@ -46,4 +46,3 @@ UO.Print($"UTC: {now:O}; interval: {interval.TotalMilliseconds} ms");
 Для периодического async-ожидания существует `PeriodicTimer`. Освобождайте таймер при завершении сценария и передавайте `Cancellation` в `WaitForNextTickAsync`. Пауза сценария и ход реального времени — разные вещи.
 
 Официальная документация: [Дата, время, интервалы и таймеры — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/task-asynchronous-programming-model).
-

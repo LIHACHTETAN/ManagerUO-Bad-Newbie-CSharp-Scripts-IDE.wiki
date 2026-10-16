@@ -48,4 +48,3 @@ UO.Print($"Enabled={enabled}, health={checkHealth}");
 インターフェイスには、クリア状態名を使用します。 `Completed` 値はアルゴリズムの状態を表すものであり、ゲームサーバーの応答を自動的に確認するものではありません。
 
 公式ドキュメント: [列挙とビット フラグ - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum)。
-

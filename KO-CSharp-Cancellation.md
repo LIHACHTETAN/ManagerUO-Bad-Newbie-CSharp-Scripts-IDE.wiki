@@ -62,4 +62,3 @@ for (int i = 0; i < 3; i++)
 공식 문서: [취소, 일시 중지 및 배경 스크립트 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/cancel-an-async-task-or-a-list-of-tasks).
 
 취소 요청은 협조적입니다. `Task.Delay` `Cancellation` 전송 없이, 취소 지원 없이 타사 작업 및 라이브러리 호출 대기는 `Stop`를 누른 후 계속할 수 있습니다. 취소 요청이 이루어지면 해당 실행에 대한 추가 게임 활동이 금지됩니다. 이는 .NET 코드가 즉시 종료되도록 강제하지 않습니다.
-

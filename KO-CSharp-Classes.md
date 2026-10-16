@@ -62,4 +62,3 @@ writer.Send("A class uses the current session API");
 ```
 
 공식 문서: [클래스, 개체 및 생성자 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/classes).
-

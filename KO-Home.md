@@ -27,3 +27,6 @@
 ## Age of Power
 
 - [샤드 안내](KO-Age-of-Power)
+
+
+[Info / Hide / Mount / Global](KO-Information-and-Shared-Globals)

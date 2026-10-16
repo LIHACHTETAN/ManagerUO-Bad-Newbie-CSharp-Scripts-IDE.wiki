@@ -49,4 +49,3 @@ UO.Print($"Grid={grid[1, 2]}, group={groups[0].Length}");
 `^1`는 마지막 요소를 나타내며, `start..end`의 범위에는 `end`가 포함되지 않습니다. 내용을 알 수 없는 배열의 경우 먼저 길이를 확인한 다음 요소에 액세스하세요. 배열 범위를 생성하면 새 배열이 생성됩니다.
 
 공식 문서: [배열, 인덱스 및 범위 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays).
-

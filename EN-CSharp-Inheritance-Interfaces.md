@@ -72,4 +72,3 @@ UO.Print(new TimedJob("Search").Report());
 Interfaces describe a contract, not a finished game operation. Explicit implementation of the interface allows you to separate members of the same name. Modern C# supports default implementations and static abstract members of interfaces in suitable generic contracts.
 
 Official Documentation: [Inheritance, Interfaces, and Polymorphism - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/inheritance).
-

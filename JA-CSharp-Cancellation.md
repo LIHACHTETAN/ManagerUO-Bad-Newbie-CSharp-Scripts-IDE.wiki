@@ -62,4 +62,3 @@ for (int i = 0; i < 3; i++)
 公式ドキュメント: [キャンセル、一時停止、およびバックグラウンド スクリプト - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/cancel-an-async-task-or-a-list-of-tasks)。
 
 キャンセルリクエストは協力的です。 `Cancellation` 転送なしの `Task.Delay`、キャンセルサポートなしでサードパーティのタスクとライブラリ呼び出しを待機している場合は、`Stop` を押した後も続行できます。キャンセル要求が行われると、その実行に関するさらなるゲーム活動は禁止されます。これは、.NET コードを直ちに終了させるものではありません。
-

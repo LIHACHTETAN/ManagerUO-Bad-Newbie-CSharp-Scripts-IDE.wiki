@@ -47,3 +47,6 @@ Monaco エディタは Eclipse Theia シェルで実行されます。 Roslyn �
 <!-- SHARED_CSHARP_SESSION -->
 
 Client と Full_Client は C# スクリプトと AutoLoad に対応し、Manager と同じゲームセッションを共有します。ゲーム画面を閉じて再度開いても、接続と実行中のスクリプトは維持されます。組み込みの C# Scripts IDE は Full_Client で利用できます。通常の Client では Manager と Macros からスクリプトを操作し、Bad Newbie で C# と AutoLoad を有効または無効にできます。
+
+
+[Info / Hide / Mount / Global](JA-Information-and-Shared-Globals)

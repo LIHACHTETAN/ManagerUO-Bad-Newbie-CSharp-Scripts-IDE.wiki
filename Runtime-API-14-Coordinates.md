@@ -11,46 +11,52 @@
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
-Повертає координату X об’єкта або мобільного з указаним ObjID.
+Читає поле X завантаженого об'єкта чи поточного персонажа.
+
 
 <a id="api-uo-gety"></a>
 ### [UO.GetY](UO-Topic-world-geometry#uo-gety)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
-Повертає координату Y об’єкта або мобільного з указаним ObjID.
+Читає поле Y завантаженого об'єкта чи поточного персонажа.
+
 
 <a id="api-uo-getyellowbar"></a>
 ### [UO.GetYellowBar](UO-Topic-character-Part-3#uo-getyellowbar)
 
 [Персонаж](UO-Topic-character)
 
-Повертає 1, якщо у завантаженого персонажа встановлено прапор жовтої смуги здоров'я (IsYellowHits), інакше 0. Це саме клієнтський прапор, а не незалежний доказ серверної невразливості.
+Перевіряє прапор жовтої смуги mobile здоров'я.
+
 
 <a id="api-uo-getz"></a>
 ### [UO.GetZ](UO-Topic-world-geometry-Part-2#uo-getz)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
-Повертає координату Z (висоти) об'єкта чи мобіла із зазначеним ObjID .
+Читає поле Z завантаженого об'єкта чи поточного персонажа.
+
 
 <a id="api-uo-lasttargetx"></a>
 ### [UO.LastTargetX](UO-Topic-targeting#uo-lasttargetx)
 
 [Targeting](UO-Topic-targeting)
 
-Повертає ігрову координату X завантаженого об'єкта LastTarget.
+Читає координату X, збережену під час виборів останньої мети.
+
 
 <a id="api-uo-lasttargety"></a>
 ### [UO.LastTargetY](UO-Topic-targeting#uo-lasttargety)
 
 [Targeting](UO-Topic-targeting)
 
-Повертає ігрову координату Y завантаженого об'єкта LastTarget.
+Читає координату Y, збережену під час виборів останньої мети.
+
 
 <a id="api-uo-waittargetxyz"></a>
 ### [UO.WaitTargetXYZ](UO-Topic-targeting#uo-waittargetxyz)
 
 [Targeting](UO-Topic-targeting)
 
-Ставить координати x,y,z у чергу відповіді серверний приціл з graphic/type=0. Використовуються координати ігрової карти, не пікселі екрану.
+Готує координатну мету з graphic = 0 для наступного серверного прицілу.

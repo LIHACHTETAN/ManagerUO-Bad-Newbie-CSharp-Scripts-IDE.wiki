@@ -11,7 +11,8 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 
 [Suchen](DE-UO-Topic-search)
 
-Sucht nach einem geladenen Charakter anhand der Entfernung und Bekanntheitsmaske. Returns serial or 0. Akzeptiert 2 bis 32 Argumente: Distanz und bis zu 31 Bekanntheitswerte. Die Maske kann auch als String oder Array übergeben werden; General search filters are applied.
+Findet den nächstgelegenen anderen Charakter/NPC mit einem der angegebenen Bekanntheitsstatus. Nützlich, wenn Sie zunächst einen Feind, Verbündeten oder ein beobachtetes Ziel auswählen und erst dann separat entscheiden müssen, ob Sie es angreifen oder ihm folgen möchten.
+
 
 <a id="api-uo-findmobile"></a>
 ### [UO.FindMobile](DE-UO-Topic-search-Part-2#uo-findmobile)

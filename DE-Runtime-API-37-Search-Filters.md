@@ -11,102 +11,116 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 
 [Sprache und Chat](DE-UO-Topic-speech-chat)
 
-Fügt den Handynamen zur Liste der ignorierten Namen im Chat hinzu.
+Fügt den Namen des Absenders zur Filterliste für lokale Protokollnachrichten hinzu. Der Filter arbeitet auf diesem Client und sendet keine Anfrage an den Server.
+
 
 <a id="api-uo-addgumpignorebyid"></a>
 ### [UO.AddGumpIgnoreByID](DE-UO-Topic-gumps#uo-addgumpignorebyid)
 
 [Gump-Fenster](DE-UO-Topic-gumps)
 
-Fügt ID Gumpa zur Ignorierliste hinzu.
+Fügt den numerischen ID-Gump zur lokalen Ausnahmeliste hinzu, die von `UO.GetGumpInfo` verwendet wird.
+
 
 <a id="api-uo-addgumpignorebyserial"></a>
 ### [UO.AddGumpIgnoreBySerial](DE-UO-Topic-gumps#uo-addgumpignorebyserial)
 
 [Gump-Fenster](DE-UO-Topic-gumps)
 
-Fügt die Gump-Seriennummer zur Liste der ignorierten Nummern hinzu.
+Fügt serial gump zur lokalen Ausnahmeliste hinzu, die von `UO.GetGumpInfo` verwendet wird.
+
 
 <a id="api-uo-addignorelist"></a>
 ### [UO.AddIgnoreList](DE-UO-Topic-search#uo-addignorelist)
 
 [Suchen](DE-UO-Topic-search)
 
-Fügt die Eigenschaften des zu durchsuchenden Elements zur angegebenen Liste hinzu.
+Bereitet einen benannten Satz von Dingen vor, die bei der Suche übersprungen werden sollten: Wählen Sie beispielsweise kein Gold oder keine Dinge einer bestimmten Farbe aus. Die Regel wird durch type und hue spezifiziert und gilt daher für alle geeigneten Objekte, auch für die später erschienenen. Aktivieren Sie nach der Einstellung das Wählen über SelectIgnoreList.
+
 
 <a id="api-uo-addjournalignore"></a>
 ### [UO.AddJournalIgnore](DE-UO-Topic-journal#uo-addjournalignore)
 
 [Journal](DE-UO-Topic-journal)
 
-Fügt JournalManager von ClassicUO selbst einen Textfilter hinzu, bei dem die Groß-/Kleinschreibung nicht berücksichtigt wird.
+Fügt einen lokalen Textfilter für ClassicUO-Spielprotokolleinträge hinzu.
+
 
 <a id="api-uo-clearchatuserignore"></a>
 ### [UO.ClearChatUserIgnore](DE-UO-Topic-speech-chat#uo-clearchatuserignore)
 
 [Sprache und Chat](DE-UO-Topic-speech-chat)
 
-Löscht die Liste der ignorierten Benutzernamen für eingehende Chat-Nachrichten (die Liste, die über AddChatUserIgnore gefüllt wird).
+Entfernt alle Filter für Absendernamen, bei denen die Groß-/Kleinschreibung nicht berücksichtigt wird JournalManager.
+
 
 <a id="api-uo-cleargumpsignore"></a>
 ### [UO.ClearGumpsIgnore](DE-UO-Topic-gumps#uo-cleargumpsignore)
 
 [Gump-Fenster](DE-UO-Topic-gumps)
 
-Löscht die Liste der ignorierten Gumps, indem alle über AddGumpIgnoreByID und AddGumpIgnoreBySerial hinzugefügten Einträge entfernt werden.
+Löscht beide Sätze der ignorierten Laufzeit von Gump ID und Gump serial.
+
 
 <a id="api-uo-clearignorelist"></a>
 ### [UO.ClearIgnoreList](DE-UO-Topic-search#uo-clearignorelist)
 
 [Suchen](DE-UO-Topic-search)
 
-Löscht den angegebenen Ignoriersatz für die Suche.
+Setzt Suchausnahmen zurück. Mit einem Namen – nur ein Satz type/hue. Keine Argumente – alle benannten Mengen und alle serial, die bis Ignore hinzugefügt wurden. Es ist sinnvoll, eine neue Sortierung mit sauberen Regeln zu beginnen.
+
 
 <a id="api-uo-clearjournalignore"></a>
 ### [UO.ClearJournalIgnore](DE-UO-Topic-journal#uo-clearjournalignore)
 
 [Journal](DE-UO-Topic-journal)
 
-Löscht die Liste der ignorierten Protokollmeldungen, die über AddJournalIgnore gefüllt werden.
+Entfernt alle Textfilter JournalManager.
+
 
 <a id="api-uo-deleteignorelist"></a>
 ### [UO.DeleteIgnoreList](DE-UO-Topic-search#uo-deleteignorelist)
 
 [Suchen](DE-UO-Topic-search)
 
-Entfernt die angegebenen Eigenschaften aus dem angegebenen Ignoriersatz für die Suche.
+Entfernt den gesamten benannten Filter oder ausgewählte Regeln darin. Wird verwendet, wenn ein bestimmtes type oder hue unter Beibehaltung anderer Ausnahmen wieder in die Suche aufgenommen werden muss.
+
 
 <a id="api-uo-getignorelist"></a>
 ### [UO.GetIgnoreList](DE-UO-Topic-search-Part-2#uo-getignorelist)
 
 [Suchen](DE-UO-Topic-search)
 
-Gibt die aktuelle Ignorierliste zurück (gefüllt mit Ignore , gelöscht mit IgnoreReset ).
+Zeigt bestimmte ID an, die dem serial-Filter bis Ignore hinzugefügt wurden. Hilft zu überprüfen, welche Artikel bereits bearbeitet wurden und von der erneuten Suche ausgeschlossen werden. Die benannten Regeln type/hue von AddIgnoreList sind in diesem Array nicht enthalten.
+
 
 <a id="api-uo-ignore"></a>
 ### [UO.Ignore](DE-UO-Topic-search-Part-2#uo-ignore)
 
 [Suchen](DE-UO-Topic-search)
 
-Fügt das angegebene Objekt zur Ignorierliste hinzu.
+Fügt serial zur normalen Such-Ignorierungsliste hinzu oder entfernt sie daraus.
+
 
 <a id="api-uo-ignoreoff"></a>
 ### [UO.IgnoreOff](DE-UO-Topic-search-Part-2#uo-ignoreoff)
 
 [Suchen](DE-UO-Topic-search)
 
-Entfernt das angegebene Objekt aus der Ignorierliste und macht es für Suchvorgänge wieder sichtbar.
+Entfernt einen serial aus der normalen Ignorierliste.
+
 
 <a id="api-uo-ignorereset"></a>
 ### [UO.IgnoreReset](DE-UO-Topic-search-Part-2#uo-ignorereset)
 
 [Suchen](DE-UO-Topic-search)
 
-Löscht die gesamte Ignorierliste und macht alle zuvor ignorierten Objekte wieder für Suchvorgänge sichtbar.
+Löscht die normale Liste der ignorierten serial.
+
 
 <a id="api-uo-selectignorelist"></a>
 ### [UO.SelectIgnoreList](DE-UO-Topic-search-Part-2#uo-selectignorelist)
 
 [Suchen](DE-UO-Topic-search)
 
-Wählt die angegebene Ignorierliste zur späteren Verwendung in Suchfunktionen aus.
+Schaltet den aktiven benannten Suchfilter um. Es ist sinnvoll, die Ausnahmen zwischen Mining, Sortierung und Targeting zu ändern, ohne die gespeicherten Regeln zu löschen. Dieser Befehl führt nicht die Suche selbst durch.

@@ -72,4 +72,3 @@ UO.Print(new TimedJob("Search").Report());
 인터페이스는 완성된 게임 작업이 아닌 계약을 설명합니다. 인터페이스를 명시적으로 구현하면 동일한 이름의 멤버를 구분할 수 있습니다. 최신 C#는 적절한 일반 계약에서 기본 구현과 인터페이스의 정적 추상 멤버를 지원합니다.
 
 공식 문서: [상속, 인터페이스 및 다형성 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/inheritance).
-

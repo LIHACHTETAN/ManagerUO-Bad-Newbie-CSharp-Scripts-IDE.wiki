@@ -50,4 +50,3 @@ UO.Print($"{x}, {y}");
 튜플은 별도의 클래스 선언 없이 여러 값을 그룹화합니다. 해당 요소 이름은 가독성을 향상시키지만 독립적인 새 유형을 생성하지는 않습니다. 기본 유형의 경우 참조 동일성 `Equals`와 오버로드된 연산자 `==`를 구별합니다.
 
 공식 문서: [구조체, 레코드, 튜플 및 비교 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/record).
-

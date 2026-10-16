@@ -3615,171 +3615,92 @@ public void IgnoreReset() => bridge.IgnoreReset();
 <a name="uo-infofindlist"></a>
 ## UO.InfoFindList
 
-[Українська](UO-Topic-search-Part-2#uo-infofindlist) · [Русский](RU-UO-Topic-search-Part-2#uo-infofindlist) · [English](EN-UO-Topic-search-Part-2#uo-infofindlist) · [Deutsch](DE-UO-Topic-search-Part-2#uo-infofindlist) · [Français](FR-UO-Topic-search-Part-2#uo-infofindlist) · [Italiano](IT-UO-Topic-search-Part-2#uo-infofindlist) · [Español](ES-UO-Topic-search-Part-2#uo-infofindlist) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-infofindlist) · [日本語](JA-UO-Topic-search-Part-2#uo-infofindlist) · [한국어](KO-UO-Topic-search-Part-2#uo-infofindlist)
-
-<a name="uo-infofindlist-c-簽章"></a>
-### C# 簽章
+## C# 簽章
 
 ```csharp
-void UO.InfoFindList();
+string UO.InfoFindList();
 ```
 
-將已儲存的定義AddFindList輸出到客戶端的本機日誌。用於新增或刪除規則後檢查名稱、順序、type 和 hue。不顯示在世界上發現的物體。
+### 行為與結果
 
-<a name="uo-infofindlist-參數"></a>
+Info 查詢會將資料傳回腳本；遊戲視窗開啟時，另外顯示欄位名稱與值分開的表格，支援分隔線、選取、Ctrl+C 與捲動。沒有圖形視窗時不建立圖形控制項。報告僅包含用戶端已知資料，無法讀取伺服器私有狀態。
+
+Info 檢查物品或角色；InfoTile 檢查地面與靜態物件；InfoGump 檢查指定伺服器視窗；InfoGumps 列出所有作用中視窗。Info 與 InfoTile 不帶參數時顯示圖形目標游標。無視窗時必須提供 serial 或座標；無參數傳回字串只是選取提示。
+
 ### 參數
 
 沒有參數。
 
+在 C# Scripts IDE 設定前綴；# 僅為範例。參數以空白分隔，引號將文字保留為單一參數。id 是 serial，type 是 graphic。xy x y [z] 選擇該位置第一個已載入物件；只有 type 時選第一個符合物件。InfoTile(x,y,map) 第三個參數是地圖，不是 Z。
+
+### 聊天指令
+
+```text
+#infofindlist
+```
+
+### 完整 C# 範例
+
+每個程式碼區塊都是完整的獨立 .csx。請替換範例 serial、type 與座標；參數順序及 C# 具名參數依照簽章。
+
+### 1
+
+```csharp
+UO.Print(UO.InfoFindList());
+```
+
+### 2
+
+```csharp
+string ReadDefinitions() => UO.InfoFindList();
+UO.Print(ReadDefinitions());
+```
+
+### 3
+
+```csharp
+string report = UO.InfoFindList();
+foreach (string line in report.Split('\n'))
+    UO.Print(line);
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        api.Print(api.InfoFindList());
+    }
+}
+```
+
+### 內部呼叫
+
+```text
+CSharpGameApi.InfoFindList
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.InfoFindList
+```
+
+```text
+ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+
+<a name="uo-infofindlist-c-簽章"></a>
+<a name="uo-infofindlist-參數"></a>
 <a name="uo-infofindlist-傳回值"></a>
-### 傳回值
-
-void：無回傳值。不要將呼叫分配給變量，也不要在 true/1 上測試它。定義的狀態可以推斷UO.InfoFindList()；搜尋本身是透過UO.FindList()單獨啟動的。
-
 <a name="uo-infofindlist-行為"></a>
-### 行為
-
-- 不接受爭論；在一行中列印當前運行時間的所有集合。
-- 如果使用兩個參數呼叫 AddFindList，則 list|type|color 條目沒有顏色。 “|”用於條目之間。數字文字以十進位文字顯示；此順序對應於加法。
-- 不運行 FindList 且不更改 FindItem/FindCount。對於空store，則向訊息通道傳遞一個空字串；這不是一個明確的「清單為空」訊息。
-- 定义处于给定脚本运行时的状态。獨立的其他運行時有自己的一套；關閉IDE視窗不會清除這些規則。這不是設定檔或全域遊戲物件列表。
-- AddFindList 將條目追加到最後；重複的內容不會被刪除。若要重新配置您的套件，請先呼叫 ClearFindList(“name”)。更改定義不會清除已收到的FindItem/FindCount/GetFoundItems。
-- 此記錄儲存文字欄位。數位文字0x0EED儲存為“3821”，字串“0x0EED”儲存為“0x0EED”。搜尋將兩個選項轉換為數字，DeleteFindList 比較儲存的文字。新增和刪除時使用相同的形式。
-- FindList 中的未知名稱不是空的註冊集：引擎嘗試將其解析為數字類型清單。非數字名稱會導致轉換錯誤。刪除最後一個條目後，在搜尋該名稱之前建立新集。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
-
 <a name="uo-infofindlist-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
 <a name="uo-infofindlist-簡單範例"></a>
-#### 簡單範例
-
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
-
-指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
-
-```csharp
-UO.Print("Calling UO.InfoFindList");
-UO.InfoFindList();
-```
-
 <a name="uo-infofindlist-1檢查已建立的規則---直接腳本"></a>
-#### 1。檢查已建立的規則 - 直接腳本
-
-**參數與執行流程：**
-
-- 為此設定行 loot|3821|-1 |戰利品|3962|-1：3821 = 0x0EED，3962 = 0x0F7A。這是找到的東西的type，而不是serial。
-
-```csharp
-BuildLoot();
-UO.InfoFindList();
-
-void BuildLoot()
-{
-    UO.ClearFindList("loot");
-    UO.AddFindList("loot", 0x0EED, -1);
-    UO.AddFindList("loot", 0x0F7A, -1);
-}
-```
-
 <a name="uo-infofindlist-2比較刪除前後的定義---腳本功能"></a>
-#### 2。比較刪除前後的定義 - 腳本功能
-
-**參數與執行流程：**
-
-- 之前/之後輸出允許您查看僅刪除一種顏色；其他命名集（如果存在）也會顯示。
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.ClearFindList("check");
-    UO.AddFindList("check", 0x0EED, 0);
-    UO.AddFindList("check", 0x0EED, 0x0044);
-    UO.Print("Before:");
-    UO.InfoFindList();
-    UO.DeleteFindList("check", 0x0EED, 0x0044);
-    UO.Print("After:");
-    UO.InfoFindList();
-    return null;
-}
-```
-
 <a name="uo-infofindlist-3區分規則和實際存在的事物場景類"></a>
-#### 3。區分規則和實際存在的事物－場景類
-
-**參數與執行流程：**
-
-- 股票|3821的存在證實了這項規則，但黃金的存在則不然。搜尋成功後，讀取serial的個數和單位總和。
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.ClearFindList("stock");
-        UO.AddFindList("stock", 0x0EED);
-        UO.InfoFindList();
-        var first = UO.FindList("stock", "backpack");
-        if (Truth(first == ""))
-        {
-            UO.Print("Rule exists, but no matching item is loaded");
-        }
-        else
-        {
-            UO.Print("Objects: " + Convert.ToString(UO.FindCount()));
-            UO.Print("Units: " + Convert.ToString(UO.FindFullQuantity()));
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-infofindlist-命令實作"></a>
-### 命令實作
-
-C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
-
 <a name="uo-infofindlist-uoinfofindlist--uoinfofindlist"></a>
-#### `UO.InfoFindList()` — `UO.InfoFindList()`
-
-**參數:** 沒有參數。
-
-**結果:** `void` / `Unit`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-C#helper-c09f3f2ebc4b068c).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(string.Join(" | ", LegacyList("AddFindList")))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](ZH-TW-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList("AddFindList")`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "infofindlist": SystemMessage(string.Join(" | ", LegacyList("AddFindList"))); break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 

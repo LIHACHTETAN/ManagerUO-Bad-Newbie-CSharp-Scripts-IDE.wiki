@@ -49,4 +49,3 @@ UO.Print($"Grid={grid[1, 2]}, group={groups[0].Length}");
 `^1` denota l'ultimo elemento, l'intervallo di `start..end` non include `end`. Per gli array con contenuto sconosciuto, controlla prima la lunghezza, quindi accedi all'elemento. La creazione di un intervallo di array crea un nuovo array.
 
 Documentazione ufficiale: [Matrici, indici e intervalli - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays).
-

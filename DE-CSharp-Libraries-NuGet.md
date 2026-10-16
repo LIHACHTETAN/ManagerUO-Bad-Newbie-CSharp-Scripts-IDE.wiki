@@ -43,4 +43,3 @@ In einem Standardprojekt wird die NuGet-Abhängigkeit als `PackageReference` mit
 Für das `.csx`-Skript gibt es `#r`-Anweisungen für die Assembly-Referenz und `#load` für das Quellskript, sofern vom Host konfiguriert. Die Verbindungsmethode für das Spiel API und den Benutzerprojekt-Eingabepunkt werden in den IDE-Vorlagen separat beschrieben. Erstellen Sie kein zweites unabhängiges Spielsitzungsobjekt innerhalb der Bibliothek.
 
 Offizielle Dokumentation: [Bibliotheken, Projekte und NuGet – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/).
-

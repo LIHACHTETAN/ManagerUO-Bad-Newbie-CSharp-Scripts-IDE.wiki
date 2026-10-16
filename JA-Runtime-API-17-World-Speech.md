@@ -11,18 +11,20 @@
 
 [パーティー](JA-UO-Topic-party)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+グループ全体にメッセージを送信します。
+
 
 <a id="api-uo-say"></a>
 ### [UO.Say](JA-UO-Topic-speech-chat#uo-say)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+キャラクターの通常の音声 (銀行家への住所やペットへのコマンドなど) をサーバーに送信します。
+
 
 <a id="api-uo-uosay"></a>
 ### [UO.UOSay](JA-UO-Topic-speech-chat#uo-uosay)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+キャラクターの通常の音声 (銀行家への住所やペットへのコマンドなど) をサーバーに送信します。

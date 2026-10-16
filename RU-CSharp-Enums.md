@@ -48,4 +48,3 @@ UO.Print($"Enabled={enabled}, health={checkHealth}");
 Для интерфейса используйте понятные названия состояний. Значение `Completed` описывает ваше состояние алгоритма и не подтверждает ответ игрового сервера автоматически.
 
 Официальная документация: [Перечисления и битовые флаги — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum).
-

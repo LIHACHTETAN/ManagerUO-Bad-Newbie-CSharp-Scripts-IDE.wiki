@@ -65,4 +65,3 @@ do
 無限後台腳本在等待外部狀態時應該有明確的停止和等待條件。語言中存在`goto`，但常規循環和方法通常更清晰。
 
 官方文件：[循環、中斷、繼續和返回 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements)。
-

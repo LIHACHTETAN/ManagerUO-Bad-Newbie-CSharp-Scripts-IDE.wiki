@@ -11,21 +11,24 @@
 
 [滑鼠與鍵盤](ZH-TW-UO-Topic-mouse-keyboard)
 
-在物件上按一下（不要與使用十字準線混淆），這通常會顯示該物件的名稱。
+透過 GameActions.SingleClick 發送物件的點選。
+
 
 <a id="api-uo-clickonobject"></a>
 ### [UO.ClickOnObject](ZH-TW-UO-Topic-items#uo-clickonobject)
 
 [物品](ZH-TW-UO-Topic-items)
 
-傳送對具有指定 ObjID 的物件的按一下。
+透過 GameActions.SingleClick 發送物件的點選。
+
 
 <a id="api-uo-clienthide"></a>
 ### [UO.ClientHide](ZH-TW-UO-Topic-client-ui#uo-clienthide)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
-導致指定的serial透過客戶端橋在本地隱藏。呼叫後回傳1，所以這個結果並不能證明該物件存在或被隱藏。對於互動式選擇，請使用Hide()。
+僅在ClassicUO顯示中隱藏serial已裝載的物品或其他角色，包括容器、紙娃娃和裝備的物品。
+
 
 <a id="api-uo-hide"></a>
 ### [UO.Hide](ZH-TW-UO-Topic-client-ui#uo-hide)
@@ -39,25 +42,28 @@
 
 [滑鼠與鍵盤](ZH-TW-UO-Topic-mouse-keyboard)
 
-將指標移到 x,y 並根據命令名稱模擬左/右單擊/雙擊。座標指的是客戶端窗口，而不是遊戲世界的儲存格。
+合成一次滑鼠點選：左鍵。
+
 
 <a id="api-uo-ldblclick"></a>
 ### [UO.LDblClick](ZH-TW-UO-Topic-mouse-keyboard#uo-ldblclick)
 
 [滑鼠與鍵盤](ZH-TW-UO-Topic-mouse-keyboard)
 
-將指標移到 x,y 並根據命令名稱模擬左/右單擊/雙擊。座標指的是客戶端窗口，而不是遊戲世界的儲存格。
+合成雙擊滑鼠：左鍵。
+
 
 <a id="api-uo-rclick"></a>
 ### [UO.RClick](ZH-TW-UO-Topic-mouse-keyboard#uo-rclick)
 
 [滑鼠與鍵盤](ZH-TW-UO-Topic-mouse-keyboard)
 
-將指標移到 x,y 並根據命令名稱模擬左/右單擊/雙擊。座標指的是客戶端窗口，而不是遊戲世界的儲存格。
+合成一次滑鼠點選：右鍵。
+
 
 <a id="api-uo-rdblclick"></a>
 ### [UO.RDblClick](ZH-TW-UO-Topic-mouse-keyboard#uo-rdblclick)
 
 [滑鼠與鍵盤](ZH-TW-UO-Topic-mouse-keyboard)
 
-將指標移到 x,y 並根據命令名稱模擬左/右單擊/雙擊。座標指的是客戶端窗口，而不是遊戲世界的儲存格。
+合成雙擊滑鼠：右鍵。

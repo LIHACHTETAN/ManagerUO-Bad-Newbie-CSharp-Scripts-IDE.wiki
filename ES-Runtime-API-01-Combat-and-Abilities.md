@@ -11,46 +11,52 @@ Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos indepe
 
 [Combate](ES-UO-Topic-combat)
 
-Ataca un teléfono móvil con el ObjID especificado.
+Dirige una solicitud de ataque a un serial específico. Adecuado cuando el objetivo ya ha sido seleccionado por el usuario o encontrado por otro equipo; Aquí no existe una búsqueda independiente por ropa/distancia.
+
 
 <a id="api-uo-attacknearest"></a>
 ### [UO.AttackNearest](ES-UO-Topic-combat#uo-attacknearest)
 
 [Combate](ES-UO-Topic-combat)
 
-Selecciona un personaje por notoriedad y filtros adicionales de distancia, body, maxZ, más cercano, color, classMask, aliveOnly, visibleOnly, luego envía una solicitud de ataque. classMask selecciona reglas personalizadas para equipos equipados y su prioridad; las reglas se crean a través de UO.SetClassMask. Valor de retorno distinto de cero: seleccionado serial; 0 - no hay un objetivo adecuado. Admite argumentos 1–9.
+Selecciona un objetivo de combate adecuado y se lo pasa al responsable del ataque. Los filtros limitan los caracteres aceptables; personalizado classMask establece la prioridad de equipo y clase, la opción más cercana dentro de una clase.
+
 
 <a id="api-uo-iswarmode"></a>
 ### [UO.IsWarMode](ES-UO-Topic-combat#uo-iswarmode)
 
 [Combate](ES-UO-Topic-combat)
 
-true, si el personaje o criatura seleccionada está en modo combate; en caso contrario false.
+Comprueba la postura de lucha mobile.
+
 
 <a id="api-uo-lastattack"></a>
 ### [UO.LastAttack](ES-UO-Topic-combat#uo-lastattack)
 
 [Combate](ES-UO-Topic-combat)
 
-Devuelve el número de serie (ID) del último móvil que atacó el personaje.
+Lee el serial del último objetivo del ataque.
+
 
 <a id="api-uo-setwarmode"></a>
 ### [UO.SetWarMode](ES-UO-Topic-combat#uo-setwarmode)
 
 [Combate](ES-UO-Topic-combat)
 
-Activa o desactiva el modo de guerra del personaje (postura de combate).
+Solicita el modo combate o pacífico del personaje.
+
 
 <a id="api-uo-warmode"></a>
 ### [UO.WarMode](ES-UO-Topic-combat#uo-warmode)
 
 [Combate](ES-UO-Topic-combat)
 
-Activa 1, desactiva 0 o alterna el modo de combate por volteo.
+Lee o consulta el modo de combate del personaje.
+
 
 <a id="api-uo-wartargetid"></a>
 ### [UO.WarTargetID](ES-UO-Topic-combat#uo-wartargetid)
 
 [Combate](ES-UO-Topic-combat)
 
-Devuelve el serial (ID) del objetivo de combate actual (el móvil que está siendo atacado actualmente).
+Lee el serial del último objetivo del ataque.

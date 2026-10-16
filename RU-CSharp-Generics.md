@@ -58,4 +58,3 @@ UO.Print(store.Count.ToString());
 `in` и `out` у generic-интерфейсов и делегатов выражают контравариантность и ковариантность; это другое применение слов, чем параметры метода `in`/`out`. Они задают допустимые преобразования совместимых ссылочных типов.
 
 Официальная документация: [Обобщения и ограничения типов — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generics).
-

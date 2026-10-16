@@ -62,4 +62,3 @@ UO.Print(label);
 ```
 
 공식 문서: [조건 및 스위치 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements).
-

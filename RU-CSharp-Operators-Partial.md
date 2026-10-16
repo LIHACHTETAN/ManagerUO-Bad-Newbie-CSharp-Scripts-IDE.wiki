@@ -58,4 +58,3 @@ UO.Print(counter.Value.ToString());
 ```
 
 Официальная документация: [Перегрузка операторов и partial-типы — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/operator-overloading).
-

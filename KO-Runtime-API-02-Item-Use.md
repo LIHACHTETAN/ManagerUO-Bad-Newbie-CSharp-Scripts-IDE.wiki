@@ -11,18 +11,20 @@
 
 [아이템](KO-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+캐릭터의 타겟을 준비하고 아이템을 사용합니다.
+
 
 <a id="api-uo-useobject"></a>
 ### [UO.UseObject](KO-UO-Topic-items-Part-2#uo-useobject)
 
 [아이템](KO-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+serial로 객체의 사용을 요청합니다. 브리지 통화 GameActions.DoubleClick; type 항목이 검색되지 않습니다.
+
 
 <a id="api-uo-usetype"></a>
 ### [UO.UseType](KO-UO-Topic-items-Part-2#uo-usetype)
 
 [아이템](KO-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+원하는 graphic/type 중 하나의 항목을 찾아 적용합니다. 예를 들어, 배낭에서 물약을 마시거나, 근처에 있는 배낭을 열거나, 선택한 상자의 아이템을 사용합니다. 이 명령은 캐릭터를 검색하거나 이동하지 않습니다. 항목에 범위가 필요한 경우 대상을 별도로 준비해야 합니다.

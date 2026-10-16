@@ -11,39 +11,44 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 [Items](EN-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Performs a complete transfer of the specified item, by default to the ground under the character.
+
 
 <a id="api-uo-dropcheckcoord"></a>
 ### [UO.DropCheckCoord](EN-UO-Topic-items#uo-dropcheckcoord)
 
 [Items](EN-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Reads or changes the coordinate range check when dropping items on the ground.
+
 
 <a id="api-uo-dropdelay"></a>
 ### [UO.DropDelay](EN-UO-Topic-items#uo-dropdelay)
 
 [Items](EN-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Reads or changes the GrabDelay runtime delay used by item transfers.
+
 
 <a id="api-uo-drophere"></a>
 ### [UO.DropHere](EN-UO-Topic-items#uo-drophere)
 
 [Items](EN-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Transfers the entire specified item/stack to the ground at the character's current point.
+
 
 <a id="api-uo-dropitem"></a>
 ### [UO.DropItem](EN-UO-Topic-items#uo-dropitem)
 
 [Items](EN-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Resets an item previously successfully picked up by Drag/DragItem in the same runtime.
+
 
 <a id="api-uo-grab"></a>
 ### [UO.Grab](EN-UO-Topic-items#uo-grab)
 
 [Items](EN-UO-Topic-items)
 
-Picks up the specified item and moves it to the backpack via the C#/ClassicUO Grab route.
+Transfers an item to the specified/receiving container, or opens the item selection.

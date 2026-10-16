@@ -11,102 +11,116 @@
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
-將手機名稱加入聊天中忽略的清單。
+將寄件者姓名新增至本機日誌訊息過濾清單。過濾器在此客戶端上運行，不會向伺服器發送請求。
+
 
 <a id="api-uo-addgumpignorebyid"></a>
 ### [UO.AddGumpIgnoreByID](ZH-TW-UO-Topic-gumps#uo-addgumpignorebyid)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
-將IDgumpa 加入忽略清單。
+將數字 ID gigp 加入 `UO.GetGumpInfo` 使用的本地異常清單。
+
 
 <a id="api-uo-addgumpignorebyserial"></a>
 ### [UO.AddGumpIgnoreBySerial](ZH-TW-UO-Topic-gumps#uo-addgumpignorebyserial)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
-將 Gump 序號加入忽略序號清單。
+將 serial gutp 加入 `UO.GetGumpInfo` 使用的本地異常清單中。
+
 
 <a id="api-uo-addignorelist"></a>
 ### [UO.AddIgnoreList](ZH-TW-UO-Topic-search#uo-addignorelist)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-將要搜尋的項目的屬性新增至指定清單。
+準備一組在搜尋時應跳過的命名事物：例如，不要選擇金色或不要選擇某種顏色的事物。此規則由type和hue指定，因此它適用於所有合適的對象，包括後來出現的對象。設定完成後，透過SelectIgnoreList啟用撥號。
+
 
 <a id="api-uo-addjournalignore"></a>
 ### [UO.AddJournalIgnore](ZH-TW-UO-Topic-journal#uo-addjournalignore)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
-在 ClassicUO 本身的 JournalManager 新增不區分大小寫的文字篩選器。
+為 ClassicUO 遊戲日誌條目新增本機文字篩選器。
+
 
 <a id="api-uo-clearchatuserignore"></a>
 ### [UO.ClearChatUserIgnore](ZH-TW-UO-Topic-speech-chat#uo-clearchatuserignore)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
-清除傳入聊天訊息的忽略使用者名稱清單（透過 AddChatUserIgnore 填入的清單）。
+刪除所有不區分大小寫的寄件者姓名過濾器JournalManager。
+
 
 <a id="api-uo-cleargumpsignore"></a>
 ### [UO.ClearGumpsIgnore](ZH-TW-UO-Topic-gumps#uo-cleargumpsignore)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
-透過刪除透過 AddGumpIgnoreByID 和 AddGumpIgnoreBySerial 新增的所有條目來清除忽略的 Gump 清單。
+清除兩組被忽略的gump ID 和gump serial 運行時間。
+
 
 <a id="api-uo-clearignorelist"></a>
 ### [UO.ClearIgnoreList](ZH-TW-UO-Topic-search#uo-clearignorelist)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-清除指定的搜尋忽略集。
+重置搜尋例外。有名字 - 只有一套type/hue。無參數 - 所有命名集和所有透過 Ignore 新增的 serial。使用乾淨的規則開始新的排序很有用。
+
 
 <a id="api-uo-clearjournalignore"></a>
 ### [UO.ClearJournalIgnore](ZH-TW-UO-Topic-journal#uo-clearjournalignore)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
-清除透過 AddJournalIgnore 填入的忽略日誌訊息清單。
+刪除所有文字過濾器JournalManager。
+
 
 <a id="api-uo-deleteignorelist"></a>
 ### [UO.DeleteIgnoreList](ZH-TW-UO-Topic-search#uo-deleteignorelist)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-從搜尋的指定忽略集中刪除指定的屬性。
+刪除整個命名過濾器或其中選定的規則。當需要允許特定的 type 或 hue 返回搜尋時使用，保留其他例外。
+
 
 <a id="api-uo-getignorelist"></a>
 ### [UO.GetIgnoreList](ZH-TW-UO-Topic-search-Part-2#uo-getignorelist)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-傳回目前忽略清單（用 Ignore 填充，用 IgnoreReset 清除）。
+顯示透過 Ignore 新增至 serial 過濾器的特定 ID。幫助檢查哪些項目已被處理並排除在重新搜尋之外。 AddIgnoreList 中的命名規則 type/hue 不包含在此陣列中。
+
 
 <a id="api-uo-ignore"></a>
 ### [UO.Ignore](ZH-TW-UO-Topic-search-Part-2#uo-ignore)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-將指定物件新增至忽略清單。
+從正常搜尋忽略清單中新增或刪除serial。
+
 
 <a id="api-uo-ignoreoff"></a>
 ### [UO.IgnoreOff](ZH-TW-UO-Topic-search-Part-2#uo-ignoreoff)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-從忽略清單中刪除指定的對象，使其再次對搜尋操作可見。
+從正常忽略清單中刪除一個serial。
+
 
 <a id="api-uo-ignorereset"></a>
 ### [UO.IgnoreReset](ZH-TW-UO-Topic-search-Part-2#uo-ignorereset)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-清除整個忽略列表，使所有先前忽略的物件再次對搜尋操作可見。
+清除忽略的serial的正常清單。
+
 
 <a id="api-uo-selectignorelist"></a>
 ### [UO.SelectIgnoreList](ZH-TW-UO-Topic-search-Part-2#uo-selectignorelist)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-選擇指定的忽略清單以供日後在搜尋功能中使用。
+切換活動的命名搜尋過濾器。在不刪除已儲存的規則的情況下更改挖掘、排序和定位之間的例外集非常有用。該命令本身不執行搜尋。

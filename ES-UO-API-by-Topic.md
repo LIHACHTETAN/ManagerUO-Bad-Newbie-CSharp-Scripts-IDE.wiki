@@ -50,3 +50,6 @@ Seleccione un objeto o acción. Cada enlace a un equipo revela su única tarjeta
 
 - UO.Equipt
 - UO.IsNPC
+
+
+[Info / Hide / Mount / Global](ES-Information-and-Shared-Globals)

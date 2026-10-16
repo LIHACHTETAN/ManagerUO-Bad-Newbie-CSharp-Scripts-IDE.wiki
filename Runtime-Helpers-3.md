@@ -1,4 +1,4 @@
-[uk](Runtime-Helpers-3) · [ru](RU-Runtime-Helpers-3) · [en](EN-Runtime-Helpers-3) · [de](DE-Runtime-Helpers-3) · [fr](FR-Runtime-Helpers-3) · [it](IT-Runtime-Helpers-3) · [es](ES-Runtime-Helpers-3) · [zh-tw](ZH-TW-Runtime-Helpers-3) · [ja](JA-Runtime-Helpers-3) · [ko](KO-Runtime-Helpers-3)
+[Українська](Runtime-Helpers-3) · [Русский](RU-Runtime-Helpers-3) · [English](EN-Runtime-Helpers-3) · [Deutsch](DE-Runtime-Helpers-3) · [Français](FR-Runtime-Helpers-3) · [Italiano](IT-Runtime-Helpers-3) · [Español](ES-Runtime-Helpers-3) · [繁體中文](ZH-TW-Runtime-Helpers-3) · [日本語](JA-Runtime-Helpers-3) · [한국어](KO-Runtime-Helpers-3)
 
 # Допоміжні функції 3
 
@@ -9,7 +9,7 @@
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** `profile`
+**Параметри:** `Profile profile`
 
 **Джерело:** `Project_Full/src/ClassicUO.Client/Configuration/ProfileManager.cs:393`.
 
@@ -17,9 +17,24 @@
 
 **Результат:** `void`.
 
-**Виклики:** `Math.Clamp`, `string.IsNullOrEmpty`, `BackNewbieAutomationManager.ClampAutoLootDelay`, `BackNewbieRuleLists.CreateDefault`, `BackNewbieRuleLists.Normalize`, `BackNewbieItemLabelManager.NormalizeProfile`, `profile.BackNewbieSpellCastTimeOverrides.Remove`.
+**Умови:**
 
-**Умови:** `profile == null`; `string.IsNullOrEmpty(profile.ServerName)`; `string.IsNullOrEmpty(profile.Username)`; `string.IsNullOrEmpty(profile.CharacterName)`.
+- `profile == null`
+- `string.IsNullOrEmpty(profile.ServerName)`
+- `string.IsNullOrEmpty(profile.Username)`
+- `string.IsNullOrEmpty(profile.CharacterName)`
+
+**Виклики:**
+
+- `Math.Clamp`
+- `string.IsNullOrEmpty`
+- `BackNewbieAutomationManager.ClampAutoLootDelay`
+- `BackNewbieRuleLists.CreateDefault`
+- `BackNewbieRuleLists.Normalize`
+- `BackNewbieItemLabelManager.NormalizeProfile`
+- `profile.BackNewbieSpellCastTimeOverrides.Remove`
+
+Повний код зберігається у файлі джерела; нижче наведено точні фрагменти.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -32,8 +47,6 @@ internal static void ValidateFields(Profile profile)
             }
 
             profile.BackNewbieObstacleScanDistance = Math.Clamp(profile.BackNewbieObstacleScanDistance, 0, 5);
-            profile.BackNewbieObstacleLookAhead = Math.Clamp(profile.BackNewbieObstacleLookAhead, 0, 5);
-            profile.BackNewbieViewRange = Math.Clamp(profile.BackNewbieViewRange, Constants.MIN_VIEW_RANGE, Constants.MAX_VIEW_RANGE);
 // …
             if (string.IsNullOrEmpty(profile.ServerName))
 // …
@@ -53,9 +66,16 @@ internal static void ValidateFields(Profile profile)
 // …
                 if (spellId <= 0)
 // …
+            profile.YokoIdeCommandSidebarWidth = Math.Clamp(profile.YokoIdeCommandSidebarWidth, 360, 560);
+            profile.YokoIdeInspectorApiHeight = Math.Clamp(profile.YokoIdeInspectorApiHeight, 54, 260);
+            profile.YokoIdeInspectorCommandHeight = Math.Clamp(profile.YokoIdeInspectorCommandHeight, 60, 520);
+            profile.YokoIdeBottomPrimaryPercent = Math.Clamp(profile.YokoIdeBottomPrimaryPercent, 35, 70);
+            profile.YokoIdeBottomWatchPercent = Math.Clamp(profile.YokoIdeBottomWatchPercent, 15, 35);
+            profile.YokoAutoloadWidth = Math.Clamp(profile.YokoAutoloadWidth, 980, 1800);
+            profile.YokoAutoloadHeight = Math.Clamp(profile.YokoAutoloadHeight, 620, 1200);
+        }
 ```
 
-Повний код зберігається у файлі джерела; нижче наведено точні фрагменти.
 
 <a id="helper-35dcfb73b56513e6"></a>
 ## `ClassicUO.Game.GameActions.RequestPartyInviteByTarget`
@@ -88,7 +108,7 @@ public static void RequestPartyInviteByTarget()
 
 **Параметри:** Немає параметрів.
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:803`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:824`.
 
 `public int AttackLast()`
 
@@ -130,7 +150,7 @@ public int AttackLast() => Invoke(() =>
 
 **Параметри:** `spellId`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2247`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2452`.
 
 `public int Cast(int spellId)`
 
@@ -175,7 +195,7 @@ public int Cast(int spellId)
 
 **Параметри:** `currentX`, `currentY`, `currentZ`, `destinationX`, `destinationY`, `map`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3414`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3660`.
 
 `public int[] CheckWorldStep(int currentX, int currentY, int currentZ, int destinationX, int destinationY, int map)`
 
@@ -284,7 +304,7 @@ public int[] CheckWorldStep(int currentX, int currentY, int currentZ, int destin
 
 **Параметри:** `actionIndex`, `id`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1332`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1499`.
 
 `public void ClientMarkChar(int actionIndex, int id)`
 
@@ -338,7 +358,7 @@ public void ClientMarkChar(int actionIndex, int id) => Invoke(() =>
 
 **Параметри:** Немає параметрів.
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:179`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:184`.
 
 `public string ClientPath`
 
@@ -359,7 +379,7 @@ public string ClientPath => CUOEnviroment.ExecutablePath;
 
 **Параметри:** `types`, `colors`, `containers`, `recursive`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2508`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2713`.
 
 `public int FindTypes(int[] types, int[] colors, int[] containers, bool recursive)`
 
@@ -470,7 +490,7 @@ public int FindTypes(int[] types, int[] colors, int[] containers, bool recursive
 
 **Параметри:** Немає параметрів.
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3638`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3884`.
 
 `public int GetAutoSellDelay()`
 
@@ -497,7 +517,7 @@ public int GetAutoSellDelay() => Invoke(() => ProfileManager.CurrentProfile?.Bac
 
 **Параметри:** Немає параметрів.
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3645`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3891`.
 
 `public string[] GetBuffBarInfo()`
 
@@ -534,7 +554,7 @@ public string[] GetBuffBarInfo() => Invoke(() => _world.Player?.BuffIcons.Values
 
 **Параметри:** `index`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2834`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3039`.
 
 `public string[] GetGumpButtonsDescription(int index)`
 
@@ -571,7 +591,7 @@ public string[] GetGumpButtonsDescription(int index) => Invoke(() =>
 
 **Параметри:** `index`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1964`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2169`.
 
 `public string GetJournalText(int index)`
 
@@ -597,7 +617,7 @@ public string GetJournalText(int index) => GetJournalEntry(index)?.Text ?? strin
 
 **Параметри:** `x`, `y`, `map`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3400`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3646`.
 
 `public int GetSurfaceZ(int x, int y, int map)`
 
@@ -649,7 +669,7 @@ public int GetSurfaceZ(int x, int y, int map) => Invoke(() =>
 
 **Параметри:** `group`, `tileId`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3517`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3763`.
 
 `public string GetTileDataName(int group, int tileId)`
 
@@ -688,7 +708,7 @@ public string GetTileDataName(int group, int tileId) => Invoke(() =>
 
 **Параметри:** `x`, `y`, `map`, `tileStart`, `tileEnd`, `uoPath`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3544`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3790`.
 
 `public int[] GetTileXYM(int x, int y, int map, int tileStart, int tileEnd, string uoPath)`
 
@@ -750,7 +770,7 @@ public int[] GetTileXYM(int x, int y, int map, int tileStart, int tileEnd, strin
 
 **Параметри:** Немає параметрів.
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:137`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:142`.
 
 `public int LastStatus`
 
@@ -777,7 +797,7 @@ public int LastStatus => Invoke(() => unchecked((int)_world.LastStatus));
 
 **Параметри:** Немає параметрів.
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:154`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:159`.
 
 `public int Mana`
 
@@ -804,7 +824,7 @@ public int Mana => Invoke(() => CurrentPlayer?.Mana ?? 0);
 
 **Параметри:** `delayMs`, `quantity`, `type`, `price`, `destination`, `x`, `y`, `z`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1278`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1445`.
 
 `public void MassPriceMove(int delayMs, int quantity, int type, int price, int destination, int x, int y, int z)`
 
@@ -840,7 +860,7 @@ public void MassPriceMove(int delayMs, int quantity, int type, int price, int de
 
 **Параметри:** Немає параметрів.
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:156`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:161`.
 
 `public int MaxWeight`
 
@@ -867,7 +887,7 @@ public int MaxWeight => Invoke(() => CurrentPlayer?.WeightMax ?? 0);
 
 **Параметри:** `direction`, `speed`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1612`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1779`.
 
 `public void MoveBoat(int direction, int speed)`
 
@@ -894,7 +914,7 @@ public void MoveBoat(int direction, int speed) => Invoke(() =>
 
 **Параметри:** `filePath`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1813`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2018`.
 
 `public void OpenIDE(string filePath)`
 
@@ -932,7 +952,7 @@ public void OpenIDE(string filePath)
 
 **Параметри:** `x`, `y`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1364`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1531`.
 
 `public void RClick(int x, int y)`
 
@@ -967,7 +987,7 @@ public void RClick(int x, int y) => Invoke(() =>
 
 **Параметри:** `id`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3565`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3811`.
 
 `public void RemoveUserStatic(int id)`
 
@@ -993,7 +1013,7 @@ public void RemoveUserStatic(int id) => Invoke(() => _manager.RemoveUserStatic(i
 
 **Параметри:** `command`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3992`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4238`.
 
 `private static GameController RequireGameView(string command)`
 
@@ -1014,7 +1034,7 @@ private static GameController RequireGameView(string command) => Client.Game
 
 **Параметри:** `abilityNameOrId`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2218`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2423`.
 
 `public int ResolveAbility(string abilityNameOrId)`
 
@@ -1040,7 +1060,7 @@ public int ResolveAbility(string abilityNameOrId) => ResolveClassicUOAbilityId(a
 
 **Параметри:** `spellNameOrId`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2170`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2375`.
 
 `internal static int ResolveClassicUOSpellId(string spellNameOrId)`
 
@@ -1109,7 +1129,7 @@ internal static int ResolveClassicUOSpellId(string spellNameOrId)
 
 **Параметри:** `value`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3639`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3885`.
 
 `public void SetAutoSellDelay(int value)`
 
@@ -1145,7 +1165,7 @@ public void SetAutoSellDelay(int value) => Invoke(() =>
 
 **Параметри:** `length`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3654`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3900`.
 
 `public void SetJournalLength(int length)`
 
@@ -1171,7 +1191,7 @@ public void SetJournalLength(int length) => Invoke(() => _manager.SetJournalLeng
 
 **Параметри:** Немає параметрів.
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:600`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:605`.
 
 `public int StealthCnt()`
 
@@ -1232,7 +1252,7 @@ public int StealthCnt() => Invoke(() =>
 
 **Параметри:** Немає параметрів.
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1614`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1781`.
 
 `public void StopBoat()`
 
@@ -1259,7 +1279,7 @@ public void StopBoat() => Invoke(() =>
 
 **Параметри:** `x`, `y`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3657`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3903`.
 
 `public void Track(int x, int y)`
 
@@ -1284,7 +1304,7 @@ public void Track(int x, int y) => Invoke(() => _world.CharacterPanels.SetArrow(
 
 **Параметри:** `windowIndex`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:646`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:651`.
 
 `public string TradeName(int windowIndex)`
 
@@ -1318,7 +1338,7 @@ public string TradeName(int windowIndex) => Invoke(() =>
 
 **Параметри:** Немає параметрів.
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1443`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1610`.
 
 `public void UsePrimaryAbility()`
 
@@ -1534,7 +1554,7 @@ public void RemoveItemFromContainer(Item obj)
 
 **Параметри:** `name`, `argumentCount`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5188`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5288`.
 
 `public int ApiSignatureExists(string name, int argumentCount)`
 
@@ -1563,7 +1583,7 @@ public int ApiSignatureExists(string name, int argumentCount)
 
 **Параметри:** `kind`, `serial`, `graphic`, `x`, `y`, `z`, `hue`, `group`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6321`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6421`.
 
 `private InjectionValue BuildWorldTileRecord(string kind, int serial, int graphic, int x, int y, int z, int hue, int group)`
 
@@ -1615,7 +1635,7 @@ private InjectionValue BuildWorldTileRecord(string kind, int serial, int graphic
 
 **Параметри:** `spellName`, `target`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5858`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5958`.
 
 `private int CastAtTarget(InjectionValue spellName, InjectionValue target)`
 
@@ -1702,7 +1722,7 @@ private int CastAtTarget(InjectionValue spellName, InjectionValue target)
 
 **Параметри:** `fromX`, `fromY`, `fromZ`, `toX`, `toY`, `toZ`, `map`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2054`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2079`.
 
 `private bool CheckPortableLineOfSight(int fromX, int fromY, int fromZ, int toX, int toY, int toZ, int map)`
 
@@ -1823,7 +1843,7 @@ private bool CheckPortableLineOfSight(int fromX, int fromY, int fromZ, int toX, 
 
 **Параметри:** `values`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2273`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2298`.
 
 `private int CompactStepQ(InjectionValue[] values)`
 
@@ -1911,7 +1931,7 @@ private int CompactStepQ(InjectionValue[] values)
 
 **Параметри:** `type`, `color`, `container`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5212`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5312`.
 
 `public int Count(InjectionValue type, InjectionValue color, InjectionValue container)`
 
@@ -2687,7 +2707,7 @@ public int FindMobile(InjectionValue stateFilter, InjectionValue rangeFilter, In
 
 **Параметри:** `type`, `color`, `containerId`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4603`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4703`.
 
 `public string FindType(int type, int color, int containerId)`
 
@@ -2715,7 +2735,7 @@ public string FindType(int type, int color, int containerId)
 
 **Параметри:** `id`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3780`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3880`.
 
 `public int GetFlags(InjectionValue id)`
 
@@ -2742,7 +2762,7 @@ public int GetFlags(InjectionValue id) => bridge.GetFlags(GetObject(id));
 
 **Параметри:** `id`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3616`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3716`.
 
 `public string GetGraphics(int id)`
 
@@ -2768,7 +2788,7 @@ public string GetGraphics(int id) => $"0x{bridge.GetGraphics(id):X4}";
 
 **Параметри:** `x`, `y`, `map`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6173`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6273`.
 
 `public InjectionValue GetLandscapeTile(InjectionValue x, InjectionValue y, InjectionValue map)`
 
@@ -2800,7 +2820,7 @@ public InjectionValue GetLandscapeTile(InjectionValue x, InjectionValue y, Injec
 
 **Параметри:** `id`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3599`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3699`.
 
 `public int GetNotoriety(string id)`
 
@@ -2827,7 +2847,7 @@ public int GetNotoriety(string id) => GetNotoriety(GetObject(id));
 
 **Параметри:** Немає параметрів.
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3744`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3844`.
 
 `public int GetPing()`
 
@@ -2853,7 +2873,7 @@ public int GetPing() => bridge.GetPing();
 
 **Параметри:** Немає параметрів.
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6338`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6438`.
 
 `public InjectionValue GetShopList()`
 
@@ -2881,7 +2901,7 @@ public InjectionValue GetShopList()
 
 **Параметри:** Немає параметрів.
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3559`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3659`.
 
 `public int GetX()`
 
@@ -2907,7 +2927,7 @@ public int GetX() => GetX("self");
 
 **Параметри:** `x`, `y`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3305`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3405`.
 
 `public int IsMineTile(InjectionValue x, InjectionValue y)`
 
@@ -2935,7 +2955,7 @@ public int IsMineTile(InjectionValue x, InjectionValue y) => bridge.IsMineTile(N
 
 **Параметри:** Немає параметрів.
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3771`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3871`.
 
 `public int IsMoving()`
 
@@ -2961,7 +2981,7 @@ public int IsMoving() => bridge.IsMoving();
 
 **Параметри:** Немає параметрів.
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3527`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3627`.
 
 `public void MoveOn()`
 
@@ -2985,7 +3005,7 @@ public void MoveOn() => bridge.EnableMove(true);
 
 **Параметри:** `handler`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6060`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6160`.
 
 `private static string NormalizeLegacyEventHandler(string handler)`
 
@@ -3026,7 +3046,7 @@ private static string NormalizeLegacyEventHandler(string handler)
 
 **Параметри:** `type`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3938`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4038`.
 
 `private int ResolveType(InjectionValue type)`
 
@@ -3065,7 +3085,7 @@ private int ResolveType(InjectionValue type)
 
 **Параметри:** `result`, `pattern`, `ignoreCase`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5478`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5578`.
 
 `private void SelectJournalSearchResult(int result, string pattern, bool ignoreCase)`
 
@@ -3105,7 +3125,7 @@ private void SelectJournalSearchResult(int result, string pattern, bool ignoreCa
 
 **Параметри:** `serial`, `gumpId`, `triggerId`, `timeout`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3223`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3323`.
 
 `public int SendGumpSelect(InjectionValue serial, InjectionValue gumpId, InjectionValue triggerId, InjectionValue timeout)`
 
@@ -3222,7 +3242,7 @@ private void SetEquip(string name, RuntimeDictionary<EquipSet> equipSet, int[] s
 
 **Параметри:** `id`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4361`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4461`.
 
 `public void SetReceivingContainer(int id)`
 
@@ -3261,7 +3281,7 @@ public void SetReceivingContainer(int id)
 
 **Параметри:** `windowIndex`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3292`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3392`.
 
 `public int TradeCheck(InjectionValue windowIndex)`
 
@@ -3290,7 +3310,7 @@ public int TradeCheck(InjectionValue windowIndex)
 
 **Параметри:** `windowIndex`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3289`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3389`.
 
 `public string TradeContainer(InjectionValue windowIndex)`
 
@@ -3318,7 +3338,7 @@ public string TradeContainer(InjectionValue windowIndex) => NumberConversions.To
 
 **Параметри:** `skillName`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5753`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5853`.
 
 `public int UseSkill(string skillName)`
 
@@ -3776,5 +3796,40 @@ public static string ValidateName(string name)
                 || NumberConversions.TryStr2Int(key, out _) || key.Equals("any", StringComparison.OrdinalIgnoreCase))
                 throw new NativeSubrutineException("UO.AddType requires a nonempty name, not a number, 'any', or a | mask.");
             return key;
+        }
+```
+
+<a id="helper-3cf9192f0044e883"></a>
+## `InjectionScript.Runtime.State.SharedGlobalStore.Get`
+
+Виконує показані виклики та оновлення стану.
+
+**Параметри:** `string name`
+
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/State/Globals.cs:108`.
+
+`public string Get(string name)`
+
+**Результат:** `string`.
+
+**Виклики:**
+
+- `ArgumentException.ThrowIfNullOrWhiteSpace`
+- `Snapshot`
+- `values.TryGetValue`
+
+Внутрішній код реалізації, не самостійний скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+public string Get(string name)
+
+        {
+
+            ArgumentException.ThrowIfNullOrWhiteSpace(name);
+
+            var values = Snapshot();
+
+            return values.TryGetValue(name, out var value) ? value : "N/A";
+
         }
 ```

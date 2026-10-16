@@ -11,11 +11,12 @@
 
 [Client UI](RU-UO-Topic-client-ui)
 
-Closes a supported ClassicUO client window matching UIWindowType and ID. The bridge maps 0 to PaperDollGump, 1 to StatusGumpBase, 2 to ProfileGump, and 3 to ContainerGump; unsupported type values match null.
+Закрывает локальное окно клиента заданного вида для конкретного объекта. Например, можно убрать бумажную куклу персонажа, его статус или окно рюкзака. Команда не закрывает игровой клиент и не отвечает на кнопки серверного gump.
+
 
 <a id="api-uo-closehandle"></a>
 ### [UO.CloseHandle](RU-UO-Topic-client-ui#uo-closehandle)
 
 [Client UI](RU-UO-Topic-client-ui)
 
-Закрыть окно клиента Ultima Online.
+Запрашивает выход текущего приложения клиента через Client.Game.Exit.

@@ -11,130 +11,148 @@ Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusie
 
 [Objets](FR-UO-Topic-items)
 
-La liste des types se trouve dans l'onglet Types d'objet.
+Stocke un nom convivial pour l'élément ou le type de graphique de corps mobile. Par exemple, après UO.AddType("bandage", 0x0E21), vous pouvez rechercher ou utiliser des bandages via le nom « bandage » sans répéter le chiffre type sur chaque ligne. Il s'agit de définir un nom → Cartographie graphique, de ne pas créer d'élément ni de mémoriser un ID spécifique.
+
 
 <a id="api-uo-count"></a>
 ### [UO.Count](FR-UO-Topic-search#uo-count)
 
 [Rechercher](FR-UO-Topic-search)
 
-Recherche les éléments de type ObjType dans le sac à dos du personnage (niveau supérieur uniquement, pas de sous-conteneurs) et renvoie le nombre total, piles comprises ( FindFullQuantity ).
+Effectue une recherche et résume les unités des éléments trouvés.
+
 
 <a id="api-uo-countex"></a>
 ### [UO.CountEx](FR-UO-Topic-search#uo-countex)
 
 [Rechercher](FR-UO-Topic-search)
 
-Recherche les éléments de type ObjType et de couleur Color dans le conteneur spécifié (niveau supérieur uniquement, pas de sous-conteneurs) et renvoie le nombre total, y compris les piles ( FindFullQuantity ).
+Effectue une recherche et résume les unités des éléments trouvés.
+
 
 <a id="api-uo-countground"></a>
 ### [UO.CountGround](FR-UO-Topic-search#uo-countground)
 
 [Rechercher](FR-UO-Topic-search)
 
-Recherche les éléments de type ObjType au sol et renvoie le nombre total, y compris les piles ( FindFullQuantity ).
+Effectue une recherche et résume les unités des éléments trouvés.
+
 
 <a id="api-uo-deleteobject"></a>
 ### [UO.DeleteObject](FR-UO-Topic-items#uo-deleteobject)
 
 [Objets](FR-UO-Topic-items)
 
-Supprime le nom de l'objet stocké de la table d'exécution. Ne supprime pas l'objet du monde du jeu. S'il n'y a pas de nom, il le signale.
+Supprime le nom de l'objet stocké de la table d'exécution.
+
 
 <a id="api-uo-dragitem"></a>
 ### [UO.DragItem](FR-UO-Topic-items#uo-dragitem)
 
 [Objets](FR-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Récupère un élément spécifique et s'en souvient pour DropItem ce runtime.
+
 
 <a id="api-uo-euo2type"></a>
 ### [UO.EUO2Type](FR-UO-Topic-conversion-compatibility#uo-euo2type)
 
 [Conversion et compatibilité](FR-UO-Topic-conversion-compatibility)
 
-Décode l'entrée de lettre EasyUO en un identifiant numérique. Les deux commandes utilisent DecodeEasyUoId ; le résultat est int, pas une chaîne hexadécimale.
+Décode la notation littérale EasyUO en base 26 avec A=0.
+
 
 <a id="api-uo-getfounditems"></a>
 ### [UO.GetFoundItems](FR-UO-Topic-search-Part-2#uo-getfounditems)
 
 [Rechercher](FR-UO-Topic-search)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Crée une copie de la liste ID de la dernière recherche normale.
+
 
 <a id="api-uo-getserial"></a>
 ### [UO.GetSerial](FR-UO-Topic-items#uo-getserial)
 
 [Objets](FR-UO-Topic-items)
 
-Renvoie le paramètre objet (par défaut - le personnage du joueur) - série.
+Résout le nom de l'objet en son serial et formate serial sous forme de chaîne hexadécimale.
+
 
 <a id="api-uo-gettype"></a>
 ### [UO.GetType](FR-UO-Topic-items#uo-gettype)
 
 [Objets](FR-UO-Topic-items)
 
-Renvoie le type d'art (art ID) de l'objet avec l'ObjID spécifié.
+Lit le numérique graphic d'un élément ou body d'un caractère.
+
 
 <a id="api-uo-getwordcount"></a>
 ### [UO.GetWordCount](FR-UO-Topic-files-json-data#uo-getwordcount)
 
 [Fichiers / JSON / Données](FR-UO-Topic-files-json-data)
 
-Renvoie le nombre de parties non vides d'une chaîne. Sans délimiteur, les délimiteurs sont des espaces ; une chaîne non vide explicitement spécifiée est utilisée comme délimiteur exact.
+Compte les champs de texte non vides. Vous permet de vérifier le nombre de coordonnées avant l'analyse et de déterminer les limites d'énumération de la liste.
+
 
 <a id="api-uo-isobjectexists"></a>
 ### [UO.IsObjectExists](FR-UO-Topic-items#uo-isobjectexists)
 
 [Objets](FR-UO-Topic-items)
 
-Renvoie true si l'objet avec le ID spécifié existe dans le cache d'objets local, sinon false .
+Vérifie la présence d'un objet non supprimé dans le monde local du client.
+
 
 <a id="api-uo-lastobject"></a>
 ### [UO.LastObject](FR-UO-Topic-items#uo-lastobject)
 
 [Objets](FR-UO-Topic-items)
 
-Renvoie le numéro de série (ID) du dernier objet utilisé via UseObject, UseType ou des méthodes similaires.
+Lit serial du dernier objet utilisé.
+
 
 <a id="api-uo-linecount"></a>
 ### [UO.LineCount](FR-UO-Topic-journal#uo-linecount)
 
 [Journal](FR-UO-Topic-journal)
 
-Renvoie le nombre de correspondances trouvées par le dernier appel à InJournal ou InJournalBetweenTimes .
+Lit le nombre de lignes correspondantes de la dernière recherche.
+
 
 <a id="api-uo-linemsgtype"></a>
 ### [UO.LineMsgType](FR-UO-Topic-journal#uo-linemsgtype)
 
 [Journal](FR-UO-Topic-journal)
 
-Renvoie le type de message de la dernière entrée de journal trouvée.
+Renvoie le type de message réseau de l'entrée de journal sélectionnée.
+
 
 <a id="api-uo-linetype"></a>
 ### [UO.LineType](FR-UO-Topic-journal#uo-linetype)
 
 [Journal](FR-UO-Topic-journal)
 
-Renvoie le code de type de la dernière entrée de journal trouvée.
+Renvoie la catégorie de texte de l'entrée de journal sélectionnée.
+
 
 <a id="api-uo-makefakeitem"></a>
 ### [UO.MakeFakeItem](FR-UO-Topic-items#uo-makefakeitem)
 
 [Objets](FR-UO-Topic-items)
 
-Creates or updates a **local client-side ground `Item`** through the ClassicUO `World` item collection. The item is made drawable, receives the requested graphic/hue/count and world coordinates, and uses the current player's Z coordinate. When `serial=0`, C# allocates a free local item serial automatically.
+Crée ou modifie uniquement un élément client local.
+
 
 <a id="api-uo-receiveobjectname"></a>
 ### [UO.ReceiveObjectName](FR-UO-Topic-items-Part-2#uo-receiveobjectname)
 
 [Objets](FR-UO-Topic-items)
 
-Envoie un simple clic sur un objet pour demander un nom. Si un délai d'attente est spécifié, attend qu'un nom non vide apparaisse jusqu'à cette période, en vérifiant au moins 25 ms ; délai d'attente en millisecondes. Sans le deuxième argument, il n’y a pas de longue attente. La commande ne renvoie rien ; lisez le nom avec GetName.
+Demande le nom d'un objet avec une requête en un seul clic.
+
 
 <a id="api-uo-setbadobject"></a>
 ### [UO.SetBadObject](FR-UO-Topic-search-Part-2#uo-setbadobject)
 
 [Rechercher](FR-UO-Topic-search)
 
-Marque les objets du type et de la couleur donnés comme infranchissables dans le rayon spécifié pour le système de recherche de chemin.
+Exclut des itinéraires et interroge les chemins des cellules autour des objets du monde chargés sélectionnés par graphic et hue.

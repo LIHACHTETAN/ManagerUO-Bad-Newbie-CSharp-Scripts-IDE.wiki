@@ -11,4 +11,4 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 
 [Oggetti](IT-UO-Topic-items)
 
-Per un personaggio caricato, richiede uno stato aggiornato e ricorda LastStatus. Per un elemento caricato, invia un singolo clic. I dati arrivano in modo asincrono; l'ignoto serial non carica di per sé un oggetto mondiale arbitrario.
+Richiede un aggiornamento a un oggetto già caricato.

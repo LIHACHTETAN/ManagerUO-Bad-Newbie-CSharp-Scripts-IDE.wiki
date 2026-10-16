@@ -47,4 +47,3 @@ UO.Print(values["items"].ToString());
 `lock` захищає синхронну ділянку, `SemaphoreSlim.WaitAsync` — асинхронне очікування доступу, `Interlocked` — окремі атомарні операції. Не тримайте блокування під час тривалої зовнішньої роботи та не запускайте забуті завдання, які звертаються до сесії після завершення сценарію.
 
 Офіційна документація: [Потоки, завдання та синхронізація – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/async-scenarios).
-

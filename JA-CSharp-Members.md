@@ -68,4 +68,3 @@ UO.Print(counters["items"].ToString());
 `required` では、オブジェクトの作成時にメンバーを設定する必要があります。オブジェクトとコレクションの初期化子は、有効なゲーム値のチェックに代わるものではありません。部分型 `partial` は、単一のプロジェクトをコンパイルするときに複数の宣言を結合します。
 
 公式ドキュメント: [フィールド、プロパティ、インデクサー、および修飾子 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties)。
-

@@ -50,4 +50,3 @@ UO.Print(shape);
 ```
 
 Documentación oficial: [Coincidencia de patrones - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/patterns).
-

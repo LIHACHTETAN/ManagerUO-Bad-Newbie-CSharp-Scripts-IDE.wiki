@@ -11,39 +11,44 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 
 [Gegenstände](DE-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Führt eine vollständige Übertragung des angegebenen Gegenstands durch, standardmäßig auf den Boden unter dem Charakter.
+
 
 <a id="api-uo-dropcheckcoord"></a>
 ### [UO.DropCheckCoord](DE-UO-Topic-items#uo-dropcheckcoord)
 
 [Gegenstände](DE-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Liest oder ändert die Koordinatenbereichsprüfung, wenn Gegenstände auf den Boden fallen gelassen werden.
+
 
 <a id="api-uo-dropdelay"></a>
 ### [UO.DropDelay](DE-UO-Topic-items#uo-dropdelay)
 
 [Gegenstände](DE-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Liest oder ändert die GrabDelay-Laufzeitverzögerung, die von Elementübertragungen verwendet wird.
+
 
 <a id="api-uo-drophere"></a>
 ### [UO.DropHere](DE-UO-Topic-items#uo-drophere)
 
 [Gegenstände](DE-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Überträgt den gesamten angegebenen Gegenstand/Stapel am aktuellen Punkt des Charakters auf den Boden.
+
 
 <a id="api-uo-dropitem"></a>
 ### [UO.DropItem](DE-UO-Topic-items#uo-dropitem)
 
 [Gegenstände](DE-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Setzt einen zuvor erfolgreich per Drag/DragItem aufgenommenen Gegenstand in derselben Laufzeit zurück.
+
 
 <a id="api-uo-grab"></a>
 ### [UO.Grab](DE-UO-Topic-items#uo-grab)
 
 [Gegenstände](DE-UO-Topic-items)
 
-Nimmt den angegebenen Gegenstand auf und verschiebt ihn über die C#/ClassicUO-Grab-Route in den Rucksack.
+Überträgt einen Artikel in den angegebenen/empfangenden Behälter oder öffnet die Artikelauswahl.

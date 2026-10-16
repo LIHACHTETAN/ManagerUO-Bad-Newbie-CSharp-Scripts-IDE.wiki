@@ -11,35 +11,40 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 
 [Charakter](DE-UO-Topic-character)
 
-Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
+Liest den Titel des Charakters.
+
 
 <a id="api-uo-charname"></a>
 ### [UO.CharName](DE-UO-Topic-character#uo-charname)
 
 [Charakter](DE-UO-Topic-character)
 
-Gibt den Namen des aktuellen Zeichens zurück.
+Liest den Namen des Charakters.
+
 
 <a id="api-uo-chartitle"></a>
 ### [UO.CharTitle](DE-UO-Topic-character#uo-chartitle)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Liest den Titel des Charakters.
+
 
 <a id="api-uo-getrace"></a>
 ### [UO.GetRace](DE-UO-Topic-character-Part-2#uo-getrace)
 
 [Charakter](DE-UO-Topic-character)
 
-Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
+Liest die Rasse des Charakters aus dem Clientmodell.
+
 
 <a id="api-uo-getsex"></a>
 ### [UO.GetSex](DE-UO-Topic-character-Part-3#uo-getsex)
 
 [Charakter](DE-UO-Topic-character)
 
-Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
+Liest den Geschlechts- und Rassencode aus dem Clientmodell.
+
 
 <a id="api-uo-info"></a>
 ### [UO.Info](DE-UO-Topic-diagnostics-introspection#uo-info)
@@ -60,11 +65,12 @@ Protokolliert die Farbe des Objekts im Hexadezimalformat 0xHHHH. Ohne Argument w
 
 [Charakter](DE-UO-Topic-character)
 
-Gibt die Rasse des Charakters als numerischen Wert zurück (aus den erweiterten Statusinformationen).
+Liest die Rasse des Charakters aus dem Clientmodell.
+
 
 <a id="api-uo-sex"></a>
 ### [UO.Sex](DE-UO-Topic-character-Part-4#uo-sex)
 
 [Charakter](DE-UO-Topic-character)
 
-Gibt das Geschlecht des aktuellen Zeichens zurück.
+Liest den Geschlechts- und Rassencode aus dem Clientmodell.

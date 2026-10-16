@@ -49,4 +49,3 @@ UO.Print($"Grid={grid[1, 2]}, group={groups[0].Length}");
 `^1` denotes the last element, the range of `start..end` does not include `end`. For arrays with unknown content, check the length first, then access the element. Creating an array range creates a new array.
 
 Official Documentation: [Arrays, Indexes, and Ranges - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays).
-

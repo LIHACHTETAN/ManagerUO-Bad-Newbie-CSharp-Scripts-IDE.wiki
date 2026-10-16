@@ -58,4 +58,3 @@ UO.Print(restored?.Mode ?? "missing");
 相對路徑取決於進程的工作目錄。 JSON 儲存數據，不執行C# 程式碼。選擇適合您的屬性、建構函式和命名設定的序列化。
 
 官方文件：[文件、串流和 JSON - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/file-system/)。
-

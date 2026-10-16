@@ -11,18 +11,20 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 [Party](EN-UO-Topic-party)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+Sends a message to the entire group.
+
 
 <a id="api-uo-say"></a>
 ### [UO.Say](EN-UO-Topic-speech-chat#uo-say)
 
 [Speech & Chat](EN-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+Sends the character's normal speech to the server: for example, an address to a banker or a command to a pet.
+
 
 <a id="api-uo-uosay"></a>
 ### [UO.UOSay](EN-UO-Topic-speech-chat#uo-uosay)
 
 [Speech & Chat](EN-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+Sends the character's normal speech to the server: for example, an address to a banker or a command to a pet.

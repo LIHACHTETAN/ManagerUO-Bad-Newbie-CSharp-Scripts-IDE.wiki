@@ -58,4 +58,3 @@ UO.Print(store.Count.ToString());
 일반 인터페이스 및 대리자의 경우 `in` 및 `out`는 반공분산과 공분산을 나타냅니다. 이는 `in`/`out` 메소드의 매개변수와는 다른 단어 사용입니다. 호환 가능한 참조 유형의 유효한 변환을 지정합니다.
 
 공식 문서: [유형 일반 및 제약 조건 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generics).
-

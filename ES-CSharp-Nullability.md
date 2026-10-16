@@ -49,4 +49,3 @@ if (amount is int value)
 El operador `!` suprime la advertencia de análisis null, pero no evita la excepción. Para un tipo de valor que acepta valores NULL, marque `HasValue`, utilice un comodín o `GetValueOrDefault`. Un objeto perdido y un cero numérico son estados diferentes.
 
 Documentación oficial: [null, tipos y comprobaciones que aceptan valores NULL - Microsoft Aprender](https://learn.microsoft.com/en-us/dotnet/csharp/nullable-references).
-

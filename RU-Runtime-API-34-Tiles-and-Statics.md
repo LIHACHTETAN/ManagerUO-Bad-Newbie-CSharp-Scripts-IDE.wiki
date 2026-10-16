@@ -11,105 +11,120 @@
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Добавляет запись пользовательского статика в локальное состояние скриптов. Числовой graphic используется для локальной проверки препятствий pathfinder’ом; объект на сервере не создаётся. Двухаргументный вызов с ненумеруемым текстом сохраняет legacy-значения и не добавляет статик в pathfinder.
+
 
 <a id="api-uo-clearuserstatics"></a>
 ### [UO.ClearUserStatics](RU-UO-Topic-world-geometry#uo-clearuserstatics)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Удаляет все пользовательские static записи runtime и локальные статические объекты менеджера.
+
 
 <a id="api-uo-getlandscapetile"></a>
 ### [UO.GetLandscapeTile](RU-UO-Topic-world-geometry#uo-getlandscapetile)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Читает землю одной клетки текущей карты.
+
 
 <a id="api-uo-getlandtileat"></a>
 ### [UO.GetLandTileAt](RU-UO-Topic-world-geometry#uo-getlandtileat)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Возвращает расширенную запись земли выбранной клетки.
+
 
 <a id="api-uo-getlandtiledata"></a>
 ### [UO.GetLandTileData](RU-UO-Topic-world-geometry#uo-getlandtiledata)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Читает расширенную справочную запись земли из tiledata.
+
 
 <a id="api-uo-getstaticart"></a>
 ### [UO.GetStaticArt](RU-UO-Topic-world-geometry#uo-getstaticart)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Loads the requested static art from the active ClassicUO asset loaders (MUL/UOP), applies hue/partial-hue rules and encodes a complete 24-bit BMP byte array.
+Получает изображение одного Graphic из установленных файлов графики Ultima Online и возвращает его в памяти в формате BMP. Пригодится для проверки своих игровых ресурсов, размеров иконки, чтения цвета пикселя и сравнения окрашенных вариантов предмета. Команда сама не открывает окно, не сохраняет файл и не ищет предметы в мире.
+
 
 <a id="api-uo-getstatictileat"></a>
 ### [UO.GetStaticTileAt](RU-UO-Topic-world-geometry#uo-getstatictileat)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Возвращает расширенную запись одной записи над землёй выбранной клетки.
+
 
 <a id="api-uo-getstatictiledata"></a>
 ### [UO.GetStaticTileData](RU-UO-Topic-world-geometry#uo-getstatictiledata)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Читает расширенную справочную запись static graphic из tiledata.
+
 
 <a id="api-uo-getstatictiles"></a>
 ### [UO.GetStaticTiles](RU-UO-Topic-world-geometry#uo-getstatictiles)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Читает записи над землёй в одной клетке текущей карты.
+
 
 <a id="api-uo-gettileflags"></a>
 ### [UO.GetTileFlags](RU-UO-Topic-world-geometry#uo-gettileflags)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Читает битовую маску свойств graphic из записи tiledata.
+
 
 <a id="api-uo-gettileheight"></a>
 ### [UO.GetTileHeight](RU-UO-Topic-world-geometry#uo-gettileheight)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Читает высоту graphic из записи tiledata.
+
 
 <a id="api-uo-gettilename"></a>
 ### [UO.GetTileName](RU-UO-Topic-world-geometry#uo-gettilename)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Читает название graphic из записи tiledata.
+
 
 <a id="api-uo-gettilexym"></a>
 ### [UO.GetTileXYM](RU-UO-Topic-world-geometry#uo-gettilexym)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Читает совпавшие graphic ID из цепочки объектов клетки текущей загруженной игровой карты.
+
 
 <a id="api-uo-getuserstatic"></a>
 ### [UO.GetUserStatic](RU-UO-Topic-world-geometry#uo-getuserstatic)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Читает сохранённую пользовательскую static-запись.
+
 
 <a id="api-uo-getuserstatics"></a>
 ### [UO.GetUserStatics](RU-UO-Topic-world-geometry#uo-getuserstatics)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Читает state.UserStatics.
+
 
 <a id="api-uo-infotile"></a>
 ### [UO.InfoTile](RU-UO-Topic-diagnostics-introspection#uo-infotile)
@@ -123,46 +138,52 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Проверяет признаки клетки по локальным данным карты.
+
 
 <a id="api-uo-istreetile"></a>
 ### [UO.IsTreeTile](RU-UO-Topic-world-geometry-Part-2#uo-istreetile)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Проверяет признаки клетки по локальным данным карты.
+
 
 <a id="api-uo-iswatertile"></a>
 ### [UO.IsWaterTile](RU-UO-Topic-world-geometry-Part-2#uo-iswatertile)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Проверяет признаки клетки по локальным данным карты.
+
 
 <a id="api-uo-lasttile"></a>
 ### [UO.LastTile](RU-UO-Topic-targeting#uo-lasttile)
 
 [Targeting](RU-UO-Topic-targeting)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Читает сохранённую последнюю tile-цель.
+
 
 <a id="api-uo-privategettile"></a>
 ### [UO.PrivateGetTile](RU-UO-Topic-world-geometry-Part-2#uo-privategettile)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Ищет первый graphic в заданном диапазоне в локальной клетке.
+
 
 <a id="api-uo-readstaticsxy"></a>
 ### [UO.ReadStaticsXY](RU-UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Читает плоские static-записи текущей карты в клетке.
+
 
 <a id="api-uo-userstaticexists"></a>
 ### [UO.UserStaticExists](RU-UO-Topic-world-geometry-Part-2#uo-userstaticexists)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Проверяет наличие ID в пользовательских static-записях.

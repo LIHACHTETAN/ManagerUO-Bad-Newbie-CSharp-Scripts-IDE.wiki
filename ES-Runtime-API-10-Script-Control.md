@@ -11,4 +11,4 @@ Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos indepe
 
 [Objetos](ES-UO-Topic-items)
 
-Para un personaje cargado, solicita un estado actualizado y recuerda LastStatus. Para un elemento cargado, envía un solo clic. Los datos llegan de forma asincrónica; el desconocido serial no carga por sí mismo un objeto mundial arbitrario.
+Solicita una actualización de un objeto ya cargado.

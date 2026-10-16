@@ -65,4 +65,3 @@ do
 Infinite background scripts should have a clear stop and wait condition when waiting for an external state. `goto` exists in the language, but regular loops and methods are usually clearer.
 
 Official documentation: [Loops, break, continue and return - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements).
-

@@ -11,18 +11,20 @@
 
 [파티](KO-UO-Topic-party)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+전체 그룹에 메시지를 보냅니다.
+
 
 <a id="api-uo-say"></a>
 ### [UO.Say](KO-UO-Topic-speech-chat#uo-say)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+캐릭터의 일반적인 말을 서버에 보냅니다. 예를 들어 은행원에게 주소를 보내거나 애완동물에게 명령을 보냅니다.
+
 
 <a id="api-uo-uosay"></a>
 ### [UO.UOSay](KO-UO-Topic-speech-chat#uo-uosay)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+캐릭터의 일반적인 말을 서버에 보냅니다. 예를 들어 은행원에게 주소를 보내거나 애완동물에게 명령을 보냅니다.

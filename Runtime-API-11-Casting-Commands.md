@@ -11,32 +11,36 @@
 
 [Магія](UO-Topic-magic)
 
-Надсилає запит на застосування заклинання/навички. Рядкова форма з одним аргументом повертає 1 при прийнятті запиту клієнтом та 0 при невідомому імені або відмові. Це не є підтвердженням успішного ефекту на сервері. Форма з target спочатку ставить за мету чергу, потім відправляє дію. Компактні форми з target=0/-1 шукають персонажа за фільтрами; явний serial використовується безпосередньо. Останній прапор UO.Wait/waitTarget включає очікування витрачання черги target до 1000 мс; при тайм-ауті повертається 0 і черга очищається. Прапор не є тривалістю у мілісекундах.
+Запитує застосування заклинання за назвою. Рівно один параметр: spellName, наприклад UO.Cast("Heal"). Мета вибирається окремо: мишкою прицілом, що з'явився, або через WaitTargetObject перед Cast. Прийняття запиту не підтверджує успішного ефекту.
+
 
 <a id="api-uo-castability"></a>
 ### [UO.CastAbility](UO-Topic-magic#uo-castability)
 
 [Магія](UO-Topic-magic)
 
-Активує здатність зброї по її імені або числовому ID. CastAbility є аліасом UseAbility. Повертає 0 при невірному ID/відсутності персонажа; Прийняття запиту не гарантує успішного удару на сервері.
+Перемикає вибрану здатність поточної зброї через UseAbility: повторний виклик вже вибраної здатності знімає вибір.
+
 
 <a id="api-uo-casttoobject"></a>
 ### [UO.CastToObject](UO-Topic-magic#uo-casttoobject)
 
 [Магія](UO-Topic-magic)
 
-Queues/sets the object target and submits the spell through the ClassicUO cast bridge. The target UO.Wait is cancelled when the cast request itself is rejected so a failed `CastToObject` does not leave a stale target trap behind.
+Ставить очікувану об'єктну мету і відправляє заклинання на ім'я або числове ID.
+
 
 <a id="api-uo-isactivespellability"></a>
 ### [UO.IsActiveSpellAbility](UO-Topic-magic#uo-isactivespellability)
 
 [Магія](UO-Topic-magic)
 
-Повертає true , якщо зазначене заклинання чи здатність на даний момент активні на персонажі, інакше false .
+Перевіряє, чи сервер про активний стан обраної здатності/заклинання. Корисна перед повторною активацією здатності, що підтримується. Сама нічого не включає, не кастує та не вибирає мету.
+
 
 <a id="api-uo-ticksspell"></a>
 ### [UO.TicksSpell](UO-Topic-magic#uo-ticksspell)
 
 [Магія](UO-Topic-magic)
 
-Повертає збережене значення UO.Timer на момент прийнятого запиту каста. Одиниця - десята частка секунди; не підтверджує результату заклинання.
+Читає збережену позначку TicksSpell.

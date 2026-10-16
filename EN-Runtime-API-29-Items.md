@@ -11,130 +11,148 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 [Items](EN-UO-Topic-items)
 
-The list of types is located in the Object Types tab.
+Stores a friendly name for the item or body graphic type mobile. For example, after UO.AddType("bandage", 0x0E21) you can search for or use bandages through the name "bandage" without repeating the numeric type on each line. This is setting up a name → Graphic mapping, not creating an item or remembering one specific ID.
+
 
 <a id="api-uo-count"></a>
 ### [UO.Count](EN-UO-Topic-search#uo-count)
 
 [Search](EN-UO-Topic-search)
 
-Searches for items of type ObjType in the character's backpack (top level only, no subcontainers) and returns the total count including stacks ( FindFullQuantity ).
+Performs a search and summarizes the units of found items.
+
 
 <a id="api-uo-countex"></a>
 ### [UO.CountEx](EN-UO-Topic-search#uo-countex)
 
 [Search](EN-UO-Topic-search)
 
-Searches for items with type ObjType and color Color in the specified Container (top level only, no subcontainers) and returns the total count including stacks ( FindFullQuantity ).
+Performs a search and summarizes the units of found items.
+
 
 <a id="api-uo-countground"></a>
 ### [UO.CountGround](EN-UO-Topic-search#uo-countground)
 
 [Search](EN-UO-Topic-search)
 
-Searches for items of type ObjType on the ground and returns the total count including stacks ( FindFullQuantity ).
+Performs a search and summarizes the units of found items.
+
 
 <a id="api-uo-deleteobject"></a>
 ### [UO.DeleteObject](EN-UO-Topic-items#uo-deleteobject)
 
 [Items](EN-UO-Topic-items)
 
-Removes the stored object name from the runtime table. Does not remove the item from the game world. If there is no name, it reports this.
+Removes the stored object name from the runtime table.
+
 
 <a id="api-uo-dragitem"></a>
 ### [UO.DragItem](EN-UO-Topic-items#uo-dragitem)
 
 [Items](EN-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Picks up a specific item and remembers it for DropItem this runtime.
+
 
 <a id="api-uo-euo2type"></a>
 ### [UO.EUO2Type](EN-UO-Topic-conversion-compatibility#uo-euo2type)
 
 [Conversion & Compatibility](EN-UO-Topic-conversion-compatibility)
 
-Decodes the letter entry EasyUO into a numeric identifier. Both commands use DecodeEasyUoId; the result is an int, not a hex string.
+Decodes the EasyUO literal notation in radix 26 with A=0.
+
 
 <a id="api-uo-getfounditems"></a>
 ### [UO.GetFoundItems](EN-UO-Topic-search-Part-2#uo-getfounditems)
 
 [Search](EN-UO-Topic-search)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Creates a copy of the list ID of the last normal search.
+
 
 <a id="api-uo-getserial"></a>
 ### [UO.GetSerial](EN-UO-Topic-items#uo-getserial)
 
 [Items](EN-UO-Topic-items)
 
-Returns the object parameter (by default - the player character) - series.
+Resolves the object's name to its serial and formats serial as a hex string.
+
 
 <a id="api-uo-gettype"></a>
 ### [UO.GetType](EN-UO-Topic-items#uo-gettype)
 
 [Items](EN-UO-Topic-items)
 
-Returns the art type (art ID) of the object with the specified ObjID .
+Reads the numeric graphic of an item or character's body.
+
 
 <a id="api-uo-getwordcount"></a>
 ### [UO.GetWordCount](EN-UO-Topic-files-json-data#uo-getwordcount)
 
 [Files / JSON / Data](EN-UO-Topic-files-json-data)
 
-Returns the number of non-empty parts of a string. Without delimiter, the delimiters are whitespace characters; an explicitly specified non-empty string is used as the exact delimiter.
+Counts non-empty text fields. Allows you to check the number of coordinates before parsing and determine the boundaries of enumeration of the list.
+
 
 <a id="api-uo-isobjectexists"></a>
 ### [UO.IsObjectExists](EN-UO-Topic-items#uo-isobjectexists)
 
 [Items](EN-UO-Topic-items)
 
-Returns true if the object with the specified ID exists in the local object cache, otherwise false .
+Checks the presence of a non-deleted object in the client's local world.
+
 
 <a id="api-uo-lastobject"></a>
 ### [UO.LastObject](EN-UO-Topic-items#uo-lastobject)
 
 [Items](EN-UO-Topic-items)
 
-Returns the serial number (ID) of the last object that was used via UseObject, UseType or similar methods.
+Reads the serial of the last used object.
+
 
 <a id="api-uo-linecount"></a>
 ### [UO.LineCount](EN-UO-Topic-journal#uo-linecount)
 
 [Journal](EN-UO-Topic-journal)
 
-Returns the number of matches found by the last call to InJournal or InJournalBetweenTimes .
+Reads the number of matching rows from the last search.
+
 
 <a id="api-uo-linemsgtype"></a>
 ### [UO.LineMsgType](EN-UO-Topic-journal#uo-linemsgtype)
 
 [Journal](EN-UO-Topic-journal)
 
-Returns the message type of the last log entry found.
+Returns the network message type of the selected log entry.
+
 
 <a id="api-uo-linetype"></a>
 ### [UO.LineType](EN-UO-Topic-journal#uo-linetype)
 
 [Journal](EN-UO-Topic-journal)
 
-Returns the type code of the last log entry found.
+Returns the text category of the selected log entry.
+
 
 <a id="api-uo-makefakeitem"></a>
 ### [UO.MakeFakeItem](EN-UO-Topic-items#uo-makefakeitem)
 
 [Items](EN-UO-Topic-items)
 
-Creates or updates a **local client-side ground `Item`** through the ClassicUO `World` item collection. The item is made drawable, receives the requested graphic/hue/count and world coordinates, and uses the current player's Z coordinate. When `serial=0`, C# allocates a free local item serial automatically.
+Creates or modifies only a local client item.
+
 
 <a id="api-uo-receiveobjectname"></a>
 ### [UO.ReceiveObjectName](EN-UO-Topic-items-Part-2#uo-receiveobjectname)
 
 [Items](EN-UO-Topic-items)
 
-Sends a single click on an object to request a name. If timeout is specified, waits for a non-empty name to appear until this period, checking at least 25 ms; timeout in milliseconds. Without the second argument there is no long wait. The command does not return anything; read the name with GetName.
+Requests the name of an object with a single-click request.
+
 
 <a id="api-uo-setbadobject"></a>
 ### [UO.SetBadObject](EN-UO-Topic-search-Part-2#uo-setbadobject)
 
 [Search](EN-UO-Topic-search)
 
-Marks objects of the given type and color as impassable within the specified radius for the pathfinding system.
+Excludes from the following routes and queries the paths of cells around loaded world objects selected by graphic and hue.

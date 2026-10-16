@@ -11,60 +11,68 @@
 
 [Навички](UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Читає межу навички, отриману від сервера.
+
 
 <a id="api-uo-getskillcurrentvalue"></a>
 ### [UO.GetSkillCurrentValue](UO-Topic-skills#uo-getskillcurrentvalue)
 
 [Навички](UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Читає ефективне значення навички з модифікаторами.
+
 
 <a id="api-uo-getskilllockstate"></a>
 ### [UO.GetSkillLockState](UO-Topic-skills#uo-getskilllockstate)
 
 [Навички](UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Читає локальний режим зміни навички.
+
 
 <a id="api-uo-getskillvalue"></a>
 ### [UO.GetSkillValue](UO-Topic-skills#uo-getskillvalue)
 
 [Навички](UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Читає базове значення навички без модифікаторів.
+
 
 <a id="api-uo-setskilllockstate"></a>
 ### [UO.SetSkillLockState](UO-Topic-skills#uo-setskilllockstate)
 
 [Навички](UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Запитує зміну режиму навички.
+
 
 <a id="api-uo-skilllockstate"></a>
 ### [UO.SkillLockState](UO-Topic-skills#uo-skilllockstate)
 
 [Навички](UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Запитує зміну режиму навички.
+
 
 <a id="api-uo-skillval"></a>
 ### [UO.SkillVal](UO-Topic-skills#uo-skillval)
 
 [Навички](UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Читає legacy-значення навички або його режим/приріст.
+
 
 <a id="api-uo-ticksskill"></a>
 ### [UO.TicksSkill](UO-Topic-skills#uo-ticksskill)
 
 [Навички](UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Читає збережену позначку TicksSkill.
+
 
 <a id="api-uo-useskill"></a>
 ### [UO.UseSkill](UO-Topic-skills#uo-useskill)
 
 [Навички](UO-Topic-skills)
 
-Надсилає запит на застосування заклинання/навички. Рядкова форма з одним аргументом повертає 1 при прийнятті запиту клієнтом та 0 при невідомому імені або відмові. Це не є підтвердженням успішного ефекту на сервері. Форма з target спочатку ставить за мету чергу, потім відправляє дію. Компактні форми з target=0/-1 шукають персонажа за фільтрами; явний serial використовується безпосередньо. Останній прапор UO.Wait/waitTarget включає очікування витрачання черги target до 1000 мс; при тайм-ауті повертається 0 і черга очищається. Прапор не є тривалістю у мілісекундах.
+Просить сервер застосувати навичку за назвою. Рівно один параметр: skillName. UO.UseSkill("Hiding") намагається приховати власного персонажа. Якщо потрібна мета, виберіть її ігровим прицілом або заздалегідь окремою командою WaitTargetObject.

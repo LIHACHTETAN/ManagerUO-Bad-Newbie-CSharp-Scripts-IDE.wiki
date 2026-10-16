@@ -58,4 +58,3 @@ UO.Print(restored?.Mode ?? "missing");
 Відносний шлях залежить від робочого каталогу процесу. JSON зберігає дані та не виконує C#-код. Вибирайте серіалізацію, що відповідає вашим властивостям, конструкторам та налаштуванням імен.
 
 Офіційна документація: [Файли, потоки та JSON — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/file-system/).
-

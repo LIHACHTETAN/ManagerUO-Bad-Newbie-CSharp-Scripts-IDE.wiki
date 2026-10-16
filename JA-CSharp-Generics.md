@@ -58,4 +58,3 @@ UO.Print(store.Count.ToString());
 汎用インターフェイスとデリゲートの `in` と `out` は、反分散と共分散を表現します。これは、`in`/`out` メソッドのパラメーターとは異なる単語の使用法です。これらは、互換性のある参照型の有効な変換を指定します。
 
 公式ドキュメント: [型のジェネリックスと制約 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generics)。
-

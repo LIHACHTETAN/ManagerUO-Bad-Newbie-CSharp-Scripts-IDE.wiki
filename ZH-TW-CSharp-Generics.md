@@ -58,4 +58,3 @@ UO.Print(store.Count.ToString());
 泛型介面和委託的`in`和`out`表達了逆變和協變；這是與 `in`/`out` 方法的參數不同的詞語用法。它們指定相容引用類型的有效轉換。
 
 官方文件：[類型泛型與限制 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generics)。
-

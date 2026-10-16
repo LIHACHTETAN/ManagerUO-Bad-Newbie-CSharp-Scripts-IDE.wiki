@@ -68,4 +68,3 @@ UO.Print(counters["items"].ToString());
 `required` erfordert, dass ein Mitglied ausgefüllt wird, wenn ein Objekt erstellt wird. Objekt- und Sammlungsinitialisierer ersetzen nicht die Überprüfung auf gültige Spielwerte. Teiltypen `partial` kombinieren mehrere Deklarationen beim Kompilieren eines einzelnen Projekts.
 
 Offizielle Dokumentation: [Felder, Eigenschaften, Indexer und Modifikatoren – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties).
-

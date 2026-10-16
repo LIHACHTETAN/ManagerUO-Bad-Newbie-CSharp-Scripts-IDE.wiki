@@ -58,4 +58,3 @@ UO.Print(counter.Value.ToString());
 ```
 
 公式ドキュメント: [演算子のオーバーロードと部分型 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/operator-overloading)。
-

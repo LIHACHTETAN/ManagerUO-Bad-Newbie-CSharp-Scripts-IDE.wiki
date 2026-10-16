@@ -47,4 +47,3 @@ UO.Print($"Count={count}");
 Метод можно передать как method group, когда его сигнатура соответствует делегату. `static`-лямбда не захватывает локальный контекст. Для возвращающей задачу лямбды используйте `Func<Task>` или `Func<T,Task>` и ожидайте задачу; `async void` оставляют обработчикам событий, требующим `void`.
 
 Официальная документация: [Делегаты, лямбды и замыкания — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions).
-

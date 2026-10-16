@@ -11,67 +11,76 @@ Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos indepe
 
 [Perfiles y configuración](ES-UO-Topic-profiles-configuration)
 
-Cambia la selección de perfil **desconectado** C#/ClassicUO a otro perfil de personaje existente en el servidor actual. Los metadatos de caracteres guardados con el perfil se utilizan para configurar el próximo inicio de sesión/reconexión. El perfil actual se guarda y descarga antes de aceptar la nueva selección.
+Cambia el perfil seleccionado para la siguiente conexión de autocliente cuando se desconecta la sesión.
+
 
 <a id="api-uo-extchangeprofile"></a>
 ### [UO.ExtChangeProfile](ES-UO-Topic-profiles-configuration#uo-extchangeprofile)
 
 [Perfiles y configuración](ES-UO-Topic-profiles-configuration)
 
-Extended profile selection for a disconnected client. The command validates that the target profile exists beneath the selected server-name folder, saves/unloads the current profile, stores the selected shard in ClassicUO settings and supplies the target character to the real login character-selection flow.
+Cambia el perfil seleccionado para la siguiente conexión de autocliente cuando se desconecta la sesión.
+
 
 <a id="api-uo-getprofile"></a>
 ### [UO.GetProfile](ES-UO-Topic-profiles-configuration#uo-getprofile)
 
 [Perfiles y configuración](ES-UO-Topic-profiles-configuration)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Lee la descripción del carácter público que envía el servidor para la ventana Perfil. Útil para leer notas o buscar texto en la descripción del personaje seleccionado. Estas no son configuraciones de perfil de administrador.
+
 
 <a id="api-uo-loadhotkeys"></a>
 ### [UO.LoadHotkeys](ES-UO-Topic-profiles-configuration#uo-loadhotkeys)
 
 [Perfiles y configuración](ES-UO-Topic-profiles-configuration)
 
-Reloads the macro/hotkey definitions for the **current profile** from `macros.xml`. Because profile storage is server-scoped, the file is read from the active server-name profile folder for the current character.
+Carga macros y teclas de acceso rápido guardadas.
+
 
 <a id="api-uo-profilename"></a>
 ### [UO.ProfileName](ES-UO-Topic-profiles-configuration#uo-profilename)
 
 [Perfiles y configuración](ES-UO-Topic-profiles-configuration)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Lee el nombre del perfil actual.
+
 
 <a id="api-uo-profileshardname"></a>
 ### [UO.ProfileShardName](ES-UO-Topic-profiles-configuration#uo-profileshardname)
 
 [Perfiles y configuración](ES-UO-Topic-profiles-configuration)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Lee el nombre del fragmento.
+
 
 <a id="api-uo-reqprofile"></a>
 ### [UO.ReqProfile](ES-UO-Topic-profiles-configuration#uo-reqprofile)
 
 [Perfiles y configuración](ES-UO-Topic-profiles-configuration)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Imprime el texto del perfil conocido del personaje.
+
 
 <a id="api-uo-resetprofile"></a>
 ### [UO.ResetProfile](ES-UO-Topic-profiles-configuration#uo-resetprofile)
 
 [Perfiles y configuración](ES-UO-Topic-profiles-configuration)
 
-Resets the **currently loaded ClassicUO/C# character profile** to `default.json` (or built-in defaults when no default file exists). The profile identity is preserved: account/user name, connected server name and character name are copied back into the reset profile. The result is saved to the current server-specific `profile.json`.
+Restablece el perfil activo a los valores predeterminados.
+
 
 <a id="api-uo-saveconfig"></a>
 ### [UO.SaveConfig](ES-UO-Topic-profiles-configuration#uo-saveconfig)
 
 [Perfiles y configuración](ES-UO-Topic-profiles-configuration)
 
-Guarda la configuración actual.
+Guarda el perfil ClassicUO actual.
+
 
 <a id="api-uo-savehotkeys"></a>
 ### [UO.SaveHotkeys](ES-UO-Topic-profiles-configuration#uo-savehotkeys)
 
 [Perfiles y configuración](ES-UO-Topic-profiles-configuration)
 
-Writes the current macro list to the active profile's `macros.xml`. The file is stored under the current server-name/character profile directory.
+Guarda macros y teclas de acceso rápido.

@@ -56,4 +56,3 @@ await WaitAsync(options.Delay);
 ```
 
 Офіційна документація: [Змінні, константи та області видимості – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/declarations).
-

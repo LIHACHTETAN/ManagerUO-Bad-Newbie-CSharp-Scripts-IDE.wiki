@@ -2035,176 +2035,99 @@ public int Disarm()
 <a name="uo-dismount"></a>
 ## UO.Dismount
 
-[Українська](UO-Topic-character#uo-dismount) · [Русский](RU-UO-Topic-character#uo-dismount) · [English](EN-UO-Topic-character#uo-dismount) · [Deutsch](DE-UO-Topic-character#uo-dismount) · [Français](FR-UO-Topic-character#uo-dismount) · [Italiano](IT-UO-Topic-character#uo-dismount) · [Español](ES-UO-Topic-character#uo-dismount) · [繁體中文](ZH-TW-UO-Topic-character#uo-dismount) · [日本語](JA-UO-Topic-character#uo-dismount) · [한국어](KO-UO-Topic-character#uo-dismount)
-
-<a name="uo-dismount-c-簽章"></a>
-### C# 簽章
+## C# 簽章
 
 ```csharp
-void UO.Dismount();
+int UO.Dismount();
 ```
 
-如果角色目前已安裝，則要求卸載。
+### 行為與結果
 
-<a name="uo-dismount-參數"></a>
+Mount 與 Dismount 直接傳送使用物件請求，不需要手動雙擊，也不會套用戰鬥模式攻擊行為。int 是 Mount 層目前物品的 serial，並非成功旗標。伺服器回覆是非同步的：Mount 可能仍回傳 0，Dismount 可能回傳移除前的 serial。請在回覆後檢查 ObjAtLayer("Mount")。
+
 ### 參數
 
 沒有參數。
 
+每個程式碼區塊都是完整的獨立 .csx。請替換範例 serial、type 與座標；參數順序及 C# 具名參數依照簽章。
+
+### 聊天指令
+
+```text
+#dismount
+```
+
+### 完整 C# 範例
+
+每個程式碼區塊都是完整的獨立 .csx。請替換範例 serial、type 與座標；參數順序及 C# 具名參數依照簽章。
+
+### 1
+
+```csharp
+int mountLayerSerial = UO.Dismount();
+UO.Print(UO.Int2Hex(mountLayerSerial));
+```
+
+### 2
+
+```csharp
+var before = UO.ObjAtLayer("Mount");
+int currentSerial = UO.Dismount();
+UO.Print($"{before} -> {UO.Int2Hex(currentSerial)}");
+```
+
+### 3
+
+```csharp
+UO.Dismount();
+await WaitAsync(250);
+UO.Print(Convert.ToString(UO.ObjAtLayer("Mount")));
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        int mountLayerSerial = api.Dismount();
+        api.Print(api.Int2Hex(mountLayerSerial));
+    }
+}
+```
+
+### 內部呼叫
+
+```text
+CSharpGameApi.Dismount
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.Dismount
+```
+
+```text
+ClassicUOInjectionApiBridge -> NativeMountController.Request
+  -> OutgoingPackets.Send_UseObjectRequest (0x06)
+  -> MountedLayerSerialUnsafe -> Player.FindItemByLayer(Layer.Mount)
+```
+
+### 來源
+
+[ClassicUO](https://github.com/ClassicUO/ClassicUO/blob/main/src/ClassicUO.Client/Network/OutgoingPackets.cs) · [ServUO BaseMount](https://github.com/ServUO/ServUO/blob/pub57/Scripts/Mobiles/Normal/BaseMount.cs)
+
+<a name="uo-dismount-c-簽章"></a>
+<a name="uo-dismount-參數"></a>
 <a name="uo-dismount-傳回值"></a>
-### 傳回值
-
-void - 無回傳值。作為單獨一行調用，不將結果與1/true進行比較。伺服器回應後檢查25層。
-
 <a name="uo-dismount-行為"></a>
-### 行為
-
-- 此指令發送一個使用協定物件UO (0x06) 的請求，無需模擬滑鼠。它繞過了介面的常見double點擊處理程序：在戰爭模式下，請求不會被攻擊取代。
-- 從層25讀取安裝狀態。伺服器資料改變後；從指揮返回並不能確認著陸/卸載完成。
-- 重複的掛載/卸載請求會暫時合併：直到圖層變更、字元變更或5秒過去後才會傳送新請求。這可以防止腳本之間出現重複。
-- 如果角色缺席、退出遊戲或角色死亡，則不會發送請求。所有權、可用性和座位的最終規則由服務員決定。
-- 如果25層為空，則沒有提示，紙娃娃也打不開。具有 graphic 0x3E96 的服務船物品不算是該團隊的普通坐騎。
-- UO.Exec("dismount") 呼叫相同的處理程序並使用相同的重播保護。您無法在卸載行中傳遞參數：額外的參數會導致錯誤並且不會發送請求。
-
 <a name="uo-dismount-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
 <a name="uo-dismount-簡單範例"></a>
-#### 簡單範例
-
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
-
-指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
-
-```csharp
-UO.Print("Calling UO.Dismount");
-UO.Dismount();
-```
-
 <a name="uo-dismount-1請求卸載---直接腳本"></a>
-#### 1。請求卸載 - 直接腳本
-
-**參數與執行流程：**
-
-- 沒有參數。也沒有回傳值。
-
-```csharp
-UO.Dismount();
-```
-
 <a name="uo-dismount-2在請求之前檢查已安裝的項目是否存在---腳本功能"></a>
-#### 2。在請求之前檢查已安裝的項目是否存在 - 腳本功能
-
-**參數與執行流程：**
-
-- 騎乘 — 圖層項的ID，不是再呼叫Mount的目標。 Dismount 接受零個參數。
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    var ridden = UO.ObjAtLayer(25);
-    if (Truth(ridden == 0))
-    {
-        UO.Print("No loaded mount layer");
-        return null;
-    }
-
-    UO.Print("Mounted item ID: " + Convert.ToString(ridden));
-    UO.Dismount();
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
 <a name="uo-dismount-3完整的空層等待功能-腳本類"></a>
-#### 3。完整的空層等待功能-腳本類
-
-**參數與執行流程：**
-
-- 如果該層已經為空或在預期內變為空，則 Helper 會傳回 true。它發送的請求不超過一個。
-- 這是伺服器回應後對客戶端狀態的檢查，而不是UO.Dismount的回傳值。
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        var dismounted = await TryDismount();
-        UO.Print("Mount layer empty: " + Convert.ToString(dismounted));
-        return null;
-    }
-
-    async Task<dynamic> TryDismount()
-    {
-        if (Truth(UO.ObjAtLayer(25) == 0))
-        {
-            return true;
-        }
-
-        UO.Dismount();
-        var attempts = 0;
-        while (Truth(attempts < 20))
-        {
-            if (Truth(UO.ObjAtLayer(25) == 0))
-            {
-                return true;
-            }
-
-            await Delay(50);
-            attempts = attempts + 1;
-        }
-
-        return false;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-dismount-命令實作"></a>
-### 命令實作
-
-C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
-
 <a name="uo-dismount-uodismount--uodismount"></a>
-#### `UO.Dismount()` — `UO.Dismount()`
-
-**參數:** 沒有參數。
-
-**結果:** `void` / `Unit`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-E#helper-e2f033803e88ec43).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dismount`](ZH-TW-Runtime-Helpers-2#helper-25c0883e925315b4): `bridge.Dismount()`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "dismount": bridge.Dismount(); break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 

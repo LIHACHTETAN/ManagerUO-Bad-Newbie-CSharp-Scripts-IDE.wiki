@@ -11,18 +11,20 @@
 
 [Група](UO-Topic-party)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+Надсилає повідомлення всій групі.
+
 
 <a id="api-uo-say"></a>
 ### [UO.Say](UO-Topic-speech-chat#uo-say)
 
 [Мова та чат](UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+Відправляє звичайну промову персонажа серверу: наприклад, звернення до банкіра або команду вихованцю.
+
 
 <a id="api-uo-uosay"></a>
 ### [UO.UOSay](UO-Topic-speech-chat#uo-uosay)
 
 [Мова та чат](UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+Відправляє звичайну промову персонажа серверу: наприклад, звернення до банкіра або команду вихованцю.

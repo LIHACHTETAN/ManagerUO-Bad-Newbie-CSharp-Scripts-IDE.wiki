@@ -11,46 +11,52 @@
 
 [Бій](UO-Topic-combat)
 
-Атакує мобайла із зазначеним ObjID .
+Надсилає запит атаки на конкретний serial. Підходить, коли ціль вже обрана користувачем або знайдена іншою командою; самостійного пошуку по одягу/дистанції тут немає.
+
 
 <a id="api-uo-attacknearest"></a>
 ### [UO.AttackNearest](UO-Topic-combat#uo-attacknearest)
 
 [Бій](UO-Topic-combat)
 
-Вибирає персонажа за notoriety і додатковими фільтрами distance, body, maxZ, nearest, color, classMask, aliveOnly, visibleOnly, потім посилає запит атаки. classMask вибирає користувальницькі правила одягненого екіпірування та їх пріоритет; правила створюються через UO.SetClassMask. Ненульове значення, що повертається - обраний serial; 0 — потрібної мети немає. Підтримується 1–9 аргументів.
+Вибирає одну потрібну бойову мету і передає її обробникові атаки. Фільтри обмежують допустимі персонажі; користувальницький classMask задає екіпірування та пріоритет класів, nearest - вибір усередині класу.
+
 
 <a id="api-uo-iswarmode"></a>
 ### [UO.IsWarMode](UO-Topic-combat#uo-iswarmode)
 
 [Бій](UO-Topic-combat)
 
-true, якщо обраний персонаж чи істота перебуває у бойовому режимі; інакше false.
+Перевіряє бойову стійку mobile.
+
 
 <a id="api-uo-lastattack"></a>
 ### [UO.LastAttack](UO-Topic-combat#uo-lastattack)
 
 [Бій](UO-Topic-combat)
 
-Повертає серійний номер (ID) останнього мобайла, якого атакував персонаж.
+Читає serial останньої мети атаки.
+
 
 <a id="api-uo-setwarmode"></a>
 ### [UO.SetWarMode](UO-Topic-combat#uo-setwarmode)
 
 [Бій](UO-Topic-combat)
 
-Вмикає або вимикає бойовий режим персонажа (бойову стійку).
+Запитує бойовий чи мирний режим персонажа.
+
 
 <a id="api-uo-warmode"></a>
 ### [UO.WarMode](UO-Topic-combat#uo-warmode)
 
 [Бій](UO-Topic-combat)
 
-Вмикає 1, вимикає 0 або перемикає flip бойовий режим.
+Читає чи запитує бойовий режим персонажа.
+
 
 <a id="api-uo-wartargetid"></a>
 ### [UO.WarTargetID](UO-Topic-combat#uo-wartargetid)
 
 [Бій](UO-Topic-combat)
 
-Повертає serial (ID) поточної бойової мети (мобайла, який зараз атакується).
+Читає serial останньої мети атаки.

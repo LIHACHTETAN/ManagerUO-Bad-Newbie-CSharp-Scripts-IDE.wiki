@@ -11,18 +11,20 @@
 
 [物品](ZH-TW-UO-Topic-items)
 
-物件清單位於「物件」標籤中。
+儲存命名的 serial 物件以供腳本稍後使用。雙參數形式立即指定物件；單參數觸發遊標對物件的選擇。
+
 
 <a id="api-uo-easyobject"></a>
 ### [UO.EasyObject](ZH-TW-UO-Topic-items#uo-easyobject)
 
 [物品](ZH-TW-UO-Topic-items)
 
-以 EasyUO 格式輸出物件的序號。
+儲存物件名稱，無需互動式目標查詢。
+
 
 <a id="api-uo-userobject"></a>
 ### [UO.UserObject](ZH-TW-UO-Topic-items-Part-2#uo-userobject)
 
 [物品](ZH-TW-UO-Topic-items)
 
-解析serial或儲存的名稱，然後透過UseObject應用物件（雙擊）。 UseWorldObject 是UserObject 的別名。這不是創建一個新的世界物件。
+啟用serialOrName到GetObject並呼叫UseObject。字串名稱是物件別名，而不是名稱graphic/type。

@@ -58,4 +58,3 @@ UO.Print(restored?.Mode ?? "missing");
 The relative path depends on the process's working directory. JSON stores data and does not execute C# code. Choose a serialization that suits your properties, constructors, and naming settings.
 
 Official Documentation: [Files, Streams, and JSON - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/file-system/).
-

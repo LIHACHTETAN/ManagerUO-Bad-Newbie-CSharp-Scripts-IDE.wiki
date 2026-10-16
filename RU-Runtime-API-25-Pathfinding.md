@@ -11,46 +11,52 @@
 
 [Сценарии и среда выполнения](RU-UO-Topic-scripts-runtime)
 
-Возвращает полный путь к файлу скрипта с индексом ScriptIndex .
+Читает путь исходного файла активного запуска.
+
 
 <a id="api-uo-newmovexy"></a>
 ### [UO.NewMoveXY](RU-UO-Topic-movement-Part-2#uo-newmovexy)
 
 [Движение](RU-UO-Topic-movement)
 
-Использует тот же поиск A*, что MoveXY, и возвращает 1 только при достижении точки с заданным допуском. Необязательный StepCallback — строка с именем процедуры/функции либо 0; вызывается после фактического изменения координат, возврат 0 останавливает движение. Дополнительные параметры: timeout в мс, maxSteps, maxDistance (0 — без дополнительного ограничения), AccuracyZ (по умолчанию 255), avoidMobiles и openDoors (если опущены, действуют настройки runtime), stopOnStuck (по умолчанию 0). Допуск XY ограничивается 0–20, Z — 0–255.
+Перемещает персонажа к X/Y, ожидает окончание и проверяет достижение цели; поддерживает дополнительные ограничения и callback.
+
 
 <a id="api-uo-setmulpath"></a>
 ### [UO.SetMulPath](RU-UO-Topic-profiles-configuration#uo-setmulpath)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Сохраняет строку mulPath в состоянии этого runtime. В  это поле не используется для переключения игровых данных: команда не перезагружает MUL и не меняет settings.json. Настройте путь к игре через конфигурацию клиента.
+Сохраняет строку пути mulPath в runtime.
+
 
 <a id="api-uo-shardpath"></a>
 ### [UO.ShardPath](RU-UO-Topic-client-connection#uo-shardpath)
 
 [Клиент и подключение](RU-UO-Topic-client-connection)
 
-Возвращает путь в файловой системе к каталогу данных приложения для шарда.
+Читает путь текущего профиля.
+
 
 <a id="api-uo-stealthpath"></a>
 ### [UO.ClientPath](RU-UO-Topic-profiles-configuration#uo-clientpath)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Совместимое имя для пути установки текущего клиента ClassicUO (bridge.ClientPath). Путь читается из текущего клиента.
+Возвращает каталог установки/исполняемых файлов клиента.
+
 
 <a id="api-uo-stealthprofilepath"></a>
 ### [UO.ClientProfilePath](RU-UO-Topic-profiles-configuration#uo-clientprofilepath)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Совместимое имя для каталога текущего профиля ClassicUO (bridge.CurrentProfilePath). Путь относится к активному профилю ClassicUO.
+Возвращает текущий каталог профиля клиента.
+
 
 <a id="api-uo-track"></a>
 ### [UO.Track](RU-UO-Topic-skills#uo-track)
 
 [Навыки](RU-UO-Topic-skills)
 
-Включает указующую стрелку трекинга (Quest Arrow) в клиенте в указаные координаты.
+Создаёт или убирает локальную стрелку к координатам. Помогает отметить место возвращения. Не запускает навык Tracking, не ищет существ и не перемещает персонажа.

@@ -2,6 +2,16 @@
 
 # Runtime API — Списки и глобальные значения
 
+## Общие постоянные globals
+
+
+Обе формы `UO.SetGlobal` и `UO.GetGlobal` используют одно постоянное межпроцессное хранилище. Значения видят скрипты, C#-макросы и chat-команды Manager, Full_Client и Client всех профилей.
+
+Manager хранит данные в `Manager/Game Manager/CSharp/globals.json`. Отдельный клиент использует папку соседнего `Manager`, а без него — `<папка клиента>/Game Manager/CSharp/globals.json`. Каждая запись атомарна, каждое чтение получает свежие данные.
+
+Регистр ключей важен. Короткая форма и форма `(globalRegion, varName)` имеют разные ключи, но общее хранилище. Отсутствующий ключ возвращает `"N/A"` в любой форме; checkpoint не может откатить новое значение другого профиля.
+
+
 [Главная](RU-Home) · [C#](RU-CSharp-Language-Manual) · [IDE](RU-CSharp-IDE) · [UO API](RU-UO-API-by-Topic) · [A–Z](RU-Runtime-API-Alphabetical-Index) · [Примеры](RU-Examples-and-Recipes) · [Языки](RU-Languages)
 
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
@@ -11,14 +21,16 @@
 
 [Поиск](RU-UO-Topic-search)
 
-Очищает список непроходимых точек, используемый pathfinder’ом.
+Удаляет все пары, сохранённые SetBadLocation.
+
 
 <a id="api-uo-clearbadobjectlist"></a>
 ### [UO.ClearBadObjectList](RU-UO-Topic-search#uo-clearbadobjectlist)
 
 [Поиск](RU-UO-Topic-search)
 
-Очищает список непроходимых объектов, используемый pathfinder’ом.
+Удаляет все правила type/hue/radius, добавленные SetBadObject в текущем runtime.
+
 
 <a id="api-uo-getglobal"></a>
 ### [UO.GetGlobal](RU-UO-Topic-profiles-configuration#uo-getglobal)
@@ -32,49 +44,56 @@
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Очищает локальный список пар имя/значение данного runtime. Не очищает игровые контейнеры или глобальные переменные других процессов.
+Очищает весь временный список перед новой серией действий.
+
 
 <a id="api-uo-glistget"></a>
 ### [UO.GListGet](RU-UO-Topic-profiles-configuration#uo-glistget)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Возвращает значение по имени из локального GList, сравнивая имена без учёта регистра. Если имени нет, возвращает 0.
+Читает значение из временного списка по имени правила или счётчика.
+
 
 <a id="api-uo-glistposname"></a>
 ### [UO.GListPosName](RU-UO-Topic-profiles-configuration#uo-glistposname)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Возвращает имя элемента GList по индексу от 0. Недоступный индекс возвращает пустую строку.
+Читает имя записи по её позиции для перебора правил.
+
 
 <a id="api-uo-glistposvalue"></a>
 ### [UO.GListPosValue](RU-UO-Topic-profiles-configuration#uo-glistposvalue)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Возвращает значение элемента GList по индексу от 0. Недоступный индекс возвращает 0.
+Читает значение записи по позиции, например graphic из заранее заполненного списка.
+
 
 <a id="api-uo-glistset"></a>
 ### [UO.GListSet](RU-UO-Topic-profiles-configuration#uo-glistset)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Добавляет пару имя/значение в локальный GList или заменяет значение уже существующего имени. Сравнение имён регистронезависимое.
+Записывает именованное значение во временный список: например, graphic правила лута или счётчик обработанных предметов.
+
 
 <a id="api-uo-glistsize"></a>
 ### [UO.GListSize](RU-UO-Topic-profiles-configuration#uo-glistsize)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Возвращает количество пар имя/значение в локальном GList.
+Считает именованные записи временного списка, чтобы проверить пустоту или ограничить перебор.
+
 
 <a id="api-uo-partymemberslist"></a>
 ### [UO.PartyMembersList](RU-UO-Topic-party#uo-partymemberslist)
 
 [Группа](RU-UO-Topic-party)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Bridge фильтрует непустые записи Party.Members и сохраняет их serial в порядке списка.
+
 
 <a id="api-uo-setglobal"></a>
 ### [UO.SetGlobal](RU-UO-Topic-profiles-configuration#uo-setglobal)
@@ -82,3 +101,9 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
 Устанавливает значение глобальной переменной в указанной области видимости.
+
+
+[UO.SetGlobalShared](RU-API-UO-SetGlobalShared)
+
+
+[UO.GetGlobalShared](RU-API-UO-GetGlobalShared)

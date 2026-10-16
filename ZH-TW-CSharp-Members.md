@@ -68,4 +68,3 @@ UO.Print(counters["items"].ToString());
 `required` 要求在建立物件時填入成員。物件和集合初始值設定項不會取代對有效遊戲值的檢查。部分類型`partial`在編譯單一專案時組合多個宣告。
 
 官方文件：[欄位、屬性、索引器和修飾符 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties)。
-

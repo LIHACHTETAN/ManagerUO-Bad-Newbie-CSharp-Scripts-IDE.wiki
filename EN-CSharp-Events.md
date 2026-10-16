@@ -61,4 +61,3 @@ signal.Raise();
 These examples describe events of their own C#-classes. Game events are provided separately by API host; their names, arguments, and lifecycles must match the specific event documentation.
 
 Official documentation: [Events and Handlers - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/).
-

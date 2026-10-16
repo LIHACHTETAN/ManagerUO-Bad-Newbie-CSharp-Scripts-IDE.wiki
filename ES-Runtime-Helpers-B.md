@@ -1,4 +1,4 @@
-[uk](Runtime-Helpers-B) · [ru](RU-Runtime-Helpers-B) · [en](EN-Runtime-Helpers-B) · [de](DE-Runtime-Helpers-B) · [fr](FR-Runtime-Helpers-B) · [it](IT-Runtime-Helpers-B) · [es](ES-Runtime-Helpers-B) · [zh-tw](ZH-TW-Runtime-Helpers-B) · [ja](JA-Runtime-Helpers-B) · [ko](KO-Runtime-Helpers-B)
+[Українська](Runtime-Helpers-B) · [Русский](RU-Runtime-Helpers-B) · [English](EN-Runtime-Helpers-B) · [Deutsch](DE-Runtime-Helpers-B) · [Français](FR-Runtime-Helpers-B) · [Italiano](IT-Runtime-Helpers-B) · [Español](ES-Runtime-Helpers-B) · [繁體中文](ZH-TW-Runtime-Helpers-B) · [日本語](JA-Runtime-Helpers-B) · [한국어](KO-Runtime-Helpers-B)
 
 # Funciones auxiliares B
 
@@ -228,7 +228,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `gumpId`, `buttonId`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3007`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3212`.
 
 `public int ActivateGumpButton(int gumpId, int buttonId)`
 
@@ -259,7 +259,7 @@ Comprueba las condiciones siguientes y devuelve el resultado indicado.
 
 **Parámetros:** `gump`, `buttonId`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3013`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3218`.
 
 `private static int ActivateGumpButtonUnsafe(Gump gump, int buttonId)`
 
@@ -339,7 +339,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `name`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:719`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:724`.
 
 `public void AddObject(string name)`
 
@@ -402,7 +402,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `page`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1795`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2000`.
 
 `public string BookGetPageText(int page)`
 
@@ -430,7 +430,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `id`, `color`, `font`, `msg`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1846`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2051`.
 
 `public void CharPrintEx(int id, int color, int font, string msg)`
 
@@ -487,7 +487,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `type`, `color`, `containerId`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2699`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2904`.
 
 `public int Count(int type, int color, int containerId)`
 
@@ -521,7 +521,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `index`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:246`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:251`.
 
 `private ISessionTrade FindTrade(int index)`
 
@@ -544,7 +544,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `abilityId`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2219`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2424`.
 
 `public string GetAbilityName(int abilityId)`
 
@@ -567,7 +567,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** Sin parámetros.
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:488`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:493`.
 
 `public string[] GetCharactersForCurrentShard()`
 
@@ -646,7 +646,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `id`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2727`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2932`.
 
 `public int GetDir(int id)`
 
@@ -674,7 +674,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `index`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2829`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3034`.
 
 `public string[] GetGumpFullLines(int index)`
 
@@ -709,7 +709,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `index`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2817`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3022`.
 
 `public string[] GetGumpTextLines(int index)`
 
@@ -744,7 +744,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** Sin parámetros.
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:676`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:681`.
 
 `public string GetLastMenuIdentity()`
 
@@ -783,7 +783,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `id`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:235`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:240`.
 
 `public int GetMaxMana(int id)`
 
@@ -811,7 +811,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `multiId`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2329`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2534`.
 
 `public int[][] GetMultiAllParts(int multiId)`
 
@@ -876,7 +876,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** Sin parámetros.
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3567`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3813`.
 
 `public string[] GetShopList()`
 
@@ -903,7 +903,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `name`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2101`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2306`.
 
 `public int GetSkillLockState(string name)`
 
@@ -931,7 +931,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `id`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:233`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:238`.
 
 `public int GetStamina(int id)`
 
@@ -959,7 +959,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** Sin parámetros.
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:157`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:162`.
 
 `public int Gold`
 
@@ -986,7 +986,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** Sin parámetros.
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2706`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2911`.
 
 `public void IgnoreReset()`
 
@@ -1007,7 +1007,7 @@ Comprueba las condiciones siguientes y devuelve el resultado indicado.
 
 **Parámetros:** `pattern`, `serial`, `color`, `startTime`, `endTime`, `newestOnly`, `caseSensitive`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1891`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2096`.
 
 `public int InJournalFiltered(string pattern, int serial, int color, int startTime, int endTime, bool newestOnly, bool caseSensitive)`
 
@@ -1057,7 +1057,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `index`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1970`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2175`.
 
 `public int JournalMessageType(int index)`
 
@@ -1083,7 +1083,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `index`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1967`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2172`.
 
 `public string JournalName(int index)`
 
@@ -1109,7 +1109,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `gameObject`, `wantedTypes`, `wantedColors`, `ignoredTypes`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3791`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4037`.
 
 `private bool MatchesFindIdentity(Entity gameObject, HashSet<ushort> wantedTypes, HashSet<ushort> wantedColors, IgnoreTypeFilter ignoredTypes)`
 
@@ -1149,7 +1149,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `item`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3827`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4073`.
 
 `private void RegisterFound(Item item)`
 
@@ -1183,7 +1183,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** Sin parámetros.
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1616`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1783`.
 
 `public int RequestInteractiveHideTarget()`
 
@@ -1261,7 +1261,7 @@ Analiza o resuelve el argumento según las reglas mostradas en el código.
 
 **Parámetros:** `abilityNameOrId`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2198`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2403`.
 
 `internal static int ResolveClassicUOAbilityId(string abilityNameOrId)`
 
@@ -1325,45 +1325,35 @@ internal static int ResolveClassicUOAbilityId(string abilityNameOrId)
 <a id="helper-b1c7dda230ac9f72"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowGumpInspector`
 
-Devuelve el valor de la expresión siguiente.
+Ejecuta las llamadas y actualizaciones de estado indicadas.
 
-**Parámetros:** `gumpId`
+**Parámetros:** `int gumpId = -1`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3039`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3249`.
 
-`public int ShowGumpInspector(int gumpId)`
+`public int ShowGumpInspector(int gumpId = -1)`
 
 **Resultado:** `int`.
 
-**Llamadas:** `Invoke`.
-
 **Llamadas:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](ES-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { Gump gump = ResolveGumpUnsafe(gumpId); if (gump == null) { Error($"UO.InfoGump: gump {gumpId} was not found"); return 0; } _selectedServerGump = gump; List<Gump> gumps = ServerGumpsUnsafe(); int index = gumps.IndexOf(gump); List<Control> controls = Descendants(gump).ToList(); var document = new StringBuilder(); document.AppendLine("_____ C# InfoGump _____"); document.AppendLine($"Index={index}"); document.AppendLine($"Serial=0x{gump.LocalSerial:X8}"); document.AppendLine($"GumpID=0x{gump.ServerSerial:X8}"); document.AppendLine($"X={gump.X} Y={gump.Y} Width={gump.Width} Height={gump.Height}"); document.AppendLine($"ActivePage={gump.ActivePage}"); document.AppendLine($"CanClose={gump.CanCloseWithRightClick}"); document.AppendLine($"Controls={controls.Count}"); document.AppendLine(); document.AppendLine("Buttons:"); foreach (Control button in controls.Where(IsButtonControl)) document.AppendLine(DescribeControl(button)); document.AppendLine(); document.AppendLine("Checks / Radios:"); foreach (Control checkbox in controls.Where(c => c is Checkbox || c is SessionGumpControl { Kind: "checkbox" or "radio" })) document.AppendLine(DescribeControl(checkbox)); document.AppendLine(); document.AppendLine("Text / Entries / HTML:"); foreach (Control control in controls.Where(control => GetControlText(control) != null)) document.AppendLine(DescribeControl(control)); document.AppendLine(); document.AppendLine("All controls:"); for (int controlIndex = 0; controlIndex < controls.Count; controlIndex++) document.AppendLine($"{controlIndex}] {DescribeControl(controls[controlIndex])}"); // InfoGump is an explicit request to open the inspector. Do not gate it // behind the generic interactiveCommands flag used by target-style helpers. _infoGumpOpener(_world, $"C# Gump Inspector [{index}]", document.ToString()); return 1; })`. Candidatos de sobrecarga: el origen no confirma cuál se selecciona.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](ES-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { Gump gump = ResolveGumpUnsafe(gumpId); if (gump == null) { Error($"UO.InfoGump: gump {gumpId} was not found"); return 0; } _selectedServerGump = gump; List<Gump> gumps = ServerGumpsUnsafe(); int index = gumps.IndexOf(gump); List<Control> controls = Descendants(gump).ToList(); var document = new StringBuilder(); document.AppendLine("_____ C# InfoGump _____"); document.AppendLine($"Index={index}"); document.AppendLine($"Serial=0x{gump.LocalSerial:X8}"); document.AppendLine($"GumpID=0x{gump.ServerSerial:X8}"); document.AppendLine($"X={gump.X} Y={gump.Y} Width={gump.Width} Height={gump.Height}"); document.AppendLine($"ActivePage={gump.ActivePage}"); document.AppendLine($"CanClose={gump.CanCloseWithRightClick}"); document.AppendLine($"Controls={controls.Count}"); document.AppendLine(); document.AppendLine("Buttons:"); foreach (Control button in controls.Where(IsButtonControl)) document.AppendLine(DescribeControl(button)); document.AppendLine(); document.AppendLine("Checks / Radios:"); foreach (Control checkbox in controls.Where(c => c is Checkbox || c is SessionGumpControl { Kind: "checkbox" or "radio" })) document.AppendLine(DescribeControl(checkbox)); document.AppendLine(); document.AppendLine("Text / Entries / HTML:"); foreach (Control control in controls.Where(control => GetControlText(control) != null)) document.AppendLine(DescribeControl(control)); document.AppendLine(); document.AppendLine("All controls:"); for (int controlIndex = 0; controlIndex < controls.Count; controlIndex++) document.AppendLine($"{controlIndex}] {DescribeControl(controls[controlIndex])}"); // InfoGump is an explicit request to open the inspector. Do not gate it // behind the generic interactiveCommands flag used by target-style helpers. _infoGumpOpener(_world, $"C# Gump Inspector [{index}]", document.ToString()); return 1; })`. Candidatos de sobrecarga: el origen no confirma cuál se selecciona.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveGumpUnsafe`](ES-Runtime-Helpers-6#helper-6be4382124394f57): `ResolveGumpUnsafe(gumpId)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Error`](ES-Runtime-Helpers-7#helper-7643275ba2824145): `Error($"UO.InfoGump: gump {gumpId} was not found")`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerGumpsUnsafe`](ES-Runtime-Helpers-A#helper-a57b7cbc80e78733): `ServerGumpsUnsafe()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Descendants`](ES-Runtime-Helpers-5#helper-5a0da395fbb9a763): `Descendants(gump)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DescribeControl`](ES-Runtime-Helpers-6#helper-6ddf430c0f72b0fb): `DescribeControl(button)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DescribeControl`](ES-Runtime-Helpers-6#helper-6ddf430c0f72b0fb): `DescribeControl(checkbox)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetControlText`](ES-Runtime-Helpers-2#helper-2b37a5768fb80c90): `GetControlText(control)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DescribeControl`](ES-Runtime-Helpers-6#helper-6ddf430c0f72b0fb): `DescribeControl(control)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DescribeControl`](ES-Runtime-Helpers-6#helper-6ddf430c0f72b0fb): `DescribeControl(controls[controlIndex])`.
+
+- `Invoke`
+- `TryBuildGumpInspectorUnsafe`
+- `Error`
+- `_infoGumpOpener`
 
 Código interno de implementación; no es un script independiente.
 
 ```csharp INTERNALIMPLEMENTATION
-public int ShowGumpInspector(int gumpId) => Invoke(() =>
+public int ShowGumpInspector(int gumpId = -1) => Invoke(() =>
 
         {
 
-            Gump gump = ResolveGumpUnsafe(gumpId);
-
-            if (gump == null)
+            if (!TryBuildGumpInspectorUnsafe(gumpId, out string title, out string document))
 
             {
 
-                Error($"UO.InfoGump: gump {gumpId} was not found");
+                Error(document);
 
                 return 0;
 
@@ -1371,76 +1361,17 @@ public int ShowGumpInspector(int gumpId) => Invoke(() =>
 
 
 
-            _selectedServerGump = gump;
-
-            List<Gump> gumps = ServerGumpsUnsafe();
-
-            int index = gumps.IndexOf(gump);
-
-            List<Control> controls = Descendants(gump).ToList();
-
-            var document = new StringBuilder();
-
-            document.AppendLine("_____ C# InfoGump _____");
-
-            document.AppendLine($"Index={index}");
-
-            document.AppendLine($"Serial=0x{gump.LocalSerial:X8}");
-
-            document.AppendLine($"GumpID=0x{gump.ServerSerial:X8}");
-
-            document.AppendLine($"X={gump.X} Y={gump.Y} Width={gump.Width} Height={gump.Height}");
-
-            document.AppendLine($"ActivePage={gump.ActivePage}");
-
-            document.AppendLine($"CanClose={gump.CanCloseWithRightClick}");
-
-            document.AppendLine($"Controls={controls.Count}");
-
-            document.AppendLine();
-
-            document.AppendLine("Buttons:");
-
-            foreach (Control button in controls.Where(IsButtonControl))
-
-                document.AppendLine(DescribeControl(button));
-
-            document.AppendLine();
-
-            document.AppendLine("Checks / Radios:");
-
-            foreach (Control checkbox in controls.Where(c => c is Checkbox || c is SessionGumpControl { Kind: "checkbox" or "radio" }))
-
-                document.AppendLine(DescribeControl(checkbox));
-
-            document.AppendLine();
-
-            document.AppendLine("Text / Entries / HTML:");
-
-            foreach (Control control in controls.Where(control => GetControlText(control) != null))
-
-                document.AppendLine(DescribeControl(control));
-
-            document.AppendLine();
-
-            document.AppendLine("All controls:");
-
-            for (int controlIndex = 0; controlIndex < controls.Count; controlIndex++)
-
-                document.AppendLine($"{controlIndex}] {DescribeControl(controls[controlIndex])}");
-
-
-
             // InfoGump is an explicit request to open the inspector. Do not gate it
 
             // behind the generic interactiveCommands flag used by target-style helpers.
 
-            _infoGumpOpener(_world, $"C# Gump Inspector [{index}]", document.ToString());
+            _infoGumpOpener(_world, title, document);
 
             return 1;
 
         });
 ```
+
 
 <a id="helper-b1efd5ddca8003bd"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowJournal`
@@ -1449,7 +1380,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** Sin parámetros.
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1668`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1873`.
 
 `public void ShowJournal()`
 
@@ -1475,7 +1406,7 @@ Comprueba las condiciones siguientes y devuelve el resultado indicado.
 
 **Parámetros:** `tile`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3893`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4139`.
 
 `private static string TileName(GameObject tile)`
 
@@ -1512,7 +1443,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** Sin parámetros.
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1445`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1612`.
 
 `public void ToggleFly()`
 
@@ -1537,7 +1468,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `direction`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1413`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1580`.
 
 `public int TryOpenDoorForStep(int direction)`
 
@@ -1572,7 +1503,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** Sin parámetros.
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:155`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:160`.
 
 `public int Weight`
 
@@ -1996,7 +1927,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `enabled`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3773`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3873`.
 
 `public void AlwaysRun(int enabled)`
 
@@ -2118,7 +2049,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `subrutineName`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5916`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6016`.
 
 `public void CallSub(string subrutineName)`
 
@@ -2142,7 +2073,7 @@ Comprueba las condiciones siguientes y devuelve el resultado indicado.
 
 **Parámetros:** `values`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2243`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2268`.
 
 `private int CompactMoveXYZ(InjectionValue[] values)`
 
@@ -2200,7 +2131,7 @@ Comprueba las condiciones siguientes y devuelve el resultado indicado.
 
 **Parámetros:** `id`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6373`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6473`.
 
 `private int ConvertContainer(string id)`
 
@@ -2249,7 +2180,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `identifier`, `value`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3242`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3342`.
 
 `private static InjectionValue ConvertGumpValue(string identifier, string value)`
 
@@ -2305,7 +2236,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** Sin parámetros.
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5596`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5696`.
 
 `public int Disarm()`
 
@@ -2333,7 +2264,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `name`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5606`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5706`.
 
 `public void Dress(string name)`
 
@@ -3041,7 +2972,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** Sin parámetros.
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3777`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3877`.
 
 `public int Flying()`
 
@@ -3068,7 +2999,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** Sin parámetros.
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3591`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3691`.
 
 `public int GetHP()`
 
@@ -3094,7 +3025,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `id`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3596`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3696`.
 
 `public int GetMaxHP(string id)`
 
@@ -3121,7 +3052,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `id`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3611`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3711`.
 
 `public string GetName(string id)`
 
@@ -3148,7 +3079,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `serial`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3395`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3495`.
 
 `public string GetProfile(InjectionValue serial)`
 
@@ -3175,7 +3106,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `id`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3776`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3876`.
 
 `public int GetRun(InjectionValue id)`
 
@@ -3202,7 +3133,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `pattern`, `startTime`, `endTime`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5380`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5480`.
 
 `public int InJournalBetweenTimes(string pattern, int startTime, int endTime)`
 
@@ -3230,7 +3161,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `pattern`, `startTime`, `endTime`, `limit`, `ignoreCase`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5386`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5486`.
 
 `private int InJournalBetweenTimesCore(string pattern, int startTime, int endTime, int limit, bool ignoreCase)`
 
@@ -3276,7 +3207,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** `pattern`, `limit`, `ignoreCase`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5350`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5450`.
 
 `private int InJournalCore(string pattern, int limit, bool ignoreCase)`
 
@@ -3311,34 +3242,38 @@ private int InJournalCore(string pattern, int limit, bool ignoreCase)
 
 Ejecuta las llamadas y actualizaciones de estado indicadas.
 
-**Parámetros:** Sin parámetros.
+**Parámetros:** `Sin parámetros.`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3196`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3289`.
 
-`public void InfoGump()`
+`public string InfoGump()`
 
-**Resultado:** `void`.
-
-**Llamadas:** `bridge.ShowGumpInspector`.
+**Resultado:** `string`.
 
 **Llamadas:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowGumpInspector`](ES-Runtime-Helpers-B#helper-b1c7dda230ac9f72): `bridge.ShowGumpInspector(-1)`.
+
+- `bridge.GetGumpInspectorText`
+- `document.StartsWith`
+- `bridge.ShowGumpInspector`
 
 Código interno de implementación; no es un script independiente.
 
 ```csharp INTERNALIMPLEMENTATION
-public void InfoGump()
+public string InfoGump()
 
         {
 
-            // Action command: no active server gump is a normal no-op/error-report case,
+            string document = bridge.GetGumpInspectorText(-1);
 
-            // not a runtime exception. The ClassicUO bridge reports the condition.
+            if (!document.StartsWith("UO.InfoGump:", StringComparison.Ordinal))
 
-            bridge.ShowGumpInspector(-1);
+                bridge.ShowGumpInspector(-1);
+
+            return document;
 
         }
 ```
+
 
 <a id="helper-bf13ca12b8aed727"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.KeyPress`
@@ -3347,7 +3282,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `key`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5276`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5376`.
 
 `public void KeyPress(int key)`
 
@@ -3371,7 +3306,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `x`, `y`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5239`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5339`.
 
 `public void LClick(int x, int y)`
 
@@ -3395,7 +3330,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `x`, `y`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5241`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5341`.
 
 `public void LDblClick(int x, int y)`
 
@@ -3419,7 +3354,7 @@ Devuelve el valor de la expresión siguiente.
 
 **Parámetros:** Sin parámetros.
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3794`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3894`.
 
 `public int LastStatusY()`
 
@@ -3446,7 +3381,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** Sin parámetros.
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5316`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5416`.
 
 `public void OpenIDE()`
 
@@ -3470,7 +3405,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `targetX`, `targetY`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3506`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3606`.
 
 `public void PMove(int targetX, int targetY)`
 
@@ -3542,7 +3477,7 @@ Analiza o resuelve el argumento según las reglas mostradas en el código.
 
 **Parámetros:** `type`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3936`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4036`.
 
 `private int ResolveType(string type)`
 
@@ -3568,7 +3503,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `nameValue`, `stateValue`, `repeatValue`, `subNameValue`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6013`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6113`.
 
 `public void SetEvent(InjectionValue nameValue, InjectionValue stateValue, InjectionValue repeatValue, InjectionValue subNameValue)`
 
@@ -3662,7 +3597,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `msg`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5325`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5425`.
 
 `public void SystemMessage(string msg)`
 
@@ -3686,7 +3621,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `targetKey`, `target`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4256`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4356`.
 
 `public void Target(InjectionValue targetKey, InjectionValue target)`
 
@@ -3756,7 +3691,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `id1`, `id2`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4175`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4275`.
 
 `public void WaitTargetObject(string id1, string id2)`
 
@@ -3782,7 +3717,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `type`, `color`
 
-**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4213`.
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4313`.
 
 `public void WaitTargetType(InjectionValue type, InjectionValue color)`
 
@@ -4095,4 +4030,42 @@ internal static bool ValidPoint(int x, int y, int z)
             => x >= 0 && x <= ushort.MaxValue && y >= 0 && y <= ushort.MaxValue
 
                 && z >= sbyte.MinValue && z <= sbyte.MaxValue;
+```
+
+<a id="helper-b9c7e63ea67407ee"></a>
+## `InjectionScript.Runtime.State.SharedGlobalStore.WithLock`
+
+Ejecuta las llamadas y actualizaciones de estado indicadas.
+
+**Parámetros:** `Func<T> action`
+
+**Origen:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/State/Globals.cs:132`.
+
+`private T WithLock<T>(Func<T> action)`
+
+**Resultado:** `T`.
+
+**Llamadas:**
+
+- `mutex.WaitOne`
+- `TimeSpan.FromSeconds`
+- `action`
+- `mutex.ReleaseMutex`
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+private T WithLock<T>(Func<T> action)
+        {
+            using var mutex = new Mutex(false, mutexName);
+            bool acquired = false;
+            try
+            {
+                try { acquired = mutex.WaitOne(TimeSpan.FromSeconds(10)); }
+                catch (AbandonedMutexException) { acquired = true; }
+                if (!acquired) throw new TimeoutException("The shared C# global store is busy.");
+                return action();
+            }
+            finally { if (acquired) mutex.ReleaseMutex(); }
+        }
 ```

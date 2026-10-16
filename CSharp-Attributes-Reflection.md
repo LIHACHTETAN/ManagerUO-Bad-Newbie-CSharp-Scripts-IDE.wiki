@@ -52,4 +52,3 @@ UO.Print($"{value.Name}: {value.Amount}");
 Reflection та dynamic не дають доступу до ігрових даних, яких клієнт не отримав. При виклику невідомого члена через dynamickу помилку виникає під час виконання; Традиційний типізований код найчастіше виявляє її до запуску.
 
 Офіційна документація: [Атрибути, reflection та dynamic - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/).
-

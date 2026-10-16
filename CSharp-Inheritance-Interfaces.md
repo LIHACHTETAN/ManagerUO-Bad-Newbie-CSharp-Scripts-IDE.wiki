@@ -72,4 +72,3 @@ UO.Print(new TimedJob("Search").Report());
 Інтерфейси описують контракт, а чи не готову ігрову операцію. Очевидна реалізація інтерфейсу дозволяє розділити однойменні члени. Сучасний C# підтримує default-реалізації та статичні абстрактні члени інтерфейсів у відповідних generic-контрактах.
 
 Офіційна документація: [Спадкування, інтерфейси та поліморфізм – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/inheritance).
-

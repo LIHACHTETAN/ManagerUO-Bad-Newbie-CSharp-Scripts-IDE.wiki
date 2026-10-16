@@ -47,4 +47,3 @@ UO.Print(values["items"].ToString());
 `lock` protegge la sezione sincrona, `SemaphoreSlim.WaitAsync` - attesa asincrona per l'accesso, `Interlocked` - operazioni atomiche individuali. Non mantenere un blocco durante un lungo lavoro esterno e non eseguire attività dimenticate accedendo alla sessione dopo il completamento dello script.
 
 Documentazione ufficiale: [Thread, attività e sincronizzazione - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/async-scenarios).
-

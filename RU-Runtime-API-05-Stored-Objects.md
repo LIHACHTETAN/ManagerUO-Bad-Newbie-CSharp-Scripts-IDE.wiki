@@ -11,18 +11,20 @@
 
 [Предметы](RU-UO-Topic-items)
 
-Список обьектов находится в закладке Objects.
+Сохраняет именованный serial объекта для последующего использования скриптами. Двухаргументная форма задаёт объект сразу; одноаргументная запускает выбор объекта курсором.
+
 
 <a id="api-uo-easyobject"></a>
 ### [UO.EasyObject](RU-UO-Topic-items#uo-easyobject)
 
 [Предметы](RU-UO-Topic-items)
 
-Выводит сериал обьекта в формате EasyUO.
+Сохраняет имя объекта без интерактивного запроса target.
+
 
 <a id="api-uo-userobject"></a>
 ### [UO.UserObject](RU-UO-Topic-items-Part-2#uo-userobject)
 
 [Предметы](RU-UO-Topic-items)
 
-Разрешает serial или сохранённое имя, затем применяет объект через UseObject (двойной клик). UseWorldObject является алиасом UserObject. Это не создание нового мирового объекта.
+Разрешает serialOrName через GetObject и вызывает UseObject. Строковое имя — алиас объекта, не имя graphic/type.

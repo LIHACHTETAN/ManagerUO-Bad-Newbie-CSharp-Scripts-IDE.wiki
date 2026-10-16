@@ -62,4 +62,3 @@ writer.Send("A class uses the current session API");
 ```
 
 官方文件：[類別、物件和建構子 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/classes)。
-

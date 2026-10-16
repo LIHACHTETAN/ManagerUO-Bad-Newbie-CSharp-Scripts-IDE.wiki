@@ -11,11 +11,12 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 [Characters and creatures](EN-UO-Topic-mobiles)
 
-Returns the mobile notary value with ObjID (see.
+Reads the character's reputation from the client model.
+
 
 <a id="api-uo-notoriety"></a>
 ### [UO.Notoriety](EN-UO-Topic-mobiles#uo-notoriety)
 
 [Characters and creatures](EN-UO-Topic-mobiles)
 
-Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
+Reads the character's reputation from the client model.

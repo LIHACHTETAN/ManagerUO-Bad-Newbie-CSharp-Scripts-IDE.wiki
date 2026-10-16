@@ -56,4 +56,3 @@ await WaitAsync(options.Delay);
 ```
 
 Documentation officielle : [Variables, constantes et portée - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/declarations).
-

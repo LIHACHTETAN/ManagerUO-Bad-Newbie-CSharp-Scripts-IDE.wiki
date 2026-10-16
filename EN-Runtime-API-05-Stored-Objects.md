@@ -11,18 +11,20 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 [Items](EN-UO-Topic-items)
 
-The list of objects is located in the Objects tab.
+Stores a named serial object for later use by scripts. The two-argument form specifies the object immediately; one-argument triggers the selection of an object by the cursor.
+
 
 <a id="api-uo-easyobject"></a>
 ### [UO.EasyObject](EN-UO-Topic-items#uo-easyobject)
 
 [Items](EN-UO-Topic-items)
 
-Outputs the serial of the object in EasyUO format.
+Stores the object name without an interactive target query.
+
 
 <a id="api-uo-userobject"></a>
 ### [UO.UserObject](EN-UO-Topic-items-Part-2#uo-userobject)
 
 [Items](EN-UO-Topic-items)
 
-Resolves serial or stored name, then applies the object via UseObject (double click). UseWorldObject is an alias of UserObject. This is not the creation of a new world object.
+Enables serialOrName through GetObject and calls UseObject. The string name is an object alias, not a graphic/type name.

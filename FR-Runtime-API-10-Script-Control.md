@@ -11,4 +11,4 @@ Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusie
 
 [Objets](FR-UO-Topic-items)
 
-Pour un personnage chargé, demande un statut mis à jour et mémorise LastStatus. Pour un élément chargé, envoie un simple clic. Les données arrivent de manière asynchrone ; l'inconnu serial ne charge pas lui-même un objet monde arbitraire.
+Demande une mise à jour d'un objet déjà chargé.

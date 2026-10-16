@@ -50,4 +50,3 @@ UO.Print($"{x}, {y}");
 Una tupla agrupa varios valores sin una declaración de clase separada. Los nombres de sus elementos mejoran la legibilidad, pero no crean un nuevo tipo independiente. Para tipos nativos, distinga entre igualdad de referencia, `Equals`, y el operador sobrecargado `==`.
 
 Documentación oficial: [Estructuras, Registros, Tuplas y Comparación - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/record).
-

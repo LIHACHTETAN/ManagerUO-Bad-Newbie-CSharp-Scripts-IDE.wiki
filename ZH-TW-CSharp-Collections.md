@@ -57,4 +57,3 @@ UO.Print(queue.Dequeue());
 如果沒有合適的演算法，請勿在 `foreach` 期間修改常規集合。對於線程的同時操作，有單獨的並發集合；它們本身並不使遊戲操作線程安全。
 
 官方文件：[列表、字典、HashSet、佇列和堆疊 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/collections)。
-

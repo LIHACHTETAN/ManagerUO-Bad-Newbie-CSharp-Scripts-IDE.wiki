@@ -49,4 +49,3 @@ UO.Print($"Grid={grid[1, 2]}, group={groups[0].Length}");
 `^1` は最後の要素を示し、`start..end` の範囲には `end` は含まれません。内容が不明な配列の場合は、最初に長さを確認してから要素にアクセスします。配列範囲を作成すると、新しい配列が作成されます。
 
 公式ドキュメント: [配列、インデックス、および範囲 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays)。
-

@@ -11,91 +11,104 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 [Magic](EN-UO-Topic-magic)
 
-The command is used to add a recol charge to the standard Object runbook.
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+
 
 <a id="api-uo-callsub"></a>
 ### [UO.CallSub](EN-UO-Topic-scripts-runtime#uo-callsub)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Passes the procedure name to the script manager to run. The procedure must be accessible to the client; existence can be verified by SubExists. Does not accept program body instead of name.
+Launches the C# delegate previously registered in the current execution via RegisterRoutine(name, handler). The call returns control before the helper completes; One registered task cannot be imposed on itself.
+
 
 <a id="api-uo-connectedtime"></a>
 ### [UO.ConnectedTime](EN-UO-Topic-client-connection#uo-connectedtime)
 
 [Client & Connection](EN-UO-Topic-client-connection)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Returns the calendar stamp of the character's last successful entry into the world. Helps you understand if the connection has changed while waiting or pausing before continuing the same task.
+
 
 <a id="api-uo-date"></a>
 ### [UO.Date](EN-UO-Topic-scripts-runtime#uo-date)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Returns a number of the form YYMMDD, where DD is the day, MM is the month, YY is the year (the next few years are only one digit out of two)
+Reads the local calendar date of the computer with the number YYMMDD. Useful for naming a daily series of activities or detecting date changes.
+
 
 <a id="api-uo-disconnectedtime"></a>
 ### [UO.DisconnectedTime](EN-UO-Topic-client-connection#uo-disconnectedtime)
 
 [Client & Connection](EN-UO-Topic-client-connection)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Returns the calendar stamp of the last time the game connection was lost. It is needed to diagnose a break and estimate the duration of a completed connection, and not to determine the number of login attempts.
+
 
 <a id="api-uo-exec"></a>
 ### [UO.Exec](EN-UO-Topic-scripts-runtime#uo-exec)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-In the loaded script file, runs the name function.
+Executes a text game command or runs a registered C# delegate or a loaded C# file.
+
 
 <a id="api-uo-getping"></a>
 ### [UO.GetPing](EN-UO-Topic-client-connection#uo-getping)
 
 [Client & Connection](EN-UO-Topic-client-connection)
 
-Without an argument, returns the stored ServerPing from connection statistics. A form with a timeout initiates a ping test over the client connection and waits for a response until the specified time in milliseconds. Do not confuse with the separate function ICMP Ping an arbitrary node.
+Reads the game server response delay. Without argument, uses the last dimension; with a timeout requests a fresh response.
+
 
 <a id="api-uo-getrunmounttimer"></a>
 ### [UO.GetRunMountTimer](EN-UO-Topic-movement#uo-getrunmounttimer)
 
 [Movement](EN-UO-Topic-movement)
 
-Returns the delay (in milliseconds) between steps when running while mounted (on a horse, etc.).
+Shows the configured interval of one horse running step in milliseconds. Useful for checking the mode, estimating the timing and saving the setting before slowing down temporarily.
+
 
 <a id="api-uo-getrununmounttimer"></a>
 ### [UO.GetRunUnMountTimer](EN-UO-Topic-movement#uo-getrununmounttimer)
 
 [Movement](EN-UO-Topic-movement)
 
-Returns the delay (in milliseconds) between steps when running on foot (without mount), used by the Move* and Step* functions.
+Shows the configured interval of one walking step in milliseconds. Useful for checking the mode, estimating the timing and saving the setting before slowing down temporarily.
+
 
 <a id="api-uo-getscriptname"></a>
 ### [UO.GetScriptName](EN-UO-Topic-scripts-runtime#uo-getscriptname)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Reads the display name of the active run.
+
 
 <a id="api-uo-getscriptscount"></a>
 ### [UO.GetScriptsCount](EN-UO-Topic-scripts-runtime#uo-getscriptscount)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Counts active runs in this client.
+
 
 <a id="api-uo-getscriptslist"></a>
 ### [UO.GetScriptsList](EN-UO-Topic-scripts-runtime#uo-getscriptslist)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Returns the current numeric script indexes.
+
 
 <a id="api-uo-getscriptstate"></a>
 ### [UO.GetScriptState](EN-UO-Topic-scripts-runtime#uo-getscriptstate)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Reads the execution status by index.
+
 
 <a id="api-uo-hide"></a>
 ### [UO.Hide](EN-UO-Topic-client-ui#uo-hide)
@@ -109,98 +122,112 @@ Without an argument, enables a crosshair to locally hide an item or character. H
 
 [Journal](EN-UO-Topic-journal)
 
-Returns the timestamp of the found log line via JournalTimestamp; if there is no string found - 0. This is not the length of the wait. The units correspond to the log timestamps of this runtime.
+Returns the calendar timestamp of the selected log entry.
+
 
 <a id="api-uo-openide"></a>
 ### [UO.OpenIDE](EN-UO-Topic-client-ui#uo-openide)
 
 [Client UI](EN-UO-Topic-client-ui)
 
-Opens the C# editor. Without an argument, opens a regular editor window; with path - the specified file. The relative path is resolved from the Autoload directory, the absolute path is used directly.
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+
 
 <a id="api-uo-pauseresumescript"></a>
 ### [UO.PauseResumeScript](EN-UO-Topic-scripts-runtime#uo-pauseresumescript)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Toggles manual pause of one active run. Use to temporarily stop mining or another procedure without losing its current progress.
+
 
 <a id="api-uo-setrunmounttimer"></a>
 ### [UO.SetRunMountTimer](EN-UO-Topic-movement-Part-2#uo-setrunmounttimer)
 
 [Movement](EN-UO-Topic-movement)
 
-Sets the ClassicUO player movement completion delay used when **running while mounted**. The value is propagated from C# runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
+Sets the step interval for running on horseback. Use to intentionally slow down or return to standard speed. You cannot speed up movement beyond the standard tempo with this command.
+
 
 <a id="api-uo-setrununmounttimer"></a>
 ### [UO.SetRunUnmountTimer](EN-UO-Topic-movement-Part-2#uo-setrununmounttimer)
 
 [Movement](EN-UO-Topic-movement)
 
-Sets the ClassicUO player movement completion delay used when **running on foot**. The value is propagated from C# runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
+Sets the walking stride interval. Use to intentionally slow down or return to standard speed. You cannot speed up movement beyond the standard tempo with this command.
+
 
 <a id="api-uo-setscriptname"></a>
 ### [UO.SetScriptName](EN-UO-Topic-scripts-runtime#uo-setscriptname)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Changes the display name of one active run. Helps distinguish between running tasks in the list and through GetScriptName.
+
 
 <a id="api-uo-startscript"></a>
 ### [UO.StartScript](EN-UO-Topic-scripts-runtime#uo-startscript)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+
 
 <a id="api-uo-stopallscripts"></a>
 ### [UO.StopAllScripts](EN-UO-Topic-scripts-runtime#uo-stopallscripts)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+
 
 <a id="api-uo-stopscript"></a>
 ### [UO.StopScript](EN-UO-Topic-scripts-runtime#uo-stopscript)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Requests the cancellation of one active launch, including one that is paused. Use when this run needs to be completed rather than continued later.
+
 
 <a id="api-uo-subexists"></a>
 ### [UO.SubExists](EN-UO-Topic-scripts-runtime#uo-subexists)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Returns 1 if manager C# finds a procedure with the given name, 0 otherwise. The presence of a procedure does not mean that it is already being performed.
+Checks whether the C# delegate with the specified name is registered with the current execution. This is a registry of callback functions for a given session, without automatically searching for arbitrary methods through reflection; explicitly loaded file inputs are also accessible by key.
+
 
 <a id="api-uo-terminate"></a>
 ### [UO.Terminate](EN-UO-Topic-scripts-runtime#uo-terminate)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Stops a procedure found by manager C# by name. If it is not there, it does nothing. The command does not shut down Windows or close the entire client.
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+
 
 <a id="api-uo-time"></a>
 ### [UO.Time](EN-UO-Topic-scripts-runtime#uo-time)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Returns a number of the form HHMMSS, where SS is the second, MM is the minute, YY is the hour.
+Reads the computer's local time of day using the number HHMMSS. Convenient for selecting the allowed operating time, not for measuring duration.
+
 
 <a id="api-uo-timer"></a>
 ### [UO.Timer](EN-UO-Topic-scripts-runtime#uo-timer)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Returns the time since runtime in tenths of a second as int. The difference 10 corresponds to approximately one second. Differs from Timer() without UO., which returns seconds as double. The value is limited to the int range for very long periods of operation.
+Reads the running time of the current runtime in tenths of a second. Suitable for your own delays and action marks.
+
 
 <a id="api-uo-updatefigure"></a>
 ### [UO.UpdateFigure](EN-UO-Topic-client-ui#uo-updatefigure)
 
 [Client UI](EN-UO-Topic-client-ui)
 
-Replaces the stored geometry/style/text for an existing figure and the next World Map render uses the updated values.
+Replaces the description of an existing local map figure.
+
 
 <a id="api-uo-UO.Wait"></a>
 ### UO.Wait
@@ -214,4 +241,4 @@ Pauses script execution for the specified time.
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Determines whether the crosshair trap of one of the UO.Wait* commands, such as WaitTargetObject, or such as Cast 'Flame' is set
+Checks whether prepared responses remain in the target queue.

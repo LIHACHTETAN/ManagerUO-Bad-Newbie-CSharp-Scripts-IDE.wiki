@@ -65,4 +65,3 @@ do
 Unendliche Hintergrundskripte sollten eine klare Stopp- und Wartebedingung haben, wenn sie auf einen externen Status warten. `goto` existiert in der Sprache, aber reguläre Schleifen und Methoden sind normalerweise klarer.
 
 Offizielle Dokumentation: [Schleifen, Unterbrechung, Fortsetzung und Rückkehr – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements).
-

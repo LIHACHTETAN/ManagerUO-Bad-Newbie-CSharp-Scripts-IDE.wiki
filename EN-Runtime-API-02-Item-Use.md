@@ -11,18 +11,20 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 [Items](EN-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Prepares the character's target and uses the item.
+
 
 <a id="api-uo-useobject"></a>
 ### [UO.UseObject](EN-UO-Topic-items-Part-2#uo-useobject)
 
 [Items](EN-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Requests the use of an object by serial. Bridge calls GameActions.DoubleClick; The item is not searched by type.
+
 
 <a id="api-uo-usetype"></a>
 ### [UO.UseType](EN-UO-Topic-items-Part-2#uo-usetype)
 
 [Items](EN-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Finds one item of the desired graphic/type and applies it. For example, drink a potion from a backpack, open a nearby backpack, or use an item from a selected container. This command does not search for or move the character. If the item requires a target cursor, the target must be prepared separately.

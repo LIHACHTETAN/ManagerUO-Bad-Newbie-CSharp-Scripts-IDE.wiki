@@ -11,18 +11,20 @@
 
 [Рух](UO-Topic-movement)
 
-Обчислює напрямок для кроку з точки ( Xfrom , Yfrom ) до точки ( Xto , Yto ).
+Обчислює напрямок від однієї світової точки до іншої. Персонаж у своїй не пересувається.
+
 
 <a id="api-uo-finddistance"></a>
 ### [UO.FindDistance](UO-Topic-search#uo-finddistance)
 
 [Пошук](UO-Topic-search)
 
-Задає горизонтальний радіус пошуку (у тайлах) для пошуку на землі методами FindType, FindTypeEx, FindTypesArrayEx і пов'язаними.
+Читає або змінює за замовчуванням горизонтальний радіус пошуку.
+
 
 <a id="api-uo-getdistance"></a>
 ### [UO.GetDistance](UO-Topic-world-geometry#uo-getdistance)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
-Calculates tile distance. The 4-coordinate overload consumes both coordinate pairs; object forms resolve the object from the currently loaded world.
+Вимірює відстань у клітинах по максимуму різниць X/Y. Це геометрична оцінка без пошуку шляху.

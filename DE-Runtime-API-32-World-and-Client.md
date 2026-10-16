@@ -18,46 +18,52 @@ Fordert Windows/SDL auf, das aktuelle Clientfenster in den Vordergrund zu bringe
 
 [Multis & Häuser](DE-UO-Topic-multis-houses)
 
-Reads the actual loaded ClassicUO multi/house component collection. Each returned component is a C# array with this layout:
+Liest Aufzeichnungen einer Komponente eines Hauses.
+
 
 <a id="api-uo-getmultipartsatposition"></a>
 ### [UO.GetMultiPartsAtPosition](DE-UO-Topic-multis-houses#uo-getmultipartsatposition)
 
 [Multis & Häuser](DE-UO-Topic-multis-houses)
 
-Durchsucht jedes aktuell geladene ClassicUO-Haus/Multi und gibt Komponenten zurück, die sich auf der angeforderten world-Kachel befinden. Jede Komponente verwendet dasselbe Layout wie `GetMultiAllParts`:
+Liest die Komponenten von Häusern in der angegebenen Weltzelle.
+
 
 <a id="api-uo-getmultis"></a>
 ### [UO.GetMultis](DE-UO-Topic-multis-houses#uo-getmultis)
 
 [Multis & Häuser](DE-UO-Topic-multis-houses)
 
-Gibt ein Array serial geladener Weltobjekte zurück, für die der Client IsHouse definiert. Dies ist ein Array numerischer Bezeichner, keine Pascal TMultiItem-Einträge. Für bestimmte Multikomponenten verwenden Sie GetMultiAllParts.
+Liste der geladenen Objekte, die vom Client als Home/Multi erkannt wurden.
+
 
 <a id="api-uo-getworldcell"></a>
 ### [UO.GetWorldCell](DE-UO-Topic-world-geometry#uo-getworldcell)
 
 [Welt & Geometrie](DE-UO-Topic-world-geometry)
 
-Gibt ein Array von Datensätzen von Land-, statischen und geladenen Weltelementen in Zelle x,y zurück. Ohne Karte wird die aktuelle Karte verwendet. Jeder Eintrag beschreibt den Layertyp, serial, graphic, Koordinaten, Farbe und Kacheldateneigenschaften; Es handelt sich um ein Array von Datensätzen, nicht um eine Zeichenfolge serial.
+Liest erweiterte Bodenaufzeichnungen, oberirdische Aufzeichnungen und geladene Weltelemente im ausgewählten Bereich.
+
 
 <a id="api-uo-getworlditems"></a>
 ### [UO.GetWorldItems](DE-UO-Topic-search-Part-2#uo-getworlditems)
 
 [Suchen](DE-UO-Topic-search)
 
-Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
+Gibt ein Array ID von Weltelementen oder dem ausgewählten Container zurück.
+
 
 <a id="api-uo-isworldcellpassable"></a>
 ### [UO.IsWorldCellPassable](DE-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [Welt & Geometrie](DE-UO-Topic-world-geometry)
 
-Evaluates passability against the currently loaded world/map data and uses the destination Z input in the passability result/fallback semantics.
+Überprüft einen Übergang zu einer angrenzenden Weltzelle und gibt die passable Flagge zusammen mit der Höhe zurück.
+
 
 <a id="api-uo-useworldobject"></a>
 ### [UO.UseWorldObject](DE-UO-Topic-items-Part-2#uo-useworldobject)
 
 [Gegenstände](DE-UO-Topic-items)
 
-Löst serial oder den gespeicherten Namen auf und wendet dann das Objekt über UseObject an (Doppelklick). UseWorldObject ist ein Alias ​​von UserObject. Dies ist nicht die Schaffung eines neuen Weltobjekts.
+Aktiviert serialOrName bis GetObject und ruft UseObject auf. Der Stringname ist ein Objektalias, nicht der Name graphic/type.

@@ -58,4 +58,3 @@ UO.Print(restored?.Mode ?? "missing");
 상대 경로는 프로세스의 작업 디렉터리에 따라 다릅니다. JSON는 데이터를 저장하고 C# 코드를 실행하지 않습니다. 속성, 생성자, 이름 지정 설정에 적합한 직렬화를 선택하세요.
 
 공식 문서: [파일, 스트림 및 JSON - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/file-system/).
-

@@ -57,4 +57,3 @@ UO.Print(queue.Dequeue());
 No modifique una colección normal durante su `foreach` sin un algoritmo adecuado. Para la operación simultánea de subprocesos, existen colecciones concurrentes separadas; por sí solos no hacen que las operaciones del juego sean seguras para los subprocesos.
 
 Documentación oficial: [Lista, diccionario, HashSet, colas y pilas - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/collections).
-

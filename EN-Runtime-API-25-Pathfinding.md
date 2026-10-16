@@ -11,46 +11,52 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Returns the full path to the script file with index ScriptIndex .
+Reads the path of the active startup source file.
+
 
 <a id="api-uo-newmovexy"></a>
 ### [UO.NewMoveXY](EN-UO-Topic-movement-Part-2#uo-newmovexy)
 
 [Movement](EN-UO-Topic-movement)
 
-Uses the same A* search as MoveXY and returns 1 only when a point within the specified tolerance is reached. Optional StepCallback - a string with the name of the procedure/function or 0; called after the coordinates have actually changed, returning 0 stops the movement. Additional parameters: timeout in ms, maxSteps, maxDistance (0 - without additional limitation), AccuracyZ (default 255), avoidMobiles and openDoors (if omitted, runtime settings apply), stopOnStuck (default 0). Tolerance XY is limited to 0–20, Z to 0–255.
+Moves the character to X/Y, waits for the end and checks the achievement of the goal; supports additional restrictions and callbacks.
+
 
 <a id="api-uo-setmulpath"></a>
 ### [UO.SetMulPath](EN-UO-Topic-profiles-configuration#uo-setmulpath)
 
 [Profiles & Configuration](EN-UO-Topic-profiles-configuration)
 
-Stores the string mulPath in this runtime state. This field is not used to toggle game data: the command does not reload MUL or change settings.json. Configure the path to the game through the client configuration.
+Saves the path string mulPath at runtime.
+
 
 <a id="api-uo-shardpath"></a>
 ### [UO.ShardPath](EN-UO-Topic-client-connection#uo-shardpath)
 
 [Client & Connection](EN-UO-Topic-client-connection)
 
-Returns the file system path to the application data directory for the shard.
+Reads the path of the current profile.
+
 
 <a id="api-uo-stealthpath"></a>
 ### [UO.ClientPath](EN-UO-Topic-profiles-configuration#uo-clientpath)
 
 [Profiles & Configuration](EN-UO-Topic-profiles-configuration)
 
-A compatible name for the installation path of the current ClassicUO client (bridge.ClientPath). The path is read from the current client.
+Returns the client installation/executable directory.
+
 
 <a id="api-uo-stealthprofilepath"></a>
 ### [UO.ClientProfilePath](EN-UO-Topic-profiles-configuration#uo-clientprofilepath)
 
 [Profiles & Configuration](EN-UO-Topic-profiles-configuration)
 
-A compatible name for the directory of the current ClassicUO profile (bridge.CurrentProfilePath). The path refers to the active ClassicUO profile.
+Returns the current client profile directory.
+
 
 <a id="api-uo-track"></a>
 ### [UO.Track](EN-UO-Topic-skills#uo-track)
 
 [Skills](EN-UO-Topic-skills)
 
-Includes a Quest Arrow in the client at the specified coordinates.
+Creates or removes a local arrow to coordinates. Helps mark the place of return. Does not trigger the Tracking skill, does not search for creatures, and does not move the character.

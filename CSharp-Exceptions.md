@@ -58,4 +58,3 @@ UO.Print(RequirePositive(3).ToString());
 Не перехоплюйте скасування без наміру завершити сценарій. Очищення має звільняти власні ресурси; скасований ігровий виклик у `finally` може знову кинути виняток. Помилка компіляції виявляється до запуску і не є звичайною помилкою всередині `try` коду, що виконується.
 
 Офіційна документація: [Винятки, try/catch/finally та throw - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/).
-

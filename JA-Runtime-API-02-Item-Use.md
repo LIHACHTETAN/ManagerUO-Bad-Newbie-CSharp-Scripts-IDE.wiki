@@ -11,18 +11,20 @@
 
 [アイテム](JA-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+キャラクターのターゲットを用意し、アイテムを使用します。
+
 
 <a id="api-uo-useobject"></a>
 ### [UO.UseObject](JA-UO-Topic-items-Part-2#uo-useobject)
 
 [アイテム](JA-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+serial によるオブジェクトの使用を要求します。ブリッジコール GameActions.DoubleClick; type ではアイテムは検索されません。
+
 
 <a id="api-uo-usetype"></a>
 ### [UO.UseType](JA-UO-Topic-items-Part-2#uo-usetype)
 
 [アイテム](JA-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+目的の graphic/type の項目を 1 つ検索し、適用します。たとえば、バックパックからポーションを飲んだり、近くのバックパックを開けたり、選択したコンテナからアイテムを使用したりできます。このコマンドはキャラクターの検索や移動を行いません。アイテムにスコープが必要な場合は、ターゲットを別途用意する必要があります。

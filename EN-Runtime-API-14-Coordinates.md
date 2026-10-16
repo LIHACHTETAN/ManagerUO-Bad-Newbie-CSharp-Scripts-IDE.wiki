@@ -11,46 +11,52 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
-Returns the X coordinate of an object or mobile with the specified ObjID.
+Reads the X field of the loaded object or current character.
+
 
 <a id="api-uo-gety"></a>
 ### [UO.GetY](EN-UO-Topic-world-geometry#uo-gety)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
-Returns the Y coordinate of an object or mobile with the specified ObjID.
+Reads the Y field of the loaded object or current character.
+
 
 <a id="api-uo-getyellowbar"></a>
 ### [UO.GetYellowBar](EN-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [Character](EN-UO-Topic-character)
 
-Returns 1 if the loaded character has a yellow health bar flag set (IsYellowHits), 0 otherwise. This is a client flag, and not an independent proof of server invulnerability.
+Checks the yellow health bar flag mobile.
+
 
 <a id="api-uo-getz"></a>
 ### [UO.GetZ](EN-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
-Returns the Z coordinate (height) of an object or mobile with the specified ObjID.
+Reads the Z field of the loaded object or current character.
+
 
 <a id="api-uo-lasttargetx"></a>
 ### [UO.LastTargetX](EN-UO-Topic-targeting#uo-lasttargetx)
 
 [Targeting](EN-UO-Topic-targeting)
 
-Returns the game X coordinate of the loaded object LastTarget.
+Reads the X coordinate saved when the last target was selected.
+
 
 <a id="api-uo-lasttargety"></a>
 ### [UO.LastTargetY](EN-UO-Topic-targeting#uo-lasttargety)
 
 [Targeting](EN-UO-Topic-targeting)
 
-Returns the game Y coordinate of the loaded object LastTarget.
+Reads the Y coordinate saved when the last target was selected.
+
 
 <a id="api-uo-waittargetxyz"></a>
 ### [UO.WaitTargetXYZ](EN-UO-Topic-targeting#uo-waittargetxyz)
 
 [Targeting](EN-UO-Topic-targeting)
 
-Places x,y,z coordinates in the response queue to the server sight with graphic/type=0. Game map coordinates are used, not screen pixels.
+Prepares a coordinate target with graphic=0 for the next server sight.

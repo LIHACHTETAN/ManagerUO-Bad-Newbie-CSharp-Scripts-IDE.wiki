@@ -11,18 +11,20 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 
 [Movimento](IT-UO-Topic-movement)
 
-Calcola la direzione di un passo dal punto (Xfrom, Yfrom) al punto (Xto, Yto).
+Calcola la direzione da un punto del mondo a un altro. Il personaggio non si muove.
+
 
 <a id="api-uo-finddistance"></a>
 ### [UO.FindDistance](IT-UO-Topic-search#uo-finddistance)
 
 [Cerca](IT-UO-Topic-search)
 
-Imposta il raggio di ricerca orizzontale (in riquadri) per la ricerca a terra utilizzando FindType , FindTypeEx , FindTypesArrayEx e metodi correlati.
+Legge o modifica il raggio di ricerca orizzontale predefinito.
+
 
 <a id="api-uo-getdistance"></a>
 ### [UO.GetDistance](IT-UO-Topic-world-geometry#uo-getdistance)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
-Calculates tile distance. The 4-coordinate overload consumes both coordinate pairs; object forms resolve the object from the currently loaded world.
+Misura la distanza nelle celle in base alle differenze X/Y massime. Questa è una stima geometrica senza pathfinding.

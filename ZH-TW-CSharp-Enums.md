@@ -48,4 +48,3 @@ UO.Print($"Enabled={enabled}, health={checkHealth}");
 對於接口，使用清晰的狀態名稱。 `Completed`值描述了您的演算法狀態，不會自動確認遊戲伺服器的回應。
 
 官方文件：[枚舉和位元標誌 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum)。
-

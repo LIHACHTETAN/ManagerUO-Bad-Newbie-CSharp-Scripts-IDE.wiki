@@ -11,39 +11,44 @@
 
 [アイテム](JA-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+指定されたアイテムの完全な転送を実行します。デフォルトでは、キャラクターの下の地面に転送されます。
+
 
 <a id="api-uo-dropcheckcoord"></a>
 ### [UO.DropCheckCoord](JA-UO-Topic-items#uo-dropcheckcoord)
 
 [アイテム](JA-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+地面にアイテムをドロップするときの座標範囲チェックを読み取りまたは変更します。
+
 
 <a id="api-uo-dropdelay"></a>
 ### [UO.DropDelay](JA-UO-Topic-items#uo-dropdelay)
 
 [アイテム](JA-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+アイテム転送で使用されるGrabDelay 実行時遅延を読み取りまたは変更します。
+
 
 <a id="api-uo-drophere"></a>
 ### [UO.DropHere](JA-UO-Topic-items#uo-drophere)
 
 [アイテム](JA-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+指定されたアイテム/スタック全体をキャラクターの現在のポイントの地面に転送します。
+
 
 <a id="api-uo-dropitem"></a>
 ### [UO.DropItem](JA-UO-Topic-items#uo-dropitem)
 
 [アイテム](JA-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+同じランタイムで Drag/DragItem によって以前に正常に選択されたアイテムをリセットします。
+
 
 <a id="api-uo-grab"></a>
 ### [UO.Grab](JA-UO-Topic-items#uo-grab)
 
 [アイテム](JA-UO-Topic-items)
 
-指定されたアイテムを拾い、C#/ClassicUO Grab ルートを介してバックパックに移動します。
+アイテムを指定/受信コンテナに転送するか、アイテム選択を開きます。

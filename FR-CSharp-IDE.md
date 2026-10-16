@@ -47,3 +47,6 @@ Dans le code `.cs` ou `.csproj` ordinaire, `Main` ou les instructions de niveau 
 <!-- SHARED_CSHARP_SESSION -->
 
 Client et Full_Client incluent les scripts C# et AutoLoad et partagent une session avec Manager. Fermer puis rouvrir la fenêtre du jeu conserve la connexion et les scripts en cours. Le C# Scripts IDE intégré est disponible dans Full_Client. Dans Client, gérez les scripts avec Manager et Macros ; activez ou désactivez C# et AutoLoad dans Bad Newbie.
+
+
+[Info / Hide / Mount / Global](FR-Information-and-Shared-Globals)

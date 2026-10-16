@@ -11,60 +11,68 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 [Skills](EN-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Reads the skill limit received from the server.
+
 
 <a id="api-uo-getskillcurrentvalue"></a>
 ### [UO.GetSkillCurrentValue](EN-UO-Topic-skills#uo-getskillcurrentvalue)
 
 [Skills](EN-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Reads the effective value of the skill with modifiers.
+
 
 <a id="api-uo-getskilllockstate"></a>
 ### [UO.GetSkillLockState](EN-UO-Topic-skills#uo-getskilllockstate)
 
 [Skills](EN-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Reads the local skill change mode.
+
 
 <a id="api-uo-getskillvalue"></a>
 ### [UO.GetSkillValue](EN-UO-Topic-skills#uo-getskillvalue)
 
 [Skills](EN-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Reads the base value of the skill without modifiers.
+
 
 <a id="api-uo-setskilllockstate"></a>
 ### [UO.SetSkillLockState](EN-UO-Topic-skills#uo-setskilllockstate)
 
 [Skills](EN-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Requests a change to skill mode.
+
 
 <a id="api-uo-skilllockstate"></a>
 ### [UO.SkillLockState](EN-UO-Topic-skills#uo-skilllockstate)
 
 [Skills](EN-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Requests a change to skill mode.
+
 
 <a id="api-uo-skillval"></a>
 ### [UO.SkillVal](EN-UO-Topic-skills#uo-skillval)
 
 [Skills](EN-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Reads the legacy value of a skill or its mode/growth.
+
 
 <a id="api-uo-ticksskill"></a>
 ### [UO.TicksSkill](EN-UO-Topic-skills#uo-ticksskill)
 
 [Skills](EN-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Reads the saved mark TicksSkill.
+
 
 <a id="api-uo-useskill"></a>
 ### [UO.UseSkill](EN-UO-Topic-skills#uo-useskill)
 
 [Skills](EN-UO-Topic-skills)
 
-Sends a request to use a spell/skill. The string form with one argument returns 1 if the client accepts the request and 0 if the name is unknown or rejected. This is not confirmation of a successful effect on the server. The form with target first queues the target, then dispatches the action. Compact forms with target=0/-1 search for a character using filters; explicit serial is used directly. The last flag UO.Wait/waitTarget enables waiting for the target queue to be consumed up to 1000 ms; when the timeout occurs, 0 is returned and the queue is cleared. The flag is not a duration in milliseconds.
+Asks the server to use the skill by name. Exactly one parameter: skillName. UO.UseSkill("Hiding") tries to hide his own character. If the skill needs a target, select it with the game sight or in advance with a separate command WaitTargetObject.

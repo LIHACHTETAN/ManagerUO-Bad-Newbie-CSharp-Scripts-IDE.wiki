@@ -11,35 +11,40 @@
 
 [Персонаж](RU-UO-Topic-character)
 
-Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
+Читает титул персонажа.
+
 
 <a id="api-uo-charname"></a>
 ### [UO.CharName](RU-UO-Topic-character#uo-charname)
 
 [Персонаж](RU-UO-Topic-character)
 
-Возвращает имя текущего персонажа.
+Читает имя персонажа.
+
 
 <a id="api-uo-chartitle"></a>
 ### [UO.CharTitle](RU-UO-Topic-character#uo-chartitle)
 
 [Персонаж](RU-UO-Topic-character)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Читает титул персонажа.
+
 
 <a id="api-uo-getrace"></a>
 ### [UO.GetRace](RU-UO-Topic-character-Part-2#uo-getrace)
 
 [Персонаж](RU-UO-Topic-character)
 
-Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
+Читает расу персонажа из модели клиента.
+
 
 <a id="api-uo-getsex"></a>
 ### [UO.GetSex](RU-UO-Topic-character-Part-3#uo-getsex)
 
 [Персонаж](RU-UO-Topic-character)
 
-Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
+Читает код пола и расы из модели клиента.
+
 
 <a id="api-uo-info"></a>
 ### [UO.Info](RU-UO-Topic-diagnostics-introspection#uo-info)
@@ -60,11 +65,12 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 
 [Персонаж](RU-UO-Topic-character)
 
-Возвращает расу персонажа в виде числового значения (из расширенной информации о статусе).
+Читает расу персонажа из модели клиента.
+
 
 <a id="api-uo-sex"></a>
 ### [UO.Sex](RU-UO-Topic-character-Part-4#uo-sex)
 
 [Персонаж](RU-UO-Topic-character)
 
-Возвращает значение пола текущего персонажа.
+Читает код пола и расы из модели клиента.

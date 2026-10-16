@@ -58,4 +58,3 @@ UO.Print(counter.Value.ToString());
 ```
 
 官方文件：[運算子重載和部分類型 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/operator-overloading)。
-

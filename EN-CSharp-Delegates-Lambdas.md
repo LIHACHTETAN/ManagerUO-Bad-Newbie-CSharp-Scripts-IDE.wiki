@@ -47,4 +47,3 @@ UO.Print($"Count={count}");
 A method can be passed as a method group when its signature matches the delegate. `static`-lambda does not capture local context. For a task-returning lambda, use `Func<Task>` or `Func<T,Task>` and wait for the task; `async void` is left to event handlers requiring `void`.
 
 Official Documentation: [Delegates, Lambdas, and Closures - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions).
-

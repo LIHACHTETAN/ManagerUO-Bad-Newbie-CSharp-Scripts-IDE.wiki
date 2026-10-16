@@ -11,109 +11,124 @@
 
 [トレード](JA-UO-Topic-trade)
 
-アクティブな取引所のリストからインデックス TradeNum を持つ取引所ウィンドウをキャンセルします。
+選択した交換をキャンセルし、そのウィンドウを閉じます。
+
 
 <a id="api-uo-clearshoplist"></a>
 ### [UO.ClearShopList](JA-UO-Topic-shops-vendors#uo-clearshoplist)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
-ベンダーの製品リストの保存内容をクリアします。
+アクティブなプロファイルの自動売買のルールを削除します。
+
 
 <a id="api-uo-confirmtrade"></a>
 ### [UO.ConfirmTrade](JA-UO-Topic-trade#uo-confirmtrade)
 
 [トレード](JA-UO-Topic-trade)
 
-アクティブな取引所のリストでインデックス TradeNum を持つ取引所の確認チェックボックスをオンにして、取引所を確認します。
+選択した取引所にカスタム同意フラグを設定します。
+
 
 <a id="api-uo-getshoplist"></a>
 ### [UO.GetShopList](JA-UO-Topic-shops-vendors#uo-getshoplist)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
-ベンダーの最新の製品リストの内容を文字列の配列として返します。
+NPC 販売者の最後のアクティブなオファーの製品を読み取ります。購入または販売する前に、種類、数量、価格を確認できます。
+
 
 <a id="api-uo-gettradecontainer"></a>
 ### [UO.GetTradeContainer](JA-UO-Topic-trade#uo-gettradecontainer)
 
 [トレード](JA-UO-Topic-trade)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+2 つの交換コンテナのうちの 1 つの数値 serial を返します。
+
 
 <a id="api-uo-gettradeopponent"></a>
 ### [UO.GetTradeOpponent](JA-UO-Topic-trade#uo-gettradeopponent)
 
 [トレード](JA-UO-Topic-trade)
 
-指定された安全な交換ウィンドウ内の相手のシリアル番号 (ID) を返します。
+パートナーキャラクターの数値serialを返します。
+
 
 <a id="api-uo-gettradeopponentname"></a>
 ### [UO.GetTradeOpponentName](JA-UO-Topic-trade#uo-gettradeopponentname)
 
 [トレード](JA-UO-Topic-trade)
 
-指定された安全な交換ウィンドウ内の対戦相手の名前を返します。
+交換ウィンドウとともに受け取ったパートナー名を返します。
+
 
 <a id="api-uo-istrade"></a>
 ### [UO.IsTrade](JA-UO-Topic-trade#uo-istrade)
 
 [トレード](JA-UO-Topic-trade)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+開いている安全な交換ウィンドウを確認します。
+
 
 <a id="api-uo-sendshopreply"></a>
 ### [UO.SendShopReply](JA-UO-Topic-shops-vendors#uo-sendshopreply)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
-応答文字列を最後に開いたストア ウィンドウに渡します。ストアウィンドウがない場合は、エラーが報告されます。文字列は現在のウィンドウのコントラクト SendYokoShopReply と一致する必要があります。これは普通のNPC レプリカではありません。
+NPC 販売者の最後のアクティブなオファーに製品選択を送信します。取引の方向性はオファーによって決まります。NPC から買うか、彼に売るかです。
+
 
 <a id="api-uo-shop"></a>
 ### [UO.Shop](JA-UO-Topic-shops-vendors#uo-shop)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
-売買リスト編集メニューを開きます。
+貿易ラインのローカルリストを出力します。
+
 
 <a id="api-uo-tradecheck"></a>
 ### [UO.TradeCheck](JA-UO-Topic-trade#uo-tradecheck)
 
 [トレード](JA-UO-Topic-trade)
 
-安全な取引ウィンドウにおける参加者の「チェック」(受け入れ) 状態を返します。
+同意フラグを読み取ります。 3 つのパラメータのフォームでは、独自のチェックボックスも変更されます。
+
 
 <a id="api-uo-tradecontainer"></a>
 ### [UO.TradeContainer](JA-UO-Topic-trade#uo-tradecontainer)
 
 [トレード](JA-UO-Topic-trade)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+交換コンテナの serial を 16 進文字列として返します。
+
 
 <a id="api-uo-tradecount"></a>
 ### [UO.TradeCount](JA-UO-Topic-trade#uo-tradecount)
 
 [トレード](JA-UO-Topic-trade)
 
-アクティブな安全な取引ウィンドウの数を返します。
+開いている交換ウィンドウの数を返します。
+
 
 <a id="api-uo-tradename"></a>
 ### [UO.TradeName](JA-UO-Topic-trade#uo-tradename)
 
 [トレード](JA-UO-Topic-trade)
 
-0 からのウィンドウ インデックスでアクティブな交換ウィンドウから相手の名前を返します。これはクライアント ウィンドウ データであり、ワールド内のキャラクターを検索するものではありません。
+交換ウィンドウからパートナーの名前をゼロからのインデックスで返します。
+
 
 <a id="api-uo-tradeopponent"></a>
 ### [UO.TradeOpponent](JA-UO-Topic-trade#uo-tradeopponent)
 
 [トレード](JA-UO-Topic-trade)
 
-アクティブな交換ウィンドウの反対側の serial を 16 進文字列として返します。引数は、0 からのアクティブ ウィンドウのインデックスです。
+パートナーコンテナの serial を 16 進文字列として返します。これは ID キャラクターではありません。
+
 
 <a id="api-uo-vendormenu"></a>
 ### [UO.VendorMenu](JA-UO-Topic-shops-vendors#uo-vendormenu)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+セラーを使用するか、永続的なメニューフックを登録します。

@@ -11,21 +11,24 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 
 [Mouse e tastiera](IT-UO-Topic-mouse-keyboard)
 
-Fa un singolo clic (da non confondere con l'uso di un mirino) su un oggetto, che di solito fa apparire il nome dell'oggetto.
+Invia un singolo clic su un oggetto tramite GameActions.SingleClick.
+
 
 <a id="api-uo-clickonobject"></a>
 ### [UO.ClickOnObject](IT-UO-Topic-items#uo-clickonobject)
 
 [Oggetti](IT-UO-Topic-items)
 
-Invia un singolo clic su un oggetto con l'ObjID specificato.
+Invia un singolo clic su un oggetto tramite GameActions.SingleClick.
+
 
 <a id="api-uo-clienthide"></a>
 ### [UO.ClientHide](IT-UO-Topic-client-ui#uo-clienthide)
 
 [Client UI](IT-UO-Topic-client-ui)
 
-Fa sì che il serial specificato venga nascosto localmente tramite il bridge client. Restituisce 1 dopo la chiamata, quindi questo risultato non prova che l'oggetto esistesse o fosse nascosto. Per la selezione interattiva, utilizzare Hide().
+Nasconde serial un oggetto caricato o un altro personaggio solo nella visualizzazione ClassicUO, inclusi contenitori, bambole di carta e oggetti equipaggiati.
+
 
 <a id="api-uo-hide"></a>
 ### [UO.Hide](IT-UO-Topic-client-ui#uo-hide)
@@ -39,25 +42,28 @@ Senza argomento, consente a un mirino di nascondere localmente un oggetto o un p
 
 [Mouse e tastiera](IT-UO-Topic-mouse-keyboard)
 
-Sposta il puntatore su x,y ed emula un clic singolo/doppio sinistro/destro in base al nome del comando. Le coordinate si riferiscono alla finestra del client, non alle celle del mondo di gioco.
+Sintetizza un singolo clic del mouse: pulsante sinistro.
+
 
 <a id="api-uo-ldblclick"></a>
 ### [UO.LDblClick](IT-UO-Topic-mouse-keyboard#uo-ldblclick)
 
 [Mouse e tastiera](IT-UO-Topic-mouse-keyboard)
 
-Sposta il puntatore su x,y ed emula un clic singolo/doppio sinistro/destro in base al nome del comando. Le coordinate si riferiscono alla finestra del client, non alle celle del mondo di gioco.
+Sintetizza un doppio clic del mouse: pulsante sinistro.
+
 
 <a id="api-uo-rclick"></a>
 ### [UO.RClick](IT-UO-Topic-mouse-keyboard#uo-rclick)
 
 [Mouse e tastiera](IT-UO-Topic-mouse-keyboard)
 
-Sposta il puntatore su x,y ed emula un clic singolo/doppio sinistro/destro in base al nome del comando. Le coordinate si riferiscono alla finestra del client, non alle celle del mondo di gioco.
+Sintetizza un singolo clic del mouse: pulsante destro.
+
 
 <a id="api-uo-rdblclick"></a>
 ### [UO.RDblClick](IT-UO-Topic-mouse-keyboard#uo-rdblclick)
 
 [Mouse e tastiera](IT-UO-Topic-mouse-keyboard)
 
-Sposta il puntatore su x,y ed emula un clic singolo/doppio sinistro/destro in base al nome del comando. Le coordinate si riferiscono alla finestra del client, non alle celle del mondo di gioco.
+Sintetizza un doppio clic del mouse: pulsante destro.

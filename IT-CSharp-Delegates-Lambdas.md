@@ -47,4 +47,3 @@ UO.Print($"Count={count}");
 Un metodo può essere passato come gruppo di metodi quando la sua firma corrisponde al delegato. `static`-lambda non cattura il contesto locale. Per un lambda che restituisce un'attività, utilizzare `Func<Task>` o `Func<T,Task>` e attendere l'attività; `async void` è lasciato ai gestori di eventi che richiedono `void`.
 
 Documentazione ufficiale: [Delegati, Lambda e chiusure - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions).
-

@@ -72,4 +72,3 @@ UO.Print(new TimedJob("Search").Report());
 インターフェイスは、完成したゲーム操作ではなく、契約を記述します。インターフェースを明示的に実装すると、同じ名前のメンバーを分離できます。最新の C# は、適切なジェネリック コントラクト内のインターフェイスのデフォルト実装と静的抽象メンバーをサポートしています。
 
 公式ドキュメント: [継承、インターフェイス、ポリモーフィズム - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/inheritance)。
-

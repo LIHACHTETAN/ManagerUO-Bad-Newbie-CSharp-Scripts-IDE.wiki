@@ -11,4 +11,4 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 
 [Gegenstände](DE-UO-Topic-items)
 
-Fordert für einen geladenen Charakter einen aktualisierten Status an und merkt sich LastStatus. Für ein geladenes Element wird ein einzelner Klick gesendet. Daten kommen asynchron an; „unknown serial“ allein lädt kein beliebiges Weltobjekt.
+Fordert eine Aktualisierung eines bereits geladenen Objekts an.

@@ -11,130 +11,148 @@
 
 [Предмети](UO-Topic-items)
 
-Список типів міститься в закладці Object Types.
+Зберігає зрозуміле ім'я для графічного типу предмета або mobile тіла. Наприклад, після UO.AddType("bandage", 0x0E21) можна шукати або використовувати бинти через ім'я "bandage", не повторюючи числовий type у кожному рядку. Це налаштування відповідності ім'я → Graphic, а не створення предмета та не запам'ятовування одного конкретного ID.
+
 
 <a id="api-uo-count"></a>
 ### [UO.Count](UO-Topic-search#uo-count)
 
 [Пошук](UO-Topic-search)
 
-Шукає предмети з типом ObjType у рюкзаку персонажа (тільки верхній рівень, без підконтейнерів) та повертає загальну кількість з урахуванням стеків ( FindFullQuantity ).
+Виконує пошук та підсумовує одиниці знайдених предметів.
+
 
 <a id="api-uo-countex"></a>
 ### [UO.CountEx](UO-Topic-search#uo-countex)
 
 [Пошук](UO-Topic-search)
 
-Шукає предмети з типом ObjType та кольором Color у зазначеному контейнері Container (тільки верхній рівень, без підконтейнерів) та повертає загальну кількість з урахуванням стеків ( FindFullQuantity ).
+Виконує пошук та підсумовує одиниці знайдених предметів.
+
 
 <a id="api-uo-countground"></a>
 ### [UO.CountGround](UO-Topic-search#uo-countground)
 
 [Пошук](UO-Topic-search)
 
-Шукає предмети з типом ObjType на землі та повертає загальну кількість з урахуванням стеків (FindFullQuantity).
+Виконує пошук та підсумовує одиниці знайдених предметів.
+
 
 <a id="api-uo-deleteobject"></a>
 ### [UO.DeleteObject](UO-Topic-items#uo-deleteobject)
 
 [Предмети](UO-Topic-items)
 
-Видаляє збережене ім'я об'єкта з таблиці runtime. Чи не видаляє предмет з ігрового світу. За відсутності імені повідомляє про це.
+Видаляє збережене ім'я об'єкта з таблиці runtime.
+
 
 <a id="api-uo-dragitem"></a>
 ### [UO.DragItem](UO-Topic-items#uo-dragitem)
 
 [Предмети](UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Піднімає конкретну річ та запам'ятовує її для DropItem цього runtime.
+
 
 <a id="api-uo-euo2type"></a>
 ### [UO.EUO2Type](UO-Topic-conversion-compatibility#uo-euo2type)
 
 [Перетворення та сумісність](UO-Topic-conversion-compatibility)
 
-Декодує літерний запис EasyUO у числовий ідентифікатор. Обидві команди використовують DecodeEasyUoId; результат - int, а не hex-рядок.
+Декодує літерний запис EasyUO на основі 26 з A=0.
+
 
 <a id="api-uo-getfounditems"></a>
 ### [UO.GetFoundItems](UO-Topic-search-Part-2#uo-getfounditems)
 
 [Пошук](UO-Topic-search)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Створює копію списку ID останнього звичайного пошуку.
+
 
 <a id="api-uo-getserial"></a>
 ### [UO.GetSerial](UO-Topic-items#uo-getserial)
 
 [Предмети](UO-Topic-items)
 
-Повертає параметр об'єкта (за замовчуванням – персонажа гравця) – серіал.
+Дозволяє ім'я об'єкта в його serial і форматує serial як hex-рядок.
+
 
 <a id="api-uo-gettype"></a>
 ### [UO.GetType](UO-Topic-items#uo-gettype)
 
 [Предмети](UO-Topic-items)
 
-Повертає графічний тип (art ID) об'єкта із зазначеним ObjID .
+Читає числові graphic предмет або body персонажа.
+
 
 <a id="api-uo-getwordcount"></a>
 ### [UO.GetWordCount](UO-Topic-files-json-data#uo-getwordcount)
 
 [Файли / JSON / Дані](UO-Topic-files-json-data)
 
-Повертає кількість непустих частин рядка. Без delimiter роздільниками є пробільні символи; явно заданий непустий рядок використовується як точний роздільник.
+Вважає непустими поля тексту. Дозволяє перевірити кількість координат перед розбором та визначити межі перебору списку.
+
 
 <a id="api-uo-isobjectexists"></a>
 ### [UO.IsObjectExists](UO-Topic-items#uo-isobjectexists)
 
 [Предмети](UO-Topic-items)
 
-Повертає true, якщо об'єкт із зазначеним ID існує в локальному кеші об'єктів, інакше false.
+Перевіряє наявність невидаленого об’єкта в локальному світі клієнта.
+
 
 <a id="api-uo-lastobject"></a>
 ### [UO.LastObject](UO-Topic-items#uo-lastobject)
 
 [Предмети](UO-Topic-items)
 
-Повертає серійний номер (ID) останнього об'єкта, який був використаний через UseObject , UseType або аналогічні методи.
+Читає serial останнього використаного об'єкта.
+
 
 <a id="api-uo-linecount"></a>
 ### [UO.LineCount](UO-Topic-journal#uo-linecount)
 
 [Journal](UO-Topic-journal)
 
-Повертає кількість збігів, знайдених останнім викликом InJournal або InJournalBetweenTimes .
+Читає кількість відповідних рядків останнього пошуку.
+
 
 <a id="api-uo-linemsgtype"></a>
 ### [UO.LineMsgType](UO-Topic-journal#uo-linemsgtype)
 
 [Journal](UO-Topic-journal)
 
-Повертає тип повідомлення останнього знайденого запису журналу.
+Повертає тип мережного повідомлення вибраного запису журналу.
+
 
 <a id="api-uo-linetype"></a>
 ### [UO.LineType](UO-Topic-journal#uo-linetype)
 
 [Journal](UO-Topic-journal)
 
-Повертає код типу останнього знайденого запису журналу.
+Повертає категорію тексту вибраного запису журналу.
+
 
 <a id="api-uo-makefakeitem"></a>
 ### [UO.MakeFakeItem](UO-Topic-items#uo-makefakeitem)
 
 [Предмети](UO-Topic-items)
 
-Creates or updates a **local client-side ground `Item`** through the ClassicUO `World` item collection. The item is made drawable, receives the requested graphic/hue/count and world coordinates, and uses the current player's Z coordinate. When `serial=0`, C# allocates a free local item serial automatically.
+Створює чи змінює лише локальний предмет клієнта.
+
 
 <a id="api-uo-receiveobjectname"></a>
 ### [UO.ReceiveObjectName](UO-Topic-items-Part-2#uo-receiveobjectname)
 
 [Предмети](UO-Topic-items)
 
-Посилає одиночний клік об'єктом для запиту імені. Якщо заданий timeout, чекає на появу непустого імені до цього терміну з перевіркою не рідше 25 мс; timeout у мілісекундах. Без другого аргументу тривалого очікування немає. Команда нічого не повертає; Ім'я читайте через GetName.
+Запитує ім'я single-click запитом.
+
 
 <a id="api-uo-setbadobject"></a>
 ### [UO.SetBadObject](UO-Topic-search-Part-2#uo-setbadobject)
 
 [Пошук](UO-Topic-search)
 
-Позначає об'єкти заданого типу та кольору як непрохідні у вказаному радіусі системи пошуку шляху.
+Виключає з наступних маршрутів та запитів шляху клітини навколо завантажених предметів світу, вибраних graphic та hue.

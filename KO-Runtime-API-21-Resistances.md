@@ -11,137 +11,156 @@
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항 필드: 콜드를 읽습니다.
+
 
 <a id="api-uo-energyresist"></a>
 ### [UO.EnergyResist](KO-UO-Topic-character#uo-energyresist)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항장인 에너지를 읽습니다.
+
 
 <a id="api-uo-fireresist"></a>
 ### [UO.FireResist](KO-UO-Topic-character#uo-fireresist)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항 필드인 불을 읽습니다.
+
 
 <a id="api-uo-getcoldresist"></a>
 ### [UO.GetColdResist](KO-UO-Topic-character#uo-getcoldresist)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항 필드: 콜드를 읽습니다.
+
 
 <a id="api-uo-getenergyresist"></a>
 ### [UO.GetEnergyResist](KO-UO-Topic-character#uo-getenergyresist)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항장인 에너지를 읽습니다.
+
 
 <a id="api-uo-getfireresist"></a>
 ### [UO.GetFireResist](KO-UO-Topic-character-Part-2#uo-getfireresist)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항 필드인 불을 읽습니다.
+
 
 <a id="api-uo-getphysicalresist"></a>
 ### [UO.GetPhysicalResist](KO-UO-Topic-character-Part-2#uo-getphysicalresist)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항 필드(물리 방어구/저항)를 읽습니다.
+
 
 <a id="api-uo-getpoisonresist"></a>
 ### [UO.GetPoisonResist](KO-UO-Topic-character-Part-2#uo-getpoisonresist)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항 필드인 독을 읽습니다.
+
 
 <a id="api-uo-getresistcold"></a>
 ### [UO.GetResistCold](KO-UO-Topic-character-Part-2#uo-getresistcold)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항 필드: 콜드를 읽습니다.
+
 
 <a id="api-uo-getresistenergy"></a>
 ### [UO.GetResistEnergy](KO-UO-Topic-character-Part-2#uo-getresistenergy)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항장인 에너지를 읽습니다.
+
 
 <a id="api-uo-getresistfire"></a>
 ### [UO.GetResistFire](KO-UO-Topic-character-Part-2#uo-getresistfire)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항 필드인 불을 읽습니다.
+
 
 <a id="api-uo-getresistphysical"></a>
 ### [UO.GetResistPhysical](KO-UO-Topic-character-Part-2#uo-getresistphysical)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항 필드(물리 방어구/저항)를 읽습니다.
+
 
 <a id="api-uo-getresistpoison"></a>
 ### [UO.GetResistPoison](KO-UO-Topic-character-Part-2#uo-getresistpoison)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항 필드인 독을 읽습니다.
+
 
 <a id="api-uo-physicalresist"></a>
 ### [UO.PhysicalResist](KO-UO-Topic-character-Part-4#uo-physicalresist)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항 필드(물리 방어구/저항)를 읽습니다.
+
 
 <a id="api-uo-poisonresist"></a>
 ### [UO.PoisonResist](KO-UO-Topic-character-Part-4#uo-poisonresist)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항 필드인 독을 읽습니다.
+
 
 <a id="api-uo-resistcold"></a>
 ### [UO.ResistCold](KO-UO-Topic-character-Part-4#uo-resistcold)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항 필드: 콜드를 읽습니다.
+
 
 <a id="api-uo-resistenergy"></a>
 ### [UO.ResistEnergy](KO-UO-Topic-character-Part-4#uo-resistenergy)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항장인 에너지를 읽습니다.
+
 
 <a id="api-uo-resistfire"></a>
 ### [UO.ResistFire](KO-UO-Topic-character-Part-4#uo-resistfire)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항 필드인 불을 읽습니다.
+
 
 <a id="api-uo-resistphysical"></a>
 ### [UO.ResistPhysical](KO-UO-Topic-character-Part-4#uo-resistphysical)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항 필드(물리 방어구/저항)를 읽습니다.
+
 
 <a id="api-uo-resistpoison"></a>
 ### [UO.ResistPoison](KO-UO-Topic-character-Part-4#uo-resistpoison)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+현재 캐릭터의 저항 필드인 독을 읽습니다.

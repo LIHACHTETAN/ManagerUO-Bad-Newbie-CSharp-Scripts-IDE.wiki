@@ -57,4 +57,3 @@ UO.Print(queue.Dequeue());
 Не изменяйте обычную коллекцию во время её `foreach` без подходящего алгоритма. Для одновременной работы потоков существуют отдельные concurrent-коллекции; они не превращают игровые операции в потокобезопасные сами по себе.
 
 Официальная документация: [List, Dictionary, HashSet, очереди и стеки — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/collections).
-

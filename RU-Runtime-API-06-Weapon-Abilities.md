@@ -11,46 +11,52 @@
 
 [Бой](RU-UO-Topic-combat)
 
-Разрешает название способности оружия в её числовой ID через каталог способностей клиента. Для обратного преобразования служит GetAbilityName.
+Разрешает имя способности оружия или числовую строку в ID каталога клиента.
+
 
 <a id="api-uo-getabilityname"></a>
 ### [UO.GetAbilityName](RU-UO-Topic-combat#uo-getabilityname)
 
 [Бой](RU-UO-Topic-combat)
 
-Возвращает имя способности оружия по ID, начиная с 1. Неизвестный ID возвращает пустую строку.
+Возвращает имя способности оружия по её ID каталога.
+
 
 <a id="api-uo-getactiveability"></a>
 ### [UO.GetActiveAbility](RU-UO-Topic-combat#uo-getactiveability)
 
 [Бой](RU-UO-Topic-combat)
 
-Возвращает имя текущей активной боевой способности персонажа в виде строки.
+Читает имя активированной боевой способности своего персонажа.
+
 
 <a id="api-uo-getweaponabilities"></a>
 ### [UO.GetWeaponAbilities](RU-UO-Topic-combat#uo-getweaponabilities)
 
 [Бой](RU-UO-Topic-combat)
 
-Возвращает массив положительных ID способностей оружия текущего персонажа. Флаг активной способности удаляется из ID. Если персонажа/способностей нет, массив пустой.
+Bridge читает Player.Abilities, применяет ((byte)value & 0x7F), сохраняет положительные ID в исходном порядке.
+
 
 <a id="api-uo-useability"></a>
 ### [UO.UseAbility](RU-UO-Topic-combat#uo-useability)
 
 [Бой](RU-UO-Topic-combat)
 
-Активирует способность оружия по её имени или числовому ID. CastAbility является алиасом UseAbility. Возвращает 0 при неверном ID/отсутствии персонажа; принятие запроса не гарантирует успешный удар на сервере.
+Запрашивает способность, доступную текущему оружию.
+
 
 <a id="api-uo-useprimaryability"></a>
 ### [UO.UsePrimaryAbility](RU-UO-Topic-combat#uo-useprimaryability)
 
 [Бой](RU-UO-Topic-combat)
 
-Активирует основную способность оружия (primary ability) текущего экипированного оружия.
+Вызывает основную способность оружия.
+
 
 <a id="api-uo-usesecondaryability"></a>
 ### [UO.UseSecondaryAbility](RU-UO-Topic-combat#uo-usesecondaryability)
 
 [Бой](RU-UO-Topic-combat)
 
-Активирует вторичную способность оружия (secondary ability) текущего экипированного оружия.
+Вызывает дополнительную способность оружия.

@@ -65,4 +65,3 @@ do
 無限バックグラウンド スクリプトには、外部状態を待機するときに明確な停止および待機条件が必要です。 `goto` は言語に存在しますが、通常は通常のループとメソッドの方が明確です。
 
 公式ドキュメント: [ループ、ブレーク、続行、リターン - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements)。
-

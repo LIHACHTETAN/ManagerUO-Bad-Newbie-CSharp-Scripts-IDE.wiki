@@ -11,179 +11,204 @@
 
 [Targeting](UO-Topic-targeting)
 
-Скасує поточний курсор націлення, якщо він активний.
+Скасує активний курсор та очищає підготовлені відповіді на приціл.
+
 
 <a id="api-uo-cancelwaittarget"></a>
 ### [UO.CancelWaitTarget](UO-Topic-targeting#uo-cancelwaittarget)
 
 [Targeting](UO-Topic-targeting)
 
-Скасує поточну пастку на таргет (встановлену через WaitTargetObject , WaitTargetXYZ , WaitTargetTile і т.д.
+Очищає підготовлені відповіді приціл.
+
 
 <a id="api-uo-clientrequestobjecttarget"></a>
 ### [UO.ClientRequestObjectTarget](UO-Topic-targeting#uo-clientrequestobjecttarget)
 
 [Targeting](UO-Topic-targeting)
 
-Відкриває локальний приціл вибору предмета/персонажу користувачем. Скидає попередню відповідь. Це не очікування серверного прицілу та не автоматична мета. Результат читайте через ClientTargetResponse після ClientTargetResponsePresent/WaitForClientTargetResponse. Вибір землі не сприймається як об'єкт; застарілий callback попереднього запиту ігнорується.
+Відкриває локальний приціл для вибору предмета або персонажа.
+
 
 <a id="api-uo-clientrequesttiletarget"></a>
 ### [UO.ClientRequestTileTarget](UO-Topic-targeting#uo-clientrequesttiletarget)
 
 [Targeting](UO-Topic-targeting)
 
-Відкриває локальний приціл користувача, який дозволяє вибрати тайл і об'єкт. Відповідь береться через ClientTargetResponse; новий запит скидає стару відповідь.
+Відкриває локальний приціл для вибору точки/тайла або об'єкта вручну.
+
 
 <a id="api-uo-clienttargetresponse"></a>
 ### [UO.ClientTargetResponse](UO-Topic-targeting#uo-clienttargetresponse)
 
 [Targeting](UO-Topic-targeting)
 
-Повертає копію масиву [serial, graphic, x, y, z]. У землі/статики serial дорівнює 0. До відповіді при скасуванні або невідповідному виборі масив порожній. Спочатку перевіряйте його довжину; факт завершення вибору не гарантує п'яти елементів.
+Копіює результат останнього локального ClientRequest* масив.
+
 
 <a id="api-uo-clienttargetresponsepresent"></a>
 ### [UO.ClientTargetResponsePresent](UO-Topic-targeting#uo-clienttargetresponsepresent)
 
 [Targeting](UO-Topic-targeting)
 
-Повертає 1, якщо callback останнього вибору користувача вже завершився, інакше 0. Завершення може означати скасування; окремо перевіряйте довжину ClientTargetResponse().
+Перевіряє, чи отримано відповідь на останній локальний запит вибору.
+
 
 <a id="api-uo-iswaittargetactive"></a>
 ### [UO.IsWaitTargetActive](UO-Topic-targeting#uo-iswaittargetactive)
 
 [Targeting](UO-Topic-targeting)
 
-Повертає true якщо пастка таргета зараз зведена, тобто попередній виклик WaitTargetObject , WaitTargetSelf , WaitTargetLast , WaitTargetTile , WaitTargetXYZ , WaitTargetType або WaitTargetGround поставив у чергу відповідь на таргет, який ще не спрацював.
+Перевіряє, чи залишилися підготовлені відповіді у черзі target.
+
 
 <a id="api-uo-target"></a>
 ### [UO.Target](UO-Topic-targeting#uo-target)
 
 [Targeting](UO-Topic-targeting)
 
-Різні навантаження виконують різні операції. Target() скасовує поточний/підготовлений target. Target(object) ставить об'єкт у чергу, як WaitTargetObject. Target(targetKey,target) відправляє протокольну відповідь з явним ідентифікатором прицілу; target може бути serial, іменованим об'єктом або рядком 'lasttile'. Сім аргументів задають targetKey, об'єкт, targetType, graphic/type, x,y,z; targetType=0 - об'єкт, 1 - клітина. Для звичайного скрипта переважні WaitTargetObject/WaitTargetTile: targetKey для низькорівневої форми повинен відповідати серверному запиту.
+Скасовує/ставить очікувану мету або відправляє явний target-пакет.
+
 
 <a id="api-uo-targetbyresource"></a>
 ### [UO.TargetByResource](UO-Topic-targeting#uo-targetbyresource)
 
 [Targeting](UO-Topic-targeting)
 
-Надсилає серверу пакет "target by resource", націлюючись на вказаний об'єкт із типом ресурсу.
+Шукає предмет по graphic, готує задану мету та використовує знайдений предмет.
+
 
 <a id="api-uo-targetid"></a>
 ### [UO.TargetID](UO-Topic-targeting#uo-targetid)
 
 [Targeting](UO-Topic-targeting)
 
-Повертає ID поточного курсору цілі.
+Читає ідентифікатор поточного курсору цілі.
+
 
 <a id="api-uo-targeting"></a>
 ### [UO.Targeting](UO-Topic-targeting#uo-targeting)
 
 [Targeting](UO-Topic-targeting)
 
-Повертає 1, якщо зараз активний серверний/клієнтський механізм прицілу TargetManager, інакше 0. Перевірка не вибирає мети і не ставить відповідь у чергу.
+Перевіряє наявність активного курсора вибору мети клієнта.
+
 
 <a id="api-uo-targetpresent"></a>
 ### [UO.TargetPresent](UO-Topic-targeting#uo-targetpresent)
 
 [Targeting](UO-Topic-targeting)
 
-Повертає 1, якщо зараз активний серверний/клієнтський механізм прицілу TargetManager, інакше 0. Перевірка не вибирає мети і не ставить відповідь у чергу.
+Перевіряє наявність активного курсора вибору мети клієнта.
+
 
 <a id="api-uo-targettoobject"></a>
 ### [UO.TargetToObject](UO-Topic-targeting#uo-targettoobject)
 
 [Targeting](UO-Topic-targeting)
 
-У цій збірці викликає WaitTargetObject і ставить serial у чергу відповіді. Тому команда може підготувати відповідь і до серверного прицілу. Значення, що повертається, немає; надсилання відповіді не гарантує успіх серверної дії.
+Негайно відповідає вже активний серверний приціл serial об'єкта.
+
 
 <a id="api-uo-targettotile"></a>
 ### [UO.TargetToTile](UO-Topic-targeting#uo-targettotile)
 
 [Targeting](UO-Topic-targeting)
 
-Ставить відповідь type,x,y,z у чергу серверного target через WaitTargetTile. Назва TargetToTile не означає обов'язкової негайної відповіді: якщо прицілу ще немає, відповідь залишається підготовленою.
+Негайно відповідає вже активний серверний приціл координатами тайла.
+
 
 <a id="api-uo-targettoxyz"></a>
 ### [UO.TargetToXYZ](UO-Topic-targeting#uo-targettoxyz)
 
 [Targeting](UO-Topic-targeting)
 
-Ставить координати x,y,z у чергу відповіді серверний приціл з graphic/type=0. Використовуються координати ігрової карти, не пікселі екрану.
+Негайно відповідає вже активний серверний приціл координатами тайла.
+
 
 <a id="api-uo-tickstarget"></a>
 ### [UO.TicksTarget](UO-Topic-targeting#uo-tickstarget)
 
 [Targeting](UO-Topic-targeting)
 
-Повертає збережене значення UO.Timer на момент підготовки target у відповідних командах. Одиниця - десята частка секунди; не є ID прицілу.
+Читає позначку часу останньої підготовки мети через WaitTargetObject/WaitTargetTile та їх оболонки, що викликають.
+
 
 <a id="api-uo-waitforclienttargetresponse"></a>
 ### [UO.WaitForClientTargetResponse](UO-Topic-targeting#uo-waitforclienttargetresponse)
 
 [Targeting](UO-Topic-targeting)
 
-Очікує завершення останнього локального вибору користувачем: ?1? — callback отриманий, ?0? — тайм-аут. Параметр у мілісекундах, крок опитування не більше 25 мс. Скасування також завершує запит, тому перевіряйте масив ClientTargetResponse().
+Чекає на завершення локального вибору ClientRequestObjectTarget/ClientRequestTileTarget.
+
 
 <a id="api-uo-waitfortarget"></a>
 ### [UO.WaitForTarget](UO-Topic-targeting#uo-waitfortarget)
 
 [Targeting](UO-Topic-targeting)
 
-Чекає на появу серверного прицілу не більше зазначеної кількості мілісекунд. Повертає 1 за наявності прицілу та 0 при закінченні часу. Нульовий чи негативний timeout означає перевірку без тривалого очікування. Період опитування в цій збірці - не більше 25 мс; затвердження старого довідника про 100 мс тут не застосовується. Не вибирає об'єкт та не встановлює автоматичну мету. Перевіряється загальний TargetManager: активний локальний курсор вибору також може впливати на результат. Не використовуйте ClientRequestObjectTarget як спосіб дочекатися серверного запиту.
+Чекає на появу активного курсора мети в межах тайм-ауту.
+
 
 <a id="api-uo-waittarget"></a>
 ### [UO.WaitTarget](UO-Topic-targeting#uo-waittarget)
 
 [Targeting](UO-Topic-targeting)
 
-Компактний вибір автоматичної мети. Конкретний serial/іменований об'єкт ставиться у чергу безпосередньо. Значення 0 та -1 включають пошук за завантаженими персонажами/предметами з фільтрами type, color, distance, notoriety, nearest та maxZ; враховується Ignore. За відсутності збігу підготовлена ​​мета очищається. Команда не починає каст чи застосування предмета.
+Ставить serial у чергу наступного target-запиту, або вибирає мету по фільтрам.
+
 
 <a id="api-uo-waittargetground"></a>
 ### [UO.WaitTargetGround](UO-Topic-targeting#uo-waittargetground)
 
 [Targeting](UO-Topic-targeting)
 
-Шукає завантажений предмет на землі за графіком та необов'язковим кольором, потім ставить його serial у чергу target. Це пошук предмета, не статичного таїла карти. За відсутності результату скасовує наступну автоматичну відповідь.
+Шукає річ graphic/hue та ставить його у чергу наступної мети.
+
 
 <a id="api-uo-waittargetlast"></a>
 ### [UO.WaitTargetLast](UO-Topic-targeting#uo-waittargetlast)
 
 [Targeting](UO-Topic-targeting)
 
-Ставить lasttarget у чергу відповіді на серверний приціл. Переконайтеся, що остання ціль ще дійсна.
+Готує відповідь на наступний серверний приціл через аліас lasttarget.
+
 
 <a id="api-uo-waittargetobject"></a>
 ### [UO.WaitTargetObject](UO-Topic-targeting#uo-waittargetobject)
 
 [Targeting](UO-Topic-targeting)
 
-Ставить serial у чергу відповіді серверний приціл. Якщо приціл доступний, менеджер може відповісти відразу; інакше ціль чекає наступного прицілу. Два аргументи задають послідовність із двох об'єктів. Саму дію (каст, застосування інструменту або навички) ця команда не запускає. Рядкова форма дозволяє іменовані об'єкти, наприклад self і lasttarget.
+Готує одну чи дві послідовні відповіді serial на серверні приціли.
+
 
 <a id="api-uo-waittargetobjecttype"></a>
 ### [UO.WaitTargetObjectType](UO-Topic-targeting#uo-waittargetobjecttype)
 
 [Targeting](UO-Topic-targeting)
 
-Готує послідовність із двох цілей: явно заданий об'єкт id та знайдений на землі предмет графіки type/кольору color. Якщо один із об'єктів не знайдено, наступна автоматична мета скасовується.
+Готує дві послідовні цілі: заданий об'єкт та знайдений предмет землі.
+
 
 <a id="api-uo-waittargetself"></a>
 ### [UO.WaitTargetSelf](UO-Topic-targeting#uo-waittargetself)
 
 [Targeting](UO-Topic-targeting)
 
-Ставить поточного персонажа у чергу відповіді серверний приціл. Еквівалент WaitTargetObject("self").
+Готує відповідь на наступний серверний приціл через аліас self.
+
 
 <a id="api-uo-waittargettile"></a>
 ### [UO.WaitTargetTile](UO-Topic-targeting#uo-waittargettile)
 
 [Targeting](UO-Topic-targeting)
 
-Ставить координати тайла у чергу відповіді серверний приціл. Форма з одним аргументом приймає лише рядок 'lasttile'. Якщо останнього тайла немає, наступна автоматична відповідь скасовується. Форма x,y,z використовує graphic/type=0; Форма type, x, y, z дозволяє вказати графіку. Використовуйте дійсні координати карти та висоту; це команда вибору місцевості мишею.
+Готує координатну ціль із необов'язковою графікою тайлу.
+
 
 <a id="api-uo-waittargettype"></a>
 ### [UO.WaitTargetType](UO-Topic-targeting#uo-waittargettype)
 
 [Targeting](UO-Topic-targeting)
 
-Шукає предмет заданої графіки у рюкзаку, включаючи завантажений вміст вкладених контейнерів, та ставить знайдений serial у чергу target. Опущений color дорівнює - 1 ⟧ (будь-який колір). За відсутності предмета повідомляє про це та скасовує наступну автоматичну відповідь.
+Шукає річ graphic/hue та ставить його у чергу наступної мети.

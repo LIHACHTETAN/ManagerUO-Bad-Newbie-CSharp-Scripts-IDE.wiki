@@ -11,105 +11,120 @@
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+カスタム静的エントリをローカル スクリプト状態に追加します。数値 graphic は、パスファインダーによるローカル障害物チェックに使用されます。オブジェクトはサーバー上に作成されません。番号なしのテキストを使用した 2 つの引数の呼び出しでは、従来の値が保持され、パスファインダーに静的値が追加されません。
+
 
 <a id="api-uo-clearuserstatics"></a>
 ### [UO.ClearUserStatics](JA-UO-Topic-world-geometry#uo-clearuserstatics)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+すべてのユーザー静的ランタイム エントリとローカル静的マネージャー オブジェクトを削除します。
+
 
 <a id="api-uo-getlandscapetile"></a>
 ### [UO.GetLandscapeTile](JA-UO-Topic-world-geometry#uo-getlandscapetile)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+現在のカードの 1 つのセルのランドを読み取ります。
+
 
 <a id="api-uo-getlandtileat"></a>
 ### [UO.GetLandTileAt](JA-UO-Topic-world-geometry#uo-getlandtileat)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+選択したセルの拡張土地レコードを返します。
+
 
 <a id="api-uo-getlandtiledata"></a>
 ### [UO.GetLandTileData](JA-UO-Topic-world-geometry#uo-getlandtiledata)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+タイルデータから拡張土地参照​​レコードを読み取ります。
+
 
 <a id="api-uo-getstaticart"></a>
 ### [UO.GetStaticArt](JA-UO-Topic-world-geometry#uo-getstaticart)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Loads the requested static art from the active ClassicUO asset loaders (MUL/UOP), applies hue/partial-hue rules and encodes a complete 24-bit BMP byte array.
+インストールされている Ultima Online グラフィック ファイルから 1 つのグラフィック イメージを取得し、それを BMP 形式でメモリに返します。ゲーム リソース、アイコン サイズの確認、ピクセル カラーの読み取り、アイテムのカラー バージョンの比較に役立ちます。コマンド自体は、ウィンドウを開いたり、ファイルを保存したり、ワールド内のアイテムを検索したりしません。
+
 
 <a id="api-uo-getstatictileat"></a>
 ### [UO.GetStaticTileAt](JA-UO-Topic-world-geometry#uo-getstatictileat)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+選択したセルの地上 1 レコードの拡張レコードを返します。
+
 
 <a id="api-uo-getstatictiledata"></a>
 ### [UO.GetStaticTileData](JA-UO-Topic-world-geometry#uo-getstatictiledata)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+タイルデータから静的拡張参照エントリ graphic を読み取ります。
+
 
 <a id="api-uo-getstatictiles"></a>
 ### [UO.GetStaticTiles](JA-UO-Topic-world-geometry#uo-getstatictiles)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+現在のマップの 1 つのセルの地上のエントリを読み取ります。
+
 
 <a id="api-uo-gettileflags"></a>
 ### [UO.GetTileFlags](JA-UO-Topic-world-geometry#uo-gettileflags)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+プロパティ ビットマスク graphic をタイルデータ エントリから読み取ります。
+
 
 <a id="api-uo-gettileheight"></a>
 ### [UO.GetTileHeight](JA-UO-Topic-world-geometry#uo-gettileheight)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+tiledata エントリから高さ graphic を読み取ります。
+
 
 <a id="api-uo-gettilename"></a>
 ### [UO.GetTileName](JA-UO-Topic-world-geometry#uo-gettilename)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+tiledata エントリから名前 graphic を読み取ります。
+
 
 <a id="api-uo-gettilexym"></a>
 ### [UO.GetTileXYM](JA-UO-Topic-world-geometry#uo-gettilexym)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+現在ロードされているゲーム カードのセルのオブジェクト チェーンから、一致する graphic ID を読み取ります。
+
 
 <a id="api-uo-getuserstatic"></a>
 ### [UO.GetUserStatic](JA-UO-Topic-world-geometry#uo-getuserstatic)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+保存されたユーザー静的レコードを読み取ります。
+
 
 <a id="api-uo-getuserstatics"></a>
 ### [UO.GetUserStatics](JA-UO-Topic-world-geometry#uo-getuserstatics)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+状態を読み取ります。UserStatics。
+
 
 <a id="api-uo-infotile"></a>
 ### [UO.InfoTile](JA-UO-Topic-diagnostics-introspection#uo-infotile)
@@ -123,46 +138,52 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+セルの特性をローカル マップ データと照合してチェックします。
+
 
 <a id="api-uo-istreetile"></a>
 ### [UO.IsTreeTile](JA-UO-Topic-world-geometry-Part-2#uo-istreetile)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+セルの特性をローカル マップ データと照合してチェックします。
+
 
 <a id="api-uo-iswatertile"></a>
 ### [UO.IsWaterTile](JA-UO-Topic-world-geometry-Part-2#uo-iswatertile)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+セルの特性をローカル マップ データと照合してチェックします。
+
 
 <a id="api-uo-lasttile"></a>
 ### [UO.LastTile](JA-UO-Topic-targeting#uo-lasttile)
 
 [Targeting](JA-UO-Topic-targeting)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+最後に保存されたタイル ターゲットを読み取ります。
+
 
 <a id="api-uo-privategettile"></a>
 ### [UO.PrivateGetTile](JA-UO-Topic-world-geometry-Part-2#uo-privategettile)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+ローカル セル内の指定された範囲で最初の graphic を検索します。
+
 
 <a id="api-uo-readstaticsxy"></a>
 ### [UO.ReadStaticsXY](JA-UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+セル内の現在のカードのフラット静的レコードを読み取ります。
+
 
 <a id="api-uo-userstaticexists"></a>
 ### [UO.UserStaticExists](JA-UO-Topic-world-geometry-Part-2#uo-userstaticexists)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+ユーザーの静的レコードに ID が存在するかどうかを確認します。

@@ -68,4 +68,3 @@ UO.Print(counters["items"].ToString());
 `required` требует заполнить член при создании объекта. Инициализаторы объектов и коллекций не заменяют проверки допустимых игровых значений. Частичные типы `partial` объединяют несколько объявлений при компиляции одного проекта.
 
 Официальная документация: [Поля, свойства, индексаторы и модификаторы — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties).
-

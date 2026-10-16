@@ -2051,215 +2051,97 @@ public string GetEasyUO(InjectionValue number) => bridge.GetEasyUO(NumberConvers
 <a name="uo-getglobal"></a>
 ## UO.GetGlobal
 
-[Українська](UO-Topic-profiles-configuration#uo-getglobal) · [Русский](RU-UO-Topic-profiles-configuration#uo-getglobal) · [English](EN-UO-Topic-profiles-configuration#uo-getglobal) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-getglobal) · [Français](FR-UO-Topic-profiles-configuration#uo-getglobal) · [Italiano](IT-UO-Topic-profiles-configuration#uo-getglobal) · [Español](ES-UO-Topic-profiles-configuration#uo-getglobal) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-getglobal) · [日本語](JA-UO-Topic-profiles-configuration#uo-getglobal) · [한국어](KO-UO-Topic-profiles-configuration#uo-getglobal)
-
-<a name="uo-getglobal-c-signatures"></a>
-### C# signatures
+## C# signatures
 
 ```csharp
 string UO.GetGlobal(object? name);
 dynamic UO.GetGlobal(object? globalRegion, object? varName);
 ```
 
-<a name="uo-getglobal-parameters"></a>
+### Behavior and result
+
+SetGlobal and GetGlobal share one namespace across every script/profile, including separate Full Client and Client processes. Values are strings; an absent key returns "N/A". Keys are case sensitive; region overloads identify a region/name pair. Manager/Game Manager/CSharp/globals.json is read fresh under a process-shared lock and survives restart. Shared forms explicitly alias this same store.
+
 ### Parameters
 
-- `name` — Name in short form. Case is important: "Loot" and "loot" are different keys. This is not a file path.
-- `globalRegion` - GlobalRegion - custom area label, VarName - name inside it; both are converted to strings. In this form, the case of both parts is not important. The labels 0 and 1 are valid, but do NOT enable cross-profile sharing and do NOT select server storage. Do not use the U+001F control delimiter in these names.
-- `varName` - GlobalRegion - custom area label, VarName - name inside it; both are converted to strings. In this form, the case of both parts is not important. The labels 0 and 1 are valid, but do NOT enable cross-profile sharing and do NOT select server storage. Do not use the U+001F control delimiter in these names.
+- `globalRegion` — Namespace combined with the key name.
+- `name` — Case-sensitive shared key name.
+- `varName` — Case-sensitive shared key name.
 
+Each block is a complete standalone .csx. Replace demonstration serials, types and coordinates. Arguments follow the signature order; named C# arguments make their roles explicit.
+
+### Chat commands
+
+```text
+#getglobal team.target
+#get global team.message
+```
+
+### Complete C# examples
+
+Each block is a complete standalone .csx. Replace demonstration serials, types and coordinates. Arguments follow the signature order; named C# arguments make their roles explicit.
+
+### 1
+
+```csharp
+string value = UO.GetGlobal("team.target");
+UO.Print(value);
+```
+
+### 2
+
+```csharp
+string value = UO.GetGlobal("team.delay");
+if (int.TryParse(value, out int milliseconds))
+    UO.Print(milliseconds.ToString());
+```
+
+### 3
+
+```csharp
+UO.Print(Convert.ToString(UO.GetGlobal("team", "delay")));
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        string value = api.GetGlobal("team.target");
+        api.Print(value);
+    }
+}
+```
+
+### Internal calls
+
+```text
+CSharpGameApi.GetGlobal
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.RegisterClientApiCompatibility
+  -> InjectionScript.Runtime.State.Globals.GetGlobal
+```
+
+```text
+Globals -> SharedGlobalStore -> named mutex -> atomic JSON replacement
+```
+
+<a name="uo-getglobal-c-signatures"></a>
+<a name="uo-getglobal-parameters"></a>
 <a name="uo-getglobal-return-value"></a>
-### Return value
-
-Always string: GetGlobal(name) returns the stored string or "N/A" if the key is missing. GetGlobal(GlobalRegion, VarName) actually returns a string or "" if absent, although registered as object?. This is not bool or an automatically recovered number.
-
 <a name="uo-getglobal-behavior"></a>
-### Behavior
-
-- The short form and the region form are two independent stores in the current runtime state. SetGlobal("x", value) does not write to GetGlobal(0, "x"). The snapshot includes both stores, but the call itself does not save the file: writing to disk is done by the profile saving mechanism. The other profile does not automatically receive these values. Global var/variable declaration and GList are separate mechanisms.
-- The retained "N/A" (short form) and "" (regional form) are indistinguishable from the absence of one GetGlobal. For settings, select valid values ​​other than the absence marker, or create a separate presence key. Check the string first, then convert the number.
-- [UO.GetGlobal](EN-UO-Topic-profiles-configuration#uo-getglobal) · [UO.SetGlobal](EN-UO-Topic-profiles-configuration#uo-setglobal) · [UO.GListGet](EN-UO-Topic-profiles-configuration#uo-glistget)
-
 <a name="uo-getglobal-standalone-c-scripts"></a>
-### Standalone C# scripts
-
-Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
-
 <a name="uo-getglobal-simple-example"></a>
-#### Simple example
-
-Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
-
-The result of one call is printed in the journal. A number is not converted to `bool`; an array is displayed as its element count.
-
-```csharp
-var result = UO.GetGlobal("manual.delay");
-UO.Print("GetGlobal: " + Convert.ToString(result));
-```
-
 <a name="uo-getglobal-1-getglobal---1---direct-script"></a>
-#### 1. GetGlobal - 1 - direct script
-
-**Parameters and execution flow:**
-
-- Delay: manual.delay - name; 350/600 - milliseconds. GetGlobal reads the line, IsNumeric checks it before Val. UO.Wait pauses only this script. The example does not change the network speed.
-
-```csharp
-var text = UO.GetGlobal("manual.delay");
-var delayMs = 350;
-if (Truth(text != "N/A") && Truth(IsNumeric(text)))
-{
-    var parsed = Val(text);
-    if (Truth(parsed >= 50) && Truth(parsed <= 5000))
-    {
-        delayMs = checked((int)parsed);
-    }
-}
-await Delay(delayMs);
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-bool IsNumeric(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out _);
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-double Val(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var number) ? number : 0;
-```
-
 <a name="uo-getglobal-2-getglobal--2--script-function"></a>
-#### 2. GetGlobal — 2 — script function
-
-**Parameters and execution flow:**
-
-- Mode: manual and gather - different area labels; mode - key. Reading MANUAL/MODE finds manual/mode. Only hide mode triggers the Hiding skill; SetGlobal itself does nothing in the game.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.SetGlobal("manual", "mode", "hide");
-    UO.SetGlobal("gather", "mode", "idle");
-    var mode = UO.GetGlobal("MANUAL", "MODE");
-    if (Truth(mode == "hide"))
-    {
-        UO.UseSkill("Hiding");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
 <a name="uo-getglobal-3-getglobal---3---scenario-class"></a>
-#### 3. GetGlobal - 3 - scenario class
-
-**Parameters and execution flow:**
-
-- ReadDelay(name, fallback) is shown in full: returns spare 350 ms for missing, non-numeric, or outside the range 50–5000 setting. The cycle is limited to three waiting attempts, not infinite.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        for (int attempt = (int)(1); attempt <= 3; attempt += (int)(1))
-        {
-            await Delay(ReadDelay("manual.delay", 350));
-        }
-
-        return null;
-    }
-
-    dynamic ReadDelay(dynamic name, dynamic fallback)
-    {
-        var text = UO.GetGlobal(name);
-        if (Truth(text == "N/A"))
-        {
-            return fallback;
-        }
-
-        if (!(Truth(IsNumeric(text))))
-        {
-            return fallback;
-        }
-
-        var value = Val(text);
-        if (Truth(value < 50) || Truth(value > 5000))
-        {
-            return fallback;
-        }
-
-        return value;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool IsNumeric(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out _);
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-    double Val(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var number) ? number : 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getglobal-command-implementation"></a>
-### Command implementation
-
-C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
-
 <a name="uo-getglobal-uogetglobalname--uogetglobalstring"></a>
-#### `UO.GetGlobal(name)` — `UO.GetGlobal(String)`
-
-**Parameters:** `name` (String)
-
-**Result:** `string` / `String`.
-
-**During a call:**
-- [`InjectionScript.Runtime.State.Globals.GetGlobal`](EN-Runtime-Helpers-6#helper-61d113cb989c02d8).
-
-Internal implementation code; this is not a standalone script.
-
-```csharp INTERNALIMPLEMENTATION
-public string GetGlobal(string name)
-        {
-            lock (globalsLock)
-                return globals.TryGetValue(name, out var value) ? value : "N/A";
-        }
-```
-
 <a name="uo-getglobal-uogetglobalglobalregion-varname--uogetglobalanyany"></a>
-#### `UO.GetGlobal(globalRegion, varName)` — `UO.GetGlobal(Any,Any)`
-
-**Parameters:** `globalRegion` (Any), `varName` (Any)
-
-**Result:** `dynamic` / `Any`.
-
-**During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-A#helper-a666d9f923c5829a).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
-
-Internal implementation code; this is not a standalone script.
-
-```csharp INTERNALIMPLEMENTATION
-case "getglobal":
-
-                    return new InjectionValue(state.GlobalVariables.TryGetValue(Text(0) + "\u001F" + Text(1), out string globalValue)
-
-                        ? globalValue : string.Empty);
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -3935,249 +3817,101 @@ public void SetEasyUO(InjectionValue number, InjectionValue value)
 <a name="uo-setglobal"></a>
 ## UO.SetGlobal
 
-[Українська](UO-Topic-profiles-configuration#uo-setglobal) · [Русский](RU-UO-Topic-profiles-configuration#uo-setglobal) · [English](EN-UO-Topic-profiles-configuration#uo-setglobal) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-setglobal) · [Français](FR-UO-Topic-profiles-configuration#uo-setglobal) · [Italiano](IT-UO-Topic-profiles-configuration#uo-setglobal) · [Español](ES-UO-Topic-profiles-configuration#uo-setglobal) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-setglobal) · [日本語](JA-UO-Topic-profiles-configuration#uo-setglobal) · [한국어](KO-UO-Topic-profiles-configuration#uo-setglobal)
-
-<a name="uo-setglobal-c-signatures"></a>
-### C# signatures
+## C# signatures
 
 ```csharp
 void UO.SetGlobal(object? name, object? value);
 void UO.SetGlobal(object? globalRegion, object? varName, object? varValue);
 ```
 
-Writes a named script setting for later reading via UO.GetGlobal. A repeated entry replaces the value of the same key.
+### Behavior and result
 
-<a name="uo-setglobal-parameters"></a>
+SetGlobal and GetGlobal share one namespace across every script/profile, including separate Full Client and Client processes. Values are strings; an absent key returns "N/A". Keys are case sensitive; region overloads identify a region/name pair. Manager/Game Manager/CSharp/globals.json is read fresh under a process-shared lock and survives restart. Shared forms explicitly alias this same store.
+
 ### Parameters
 
-- `name` — Name in short form. Case is important: "Loot" and "loot" are different keys. This is not a file path.
-- `globalRegion` - GlobalRegion - custom area label, VarName - name inside it; both are converted to strings. In this form, the case of both parts is not important. The labels 0 and 1 are valid, but do NOT enable cross-profile sharing and do NOT select server storage. Do not use the U+001F control delimiter in these names.
-- `varName` - GlobalRegion - custom area label, VarName - name inside it; both are converted to strings. In this form, the case of both parts is not important. The labels 0 and 1 are valid, but do NOT enable cross-profile sharing and do NOT select server storage. Do not use the U+001F control delimiter in these names.
+- `globalRegion` — Namespace combined with the key name.
+- `name` — Case-sensitive shared key name.
+- `value` — Value stored as text.
+- `varName` — Case-sensitive shared key name.
+- `varValue` — Value stored as text.
 
+Each block is a complete standalone .csx. Replace demonstration serials, types and coordinates. Arguments follow the signature order; named C# arguments make their roles explicit.
+
+### Chat commands
+
+```text
+#setglobal team.target 0x40001234
+#set global team.message Привіт усім
+```
+
+### Complete C# examples
+
+Each block is a complete standalone .csx. Replace demonstration serials, types and coordinates. Arguments follow the signature order; named C# arguments make their roles explicit.
+
+### 1
+
+```csharp
+UO.SetGlobal("team.target", 0x40001234);
+UO.Print(UO.GetGlobal("team.target"));
+```
+
+### 2
+
+```csharp
+UO.SetGlobal("team.message", "Привіт");
+UO.Print(UO.GetGlobal("team.message"));
+```
+
+### 3
+
+```csharp
+UO.SetGlobal("team", "delay", "350");
+UO.Print(Convert.ToString(UO.GetGlobal("team", "delay")));
+```
+
+### 4
+
+```csharp
+new CommandSample().Execute(UO);
+
+sealed class CommandSample
+{
+    public void Execute(global::ClassicUO.CSharp.CSharpGameApi api)
+    {
+        api.SetGlobal("team.target", 0x40001234);
+        api.Print(api.GetGlobal("team.target"));
+    }
+}
+```
+
+### Internal calls
+
+```text
+CSharpGameApi.SetGlobal
+  -> CSharpScriptGlobals
+  -> InjectionScript.Runtime.InjectionApiUO.RegisterClientApiCompatibility
+  -> InjectionScript.Runtime.State.Globals.SetGlobal
+```
+
+```text
+Globals -> SharedGlobalStore -> named mutex -> atomic JSON replacement
+```
+
+<a name="uo-setglobal-c-signatures"></a>
+<a name="uo-setglobal-parameters"></a>
 <a name="uo-setglobal-return-value"></a>
-### Return value
-
-void - no return value. Call as a separate line, without assigning the result and comparing with true.
-
 <a name="uo-setglobal-behavior"></a>
-### Behavior
-
-- The short form and the region form are two independent stores in the current runtime state. SetGlobal("x", value) does not write to GetGlobal(0, "x"). The snapshot includes both stores, but the call itself does not save the file: writing to disk is done by the profile saving mechanism. The other profile does not automatically receive these values. Global var/variable declaration and GList are separate mechanisms.
-- The retained "N/A" (short form) and "" (regional form) are indistinguishable from the absence of one GetGlobal. For settings, select valid values ​​other than the absence marker, or create a separate presence key. Check the string first, then convert the number.
-- [UO.GetGlobal](EN-UO-Topic-profiles-configuration#uo-getglobal) · [UO.SetGlobal](EN-UO-Topic-profiles-configuration#uo-setglobal) · [UO.GListGet](EN-UO-Topic-profiles-configuration#uo-glistget)
-- In a regular client host, this state data is taken from the GetPersistentState manager and is common to scripts/chat/macros of the same world/profile, and does not belong to one script. Another process or an apparently separate InjectionRuntimeState has a different state. Loading/clearing a profile can replace it; saved serial are still checked against the loaded world.
-
 <a name="uo-setglobal-standalone-c-scripts"></a>
-### Standalone C# scripts
-
-Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
-
 <a name="uo-setglobal-simple-example"></a>
-#### Simple example
-
-Run this code as a separate `.csx` file. Arguments appear directly in the call; replace demonstration names, serials and addresses with your own.
-
-The command is a separate statement. The message before it marks the start of the call; it does not confirm a server action.
-
-```csharp
-UO.Print("Calling UO.SetGlobal");
-UO.SetGlobal("manual.delay", 350);
-```
-
 <a name="uo-setglobal-1-setglobal---1---direct-script"></a>
-#### 1. SetGlobal - 1 - direct script
-
-**Parameters and execution flow:**
-
-- Delay: manual.delay - name; 350/600 - milliseconds. GetGlobal reads the line, IsNumeric checks it before Val. UO.Wait pauses only this script. The example does not change the network speed.
-
-```csharp
-UO.SetGlobal("manual.delay", 350);
-UO.SetGlobal("manual.delay", 600);
-var text = UO.GetGlobal("manual.delay");
-if (Truth(IsNumeric(text)))
-{
-    await Delay(Val(text));
-}
-
-Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-bool IsNumeric(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out _);
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-double Val(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var number) ? number : 0;
-```
-
 <a name="uo-setglobal-2-setglobal--2--script-function"></a>
-#### 2. SetGlobal — 2 — script function
-
-**Parameters and execution flow:**
-
-- Mode: manual and gather - different area labels; mode - key. Reading MANUAL/MODE finds manual/mode. Only hide mode triggers the Hiding skill; SetGlobal itself does nothing in the game.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.SetGlobal("manual", "mode", "idle");
-    UO.SetGlobal("gather", "mode", "hide");
-    UO.SetGlobal("MANUAL", "MODE", "hide");
-    if (Truth(UO.GetGlobal("manual", "mode") == "hide"))
-    {
-        UO.UseSkill("Hiding");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
 <a name="uo-setglobal-3-setglobal---3---scenario-class"></a>
-#### 3. SetGlobal - 3 - scenario class
-
-**Parameters and execution flow:**
-
-- ReadDelay(name, fallback) is shown in full: returns spare 350 ms for missing, non-numeric, or outside the range 50–5000 setting. The cycle is limited to three waiting attempts, not infinite.
-
-```csharp
-return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-    async public Task<object?> RunScenarioAsync()
-    {
-        UO.SetGlobal("manual.delay", "invalid");
-        for (int attempt = (int)(1); attempt <= 3; attempt += (int)(1))
-        {
-            await Delay(ReadDelay("manual.delay", 350));
-        }
-
-        return null;
-    }
-
-    dynamic ReadDelay(dynamic name, dynamic fallback)
-    {
-        var text = UO.GetGlobal(name);
-        if (Truth(text == "N/A"))
-        {
-            return fallback;
-        }
-
-        if (!(Truth(IsNumeric(text))))
-        {
-            return fallback;
-        }
-
-        var value = Val(text);
-        if (Truth(value < 50) || Truth(value > 5000))
-        {
-            return fallback;
-        }
-
-        return value;
-    }
-
-    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
-    bool IsNumeric(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out _);
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-    double Val(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var number) ? number : 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-setglobal-command-implementation"></a>
-### Command implementation
-
-C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use bool only where the signature returns bool.
-
 <a name="uo-setglobal-uosetglobalname-value--uosetglobalstringdecimal"></a>
-#### `UO.SetGlobal(name, value)` — `UO.SetGlobal(String,Decimal)`
-
-**Parameters:** `name` (String), `value` (Decimal/Integer/String)
-
-**Result:** `void` / `Unit`.
-
-**During a call:**
-- [`InjectionScript.Runtime.State.Globals.SetGlobal`](EN-Runtime-Helpers-9#helper-98cdec48a161e9fc).
-- [`InjectionScript.Runtime.State.Globals.SetGlobal`](EN-Runtime-Helpers-E#helper-e96b85587a5d39f9): `SetGlobal(name, value.ToString())`.
-
-Internal implementation code; this is not a standalone script.
-
-```csharp INTERNALIMPLEMENTATION
-public void SetGlobal(string name, double value) => SetGlobal(name, value.ToString());
-```
-
 <a name="uo-setglobal-uosetglobalname-value--uosetglobalstringinteger"></a>
-#### `UO.SetGlobal(name, value)` — `UO.SetGlobal(String,Integer)`
-
-**Parameters:** `name` (String), `value` (Decimal/Integer/String)
-
-**Result:** `void` / `Unit`.
-
-**During a call:**
-- [`InjectionScript.Runtime.State.Globals.SetGlobal`](EN-Runtime-Helpers-8#helper-8e4e8203568b126e).
-- [`InjectionScript.Runtime.State.Globals.SetGlobal`](EN-Runtime-Helpers-E#helper-e96b85587a5d39f9): `SetGlobal(name, value.ToString())`.
-
-Internal implementation code; this is not a standalone script.
-
-```csharp INTERNALIMPLEMENTATION
-public void SetGlobal(string name, int value) => SetGlobal(name, value.ToString());
-```
-
 <a name="uo-setglobal-uosetglobalname-value--uosetglobalstringstring"></a>
-#### `UO.SetGlobal(name, value)` — `UO.SetGlobal(String,String)`
-
-**Parameters:** `name` (String), `value` (Decimal/Integer/String)
-
-**Result:** `void` / `Unit`.
-
-**During a call:**
-- [`InjectionScript.Runtime.State.Globals.SetGlobal`](EN-Runtime-Helpers-E#helper-e96b85587a5d39f9).
-
-Internal implementation code; this is not a standalone script.
-
-```csharp INTERNALIMPLEMENTATION
-public void SetGlobal(string name, string value)
-        {
-            lock (globalsLock)
-                globals[name] = value;
-        }
-```
-
 <a name="uo-setglobal-uosetglobalglobalregion-varname-varvalue--uosetglobalanyanyany"></a>
-#### `UO.SetGlobal(globalRegion, varName, varValue)` — `UO.SetGlobal(Any,Any,Any)`
-
-**Parameters:** `globalRegion` (Any), `varName` (Any), `varValue` (Any)
-
-**Result:** `void` / `Unit`.
-
-**During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-F#helper-fdb48d3c8e2796ee).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
-
-Internal implementation code; this is not a standalone script.
-
-```csharp INTERNALIMPLEMENTATION
-case "setglobal":
-
-                    state.GlobalVariables[Text(0) + "\u001F" + Text(1)] = Text(2);
-
-                    return InjectionValue.Unit;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 

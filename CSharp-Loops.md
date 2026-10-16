@@ -65,4 +65,3 @@ do
 Нескінченні фонові сценарії повинні мати зрозумілу умову зупинки та очікування, коли очікують на зовнішній стан. `goto` існує в мові, але звичайні цикли та методи зазвичай ясніше.
 
 Офіційна документація: [Цикли, break, continue та return - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements).
-

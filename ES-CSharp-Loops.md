@@ -65,4 +65,3 @@ do
 Los scripts en segundo plano infinitos deben tener una condición clara de parada y espera cuando se espera un estado externo. `goto` existe en el lenguaje, pero los bucles y métodos regulares suelen ser más claros.
 
 Documentación oficial: [Bucles, pausas, continuar y regresar - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements).
-

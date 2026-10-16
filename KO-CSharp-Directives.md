@@ -53,4 +53,3 @@ UO.Print("Regular configuration");
 C#의 최신 기능 중에서 원시 문자열, 컬렉션 표현식, 기본 생성자, 목록 패턴, `required`, 고급 참조 기능, `field`을 사용한 확장 및 속성이 중요합니다. 특정 버전의 정확한 용어를 보려면 해당 언어의 공식 역사를 사용하세요. 미리보기 기능은 별도의 프로젝트 매개변수로 활성화됩니다.
 
 공식 문서: [지시문, 언어 버전 및 컴파일 옵션 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/preprocessor-directives).
-

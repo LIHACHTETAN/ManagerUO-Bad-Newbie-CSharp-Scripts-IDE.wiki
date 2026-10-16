@@ -18,46 +18,52 @@ Solicita a Windows/SDL que traiga la ventana del cliente actual al frente. No ha
 
 [Multis y Casas](ES-UO-Topic-multis-houses)
 
-Reads the actual loaded ClassicUO multi/house component collection. Each returned component is a C# array with this layout:
+Lee registros de un componente de una casa.
+
 
 <a id="api-uo-getmultipartsatposition"></a>
 ### [UO.GetMultiPartsAtPosition](ES-UO-Topic-multis-houses#uo-getmultipartsatposition)
 
 [Multis y Casas](ES-UO-Topic-multis-houses)
 
-Busca cada casa/multi ClassicUO actualmente cargada y devuelve los componentes ubicados en el mosaico world solicitado. Cada componente utiliza el mismo diseño que `GetMultiAllParts`:
+Lee los componentes de las casas en la celda mundial especificada.
+
 
 <a id="api-uo-getmultis"></a>
 ### [UO.GetMultis](ES-UO-Topic-multis-houses#uo-getmultis)
 
 [Multis y Casas](ES-UO-Topic-multis-houses)
 
-Devuelve una matriz serial de objetos del mundo cargados para los cuales el cliente define IsHouse. Se trata de una matriz de identificadores numéricos, no de entradas Pascal TMultiItem. Para componentes múltiples específicos, utilice GetMultiAllParts.
+Lista de objetos cargados reconocidos por el cliente como home/multi.
+
 
 <a id="api-uo-getworldcell"></a>
 ### [UO.GetWorldCell](ES-UO-Topic-world-geometry#uo-getworldcell)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 
-Devuelve una serie de registros de elementos terrestres, estáticos y cargados del mundo en las celdas x,y. Sin mapa, se utiliza el mapa actual. Cada entrada describe el tipo de capa, serial, graphic, las coordenadas, el color y las propiedades de los datos del mosaico; es una matriz de registros, no una cadena serial.
+Lee registros terrestres extendidos, registros aéreos y elementos mundiales cargados en el área seleccionada.
+
 
 <a id="api-uo-getworlditems"></a>
 ### [UO.GetWorldItems](ES-UO-Topic-search-Part-2#uo-getworlditems)
 
 [Buscar](ES-UO-Topic-search)
 
-Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
+Devuelve una matriz ID de elementos del mundo o el contenedor seleccionado.
+
 
 <a id="api-uo-isworldcellpassable"></a>
 ### [UO.IsWorldCellPassable](ES-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 
-Evaluates passability against the currently loaded world/map data and uses the destination Z input in the passability result/fallback semantics.
+Comprueba una transición a una celda del mundo adyacente y devuelve la bandera transitable junto con la altura.
+
 
 <a id="api-uo-useworldobject"></a>
 ### [UO.UseWorldObject](ES-UO-Topic-items-Part-2#uo-useworldobject)
 
 [Objetos](ES-UO-Topic-items)
 
-Resuelve serial o el nombre guardado, luego aplica el objeto mediante UseObject (doble clic). UseWorldObject es un alias de UserObject. Esta no es la creación de un nuevo objeto mundial.
+Habilita serialOrName hasta GetObject y llama a UseObject. El nombre de la cadena es un alias de objeto, no el nombre graphic/type.

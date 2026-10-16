@@ -57,4 +57,3 @@ UO.Print(queue.Dequeue());
 適切なアルゴリズムを使用せずに、`foreach` 中に通常のコレクションを変更しないでください。スレッドの同時操作のために、別個の同時コレクションがあります。独自にゲーム操作をスレッドセーフにするわけではありません。
 
 公式ドキュメント: [リスト、辞書、HashSet、キューとスタック - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/collections)。
-

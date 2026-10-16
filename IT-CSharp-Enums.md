@@ -48,4 +48,3 @@ UO.Print($"Enabled={enabled}, health={checkHealth}");
 Per l'interfaccia, utilizzare nomi di stato chiari. Il valore `Completed` descrive lo stato del tuo algoritmo e non conferma automaticamente la risposta del server di gioco.
 
 Documentazione ufficiale: [Enumerazioni e flag di bit - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum).
-

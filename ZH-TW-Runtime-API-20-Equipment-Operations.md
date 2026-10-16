@@ -11,98 +11,112 @@
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+恢復先前儲存的命名服裝套裝。
+
 
 <a id="api-uo-dresssavedset"></a>
 ### [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+恢復不帶名字叫UO.SetDress()保存的一套衣服。
+
 
 <a id="api-uo-dressspeed"></a>
 ### [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+讀取或設定目前運轉時間中穿衣/脫衣操作之間的暫停。有助于避免针对服务器规则过快地发送一系列操作。
+
 
 <a id="api-uo-equip"></a>
 ### [UO.Equip](ZH-TW-UO-Topic-character#uo-equip)
 
 [人物](ZH-TW-UO-Topic-character)
 
-在移動物品之前會檢查圖層，並且必須與物品的實際裝備圖層相符。不合適的物體將不會被拾取。
+將所選項目裝備到角色的指定層。
+
 
 <a id="api-uo-equipdressset"></a>
 ### [UO.EquipDressSet](ZH-TW-UO-Topic-character#uo-equipdressset)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Applies the saved compatibility dress set using the current C# equip route and configured dress speed. The command no longer returns unconditional `true` when no dress set exists.
+備用名稱DressSavedSet：恢復同一套未命名的衣服。
+
 
 <a id="api-uo-equipitems"></a>
 ### [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+裝備一個物品或一組物品。每個物品的層數由其可穿戴數據決定，因此該物品可以從背包中攜帶。
+
 
 <a id="api-uo-equiplastweapon"></a>
 ### [UO.EquipLastWeapon](ZH-TW-UO-Topic-character#uo-equiplastweapon)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+請求重新裝備上次保存的右手和左手物品。
+
 
 <a id="api-uo-equipt"></a>
 ### [UO.EquipT](ZH-TW-UO-Topic-character#uo-equipt)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Finds the first matching item type in the backpack and equips it. With a named/string layer the general C# overload performs the action and returns Unit. With two exact int arguments the legacy Equipt compatibility overload returns 1 on successful equip and 0 when no item is found or equip fails.
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+
 
 <a id="api-uo-getequipment"></a>
 ### [UO.GetEquipment](ZH-TW-UO-Topic-character-Part-2#uo-getequipment)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+讀取非零物件層上的設備清單。
+
 
 <a id="api-uo-getlayer"></a>
 ### [UO.GetLayer](ZH-TW-UO-Topic-items#uo-getlayer)
 
 [物品](ZH-TW-UO-Topic-items)
 
-傳回ObjID物件所在的設備層。
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+
 
 <a id="api-uo-getlayercount"></a>
 ### [UO.GetLayerCount](ZH-TW-UO-Topic-world-geometry#uo-getlayercount)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
-返回世界上指定地圖位置（X，Y）的靜態圖層數 WorldNum .
+計算一個單元格中的非地球幾何記錄。
+
 
 <a id="api-uo-getplayerstatustext"></a>
 ### [UO.GetPlayerStatusText](ZH-TW-UO-Topic-character-Part-2#uo-getplayerstatustext)
 
 [人物](ZH-TW-UO-Topic-character)
 
-傳回帶有 ObjID 的移動狀態字串。
+產生物件名稱和健康狀況的簡短文字。
+
 
 <a id="api-uo-gettilelayer"></a>
 ### [UO.GetTileLayer](ZH-TW-UO-Topic-world-geometry#uo-gettilelayer)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+從tiledata條目中讀取設備層編號。
+
 
 <a id="api-uo-objatlayer"></a>
 ### [UO.ObjAtLayer](ZH-TW-UO-Topic-character-Part-4#uo-objatlayer)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Looks up the item occupying the requested equipment layer. The direct C# compatibility return is deliberately dynamic: 0 when empty, otherwise a hex serial string.
+尋找您自己角色裝備的指定層上的物品。
+
 
 <a id="api-uo-objatlayerex"></a>
 ### [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex)
@@ -116,46 +130,52 @@ Looks up the item occupying the requested equipment layer. The direct C# compati
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+記住目前穿著的衣服和盔甲以供後續修復。
+
 
 <a id="api-uo-setdressspeed"></a>
 ### [UO.SetDressSpeed](ZH-TW-UO-Topic-character-Part-4#uo-setdressspeed)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+在換衣服請求之間設定暫停。
+
 
 <a id="api-uo-undress"></a>
 ### [UO.Undress](ZH-TW-UO-Topic-character-Part-5#uo-undress)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+從3,4,5,6,7,8,10,12,13,14,17,18,19,20,22,23,24層移除衣服和盔甲。手、頭髮、鬍鬚、背包、坐騎和銀行不受影響。
+
 
 <a id="api-uo-unequip"></a>
 ### [UO.Unequip](ZH-TW-UO-Topic-character-Part-5#uo-unequip)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+將他的物品從指定層移除到他自己的背包中。
+
 
 <a id="api-uo-unequipitems"></a>
 ### [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+將列出的個人物品放入背包中。別人的物品的ID不會從同一層中刪除你的物品。
+
 
 <a id="api-uo-unsetdress"></a>
 ### [UO.UnsetDress](ZH-TW-UO-Topic-character-Part-5#uo-unsetdress)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+刪除一組指定衣服的條目而不刪除該項目。
+
 
 <a id="api-uo-wearitem"></a>
 ### [UO.WearItem](ZH-TW-UO-Topic-character-Part-5#uo-wearitem)
 
 [人物](ZH-TW-UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+將所選項目裝備到角色的編號圖層。

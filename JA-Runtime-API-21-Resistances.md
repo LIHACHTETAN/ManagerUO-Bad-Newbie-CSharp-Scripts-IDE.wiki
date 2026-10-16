@@ -11,137 +11,156 @@
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド「冷気」を読み取ります。
+
 
 <a id="api-uo-energyresist"></a>
 ### [UO.EnergyResist](JA-UO-Topic-character#uo-energyresist)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド、つまりエネルギーを読み取ります。
+
 
 <a id="api-uo-fireresist"></a>
 ### [UO.FireResist](JA-UO-Topic-character#uo-fireresist)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド (火) を読み取ります。
+
 
 <a id="api-uo-getcoldresist"></a>
 ### [UO.GetColdResist](JA-UO-Topic-character#uo-getcoldresist)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド「冷気」を読み取ります。
+
 
 <a id="api-uo-getenergyresist"></a>
 ### [UO.GetEnergyResist](JA-UO-Topic-character#uo-getenergyresist)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド、つまりエネルギーを読み取ります。
+
 
 <a id="api-uo-getfireresist"></a>
 ### [UO.GetFireResist](JA-UO-Topic-character-Part-2#uo-getfireresist)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド (火) を読み取ります。
+
 
 <a id="api-uo-getphysicalresist"></a>
 ### [UO.GetPhysicalResist](JA-UO-Topic-character-Part-2#uo-getphysicalresist)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド (物理的な鎧/抵抗) を読み取ります。
+
 
 <a id="api-uo-getpoisonresist"></a>
 ### [UO.GetPoisonResist](JA-UO-Topic-character-Part-2#uo-getpoisonresist)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド「毒」を読み取ります。
+
 
 <a id="api-uo-getresistcold"></a>
 ### [UO.GetResistCold](JA-UO-Topic-character-Part-2#uo-getresistcold)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド「冷気」を読み取ります。
+
 
 <a id="api-uo-getresistenergy"></a>
 ### [UO.GetResistEnergy](JA-UO-Topic-character-Part-2#uo-getresistenergy)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド、つまりエネルギーを読み取ります。
+
 
 <a id="api-uo-getresistfire"></a>
 ### [UO.GetResistFire](JA-UO-Topic-character-Part-2#uo-getresistfire)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド (火) を読み取ります。
+
 
 <a id="api-uo-getresistphysical"></a>
 ### [UO.GetResistPhysical](JA-UO-Topic-character-Part-2#uo-getresistphysical)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド (物理的な鎧/抵抗) を読み取ります。
+
 
 <a id="api-uo-getresistpoison"></a>
 ### [UO.GetResistPoison](JA-UO-Topic-character-Part-2#uo-getresistpoison)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド「毒」を読み取ります。
+
 
 <a id="api-uo-physicalresist"></a>
 ### [UO.PhysicalResist](JA-UO-Topic-character-Part-4#uo-physicalresist)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド (物理的な鎧/抵抗) を読み取ります。
+
 
 <a id="api-uo-poisonresist"></a>
 ### [UO.PoisonResist](JA-UO-Topic-character-Part-4#uo-poisonresist)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド「毒」を読み取ります。
+
 
 <a id="api-uo-resistcold"></a>
 ### [UO.ResistCold](JA-UO-Topic-character-Part-4#uo-resistcold)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド「冷気」を読み取ります。
+
 
 <a id="api-uo-resistenergy"></a>
 ### [UO.ResistEnergy](JA-UO-Topic-character-Part-4#uo-resistenergy)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド、つまりエネルギーを読み取ります。
+
 
 <a id="api-uo-resistfire"></a>
 ### [UO.ResistFire](JA-UO-Topic-character-Part-4#uo-resistfire)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド (火) を読み取ります。
+
 
 <a id="api-uo-resistphysical"></a>
 ### [UO.ResistPhysical](JA-UO-Topic-character-Part-4#uo-resistphysical)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド (物理的な鎧/抵抗) を読み取ります。
+
 
 <a id="api-uo-resistpoison"></a>
 ### [UO.ResistPoison](JA-UO-Topic-character-Part-4#uo-resistpoison)
 
 [キャラクター](JA-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+現在のキャラクターの抵抗フィールド「毒」を読み取ります。

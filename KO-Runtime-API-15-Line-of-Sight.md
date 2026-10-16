@@ -11,11 +11,12 @@
 
 [Client UI](KO-UO-Topic-client-ui)
 
-Closes a supported ClassicUO client window matching UIWindowType and ID. The bridge maps 0 to PaperDollGump, 1 to StatusGumpBase, 2 to ProfileGump, and 3 to ContainerGump; unsupported type values match null.
+특정 개체에 대해 지정된 유형의 로컬 클라이언트 창을 닫습니다. 예를 들어, 캐릭터의 종이 인형, 상태, 배낭 창 등을 제거할 수 있습니다. 이 명령은 게임 클라이언트를 닫지 않으며 서버 검프 버튼에 응답하지 않습니다.
+
 
 <a id="api-uo-closehandle"></a>
 ### [UO.CloseHandle](KO-UO-Topic-client-ui#uo-closehandle)
 
 [Client UI](KO-UO-Topic-client-ui)
 
-Ultima 클라이언트 창 Online을 닫습니다.
+Client.Game.Exit를 통해 현재 클라이언트 애플리케이션을 종료하도록 요청합니다.

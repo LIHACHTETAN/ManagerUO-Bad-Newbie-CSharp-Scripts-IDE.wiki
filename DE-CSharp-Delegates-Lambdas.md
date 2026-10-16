@@ -47,4 +47,3 @@ UO.Print($"Count={count}");
 Eine Methode kann als Methodengruppe übergeben werden, wenn ihre Signatur mit dem Delegaten übereinstimmt. `static`-lambda erfasst keinen lokalen Kontext. Verwenden Sie für ein von einer Aufgabe zurückgegebenes Lambda `Func<Task>` oder `Func<T,Task>` und warten Sie auf die Aufgabe. `async void` wird Ereignishandlern überlassen, die `void` benötigen.
 
 Offizielle Dokumentation: [Delegierte, Lambdas und Abschlüsse – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions).
-

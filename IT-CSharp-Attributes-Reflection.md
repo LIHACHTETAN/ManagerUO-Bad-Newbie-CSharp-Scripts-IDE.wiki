@@ -52,4 +52,3 @@ UO.Print($"{value.Name}: {value.Amount}");
 La riflessione e la dinamica non forniscono l'accesso ai dati di gioco che il client non ha ricevuto. Quando si chiama un membro sconosciuto tramite dinamico, si verifica un errore in fase di runtime; il codice digitato normale spesso lo rileva prima dell'esecuzione.
 
 Documentazione ufficiale: [Attributi, riflessione e dinamica - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/).
-

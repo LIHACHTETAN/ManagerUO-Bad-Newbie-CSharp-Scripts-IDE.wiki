@@ -47,3 +47,6 @@ In ordinary `.cs` or `.csproj` code, `Main` or top-level statements take precede
 <!-- SHARED_CSHARP_SESSION -->
 
 Client and Full_Client include C# scripts and AutoLoad and share a session with Manager. Closing and reopening the game window preserves the connection and running scripts. The embedded C# Scripts IDE is available in Full_Client. In Client, manage scripts through Manager and Macros; enable or disable C# and AutoLoad in Bad Newbie.
+
+
+[Info / Hide / Mount / Global](EN-Information-and-Shared-Globals)

@@ -1,4 +1,4 @@
-[uk](Runtime-Helpers-F) · [ru](RU-Runtime-Helpers-F) · [en](EN-Runtime-Helpers-F) · [de](DE-Runtime-Helpers-F) · [fr](FR-Runtime-Helpers-F) · [it](IT-Runtime-Helpers-F) · [es](ES-Runtime-Helpers-F) · [zh-tw](ZH-TW-Runtime-Helpers-F) · [ja](JA-Runtime-Helpers-F) · [ko](KO-Runtime-Helpers-F)
+[Українська](Runtime-Helpers-F) · [Русский](RU-Runtime-Helpers-F) · [English](EN-Runtime-Helpers-F) · [Deutsch](DE-Runtime-Helpers-F) · [Français](FR-Runtime-Helpers-F) · [Italiano](IT-Runtime-Helpers-F) · [Español](ES-Runtime-Helpers-F) · [繁體中文](ZH-TW-Runtime-Helpers-F) · [日本語](JA-Runtime-Helpers-F) · [한국어](KO-Runtime-Helpers-F)
 
 # 補助関数 F
 
@@ -136,7 +136,7 @@ public static void ChangeSkillLockStatus(ushort skillindex, byte lockstate)
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:623`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:628`.
 
 `public int CircleTrans()`
 
@@ -163,7 +163,7 @@ public int CircleTrans() => Invoke(() => ProfileManager.CurrentProfile?.UseCircl
 
 **引数:** `id`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2840`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3045`.
 
 `public void CloseClientGump(int id)`
 
@@ -197,7 +197,7 @@ public void CloseClientGump(int id) => Invoke(() =>
 
 **引数:** `control`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3951`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4197`.
 
 `private static int ControlButtonId(Control control)`
 
@@ -218,7 +218,7 @@ private static int ControlButtonId(Control control) => control is Button b ? b.B
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1924`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2129`.
 
 `public void DeleteJournal()`
 
@@ -255,7 +255,7 @@ public void DeleteJournal() => Invoke(() =>
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:152`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:157`.
 
 `public int Dexterity`
 
@@ -282,7 +282,7 @@ public int Dexterity => Invoke(() => _world.Player is { IsDestroyed: false } pla
 
 **引数:** `index`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2815`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3020`.
 
 `public int GetGumpId(int index)`
 
@@ -310,7 +310,7 @@ public int GetGumpId(int index) => Invoke(() => (int)(ServerGumpsUnsafe().Elemen
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2707`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2912`.
 
 `public int[] GetIgnoreList()`
 
@@ -333,7 +333,7 @@ public int[] GetIgnoreList() => State.IgnoredSerials.OrderBy(serial => serial).T
 
 **引数:** `id`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:236`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:241`.
 
 `public int GetMaxStamina(int id)`
 
@@ -361,7 +361,7 @@ public int GetMaxStamina(int id) => Invoke(() => (_world.Get(unchecked((uint)id)
 
 **引数:** `timeoutMs`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:339`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:344`.
 
 `public int GetPing(int timeoutMs)`
 
@@ -389,7 +389,7 @@ public int GetPing(int timeoutMs)
 
 **引数:** `name`, `current`, `cap`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2093`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2298`.
 
 `public double GetSkillValue(string name, bool current, bool cap)`
 
@@ -429,7 +429,7 @@ public double GetSkillValue(string name, bool current, bool cap) => Invoke(() =>
 
 **引数:** `stat`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2109`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2314`.
 
 `public int GetStatLockState(int stat)`
 
@@ -505,7 +505,7 @@ string ReadTooltip() => Invoke(() =>
 
 **引数:** `objectId`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2437`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2642`.
 
 `public (int ClilocID, string[] Parameters)[] GetTooltipRecords(int objectId)`
 
@@ -585,7 +585,7 @@ public (int ClilocID, string[] Parameters)[] GetTooltipRecords(int objectId)
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2222`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2427`.
 
 `public int[] GetWeaponAbilities()`
 
@@ -616,7 +616,7 @@ public int[] GetWeaponAbilities() => Invoke(() => _world.Player?.Abilities
 
 **引数:** `id`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:225`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:230`.
 
 `public int GetY(int id)`
 
@@ -642,7 +642,7 @@ public int GetY(int id) => WithEntity(id, e => e.Y);
 
 **引数:** `message`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1564`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1731`.
 
 `public void GlobalChatSend(string message)`
 
@@ -667,7 +667,7 @@ public void GlobalChatSend(string message) => Invoke(() => NetClient.Socket.Send
 
 **引数:** `x`, `y`, `z`, `map`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1419`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1586`.
 
 `public int HasDoorAt(int x, int y, int z, int map)`
 
@@ -734,7 +734,7 @@ public int HasDoorAt(int x, int y, int z, int map) => Invoke(() =>
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1441`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1608`.
 
 `public void HelpRequest()`
 
@@ -759,7 +759,7 @@ public void HelpRequest() => Invoke(GameActions.RequestHelp);
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1531`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1698`.
 
 `public int InParty()`
 
@@ -786,7 +786,7 @@ public int InParty() => Invoke(() => _world.Party.Leader != 0 ? 1 : 0);
 
 **引数:** `callback`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4013`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4259`.
 
 `private T Invoke<T>(Func<T> callback)`
 
@@ -813,7 +813,7 @@ private T Invoke<T>(Func<T> callback) => _manager.InvokeOnGameThread(callback, _
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:584`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:589`.
 
 `public int IsMoving()`
 
@@ -840,7 +840,7 @@ public int IsMoving() => Invoke(() => _world.Player != null && (_world.Player.Pa
 
 **引数:** `mobile`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3815`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4061`.
 
 `private bool IsSelfMobile(Mobile mobile)`
 
@@ -871,7 +871,7 @@ private bool IsSelfMobile(Mobile mobile)
 
 **引数:** `key`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1390`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1557`.
 
 `public void KeyPress(int key)`
 
@@ -907,7 +907,7 @@ public void KeyPress(int key) => Invoke(() =>
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3660`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3906`.
 
 `public void LoadHotkeys()`
 
@@ -932,7 +932,7 @@ public void LoadHotkeys() => Invoke(_world.Macros.Load);
 
 **引数:** `item`, `containerId`, `range`, `recursive`, `checkVertical`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3850`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4096`.
 
 `private bool MatchesFindContainer(Item item, int containerId, int range, bool recursive, bool checkVertical = true)`
 
@@ -977,7 +977,7 @@ private bool MatchesFindContainer(Item item, int containerId, int range, bool re
 
 **引数:** `x`, `y`, `unknown`, `minTile`, `maxTile`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3282`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3528`.
 
 `public string PrivateGetTile(int x, int y, int unknown, int minTile, int maxTile)`
 
@@ -1028,7 +1028,7 @@ public string PrivateGetTile(int x, int y, int unknown, int minTile, int maxTile
 
 **引数:** `text`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1409`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1576`.
 
 `public void ReplyServerPrompt(string text)`
 
@@ -1049,29 +1049,23 @@ public void ReplyServerPrompt(string text) => Invoke(() => _world.MessageManager
 <a id="helper-fd3614fee3c8d926"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveTileInfoTarget`
 
-以下の条件を確認し、示された結果を返します。
+示された呼び出しと状態更新を実行します。
 
-**引数:** 引数はありません。
+**引数:** `引数はありません。`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:944`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:965`.
 
 `public int RequestInteractiveTileInfoTarget()`
 
 **結果:** `int`.
 
-**結果:** `0`.
-
-**呼び出し:** `Invoke`.
-
-**条件:** `!_interactiveCommands`.
-
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { _world.TargetManager.SetTargeting(selected => { bool valid = selected != null && selected is not Entity; string result = valid ? FormatTileInfo(selected, _world.MapIndex) : "UO.InfoTile: select a land or static map tile, not an item or mobile."; if (valid) OpenInteractiveInfoGump("C# Tile Information", result); PrintInteractiveResult(result); }, 0, TargetType.Neutral); PrintInteractiveResult("UO.InfoTile: target a land or static map tile."); return 1; })`. オーバーロード候補です。ソースは選択された候補を確定していません。
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { _world.TargetManager.SetTargeting(selected => { bool valid = selected != null && selected is not Entity; string result = valid ? FormatTileInfo(selected, _world.MapIndex) : "UO.InfoTile: select a land or static map tile, not an item or mobile."; if (valid) OpenInteractiveInfoGump("C# Tile Information", result); PrintInteractiveResult(result); }, 0, TargetType.Neutral); PrintInteractiveResult("UO.InfoTile: target a land or static map tile."); return 1; })`. オーバーロード候補です。ソースは選択された候補を確定していません。
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FormatTileInfo`](JA-Runtime-Helpers-2#helper-218ac297b5b5a7be): `FormatTileInfo(selected, _world.MapIndex)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenInteractiveInfoGump`](JA-Runtime-Helpers-2#helper-263734bf178089ea): `OpenInteractiveInfoGump("C# Tile Information", result)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PrintInteractiveResult`](JA-Runtime-Helpers-9#helper-9f9637d04f128bad): `PrintInteractiveResult(result)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PrintInteractiveResult`](JA-Runtime-Helpers-9#helper-9f9637d04f128bad): `PrintInteractiveResult("UO.InfoTile: target a land or static map tile.")`.
+
+- `Invoke`
+- `_world.TargetManager.SetTargeting`
+- `FormatTileInfo`
+- `OpenInteractiveInfoGump`
+- `PrintInteractiveResult`
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1080,7 +1074,7 @@ public int RequestInteractiveTileInfoTarget()
 
         {
 
-            if (!_interactiveCommands)
+            if (!_interactiveCommands && Client.Game?.GraphicsDevice == null)
 
                 return 0;
 
@@ -1119,6 +1113,7 @@ public int RequestInteractiveTileInfoTarget()
         }
 ```
 
+
 <a id="helper-f3521d4999bb4b41"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Say`
 
@@ -1126,7 +1121,7 @@ public int RequestInteractiveTileInfoTarget()
 
 **引数:** `message`, `color`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1397`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1564`.
 
 `public void Say(string message, int color)`
 
@@ -1162,7 +1157,7 @@ public void Say(string message, int color) => Invoke(() =>
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:134`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:139`.
 
 `public int Self`
 
@@ -1189,7 +1184,7 @@ public int Self => Invoke(() => _world.Player is { IsDestroyed: false } player
 
 **引数:** `reply`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3569`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3815`.
 
 `public void SendShopReply(string reply)`
 
@@ -1231,7 +1226,7 @@ public void SendShopReply(string reply) => Invoke(() =>
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1526`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1693`.
 
 `public void StopMoving()`
 
@@ -1265,7 +1260,7 @@ public void StopMoving() => Invoke(() =>
 
 **引数:** `windowIndex`, `checkbox`, `state`, `setState`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:651`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:656`.
 
 `public int TradeCheck(int windowIndex, int checkbox, int state, bool setState)`
 
@@ -1314,7 +1309,7 @@ public int TradeCheck(int windowIndex, int checkbox, int state, bool setState) =
 
 **引数:** `windowIndex`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:641`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:646`.
 
 `public int TradeOpponent(int windowIndex)`
 
@@ -1348,7 +1343,7 @@ public int TradeOpponent(int windowIndex) => Invoke(() =>
 
 **引数:** `layer`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2022`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2227`.
 
 `public int Unequip(int layer)`
 
@@ -1374,7 +1369,7 @@ public int Unequip(int layer) => UnequipExpected(layer, null);
 
 **引数:** `nameOrId`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:297`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:302`.
 
 `public int UseVirtue(string nameOrId)`
 
@@ -1427,7 +1422,7 @@ public int UseVirtue(string nameOrId)
 
 **引数:** `id1`, `id2`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:826`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:847`.
 
 `public void WaitTargetObject(int id1, int id2)`
 
@@ -1629,7 +1624,7 @@ private static int GetWordCount(string value,string delimiter) => SplitWords(val
 
 **引数:** `arguments`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3945`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4045`.
 
 `private void AddType(InjectionValue[] arguments)`
 
@@ -1707,7 +1702,7 @@ private void AddType(InjectionValue[] arguments)
 
 **引数:** `name`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5594`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5694`.
 
 `public void Arm(string name)`
 
@@ -1733,7 +1728,7 @@ public void Arm(string name)
 
 **引数:** `spellName`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5833`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5933`.
 
 `public int Cast(string spellName)`
 
@@ -1779,7 +1774,7 @@ public int Cast(string spellName)
 
 **引数:** `values`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4825`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4925`.
 
 `private int CompactFindNotoriety(InjectionValue[] values)`
 
@@ -1867,7 +1862,7 @@ private int CompactFindNotoriety(InjectionValue[] values)
 
 **引数:** `values`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2256`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2281`.
 
 `private InjectionValue CompactGetPathArray3D(InjectionValue[] values)`
 
@@ -1939,7 +1934,7 @@ private InjectionValue CompactGetPathArray3D(InjectionValue[] values)
 
 **引数:** `values`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3981`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4081`.
 
 `private int CompactUseType(InjectionValue[] values)`
 
@@ -2072,7 +2067,7 @@ private int CompactUseType(InjectionValue[] values)
 
 **引数:** `values`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4092`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4192`.
 
 `private int CompactWaitTarget(InjectionValue[] values)`
 
@@ -2187,7 +2182,7 @@ private int CompactWaitTarget(InjectionValue[] values)
 
 **引数:** `layer`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6412`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6512`.
 
 `private string ConvertLayer(int layer)`
 
@@ -2212,7 +2207,7 @@ private string ConvertLayer(int layer) => layerNumberToName.TryGetValue(layer, o
 
 **引数:** `id`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3759`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3859`.
 
 `public int Dead(InjectionValue id)`
 
@@ -2255,7 +2250,7 @@ public int Dead(InjectionValue id)
 
 **引数:** `value`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2800`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2826`.
 
 `private static string DecodeRecordingText(string value)`
 
@@ -2280,7 +2275,7 @@ private static string DecodeRecordingText(string value)
 
 **引数:** `id`, `amount`, `timeout`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5245`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5345`.
 
 `public int Drag(InjectionValue id, InjectionValue amount, InjectionValue timeout)`
 
@@ -2362,7 +2357,7 @@ public int Drag(InjectionValue id, InjectionValue amount, InjectionValue timeout
 
 **引数:** `layer`, `id`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5740`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5840`.
 
 `public int Equip(string layer, string id)`
 
@@ -3116,10 +3111,11 @@ case "setautobuydelay":
 
 ```csharp INTERNALIMPLEMENTATION
 case "setglobal":
-
-                    state.GlobalVariables[Text(0) + "\u001F" + Text(1)] = Text(2);
-
-                    return InjectionValue.Unit;
+    // Region overloads share the same cross-profile namespace as
+    // UO.SetGlobal(name, value).  A separator keeps (region,name)
+    // unambiguous while preserving the two-argument public API.
+    globals.SetGlobal(Text(0) + "\u001F" + Text(1), Text(2));
+    return InjectionValue.Unit;
 ```
 
 <a id="helper-f7bbd8d82fe16e41"></a>
@@ -3322,7 +3318,7 @@ case "poison":
 
 **引数:** `journalText`, `patternsText`, `equals`, `ignoreCase`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5533`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5633`.
 
 `private static int FindJournalPatternId(string journalText, string patternsText, bool equals, bool ignoreCase)`
 
@@ -3405,32 +3401,44 @@ private static int FindJournalPatternId(string journalText, string patternsText,
 <a id="helper-fdd414f5fdb81c43"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.FindPortableTiles`
 
-以下の条件を確認し、示された結果を返します。
+示された呼び出しと状態更新を実行します。
 
-**引数:** `minX`, `minY`, `maxX`, `maxY`, `map`, `tileTypes`, `statics`
+**引数:** `int minX, int minY, int maxX, int maxY, int map, int[] tileTypes, bool statics`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2394`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2419`.
 
 `private InjectionValue FindPortableTiles(int minX, int minY, int maxX, int maxY, int map, int[] tileTypes, bool statics)`
 
 **結果:** `InjectionValue`.
 
-**結果:** `new InjectionValue(Array.Empty<InjectionValue>())`; `new InjectionValue(result.ToArray())`.
+**条件:**
 
-**呼び出し:** `Array.Empty<int>`, `Math.Min`, `Math.Max`, `Array.Empty<InjectionValue>`, `bridge.Wait`, `scheduler.ExecutePathQuerySlice`, `ScanSlice`, `result.ToArray`.
-
-**条件:** `(uint)minX > ushort.MaxValue || (uint)minY > ushort.MaxValue
+- `(uint)minX > ushort.MaxValue || (uint)minY > ushort.MaxValue
 
                 || (uint)maxX > ushort.MaxValue || (uint)maxY > ushort.MaxValue
 
-                || (uint)map > byte.MaxValue`; `((long)lastX - firstX + 1) * ((long)lastY - firstY + 1) > 1_000_000L`; `map != bridge.WorldNumber`; `bridge is IApiPathQueryScheduler scheduler`.
+                || (uint)map > byte.MaxValue`
+- `((long)lastX - firstX + 1) * ((long)lastY - firstY + 1) > 1_000_000L`
+- `map != bridge.WorldNumber`
+- `cells > 0 && Stopwatch.GetTimestamp() - started >= Stopwatch.Frequency / 1000`
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLandscapeTile`](JA-Runtime-Helpers-C#helper-cf7e778e683274b1): `bridge.GetLandscapeTile(x, y, map)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticTiles`](JA-Runtime-Helpers-D#helper-dd71c8c75041b3cd): `bridge.GetStaticTiles(x, y, map)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](JA-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.FindPortableTiles::ScanSlice`](JA-Runtime-Helpers-C#helper-c646d91f9c8089a5): `ScanSlice()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](JA-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+
+- `Array.Empty<int>`
+- `Math.Min`
+- `Math.Max`
+- `Array.Empty<InjectionValue>`
+- `Stopwatch.GetTimestamp`
+- `bridge.GetLandscapeTile`
+- `wanted.Contains`
+- `result.Add`
+- `bridge.GetStaticTiles`
+- `bridge.Wait`
+- `scheduler.ExecutePathQuerySlice`
+- `ScanSlice`
+- `result.ToArray`
+
+完全なコードはソースファイルにあります。以下は正確な抜粋です。
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3443,8 +3451,6 @@ private InjectionValue FindPortableTiles(int minX, int minY, int maxX, int maxY,
                 throw new NativeSubrutineException("Tile coordinates must be 0..65535 and map 0..255.");
 
             var result = new List<InjectionValue>();
-            var wanted = new HashSet<int>(tileTypes ?? Array.Empty<int>());
-            int firstX = Math.Min(minX, maxX);
 // …
             if (((long)lastX - firstX + 1) * ((long)lastY - firstY + 1) > 1_000_000L)
                 throw new NativeSubrutineException("Tile search area is limited to 1,000,000 cells per call.");
@@ -3462,15 +3468,16 @@ private InjectionValue FindPortableTiles(int minX, int minY, int maxX, int maxY,
 // …
                     if (++y > lastY) { y = firstY; x++; }
 // …
+                bridge.Wait(0);
                 if (bridge is IApiPathQueryScheduler scheduler) scheduler.ExecutePathQuerySlice(ScanSlice);
-// …
+                else ScanSlice();
                 if (mapChanged) return new InjectionValue(Array.Empty<InjectionValue>());
-// …
+            }
+            bridge.Wait(0);
             return new InjectionValue(result.ToArray());
-// …
+        }
 ```
 
-完全なコードはソースファイルにあります。以下は正確な抜粋です。
 
 <a id="helper-f980607d06f5862f"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.GetDir`
@@ -3479,7 +3486,7 @@ private InjectionValue FindPortableTiles(int minX, int minY, int maxX, int maxY,
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3637`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3737`.
 
 `public int GetDir()`
 
@@ -3505,7 +3512,7 @@ public int GetDir() => GetDir("self");
 
 **引数:** `id`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3638`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3738`.
 
 `public int GetDir(string id)`
 
@@ -3532,7 +3539,7 @@ public int GetDir(string id) => GetDir(GetObject(id));
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3614`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3714`.
 
 `public string GetGraphics()`
 
@@ -3559,7 +3566,7 @@ public string GetGraphics() => GetGraphics(bridge.Self);
 
 **引数:** `arg`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3602`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3702`.
 
 `private string GetInfo(string arg)`
 
@@ -3599,7 +3606,7 @@ private string GetInfo(string arg)
 
 **引数:** `direction`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3483`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3583`.
 
 `private int GetKey(int direction)`
 
@@ -3662,7 +3669,7 @@ private int GetKey(int direction)
 
 **引数:** `id`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3742`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3842`.
 
 `public string GetSerial(string id)`
 
@@ -3689,7 +3696,7 @@ public string GetSerial(string id) => NumberConversions.ToHex(GetObject(id));
 
 **引数:** `id`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3927`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4027`.
 
 `public void GetStatus(int id)`
 
@@ -3713,7 +3720,7 @@ public void GetStatus(int id) => bridge.GetStatus(id);
 
 **引数:** `id`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3568`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3668`.
 
 `public int GetZ(string id)`
 
@@ -3740,7 +3747,7 @@ public int GetZ(string id) => GetZ(GetObject(id));
 
 **引数:** `id`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3768`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3868`.
 
 `public int Hidden(int id)`
 
@@ -3766,7 +3773,7 @@ public int Hidden(int id) => bridge.Hidden(id);
 
 **引数:** `id`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5221`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5321`.
 
 `public void Ignore(string id)`
 
@@ -3791,7 +3798,7 @@ public void Ignore(string id) => Ignore(GetObject(id));
 
 **引数:** `name`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6053`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6153`.
 
 `private static bool IsSupportedLegacyEventName(string name)`
 
@@ -3822,7 +3829,7 @@ private static bool IsSupportedLegacyEventName(string name)
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3774`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3874`.
 
 `public string LastMessage()`
 
@@ -3848,7 +3855,7 @@ public string LastMessage() => bridge.LastMessage();
 
 **引数:** `id`, `filters`, `selfX`, `selfY`, `selfZ`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3683`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3783`.
 
 `private bool MatchesMobileFilters(int id, IEnumerable<string> filters, int selfX, int selfY, int selfZ)`
 
@@ -3977,7 +3984,7 @@ void StopOwnRequest()
 
 **引数:** `value`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5058`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5158`.
 
 `private HashSet<int> ParseTypeMask(InjectionValue value)`
 
@@ -4062,7 +4069,7 @@ private static string ReadClassName(InjectionValue value)
 
 **引数:** `index`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5460`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5560`.
 
 `private JournalEntrySnapshot ReadJournalSnapshot(int index)`
 
@@ -4117,7 +4124,7 @@ private JournalEntrySnapshot ReadJournalSnapshot(int index)
 
 **引数:** `id`, `cache`, `chain`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4026`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4126`.
 
 `private int? ResolveUseTypeWorldHeight(int id, Dictionary<int, int?> cache, List<int> chain)`
 
@@ -4190,7 +4197,7 @@ private int? ResolveUseTypeWorldHeight(int id, Dictionary<int, int?> cache, List
 
 **引数:** `entry`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5471`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5571`.
 
 `private void SelectJournalEntry(JournalEntrySnapshot entry)`
 
@@ -4219,7 +4226,7 @@ private void SelectJournalEntry(JournalEntrySnapshot entry)
 
 **引数:** `name`, `stateValue`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6001`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6101`.
 
 `public void SetEvent(InjectionValue name, InjectionValue stateValue)`
 
@@ -4245,7 +4252,7 @@ public void SetEvent(InjectionValue name, InjectionValue stateValue)
 
 **引数:** `identifier`, `key`, `stateValue`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3238`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3338`.
 
 `public void SetGump(InjectionValue identifier, InjectionValue key, InjectionValue stateValue)`
 
@@ -4274,7 +4281,7 @@ public void SetGump(InjectionValue identifier, InjectionValue key, InjectionValu
 
 **引数:** `skillName`, `variant`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5803`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5903`.
 
 `public int SkillVal(string skillName, int variant)`
 
@@ -4363,7 +4370,7 @@ public int SkillVal(string skillName, int variant)
 
 **引数:** `name`, `id`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3834`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3934`.
 
 `public bool TryGetObject(InjectionValue name, out int id)`
 
@@ -4425,7 +4432,7 @@ public bool TryGetObject(InjectionValue name, out int id)
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5608`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5708`.
 
 `public int Undress()`
 
@@ -4453,7 +4460,7 @@ public int Undress()
 
 **引数:** `skillName`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5758`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5858`.
 
 `private bool UseSkillCore(string skillName)`
 
@@ -4510,7 +4517,7 @@ private bool UseSkillCore(string skillName)
 
 **引数:** `type`, `color`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3972`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4072`.
 
 `public int UseType(int type, string color)`
 

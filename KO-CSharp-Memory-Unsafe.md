@@ -59,4 +59,3 @@ public static class PointerExample
 ```
 
 공식 문서: [메모리: `ref`, `Span`, `ref struct` 및 `unsafe` - Microsoft 학습](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/unsafe-code).
-

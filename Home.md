@@ -37,3 +37,6 @@
 ## Age of Power
 
 - [Довідник шарду Age of Power](Age-of-Power)
+
+
+[Info / Hide / Mount / Global](Information-and-Shared-Globals)

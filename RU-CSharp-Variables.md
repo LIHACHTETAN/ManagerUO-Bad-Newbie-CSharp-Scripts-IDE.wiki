@@ -56,4 +56,3 @@ await WaitAsync(options.Delay);
 ```
 
 Официальная документация: [Переменные, константы и области видимости — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/declarations).
-

@@ -11,46 +11,52 @@ Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos indepe
 
 [Combate](ES-UO-Topic-combat)
 
-Resuelve el nombre de la habilidad de un arma en su número ID a través del catálogo de habilidades del cliente. Para la conversión inversa, use GetAbilityName.
+Resuelve el nombre de la habilidad del arma o la cadena numérica en el directorio del cliente ID.
+
 
 <a id="api-uo-getabilityname"></a>
 ### [UO.GetAbilityName](ES-UO-Topic-combat#uo-getabilityname)
 
 [Combate](ES-UO-Topic-combat)
 
-Devuelve el nombre de la habilidad del arma en ID, comenzando con 1. Desconocido ID devuelve la cadena vacía.
+Devuelve el nombre de la habilidad de un arma desde su directorio ID.
+
 
 <a id="api-uo-getactiveability"></a>
 ### [UO.GetActiveAbility](ES-UO-Topic-combat#uo-getactiveability)
 
 [Combate](ES-UO-Topic-combat)
 
-Devuelve el nombre de la habilidad de combate actualmente activa del personaje como una cadena.
+Lee el nombre de la habilidad de combate activada de tu personaje.
+
 
 <a id="api-uo-getweaponabilities"></a>
 ### [UO.GetWeaponAbilities](ES-UO-Topic-combat#uo-getweaponabilities)
 
 [Combate](ES-UO-Topic-combat)
 
-Devuelve una serie de habilidades de armas ID positivas del personaje actual. La bandera de habilidad activa se elimina de ID. Si no hay ningún personaje/habilidades, la matriz está vacía.
+Bridge lee Player.Abilities, aplica el valor ((byte) y 0x7F), almacena ID positivo en el orden original.
+
 
 <a id="api-uo-useability"></a>
 ### [UO.UseAbility](ES-UO-Topic-combat#uo-useability)
 
 [Combate](ES-UO-Topic-combat)
 
-Activa una habilidad de arma por su nombre o numérico ID. CastAbility es un alias de UseAbility. Devuelve 0 si ID no es válido o no tiene carácter; Aceptar una solicitud no garantiza un acceso exitoso al servidor.
+Solicita la habilidad disponible para el arma actual.
+
 
 <a id="api-uo-useprimaryability"></a>
 ### [UO.UsePrimaryAbility](ES-UO-Topic-combat#uo-useprimaryability)
 
 [Combate](ES-UO-Topic-combat)
 
-Activa la habilidad del arma principal del arma actualmente equipada.
+Invoca la habilidad principal del arma.
+
 
 <a id="api-uo-usesecondaryability"></a>
 ### [UO.UseSecondaryAbility](ES-UO-Topic-combat#uo-usesecondaryability)
 
 [Combate](ES-UO-Topic-combat)
 
-Activa la habilidad del arma secundaria del arma actualmente equipada.
+Invoca una habilidad de arma adicional.

@@ -57,4 +57,3 @@ foreach (var total in totals)
 `First` lanza una excepción si no hay ningún elemento; `FirstOrDefault` devuelve el valor predeterminado. Volver a enumerar una solicitud diferida puede volver a leer los datos modificados, así que tome una instantánea de la lista de juegos con cuidado.
 
 Documentación oficial: [LINQ, Recuperación y transformación de datos - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/linq/).
-

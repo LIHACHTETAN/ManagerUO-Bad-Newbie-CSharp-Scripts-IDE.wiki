@@ -65,4 +65,3 @@ public static class Example
 ```
 
 Documentazione ufficiale: [Spazi dei nomi, utilizzo e metodi di estensione - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods).
-

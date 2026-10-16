@@ -11,46 +11,52 @@ Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusie
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
-Renvoie la coordonnée X d'un objet ou d'un mobile avec l'ObjID spécifié.
+Lit le champ X de l'objet chargé ou du caractère actuel.
+
 
 <a id="api-uo-gety"></a>
 ### [UO.GetY](FR-UO-Topic-world-geometry#uo-gety)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
-Renvoie la coordonnée Y d'un objet ou d'un mobile avec l'ObjID spécifié.
+Lit le champ Y de l'objet chargé ou du caractère actuel.
+
 
 <a id="api-uo-getyellowbar"></a>
 ### [UO.GetYellowBar](FR-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [Personnage](FR-UO-Topic-character)
 
-Renvoie 1 si le personnage chargé a un indicateur de barre de santé jaune défini (IsYellowHits), 0 sinon. Il s'agit d'un indicateur client et non d'une preuve indépendante de l'invulnérabilité du serveur.
+Vérifie le mobile du drapeau de la barre de santé jaune.
+
 
 <a id="api-uo-getz"></a>
 ### [UO.GetZ](FR-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
-Renvoie la coordonnée Z (hauteur) d'un objet ou d'un mobile avec l'ObjID spécifié.
+Lit le champ Z de l'objet chargé ou du caractère actuel.
+
 
 <a id="api-uo-lasttargetx"></a>
 ### [UO.LastTargetX](FR-UO-Topic-targeting#uo-lasttargetx)
 
 [Targeting](FR-UO-Topic-targeting)
 
-Renvoie la coordonnée X du jeu de l'objet chargé LastTarget.
+Lit la coordonnée X enregistrée lorsque la dernière cible a été sélectionnée.
+
 
 <a id="api-uo-lasttargety"></a>
 ### [UO.LastTargetY](FR-UO-Topic-targeting#uo-lasttargety)
 
 [Targeting](FR-UO-Topic-targeting)
 
-Renvoie la coordonnée Y du jeu de l'objet chargé LastTarget.
+Lit la coordonnée Y enregistrée lorsque la dernière cible a été sélectionnée.
+
 
 <a id="api-uo-waittargetxyz"></a>
 ### [UO.WaitTargetXYZ](FR-UO-Topic-targeting#uo-waittargetxyz)
 
 [Targeting](FR-UO-Topic-targeting)
 
-Place les coordonnées x, y, z dans la file d'attente de réponses cible du serveur avec graphic/type=0. Les coordonnées de la carte du jeu sont utilisées, pas les pixels de l'écran.
+Prépare une cible de coordonnées avec graphic=0 pour la prochaine vue du serveur.

@@ -57,4 +57,3 @@ UO.Print(queue.Dequeue());
 적절한 알고리즘 없이 `foreach` 동안 일반 컬렉션을 수정하지 마세요. 스레드의 동시 작업을 위해 별도의 동시 컬렉션이 있습니다. 게임 작업을 자체적으로 스레드로부터 안전하게 만들지는 않습니다.
 
 공식 문서: [목록, 사전, HashSet, 큐 및 스택 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/collections).
-

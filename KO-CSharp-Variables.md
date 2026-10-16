@@ -56,4 +56,3 @@ await WaitAsync(options.Delay);
 ```
 
 공식 문서: [변수, 상수 및 범위 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/declarations).
-

@@ -11,46 +11,52 @@ Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos indepe
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 
-Devuelve la coordenada X de un objeto o móvil con el ObjID especificado.
+Lee el campo X del objeto cargado o carácter actual.
+
 
 <a id="api-uo-gety"></a>
 ### [UO.GetY](ES-UO-Topic-world-geometry#uo-gety)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 
-Devuelve la coordenada Y de un objeto o móvil con el ObjID especificado.
+Lee el campo Y del objeto cargado o carácter actual.
+
 
 <a id="api-uo-getyellowbar"></a>
 ### [UO.GetYellowBar](ES-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [Personaje](ES-UO-Topic-character)
 
-Devuelve 1 si el personaje cargado tiene una bandera amarilla en la barra de salud configurada (IsYellowHits), 0 en caso contrario. Esta es una señal del cliente y no una prueba independiente de la invulnerabilidad del servidor.
+Comprueba la bandera amarilla de la barra de salud mobile.
+
 
 <a id="api-uo-getz"></a>
 ### [UO.GetZ](ES-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 
-Devuelve la coordenada Z (altura) de un objeto o móvil con el ObjID especificado.
+Lee el campo Z del objeto cargado o carácter actual.
+
 
 <a id="api-uo-lasttargetx"></a>
 ### [UO.LastTargetX](ES-UO-Topic-targeting#uo-lasttargetx)
 
 [Targeting](ES-UO-Topic-targeting)
 
-Devuelve la coordenada X del juego del objeto cargado LastTarget.
+Lee la coordenada X guardada cuando se seleccionó el último objetivo.
+
 
 <a id="api-uo-lasttargety"></a>
 ### [UO.LastTargetY](ES-UO-Topic-targeting#uo-lasttargety)
 
 [Targeting](ES-UO-Topic-targeting)
 
-Devuelve la coordenada Y del juego del objeto cargado LastTarget.
+Lee la coordenada Y guardada cuando se seleccionó el último objetivo.
+
 
 <a id="api-uo-waittargetxyz"></a>
 ### [UO.WaitTargetXYZ](ES-UO-Topic-targeting#uo-waittargetxyz)
 
 [Targeting](ES-UO-Topic-targeting)
 
-Coloca las coordenadas x,y,z en la cola de respuesta de destino del servidor con graphic/type=0. Se utilizan las coordenadas del mapa del juego, no los píxeles de la pantalla.
+Prepara un objetivo de coordenadas con graphic=0 para la siguiente vista del servidor.

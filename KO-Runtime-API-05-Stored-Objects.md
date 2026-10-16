@@ -11,18 +11,20 @@
 
 [아이템](KO-UO-Topic-items)
 
-개체 목록은 개체 탭에 있습니다.
+나중에 스크립트에서 사용할 수 있도록 명명된 serial 개체를 저장합니다. 두 개의 인수 형식은 개체를 즉시 지정합니다. 단일 인수는 커서로 개체를 선택하도록 트리거합니다.
+
 
 <a id="api-uo-easyobject"></a>
 ### [UO.EasyObject](KO-UO-Topic-items#uo-easyobject)
 
 [아이템](KO-UO-Topic-items)
 
-객체의 시리얼을 EasyUO 형식으로 출력합니다.
+대화형 대상 쿼리 없이 개체 이름을 저장합니다.
+
 
 <a id="api-uo-userobject"></a>
 ### [UO.UserObject](KO-UO-Topic-items-Part-2#uo-userobject)
 
 [아이템](KO-UO-Topic-items)
 
-serial 또는 저장된 이름을 해결한 다음 UseObject(더블 클릭)을 통해 개체를 적용합니다. UseWorldObject은 UserObject의 별칭입니다. 이것은 새로운 세계 객체의 생성이 아닙니다.
+serialOrName부터 GetObject까지 활성화하고 UseObject를 호출합니다. 문자열 이름은 이름 graphic/type이 아닌 개체 별칭입니다.

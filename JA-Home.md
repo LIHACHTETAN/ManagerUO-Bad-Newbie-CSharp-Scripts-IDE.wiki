@@ -27,3 +27,6 @@
 ## Age of Power
 
 - [シャードガイド](JA-Age-of-Power)
+
+
+[Info / Hide / Mount / Global](JA-Information-and-Shared-Globals)

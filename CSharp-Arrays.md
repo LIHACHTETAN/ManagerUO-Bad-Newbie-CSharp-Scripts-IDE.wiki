@@ -49,4 +49,3 @@ UO.Print($"Grid={grid[1, 2]}, group={groups[0].Length}");
 `^1` позначає останній елемент, діапазон `start..end` не включає `end`. Для масивів з невідомим вмістом спочатку перевіряйте довжину, а потім звертайтеся до елемента. Створення діапазону масиву формує новий масив.
 
 Офіційна документація: [Масиви, індекси та діапазони – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays).
-

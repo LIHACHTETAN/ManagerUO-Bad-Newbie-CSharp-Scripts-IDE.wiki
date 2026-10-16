@@ -57,4 +57,3 @@ foreach (var total in totals)
 要素がない場合、`First` は例外をスローします。 `FirstOrDefault` はデフォルト値を返します。遅延リクエストを再列挙すると、変更されたデータが再度読み取られる可能性があるため、ゲーム リストのスナップショットを慎重に取得してください。
 
 公式ドキュメント: [LINQ、データの取得と変換 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/linq/)。
-

@@ -61,4 +61,3 @@ signal.Raise();
 これらの例は、独自の C# クラスのイベントを説明します。ゲームイベントはAPI ホストによって別途提供されます。それらの名前、引数、ライフサイクルは、特定のイベントのドキュメントと一致する必要があります。
 
 公式ドキュメント: [イベントとハンドラー - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/)。
-

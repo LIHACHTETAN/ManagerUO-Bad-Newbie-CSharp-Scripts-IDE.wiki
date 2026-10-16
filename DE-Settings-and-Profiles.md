@@ -41,3 +41,13 @@ Auf den Einstellungsseiten sollte **Anwenden**:
 Kopieren Sie vor dem Update das Einstellungsverzeichnis und Ihre eigenen Skripte. Veröffentlichen Sie Ihr Profil nicht, ohne es zu löschen: Es kann Charakternamen, Serveradresse, Pfade und benutzerdefinierte Makros enthalten.
 
 [Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [API](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes)
+
+<!-- MANAGER-PORTABLE -->
+<a name="manager-data"></a>
+## Manager: Löschen und lokale Daten
+
+Profilkarte auswählen und Profil löschen wählen; für Gruppen die Gruppe auswählen und Löschen wählen. Die Bestätigung nennt den Eintrag. Eine Gruppe wird mit ihren Profilen gelöscht; Skriptdateien bleiben erhalten.
+
+Aktive Profilsitzungen zuerst beenden. Manager verhindert das Löschen laufender Profile oder ihrer Gruppe. Abbrechen erhält die Daten.
+
+Der Standardordner Game Manager neben Manager enthält Profile, Einstellungen, Layouts, WebView2-Daten und neue Zugangsdaten. Credentials speichert mit Windows DPAPI verschlüsselte Passwörter. Ein anderer Windows-Benutzer oder Computer erfordert erneute Eingabe. Frühere Windows Credential Manager-Einträge bleiben bis zum Ersetzen lesbar.

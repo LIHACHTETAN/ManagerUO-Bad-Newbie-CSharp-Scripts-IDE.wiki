@@ -65,4 +65,3 @@ do
 Les scripts d'arrière-plan infinis doivent avoir une condition d'arrêt et d'attente claire lorsqu'ils attendent un état externe. `goto` existe dans le langage, mais les boucles et méthodes régulières sont généralement plus claires.
 
 Documentation officielle : [Boucles, interruption, continuation et retour - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements).
-

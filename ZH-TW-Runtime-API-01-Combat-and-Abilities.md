@@ -11,46 +11,52 @@
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
-攻擊指定ObjID的手機。
+將攻擊請求定向到特定的serial。適合當目標已被使用者選擇或被其他團隊找到時；這裡沒有按服裝/距離進行獨立搜尋。
+
 
 <a id="api-uo-attacknearest"></a>
 ### [UO.AttackNearest](ZH-TW-UO-Topic-combat#uo-attacknearest)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
-根據知名度和附加過濾器距離、body、maxZ、最近、顏色、classMask、aliveOnly、visibleOnly 選擇一個角色，然後發送攻擊請求。 classMask選擇裝備裝備的自訂規則及其優先順序；規則是透過UO.SetClassMask創建的。傳回值非零－選擇serial； 0 - 沒有適當的目標。支援 1–9 參數。
+選擇一個合適的戰鬥目標並將其傳遞給攻擊處理程序。過濾器限制可接受的字元；自訂classMask設定設備和類別優先級，最近的-類別內的選擇。
+
 
 <a id="api-uo-iswarmode"></a>
 ### [UO.IsWarMode](ZH-TW-UO-Topic-combat#uo-iswarmode)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
-true，如果所選角色或生物處於戰鬥模式；否則false。
+檢查戰鬥姿態mobile。
+
 
 <a id="api-uo-lastattack"></a>
 ### [UO.LastAttack](ZH-TW-UO-Topic-combat#uo-lastattack)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
-傳回角色攻擊的最後一個行動裝置的序號（ID）。
+讀取最後攻擊目標的serial。
+
 
 <a id="api-uo-setwarmode"></a>
 ### [UO.SetWarMode](ZH-TW-UO-Topic-combat#uo-setwarmode)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
-啟用或停用角色的戰爭模式（戰鬥姿態）。
+請求角色的戰鬥或和平模式。
+
 
 <a id="api-uo-warmode"></a>
 ### [UO.WarMode](ZH-TW-UO-Topic-combat#uo-warmode)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
-開啟1，關閉0，或切換翻轉戰鬥模式。
+讀取或查詢角色的戰鬥模式。
+
 
 <a id="api-uo-wartargetid"></a>
 ### [UO.WarTargetID](ZH-TW-UO-Topic-combat#uo-wartargetid)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
-返回目前戰鬥目標（目前被攻擊的行動裝置）的serial（ID）。
+讀取最後攻擊目標的serial。

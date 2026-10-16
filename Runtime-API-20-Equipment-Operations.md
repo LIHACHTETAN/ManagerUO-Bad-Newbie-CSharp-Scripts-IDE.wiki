@@ -11,98 +11,112 @@
 
 [Персонаж](UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Відновлює раніше збережений іменований набір одягу.
+
 
 <a id="api-uo-dresssavedset"></a>
 ### [UO.DressSavedSet](UO-Topic-character#uo-dresssavedset)
 
 [Персонаж](UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Відновлює набір одягу, збережений дзвінком UO.SetDress() без імені.
+
 
 <a id="api-uo-dressspeed"></a>
 ### [UO.DressSpeed](UO-Topic-character#uo-dressspeed)
 
 [Персонаж](UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Читає або задає паузу між операціями вдягання/роздягання у поточному runtime. Допомагає не надсилати серію дій надто швидко для правил сервера.
+
 
 <a id="api-uo-equip"></a>
 ### [UO.Equip](UO-Topic-character#uo-equip)
 
 [Персонаж](UO-Topic-character)
 
-Шар перевіряється до переміщення предмета і має збігатися з реальним шаром екіпіровки. Невідповідний предмет не піднімається.
+Вдягає обраний предмет на вказаний шар свого персонажа.
+
 
 <a id="api-uo-equipdressset"></a>
 ### [UO.EquipDressSet](UO-Topic-character#uo-equipdressset)
 
 [Персонаж](UO-Topic-character)
 
-Applies the saved compatibility dress set using the current C# equip route and configured dress speed. The command no longer returns unconditional `true` when no dress set exists.
+Альтернативне ім'я DressSavedSet: відновлює той самий безіменний набір одягу.
+
 
 <a id="api-uo-equipitems"></a>
 ### [UO.EquipItems](UO-Topic-character#uo-equipitems)
 
 [Персонаж](UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Одягає один предмет або масив предметів. Шар кожної речі визначається за її wearable-даними, тому річ можна надіти з рюкзака.
+
 
 <a id="api-uo-equiplastweapon"></a>
 ### [UO.EquipLastWeapon](UO-Topic-character#uo-equiplastweapon)
 
 [Персонаж](UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Запитує повторне екіпірування останніх збережених предметів правої та лівої руки.
+
 
 <a id="api-uo-equipt"></a>
 ### [UO.EquipT](UO-Topic-character#uo-equipt)
 
 [Персонаж](UO-Topic-character)
 
-Finds the first matching item type in the backpack and equips it. With a named/string layer the general C# overload performs the action and returns Unit. With two exact int arguments the legacy Equipt compatibility overload returns 1 on successful equip and 0 when no item is found or equip fails.
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+
 
 <a id="api-uo-getequipment"></a>
 ### [UO.GetEquipment](UO-Topic-character-Part-2#uo-getequipment)
 
 [Персонаж](UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Читає список екіпірування на ненульових шарах об'єкта.
+
 
 <a id="api-uo-getlayer"></a>
 ### [UO.GetLayer](UO-Topic-items#uo-getlayer)
 
 [Предмети](UO-Topic-items)
 
-Повертає шар екіпіровки, де знаходиться об'єкт з ObjID .
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+
 
 <a id="api-uo-getlayercount"></a>
 ### [UO.GetLayerCount](UO-Topic-world-geometry#uo-getlayercount)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
-Повертає кількість статичних шарів у зазначеній позиції карти (X, Y) у світі WorldNum.
+Вважає записи неземельної геометрії лише у клітині.
+
 
 <a id="api-uo-getplayerstatustext"></a>
 ### [UO.GetPlayerStatusText](UO-Topic-character-Part-2#uo-getplayerstatustext)
 
 [Персонаж](UO-Topic-character)
 
-Повертає рядок статусу мобайла з ObjID.
+Формує короткий текст імені та здоров'я об'єкта.
+
 
 <a id="api-uo-gettilelayer"></a>
 ### [UO.GetTileLayer](UO-Topic-world-geometry#uo-gettilelayer)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Читає номер шару екіпірування з запису tiledata.
+
 
 <a id="api-uo-objatlayer"></a>
 ### [UO.ObjAtLayer](UO-Topic-character-Part-4#uo-objatlayer)
 
 [Персонаж](UO-Topic-character)
 
-Looks up the item occupying the requested equipment layer. The direct C# compatibility return is deliberately dynamic: 0 when empty, otherwise a hex serial string.
+Знаходить предмет на вказаному прошарку екіпірування власного персонажа.
+
 
 <a id="api-uo-objatlayerex"></a>
 ### [UO.ObjAtLayerEx](UO-Topic-character-Part-4#uo-objatlayerex)
@@ -116,46 +130,52 @@ Looks up the item occupying the requested equipment layer. The direct C# compati
 
 [Персонаж](UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Запам'ятовує поточні одягнені одяг та зброю для подальшого відновлення.
+
 
 <a id="api-uo-setdressspeed"></a>
 ### [UO.SetDressSpeed](UO-Topic-character-Part-4#uo-setdressspeed)
 
 [Персонаж](UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Задає паузу між запитами перевдягання.
+
 
 <a id="api-uo-undress"></a>
 ### [UO.Undress](UO-Topic-character-Part-5#uo-undress)
 
 [Персонаж](UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Знімає одяг та обладунки з шарів 3,4,5,6,7,8,10,12,13,14,17,18,19,20,22,23,24. Руки, волосся, бороду, рюкзак, верхова тварина та банк не торкається.
+
 
 <a id="api-uo-unequip"></a>
 ### [UO.Unequip](UO-Topic-character-Part-5#uo-unequip)
 
 [Персонаж](UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Знімає свою річ із вказаного шару у власний рюкзак.
+
 
 <a id="api-uo-unequipitems"></a>
 ### [UO.UnequipItems](UO-Topic-character-Part-5#uo-unequipitems)
 
 [Персонаж](UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Знімає перелічені власні одягнені речі у рюкзак. ID чужої речі не знімає вашу річ з того ж шару.
+
 
 <a id="api-uo-unsetdress"></a>
 ### [UO.UnsetDress](UO-Topic-character-Part-5#uo-unsetdress)
 
 [Персонаж](UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Видаляє запис іменованого набору одягу, не знімаючи речі.
+
 
 <a id="api-uo-wearitem"></a>
 ### [UO.WearItem](UO-Topic-character-Part-5#uo-wearitem)
 
 [Персонаж](UO-Topic-character)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Вдягає обраний предмет на числовий шар свого персонажа.

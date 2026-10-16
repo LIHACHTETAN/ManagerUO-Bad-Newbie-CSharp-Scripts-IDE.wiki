@@ -47,4 +47,3 @@ UO.Print($"Count={count}");
 當方法的簽章與委託相符時，此方法可以作為方法群組傳遞。 `static`-lambda 不捕獲本地上下文。對於任務返回 lambda，使用 `Func<Task>` 或 `Func<T,Task>` 並等待任務； `async void` 留給需要 `void` 的事件處理程序。
 
 官方文件：[委託、Lambda 和閉包 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions)。
-

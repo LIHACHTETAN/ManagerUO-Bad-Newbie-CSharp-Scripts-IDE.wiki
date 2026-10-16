@@ -11,46 +11,52 @@
 
 [戦闘](JA-UO-Topic-combat)
 
-指定されたObjIDを持つ携帯電話を攻撃します。
+攻撃リクエストを特定の serial に送信します。ターゲットがユーザーによってすでに選択されているか、別のチームによって見つかっている場合に適しています。ここでは、服装/距離による独立した検索はありません。
+
 
 <a id="api-uo-attacknearest"></a>
 ### [UO.AttackNearest](JA-UO-Topic-combat#uo-attacknearest)
 
 [戦闘](JA-UO-Topic-combat)
 
-悪名によってキャラクターを選択し、距離、body、maxZ、最近接、色、classMask、aliveOnly、visibleOnly を追加フィルターして、攻撃リクエストを送信します。 classMask は、装備されている機器とその優先順位のカスタム ルールを選択します。ルールは UO.SetClassMask 経由で作成されます。戻り値がゼロ以外 - 選択された serial; 0 - 適切なターゲットがありません。 1–9 引数をサポートします。
+適切な戦闘ターゲットを 1 つ選択し、それを攻撃ハンドラーに渡します。フィルターは受け入れられる文字を制限します。カスタム classMask は、装備とクラスの優先順位、クラス内の最も近い選択肢を設定します。
+
 
 <a id="api-uo-iswarmode"></a>
 ### [UO.IsWarMode](JA-UO-Topic-combat#uo-iswarmode)
 
 [戦闘](JA-UO-Topic-combat)
 
-true、選択したキャラクターまたはクリーチャーが戦闘モードの場合。それ以外の場合は、false。
+戦闘態勢mobileを確認します。
+
 
 <a id="api-uo-lastattack"></a>
 ### [UO.LastAttack](JA-UO-Topic-combat#uo-lastattack)
 
 [戦闘](JA-UO-Topic-combat)
 
-キャラクターが最後に攻撃したモバイルのシリアル番号 (ID) を返します。
+最後の攻撃ターゲットのserialを読み取ります。
+
 
 <a id="api-uo-setwarmode"></a>
 ### [UO.SetWarMode](JA-UO-Topic-combat#uo-setwarmode)
 
 [戦闘](JA-UO-Topic-combat)
 
-キャラクターの戦争モード (戦闘態勢) を有効または無効にします。
+キャラクターの戦闘モードまたは平和モードを要求します。
+
 
 <a id="api-uo-warmode"></a>
 ### [UO.WarMode](JA-UO-Topic-combat#uo-warmode)
 
 [戦闘](JA-UO-Topic-combat)
 
-1 をオンにするか、0 をオフにするか、フリップ戦闘モードを切り替えます。
+キャラクターの戦闘モードを読み取るかクエリします。
+
 
 <a id="api-uo-wartargetid"></a>
 ### [UO.WarTargetID](JA-UO-Topic-combat#uo-wartargetid)
 
 [戦闘](JA-UO-Topic-combat)
 
-現在の戦闘ターゲット (現在攻撃されているモバイル) の serial (ID) を返します。
+最後の攻撃ターゲットのserialを読み取ります。

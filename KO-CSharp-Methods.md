@@ -56,4 +56,3 @@ UO.Print($"Current={current}, parsed={parsed}, result={result}");
 ```
 
 공식 문서: [메서드, 매개변수 및 로컬 함수 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/methods).
-

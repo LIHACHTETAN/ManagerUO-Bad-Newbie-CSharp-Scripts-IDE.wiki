@@ -56,4 +56,3 @@ UO.Print($"Current={current}, parsed={parsed}, result={result}");
 ```
 
 官方文件：[方法、參數和本地函數 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/methods)。
-

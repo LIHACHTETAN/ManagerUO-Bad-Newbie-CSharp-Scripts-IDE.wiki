@@ -72,4 +72,3 @@ UO.Print(new TimedJob("Search").Report());
 Le interfacce descrivono un contratto, non un'operazione di gioco finita. L'implementazione esplicita dell'interfaccia consente di separare i membri con lo stesso nome. Il moderno C# supporta implementazioni predefinite e membri astratti statici delle interfacce in contratti generici adeguati.
 
 Documentazione ufficiale: [Ereditarietà, interfacce e polimorfismo - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/inheritance).
-

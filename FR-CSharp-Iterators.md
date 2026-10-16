@@ -64,4 +64,3 @@ await foreach (int tick in Ticks())
 Ne renvoyez pas une séquence en dehors du script actif qui accédera ultérieurement à son API jouable. Lors de l'énumération, les données sources peuvent avoir déjà changé ; `ToArray` capture la photo.
 
 Documentation officielle : [Itérateurs, rendement et séquences asynchrones - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/iterators).
-

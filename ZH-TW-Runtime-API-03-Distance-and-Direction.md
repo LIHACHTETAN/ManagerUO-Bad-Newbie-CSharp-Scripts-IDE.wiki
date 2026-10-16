@@ -11,18 +11,20 @@
 
 [運動](ZH-TW-UO-Topic-movement)
 
-計算從點 (Xfrom, Yfrom) 到點 (Xto, Yto) 的步長方向。
+計算從一個世界點到另一個世界點的方向。角色不動。
+
 
 <a id="api-uo-finddistance"></a>
 ### [UO.FindDistance](ZH-TW-UO-Topic-search#uo-finddistance)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-設定使用 FindType 、 FindTypeEx 、 FindTypesArrayEx 及相關方法在地面上搜尋的水平搜尋半徑（以圖塊為單位）。
+讀取或修改預設水平搜尋半徑。
+
 
 <a id="api-uo-getdistance"></a>
 ### [UO.GetDistance](ZH-TW-UO-Topic-world-geometry#uo-getdistance)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
-Calculates tile distance. The 4-coordinate overload consumes both coordinate pairs; object forms resolve the object from the currently loaded world.
+根據最大 X/Y 差異測量單元格中的距離。這是沒有尋路的幾何估計。

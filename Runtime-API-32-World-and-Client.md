@@ -18,46 +18,52 @@
 
 [Мульти та будинки](UO-Topic-multis-houses)
 
-Reads the actual loaded ClassicUO multi/house component collection. Each returned component is a C# array with this layout:
+Читає запис компонент одного будинку.
+
 
 <a id="api-uo-getmultipartsatposition"></a>
 ### [UO.GetMultiPartsAtPosition](UO-Topic-multis-houses#uo-getmultipartsatposition)
 
 [Мульти та будинки](UO-Topic-multis-houses)
 
-Шукає кожен завантажений наразі ClassicUO будинок/мульти та повертає компоненти, розташовані на запитуваній плитці world. Кожен компонент використовує той самий макет, що й `GetMultiAllParts`:
+Читає компоненти будинків у зазначеній світовій клітині.
+
 
 <a id="api-uo-getmultis"></a>
 ### [UO.GetMultis](UO-Topic-multis-houses#uo-getmultis)
 
 [Мульти та будинки](UO-Topic-multis-houses)
 
-Повертає масив serial завантажених світових об'єктів, котрим клієнт визначає IsHouse. Це масив числових ідентифікаторів, а не Pascal-запису TMultiItem. Для компонентів конкретного multi використовуйте GetMultiAllParts.
+Список завантажених об'єктів, розпізнаних клієнтом як дома/multi.
+
 
 <a id="api-uo-getworldcell"></a>
 ### [UO.GetWorldCell](UO-Topic-world-geometry#uo-getworldcell)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
-Повертає масив записів землі, статики та завантажених світових предметів на клітці x, y. Без map використовується поточна картка. Кожен запис описує тип шару, serial, graphic, координати, колір і властивості tiledata; це масив записів, а не рядковий serial.
+Читає розширені записи землі, записів над землею та завантажених світових предметів у вибраній галузі.
+
 
 <a id="api-uo-getworlditems"></a>
 ### [UO.GetWorldItems](UO-Topic-search-Part-2#uo-getworlditems)
 
 [Пошук](UO-Topic-search)
 
-Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
+Повертає масив ID предметів світу чи обраного контейнера.
+
 
 <a id="api-uo-isworldcellpassable"></a>
 ### [UO.IsWorldCellPassable](UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
-Evaluates passability against the currently loaded world/map data and uses the destination Z input in the passability result/fallback semantics.
+Перевіряє один перехід у сусідню світову клітину та повертає прапор прохідності разом із висотою.
+
 
 <a id="api-uo-useworldobject"></a>
 ### [UO.UseWorldObject](UO-Topic-items-Part-2#uo-useworldobject)
 
 [Предмети](UO-Topic-items)
 
-Дозволяє serial або збережене ім'я, потім застосовує об'єкт через UseObject (подвійний клік). UseWorldObject є аліасом UserObject. Не створення нового світового об'єкта.
+Дозволяє serialOrName через GetObject і викликає UseObject. Рядкове ім'я - аліас об'єкта, не ім'я graphic/type.

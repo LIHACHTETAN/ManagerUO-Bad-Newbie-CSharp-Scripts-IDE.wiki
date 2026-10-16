@@ -11,67 +11,76 @@
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Переключает выбор **отключенного** профиля C#/ClassicUO на другой существующий профиль персонажа на текущем сервере. Метаданные персонажа, сохраненные в профиле, используются для настройки следующего входа в систему или повторного подключения. Текущий профиль сохраняется и выгружается до принятия нового выбора.
+Меняет выбранный профиль следующего подключения самостоятельного клиента, когда сессия отключена.
+
 
 <a id="api-uo-extchangeprofile"></a>
 ### [UO.ExtChangeProfile](RU-UO-Topic-profiles-configuration#uo-extchangeprofile)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Extended profile selection for a disconnected client. The command validates that the target profile exists beneath the selected server-name folder, saves/unloads the current profile, stores the selected shard in ClassicUO settings and supplies the target character to the real login character-selection flow.
+Меняет выбранный профиль следующего подключения самостоятельного клиента, когда сессия отключена.
+
 
 <a id="api-uo-getprofile"></a>
 ### [UO.GetProfile](RU-UO-Topic-profiles-configuration#uo-getprofile)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Читает публичное описание персонажа, которое сервер присылает для окна Profile. Полезно для чтения заметок или поиска текста в описании выбранного персонажа. Это не настройки профиля менеджера.
+
 
 <a id="api-uo-loadhotkeys"></a>
 ### [UO.LoadHotkeys](RU-UO-Topic-profiles-configuration#uo-loadhotkeys)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Reloads the macro/hotkey definitions for the **current profile** from `macros.xml`. Because profile storage is server-scoped, the file is read from the active server-name profile folder for the current character.
+Загружает сохранённые макросы и горячие клавиши.
+
 
 <a id="api-uo-profilename"></a>
 ### [UO.ProfileName](RU-UO-Topic-profiles-configuration#uo-profilename)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Читает имя текущего профиля.
+
 
 <a id="api-uo-profileshardname"></a>
 ### [UO.ProfileShardName](RU-UO-Topic-profiles-configuration#uo-profileshardname)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Читает имя шарда.
+
 
 <a id="api-uo-reqprofile"></a>
 ### [UO.ReqProfile](RU-UO-Topic-profiles-configuration#uo-reqprofile)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Печатает известный profile-текст персонажа.
+
 
 <a id="api-uo-resetprofile"></a>
 ### [UO.ResetProfile](RU-UO-Topic-profiles-configuration#uo-resetprofile)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Resets the **currently loaded ClassicUO/C# character profile** to `default.json` (or built-in defaults when no default file exists). The profile identity is preserved: account/user name, connected server name and character name are copied back into the reset profile. The result is saved to the current server-specific `profile.json`.
+Сбрасывает активный профиль к значениям по умолчанию.
+
 
 <a id="api-uo-saveconfig"></a>
 ### [UO.SaveConfig](RU-UO-Topic-profiles-configuration#uo-saveconfig)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Сохраняет текущую конфигурацию.
+Сохраняет текущий профиль ClassicUO.
+
 
 <a id="api-uo-savehotkeys"></a>
 ### [UO.SaveHotkeys](RU-UO-Topic-profiles-configuration#uo-savehotkeys)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
-Writes the current macro list to the active profile's `macros.xml`. The file is stored under the current server-name/character profile directory.
+Сохраняет макросы и горячие клавиши.

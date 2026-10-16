@@ -49,4 +49,3 @@ if (amount is int value)
 `!` 연산자는 null 구문 분석 경고를 억제하지만 예외를 방지하지는 않습니다. null 허용 값 유형의 경우 `HasValue`를 확인하거나 와일드카드를 사용하거나 `GetValueOrDefault`를 사용하세요. 누락된 개체와 숫자 0은 서로 다른 상태입니다.
 
 공식 문서: [null, null 허용 유형 및 검사 - Microsoft 알아보기](https://learn.microsoft.com/en-us/dotnet/csharp/nullable-references).
-

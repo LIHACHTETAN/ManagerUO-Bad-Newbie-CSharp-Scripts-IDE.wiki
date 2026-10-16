@@ -68,4 +68,3 @@ UO.Print(counters["items"].ToString());
 `required` nécessite qu'un membre soit renseigné lors de la création d'un objet. Les initialiseurs d'objets et de collections ne remplacent pas la vérification des valeurs de jeu valides. Les types partiels `partial` combinent plusieurs déclarations lors de la compilation d'un seul projet.
 
 Documentation officielle : [Champs, propriétés, indexeurs et modificateurs - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties).
-

@@ -61,4 +61,3 @@ signal.Raise();
 這些範例描述了它們自己的 C# 類別的事件。遊戲賽事由API主辦單位單獨提供；它們的名稱、參數和生命週期必須與特定事件文件相符。
 
 官方文件：[事件和處理程序 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/)。
-

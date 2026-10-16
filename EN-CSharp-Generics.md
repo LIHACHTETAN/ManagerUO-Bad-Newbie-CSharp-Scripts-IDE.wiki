@@ -58,4 +58,3 @@ UO.Print(store.Count.ToString());
 `in` and `out` for generic interfaces and delegates express contravariance and covariance; this is a different use of words than the parameters of the `in`/`out` method. They specify valid conversions of compatible reference types.
 
 Official Documentation: [Type Generics and Constraints - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generics).
-

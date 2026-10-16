@@ -11,35 +11,40 @@
 
 [캐릭터](KO-UO-Topic-character)
 
-현재 캐릭터/클라이언트 상태 또는 런타임의 등록된 값을 읽습니다. 유형은 서명에 지정됩니다. 쓰려면 등록된 경우 적절한 Set 메서드를 사용하세요.
+캐릭터의 제목을 읽습니다.
+
 
 <a id="api-uo-charname"></a>
 ### [UO.CharName](KO-UO-Topic-character#uo-charname)
 
 [캐릭터](KO-UO-Topic-character)
 
-현재 캐릭터의 이름을 반환합니다.
+캐릭터의 이름을 읽습니다.
+
 
 <a id="api-uo-chartitle"></a>
 ### [UO.CharTitle](KO-UO-Topic-character#uo-chartitle)
 
 [캐릭터](KO-UO-Topic-character)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+캐릭터의 제목을 읽습니다.
+
 
 <a id="api-uo-getrace"></a>
 ### [UO.GetRace](KO-UO-Topic-character-Part-2#uo-getrace)
 
 [캐릭터](KO-UO-Topic-character)
 
-현재 캐릭터/클라이언트 상태 또는 런타임의 등록된 값을 읽습니다. 유형은 서명에 지정됩니다. 쓰려면 등록된 경우 적절한 Set 메서드를 사용하세요.
+클라이언트 모델에서 캐릭터의 인종을 읽습니다.
+
 
 <a id="api-uo-getsex"></a>
 ### [UO.GetSex](KO-UO-Topic-character-Part-3#uo-getsex)
 
 [캐릭터](KO-UO-Topic-character)
 
-현재 캐릭터/클라이언트 상태 또는 런타임의 등록된 값을 읽습니다. 유형은 서명에 지정됩니다. 쓰려면 등록된 경우 적절한 Set 메서드를 사용하세요.
+클라이언트 모델에서 성별 및 인종 코드를 읽습니다.
+
 
 <a id="api-uo-info"></a>
 ### [UO.Info](KO-UO-Topic-diagnostics-introspection#uo-info)
@@ -60,11 +65,12 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 
 [캐릭터](KO-UO-Topic-character)
 
-캐릭터의 종족을 숫자 값으로 반환합니다(확장 상태 정보에서).
+클라이언트 모델에서 캐릭터의 인종을 읽습니다.
+
 
 <a id="api-uo-sex"></a>
 ### [UO.Sex](KO-UO-Topic-character-Part-4#uo-sex)
 
 [캐릭터](KO-UO-Topic-character)
 
-현재 캐릭터의 성별을 반환합니다.
+클라이언트 모델에서 성별 및 인종 코드를 읽습니다.

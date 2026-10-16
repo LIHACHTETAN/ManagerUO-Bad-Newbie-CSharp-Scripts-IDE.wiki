@@ -41,3 +41,13 @@ Nelle pagine delle impostazioni, **Applica** dovrebbe:
 Prima dell'aggiornamento, copia la directory delle impostazioni e i tuoi script. Non pubblicare il tuo profilo senza averlo cancellato: potrebbe contenere nome del personaggio, indirizzo del server, percorsi e macro personalizzate.
 
 [Home](IT-Home) · [C#](IT-CSharp-Language-Manual) · [IDE](IT-CSharp-IDE) · [API](IT-Runtime-API-Alphabetical-Index) · [Esempi](IT-Examples-and-Recipes)
+
+<!-- MANAGER-PORTABLE -->
+<a name="manager-data"></a>
+## Manager: eliminazione e dati locali
+
+Selezionare una scheda e scegliere Elimina profilo, oppure selezionare un gruppo e scegliere Elimina. La conferma mostra il nome. Eliminando un gruppo si eliminano anche i suoi profili; i file degli script restano sul disco.
+
+Arrestare prima le sessioni attive. Manager impedisce di eliminare un profilo o gruppo con sessioni in esecuzione. Annullare conserva i dati.
+
+La cartella Game Manager accanto a Manager contiene profili, impostazioni, layout, dati WebView2 e nuove credenziali. Credentials conserva password cifrate con Windows DPAPI. Un altro utente Windows o computer richiede di reinserirle. Le vecchie voci Windows Credential Manager restano leggibili finché non vengono sostituite.

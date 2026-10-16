@@ -11,39 +11,44 @@ Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusie
 
 [Objets](FR-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Effectue un transfert complet de l'élément spécifié, par défaut au sol sous le personnage.
+
 
 <a id="api-uo-dropcheckcoord"></a>
 ### [UO.DropCheckCoord](FR-UO-Topic-items#uo-dropcheckcoord)
 
 [Objets](FR-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Lit ou modifie la vérification de la plage de coordonnées lors du dépôt d'objets au sol.
+
 
 <a id="api-uo-dropdelay"></a>
 ### [UO.DropDelay](FR-UO-Topic-items#uo-dropdelay)
 
 [Objets](FR-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Lit ou modifie le délai d'exécution GrabDelay utilisé par les transferts d'éléments.
+
 
 <a id="api-uo-drophere"></a>
 ### [UO.DropHere](FR-UO-Topic-items#uo-drophere)
 
 [Objets](FR-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Transfère l'intégralité de l'élément/de la pile spécifié au sol au point actuel du personnage.
+
 
 <a id="api-uo-dropitem"></a>
 ### [UO.DropItem](FR-UO-Topic-items#uo-dropitem)
 
 [Objets](FR-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Réinitialise un élément précédemment récupéré avec succès par Drag/DragItem dans le même runtime.
+
 
 <a id="api-uo-grab"></a>
 ### [UO.Grab](FR-UO-Topic-items#uo-grab)
 
 [Objets](FR-UO-Topic-items)
 
-Récupère l'article spécifié et le déplace vers le sac à dos via l'itinéraire C#/ClassicUO Grab.
+Transfère un élément vers le conteneur spécifié/récepteur ou ouvre la sélection d'éléments.

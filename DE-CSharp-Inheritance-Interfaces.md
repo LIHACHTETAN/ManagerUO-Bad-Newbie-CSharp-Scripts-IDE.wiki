@@ -72,4 +72,3 @@ UO.Print(new TimedJob("Search").Report());
 Schnittstellen beschreiben einen Vertrag, keinen abgeschlossenen Spielbetrieb. Durch die explizite Implementierung der Schnittstelle können Sie Mitglieder mit demselben Namen trennen. Modern C# unterstützt Standardimplementierungen und statische abstrakte Mitglieder von Schnittstellen in geeigneten generischen Verträgen.
 
 Offizielle Dokumentation: [Vererbung, Schnittstellen und Polymorphismus – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/inheritance).
-

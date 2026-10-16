@@ -47,4 +47,3 @@ UO.Print($"Count={count}");
 메서드의 시그니처가 대리자와 일치하면 메서드를 메서드 그룹으로 전달할 수 있습니다. `static`-lambda는 로컬 컨텍스트를 캡처하지 않습니다. 작업 반환 람다의 경우 `Func<Task>` 또는 `Func<T,Task>`를 사용하고 작업을 기다립니다. `async void`는 `void`를 요구하는 이벤트 핸들러에게 맡겨집니다.
 
 공식 문서: [대리자, 람다 및 클로저 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions).
-

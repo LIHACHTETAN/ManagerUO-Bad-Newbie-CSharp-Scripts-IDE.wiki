@@ -11,39 +11,44 @@
 
 [이동](KO-UO-Topic-movement)
 
-The getter returns the current non-negative threshold; the setter clamps negative input to 0. MoveXY/newMoveXY/MoveXYZ check it before starting and while waiting for Pathfinder completion. If stamina is below a positive threshold, the movement request returns failure/stops instead of continuing to send steps.
+이동 명령을 위한 최소 체력.
+
 
 <a id="api-uo-moveopendoor"></a>
 ### [UO.moveOpenDoor](KO-UO-Topic-movement-Part-2#uo-moveopendoor)
 
 [이동](KO-UO-Topic-movement)
 
-The getter returns the current flag; the setter stores true/false. During MoveXY/newMoveXY/MoveXYZ, true changes path construction itself: door cells are treated as traversable during A*, then the adjacent concrete door is opened just before its step. If the world changes after planning, the path look-ahead causes a bounded replan before more movement packets are sent.
+이동 방향으로 문을 열려고 시도합니다.
+
 
 <a id="api-uo-movethroughcorner"></a>
 ### [UO.moveThroughCorner](KO-UO-Topic-movement-Part-2#uo-movethroughcorner)
 
 [이동](KO-UO-Topic-movement)
 
-The getter returns the current flag; the setter stores true/false. The Pathfinder applies it when evaluating a diagonal whose two orthogonal side cells contain exactly one blocker.
+한쪽 셀이 차단된 셀 사이의 대각선 해상도입니다.
+
 
 <a id="api-uo-movethroughnpc"></a>
 ### [UO.moveThroughNPC](KO-UO-Topic-movement-Part-2#uo-movethroughnpc)
 
 [이동](KO-UO-Topic-movement)
 
-The getter returns the stored non-negative int; the setter clamps negative input to 0. MoveTo converts the current value to a bool with value>0. 0 keeps loaded living mobiles in the collision list; >0 omits their occupancy from scripted A* collision planning.
+문자 통과 시도를 허용합니다.
+
 
 <a id="api-uo-setwalkmounttimer"></a>
 ### [UO.SetWalkMountTimer](KO-UO-Topic-movement-Part-2#uo-setwalkmounttimer)
 
 [이동](KO-UO-Topic-movement)
 
-Sets the ClassicUO player movement completion delay used when **walking while mounted**. The value is propagated from C# runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
+말을 타고 걷기 위한 걸음 간격을 설정합니다. 의도적으로 속도를 줄이거나 표준 속도로 돌아갈 때 사용합니다. 이 명령을 사용하면 표준 템포 이상으로 이동 속도를 높일 수 없습니다.
+
 
 <a id="api-uo-setwalkunmounttimer"></a>
 ### [UO.SetWalkUnmountTimer](KO-UO-Topic-movement-Part-2#uo-setwalkunmounttimer)
 
 [이동](KO-UO-Topic-movement)
 
-Sets the ClassicUO player movement completion delay used when **walking on foot**. The value is propagated from C# runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
+걷는 단계 간격을 설정합니다. 의도적으로 속도를 줄이거나 표준 속도로 돌아갈 때 사용합니다. 이 명령을 사용하면 표준 템포 이상으로 이동 속도를 높일 수 없습니다.

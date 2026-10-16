@@ -18,46 +18,52 @@ Windows/SDL에 현재 클라이언트 창을 앞으로 가져오도록 요청합
 
 [다세대 및 주택](KO-UO-Topic-multis-houses)
 
-Reads the actual loaded ClassicUO multi/house component collection. Each returned component is a C# array with this layout:
+한 집의 구성 요소에 대한 기록을 읽습니다.
+
 
 <a id="api-uo-getmultipartsatposition"></a>
 ### [UO.GetMultiPartsAtPosition](KO-UO-Topic-multis-houses#uo-getmultipartsatposition)
 
 [다세대 및 주택](KO-UO-Topic-multis-houses)
 
-현재 로드된 모든 ClassicUO 주택/다세대를 검색하고 요청된 world 타일에 있는 구성요소를 반환합니다. 각 구성 요소는 `GetMultiAllParts`와 동일한 레이아웃을 사용합니다.
+지정된 월드 셀에 있는 주택의 구성 요소를 읽습니다.
+
 
 <a id="api-uo-getmultis"></a>
 ### [UO.GetMultis](KO-UO-Topic-multis-houses#uo-getmultis)
 
 [다세대 및 주택](KO-UO-Topic-multis-houses)
 
-클라이언트가 IsHouse를 정의한 로드된 세계 객체의 배열 serial를 반환합니다. 이는 Pascal TMultiItem 항목이 아닌 숫자 식별자의 배열입니다. 특정 다중 구성요소의 경우 GetMultiAllParts를 사용하세요.
+클라이언트가 홈/멀티로 인식한 로드된 개체 목록입니다.
+
 
 <a id="api-uo-getworldcell"></a>
 ### [UO.GetWorldCell](KO-UO-Topic-world-geometry#uo-getworldcell)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-셀 x, y에 토지, 정적 및 로드된 세계 항목의 레코드 배열을 반환합니다. 지도가 없으면 현재 지도가 사용됩니다. 각 항목은 레이어 유형, serial, graphic, 좌표, 색상 및 타일 데이터 속성을 설명합니다. 문자열 serial이 아닌 레코드 배열입니다.
+선택한 지역에 확장된 지상 기록, 지상 기록, 로드된 월드 아이템을 읽습니다.
+
 
 <a id="api-uo-getworlditems"></a>
 ### [UO.GetWorldItems](KO-UO-Topic-search-Part-2#uo-getworlditems)
 
 [검색](KO-UO-Topic-search)
 
-Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
+월드 아이템 또는 선택한 컨테이너의 배열 ID을 반환합니다.
+
 
 <a id="api-uo-isworldcellpassable"></a>
 ### [UO.IsWorldCellPassable](KO-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Evaluates passability against the currently loaded world/map data and uses the destination Z input in the passability result/fallback semantics.
+인접한 월드 셀로의 전환 하나를 확인하고 높이와 함께 통과 가능한 플래그를 반환합니다.
+
 
 <a id="api-uo-useworldobject"></a>
 ### [UO.UseWorldObject](KO-UO-Topic-items-Part-2#uo-useworldobject)
 
 [아이템](KO-UO-Topic-items)
 
-serial 또는 저장된 이름을 해결한 다음 UseObject(더블 클릭)을 통해 개체를 적용합니다. UseWorldObject은 UserObject의 별칭입니다. 이것은 새로운 세계 객체의 생성이 아닙니다.
+serialOrName부터 GetObject까지 활성화하고 UseObject를 호출합니다. 문자열 이름은 이름 graphic/type이 아닌 개체 별칭입니다.

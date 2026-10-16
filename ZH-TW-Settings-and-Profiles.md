@@ -41,3 +41,13 @@
 在更新之前，複製設定目錄和您自己的腳本。未經清除，請勿發布您的個人資料：它可能包含角色名稱、伺服器位址、路徑和自訂巨集。
 
 [家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [API](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes)
+
+<!-- MANAGER-PORTABLE -->
+<a name="manager-data"></a>
+## 管理器：刪除與本機資料
+
+選取角色設定卡並按「刪除設定」，或選取群組並按「刪除」。確認視窗會顯示名稱。刪除群組也會刪除其設定；腳本檔案保留在磁碟上。
+
+請先停止作用中的遊戲工作階段。設定或群組仍有執行中的工作階段時，管理器會拒絕刪除。取消確認會保留資料。
+
+預設 Game Manager 資料夾位於 Manager 程式旁，包含設定、版面配置、WebView2 資料和新認證。Credentials 儲存由 Windows DPAPI 加密的密碼；換用其他 Windows 使用者或電腦時需要重新輸入。舊 Windows Credential Manager 記錄在被取代前仍可讀取。

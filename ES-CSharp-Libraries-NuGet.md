@@ -43,4 +43,3 @@ En un proyecto estándar, la dependencia NuGet se declara como `PackageReference
 Para el script `.csx`, existen directivas `#r` para la referencia del ensamblado y `#load` para el script fuente si lo configura el host. El método de conexión para el juego API y el punto de entrada del proyecto del usuario se describen por separado en las plantillas IDE. No cree un segundo objeto de sesión de juego independiente dentro de la biblioteca.
 
 Documentación oficial: [Bibliotecas, Proyectos y NuGet - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/).
-

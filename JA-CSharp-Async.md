@@ -54,4 +54,3 @@ UO.Print(results.Sum().ToString());
 `Task.WhenAll` はすべてのタスクを待機し、`WhenAny` は最初に完了したタスクを待機します。 `WhenAny` にある他のタスクは自動的にキャンセルされません。 `ValueTask`はスペシャルAPIで有用であり、再待機に制限があります。非同期チェーンでは `.Wait()` と `.Result` を避けてください。 `await` に期待してください。
 
 公式ドキュメント: [async、await、Task および ValueTask - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/)。
-

@@ -57,4 +57,3 @@ foreach (var total in totals)
 `First` 若沒有元素則拋出異常； `FirstOrDefault` 傳回預設值。重新枚舉延遲的請求可能會再次讀取更改的數據，因此請仔細拍攝遊戲清單的快照。
 
 官方文件：[LINQ，資料檢索與轉換 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/linq/)。
-

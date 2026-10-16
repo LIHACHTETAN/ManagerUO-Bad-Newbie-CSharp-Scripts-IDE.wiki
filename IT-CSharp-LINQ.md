@@ -57,4 +57,3 @@ foreach (var total in totals)
 `First` lancia un'eccezione se non ci sono elementi; `FirstOrDefault` restituisce il valore predefinito. Enumerare nuovamente una richiesta rinviata è possibile leggere nuovamente i dati modificati, quindi scattare attentamente un'istantanea dell'elenco dei giochi.
 
 Documentazione ufficiale: [LINQ, Recupero e trasformazione dei dati - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/linq/).
-

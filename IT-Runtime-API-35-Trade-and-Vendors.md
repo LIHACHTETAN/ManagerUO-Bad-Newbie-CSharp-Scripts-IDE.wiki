@@ -11,109 +11,124 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 
 [Commercio](IT-UO-Topic-trade)
 
-Cancella la finestra degli scambi con indice TradeNum dall'elenco degli scambi attivi.
+Annulla lo scambio selezionato e ne chiude la finestra.
+
 
 <a id="api-uo-clearshoplist"></a>
 ### [UO.ClearShopList](IT-UO-Topic-shops-vendors#uo-clearshoplist)
 
 [Negozi e venditori](IT-UO-Topic-shops-vendors)
 
-Cancella i contenuti salvati dell'elenco dei prodotti di un fornitore.
+Rimuove le regole per l'acquisto e la vendita automatica del profilo attivo.
+
 
 <a id="api-uo-confirmtrade"></a>
 ### [UO.ConfirmTrade](IT-UO-Topic-trade#uo-confirmtrade)
 
 [Commercio](IT-UO-Topic-trade)
 
-Conferma uno scambio selezionando la casella di conferma per lo scambio con indice TradeNum nell'elenco degli scambi attivi.
+Imposta il flag di consenso personalizzato sull'exchange selezionato.
+
 
 <a id="api-uo-getshoplist"></a>
 ### [UO.GetShopList](IT-UO-Topic-shops-vendors#uo-getshoplist)
 
 [Negozi e venditori](IT-UO-Topic-shops-vendors)
 
-Restituisce il contenuto dell'ultimo elenco di prodotti del fornitore come un array di stringhe.
+Legge i prodotti dell'ultima offerta attiva del venditore NPC. Ti consente di controllare il tipo, la quantità e il prezzo prima di acquistare o vendere.
+
 
 <a id="api-uo-gettradecontainer"></a>
 ### [UO.GetTradeContainer](IT-UO-Topic-trade#uo-gettradecontainer)
 
 [Commercio](IT-UO-Topic-trade)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Restituisce il numerico serial di uno dei due contenitori di scambio.
+
 
 <a id="api-uo-gettradeopponent"></a>
 ### [UO.GetTradeOpponent](IT-UO-Topic-trade#uo-gettradeopponent)
 
 [Commercio](IT-UO-Topic-trade)
 
-Restituisce il numero di serie (ID) dell'avversario nella finestra di scambio sicuro specificata.
+Restituisce il numero serial del carattere partner.
+
 
 <a id="api-uo-gettradeopponentname"></a>
 ### [UO.GetTradeOpponentName](IT-UO-Topic-trade#uo-gettradeopponentname)
 
 [Commercio](IT-UO-Topic-trade)
 
-Restituisce il nome dell'avversario nella finestra di scambio sicuro specificata.
+Restituisce il nome del partner ricevuto insieme alla finestra di scambio.
+
 
 <a id="api-uo-istrade"></a>
 ### [UO.IsTrade](IT-UO-Topic-trade#uo-istrade)
 
 [Commercio](IT-UO-Topic-trade)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Verifica la presenza di una finestra di scambio sicura aperta.
+
 
 <a id="api-uo-sendshopreply"></a>
 ### [UO.SendShopReply](IT-UO-Topic-shops-vendors#uo-sendshopreply)
 
 [Negozi e venditori](IT-UO-Topic-shops-vendors)
 
-Passa la stringa di risposta all'ultima finestra del negozio aperta. Se non è presente alcuna finestra del negozio, segnala un errore. La stringa deve corrispondere al contratto SendYokoShopReply della finestra corrente; Questa non è una normale replica NPC.
+Invia la selezione del prodotto all'ultima offerta attiva del venditore NPC. La direzione della transazione è determinata dall'offerta: acquistare da NPC o vendergli.
+
 
 <a id="api-uo-shop"></a>
 ### [UO.Shop](IT-UO-Topic-shops-vendors#uo-shop)
 
 [Negozi e venditori](IT-UO-Topic-shops-vendors)
 
-Apre il menu dell'editor degli elenchi di acquisto e vendita.
+Stampa un elenco locale delle linee commerciali.
+
 
 <a id="api-uo-tradecheck"></a>
 ### [UO.TradeCheck](IT-UO-Topic-trade#uo-tradecheck)
 
 [Commercio](IT-UO-Topic-trade)
 
-Restituisce lo stato di "controllo" (accettazione) del partecipante nella finestra di trading sicuro.
+Legge i flag di consenso; il modulo a tre parametri modifica anche la propria casella di controllo.
+
 
 <a id="api-uo-tradecontainer"></a>
 ### [UO.TradeContainer](IT-UO-Topic-trade#uo-tradecontainer)
 
 [Commercio](IT-UO-Topic-trade)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Restituisce serial del suo contenitore di scambio come stringa esadecimale.
+
 
 <a id="api-uo-tradecount"></a>
 ### [UO.TradeCount](IT-UO-Topic-trade#uo-tradecount)
 
 [Commercio](IT-UO-Topic-trade)
 
-Restituisce il numero di finestre di trading sicure attive.
+Restituisce il numero di finestre di scambio aperte.
+
 
 <a id="api-uo-tradename"></a>
 ### [UO.TradeName](IT-UO-Topic-trade#uo-tradename)
 
 [Commercio](IT-UO-Topic-trade)
 
-Restituisce il nome dell'altra parte dalla finestra di scambio attiva all'indice della finestra da 0. Questi sono i dati della finestra del client, non la ricerca di un personaggio nel mondo.
+Restituisce il nome del partner dalla finestra di scambio in base all'indice da zero.
+
 
 <a id="api-uo-tradeopponent"></a>
 ### [UO.TradeOpponent](IT-UO-Topic-trade#uo-tradeopponent)
 
 [Commercio](IT-UO-Topic-trade)
 
-Restituisce serial dell'altro lato della finestra di scambio attiva come stringa esadecimale. L'argomento è l'indice della finestra attiva da 0.
+Restituisce serial del contenitore partner come stringa esadecimale; questo non è un carattere ID.
+
 
 <a id="api-uo-vendormenu"></a>
 ### [UO.VendorMenu](IT-UO-Topic-shops-vendors#uo-vendormenu)
 
 [Negozi e venditori](IT-UO-Topic-shops-vendors)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Utilizza un venditore o registra un hook di menu permanente.

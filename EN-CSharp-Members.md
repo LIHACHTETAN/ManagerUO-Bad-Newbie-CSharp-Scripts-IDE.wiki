@@ -68,4 +68,3 @@ UO.Print(counters["items"].ToString());
 `required` requires a member to be populated when an object is created. Object and collection initializers do not replace checking for valid game values. Partial types `partial` combine multiple declarations when compiling a single project.
 
 Official Documentation: [Fields, Properties, Indexers, and Modifiers - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties).
-

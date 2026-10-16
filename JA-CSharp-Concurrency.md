@@ -47,4 +47,3 @@ UO.Print(values["items"].ToString());
 `lock` は同期セクション、`SemaphoreSlim.WaitAsync` - アクセスの非同期待機、`Interlocked` - 個々のアトミック操作を保護します。長時間の外部作業中にロックを保持したり、スクリプトの完了後にセッションにアクセスして忘れられたタスクを実行したりしないでください。
 
 公式ドキュメント: [スレッド、タスク、同期 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/async-scenarios)。
-

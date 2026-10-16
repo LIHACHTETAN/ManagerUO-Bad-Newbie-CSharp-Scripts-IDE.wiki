@@ -54,4 +54,3 @@ UO.Print(results.Sum().ToString());
 `Task.WhenAll` 等待所有任務，`WhenAny` 等待第一個完成的任務。 `WhenAny`下的其他任務不會自動取消。 `ValueTask`在特殊的API中有用，並且對重新等待有限制。避免非同步鏈中的`.Wait()`和`.Result`；期待`await`。
 
 官方文件：[async、await、Task 和 ValueTask - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/)。
-

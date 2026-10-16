@@ -11,18 +11,20 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 
 [Gruppo](IT-UO-Topic-party)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+Invia un messaggio all'intero gruppo.
+
 
 <a id="api-uo-say"></a>
 ### [UO.Say](IT-UO-Topic-speech-chat#uo-say)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+Invia il normale discorso del personaggio al server: ad esempio, un indirizzo a un banchiere o un comando a un animale domestico.
+
 
 <a id="api-uo-uosay"></a>
 ### [UO.UOSay](IT-UO-Topic-speech-chat#uo-uosay)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+Invia il normale discorso del personaggio al server: ad esempio, un indirizzo a un banchiere o un comando a un animale domestico.

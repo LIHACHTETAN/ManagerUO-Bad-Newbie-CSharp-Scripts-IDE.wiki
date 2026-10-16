@@ -58,4 +58,3 @@ UO.Print(RequirePositive(3).ToString());
 No interceptes la cancelación sin la intención de finalizar el guión. La limpieza debería liberar sus propios recursos; una llamada de juego cancelada a `finally` puede generar una excepción nuevamente. El error de compilación se detecta antes de la ejecución y no es un error normal dentro de `try` el código de ejecución.
 
 Documentación oficial: [Excepciones, intentar/capturar/finalmente y lanzar - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/).
-

@@ -58,4 +58,3 @@ UO.Print(RequirePositive(3).ToString());
 Fangen Sie den Abbruch nicht ab, ohne die Absicht zu haben, das Skript zu beenden. Die Reinigung soll eigene Ressourcen freisetzen; Ein abgebrochener Spielaufruf an `finally` kann erneut eine Ausnahme auslösen. Der Kompilierungsfehler wird vor der Ausführung erkannt und ist kein normaler Fehler innerhalb `try` des ausführenden Codes.
 
 Offizielle Dokumentation: [Ausnahmen, try/catch/finally und throw – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/).
-

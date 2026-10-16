@@ -52,4 +52,3 @@ UO.Print($"{value.Name}: {value.Amount}");
 Reflection and dynamic do not provide access to game data that the client did not receive. When calling an unknown member via dynamic, an error occurs at runtime; regular typed code often detects it before execution.
 
 Official documentation: [Attributes, reflection and dynamic - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/).
-

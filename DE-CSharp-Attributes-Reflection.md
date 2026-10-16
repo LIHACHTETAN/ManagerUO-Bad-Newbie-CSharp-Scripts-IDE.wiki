@@ -52,4 +52,3 @@ UO.Print($"{value.Name}: {value.Amount}");
 Reflection und Dynamic ermöglichen keinen Zugriff auf Spieldaten, die der Client nicht erhalten hat. Beim Aufruf eines unbekannten Members per Dynamic kommt es zur Laufzeit zu einem Fehler; Normaler typisierter Code erkennt dies oft vor der Ausführung.
 
 Offizielle Dokumentation: [Attribute, Reflexion und Dynamik – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/).
-

@@ -63,4 +63,3 @@ UO.Print(lease.Released.ToString());
 ```
 
 公式ドキュメント: [リリースリソース: `IDisposable`、`using`、`await using` - Microsoft 学習](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/using)。
-

@@ -62,4 +62,3 @@ Do not replace stopping the script with an infinite interception `OperationCance
 Official Documentation: [Cancel, Pause, and Background Scripts - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/cancel-an-async-task-or-a-list-of-tasks).
 
 The cancellation request is cooperative. `Task.Delay` without `Cancellation` transfer, waiting for third-party task and library call without cancel support can continue after pressing `Stop`. Once a cancellation request is made, further gaming activities of that execution are prohibited; this does not force any .NET code to terminate immediately.
-

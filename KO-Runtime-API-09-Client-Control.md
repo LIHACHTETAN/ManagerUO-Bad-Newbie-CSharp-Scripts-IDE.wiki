@@ -11,21 +11,24 @@
 
 [마우스 및 키보드](KO-UO-Topic-mouse-keyboard)
 
-개체를 한 번 클릭하면(십자선을 사용하는 것과 혼동하지 마십시오) 일반적으로 개체의 이름이 표시됩니다.
+GameActions.SingleClick를 통해 개체에 대한 단일 클릭을 보냅니다.
+
 
 <a id="api-uo-clickonobject"></a>
 ### [UO.ClickOnObject](KO-UO-Topic-items#uo-clickonobject)
 
 [아이템](KO-UO-Topic-items)
 
-지정된 ObjID를 가진 개체에 대한 단일 클릭을 보냅니다.
+GameActions.SingleClick를 통해 개체에 대한 단일 클릭을 보냅니다.
+
 
 <a id="api-uo-clienthide"></a>
 ### [UO.ClientHide](KO-UO-Topic-client-ui#uo-clienthide)
 
 [Client UI](KO-UO-Topic-client-ui)
 
-지정된 serial가 클라이언트 브리지를 통해 로컬로 숨겨집니다. 호출 후 1를 반환하므로 이 결과는 객체가 존재했거나 숨겨져 있었음을 증명하지 않습니다. 대화형 선택을 위해서는 Hide()를 사용하세요.
+serial 로드된 아이템이나 ClassicUO 디스플레이의 기타 캐릭터(컨테이너, 종이인형, 장착된 아이템 포함)를 숨깁니다.
+
 
 <a id="api-uo-hide"></a>
 ### [UO.Hide](KO-UO-Topic-client-ui#uo-hide)
@@ -39,25 +42,28 @@
 
 [마우스 및 키보드](KO-UO-Topic-mouse-keyboard)
 
-포인터를 x,y로 이동하고 명령 이름에 따라 왼쪽/오른쪽 단일/더블 클릭을 에뮬레이트합니다. 좌표는 게임 세계의 셀이 아닌 클라이언트 창을 참조합니다.
+단일 마우스 클릭을 합성합니다: 왼쪽 버튼.
+
 
 <a id="api-uo-ldblclick"></a>
 ### [UO.LDblClick](KO-UO-Topic-mouse-keyboard#uo-ldblclick)
 
 [마우스 및 키보드](KO-UO-Topic-mouse-keyboard)
 
-포인터를 x,y로 이동하고 명령 이름에 따라 왼쪽/오른쪽 단일/더블 클릭을 에뮬레이트합니다. 좌표는 게임 세계의 셀이 아닌 클라이언트 창을 참조합니다.
+더블 마우스 클릭을 합성합니다: 왼쪽 버튼.
+
 
 <a id="api-uo-rclick"></a>
 ### [UO.RClick](KO-UO-Topic-mouse-keyboard#uo-rclick)
 
 [마우스 및 키보드](KO-UO-Topic-mouse-keyboard)
 
-포인터를 x,y로 이동하고 명령 이름에 따라 왼쪽/오른쪽 단일/더블 클릭을 에뮬레이트합니다. 좌표는 게임 세계의 셀이 아닌 클라이언트 창을 참조합니다.
+단일 마우스 클릭을 합성합니다: 오른쪽 버튼.
+
 
 <a id="api-uo-rdblclick"></a>
 ### [UO.RDblClick](KO-UO-Topic-mouse-keyboard#uo-rdblclick)
 
 [마우스 및 키보드](KO-UO-Topic-mouse-keyboard)
 
-포인터를 x,y로 이동하고 명령 이름에 따라 왼쪽/오른쪽 단일/더블 클릭을 에뮬레이트합니다. 좌표는 게임 세계의 셀이 아닌 클라이언트 창을 참조합니다.
+더블 마우스 클릭을 합성합니다: 오른쪽 버튼.

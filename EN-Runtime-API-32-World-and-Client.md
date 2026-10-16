@@ -18,46 +18,52 @@ Requests Windows/SDL to bring the current client window to the front. There are 
 
 [Multis & Houses](EN-UO-Topic-multis-houses)
 
-Reads the actual loaded ClassicUO multi/house component collection. Each returned component is a C# array with this layout:
+Reads records of a component of one house.
+
 
 <a id="api-uo-getmultipartsatposition"></a>
 ### [UO.GetMultiPartsAtPosition](EN-UO-Topic-multis-houses#uo-getmultipartsatposition)
 
 [Multis & Houses](EN-UO-Topic-multis-houses)
 
-Searches every currently loaded ClassicUO house/multi and returns components located at the requested world tile. Each component uses the same layout as `GetMultiAllParts`:
+Reads the components of houses in the specified world cell.
+
 
 <a id="api-uo-getmultis"></a>
 ### [UO.GetMultis](EN-UO-Topic-multis-houses#uo-getmultis)
 
 [Multis & Houses](EN-UO-Topic-multis-houses)
 
-Returns a serial array of loaded world objects for which the client defines IsHouse. This is an array of numeric identifiers, not Pascal TMultiItem entries. For specific multi components, use GetMultiAllParts.
+List of loaded objects recognized by the client as home/multi.
+
 
 <a id="api-uo-getworldcell"></a>
 ### [UO.GetWorldCell](EN-UO-Topic-world-geometry#uo-getworldcell)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
-Returns an array of records of land, static, and loaded world items at cell x,y. Without map, the current map is used. Each entry describes the layer type, serial, graphic, coordinates, color, and tiledata properties; This is an array of records, not a string serial.
+Reads extended ground records, above ground records, and loaded world items in the selected area.
+
 
 <a id="api-uo-getworlditems"></a>
 ### [UO.GetWorldItems](EN-UO-Topic-search-Part-2#uo-getworlditems)
 
 [Search](EN-UO-Topic-search)
 
-Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
+Returns an array ID of world items or the selected container.
+
 
 <a id="api-uo-isworldcellpassable"></a>
 ### [UO.IsWorldCellPassable](EN-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
-Evaluates passability against the currently loaded world/map data and uses the destination Z input in the passability result/fallback semantics.
+Checks one transition to an adjacent world cell and returns the passable flag along with the height.
+
 
 <a id="api-uo-useworldobject"></a>
 ### [UO.UseWorldObject](EN-UO-Topic-items-Part-2#uo-useworldobject)
 
 [Items](EN-UO-Topic-items)
 
-Resolves serial or stored name, then applies the object via UseObject (double click). UseWorldObject is an alias of UserObject. This is not the creation of a new world object.
+Enables serialOrName through GetObject and calls UseObject. The string name is an object alias, not a graphic/type name.

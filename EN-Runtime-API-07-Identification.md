@@ -11,35 +11,40 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 [Character](EN-UO-Topic-character)
 
-Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
+Reads the character's title.
+
 
 <a id="api-uo-charname"></a>
 ### [UO.CharName](EN-UO-Topic-character#uo-charname)
 
 [Character](EN-UO-Topic-character)
 
-Returns the name of the current character.
+Reads the character's name.
+
 
 <a id="api-uo-chartitle"></a>
 ### [UO.CharTitle](EN-UO-Topic-character#uo-chartitle)
 
 [Character](EN-UO-Topic-character)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Reads the character's title.
+
 
 <a id="api-uo-getrace"></a>
 ### [UO.GetRace](EN-UO-Topic-character-Part-2#uo-getrace)
 
 [Character](EN-UO-Topic-character)
 
-Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
+Reads the character's race from the client model.
+
 
 <a id="api-uo-getsex"></a>
 ### [UO.GetSex](EN-UO-Topic-character-Part-3#uo-getsex)
 
 [Character](EN-UO-Topic-character)
 
-Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
+Reads the gender and race code from the client model.
+
 
 <a id="api-uo-info"></a>
 ### [UO.Info](EN-UO-Topic-diagnostics-introspection#uo-info)
@@ -60,11 +65,12 @@ Logs the object's color in hexadecimal 0xHHHH. Without an argument, lasttarget i
 
 [Character](EN-UO-Topic-character)
 
-Returns the character's race as a numeric value (from the extended status information).
+Reads the character's race from the client model.
+
 
 <a id="api-uo-sex"></a>
 ### [UO.Sex](EN-UO-Topic-character-Part-4#uo-sex)
 
 [Character](EN-UO-Topic-character)
 
-Returns the gender of the current character.
+Reads the gender and race code from the client model.

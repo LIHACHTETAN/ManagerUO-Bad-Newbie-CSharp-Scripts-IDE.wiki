@@ -11,11 +11,12 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 
 [Charaktere und Kreaturen](DE-UO-Topic-mobiles)
 
-Gibt den mobilen Notarwert mit ObjID zurück (siehe.
+Liest den Ruf des Charakters aus dem Clientmodell.
+
 
 <a id="api-uo-notoriety"></a>
 ### [UO.Notoriety](DE-UO-Topic-mobiles#uo-notoriety)
 
 [Charaktere und Kreaturen](DE-UO-Topic-mobiles)
 
-Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
+Liest den Ruf des Charakters aus dem Clientmodell.

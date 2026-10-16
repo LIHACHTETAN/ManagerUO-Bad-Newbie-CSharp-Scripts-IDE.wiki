@@ -43,4 +43,3 @@ System.Console.WriteLine(System.Math.Abs(-3));
 對於`.csx`腳本，有用於程序集引用的`#r`指令和用於來源腳本的`#load`（如果由主機配置）。遊戲API的連接方法和使用者項目輸入點在IDE模板中分別描述。不要在庫內創建第二個獨立的遊戲會話物件。
 
 官方文件：[函式庫、專案和NuGet - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/)。
-

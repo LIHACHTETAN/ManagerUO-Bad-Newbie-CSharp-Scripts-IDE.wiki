@@ -11,67 +11,76 @@
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
-Перемикає **від’єднаний** профіль C#/ClassicUO на інший існуючий профіль персонажа на поточному сервері. Метадані символів, збережені разом із профілем, використовуються для налаштування наступного входу/повторного підключення. Поточний профіль зберігається та вивантажується перед прийняттям нового вибору.
+Змінює вибраний профіль наступного підключення самостійного клієнта, коли сесія вимкнена.
+
 
 <a id="api-uo-extchangeprofile"></a>
 ### [UO.ExtChangeProfile](UO-Topic-profiles-configuration#uo-extchangeprofile)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
-Extended profile selection for a disconnected client. The command validates that the target profile exists beneath the selected server-name folder, saves/unloads the current profile, stores the selected shard in ClassicUO settings and supplies the target character to the real login character-selection flow.
+Змінює вибраний профіль наступного підключення самостійного клієнта, коли сесія вимкнена.
+
 
 <a id="api-uo-getprofile"></a>
 ### [UO.GetProfile](UO-Topic-profiles-configuration#uo-getprofile)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Читає публічний опис персонажа, який сервер надсилає вікна Profile. Корисно для читання нотаток або пошуку тексту в описі вибраного персонажа. Це не налаштування профілю менеджера.
+
 
 <a id="api-uo-loadhotkeys"></a>
 ### [UO.LoadHotkeys](UO-Topic-profiles-configuration#uo-loadhotkeys)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
-Reloads the macro/hotkey definitions for the **current profile** from `macros.xml`. Because profile storage is server-scoped, the file is read from the active server-name profile folder for the current character.
+Завантажує збережені макроси та гарячі клавіші.
+
 
 <a id="api-uo-profilename"></a>
 ### [UO.ProfileName](UO-Topic-profiles-configuration#uo-profilename)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Читає ім'я поточного профілю.
+
 
 <a id="api-uo-profileshardname"></a>
 ### [UO.ProfileShardName](UO-Topic-profiles-configuration#uo-profileshardname)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Читає ім'я шарда.
+
 
 <a id="api-uo-reqprofile"></a>
 ### [UO.ReqProfile](UO-Topic-profiles-configuration#uo-reqprofile)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+Друкує відомий profile-текст персонажа.
+
 
 <a id="api-uo-resetprofile"></a>
 ### [UO.ResetProfile](UO-Topic-profiles-configuration#uo-resetprofile)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
-Resets the **currently loaded ClassicUO/C# character profile** to `default.json` (or built-in defaults when no default file exists). The profile identity is preserved: account/user name, connected server name and character name are copied back into the reset profile. The result is saved to the current server-specific `profile.json`.
+Скидає активний профіль до значень за промовчанням.
+
 
 <a id="api-uo-saveconfig"></a>
 ### [UO.SaveConfig](UO-Topic-profiles-configuration#uo-saveconfig)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
-Зберігає поточну конфігурацію.
+Зберігає поточний профіль ClassicUO.
+
 
 <a id="api-uo-savehotkeys"></a>
 ### [UO.SaveHotkeys](UO-Topic-profiles-configuration#uo-savehotkeys)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
-Writes the current macro list to the active profile's `macros.xml`. The file is stored under the current server-name/character profile directory.
+Зберігає макроси та гарячі клавіші.

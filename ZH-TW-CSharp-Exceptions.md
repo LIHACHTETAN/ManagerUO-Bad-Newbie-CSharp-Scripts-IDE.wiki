@@ -58,4 +58,3 @@ UO.Print(RequirePositive(3).ToString());
 不要在沒有結束腳本的意圖的情況下攔截取消。清潔應該釋放自己的資源；取消對 `finally` 的遊戲呼叫可能會再次引發異常。編譯錯誤是在執行之前檢測到的，並且不是`try`執行程式碼中的正常錯誤。
 
 官方文件：[異常、try/catch/finally 和 throw - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/)。
-

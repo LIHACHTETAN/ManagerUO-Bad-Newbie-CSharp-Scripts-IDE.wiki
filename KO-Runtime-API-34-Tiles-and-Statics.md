@@ -11,105 +11,120 @@
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+로컬 스크립트 상태에 사용자 정의 정적 항목을 추가합니다. 숫자 graphic는 PathFinder의 로컬 장애물 확인에 사용됩니다. 개체가 서버에 생성되지 않습니다. 번호가 지정되지 않은 텍스트가 포함된 2개의 인수 호출은 레거시 값을 유지하고 패스파인더에 정적을 추가하지 않습니다.
+
 
 <a id="api-uo-clearuserstatics"></a>
 ### [UO.ClearUserStatics](KO-UO-Topic-world-geometry#uo-clearuserstatics)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+모든 사용자 정적 런타임 항목과 로컬 정적 관리자 개체를 제거합니다.
+
 
 <a id="api-uo-getlandscapetile"></a>
 ### [UO.GetLandscapeTile](KO-UO-Topic-world-geometry#uo-getlandscapetile)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+현재 카드의 한 셀의 토지를 읽습니다.
+
 
 <a id="api-uo-getlandtileat"></a>
 ### [UO.GetLandTileAt](KO-UO-Topic-world-geometry#uo-getlandtileat)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+선택한 셀의 확장된 토지 기록을 반환합니다.
+
 
 <a id="api-uo-getlandtiledata"></a>
 ### [UO.GetLandTileData](KO-UO-Topic-world-geometry#uo-getlandtiledata)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+타일데이터에서 확장된 토지 참조 레코드를 읽습니다.
+
 
 <a id="api-uo-getstaticart"></a>
 ### [UO.GetStaticArt](KO-UO-Topic-world-geometry#uo-getstaticart)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Loads the requested static art from the active ClassicUO asset loaders (MUL/UOP), applies hue/partial-hue rules and encodes a complete 24-bit BMP byte array.
+설치된 Ultima Online 그래픽 파일에서 단일 그래픽 이미지를 가져와 BMP 형식으로 메모리에 반환합니다. 게임 리소스, 아이콘 크기를 확인하고, 픽셀 색상을 읽고, 항목의 색상 버전을 비교하는 데 유용합니다. 명령어 자체로는 창을 열거나, 파일을 저장하거나, 월드에 있는 아이템을 검색하는 기능은 없습니다.
+
 
 <a id="api-uo-getstatictileat"></a>
 ### [UO.GetStaticTileAt](KO-UO-Topic-world-geometry#uo-getstatictileat)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+선택한 셀의 지면 위 한 레코드의 확장 레코드를 반환합니다.
+
 
 <a id="api-uo-getstatictiledata"></a>
 ### [UO.GetStaticTileData](KO-UO-Topic-world-geometry#uo-getstatictiledata)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+타일데이터에서 정적 확장 참조 항목 graphic를 읽습니다.
+
 
 <a id="api-uo-getstatictiles"></a>
 ### [UO.GetStaticTiles](KO-UO-Topic-world-geometry#uo-getstatictiles)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+현재 지도의 한 셀에 있는 지상 항목을 읽습니다.
+
 
 <a id="api-uo-gettileflags"></a>
 ### [UO.GetTileFlags](KO-UO-Topic-world-geometry#uo-gettileflags)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+타일데이터 항목에서 비트마스크 graphic 속성을 읽습니다.
+
 
 <a id="api-uo-gettileheight"></a>
 ### [UO.GetTileHeight](KO-UO-Topic-world-geometry#uo-gettileheight)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+타일데이터 항목에서 높이 graphic를 읽습니다.
+
 
 <a id="api-uo-gettilename"></a>
 ### [UO.GetTileName](KO-UO-Topic-world-geometry#uo-gettilename)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+타일데이터 항목에서 이름 graphic을 읽습니다.
+
 
 <a id="api-uo-gettilexym"></a>
 ### [UO.GetTileXYM](KO-UO-Topic-world-geometry#uo-gettilexym)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+현재 로드된 게임 카드 셀의 개체 체인에서 일치하는 graphic ID를 읽습니다.
+
 
 <a id="api-uo-getuserstatic"></a>
 ### [UO.GetUserStatic](KO-UO-Topic-world-geometry#uo-getuserstatic)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+저장된 사용자 정적 레코드를 읽습니다.
+
 
 <a id="api-uo-getuserstatics"></a>
 ### [UO.GetUserStatics](KO-UO-Topic-world-geometry#uo-getuserstatics)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+상태를 읽습니다.UserStatics.
+
 
 <a id="api-uo-infotile"></a>
 ### [UO.InfoTile](KO-UO-Topic-diagnostics-introspection#uo-infotile)
@@ -123,46 +138,52 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+로컬 지도 데이터와 비교하여 셀의 특성을 확인합니다.
+
 
 <a id="api-uo-istreetile"></a>
 ### [UO.IsTreeTile](KO-UO-Topic-world-geometry-Part-2#uo-istreetile)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+로컬 지도 데이터와 비교하여 셀의 특성을 확인합니다.
+
 
 <a id="api-uo-iswatertile"></a>
 ### [UO.IsWaterTile](KO-UO-Topic-world-geometry-Part-2#uo-iswatertile)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+로컬 지도 데이터와 비교하여 셀의 특성을 확인합니다.
+
 
 <a id="api-uo-lasttile"></a>
 ### [UO.LastTile](KO-UO-Topic-targeting#uo-lasttile)
 
 [Targeting](KO-UO-Topic-targeting)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+마지막으로 저장된 타일 대상을 읽습니다.
+
 
 <a id="api-uo-privategettile"></a>
 ### [UO.PrivateGetTile](KO-UO-Topic-world-geometry-Part-2#uo-privategettile)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+로컬 셀에서 주어진 범위의 첫 번째 graphic를 검색합니다.
+
 
 <a id="api-uo-readstaticsxy"></a>
 ### [UO.ReadStaticsXY](KO-UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+셀에 있는 현재 카드의 플랫 정적 레코드를 읽습니다.
+
 
 <a id="api-uo-userstaticexists"></a>
 ### [UO.UserStaticExists](KO-UO-Topic-world-geometry-Part-2#uo-userstaticexists)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+사용자 정적 레코드에 ID가 있는지 확인합니다.

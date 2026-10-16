@@ -11,130 +11,148 @@
 
 [Предметы](RU-UO-Topic-items)
 
-Список типов находится в закладке Object Types.
+Сохраняет понятное имя для графического типа предмета или тела mobile. Например, после UO.AddType("bandage", 0x0E21) можно искать или использовать бинты через имя "bandage", не повторяя числовой type в каждой строке. Это настройка соответствия имя → Graphic, а не создание предмета и не запоминание одного конкретного ID.
+
 
 <a id="api-uo-count"></a>
 ### [UO.Count](RU-UO-Topic-search#uo-count)
 
 [Поиск](RU-UO-Topic-search)
 
-Ищет предметы с типом ObjType в рюкзаке персонажа (только верхний уровень, без подконтейнеров) и возвращает общее количество с учётом стеков ( FindFullQuantity ).
+Выполняет поиск и суммирует единицы найденных предметов.
+
 
 <a id="api-uo-countex"></a>
 ### [UO.CountEx](RU-UO-Topic-search#uo-countex)
 
 [Поиск](RU-UO-Topic-search)
 
-Ищет предметы с типом ObjType и цветом Color в указанном контейнере Container (только верхний уровень, без подконтейнеров) и возвращает общее количество с учётом стеков ( FindFullQuantity ).
+Выполняет поиск и суммирует единицы найденных предметов.
+
 
 <a id="api-uo-countground"></a>
 ### [UO.CountGround](RU-UO-Topic-search#uo-countground)
 
 [Поиск](RU-UO-Topic-search)
 
-Ищет предметы с типом ObjType на земле и возвращает общее количество с учётом стеков ( FindFullQuantity ).
+Выполняет поиск и суммирует единицы найденных предметов.
+
 
 <a id="api-uo-deleteobject"></a>
 ### [UO.DeleteObject](RU-UO-Topic-items#uo-deleteobject)
 
 [Предметы](RU-UO-Topic-items)
 
-Удаляет сохранённое имя объекта из таблицы runtime. Не удаляет предмет из игрового мира. При отсутствии имени сообщает об этом.
+Удаляет сохранённое имя объекта из таблицы runtime.
+
 
 <a id="api-uo-dragitem"></a>
 ### [UO.DragItem](RU-UO-Topic-items#uo-dragitem)
 
 [Предметы](RU-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Поднимает конкретный предмет и запоминает его для DropItem этого runtime.
+
 
 <a id="api-uo-euo2type"></a>
 ### [UO.EUO2Type](RU-UO-Topic-conversion-compatibility#uo-euo2type)
 
 [Преобразование и совместимость](RU-UO-Topic-conversion-compatibility)
 
-Декодирует буквенную запись EasyUO в числовой идентификатор. Обе команды используют DecodeEasyUoId; результат — int, а не hex-строка.
+Декодирует буквенную запись EasyUO по основанию 26 с A=0.
+
 
 <a id="api-uo-getfounditems"></a>
 ### [UO.GetFoundItems](RU-UO-Topic-search-Part-2#uo-getfounditems)
 
 [Поиск](RU-UO-Topic-search)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Создаёт копию списка ID последнего обычного поиска.
+
 
 <a id="api-uo-getserial"></a>
 ### [UO.GetSerial](RU-UO-Topic-items#uo-getserial)
 
 [Предметы](RU-UO-Topic-items)
 
-Возвращает параметр обьекта (по умолчанию - персонажа игрока) - сериал.
+Разрешает имя объекта в его serial и форматирует serial как hex-строку.
+
 
 <a id="api-uo-gettype"></a>
 ### [UO.GetType](RU-UO-Topic-items#uo-gettype)
 
 [Предметы](RU-UO-Topic-items)
 
-Возвращает графический тип (art ID) объекта с указанным ObjID .
+Читает числовой graphic предмета или body персонажа.
+
 
 <a id="api-uo-getwordcount"></a>
 ### [UO.GetWordCount](RU-UO-Topic-files-json-data#uo-getwordcount)
 
 [Файлы / JSON / Данные](RU-UO-Topic-files-json-data)
 
-Возвращает количество непустых частей строки. Без delimiter разделителями являются пробельные символы; явно заданная непустая строка используется как точный разделитель.
+Считает непустые поля текста. Позволяет проверить число координат перед разбором и определить границы перебора списка.
+
 
 <a id="api-uo-isobjectexists"></a>
 ### [UO.IsObjectExists](RU-UO-Topic-items#uo-isobjectexists)
 
 [Предметы](RU-UO-Topic-items)
 
-Возвращает true , если объект с указанным ID существует в локальном кэше объектов, иначе false .
+Проверяет наличие не удалённого объекта в локальном мире клиента.
+
 
 <a id="api-uo-lastobject"></a>
 ### [UO.LastObject](RU-UO-Topic-items#uo-lastobject)
 
 [Предметы](RU-UO-Topic-items)
 
-Возвращает серийный номер (ID) последнего объекта, который был использован через UseObject , UseType или аналогичные методы.
+Читает serial последнего использованного объекта.
+
 
 <a id="api-uo-linecount"></a>
 ### [UO.LineCount](RU-UO-Topic-journal#uo-linecount)
 
 [Journal](RU-UO-Topic-journal)
 
-Возвращает количество совпадений, найденных последним вызовом InJournal или InJournalBetweenTimes .
+Читает количество подходящих строк последнего поиска.
+
 
 <a id="api-uo-linemsgtype"></a>
 ### [UO.LineMsgType](RU-UO-Topic-journal#uo-linemsgtype)
 
 [Journal](RU-UO-Topic-journal)
 
-Возвращает тип сообщения последней найденной записи журнала.
+Возвращает тип сетевого сообщения выбранной записи журнала.
+
 
 <a id="api-uo-linetype"></a>
 ### [UO.LineType](RU-UO-Topic-journal#uo-linetype)
 
 [Journal](RU-UO-Topic-journal)
 
-Возвращает код типа последней найденной записи журнала.
+Возвращает категорию текста выбранной записи журнала.
+
 
 <a id="api-uo-makefakeitem"></a>
 ### [UO.MakeFakeItem](RU-UO-Topic-items#uo-makefakeitem)
 
 [Предметы](RU-UO-Topic-items)
 
-Creates or updates a **local client-side ground `Item`** through the ClassicUO `World` item collection. The item is made drawable, receives the requested graphic/hue/count and world coordinates, and uses the current player's Z coordinate. When `serial=0`, C# allocates a free local item serial automatically.
+Создаёт или изменяет только локальный предмет клиента.
+
 
 <a id="api-uo-receiveobjectname"></a>
 ### [UO.ReceiveObjectName](RU-UO-Topic-items-Part-2#uo-receiveobjectname)
 
 [Предметы](RU-UO-Topic-items)
 
-Посылает одиночный клик по объекту для запроса имени. Если задан timeout, ждёт появления непустого имени до этого срока с проверкой не реже 25 мс; timeout в миллисекундах. Без второго аргумента длительного ожидания нет. Команда ничего не возвращает; имя читайте через GetName.
+Запрашивает имя объекта single-click запросом.
+
 
 <a id="api-uo-setbadobject"></a>
 ### [UO.SetBadObject](RU-UO-Topic-search-Part-2#uo-setbadobject)
 
 [Поиск](RU-UO-Topic-search)
 
-Помечает объекты заданного типа и цвета как непроходимые в указанном радиусе для системы поиска пути.
+Исключает из следующих маршрутов и запросов пути клетки вокруг загруженных предметов мира, выбранных по graphic и hue.

@@ -11,18 +11,20 @@ Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusie
 
 [Objets](FR-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Prépare la cible du personnage et utilise l'objet.
+
 
 <a id="api-uo-useobject"></a>
 ### [UO.UseObject](FR-UO-Topic-items-Part-2#uo-useobject)
 
 [Objets](FR-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Demande l'utilisation d'un objet par serial. Le pont appelle GameActions.DoubleClick ; L'article n'est pas recherché pour type.
+
 
 <a id="api-uo-usetype"></a>
 ### [UO.UseType](FR-UO-Topic-items-Part-2#uo-usetype)
 
 [Objets](FR-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Trouve un élément du graphic/type souhaité et l'applique. Par exemple, buvez une potion dans un sac à dos, ouvrez un sac à dos à proximité ou utilisez un objet d'un conteneur sélectionné. Cette commande ne recherche ni ne déplace le personnage. Si un élément nécessite une portée, la cible doit être préparée séparément.

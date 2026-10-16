@@ -46,4 +46,3 @@ UO.Print($"UTC: {now:O}; interval: {interval.TotalMilliseconds} ms");
 定期的な非同期待機には、`PeriodicTimer` があります。スクリプトが完了したらタイマーを解放し、`Cancellation` を `WaitForNextTickAsync` に転送します。スクリプト内の一時停止とリアルタイムの経過は別のものです。
 
 公式ドキュメント: [日付、時刻、間隔、タイマー - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/task-asynchronous-programming-model)。
-

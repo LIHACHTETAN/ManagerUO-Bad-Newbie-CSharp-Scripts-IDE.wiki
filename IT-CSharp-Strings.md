@@ -53,4 +53,3 @@ if (match.Success && int.TryParse(match.Value, out int hp))
 Per accumulare testo di grandi dimensioni, utilizzare `StringBuilder`. Per i confronti, selezionare esplicitamente `StringComparison` o `StringComparer`. `char` non rappresenta sempre l'intero carattere visibile all'utente; Considera `Rune` e gli elementi di testo durante l'elaborazione di Unicode.
 
 Documentazione ufficiale: [Stringhe, formattazione ed espressioni regolari - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/strings/).
-

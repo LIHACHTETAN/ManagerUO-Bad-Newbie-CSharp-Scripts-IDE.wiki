@@ -11,7 +11,8 @@ Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusie
 
 [Rechercher](FR-UO-Topic-search)
 
-Recherche un personnage chargé par distance et masque de notoriété. Renvoie serial ou 0. Accepte les arguments 2 à 32 : distance et jusqu'à 31 valeurs de notoriété. Le masque peut également être transmis sous forme de chaîne ou de tableau ; Des filtres de recherche généraux sont appliqués.
+Trouve l'autre personnage/NPC le plus proche avec l'un des statuts de notoriété spécifiés. Utile lorsque vous devez d'abord sélectionner un ennemi, un allié ou une cible observée, puis décider séparément si vous devez l'attaquer ou le suivre.
+
 
 <a id="api-uo-findmobile"></a>
 ### [UO.FindMobile](FR-UO-Topic-search-Part-2#uo-findmobile)

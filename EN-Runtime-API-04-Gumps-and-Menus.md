@@ -11,161 +11,184 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 [Menus & Context Menus](EN-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Registers a persistent menu hook: when a server menu with a suitable caption appears, the client selects the appropriate item. The call does not open the menu and does not wait for it synchronously.
+
 
 <a id="api-uo-cancelallmenuhooks"></a>
 ### [UO.CancelAllMenuHooks](EN-UO-Topic-menus-context-menus#uo-cancelallmenuhooks)
 
 [Menus & Context Menus](EN-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Removes all registered automatic hooks from old client server menus.
+
 
 <a id="api-uo-cancelgump"></a>
 ### [UO.CancelGump](EN-UO-Topic-gumps#uo-cancelgump)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Closes the selected server gump via a compatible resolver CloseSimpleGump.
+
 
 <a id="api-uo-cancelmenu"></a>
 ### [UO.CancelMenu](EN-UO-Topic-menus-context-menus#uo-cancelmenu)
 
 [Menus & Context Menus](EN-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Removes all registered automatic hooks from old client server menus.
+
 
 <a id="api-uo-closeclientgump"></a>
 ### [UO.CloseClientGump](EN-UO-Topic-gumps#uo-closeclientgump)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Closes a gump with the specified ID on the connected client.
+Removes local server gumps whose ServerSerial matches the passed ID.
+
 
 <a id="api-uo-closemenu"></a>
 ### [UO.CloseMenu](EN-UO-Topic-menus-context-menus#uo-closemenu)
 
 [Menus & Context Menus](EN-UO-Topic-menus-context-menus)
 
-Cancels all active MenuGump of the client through CancelForYoko. These are the old server menus, not any interface windows.
+Cancels all active old server menus via CancelForYoko.
+
 
 <a id="api-uo-closesimplegump"></a>
 ### [UO.CloseSimpleGump](EN-UO-Topic-client-ui#uo-closesimplegump)
 
 [Client UI](EN-UO-Topic-client-ui)
 
-Enables the server window selector via ResolveGumpUnsafe and closes it locally only if right-click closing is enabled (CanCloseWithRightClick). Does not send arbitrary ButtonID; to respond to the server button use SendGumpSelect.
+Locally closes a server gump that is allowed to be closed by a strict index.
+
 
 <a id="api-uo-getgump"></a>
 ### [UO.GetGump](EN-UO-Topic-gumps#uo-getgump)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Reads one field of the selected server gump. Allows you to explicitly set the window selector.
+
 
 <a id="api-uo-getgumpbuttonsdescription"></a>
 ### [UO.GetGumpButtonsDescription](EN-UO-Topic-gumps#uo-getgumpbuttonsdescription)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Returns descriptions of regular server gump buttons.
+
 
 <a id="api-uo-getgumpcount"></a>
 ### [UO.GetGumpCount](EN-UO-Topic-gumps#uo-getgumpcount)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Short version GetGumpsCount: number of active server gumps.
+
 
 <a id="api-uo-getgumpfulllines"></a>
 ### [UO.GetGumpFullLines](EN-UO-Topic-gumps#uo-getgumpfulllines)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Returns descriptions of all living elements, including nested server gumps.
+
 
 <a id="api-uo-getgumpid"></a>
 ### [UO.GetGumpID](EN-UO-Topic-gumps#uo-getgumpid)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Reads the GumpID window type ID from the server gump index.
+
 
 <a id="api-uo-getgumpinfo"></a>
 ### [UO.GetGumpInfo](EN-UO-Topic-gumps#uo-getgumpinfo)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Returns a consistent snapshot of the identifiers and elements of a single server gump.
+
 
 <a id="api-uo-getgumpscount"></a>
 ### [UO.GetGumpsCount](EN-UO-Topic-gumps#uo-getgumpscount)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Returns the number of active server gumps.
+
 
 <a id="api-uo-getgumpserial"></a>
 ### [UO.GetGumpSerial](EN-UO-Topic-gumps#uo-getgumpserial)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Reads the serial of the window instance/owner by the server gump index.
+
 
 <a id="api-uo-getgumpshortlines"></a>
 ### [UO.GetGumpShortLines](EN-UO-Topic-gumps#uo-getgumpshortlines)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Returns descriptions of text elements and buttons of the server gump.
+
 
 <a id="api-uo-getlastmenuitems"></a>
 ### [UO.GetLastMenuItems](EN-UO-Topic-menus-context-menus#uo-getlastmenuitems)
 
 [Menus & Context Menus](EN-UO-Topic-menus-context-menus)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Reads the items of the already open old server menu.
+
 
 <a id="api-uo-getmenuitems"></a>
 ### [UO.GetMenuItems](EN-UO-Topic-menus-context-menus#uo-getmenuitems)
 
 [Menus & Context Menus](EN-UO-Topic-menus-context-menus)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Reads the items of the already open old server menu.
+
 
 <a id="api-uo-getmenuitemsex"></a>
 ### [UO.GetMenuItemsEx](EN-UO-Topic-menus-context-menus#uo-getmenuitemsex)
 
 [Menus & Context Menus](EN-UO-Topic-menus-context-menus)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Reads the items of the already open old server menu.
+
 
 <a id="api-uo-gumpautocheckbox"></a>
 ### [UO.GumpAutoCheckBox](EN-UO-Topic-gumps#uo-gumpautocheckbox)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Sets the value of the element once in the first suitable server gump; if the element does not exist yet, saves the wait.
+
 
 <a id="api-uo-gumpautoradiobutton"></a>
 ### [UO.GumpAutoRadiobutton](EN-UO-Topic-gumps#uo-gumpautoradiobutton)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Sets the value of the element once in the first suitable server gump; if the element does not exist yet, saves the wait.
+
 
 <a id="api-uo-gumpexists"></a>
 ### [UO.GumpExists](EN-UO-Topic-gumps#uo-gumpexists)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Checks for the presence of a server gump using one selector or an exact serial/GumpID pair.
+
 
 <a id="api-uo-gumpobject"></a>
 ### [UO.GumpObject](EN-UO-Topic-gumps#uo-gumpobject)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Selects an existing server gump for subsequent calls.
+
 
 <a id="api-uo-infogump"></a>
 ### [UO.InfoGump](EN-UO-Topic-diagnostics-introspection#uo-infogump)
@@ -186,123 +209,140 @@ Without an argument, opens a list of active server windows, their indexes, GumpI
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Checks if there is at least one active server gump.
+
 
 <a id="api-uo-isgumpcanbeclosed"></a>
 ### [UO.IsGumpCanBeClosed](EN-UO-Topic-gumps#uo-isgumpcanbeclosed)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Returns true if the gump at the specified index can be closed by the user, false if it is marked as unclosable.
+Checks whether local right-click closing of server gump is allowed.
+
 
 <a id="api-uo-lastgump"></a>
 ### [UO.LastGump](EN-UO-Topic-gumps#uo-lastgump)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Reads one field of the selected server gump. Uses the window selected by this script or the last element of the current list.
+
 
 <a id="api-uo-menuhookpresent"></a>
 ### [UO.MenuHookPresent](EN-UO-Topic-menus-context-menus#uo-menuhookpresent)
 
 [Menus & Context Menus](EN-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Reads the presence of registered menu hooks.
+
 
 <a id="api-uo-menupresent"></a>
 ### [UO.MenuPresent](EN-UO-Topic-menus-context-menus#uo-menupresent)
 
 [Menus & Context Menus](EN-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+MenuPresent directly calls WaitingMenu.
+
 
 <a id="api-uo-numgumpbutton"></a>
 ### [UO.NumGumpButton](EN-UO-Topic-gumps#uo-numgumpbutton)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Activates an existing server gump button based on the strict window index and exact ButtonID.
+
 
 <a id="api-uo-numgumpcheckbox"></a>
 ### [UO.NumGumpCheckBox](EN-UO-Topic-gumps#uo-numgumpcheckbox)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Sets the state of the flag in the server gump by index.
+
 
 <a id="api-uo-numgumpradiobutton"></a>
 ### [UO.NumGumpRadiobutton](EN-UO-Topic-gumps#uo-numgumpradiobutton)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Sets the state of a radio button in a server gump by index.
+
 
 <a id="api-uo-reqvirtuesgump"></a>
 ### [UO.ReqVirtuesGump](EN-UO-Topic-quests-virtues#uo-reqvirtuesgump)
 
 [Quests & Virtues](EN-UO-Topic-quests-virtues)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Requests a character's virtues window.
+
 
 <a id="api-uo-selectgump"></a>
 ### [UO.SelectGump](EN-UO-Topic-gumps#uo-selectgump)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Selects an existing server gump for subsequent calls.
+
 
 <a id="api-uo-sendgumpselect"></a>
 ### [UO.SendGumpSelect](EN-UO-Topic-gumps#uo-sendgumpselect)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Sends the ButtonID for the selected server gump.
+
 
 <a id="api-uo-setgump"></a>
 ### [UO.SetGump](EN-UO-Topic-gumps#uo-setgump)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Changes the field of an existing server gump.
+
 
 <a id="api-uo-waitgump"></a>
 ### [UO.WaitGump](EN-UO-Topic-gumps#uo-waitgump)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Registers a sequence of one-time responses to buttons. The script continues running immediately; the absence of a window does not cause a 30-second delay.
+
 
 <a id="api-uo-waitgumpcheck"></a>
 ### [UO.WaitGumpCheck](EN-UO-Topic-gumps#uo-waitgumpcheck)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Changes up to three checkbox fields of the current gump.
+
 
 <a id="api-uo-waitgumpentry"></a>
 ### [UO.WaitGumpEntry](EN-UO-Topic-gumps#uo-waitgumpentry)
 
 [Gump windows](EN-UO-Topic-gumps)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Changes up to three textentry fields of the current gump.
+
 
 <a id="api-uo-waitingformenu"></a>
 ### [UO.WaitingForMenu](EN-UO-Topic-menus-context-menus#uo-waitingformenu)
 
 [Menus & Context Menus](EN-UO-Topic-menus-context-menus)
 
-Waits for a server menu and returns 1 only when the requested occurrence/name is satisfied. menuCount selects the ordinal distinct menu appearance; menuName is matched case-sensitively. blockMenu=true sends the menu cancel/right-click response and closes the matched menu. skillOrSerial optionally uses a skill or object before the UO.Wait starts.
+The required number of server menu appearances is limited.
+
 
 <a id="api-uo-waitingmenu"></a>
 ### [UO.WaitingMenu](EN-UO-Topic-menus-context-menus#uo-waitingmenu)
 
 [Menus & Context Menus](EN-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Reads _world.ServerMenus.Snapshot().Length != 0.
+
 
 <a id="api-uo-waitmenu"></a>
 ### [UO.WaitMenu](EN-UO-Topic-menus-context-menus#uo-waitmenu)
 
 [Menus & Context Menus](EN-UO-Topic-menus-context-menus)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+Registers up to three one-time menu hooks.

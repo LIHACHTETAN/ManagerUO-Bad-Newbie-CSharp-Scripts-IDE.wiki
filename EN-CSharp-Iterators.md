@@ -64,4 +64,3 @@ await foreach (int tick in Ticks())
 Do not let a deferred sequence access the game API after its script has ended. Source data can change before enumeration. `ToArray` materializes the current elements; reference-valued elements still refer to the same objects.
 
 Official documentation: [Iterators, yield, and async sequences - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/iterators).
-

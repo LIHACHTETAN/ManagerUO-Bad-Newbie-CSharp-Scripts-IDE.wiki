@@ -57,4 +57,3 @@ UO.Print(queue.Dequeue());
 Ne modifiez pas une collection régulière lors de son `foreach` sans un algorithme adapté. Pour le fonctionnement simultané des threads, il existe des collections simultanées distinctes ; ils ne garantissent pas à eux seuls la sécurité des opérations de jeu.
 
 Documentation officielle : [Liste, Dictionnaire, HashSet, Files d'attente et piles - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/collections).
-

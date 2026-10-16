@@ -50,4 +50,3 @@ UO.Print($"{x}, {y}");
 Ein Tupel gruppiert mehrere Werte ohne separate Klassendeklaration. Seine Elementnamen verbessern die Lesbarkeit, erzeugen jedoch keinen unabhängigen neuen Typ. Unterscheiden Sie bei nativen Typen zwischen Referenzgleichheit `Equals` und dem überladenen Operator `==`.
 
 Offizielle Dokumentation: [Strukturen, Datensätze, Tupel und Vergleich – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/record).
-

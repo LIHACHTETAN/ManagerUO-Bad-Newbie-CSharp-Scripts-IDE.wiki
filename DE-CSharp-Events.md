@@ -61,4 +61,3 @@ signal.Raise();
 Diese Beispiele beschreiben Ereignisse ihrer eigenen C#-Klassen. Spielereignisse werden separat vom API-Host bereitgestellt; Ihre Namen, Argumente und Lebenszyklen müssen mit der spezifischen Ereignisdokumentation übereinstimmen.
 
 Offizielle Dokumentation: [Ereignisse und Handler – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/).
-

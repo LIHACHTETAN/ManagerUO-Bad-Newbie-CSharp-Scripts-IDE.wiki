@@ -11,11 +11,12 @@
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
-傳回具有 ObjID 的行動公證值（請參閱。
+從客戶端模型中讀取角色的聲譽。
+
 
 <a id="api-uo-notoriety"></a>
 ### [UO.Notoriety](ZH-TW-UO-Topic-mobiles#uo-notoriety)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
-讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
+從客戶端模型中讀取角色的聲譽。

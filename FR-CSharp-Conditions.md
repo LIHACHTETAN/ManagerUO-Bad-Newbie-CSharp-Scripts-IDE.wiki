@@ -62,4 +62,3 @@ UO.Print(label);
 ```
 
 Documentation officielle : [Conditions et changement - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements).
-

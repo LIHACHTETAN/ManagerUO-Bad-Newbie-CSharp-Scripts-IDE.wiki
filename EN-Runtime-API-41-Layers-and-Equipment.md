@@ -18,4 +18,4 @@ Offers to mount the horse, specifying the "saddle" made by the Dismount team.
 
 [Shops & Vendors](EN-UO-Topic-shops-vendors)
 
-To the vendor name, vendorname adds the sales keyword from the injection.xml file (usually sell) and pronounces this phrase, after which it sells things according to the listname list in the sales menu, which the vendor will show.
+Creates, updates or deletes an automatic sale rule in the main Default list of the current Bad Newbie profile. The command configures future processing of the NPC-seller's offer; does not say buy/sell, does not open a store and does not confirm the transaction. Full procedure: [store listings](EN-Shop-Lists).

@@ -11,130 +11,148 @@ Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos indepe
 
 [Objetos](ES-UO-Topic-items)
 
-La lista de tipos se encuentra en la pestaña Tipos de objetos.
+Almacena un nombre descriptivo para el elemento o tipo de gráfico del cuerpo mobile. Por ejemplo, después de UO.AddType("bandage", 0x0E21) puedes buscar o usar vendajes mediante el nombre "vendaje" sin repetir el número type en cada línea. Se trata de configurar un nombre → Mapeo gráfico, no crear un elemento ni recordar un ID específico.
+
 
 <a id="api-uo-count"></a>
 ### [UO.Count](ES-UO-Topic-search#uo-count)
 
 [Buscar](ES-UO-Topic-search)
 
-Busca elementos de tipo ObjType en la mochila del personaje (solo nivel superior, sin subcontenedores) y devuelve el recuento total, incluidas las pilas ( FindFullQuantity).
+Realiza una búsqueda y resume las unidades de los elementos encontrados.
+
 
 <a id="api-uo-countex"></a>
 ### [UO.CountEx](ES-UO-Topic-search#uo-countex)
 
 [Buscar](ES-UO-Topic-search)
 
-Busca elementos con tipo ObjType y color Color en el contenedor especificado (solo nivel superior, sin subcontenedores) y devuelve el recuento total, incluidas las pilas ( FindFullQuantity).
+Realiza una búsqueda y resume las unidades de los elementos encontrados.
+
 
 <a id="api-uo-countground"></a>
 ### [UO.CountGround](ES-UO-Topic-search#uo-countground)
 
 [Buscar](ES-UO-Topic-search)
 
-Busca elementos de tipo ObjType en el suelo y devuelve el recuento total, incluidas las pilas ( FindFullQuantity).
+Realiza una búsqueda y resume las unidades de los elementos encontrados.
+
 
 <a id="api-uo-deleteobject"></a>
 ### [UO.DeleteObject](ES-UO-Topic-items#uo-deleteobject)
 
 [Objetos](ES-UO-Topic-items)
 
-Elimina el nombre del objeto almacenado de la tabla de tiempo de ejecución. No elimina el elemento del mundo del juego. Si no hay nombre, lo informa.
+Elimina el nombre del objeto almacenado de la tabla de tiempo de ejecución.
+
 
 <a id="api-uo-dragitem"></a>
 ### [UO.DragItem](ES-UO-Topic-items#uo-dragitem)
 
 [Objetos](ES-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Selecciona un elemento específico y lo recuerda durante DropItem este tiempo de ejecución.
+
 
 <a id="api-uo-euo2type"></a>
 ### [UO.EUO2Type](ES-UO-Topic-conversion-compatibility#uo-euo2type)
 
 [Conversión y compatibilidad](ES-UO-Topic-conversion-compatibility)
 
-Descodifica la entrada de letras EasyUO en un identificador numérico. Ambos comandos usan DecodeEasyUoId; el resultado es int, no una cadena hexadecimal.
+Decodifica la notación literal EasyUO en base 26 con A=0.
+
 
 <a id="api-uo-getfounditems"></a>
 ### [UO.GetFoundItems](ES-UO-Topic-search-Part-2#uo-getfounditems)
 
 [Buscar](ES-UO-Topic-search)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Crea una copia de la lista ID de la última búsqueda normal.
+
 
 <a id="api-uo-getserial"></a>
 ### [UO.GetSerial](ES-UO-Topic-items#uo-getserial)
 
 [Objetos](ES-UO-Topic-items)
 
-Devuelve el parámetro del objeto (por defecto, el personaje del jugador): serie.
+Resuelve el nombre del objeto en su serial y formatea serial como una cadena hexadecimal.
+
 
 <a id="api-uo-gettype"></a>
 ### [UO.GetType](ES-UO-Topic-items#uo-gettype)
 
 [Objetos](ES-UO-Topic-items)
 
-Devuelve el tipo de arte (art ID) del objeto con el ObjID especificado.
+Lee el numérico graphic de un elemento o body de un carácter.
+
 
 <a id="api-uo-getwordcount"></a>
 ### [UO.GetWordCount](ES-UO-Topic-files-json-data#uo-getwordcount)
 
 [Archivos / JSON / Datos](ES-UO-Topic-files-json-data)
 
-Devuelve el número de partes no vacías de una cadena. Sin delimitador, los delimitadores son espacios en blanco; se utiliza una cadena no vacía especificada explícitamente como delimitador exacto.
+Cuenta los campos de texto que no están vacíos. Le permite verificar el número de coordenadas antes de analizar y determinar los límites de enumeración de la lista.
+
 
 <a id="api-uo-isobjectexists"></a>
 ### [UO.IsObjectExists](ES-UO-Topic-items#uo-isobjectexists)
 
 [Objetos](ES-UO-Topic-items)
 
-Devuelve true si el objeto con el ID especificado existe en la caché de objetos local; en caso contrario, false.
+Comprueba la presencia de un objeto no eliminado en el mundo local del cliente.
+
 
 <a id="api-uo-lastobject"></a>
 ### [UO.LastObject](ES-UO-Topic-items#uo-lastobject)
 
 [Objetos](ES-UO-Topic-items)
 
-Devuelve el número de serie (ID) del último objeto que se utilizó mediante UseObject, UseType o métodos similares.
+Lee el serial del último objeto utilizado.
+
 
 <a id="api-uo-linecount"></a>
 ### [UO.LineCount](ES-UO-Topic-journal#uo-linecount)
 
 [Journal](ES-UO-Topic-journal)
 
-Devuelve el número de coincidencias encontradas en la última llamada a InJournal o InJournalBetweenTimes.
+Lee el número de filas coincidentes de la última búsqueda.
+
 
 <a id="api-uo-linemsgtype"></a>
 ### [UO.LineMsgType](ES-UO-Topic-journal#uo-linemsgtype)
 
 [Journal](ES-UO-Topic-journal)
 
-Devuelve el tipo de mensaje de la última entrada de registro encontrada.
+Devuelve el tipo de mensaje de red de la entrada de registro seleccionada.
+
 
 <a id="api-uo-linetype"></a>
 ### [UO.LineType](ES-UO-Topic-journal#uo-linetype)
 
 [Journal](ES-UO-Topic-journal)
 
-Devuelve el código de tipo de la última entrada de registro encontrada.
+Devuelve la categoría de texto de la entrada de registro seleccionada.
+
 
 <a id="api-uo-makefakeitem"></a>
 ### [UO.MakeFakeItem](ES-UO-Topic-items#uo-makefakeitem)
 
 [Objetos](ES-UO-Topic-items)
 
-Creates or updates a **local client-side ground `Item`** through the ClassicUO `World` item collection. The item is made drawable, receives the requested graphic/hue/count and world coordinates, and uses the current player's Z coordinate. When `serial=0`, C# allocates a free local item serial automatically.
+Crea o modifica solo un elemento de cliente local.
+
 
 <a id="api-uo-receiveobjectname"></a>
 ### [UO.ReceiveObjectName](ES-UO-Topic-items-Part-2#uo-receiveobjectname)
 
 [Objetos](ES-UO-Topic-items)
 
-Envía un solo clic en un objeto para solicitar un nombre. Si se especifica el tiempo de espera, espera a que aparezca un nombre que no esté vacío hasta este período, comprobando al menos 25 ms; tiempo de espera en milisegundos. Sin el segundo argumento no hay que esperar mucho. El comando no devuelve nada; lea el nombre con GetName.
+Solicita el nombre de un objeto con una solicitud de un solo clic.
+
 
 <a id="api-uo-setbadobject"></a>
 ### [UO.SetBadObject](ES-UO-Topic-search-Part-2#uo-setbadobject)
 
 [Buscar](ES-UO-Topic-search)
 
-Marca objetos del tipo y color dados como intransitables dentro del radio especificado para el sistema de búsqueda de caminos.
+Excluye de las siguientes rutas y consulta las rutas de las celdas alrededor de los objetos del mundo cargados seleccionados por graphic y hue.

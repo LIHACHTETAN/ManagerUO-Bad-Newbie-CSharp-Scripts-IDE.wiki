@@ -18,4 +18,4 @@ Si offre di montare a cavallo, indicando la “sella” fatta con il comando Dis
 
 [Negozi e venditori](IT-UO-Topic-shops-vendors)
 
-Al nome del venditore, sellername aggiunge la parola chiave sales dal file injection.xml (solitamente sell) e pronuncia questa frase, dopodiché vende gli articoli in base all'elenco listname nel menu vendite, che il venditore mostrerà.
+Crea, aggiorna o elimina una regola di vendita automatica nell'elenco predefinito principale dell'attuale profilo Bad Newbie. Il comando configura l'elaborazione futura dell'offerta del venditore NPC; non dice compra/vendi, non apre un negozio e non conferma la transazione. Procedura completa: [elenchi dei negozi](IT-Shop-Lists).

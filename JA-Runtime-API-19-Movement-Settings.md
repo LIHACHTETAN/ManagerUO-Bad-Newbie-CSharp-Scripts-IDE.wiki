@@ -11,39 +11,44 @@
 
 [移動](JA-UO-Topic-movement)
 
-The getter returns the current non-negative threshold; the setter clamps negative input to 0. MoveXY/newMoveXY/MoveXYZ check it before starting and while waiting for Pathfinder completion. If stamina is below a positive threshold, the movement request returns failure/stops instead of continuing to send steps.
+移動コマンドの最小スタミナ。
+
 
 <a id="api-uo-moveopendoor"></a>
 ### [UO.moveOpenDoor](JA-UO-Topic-movement-Part-2#uo-moveopendoor)
 
 [移動](JA-UO-Topic-movement)
 
-The getter returns the current flag; the setter stores true/false. During MoveXY/newMoveXY/MoveXYZ, true changes path construction itself: door cells are treated as traversable during A*, then the adjacent concrete door is opened just before its step. If the world changes after planning, the path look-ahead causes a bounded replan before more movement packets are sent.
+進行方向のドアを開けようとします。
+
 
 <a id="api-uo-movethroughcorner"></a>
 ### [UO.moveThroughCorner](JA-UO-Topic-movement-Part-2#uo-movethroughcorner)
 
 [移動](JA-UO-Topic-movement)
 
-The getter returns the current flag; the setter stores true/false. The Pathfinder applies it when evaluating a diagonal whose two orthogonal side cells contain exactly one blocker.
+片側のセルがブロックされた場合のセル間の対角線の解像度。
+
 
 <a id="api-uo-movethroughnpc"></a>
 ### [UO.moveThroughNPC](JA-UO-Topic-movement-Part-2#uo-movethroughnpc)
 
 [移動](JA-UO-Topic-movement)
 
-The getter returns the stored non-negative int; the setter clamps negative input to 0. MoveTo converts the current value to a bool with value>0. 0 keeps loaded living mobiles in the collision list; >0 omits their occupancy from scripted A* collision planning.
+文字を通過する試みを許可します。
+
 
 <a id="api-uo-setwalkmounttimer"></a>
 ### [UO.SetWalkMountTimer](JA-UO-Topic-movement-Part-2#uo-setwalkmounttimer)
 
 [移動](JA-UO-Topic-movement)
 
-Sets the ClassicUO player movement completion delay used when **walking while mounted**. The value is propagated from C# runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
+馬上で歩くときの歩幅を設定します。意図的に速度を落としたり、標準速度に戻したりする場合に使用します。このコマンドでは、標準テンポを超えて動きを速くすることはできません。
+
 
 <a id="api-uo-setwalkunmounttimer"></a>
 ### [UO.SetWalkUnmountTimer](JA-UO-Topic-movement-Part-2#uo-setwalkunmounttimer)
 
 [移動](JA-UO-Topic-movement)
 
-Sets the ClassicUO player movement completion delay used when **walking on foot**. The value is propagated from C# runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
+歩行ステップ間隔を設定します。意図的に速度を落としたり、標準速度に戻したりする場合に使用します。このコマンドでは、標準テンポを超えて動きを速くすることはできません。

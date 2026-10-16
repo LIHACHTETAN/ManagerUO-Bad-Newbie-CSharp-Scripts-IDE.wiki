@@ -52,4 +52,3 @@ UO.Print($"{value.Name}: {value.Amount}");
 La réflexion et la dynamique ne donnent pas accès aux données de jeu que le client n'a pas reçues. Lors de l'appel d'un membre inconnu via dynamique, une erreur se produit au moment de l'exécution ; le code typé régulier le détecte souvent avant l'exécution.
 
 Documentation officielle : [Attributs, réflexion et dynamique - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/).
-

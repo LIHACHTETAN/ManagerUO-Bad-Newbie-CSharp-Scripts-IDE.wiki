@@ -49,4 +49,3 @@ UO.Print($"Grid={grid[1, 2]}, group={groups[0].Length}");
 `^1` обозначает последний элемент, диапазон `start..end` не включает `end`. Для массивов с неизвестным содержимым сначала проверяйте длину, затем обращайтесь к элементу. Создание диапазона массива формирует новый массив.
 
 Официальная документация: [Массивы, индексы и диапазоны — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays).
-

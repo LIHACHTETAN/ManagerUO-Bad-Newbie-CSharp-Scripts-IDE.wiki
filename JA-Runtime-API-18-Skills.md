@@ -11,60 +11,68 @@
 
 [スキル](JA-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+サーバーから受信したスキル制限を読み取ります。
+
 
 <a id="api-uo-getskillcurrentvalue"></a>
 ### [UO.GetSkillCurrentValue](JA-UO-Topic-skills#uo-getskillcurrentvalue)
 
 [スキル](JA-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+修飾子付きのスキルの実効値を読み取ります。
+
 
 <a id="api-uo-getskilllockstate"></a>
 ### [UO.GetSkillLockState](JA-UO-Topic-skills#uo-getskilllockstate)
 
 [スキル](JA-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+ローカルスキルチェンジモードを読み込みます。
+
 
 <a id="api-uo-getskillvalue"></a>
 ### [UO.GetSkillValue](JA-UO-Topic-skills#uo-getskillvalue)
 
 [スキル](JA-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+修飾子なしでスキルの基本値を読み取ります。
+
 
 <a id="api-uo-setskilllockstate"></a>
 ### [UO.SetSkillLockState](JA-UO-Topic-skills#uo-setskilllockstate)
 
 [スキル](JA-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+スキルモードへの変更を要求します。
+
 
 <a id="api-uo-skilllockstate"></a>
 ### [UO.SkillLockState](JA-UO-Topic-skills#uo-skilllockstate)
 
 [スキル](JA-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+スキルモードへの変更を要求します。
+
 
 <a id="api-uo-skillval"></a>
 ### [UO.SkillVal](JA-UO-Topic-skills#uo-skillval)
 
 [スキル](JA-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+スキルまたはそのモード/成長のレガシー値を読み取ります。
+
 
 <a id="api-uo-ticksskill"></a>
 ### [UO.TicksSkill](JA-UO-Topic-skills#uo-ticksskill)
 
 [スキル](JA-UO-Topic-skills)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+保存されたマークTicksSkillを読み取ります。
+
 
 <a id="api-uo-useskill"></a>
 ### [UO.UseSkill](JA-UO-Topic-skills#uo-useskill)
 
 [スキル](JA-UO-Topic-skills)
 
-呪文/スキルの使用リクエストを送信します。 1 つの引数を持つ文字列形式は、クライアントがリクエストを受け入れた場合は 1 を返し、名前が不明または拒否された場合は 0 を返します。これは、サーバーに対する効果が成功したかどうかを確認するものではありません。ターゲットを含むフォームは、まずターゲットをキューに入れてから、アクションをディスパッチします。 target=0/-1 のコンパクトフォームは、フィルターを使用して文字を検索します。明示的な serial が直接使用されます。最後のフラグ UO.Wait/waitTarget により、ターゲット キューが消費されるのを最大 1000 ミリ秒まで待機できます。タイムアウトが発生すると、0 が返され、キューがクリアされます。フラグはミリ秒単位の持続時間ではありません。
+サーバーにスキルを名前で使用するように要求します。パラメーターは 1 つだけです: skillName。 UO.UseSkill("Hiding") は自分の性格を隠そうとします。スキルにターゲットが必要な場合は、ゲームの照準器でターゲットを選択するか、別のコマンド WaitTargetObject で事前に選択します。

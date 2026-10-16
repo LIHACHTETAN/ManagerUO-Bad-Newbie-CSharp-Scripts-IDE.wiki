@@ -11,11 +11,12 @@ Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos indepe
 
 [Personajes y criaturas](ES-UO-Topic-mobiles)
 
-Devuelve el valor del notario móvil con ObjID (ver.
+Lee la reputación del personaje desde el modelo del cliente.
+
 
 <a id="api-uo-notoriety"></a>
 ### [UO.Notoriety](ES-UO-Topic-mobiles#uo-notoriety)
 
 [Personajes y criaturas](ES-UO-Topic-mobiles)
 
-Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
+Lee la reputación del personaje desde el modelo del cliente.

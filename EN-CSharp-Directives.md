@@ -53,4 +53,3 @@ A typical project defines `TargetFramework`, `LangVersion`, `Nullable`, `AllowUn
 Of the modern features of C#, raw strings, collection expressions, primary constructors, list patterns, `required`, advanced ref capabilities, extensions and properties with `field` are important. For exact terms of a particular version, use the official history of the language; preview capabilities are enabled by a separate project parameter.
 
 Official documentation: [Directives, language version and compilation options - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/preprocessor-directives).
-

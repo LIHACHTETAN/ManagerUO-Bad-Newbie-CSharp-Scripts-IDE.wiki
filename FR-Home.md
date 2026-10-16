@@ -27,3 +27,6 @@
 ## Age of Power
 
 - [Guide du serveur](FR-Age-of-Power)
+
+
+[Info / Hide / Mount / Global](FR-Information-and-Shared-Globals)

@@ -50,4 +50,3 @@ UO.Print(shape);
 ```
 
 Офіційна документація: [Зіставлення зі зразком — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/patterns).
-

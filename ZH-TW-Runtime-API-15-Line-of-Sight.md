@@ -11,11 +11,12 @@
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
-Closes a supported ClassicUO client window matching UIWindowType and ID. The bridge maps 0 to PaperDollGump, 1 to StatusGumpBase, 2 to ProfileGump, and 3 to ContainerGump; unsupported type values match null.
+關閉特定物件的指定類型的本機用戶端視窗。例如，您可以刪除角色的紙娃娃、他的狀態或背包視窗。該命令不會關閉遊戲用戶端，也不會回應伺服器的 Gump 按鈕。
+
 
 <a id="api-uo-closehandle"></a>
 ### [UO.CloseHandle](ZH-TW-UO-Topic-client-ui#uo-closehandle)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
-關閉 Ultima Online 用戶端視窗。
+透過 Client.Game.Exit 請求當前客戶端應用程式退出。

@@ -50,4 +50,3 @@ UO.Print(shape);
 ```
 
 공식 문서: [패턴 일치 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/patterns).
-

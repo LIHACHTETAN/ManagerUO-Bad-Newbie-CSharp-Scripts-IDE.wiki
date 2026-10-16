@@ -57,4 +57,3 @@ foreach (var total in totals)
 `First` lève une exception s'il n'y a aucun élément ; `FirstOrDefault` renvoie la valeur par défaut. La réénumération d'une requête différée peut à nouveau lire les données modifiées, alors prenez soigneusement un instantané de la liste des jeux.
 
 Documentation officielle : [LINQ, Récupération et transformation de données - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/linq/).
-

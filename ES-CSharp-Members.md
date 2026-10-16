@@ -68,4 +68,3 @@ UO.Print(counters["items"].ToString());
 `required` requiere que se complete un miembro cuando se crea un objeto. Los inicializadores de objetos y colecciones no reemplazan la verificación de valores válidos del juego. Los tipos parciales `partial` combinan múltiples declaraciones al compilar un solo proyecto.
 
 Documentación oficial: [Campos, propiedades, indexadores y modificadores - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties).
-

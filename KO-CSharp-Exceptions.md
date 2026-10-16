@@ -58,4 +58,3 @@ UO.Print(RequirePositive(3).ToString());
 스크립트를 종료할 의도 없이 취소를 가로채지 마세요. 청소는 자체 자원을 확보해야 합니다. `finally`에 대한 취소된 게임 호출로 인해 예외가 다시 발생할 수 있습니다. 컴파일 오류는 실행 전에 감지되며 실행 코드 내 `try` 정상적인 오류가 아닙니다.
 
 공식 문서: [예외, try/catch/finally 및 throw - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/).
-

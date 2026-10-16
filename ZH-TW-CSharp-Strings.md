@@ -53,4 +53,3 @@ if (match.Success && int.TryParse(match.Value, out int hp))
 要累积大文本，请使用`StringBuilder`。為了比較，明確選擇`StringComparison`或`StringComparer`。 `char`并不总是代表用户可见的整个角色；处理 Unicode 时考虑`Rune` 和文本元素。
 
 官方文件：[字串、格式和正規表示式 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/strings/)。
-

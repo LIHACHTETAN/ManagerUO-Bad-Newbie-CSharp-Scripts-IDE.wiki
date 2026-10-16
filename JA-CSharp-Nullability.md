@@ -49,4 +49,3 @@ if (amount is int value)
 `!` 演算子は null 解析警告を抑制しますが、例外は防止しません。 Null 許容値タイプの場合は、`HasValue` を確認するか、ワイルドカードを使用するか、`GetValueOrDefault` を使用します。オブジェクトの欠落と数値のゼロは異なる状態です。
 
 公式ドキュメント: [null、null 許容型とチェック - Microsoft 学習](https://learn.microsoft.com/en-us/dotnet/csharp/nullable-references)。
-

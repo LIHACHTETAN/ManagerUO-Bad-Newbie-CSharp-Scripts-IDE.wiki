@@ -58,4 +58,3 @@ UO.Print(restored?.Mode ?? "missing");
 相対パスはプロセスの作業ディレクトリによって異なります。 JSON はデータを保存し、C# コードは実行しません。プロパティ、コンストラクター、名前設定に適したシリアル化を選択してください。
 
 公式ドキュメント: [ファイル、ストリーム、および JSON - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/file-system/)。
-

@@ -11,46 +11,52 @@
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-指定された ObjID を持つオブジェクトまたはモバイルの X 座標を返します。
+ロードされたオブジェクトまたは現在のキャラクターの X フィールドを読み取ります。
+
 
 <a id="api-uo-gety"></a>
 ### [UO.GetY](JA-UO-Topic-world-geometry#uo-gety)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-指定された ObjID を持つオブジェクトまたはモバイルの Y 座標を返します。
+ロードされたオブジェクトまたは現在のキャラクターの Y フィールドを読み取ります。
+
 
 <a id="api-uo-getyellowbar"></a>
 ### [UO.GetYellowBar](JA-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [キャラクター](JA-UO-Topic-character)
 
-ロードされたキャラクターに黄色のヘルスバーフラグが設定されている場合 (IsYellowHits) は 1 を返し、それ以外の場合は 0 を返します。これはクライアントのフラグであり、サーバーの無脆弱性を独立して証明するものではありません。
+黄色のヘルスバーフラグ mobile を確認します。
+
 
 <a id="api-uo-getz"></a>
 ### [UO.GetZ](JA-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
-指定された ObjID を持つオブジェクトまたはモバイルの Z 座標 (高さ) を返します。
+ロードされたオブジェクトまたは現在のキャラクターの Z フィールドを読み取ります。
+
 
 <a id="api-uo-lasttargetx"></a>
 ### [UO.LastTargetX](JA-UO-Topic-targeting#uo-lasttargetx)
 
 [Targeting](JA-UO-Topic-targeting)
 
-ロードされたオブジェクトLastTargetのゲーム座標Xを返します。
+最後にターゲットを選択したときに保存された X 座標を読み取ります。
+
 
 <a id="api-uo-lasttargety"></a>
 ### [UO.LastTargetY](JA-UO-Topic-targeting#uo-lasttargety)
 
 [Targeting](JA-UO-Topic-targeting)
 
-ロードされたオブジェクトLastTargetのゲーム座標Yを返します。
+最後にターゲットを選択したときに保存された Y 座標を読み取ります。
+
 
 <a id="api-uo-waittargetxyz"></a>
 ### [UO.WaitTargetXYZ](JA-UO-Topic-targeting#uo-waittargetxyz)
 
 [Targeting](JA-UO-Topic-targeting)
 
-graphic/type=0 を使用して、x、y、z 座標をサーバーサイトへの応答キューに配置します。画面ピクセルではなく、ゲーム マップ座標が使用されます。
+次のサーバーサイト用に graphic=0 の座標ターゲットを準備します。

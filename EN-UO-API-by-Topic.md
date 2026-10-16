@@ -50,3 +50,6 @@ Select an object or action. Each link to a team reveals its only full card. Buil
 
 - UO.Equipt
 - UO.IsNPC
+
+
+[Info / Hide / Mount / Global](EN-Information-and-Shared-Globals)

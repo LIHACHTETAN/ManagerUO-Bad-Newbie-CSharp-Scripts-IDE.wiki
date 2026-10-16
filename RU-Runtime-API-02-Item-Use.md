@@ -11,18 +11,20 @@
 
 [Предметы](RU-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Готовит цель персонажа и использует предмет.
+
 
 <a id="api-uo-useobject"></a>
 ### [UO.UseObject](RU-UO-Topic-items-Part-2#uo-useobject)
 
 [Предметы](RU-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Запрашивает использование объекта по serial. Bridge вызывает GameActions.DoubleClick; предмет не ищется по type.
+
 
 <a id="api-uo-usetype"></a>
 ### [UO.UseType](RU-UO-Topic-items-Part-2#uo-usetype)
 
 [Предметы](RU-UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Находит один предмет нужного graphic/type и применяет его. Например, выпить зелье из рюкзака, открыть лежащий рядом рюкзак или использовать вещь из выбранного контейнера. Персонажа эта команда не ищет и не перемещает. Если предмет требует прицел, цель нужно подготовить отдельно.

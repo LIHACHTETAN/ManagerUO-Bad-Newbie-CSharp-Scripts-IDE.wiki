@@ -11,35 +11,40 @@ Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusie
 
 [Personnage](FR-UO-Topic-character)
 
-Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+Lit le titre du personnage.
+
 
 <a id="api-uo-charname"></a>
 ### [UO.CharName](FR-UO-Topic-character#uo-charname)
 
 [Personnage](FR-UO-Topic-character)
 
-Renvoie le nom du personnage actuel.
+Lit le nom du personnage.
+
 
 <a id="api-uo-chartitle"></a>
 ### [UO.CharTitle](FR-UO-Topic-character#uo-chartitle)
 
 [Personnage](FR-UO-Topic-character)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Lit le titre du personnage.
+
 
 <a id="api-uo-getrace"></a>
 ### [UO.GetRace](FR-UO-Topic-character-Part-2#uo-getrace)
 
 [Personnage](FR-UO-Topic-character)
 
-Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+Lit la race du personnage à partir du modèle client.
+
 
 <a id="api-uo-getsex"></a>
 ### [UO.GetSex](FR-UO-Topic-character-Part-3#uo-getsex)
 
 [Personnage](FR-UO-Topic-character)
 
-Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+Lit le code de sexe et de race à partir du modèle client.
+
 
 <a id="api-uo-info"></a>
 ### [UO.Info](FR-UO-Topic-diagnostics-introspection#uo-info)
@@ -60,11 +65,12 @@ Enregistre la couleur de l'objet au format hexadécimal 0xHHHH. Sans argument, l
 
 [Personnage](FR-UO-Topic-character)
 
-Renvoie la race du personnage sous forme de valeur numérique (à partir des informations d'état étendues).
+Lit la race du personnage à partir du modèle client.
+
 
 <a id="api-uo-sex"></a>
 ### [UO.Sex](FR-UO-Topic-character-Part-4#uo-sex)
 
 [Personnage](FR-UO-Topic-character)
 
-Renvoie le sexe du personnage actuel.
+Lit le code de sexe et de race à partir du modèle client.

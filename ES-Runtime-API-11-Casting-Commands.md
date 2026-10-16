@@ -11,32 +11,36 @@ Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos indepe
 
 [Magia](ES-UO-Topic-magic)
 
-Envía una solicitud para usar un hechizo/habilidad. El formato de cadena con un argumento devuelve 1 si el cliente acepta la solicitud y 0 si el nombre es desconocido o rechazado. Esto no es una confirmación de un efecto exitoso en el servidor. El formulario con objetivo primero pone en cola el objetivo y luego envía la acción. Formularios compactos con target=0/-1 buscan un personaje usando filtros; serial explícito se utiliza directamente. El último indicador UO.Wait/waitTarget permite esperar a que se consuma la cola de destino hasta 1000 ms; cuando se agota el tiempo de espera, se devuelve 0 y se borra la cola. La bandera no es una duración en milisegundos.
+Solicita el uso de un hechizo por su nombre. Exactamente un parámetro: spellName, por ejemplo UO.Cast("Heal"). El objetivo se selecciona por separado: con el mouse usando la mira que aparece o mediante WaitTargetObject antes de Cast. Aceptar una solicitud no confirma un efecto exitoso.
+
 
 <a id="api-uo-castability"></a>
 ### [UO.CastAbility](ES-UO-Topic-magic#uo-castability)
 
 [Magia](ES-UO-Topic-magic)
 
-Activa una habilidad de arma por su nombre o numérico ID. CastAbility es un alias de UseAbility. Devuelve 0 si ID no es válido o no tiene carácter; Aceptar una solicitud no garantiza un acceso exitoso al servidor.
+Alterna la habilidad actualmente seleccionada del arma actual a través de UseAbility: al llamar nuevamente a una habilidad ya seleccionada se anula su selección.
+
 
 <a id="api-uo-casttoobject"></a>
 ### [UO.CastToObject](ES-UO-Topic-magic#uo-casttoobject)
 
 [Magia](ES-UO-Topic-magic)
 
-Queues/sets the object target and submits the spell through the ClassicUO cast bridge. The target UO.Wait is cancelled when the cast request itself is rejected so a failed `CastToObject` does not leave a stale target trap behind.
+Coloca un objetivo de objeto en espera y envía un hechizo por nombre o numérico ID.
+
 
 <a id="api-uo-isactivespellability"></a>
 ### [UO.IsActiveSpellAbility](ES-UO-Topic-magic#uo-isactivespellability)
 
 [Magia](ES-UO-Topic-magic)
 
-Devuelve true si el hechizo o habilidad especificado está actualmente activo en el personaje; en caso contrario, false.
+Comprueba si el servidor ha informado del estado activo de la habilidad/hechizo seleccionado. Útil antes de reactivar una habilidad canalizada. No enciende nada, no lanza ni selecciona un objetivo.
+
 
 <a id="api-uo-ticksspell"></a>
 ### [UO.TicksSpell](ES-UO-Topic-magic#uo-ticksspell)
 
 [Magia](ES-UO-Topic-magic)
 
-Devuelve el valor almacenado de UO.Timer en el momento en que se aceptó la solicitud de transmisión. La unidad es una décima de segundo; no confirma el resultado del hechizo.
+Lee la marca guardada TicksSpell.

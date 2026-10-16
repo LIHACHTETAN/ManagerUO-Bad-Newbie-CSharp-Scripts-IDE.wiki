@@ -56,4 +56,3 @@ await WaitAsync(options.Delay);
 ```
 
 公式ドキュメント: [変数、定数、およびスコープ - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/declarations)。
-

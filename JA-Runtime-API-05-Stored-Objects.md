@@ -11,18 +11,20 @@
 
 [アイテム](JA-UO-Topic-items)
 
-オブジェクトのリストは「オブジェクト」タブにあります。
+後でスクリプトで使用できるように、名前付きの serial オブジェクトを保存します。 2 つの引数の形式では、オブジェクトがすぐに指定されます。 1 つの引数は、カーソルによるオブジェクトの選択をトリガーします。
+
 
 <a id="api-uo-easyobject"></a>
 ### [UO.EasyObject](JA-UO-Topic-items#uo-easyobject)
 
 [アイテム](JA-UO-Topic-items)
 
-オブジェクトのシリアルをEasyUO形式で出力します。
+インタラクティブなターゲット クエリを使用せずにオブジェクト名を保存します。
+
 
 <a id="api-uo-userobject"></a>
 ### [UO.UserObject](JA-UO-Topic-items-Part-2#uo-userobject)
 
 [アイテム](JA-UO-Topic-items)
 
-serial または保存された名前を解決し、UseObject (ダブルクリック) でオブジェクトを適用します。 UseWorldObject は UserObject のエイリアスです。これは新しい世界オブジェクトの作成ではありません。
+serialOrName から GetObject を有効にし、UseObject を呼び出します。文字列名はオブジェクトのエイリアスであり、名前 graphic/type ではありません。

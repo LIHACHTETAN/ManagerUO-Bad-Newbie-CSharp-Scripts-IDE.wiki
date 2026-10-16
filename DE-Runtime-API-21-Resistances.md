@@ -11,137 +11,156 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: kalt.
+
 
 <a id="api-uo-energyresist"></a>
 ### [UO.EnergyResist](DE-UO-Topic-character#uo-energyresist)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: Energie.
+
 
 <a id="api-uo-fireresist"></a>
 ### [UO.FireResist](DE-UO-Topic-character#uo-fireresist)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: Feuer.
+
 
 <a id="api-uo-getcoldresist"></a>
 ### [UO.GetColdResist](DE-UO-Topic-character#uo-getcoldresist)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: kalt.
+
 
 <a id="api-uo-getenergyresist"></a>
 ### [UO.GetEnergyResist](DE-UO-Topic-character#uo-getenergyresist)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: Energie.
+
 
 <a id="api-uo-getfireresist"></a>
 ### [UO.GetFireResist](DE-UO-Topic-character-Part-2#uo-getfireresist)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: Feuer.
+
 
 <a id="api-uo-getphysicalresist"></a>
 ### [UO.GetPhysicalResist](DE-UO-Topic-character-Part-2#uo-getphysicalresist)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: physische Rüstung/Widerstand.
+
 
 <a id="api-uo-getpoisonresist"></a>
 ### [UO.GetPoisonResist](DE-UO-Topic-character-Part-2#uo-getpoisonresist)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: Gift.
+
 
 <a id="api-uo-getresistcold"></a>
 ### [UO.GetResistCold](DE-UO-Topic-character-Part-2#uo-getresistcold)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: kalt.
+
 
 <a id="api-uo-getresistenergy"></a>
 ### [UO.GetResistEnergy](DE-UO-Topic-character-Part-2#uo-getresistenergy)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: Energie.
+
 
 <a id="api-uo-getresistfire"></a>
 ### [UO.GetResistFire](DE-UO-Topic-character-Part-2#uo-getresistfire)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: Feuer.
+
 
 <a id="api-uo-getresistphysical"></a>
 ### [UO.GetResistPhysical](DE-UO-Topic-character-Part-2#uo-getresistphysical)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: physische Rüstung/Widerstand.
+
 
 <a id="api-uo-getresistpoison"></a>
 ### [UO.GetResistPoison](DE-UO-Topic-character-Part-2#uo-getresistpoison)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: Gift.
+
 
 <a id="api-uo-physicalresist"></a>
 ### [UO.PhysicalResist](DE-UO-Topic-character-Part-4#uo-physicalresist)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: physische Rüstung/Widerstand.
+
 
 <a id="api-uo-poisonresist"></a>
 ### [UO.PoisonResist](DE-UO-Topic-character-Part-4#uo-poisonresist)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: Gift.
+
 
 <a id="api-uo-resistcold"></a>
 ### [UO.ResistCold](DE-UO-Topic-character-Part-4#uo-resistcold)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: kalt.
+
 
 <a id="api-uo-resistenergy"></a>
 ### [UO.ResistEnergy](DE-UO-Topic-character-Part-4#uo-resistenergy)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: Energie.
+
 
 <a id="api-uo-resistfire"></a>
 ### [UO.ResistFire](DE-UO-Topic-character-Part-4#uo-resistfire)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: Feuer.
+
 
 <a id="api-uo-resistphysical"></a>
 ### [UO.ResistPhysical](DE-UO-Topic-character-Part-4#uo-resistphysical)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: physische Rüstung/Widerstand.
+
 
 <a id="api-uo-resistpoison"></a>
 ### [UO.ResistPoison](DE-UO-Topic-character-Part-4#uo-resistpoison)
 
 [Charakter](DE-UO-Topic-character)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Liest das Widerstandsfeld des aktuellen Charakters: Gift.

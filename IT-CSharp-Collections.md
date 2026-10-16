@@ -57,4 +57,3 @@ UO.Print(queue.Dequeue());
 Non modificare una raccolta regolare durante il suo `foreach` senza un algoritmo adatto. Per il funzionamento simultaneo dei thread, esistono raccolte simultanee separate; non rendono le operazioni di gioco thread-safe da sole.
 
 Documentazione ufficiale: [Elenco, dizionario, HashSet, code e stack - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/collections).
-

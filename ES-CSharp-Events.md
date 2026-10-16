@@ -61,4 +61,3 @@ signal.Raise();
 Estos ejemplos describen eventos de sus propias clases C#. Los eventos del juego los proporciona por separado el anfitrión API; sus nombres, argumentos y ciclos de vida deben coincidir con la documentación del evento específico.
 
 Documentación oficial: [Eventos y controladores - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/).
-

@@ -49,4 +49,3 @@ if (amount is int value)
 The `!` operator suppresses the null parse warning, but does not prevent the exception. For a nullable value type, check `HasValue`, use a wildcard, or `GetValueOrDefault`. A missing object and a numeric zero are different states.
 
 Official documentation: [null, nullable types and validations - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/nullable-references).
-

@@ -11,91 +11,104 @@
 
 [魔法](ZH-TW-UO-Topic-magic)
 
-此指令用於向標準物件 Runbook 新增 recol 費用。
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+
 
 <a id="api-uo-callsub"></a>
 ### [UO.CallSub](ZH-TW-UO-Topic-scripts-runtime#uo-callsub)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-將過程名稱傳遞給腳本管理器來運作。該程式必須可供客戶存取；存在性可以透過SubExists來驗證。不接受程序主體而不是名稱。
+啟動前透過 RegisterRoutine(name, handler) 在目前執行中註冊的 C# 委託。呼叫在助手完成之前返回控制權；一項已註冊的任務不能強加給自己。
+
 
 <a id="api-uo-connectedtime"></a>
 ### [UO.ConnectedTime](ZH-TW-UO-Topic-client-connection#uo-connectedtime)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+返回角色最後一次成功進入世界的日曆標記。協助您了解在繼續執行相同任務之前等待或暫停期間連線是否已變更。
+
 
 <a id="api-uo-date"></a>
 ### [UO.Date](ZH-TW-UO-Topic-scripts-runtime#uo-date)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-回傳YYMMDD形式的數字，其中DD是日，MM是月份，YY是年份（接下來的幾年只是兩位數中的一位）
+讀取編號為YYMMDD的電腦本地日曆日期。對於命名一系列日常活動或偵測日期變更很有用。
+
 
 <a id="api-uo-disconnectedtime"></a>
 ### [UO.DisconnectedTime](ZH-TW-UO-Topic-client-connection#uo-disconnectedtime)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+返回上次遊戲連線遺失的日曆標記。需要診斷中斷並估計完成連線的持續時間，而不是確定登入嘗試的次數。
+
 
 <a id="api-uo-exec"></a>
 ### [UO.Exec](ZH-TW-UO-Topic-scripts-runtime#uo-exec)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-在載入的腳本檔案中，執行 name 函數。
+執行文字遊戲指令或執行註冊的 C# 委託或載入的 C# 檔案。
+
 
 <a id="api-uo-getping"></a>
 ### [UO.GetPing](ZH-TW-UO-Topic-client-connection#uo-getping)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
-不帶參數，從連接統計中傳回儲存的ServerPing。具有逾時的表單會透過用戶端連線啟動 ping 測試，並等待回應，直到指定的時間（以毫秒為單位）。不要與單獨的函數 ICMP Ping 任意節點混淆。
+讀取遊戲伺服器回應延遲。不帶參數，使用最後一個維度；逾時請求新的回應。
+
 
 <a id="api-uo-getrunmounttimer"></a>
 ### [UO.GetRunMountTimer](ZH-TW-UO-Topic-movement#uo-getrunmounttimer)
 
 [運動](ZH-TW-UO-Topic-movement)
 
-返回騎馬（騎馬等）跑步時步驟之間的延遲（以毫秒為單位）。
+顯示一匹馬跑步的配置間隔（以毫秒為單位）。對於在暫時放慢速度之前檢查模式、估計時間和保存設定很有用。
+
 
 <a id="api-uo-getrununmounttimer"></a>
 ### [UO.GetRunUnMountTimer](ZH-TW-UO-Topic-movement#uo-getrununmounttimer)
 
 [運動](ZH-TW-UO-Topic-movement)
 
-返回步行（無坐騎）時步數之間的延遲（以毫秒為單位），由 Move* 和 Step* 函數使用。
+顯示配置的一步步行間隔（以毫秒為單位）。對於在暫時放慢速度之前檢查模式、估計時間和保存設定很有用。
+
 
 <a id="api-uo-getscriptname"></a>
 ### [UO.GetScriptName](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptname)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+讀取活動運行的顯示名稱。
+
 
 <a id="api-uo-getscriptscount"></a>
 ### [UO.GetScriptsCount](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptscount)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+計算此客戶端中的活動運行。
+
 
 <a id="api-uo-getscriptslist"></a>
 ### [UO.GetScriptsList](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptslist)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+傳回目前數字腳本索引。
+
 
 <a id="api-uo-getscriptstate"></a>
 ### [UO.GetScriptState](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptstate)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+透過索引讀取執行狀態。
+
 
 <a id="api-uo-hide"></a>
 ### [UO.Hide](ZH-TW-UO-Topic-client-ui#uo-hide)
@@ -109,98 +122,112 @@ Operates on the active C#/ClassicUO runtime, network or profile state through th
 
 [Journal](ZH-TW-UO-Topic-journal)
 
-透過JournalTimestamp傳回找到的日誌行的時間戳記；如果沒有找到字串 - 0。這不是等待的時間。這些單位對應於該運行時的日誌時間戳記。
+傳回所選日誌條目的日曆時間戳記。
+
 
 <a id="api-uo-openide"></a>
 ### [UO.OpenIDE](ZH-TW-UO-Topic-client-ui#uo-openide)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
-打開C#編輯器。不含參數，開啟常規編輯器視窗； with path - 指定的檔案。相對路徑是從Autoload目錄解析出來的，絕對路徑直接使用。
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+
 
 <a id="api-uo-pauseresumescript"></a>
 ### [UO.PauseResumeScript](ZH-TW-UO-Topic-scripts-runtime#uo-pauseresumescript)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+手動暫停一項活動運行。用於暫時停止採礦或其他過程，而不丟失當前進度。
+
 
 <a id="api-uo-setrunmounttimer"></a>
 ### [UO.SetRunMountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setrunmounttimer)
 
 [運動](ZH-TW-UO-Topic-movement)
 
-Sets the ClassicUO player movement completion delay used when **running while mounted**. The value is propagated from C# runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
+設定騎馬跑步的步數間隔。用於故意減慢或恢復到標準速度。您無法使用此命令將移動速度加快到超出標準速度。
+
 
 <a id="api-uo-setrununmounttimer"></a>
 ### [UO.SetRunUnmountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setrununmounttimer)
 
 [運動](ZH-TW-UO-Topic-movement)
 
-Sets the ClassicUO player movement completion delay used when **running on foot**. The value is propagated from C# runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
+設定步行步幅間隔。用於故意減慢或恢復到標準速度。您無法使用此命令將移動速度加快到超出標準速度。
+
 
 <a id="api-uo-setscriptname"></a>
 ### [UO.SetScriptName](ZH-TW-UO-Topic-scripts-runtime#uo-setscriptname)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+變更一項活動運行的顯示名稱。幫助區分清單中和通過GetScriptName正在運行的任務。
+
 
 <a id="api-uo-startscript"></a>
 ### [UO.StartScript](ZH-TW-UO-Topic-scripts-runtime#uo-startscript)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+
 
 <a id="api-uo-stopallscripts"></a>
 ### [UO.StopAllScripts](ZH-TW-UO-Topic-scripts-runtime#uo-stopallscripts)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+
 
 <a id="api-uo-stopscript"></a>
 ### [UO.StopScript](ZH-TW-UO-Topic-scripts-runtime#uo-stopscript)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+請求取消一項活動啟動，包括一項已暫停的啟動。當需要完成此運行而不是稍後繼續運行時使用。
+
 
 <a id="api-uo-subexists"></a>
 ### [UO.SubExists](ZH-TW-UO-Topic-scripts-runtime#uo-subexists)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-如果管理器C#找到具有給定名稱的過程，則傳回1，否則回傳0。程式的存在並不意味著它已經在執行。
+檢查具有指定名稱的C#委託是否已在目前執行中註冊。這是給定會話的回調函數的註冊表，不會透過反射自動搜尋任意方法；明確載入的檔案輸入也可以透過按鍵存取。
+
 
 <a id="api-uo-terminate"></a>
 ### [UO.Terminate](ZH-TW-UO-Topic-scripts-runtime#uo-terminate)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-停止經理C#按名稱找到的程序。如果它不存在，則不會執行任何操作。該命令不會關閉 Windows 或關閉整個用戶端。
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+
 
 <a id="api-uo-time"></a>
 ### [UO.Time](ZH-TW-UO-Topic-scripts-runtime#uo-time)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-傳回 HHMMSS 形式的數字，其中 SS 是秒，MM 是分鐘，YY 是小時。
+使用數字 HHMMSS 讀取計算機的本地時間。方便選擇允許的操作時間，而不是測量持續時間。
+
 
 <a id="api-uo-timer"></a>
 ### [UO.Timer](ZH-TW-UO-Topic-scripts-runtime#uo-timer)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-返回自運行時以來的時間（以十分之一秒為單位）作為 int。差異10相當於大約一秒鐘。與沒有 UO. 的 Timer() 不同，它回傳秒為 double。對於很長時間的運行，該值被限制在int範圍內。
+讀取目前運轉時的運轉時間（以十分之一秒為單位）。適合您自己的延遲和動作標記。
+
 
 <a id="api-uo-updatefigure"></a>
 ### [UO.UpdateFigure](ZH-TW-UO-Topic-client-ui#uo-updatefigure)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
-Replaces the stored geometry/style/text for an existing figure and the next World Map render uses the updated values.
+取代現有本地地圖圖形的描述。
+
 
 <a id="api-uo-UO.Wait"></a>
 ### UO.Wait
@@ -214,4 +241,4 @@ Replaces the stored geometry/style/text for an existing figure and the next Worl
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-確定是否設定了UO.Wait*命令之一的十字線陷阱，例如WaitTargetObject或Cast'Flame'
+檢查準備好的回應是否保留在目標佇列中。

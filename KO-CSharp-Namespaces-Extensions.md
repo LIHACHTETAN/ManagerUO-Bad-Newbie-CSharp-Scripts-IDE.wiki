@@ -65,4 +65,3 @@ public static class Example
 ```
 
 공식 문서: [네임스페이스, 사용 및 확장 방법 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods).
-

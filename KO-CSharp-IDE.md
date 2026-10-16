@@ -47,3 +47,6 @@ Monaco 편집기는 Eclipse Theia 셸에서 실행됩니다. Roslyn은 컴파일
 <!-- SHARED_CSHARP_SESSION -->
 
 Client와 Full_Client는 C# 스크립트 및 AutoLoad를 지원하며 Manager와 같은 게임 세션을 공유합니다. 게임 창을 닫았다가 다시 열어도 연결과 실행 중인 스크립트가 유지됩니다. 내장 C# Scripts IDE는 Full_Client에서 사용할 수 있습니다. 일반 Client에서는 Manager와 Macros로 스크립트를 관리하고 Bad Newbie에서 C# 및 AutoLoad를 켜거나 끌 수 있습니다.
+
+
+[Info / Hide / Mount / Global](KO-Information-and-Shared-Globals)

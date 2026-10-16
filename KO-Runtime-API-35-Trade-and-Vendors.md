@@ -11,109 +11,124 @@
 
 [거래](KO-UO-Topic-trade)
 
-활성화된 거래소 목록에서 TradeNum 인덱스가 있는 거래소 창을 취소합니다.
+선택한 거래소를 취소하고 창을 닫습니다.
+
 
 <a id="api-uo-clearshoplist"></a>
 ### [UO.ClearShopList](KO-UO-Topic-shops-vendors#uo-clearshoplist)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
-판매자의 제품 목록에 저장된 내용을 지웁니다.
+활성 프로필의 자동 구매 및 판매 규칙을 제거합니다.
+
 
 <a id="api-uo-confirmtrade"></a>
 ### [UO.ConfirmTrade](KO-UO-Topic-trade#uo-confirmtrade)
 
 [거래](KO-UO-Topic-trade)
 
-활성화된 거래소 목록에서 TradeNum 지수가 있는 거래소에 대한 확인 체크박스를 체크하여 거래소를 확정합니다.
+선택한 교환에 대한 사용자 정의 동의 플래그를 설정합니다.
+
 
 <a id="api-uo-getshoplist"></a>
 ### [UO.GetShopList](KO-UO-Topic-shops-vendors#uo-getshoplist)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
-공급업체의 최신 제품 목록 내용을 문자열 배열로 반환합니다.
+NPC 판매자의 마지막 활성 제안 제품을 읽습니다. 매수, 매도 전 종류, 수량, 가격을 확인할 수 있습니다.
+
 
 <a id="api-uo-gettradecontainer"></a>
 ### [UO.GetTradeContainer](KO-UO-Topic-trade#uo-gettradecontainer)
 
 [거래](KO-UO-Topic-trade)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+두 교환 컨테이너 중 하나의 숫자 serial를 반환합니다.
+
 
 <a id="api-uo-gettradeopponent"></a>
 ### [UO.GetTradeOpponent](KO-UO-Topic-trade#uo-gettradeopponent)
 
 [거래](KO-UO-Topic-trade)
 
-지정된 보안교환창에서 상대방의 일련번호(ID)를 반환합니다.
+파트너 캐릭터의 숫자 serial를 반환합니다.
+
 
 <a id="api-uo-gettradeopponentname"></a>
 ### [UO.GetTradeOpponentName](KO-UO-Topic-trade#uo-gettradeopponentname)
 
 [거래](KO-UO-Topic-trade)
 
-지정된 보안 교환 창에 있는 상대의 이름을 반환합니다.
+교환창과 함께 받은 파트너명을 반환합니다.
+
 
 <a id="api-uo-istrade"></a>
 ### [UO.IsTrade](KO-UO-Topic-trade#uo-istrade)
 
 [거래](KO-UO-Topic-trade)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+보안 교환 창이 열려 있는지 확인합니다.
+
 
 <a id="api-uo-sendshopreply"></a>
 ### [UO.SendShopReply](KO-UO-Topic-shops-vendors#uo-sendshopreply)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
-마지막으로 열린 저장소 창에 응답 문자열을 전달합니다. 상점창이 없으면 오류를 보고합니다. 문자열은 현재 창의 계약 SendYokoShopReply와 일치해야 합니다. 이것은 평범한 NPC 복제품이 아닙니다.
+NPC 판매자의 마지막 활성 제안으로 제품 선택을 보냅니다. 거래 방향은 NPC에서 구매하거나 그에게 판매하는 제안에 따라 결정됩니다.
+
 
 <a id="api-uo-shop"></a>
 ### [UO.Shop](KO-UO-Topic-shops-vendors#uo-shop)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
-구매 및 판매 목록 편집기 메뉴를 엽니다.
+지역 무역 라인 목록을 인쇄합니다.
+
 
 <a id="api-uo-tradecheck"></a>
 ### [UO.TradeCheck](KO-UO-Topic-trade#uo-tradecheck)
 
 [거래](KO-UO-Topic-trade)
 
-안전거래 창에서 참가자의 "확인"(수락) 상태를 반환합니다.
+동의 플래그를 읽습니다. 3개의 매개변수 형식은 자체 확인란도 수정합니다.
+
 
 <a id="api-uo-tradecontainer"></a>
 ### [UO.TradeContainer](KO-UO-Topic-trade#uo-tradecontainer)
 
 [거래](KO-UO-Topic-trade)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+교환 컨테이너의 serial를 16진수 문자열로 반환합니다.
+
 
 <a id="api-uo-tradecount"></a>
 ### [UO.TradeCount](KO-UO-Topic-trade#uo-tradecount)
 
 [거래](KO-UO-Topic-trade)
 
-활성 안전 거래 창 수를 반환합니다.
+열린 교환 창 수를 반환합니다.
+
 
 <a id="api-uo-tradename"></a>
 ### [UO.TradeName](KO-UO-Topic-trade#uo-tradename)
 
 [거래](KO-UO-Topic-trade)
 
-0의 창 인덱스에서 활성화된 교환 창의 상대방 이름을 반환합니다. 월드 내 캐릭터 검색이 아닌 클라이언트 창 데이터입니다.
+교환창의 파트너 이름을 0부터 인덱스로 반환합니다.
+
 
 <a id="api-uo-tradeopponent"></a>
 ### [UO.TradeOpponent](KO-UO-Topic-trade#uo-tradeopponent)
 
 [거래](KO-UO-Topic-trade)
 
-활성화된 교환 창 반대편의 serial를 16진수 문자열로 반환합니다. 인수는 0의 활성 창 인덱스입니다.
+파트너 컨테이너의 serial을 16진수 문자열로 반환합니다. ID 문자가 아닙니다.
+
 
 <a id="api-uo-vendormenu"></a>
 ### [UO.VendorMenu](KO-UO-Topic-shops-vendors#uo-vendormenu)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
-Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+판매자를 이용하거나 영구 메뉴훅을 등록합니다.

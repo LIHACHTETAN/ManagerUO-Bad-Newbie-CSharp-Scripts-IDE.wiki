@@ -53,4 +53,3 @@ if (match.Success && int.TryParse(match.Value, out int hp))
 큰 텍스트를 축적하려면 `StringBuilder`를 사용하세요. 비교하려면 `StringComparison` 또는 `StringComparer`를 명시적으로 선택하세요. `char`는 항상 사용자에게 표시되는 전체 문자를 나타내지는 않습니다. 유니코드를 처리할 때 `Rune` 및 텍스트 요소를 고려하세요.
 
 공식 문서: [문자열, 서식 및 정규식 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/strings/).
-

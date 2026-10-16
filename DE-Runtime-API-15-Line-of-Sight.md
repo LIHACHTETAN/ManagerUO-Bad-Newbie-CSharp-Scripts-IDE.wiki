@@ -11,11 +11,12 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 
 [Client UI](DE-UO-Topic-client-ui)
 
-Closes a supported ClassicUO client window matching UIWindowType and ID. The bridge maps 0 to PaperDollGump, 1 to StatusGumpBase, 2 to ProfileGump, and 3 to ContainerGump; unsupported type values match null.
+Schließt das lokale Clientfenster des angegebenen Typs für ein bestimmtes Objekt. Sie können beispielsweise die Papierpuppe des Charakters, seinen Status oder das Rucksackfenster entfernen. Der Befehl schließt den Spielclient nicht und reagiert nicht auf Server-Gump-Schaltflächen.
+
 
 <a id="api-uo-closehandle"></a>
 ### [UO.CloseHandle](DE-UO-Topic-client-ui#uo-closehandle)
 
 [Client UI](DE-UO-Topic-client-ui)
 
-Schließen Sie das Ultima Online-Clientfenster.
+Fordert die aktuelle Clientanwendung zum Beenden über Client.Game.Exit auf.

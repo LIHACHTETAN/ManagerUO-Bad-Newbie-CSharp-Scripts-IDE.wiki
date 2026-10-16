@@ -50,4 +50,3 @@ UO.Print($"{x}, {y}");
 A tuple groups multiple values ​​without a separate class declaration. Its element names improve readability, but do not create an independent new type. For native types, distinguish between reference equality, `Equals`, and the overloaded operator `==`.
 
 Official documentation: [Structures, Records, Tuples and Comparison - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/record).
-

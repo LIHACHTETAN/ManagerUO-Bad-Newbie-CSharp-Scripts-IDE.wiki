@@ -18,4 +18,4 @@ Ofertas para montar el caballo, especificando la "silla de montar" realizada por
 
 [Tiendas y vendedores](ES-UO-Topic-shops-vendors)
 
-Al nombre del proveedor, el nombre del proveedor agrega la palabra clave de ventas del archivo injection.xml (generalmente vender) y pronuncia esta frase, después de lo cual vende cosas de acuerdo con la lista de nombres de lista en el menú de ventas que mostrará el proveedor.
+Crea, actualiza o elimina una regla de venta automática en la lista principal predeterminada del perfil actual de Bad Newbie. El comando configura el procesamiento futuro de la oferta del vendedor NPC; no dice compra/venta, no abre tienda y no confirma la transacción. Procedimiento completo: [listados de tiendas](ES-Shop-Lists).

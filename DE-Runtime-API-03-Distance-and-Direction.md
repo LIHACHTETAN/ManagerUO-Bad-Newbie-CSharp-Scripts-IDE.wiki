@@ -11,18 +11,20 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 
 [Bewegung](DE-UO-Topic-movement)
 
-Berechnet die Richtung für einen Schritt vom Punkt (Xfrom, Yfrom) zum Punkt (Xto, Yto).
+Berechnet die Richtung von einem Weltpunkt zum anderen. Der Charakter bewegt sich nicht.
+
 
 <a id="api-uo-finddistance"></a>
 ### [UO.FindDistance](DE-UO-Topic-search#uo-finddistance)
 
 [Suchen](DE-UO-Topic-search)
 
-Legt den horizontalen Suchradius (in Kacheln) für die Suche am Boden mit den Methoden FindType, FindTypeEx, FindTypesArrayEx und verwandten Methoden fest.
+Liest oder ändert den standardmäßigen horizontalen Suchradius.
+
 
 <a id="api-uo-getdistance"></a>
 ### [UO.GetDistance](DE-UO-Topic-world-geometry#uo-getdistance)
 
 [Welt & Geometrie](DE-UO-Topic-world-geometry)
 
-Calculates tile distance. The 4-coordinate overload consumes both coordinate pairs; object forms resolve the object from the currently loaded world.
+Misst den Abstand in Zellen basierend auf den maximalen X/Y-Unterschieden. Dies ist eine geometrische Schätzung ohne Wegfindung.

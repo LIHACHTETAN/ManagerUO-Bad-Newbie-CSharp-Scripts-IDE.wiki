@@ -11,46 +11,52 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 
 [Kampf](DE-UO-Topic-combat)
 
-Löst den Namen der Fähigkeit einer Waffe über den Client-Fähigkeitskatalog auf ihren numerischen Wert ID auf. Für die umgekehrte Konvertierung verwenden Sie GetAbilityName.
+Löst den Namen oder die Nummer einer Waffenfähigkeit im ID-Client-Verzeichnis auf.
+
 
 <a id="api-uo-getabilityname"></a>
 ### [UO.GetAbilityName](DE-UO-Topic-combat#uo-getabilityname)
 
 [Kampf](DE-UO-Topic-combat)
 
-Gibt den Namen der Waffenfähigkeit bei ID zurück, beginnend mit 1. Unbekannt ID gibt die leere Zeichenfolge zurück.
+Gibt den Namen der Fähigkeit einer Waffe aus ihrem ID-Verzeichnis zurück.
+
 
 <a id="api-uo-getactiveability"></a>
 ### [UO.GetActiveAbility](DE-UO-Topic-combat#uo-getactiveability)
 
 [Kampf](DE-UO-Topic-combat)
 
-Gibt den Namen der aktuell aktiven Kampffähigkeit des Charakters als Zeichenfolge zurück.
+Liest den Namen der aktivierten Kampffähigkeit Ihres Charakters.
+
 
 <a id="api-uo-getweaponabilities"></a>
 ### [UO.GetWeaponAbilities](DE-UO-Topic-combat#uo-getweaponabilities)
 
 [Kampf](DE-UO-Topic-combat)
 
-Gibt eine Reihe positiver ID-Waffenfähigkeiten des aktuellen Charakters zurück. Die aktive Fähigkeitsflagge wird von ID entfernt. Wenn keine Charaktere/Fähigkeiten vorhanden sind, ist das Array leer.
+Bridge liest Player.Abilities, wendet ((byte)Wert & 0x7F an) und speichert positive ID in der ursprünglichen Reihenfolge.
+
 
 <a id="api-uo-useability"></a>
 ### [UO.UseAbility](DE-UO-Topic-combat#uo-useability)
 
 [Kampf](DE-UO-Topic-combat)
 
-Aktiviert eine Waffenfähigkeit über ihren Namen oder die Zahl ID. CastAbility ist ein Alias ​​von UseAbility. Gibt 0 zurück, wenn ID ungültig ist/kein Zeichen; Das Akzeptieren einer Anfrage ist keine Garantie für einen erfolgreichen Zugriff auf den Server.
+Fordert die für die aktuelle Waffe verfügbare Fähigkeit an.
+
 
 <a id="api-uo-useprimaryability"></a>
 ### [UO.UsePrimaryAbility](DE-UO-Topic-combat#uo-useprimaryability)
 
 [Kampf](DE-UO-Topic-combat)
 
-Aktiviert die Primärwaffenfähigkeit der aktuell ausgerüsteten Waffe.
+Beschwört die Hauptfähigkeit der Waffe.
+
 
 <a id="api-uo-usesecondaryability"></a>
 ### [UO.UseSecondaryAbility](DE-UO-Topic-combat#uo-usesecondaryability)
 
 [Kampf](DE-UO-Topic-combat)
 
-Aktiviert die sekundäre Waffenfähigkeit der aktuell ausgerüsteten Waffe.
+Beschwört eine zusätzliche Waffenfähigkeit.

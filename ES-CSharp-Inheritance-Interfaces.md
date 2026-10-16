@@ -72,4 +72,3 @@ UO.Print(new TimedJob("Search").Report());
 Las interfaces describen un contrato, no una operación de juego terminada. La implementación explícita de la interfaz le permite separar miembros del mismo nombre. El C# moderno admite implementaciones predeterminadas y miembros abstractos estáticos de interfaces en contratos genéricos adecuados.
 
 Documentación oficial: [Herencia, interfaces y polimorfismo - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/inheritance).
-

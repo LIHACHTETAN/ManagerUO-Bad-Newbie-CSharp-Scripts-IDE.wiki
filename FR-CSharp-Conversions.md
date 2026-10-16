@@ -54,4 +54,3 @@ UO.Print(limit.ToString());
 ```
 
 Documentation officielle : [Conversions et analyse de valeurs - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/types/casting-and-type-conversions).
-

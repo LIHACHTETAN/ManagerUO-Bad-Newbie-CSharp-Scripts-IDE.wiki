@@ -11,46 +11,52 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 [Combat](EN-UO-Topic-combat)
 
-Resolves the name of a weapon's ability to its numeric ID via the client ability catalog. For the inverse conversion, use GetAbilityName.
+Resolves a weapon ability name or number string in the ID client directory.
+
 
 <a id="api-uo-getabilityname"></a>
 ### [UO.GetAbilityName](EN-UO-Topic-combat#uo-getabilityname)
 
 [Combat](EN-UO-Topic-combat)
 
-Returns the name of the weapon's ability at ID, starting with 1. Unknown ID returns the empty string.
+Returns the name of a weapon's ability from its ID directory.
+
 
 <a id="api-uo-getactiveability"></a>
 ### [UO.GetActiveAbility](EN-UO-Topic-combat#uo-getactiveability)
 
 [Combat](EN-UO-Topic-combat)
 
-Returns the name of the character's currently active combat ability as a string.
+Reads the name of your character's activated combat ability.
+
 
 <a id="api-uo-getweaponabilities"></a>
 ### [UO.GetWeaponAbilities](EN-UO-Topic-combat#uo-getweaponabilities)
 
 [Combat](EN-UO-Topic-combat)
 
-Returns an array of positive ID weapon abilities of the current character. The active ability flag is removed from ID. If there is no character/abilities, the array is empty.
+Bridge reads Player.Abilities, applies ((byte)value & 0x7F), stores positive ID in original order.
+
 
 <a id="api-uo-useability"></a>
 ### [UO.UseAbility](EN-UO-Topic-combat#uo-useability)
 
 [Combat](EN-UO-Topic-combat)
 
-Activates a weapon ability by its name or numeric ID. CastAbility is an alias of UseAbility. Returns 0 if ID is invalid/no character; Accepting a request does not guarantee a successful hit on the server.
+Requests the ability available to the current weapon.
+
 
 <a id="api-uo-useprimaryability"></a>
 ### [UO.UsePrimaryAbility](EN-UO-Topic-combat#uo-useprimaryability)
 
 [Combat](EN-UO-Topic-combat)
 
-Activates the primary weapon ability of the currently equipped weapon.
+Summons the weapon's primary ability.
+
 
 <a id="api-uo-usesecondaryability"></a>
 ### [UO.UseSecondaryAbility](EN-UO-Topic-combat#uo-usesecondaryability)
 
 [Combat](EN-UO-Topic-combat)
 
-Activates the secondary weapon ability of the currently equipped weapon.
+Summons an additional weapon ability.

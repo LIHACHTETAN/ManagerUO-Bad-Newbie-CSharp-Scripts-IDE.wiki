@@ -57,4 +57,3 @@ foreach (var total in totals)
 `First` 요소가 없으면 예외가 발생합니다. `FirstOrDefault`은 기본값을 반환합니다. 지연된 요청을 다시 열거하면 변경된 데이터를 다시 읽을 수 있으므로 게임 목록의 스냅샷을 주의 깊게 촬영하세요.
 
 공식 문서: [LINQ, 데이터 검색 및 변환 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/linq/).
-

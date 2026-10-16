@@ -11,39 +11,44 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 
 [Movimento](IT-UO-Topic-movement)
 
-The getter returns the current non-negative threshold; the setter clamps negative input to 0. MoveXY/newMoveXY/MoveXYZ check it before starting and while waiting for Pathfinder completion. If stamina is below a positive threshold, the movement request returns failure/stops instead of continuing to send steps.
+Resistenza minima per i comandi di movimento.
+
 
 <a id="api-uo-moveopendoor"></a>
 ### [UO.moveOpenDoor](IT-UO-Topic-movement-Part-2#uo-moveopendoor)
 
 [Movimento](IT-UO-Topic-movement)
 
-The getter returns the current flag; the setter stores true/false. During MoveXY/newMoveXY/MoveXYZ, true changes path construction itself: door cells are treated as traversable during A*, then the adjacent concrete door is opened just before its step. If the world changes after planning, the path look-ahead causes a bounded replan before more movement packets are sent.
+Tentativi di aprire le porte nella direzione di marcia.
+
 
 <a id="api-uo-movethroughcorner"></a>
 ### [UO.moveThroughCorner](IT-UO-Topic-movement-Part-2#uo-movethroughcorner)
 
 [Movimento](IT-UO-Topic-movement)
 
-The getter returns the current flag; the setter stores true/false. The Pathfinder applies it when evaluating a diagonal whose two orthogonal side cells contain exactly one blocker.
+Risoluzione della diagonale tra le celle con una cella laterale bloccata.
+
 
 <a id="api-uo-movethroughnpc"></a>
 ### [UO.moveThroughNPC](IT-UO-Topic-movement-Part-2#uo-movethroughnpc)
 
 [Movimento](IT-UO-Topic-movement)
 
-The getter returns the stored non-negative int; the setter clamps negative input to 0. MoveTo converts the current value to a bool with value>0. 0 keeps loaded living mobiles in the collision list; >0 omits their occupancy from scripted A* collision planning.
+Consentire tentativi di passaggio attraverso i personaggi.
+
 
 <a id="api-uo-setwalkmounttimer"></a>
 ### [UO.SetWalkMountTimer](IT-UO-Topic-movement-Part-2#uo-setwalkmounttimer)
 
 [Movimento](IT-UO-Topic-movement)
 
-Sets the ClassicUO player movement completion delay used when **walking while mounted**. The value is propagated from C# runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
+Imposta l'intervallo dei passi per camminare a cavallo. Utilizzare per rallentare intenzionalmente o tornare alla velocità standard. Con questo comando non puoi accelerare il movimento oltre il tempo standard.
+
 
 <a id="api-uo-setwalkunmounttimer"></a>
 ### [UO.SetWalkUnmountTimer](IT-UO-Topic-movement-Part-2#uo-setwalkunmounttimer)
 
 [Movimento](IT-UO-Topic-movement)
 
-Sets the ClassicUO player movement completion delay used when **walking on foot**. The value is propagated from C# runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
+Imposta l'intervallo del passo di camminata. Utilizzare per rallentare intenzionalmente o tornare alla velocità standard. Con questo comando non puoi accelerare il movimento oltre il tempo standard.

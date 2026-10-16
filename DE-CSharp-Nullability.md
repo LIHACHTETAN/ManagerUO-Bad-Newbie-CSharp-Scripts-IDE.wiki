@@ -49,4 +49,3 @@ if (amount is int value)
 Der `!`-Operator unterdrückt die null-Analysewarnung, verhindert jedoch nicht die Ausnahme. Aktivieren Sie für einen nullbaren Werttyp `HasValue`, verwenden Sie einen Platzhalter oder `GetValueOrDefault`. Ein fehlendes Objekt und eine numerische Null sind unterschiedliche Zustände.
 
 Offizielle Dokumentation: [null, nullfähige Typen und Validierungen – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/nullable-references).
-

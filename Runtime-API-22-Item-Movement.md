@@ -11,39 +11,44 @@
 
 [Предмети](UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Виконує повне перенесення зазначеного предмета за умовчанням на землю під персонажем.
+
 
 <a id="api-uo-dropcheckcoord"></a>
 ### [UO.DropCheckCoord](UO-Topic-items#uo-dropcheckcoord)
 
 [Предмети](UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Читає або змінює перевірку дальності координат під час скидання предметів на землю.
+
 
 <a id="api-uo-dropdelay"></a>
 ### [UO.DropDelay](UO-Topic-items#uo-dropdelay)
 
 [Предмети](UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Читає або змінює затримку GrabDelay runtime, яку використовують переноси предметів.
+
 
 <a id="api-uo-drophere"></a>
 ### [UO.DropHere](UO-Topic-items#uo-drophere)
 
 [Предмети](UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Переносить весь вказаний предмет/стек на землю у поточну точку персонажа.
+
 
 <a id="api-uo-dropitem"></a>
 ### [UO.DropItem](UO-Topic-items#uo-dropitem)
 
 [Предмети](UO-Topic-items)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Скидає предмет, раніше успішно взятий Drag/DragItem у тому же runtime.
+
 
 <a id="api-uo-grab"></a>
 ### [UO.Grab](UO-Topic-items#uo-grab)
 
 [Предмети](UO-Topic-items)
 
-Підбирає вказаний предмет та переміщає його в рюкзак через маршрут C#/ClassicUO Grab.
+Переносить предмет у заданий/приймальний контейнер або відкриває вибір предмета.

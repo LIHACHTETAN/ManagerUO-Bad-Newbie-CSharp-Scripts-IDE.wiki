@@ -58,4 +58,3 @@ UO.Print(store.Count.ToString());
 `in` und `out` für generische Schnittstellen und Delegaten drücken Kontravarianz und Kovarianz aus; Dies ist eine andere Verwendung von Wörtern als die Parameter der Methode `in`/`out`. Sie geben gültige Konvertierungen kompatibler Referenztypen an.
 
 Offizielle Dokumentation: [Typgenerika und -einschränkungen – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generics).
-

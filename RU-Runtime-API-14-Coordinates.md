@@ -11,46 +11,52 @@
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Возвращает координату X объекта или мобила с указанным ObjID .
+Читает поле X загруженного объекта или текущего персонажа.
+
 
 <a id="api-uo-gety"></a>
 ### [UO.GetY](RU-UO-Topic-world-geometry#uo-gety)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Возвращает координату Y объекта или мобила с указанным ObjID .
+Читает поле Y загруженного объекта или текущего персонажа.
+
 
 <a id="api-uo-getyellowbar"></a>
 ### [UO.GetYellowBar](RU-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [Персонаж](RU-UO-Topic-character)
 
-Возвращает 1, если у загруженного персонажа установлен флаг жёлтой полосы здоровья (IsYellowHits), иначе 0. Это именно клиентский флаг, а не независимое доказательство серверной неуязвимости.
+Проверяет флаг жёлтой полосы здоровья mobile.
+
 
 <a id="api-uo-getz"></a>
 ### [UO.GetZ](RU-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
-Возвращает координату Z (высоту) объекта или мобила с указанным ObjID .
+Читает поле Z загруженного объекта или текущего персонажа.
+
 
 <a id="api-uo-lasttargetx"></a>
 ### [UO.LastTargetX](RU-UO-Topic-targeting#uo-lasttargetx)
 
 [Targeting](RU-UO-Topic-targeting)
 
-Возвращает игровую координату X загруженного объекта LastTarget.
+Читает координату X, сохранённую при выборе последней цели.
+
 
 <a id="api-uo-lasttargety"></a>
 ### [UO.LastTargetY](RU-UO-Topic-targeting#uo-lasttargety)
 
 [Targeting](RU-UO-Topic-targeting)
 
-Возвращает игровую координату Y загруженного объекта LastTarget.
+Читает координату Y, сохранённую при выборе последней цели.
+
 
 <a id="api-uo-waittargetxyz"></a>
 ### [UO.WaitTargetXYZ](RU-UO-Topic-targeting#uo-waittargetxyz)
 
 [Targeting](RU-UO-Topic-targeting)
 
-Ставит координаты x,y,z в очередь ответа на серверный прицел с graphic/type=0. Используются координаты игровой карты, не пиксели экрана.
+Готовит координатную цель с graphic=0 для следующего серверного прицела.

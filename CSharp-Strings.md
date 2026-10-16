@@ -53,4 +53,3 @@ if (match.Success && int.TryParse(match.Value, out int hp))
 Для накопичення великого тексту використовуйте `StringBuilder`. Для порівнянь явно вибирайте `StringComparison` або `StringComparer`. `char` не завжди представляє цілий символ, видимий користувачеві; під час обробки Unicode враховуйте `Rune` та текстові елементи.
 
 Офіційна документація: [Рядки, форматування та регулярні вирази – Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/strings/).
-

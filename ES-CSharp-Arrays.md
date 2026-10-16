@@ -49,4 +49,3 @@ UO.Print($"Grid={grid[1, 2]}, group={groups[0].Length}");
 `^1` denota el último elemento, el rango de `start..end` no incluye `end`. Para matrices con contenido desconocido, primero verifique la longitud y luego acceda al elemento. Al crear un rango de matriz, se crea una nueva matriz.
 
 Documentación oficial: [Matrices, índices y rangos - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays).
-

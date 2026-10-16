@@ -50,4 +50,3 @@ UO.Print(shape);
 ```
 
 官方文件：[模式匹配 - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/patterns)。
-

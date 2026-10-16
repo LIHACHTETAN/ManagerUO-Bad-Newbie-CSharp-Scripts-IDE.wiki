@@ -18,46 +18,52 @@
 
 [多用途住宅](ZH-TW-UO-Topic-multis-houses)
 
-Reads the actual loaded ClassicUO multi/house component collection. Each returned component is a C# array with this layout:
+讀取一棟房屋的某個組成部分的記錄。
+
 
 <a id="api-uo-getmultipartsatposition"></a>
 ### [UO.GetMultiPartsAtPosition](ZH-TW-UO-Topic-multis-houses#uo-getmultipartsatposition)
 
 [多用途住宅](ZH-TW-UO-Topic-multis-houses)
 
-搜尋目前載入的每個 ClassicUO house/multi 並傳回位於請求的 world 圖塊處的元件。每個組件都使用與`GetMultiAllParts`相同的佈局：
+讀取指定世界單位中房屋的組成部分。
+
 
 <a id="api-uo-getmultis"></a>
 ### [UO.GetMultis](ZH-TW-UO-Topic-multis-houses#uo-getmultis)
 
 [多用途住宅](ZH-TW-UO-Topic-multis-houses)
 
-傳回客戶端為其定義 IsHouse 的已載入世界物件的陣列 serial。這是一個數字識別碼數組，而不是 Pascal TMultiItem 條目。對於特定的多組件，請使用GetMultiAllParts。
+客戶端識別為 home/multi 的已載入物件清單。
+
 
 <a id="api-uo-getworldcell"></a>
 ### [UO.GetWorldCell](ZH-TW-UO-Topic-world-geometry#uo-getworldcell)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
-傳回儲存格 x,y 處的陸地、靜態和載入的世界項目的記錄陣列。如果沒有地圖，則使用目前地圖。每個條目描述了圖層類型、serial、graphic、座標、顏色和tiledata屬性；它是一個記錄數組，而不是一個字串serial。
+讀取所選區域中的擴展地面記錄、地面記錄和載入的世界項目。
+
 
 <a id="api-uo-getworlditems"></a>
 ### [UO.GetWorldItems](ZH-TW-UO-Topic-search-Part-2#uo-getworlditems)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
+返回世界專案或選定容器的陣列ID。
+
 
 <a id="api-uo-isworldcellpassable"></a>
 ### [UO.IsWorldCellPassable](ZH-TW-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
-Evaluates passability against the currently loaded world/map data and uses the destination Z input in the passability result/fallback semantics.
+檢查到相鄰世界單元的一個轉換並返回可通過的標誌以及高度。
+
 
 <a id="api-uo-useworldobject"></a>
 ### [UO.UseWorldObject](ZH-TW-UO-Topic-items-Part-2#uo-useworldobject)
 
 [物品](ZH-TW-UO-Topic-items)
 
-解析serial或儲存的名稱，然後透過UseObject應用物件（雙擊）。 UseWorldObject 是UserObject 的別名。這不是創建一個新的世界物件。
+啟用serialOrName到GetObject並呼叫UseObject。字串名稱是物件別名，而不是名稱graphic/type。

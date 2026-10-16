@@ -64,4 +64,3 @@ await foreach (int tick in Ticks())
 Non restituire una sequenza al di fuori dello script attivo che accederà successivamente al suo riproducibile API. Durante l'enumerazione, i dati di origine potrebbero essere già cambiati; `ToArray` cattura la foto.
 
 Documentazione ufficiale: [Iteratori, rendimento e sequenze asincrone - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/iterators).
-

@@ -11,32 +11,36 @@
 
 [마법](KO-UO-Topic-magic)
 
-주문/스킬 사용 요청을 보냅니다. 인수가 하나인 문자열 형식은 클라이언트가 요청을 수락하면 1를 반환하고, 이름을 알 수 없거나 거부하면 0를 반환합니다. 이는 서버에 대한 성공적인 효과를 확인하는 것이 아닙니다. 대상이 있는 양식은 먼저 대상을 대기열에 넣은 다음 작업을 전달합니다. target=0/-1 필터를 사용하여 문자를 검색하는 압축 형식; 명시적 serial가 직접 사용됩니다. 마지막 플래그 UO.Wait/waitTarget는 대상 대기열이 최대 1000 ms까지 소비될 때까지 기다리는 것을 활성화합니다. 시간 초과가 발생하면 0가 반환되고 대기열이 지워집니다. 플래그는 밀리초 단위의 기간이 아닙니다.
+이름으로 주문의 사용을 요청합니다. 정확히 하나의 매개변수: spellName(예: UO.Cast("Heal")). 대상은 별도로 선택됩니다. 마우스로 표시된 십자선을 사용하거나 Cast 전 WaitTargetObject를 통해 선택합니다. 요청을 수락한다고 해서 성공적인 효과가 확인되는 것은 아닙니다.
+
 
 <a id="api-uo-castability"></a>
 ### [UO.CastAbility](KO-UO-Topic-magic#uo-castability)
 
 [마법](KO-UO-Topic-magic)
 
-이름이나 숫자 ID로 무기 능력을 활성화합니다. CastAbility은 UseAbility의 별칭입니다. ID가 유효하지 않거나 문자가 없으면 0를 반환합니다. 요청을 수락한다고 해서 서버에서의 적중 성공이 보장되는 것은 아닙니다.
+UseAbility를 통해 현재 무기의 현재 선택된 능력을 전환합니다. 이미 선택한 능력을 다시 호출하면 선택이 취소됩니다.
+
 
 <a id="api-uo-casttoobject"></a>
 ### [UO.CastToObject](KO-UO-Topic-magic#uo-casttoobject)
 
 [마법](KO-UO-Topic-magic)
 
-Queues/sets the object target and submits the spell through the ClassicUO cast bridge. The target UO.Wait is cancelled when the cast request itself is rejected so a failed `CastToObject` does not leave a stale target trap behind.
+대기 중인 대상을 배치하고 이름이나 숫자 ID로 주문을 보냅니다.
+
 
 <a id="api-uo-isactivespellability"></a>
 ### [UO.IsActiveSpellAbility](KO-UO-Topic-magic#uo-isactivespellability)
 
 [마법](KO-UO-Topic-magic)
 
-지정된 주문이나 능력이 캐릭터에 현재 활성화되어 있으면 true를 반환하고, 그렇지 않으면 false을 반환합니다.
+서버가 선택한 능력/주문의 활성 상태를 보고했는지 확인합니다. 채널링 능력을 다시 활성화하기 전에 유용합니다. 아무 것도 켜지지 않으며, 대상을 시전하거나 선택하지도 않습니다.
+
 
 <a id="api-uo-ticksspell"></a>
 ### [UO.TicksSpell](KO-UO-Topic-magic#uo-ticksspell)
 
 [마법](KO-UO-Topic-magic)
 
-캐스트 요청이 수락된 시점에 저장된 UO.Timer 값을 반환합니다. 단위는 1/10초입니다. 주문의 결과를 확인하지 않습니다.
+저장된 마크 TicksSpell를 읽습니다.

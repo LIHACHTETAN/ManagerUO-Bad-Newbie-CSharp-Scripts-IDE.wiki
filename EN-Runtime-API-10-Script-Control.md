@@ -11,4 +11,4 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 [Items](EN-UO-Topic-items)
 
-For a loaded character, requests an updated status and remembers LastStatus. For a loaded item, sends a single click. Data arrives asynchronously; unknown serial by itself does not load an arbitrary world object.
+Requests an update to an already loaded object.
