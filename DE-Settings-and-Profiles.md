@@ -51,3 +51,5 @@ Profilkarte auswählen und Profil löschen wählen; für Gruppen die Gruppe ausw
 Aktive Profilsitzungen zuerst beenden. Manager verhindert das Löschen laufender Profile oder ihrer Gruppe. Abbrechen erhält die Daten.
 
 Der Standardordner Game Manager neben Manager enthält Profile, Einstellungen, Layouts, WebView2-Daten und neue Zugangsdaten. Credentials speichert mit Windows DPAPI verschlüsselte Passwörter. Ein anderer Windows-Benutzer oder Computer erfordert erneute Eingabe. Frühere Windows Credential Manager-Einträge bleiben bis zum Ersetzen lesbar.
+
+[Befehlsmodi und Offline-IDE](DE-Command-Modes-and-Offline-IDE)

@@ -2,11 +2,11 @@
 
 # Info / Hide / Mount / Global
 
-Las consultas Info devuelven datos al script y, con la ventana del juego conectada, abren además una tabla con campos y valores separados, divisores, selección, Ctrl+C y desplazamiento. Sin renderizador no crean controles gráficos. Solo se muestran datos disponibles en el cliente.
+El origen determina la presentación: los comandos del chat gráfico abren una tabla con campos, valores, Ctrl+C y desplazamiento. Los scripts C# reciben texto sin ventanas ni cursor de objetivo, aunque el juego esté abierto. Solo se muestran datos conocidos por el cliente.
 
-Info inspecciona objetos o personajes; InfoTile terreno y estáticos; InfoGump una ventana del servidor; InfoGumps todas las ventanas activas. Sin argumentos Info e InfoTile solicitan un objetivo gráfico. Sin ventana indique serial o coordenadas; el texto sin argumentos es la solicitud de objetivo.
+Info e InfoTile sin argumentos activan un objetivo en el chat gráfico. En un script Info() lee el último objeto objetivo o el jugador; InfoTile() el suelo bajo el jugador. serial, type y coordenadas permiten seleccionar un elemento concreto. El tercer argumento de InfoTile(x,y,map) es el mapa.
 
-Hide oculta localmente un objeto cargado sin usar la habilidad Hiding. No oculta al propio jugador. Sin parámetros solicita objetivo; serial actúa directamente; type y coordenadas seleccionan un objeto coincidente.
+Hide oculta localmente un objeto cargado sin usar Hiding. Resend/Resync cancela esta ocultación y restaura el estado de dibujo anterior, incluso tras varios Hide. Los datos y el indicador Hidden del servidor no cambian.
 
 Mount y Dismount envían una solicitud de uso sin doble clic manual ni ataque en modo combate. int es el serial actual del objeto de la capa Mount, no una señal de éxito. La respuesta del servidor es asíncrona: Mount puede devolver todavía 0 y Dismount el serial anterior a la retirada. Consulte después ObjAtLayer("Mount").
 
@@ -14,7 +14,7 @@ SetGlobal y GetGlobal comparten valores entre todos los scripts, perfiles y proc
 
 Configure el prefijo en C# Scripts IDE; # es un ejemplo. Separe parámetros con espacios y use comillas para un solo texto. id significa serial, type significa graphic. xy x y [z] elige el primer objeto cargado en el punto; type solo el primer resultado. El tercer argumento de InfoTile(x,y,map) es el mapa, no Z.
 
-InfoGump() e InfoGump last / Info Gump Last Gump leen la última ventana activa del servidor. Un ID selecciona una ventana concreta. El inspector no reemplaza al último gump del servidor. InfoGumps devuelve la lista y la muestra cuando hay renderizador.
+InfoGump() lee la última ventana activa del servidor o del cliente. ID o índice selecciona una ventana; last, LastGump y Last Gump indican la última. InfoGumps devuelve la lista sin los inspectores. Solo los comandos gráficos abren la tabla.
 
 - [UO.Info](ES-API-UO-Info)
 - [UO.InfoTile](ES-API-UO-InfoTile)

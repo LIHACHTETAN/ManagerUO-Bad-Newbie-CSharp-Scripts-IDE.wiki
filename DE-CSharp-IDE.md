@@ -50,3 +50,5 @@ Client und Full_Client enthalten C#-Skripte und AutoLoad und verwenden mit Manag
 
 
 [Info / Hide / Mount / Global](DE-Information-and-Shared-Globals)
+
+[Befehlsmodi und Offline-IDE](DE-Command-Modes-and-Offline-IDE)

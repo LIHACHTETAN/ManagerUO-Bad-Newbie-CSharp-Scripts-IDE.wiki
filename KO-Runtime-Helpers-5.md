@@ -1374,7 +1374,7 @@ public string ShardName => Invoke(() => _world.ServerName ?? string.Empty);
 
 **매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3263`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3276`.
 
 `public int ShowGumpListInspector()`
 
@@ -1384,26 +1384,17 @@ public string ShardName => Invoke(() => _world.ServerName ?? string.Empty);
 
 - `Invoke`
 - `BuildGumpListInspectorUnsafe`
-- `_infoGumpOpener`
-- `ServerGumpsUnsafe`
+- `OpenInteractiveInfoGump`
+- `InspectableGumpsUnsafe`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
 ```csharp INTERNALIMPLEMENTATION
 public int ShowGumpListInspector() => Invoke(() =>
-
         {
-
             string document = BuildGumpListInspectorUnsafe();
-
-            // InfoGumps is likewise an explicit UI command and must open from
-
-            // scripts/AutoLoad as well as chat/macro interactive runtimes.
-
-            _infoGumpOpener(_world, "C# Active Gumps", document);
-
-            return ServerGumpsUnsafe().Count;
-
+            OpenInteractiveInfoGump("C# Active Gumps", document);
+            return InspectableGumpsUnsafe().Count;
         });
 ```
 

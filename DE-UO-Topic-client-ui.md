@@ -3255,7 +3255,7 @@ string UO.Hide(object? type, object? x, object? y, object? z);
 
 ### Verhalten und Ergebnis
 
-Hide blendet ein geladenes Objekt lokal aus und verwendet nicht den Skill Hiding. Der eigene Charakter wird nicht ausgeblendet. Ohne Parameter erscheint ein Ziel; serial wirkt direkt, type und Koordinaten wählen ein passendes Objekt.
+Hide blendet geladene Objekte lokal aus, ohne Hiding zu verwenden. Resend/Resync hebt dieses Ausblenden auf und stellt den vorherigen Zeichenstatus wieder her, auch nach mehrfachem Hide. Objektdaten und das serverseitige Hidden bleiben unverändert.
 
 ### Parameter
 

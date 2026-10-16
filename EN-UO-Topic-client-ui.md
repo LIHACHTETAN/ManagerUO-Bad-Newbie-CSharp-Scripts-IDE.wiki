@@ -3255,7 +3255,7 @@ string UO.Hide(object? type, object? x, object? y, object? z);
 
 ### Behavior and result
 
-Hide changes local visibility of a loaded object. It does not invoke the Hiding skill. Hiding the player is refused. No arguments request a target; a serial hides directly; type and coordinates select a matching object.
+Hide hides a loaded object locally without using Hiding. Resend/Resync clears this local hiding and restores the previous drawing state of loaded objects, including after repeated Hide. Object data is retained; the server Hidden flag is unchanged.
 
 ### Parameters
 

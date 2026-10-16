@@ -829,43 +829,42 @@ public string GetTitle(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) 
 
 Führt die gezeigten Aufrufe und Zustandsänderungen aus.
 
-**Parameter:** `entity`
+**Parameter:** `Entity entity`
 
-**Quelle:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1825`.
+**Quelle:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1828`.
 
 `private static void HideLocally(Entity entity)`
 
 **Ergebnis:** `void`.
 
-**Aufrufe:** `ReferenceEquals`, `UIManager.GetGump<PaperDollGump>`, `.RequestUpdateContents`.
+**Bedingungen:**
 
-**Bedingungen:** `ReferenceEquals(SelectedObject.Object, entity)`; `entity is Item item`.
+- `!entity.IsLocallyHiddenByScript`
+- `ReferenceEquals(SelectedObject.Object, entity)`
+- `entity is Item item`
 
 **Aufrufe:**
-- [`ClassicUO.Game.Managers.UIManager.GetGump`](DE-Runtime-Helpers-7#helper-71c69994389db7f5): `UIManager.GetGump<PaperDollGump>(item.Container)`. Überladungskandidaten: die Quelle bestätigt keine Auswahl eines bestimmten Kandidaten.
-- [`ClassicUO.Game.Managers.UIManager.GetGump`](DE-Runtime-Helpers-D#helper-d385a7d6cddfdb1b): `UIManager.GetGump<PaperDollGump>(item.Container)`. Überladungskandidaten: die Quelle bestätigt keine Auswahl eines bestimmten Kandidaten.
+
+- `ReferenceEquals`
+- `UIManager.GetGump<PaperDollGump>`
+- `.RequestUpdateContents`
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
 ```csharp INTERNALIMPLEMENTATION
 private static void HideLocally(Entity entity)
-
         {
-
+            if (!entity.IsLocallyHiddenByScript)
+                entity.WasDrawableBeforeScriptHide = entity.AllowedToDraw;
             entity.IsLocallyHiddenByScript = true;
-
             entity.AllowedToDraw = false;
-
             if (ReferenceEquals(SelectedObject.Object, entity)) SelectedObject.Object = null;
-
             // Rebuild coverage as well: a hidden robe must expose the shirt below.
-
             if (entity is Item item)
-
                 UIManager.GetGump<PaperDollGump>(item.Container)?.RequestUpdateContents();
-
         }
 ```
+
 
 <a id="helper-d9a8be7a6f1f9354"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalColor`
@@ -1039,6 +1038,11 @@ Führt die gezeigten Aufrufe und Zustandsänderungen aus.
 
 **Ergebnis:** `int`.
 
+**Bedingungen:**
+
+- `!_interactiveCommands`
+- `valid`
+
 **Aufrufe:**
 
 - `Invoke`
@@ -1051,45 +1055,25 @@ Interner Implementierungscode; kein eigenständiges Skript.
 
 ```csharp INTERNALIMPLEMENTATION
 public int RequestInteractiveObjectInfoTarget()
-
         {
-
-            if (!_interactiveCommands && Client.Game?.GraphicsDevice == null)
-
+            if (!_interactiveCommands)
                 return 0;
 
-
-
             return Invoke(() =>
-
             {
-
                 _world.TargetManager.SetTargeting(selected =>
-
                 {
-
                     bool valid = selected is Entity;
-
                     string result = valid
-
                         ? FormatObjectInfo((Entity)selected)
-
                         : "UO.Info: select an item or mobile; the selected target is not an object.";
-
                     if (valid)
-
                         OpenInteractiveInfoGump("C# Object Information", result);
-
                     PrintInteractiveResult(result);
-
                 }, 0, TargetType.Neutral);
-
                 PrintInteractiveResult("UO.Info: target an item or mobile.");
-
                 return 1;
-
             });
-
         }
 ```
 
@@ -1132,25 +1116,49 @@ private void ResetFindResults()
 
 Führt die gezeigten Aufrufe und Zustandsänderungen aus.
 
-**Parameter:** Keine Parameter.
+**Parameter:** `Keine Parameter.`
 
-**Quelle:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1872`.
+**Quelle:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1877`.
 
 `public void Resync()`
 
 **Ergebnis:** `void`.
 
-**Aufrufe:** `Invoke`.
+**Bedingungen:**
+
+- `entity.IsDestroyed || !entity.IsLocallyHiddenByScript`
+- `entity is Item item`
 
 **Aufrufe:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](DE-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => NetClient.Socket.Send_Resync())`. Überladungskandidaten: die Quelle bestätigt keine Auswahl eines bestimmten Kandidaten.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](DE-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => NetClient.Socket.Send_Resync())`. Überladungskandidaten: die Quelle bestätigt keine Auswahl eines bestimmten Kandidaten.
+
+- `Invoke`
+- `_world.Items.Values.Cast<Entity>().Concat`
+- `_world.Items.Values.Cast<Entity>`
+- `UIManager.GetGump<PaperDollGump>`
+- `.RequestUpdateContents`
+- `UIManager.GetGump<ContainerGump>`
+- `NetClient.Socket.Send_Resync`
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
 ```csharp INTERNALIMPLEMENTATION
-public void Resync() => Invoke(() => NetClient.Socket.Send_Resync());
+public void Resync() => Invoke(() =>
+        {
+            foreach (Entity entity in _world.Items.Values.Cast<Entity>().Concat(_world.Mobiles.Values))
+            {
+                if (entity.IsDestroyed || !entity.IsLocallyHiddenByScript) continue;
+                entity.IsLocallyHiddenByScript = false;
+                entity.AllowedToDraw = entity.WasDrawableBeforeScriptHide;
+                if (entity is Item item)
+                {
+                    UIManager.GetGump<PaperDollGump>(item.Container)?.RequestUpdateContents();
+                    UIManager.GetGump<ContainerGump>(item.Container)?.RequestUpdateContents();
+                }
+            }
+            NetClient.Socket.Send_Resync();
+        });
 ```
+
 
 <a id="helper-d44a4e220647ecf6"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SelectObject`

@@ -51,3 +51,5 @@ Seleccione una ficha y Eliminar perfil, o un grupo y Eliminar. La confirmación 
 Detenga primero las sesiones activas. Manager impide eliminar perfiles o grupos con sesiones en ejecución. Cancelar conserva los datos.
 
 La carpeta Game Manager junto a Manager contiene perfiles, ajustes, diseños, datos WebView2 y credenciales nuevas. Credentials guarda contraseñas cifradas con Windows DPAPI. Otro usuario Windows u ordenador requiere introducirlas de nuevo. Las entradas anteriores de Windows Credential Manager siguen disponibles hasta sustituirlas.
+
+[Modos de comandos e IDE sin conexión](ES-Command-Modes-and-Offline-IDE)

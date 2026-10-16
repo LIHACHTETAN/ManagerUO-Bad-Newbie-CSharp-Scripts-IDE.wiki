@@ -3255,7 +3255,7 @@ string UO.Hide(object? type, object? x, object? y, object? z);
 
 ### Comportamiento y resultado
 
-Hide oculta localmente un objeto cargado sin usar la habilidad Hiding. No oculta al propio jugador. Sin parámetros solicita objetivo; serial actúa directamente; type y coordenadas seleccionan un objeto coincidente.
+Hide oculta localmente un objeto cargado sin usar Hiding. Resend/Resync cancela esta ocultación y restaura el estado de dibujo anterior, incluso tras varios Hide. Los datos y el indicador Hidden del servidor no cambian.
 
 ### Parámetros
 

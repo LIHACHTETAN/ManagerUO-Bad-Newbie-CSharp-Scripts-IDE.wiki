@@ -1238,6 +1238,10 @@ private static string NormalizeAbilityName(string value) => string.Concat(
 
 **結果:** `void`.
 
+**條件:**
+
+- `_interactiveCommands`
+
 **呼叫:**
 
 - `_infoGumpOpener`
@@ -1246,11 +1250,11 @@ private static string NormalizeAbilityName(string value) => string.Concat(
 
 ```csharp INTERNALIMPLEMENTATION
 private void OpenInteractiveInfoGump(string title, string text)
-
         {
-
-            _infoGumpOpener(_world, title, text);
-
+            // The invocation origin determines presentation. Renderer presence
+            // alone must never make ordinary script queries open windows.
+            if (_interactiveCommands)
+                _infoGumpOpener(_world, title, text);
         }
 ```
 

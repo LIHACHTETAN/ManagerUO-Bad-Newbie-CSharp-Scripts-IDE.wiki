@@ -1329,46 +1329,32 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `int gumpId = -1`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3249`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3268`.
 
 `public int ShowGumpInspector(int gumpId = -1)`
 
 **Resultado:** `int`.
 
+**Condiciones:**
+
+- `!found && _interactiveCommands`
+
 **Llamadas:**
 
 - `Invoke`
 - `TryBuildGumpInspectorUnsafe`
+- `OpenInteractiveInfoGump`
 - `Error`
-- `_infoGumpOpener`
 
 Código interno de implementación; no es un script independiente.
 
 ```csharp INTERNALIMPLEMENTATION
 public int ShowGumpInspector(int gumpId = -1) => Invoke(() =>
-
         {
-
-            if (!TryBuildGumpInspectorUnsafe(gumpId, out string title, out string document))
-
-            {
-
-                Error(document);
-
-                return 0;
-
-            }
-
-
-
-            // InfoGump is an explicit request to open the inspector. Do not gate it
-
-            // behind the generic interactiveCommands flag used by target-style helpers.
-
-            _infoGumpOpener(_world, title, document);
-
-            return 1;
-
+            bool found = TryBuildGumpInspectorUnsafe(gumpId, out string title, out string document);
+            OpenInteractiveInfoGump(found ? title : "C# Gump Inspector", document);
+            if (!found && _interactiveCommands) Error(document);
+            return found ? 1 : 0;
         });
 ```
 

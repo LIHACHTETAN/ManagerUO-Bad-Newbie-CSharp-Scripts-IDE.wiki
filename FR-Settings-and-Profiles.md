@@ -51,3 +51,5 @@ Sélectionnez une fiche puis Supprimer le profil, ou un groupe puis Supprimer. L
 Arrêtez d’abord les sessions actives. Manager refuse de supprimer un profil ou son groupe tant que ses sessions fonctionnent. Annuler conserve les données.
 
 Le dossier Game Manager voisin de Manager contient les profils, paramètres, dispositions, données WebView2 et nouveaux identifiants. Credentials conserve les mots de passe chiffrés par Windows DPAPI. Un autre compte Windows ou ordinateur nécessite une nouvelle saisie. Les anciennes entrées Windows Credential Manager restent lisibles jusqu’à leur remplacement.
+
+[Modes de commande et IDE hors ligne](FR-Command-Modes-and-Offline-IDE)

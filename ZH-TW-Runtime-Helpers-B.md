@@ -1329,46 +1329,32 @@ internal static int ResolveClassicUOAbilityId(string abilityNameOrId)
 
 **參數:** `int gumpId = -1`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3249`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3268`.
 
 `public int ShowGumpInspector(int gumpId = -1)`
 
 **結果:** `int`.
 
+**條件:**
+
+- `!found && _interactiveCommands`
+
 **呼叫:**
 
 - `Invoke`
 - `TryBuildGumpInspectorUnsafe`
+- `OpenInteractiveInfoGump`
 - `Error`
-- `_infoGumpOpener`
 
 內部實作程式碼，不能作為獨立腳本執行。
 
 ```csharp INTERNALIMPLEMENTATION
 public int ShowGumpInspector(int gumpId = -1) => Invoke(() =>
-
         {
-
-            if (!TryBuildGumpInspectorUnsafe(gumpId, out string title, out string document))
-
-            {
-
-                Error(document);
-
-                return 0;
-
-            }
-
-
-
-            // InfoGump is an explicit request to open the inspector. Do not gate it
-
-            // behind the generic interactiveCommands flag used by target-style helpers.
-
-            _infoGumpOpener(_world, title, document);
-
-            return 1;
-
+            bool found = TryBuildGumpInspectorUnsafe(gumpId, out string title, out string document);
+            OpenInteractiveInfoGump(found ? title : "C# Gump Inspector", document);
+            if (!found && _interactiveCommands) Error(document);
+            return found ? 1 : 0;
         });
 ```
 

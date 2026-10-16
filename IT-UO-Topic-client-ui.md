@@ -3255,7 +3255,7 @@ string UO.Hide(object? type, object? x, object? y, object? z);
 
 ### Comportamento e risultato
 
-Hide nasconde localmente un oggetto caricato senza usare l’abilità Hiding. Il personaggio del giocatore è escluso. Senza parametri appare un bersaglio; serial agisce direttamente; type e coordinate scelgono un oggetto corrispondente.
+Hide nasconde localmente un oggetto caricato senza usare Hiding. Resend/Resync annulla questa modifica e ripristina la precedente visualizzazione, anche dopo più Hide. I dati e il flag Hidden del server non cambiano.
 
 ### Parametri
 

@@ -13,7 +13,7 @@ string UO.Hide(object? type, object? x, object? y, object? z);
 
 ## 동작 및 반환값
 
-Hide는 로드된 개체를 현재 클라이언트에서만 숨기며 Hiding 기술을 사용하지 않습니다. 플레이어 자신은 숨길 수 없습니다. 인수가 없으면 대상 선택, serial은 직접 숨김, type과 좌표는 일치 개체 선택입니다.
+Hide는 로드된 물체를 로컬에서 숨기며 Hiding 기술을 사용하지 않습니다. Resend/Resync는 이 숨김을 해제하고 이전 그리기 상태를 복원합니다. Hide를 반복한 경우도 같습니다. 물체 데이터와 서버 Hidden 플래그는 바뀌지 않습니다.
 
 ## 매개변수
 

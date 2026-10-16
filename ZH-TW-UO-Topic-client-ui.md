@@ -3255,7 +3255,7 @@ string UO.Hide(object? type, object? x, object? y, object? z);
 
 ### 行為與結果
 
-Hide 僅在目前用戶端隱藏已載入物件，不使用 Hiding 技能，且不能隱藏玩家自己。無參數時選取目標；serial 直接隱藏；type 與座標選擇符合物件。
+Hide 只在本機隱藏已載入物件，不使用 Hiding 技能。Resend/Resync 清除這種隱藏並還原原先的繪製狀態，重複 Hide 後亦然。物件資料和伺服器 Hidden 旗標不會改變。
 
 ### 參數
 

@@ -13,7 +13,7 @@ string UO.Hide(object? type, object? x, object? y, object? z);
 
 ## Comportement et résultat
 
-Hide masque localement un objet chargé, sans utiliser la compétence Hiding. Le joueur ne peut pas être masqué. Sans paramètre, une cible apparaît ; serial agit directement ; type et coordonnées choisissent un objet correspondant.
+Hide masque localement un objet chargé sans utiliser Hiding. Resend/Resync annule ce masquage et restaure l’état d’affichage précédent, même après plusieurs Hide. Les données et le drapeau serveur Hidden restent inchangés.
 
 ## Paramètres
 

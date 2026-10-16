@@ -1299,9 +1299,9 @@ string UO.Info(object? type, object? x, object? y, object? z);
 
 ### Behavior and result
 
-Info queries return their data to the script. With an attached game window they additionally open a table with field names, separate values, dividers, selection, Ctrl+C and scrolling. No graphical controls are created without a renderer. Reports cover data available to the client; private server state is unavailable.
+Invocation origin controls presentation: graphical chat commands and bound console commands open a table with fields, values, Ctrl+C and scrolling. Ordinary C# scripts receive report strings without windows or target cursors, even with an open game window. Only client-known data is available.
 
-Info inspects an item or mobile; InfoTile inspects land/statics; InfoGump inspects a selected server window; InfoGumps lists active server windows. Without arguments Info and InfoTile request a graphical target. Headless scripts must supply an explicit serial or coordinates; the parameterless return string is a target prompt, not the later selected report.
+Parameterless Info and InfoTile arm a target in graphical chat. In a script, Info() reads the last object target or the player; InfoTile() reads the land under the player. Explicit serial, type and coordinates query the chosen object or tile. The third argument of InfoTile(x,y,map) is a map number.
 
 ### Parameters
 
@@ -1405,9 +1405,9 @@ string UO.InfoColor(object? serial);
 
 ### Behavior and result
 
-Info queries return their data to the script. With an attached game window they additionally open a table with field names, separate values, dividers, selection, Ctrl+C and scrolling. No graphical controls are created without a renderer. Reports cover data available to the client; private server state is unavailable.
+Invocation origin controls presentation: graphical chat commands and bound console commands open a table with fields, values, Ctrl+C and scrolling. Ordinary C# scripts receive report strings without windows or target cursors, even with an open game window. Only client-known data is available.
 
-Info inspects an item or mobile; InfoTile inspects land/statics; InfoGump inspects a selected server window; InfoGumps lists active server windows. Without arguments Info and InfoTile request a graphical target. Headless scripts must supply an explicit serial or coordinates; the parameterless return string is a target prompt, not the later selected report.
+Parameterless Info and InfoTile arm a target in graphical chat. In a script, Info() reads the last object target or the player; InfoTile() reads the land under the player. Explicit serial, type and coordinates query the chosen object or tile. The third argument of InfoTile(x,y,map) is a map number.
 
 ### Parameters
 
@@ -1498,9 +1498,9 @@ string UO.InfoGump(object? gump);
 
 ### Behavior and result
 
-Info queries return their data to the script. With an attached game window they additionally open a table with field names, separate values, dividers, selection, Ctrl+C and scrolling. No graphical controls are created without a renderer. Reports cover data available to the client; private server state is unavailable.
+Invocation origin controls presentation: graphical chat commands and bound console commands open a table with fields, values, Ctrl+C and scrolling. Ordinary C# scripts receive report strings without windows or target cursors, even with an open game window. Only client-known data is available.
 
-InfoGump() and chat InfoGump last / Info Gump Last Gump read the latest active server window. An explicit ID selects a particular window. Inspector windows do not replace the latest server gump. InfoGumps returns the list and displays it when a renderer is attached.
+InfoGump() reads the latest active server dialog or local client window. Supply an ID or index to choose one; last, LastGump and Last Gump mean the latest window. InfoGumps returns the list. Inspector windows are excluded. Only graphical commands open an inspector table.
 
 ### Parameters
 
@@ -1595,9 +1595,9 @@ string UO.InfoGumps(object? gump);
 
 ### Behavior and result
 
-Info queries return their data to the script. With an attached game window they additionally open a table with field names, separate values, dividers, selection, Ctrl+C and scrolling. No graphical controls are created without a renderer. Reports cover data available to the client; private server state is unavailable.
+Invocation origin controls presentation: graphical chat commands and bound console commands open a table with fields, values, Ctrl+C and scrolling. Ordinary C# scripts receive report strings without windows or target cursors, even with an open game window. Only client-known data is available.
 
-InfoGump() and chat InfoGump last / Info Gump Last Gump read the latest active server window. An explicit ID selects a particular window. Inspector windows do not replace the latest server gump. InfoGumps returns the list and displays it when a renderer is attached.
+InfoGump() reads the latest active server dialog or local client window. Supply an ID or index to choose one; last, LastGump and Last Gump mean the latest window. InfoGumps returns the list. Inspector windows are excluded. Only graphical commands open an inspector table.
 
 ### Parameters
 
@@ -1692,9 +1692,9 @@ string UO.InfoTile(object? type, object? x, object? y, object? z, object? map);
 
 ### Behavior and result
 
-Info queries return their data to the script. With an attached game window they additionally open a table with field names, separate values, dividers, selection, Ctrl+C and scrolling. No graphical controls are created without a renderer. Reports cover data available to the client; private server state is unavailable.
+Invocation origin controls presentation: graphical chat commands and bound console commands open a table with fields, values, Ctrl+C and scrolling. Ordinary C# scripts receive report strings without windows or target cursors, even with an open game window. Only client-known data is available.
 
-Info inspects an item or mobile; InfoTile inspects land/statics; InfoGump inspects a selected server window; InfoGumps lists active server windows. Without arguments Info and InfoTile request a graphical target. Headless scripts must supply an explicit serial or coordinates; the parameterless return string is a target prompt, not the later selected report.
+Parameterless Info and InfoTile arm a target in graphical chat. In a script, Info() reads the last object target or the player; InfoTile() reads the land under the player. Explicit serial, type and coordinates query the chosen object or tile. The third argument of InfoTile(x,y,map) is a map number.
 
 ### Parameters
 

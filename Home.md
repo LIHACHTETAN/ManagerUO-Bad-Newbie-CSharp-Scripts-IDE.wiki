@@ -40,3 +40,5 @@
 
 
 [Info / Hide / Mount / Global](Information-and-Shared-Globals)
+
+[Режими команд та офлайн IDE](Command-Modes-and-Offline-IDE)

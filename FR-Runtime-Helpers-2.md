@@ -1238,6 +1238,10 @@ Exécute les appels et les modifications d’état indiqués.
 
 **Résultat:** `void`.
 
+**Conditions:**
+
+- `_interactiveCommands`
+
 **Appels:**
 
 - `_infoGumpOpener`
@@ -1246,11 +1250,11 @@ Code interne de l’implémentation ; ce n’est pas un script autonome.
 
 ```csharp INTERNALIMPLEMENTATION
 private void OpenInteractiveInfoGump(string title, string text)
-
         {
-
-            _infoGumpOpener(_world, title, text);
-
+            // The invocation origin determines presentation. Renderer presence
+            // alone must never make ordinary script queries open windows.
+            if (_interactiveCommands)
+                _infoGumpOpener(_world, title, text);
         }
 ```
 

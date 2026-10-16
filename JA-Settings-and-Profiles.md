@@ -51,3 +51,5 @@
 先に稼働中のセッションを停止してください。稼働中のプロファイルや所属グループは削除できません。確認を取り消すとデータは維持されます。
 
 既定の Game Manager フォルダーは Manager の隣にあり、設定、レイアウト、WebView2 データと新しい認証情報を保存します。Credentials のパスワードは Windows DPAPI で暗号化されます。別の Windows ユーザーやコンピューターでは再入力が必要です。以前の Windows Credential Manager の記録は置き換えるまで読み取れます。
+
+[コマンドのモードとオフライン IDE](JA-Command-Modes-and-Offline-IDE)

@@ -2818,3 +2818,52 @@ Internal implementation code; this is not a standalone script.
 ```csharp INTERNALIMPLEMENTATION
 public void SetGlobal(string name, int value) => SetGlobal(name, value.ToString(CultureInfo.InvariantCulture));
 ```
+
+<a id="helper-8a234afbec298db8"></a>
+## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.InspectableGumpsUnsafe`
+
+Performs the displayed calls and state updates.
+
+**Parameters:** `No parameters.`
+
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4185`.
+
+`private List<Gump> InspectableGumpsUnsafe()`
+
+**Result:** `List<Gump>`.
+
+**Calls:**
+
+- `UIManager.Gumps.Where(g => ReferenceEquals(g.World, _world)
+                && !g.IsDisposed && g.IsVisible && g is not YokoInfoGump)
+                .Reverse().Select(g => (Gump)g.SessionState ?? g).Distinct().ToList`
+- `UIManager.Gumps.Where(g => ReferenceEquals(g.World, _world)
+                && !g.IsDisposed && g.IsVisible && g is not YokoInfoGump)
+                .Reverse().Select(g => (Gump)g.SessionState ?? g).Distinct`
+- `UIManager.Gumps.Where(g => ReferenceEquals(g.World, _world)
+                && !g.IsDisposed && g.IsVisible && g is not YokoInfoGump)
+                .Reverse().Select`
+- `UIManager.Gumps.Where(g => ReferenceEquals(g.World, _world)
+                && !g.IsDisposed && g.IsVisible && g is not YokoInfoGump)
+                .Reverse`
+- `UIManager.Gumps.Where`
+- `ReferenceEquals`
+- `ServerGumpsUnsafe().Where(g => !visible.Contains(g)).Concat(visible).ToList`
+- `ServerGumpsUnsafe().Where(g => !visible.Contains(g)).Concat`
+- `ServerGumpsUnsafe().Where`
+- `ServerGumpsUnsafe`
+- `visible.Contains`
+
+Internal implementation code; this is not a standalone script.
+
+```csharp INTERNALIMPLEMENTATION
+private List<Gump> InspectableGumpsUnsafe()
+        {
+            // Inspector windows must not inspect themselves. Use session-owned
+            // records for server dialogs and the actual controls for local UI.
+            List<Gump> visible = UIManager.Gumps.Where(g => ReferenceEquals(g.World, _world)
+                && !g.IsDisposed && g.IsVisible && g is not YokoInfoGump)
+                .Reverse().Select(g => (Gump)g.SessionState ?? g).Distinct().ToList();
+            return ServerGumpsUnsafe().Where(g => !visible.Contains(g)).Concat(visible).ToList();
+        }
+```

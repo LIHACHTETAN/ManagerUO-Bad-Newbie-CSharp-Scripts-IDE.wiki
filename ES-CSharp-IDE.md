@@ -50,3 +50,5 @@ Client y Full_Client incluyen scripts C# y AutoLoad y comparten una sesión con 
 
 
 [Info / Hide / Mount / Global](ES-Information-and-Shared-Globals)
+
+[Modos de comandos e IDE sin conexión](ES-Command-Modes-and-Offline-IDE)

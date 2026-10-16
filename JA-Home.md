@@ -30,3 +30,5 @@
 
 
 [Info / Hide / Mount / Global](JA-Information-and-Shared-Globals)
+
+[コマンドのモードとオフライン IDE](JA-Command-Modes-and-Offline-IDE)

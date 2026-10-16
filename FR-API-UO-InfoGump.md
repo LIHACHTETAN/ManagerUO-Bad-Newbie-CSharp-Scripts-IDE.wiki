@@ -11,9 +11,9 @@ string UO.InfoGump(object? gump);
 
 ## Comportement et résultat
 
-Les requêtes Info retournent les données au script et ouvrent aussi, si la fenêtre de jeu est attachée, un tableau avec champs et valeurs séparés, séparateurs, sélection, Ctrl+C et défilement. Sans rendu graphique, aucun contrôle n’est créé. Seules les données connues du client sont disponibles.
+Le contexte décide de l’affichage : les commandes du chat graphique ouvrent un tableau avec champs, valeurs, Ctrl+C et défilement. Un script C# reçoit du texte sans fenêtre ni cible, même si le jeu est affiché. Seules les données connues du client sont accessibles.
 
-InfoGump() et InfoGump last / Info Gump Last Gump lisent la dernière fenêtre serveur active. Un ID sélectionne une fenêtre précise. L’inspecteur ne remplace pas le dernier gump serveur. InfoGumps retourne la liste et l’affiche si le rendu est attaché.
+InfoGump() lit la dernière fenêtre active du serveur ou du client. ID ou index sélectionne une fenêtre ; last, LastGump et Last Gump désignent la dernière. InfoGumps fournit la liste sans les inspecteurs. Seule une commande graphique ouvre le tableau.
 
 ## Paramètres
 

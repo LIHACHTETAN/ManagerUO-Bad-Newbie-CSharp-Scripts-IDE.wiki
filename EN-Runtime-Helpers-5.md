@@ -1374,7 +1374,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `No parameters.`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3263`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3276`.
 
 `public int ShowGumpListInspector()`
 
@@ -1384,26 +1384,17 @@ Performs the displayed calls and state updates.
 
 - `Invoke`
 - `BuildGumpListInspectorUnsafe`
-- `_infoGumpOpener`
-- `ServerGumpsUnsafe`
+- `OpenInteractiveInfoGump`
+- `InspectableGumpsUnsafe`
 
 Internal implementation code; this is not a standalone script.
 
 ```csharp INTERNALIMPLEMENTATION
 public int ShowGumpListInspector() => Invoke(() =>
-
         {
-
             string document = BuildGumpListInspectorUnsafe();
-
-            // InfoGumps is likewise an explicit UI command and must open from
-
-            // scripts/AutoLoad as well as chat/macro interactive runtimes.
-
-            _infoGumpOpener(_world, "C# Active Gumps", document);
-
-            return ServerGumpsUnsafe().Count;
-
+            OpenInteractiveInfoGump("C# Active Gumps", document);
+            return InspectableGumpsUnsafe().Count;
         });
 ```
 

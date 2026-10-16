@@ -51,3 +51,5 @@ Select a profile card and choose Delete profile, or select a group and choose De
 Stop active profile sessions first. Manager rejects deletion of a profile or group while its sessions are running. Canceling confirmation preserves the data.
 
 The default Game Manager folder beside Manager contains profiles, settings, layouts, WebView2 data and new credentials. Credentials stores Windows DPAPI encrypted passwords; another Windows user or computer requires entering passwords again. Previous Windows Credential Manager entries remain readable until replaced.
+
+[Command modes and offline IDE](EN-Command-Modes-and-Offline-IDE)

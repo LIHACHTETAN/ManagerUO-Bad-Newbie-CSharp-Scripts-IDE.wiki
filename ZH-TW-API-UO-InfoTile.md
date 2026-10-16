@@ -15,9 +15,9 @@ string UO.InfoTile(object? type, object? x, object? y, object? z, object? map);
 
 ## 行為與結果
 
-Info 查詢會將資料傳回腳本；遊戲視窗開啟時，另外顯示欄位名稱與值分開的表格，支援分隔線、選取、Ctrl+C 與捲動。沒有圖形視窗時不建立圖形控制項。報告僅包含用戶端已知資料，無法讀取伺服器私有狀態。
+呼叫來源決定顯示方式：遊戲圖形聊天指令會開啟含欄位、數值、Ctrl+C 與捲動的表格。一般 C# 腳本只取得報告字串，不開視窗或目標游標，即使遊戲視窗已開啟亦然。僅能讀取用戶端已知資料。
 
-Info 檢查物品或角色；InfoTile 檢查地面與靜態物件；InfoGump 檢查指定伺服器視窗；InfoGumps 列出所有作用中視窗。Info 與 InfoTile 不帶參數時顯示圖形目標游標。無視窗時必須提供 serial 或座標；無參數傳回字串只是選取提示。
+圖形聊天中的無參數 Info 和 InfoTile 會要求選取目標。腳本中的 Info() 讀取最後物件目標或玩家；InfoTile() 讀取玩家腳下的地形。serial、type 和座標可指定物件或地塊。InfoTile(x,y,map) 的第三個參數是地圖編號。
 
 ## 參數
 

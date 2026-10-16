@@ -50,3 +50,5 @@ Client 和 Full_Client 都支援 C# 腳本及 AutoLoad，並與 Manager 共用�
 
 
 [Info / Hide / Mount / Global](ZH-TW-Information-and-Shared-Globals)
+
+[指令模式與離線 IDE](ZH-TW-Command-Modes-and-Offline-IDE)

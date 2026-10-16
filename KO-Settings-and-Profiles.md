@@ -51,3 +51,5 @@
 활성 세션을 먼저 중지하세요. 실행 중인 세션이 있으면 해당 프로필이나 그룹을 삭제할 수 없습니다. 확인을 취소하면 데이터가 유지됩니다.
 
 기본 Game Manager 폴더는 Manager 프로그램 옆에 있으며 프로필, 설정, 레이아웃, WebView2 데이터와 새 인증 정보를 저장합니다. Credentials의 암호는 Windows DPAPI로 암호화됩니다. 다른 Windows 사용자나 컴퓨터에서는 다시 입력해야 합니다. 이전 Windows Credential Manager 기록은 교체할 때까지 읽을 수 있습니다.
+
+[명령 모드와 오프라인 IDE](KO-Command-Modes-and-Offline-IDE)

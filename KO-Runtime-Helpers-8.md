@@ -2818,3 +2818,52 @@ value => getter(GetObject(value))
 ```csharp INTERNALIMPLEMENTATION
 public void SetGlobal(string name, int value) => SetGlobal(name, value.ToString(CultureInfo.InvariantCulture));
 ```
+
+<a id="helper-8a234afbec298db8"></a>
+## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.InspectableGumpsUnsafe`
+
+표시된 호출 및 상태 변경을 수행합니다.
+
+**매개변수:** `매개변수가 없습니다.`
+
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4185`.
+
+`private List<Gump> InspectableGumpsUnsafe()`
+
+**결과:** `List<Gump>`.
+
+**호출:**
+
+- `UIManager.Gumps.Where(g => ReferenceEquals(g.World, _world)
+                && !g.IsDisposed && g.IsVisible && g is not YokoInfoGump)
+                .Reverse().Select(g => (Gump)g.SessionState ?? g).Distinct().ToList`
+- `UIManager.Gumps.Where(g => ReferenceEquals(g.World, _world)
+                && !g.IsDisposed && g.IsVisible && g is not YokoInfoGump)
+                .Reverse().Select(g => (Gump)g.SessionState ?? g).Distinct`
+- `UIManager.Gumps.Where(g => ReferenceEquals(g.World, _world)
+                && !g.IsDisposed && g.IsVisible && g is not YokoInfoGump)
+                .Reverse().Select`
+- `UIManager.Gumps.Where(g => ReferenceEquals(g.World, _world)
+                && !g.IsDisposed && g.IsVisible && g is not YokoInfoGump)
+                .Reverse`
+- `UIManager.Gumps.Where`
+- `ReferenceEquals`
+- `ServerGumpsUnsafe().Where(g => !visible.Contains(g)).Concat(visible).ToList`
+- `ServerGumpsUnsafe().Where(g => !visible.Contains(g)).Concat`
+- `ServerGumpsUnsafe().Where`
+- `ServerGumpsUnsafe`
+- `visible.Contains`
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+private List<Gump> InspectableGumpsUnsafe()
+        {
+            // Inspector windows must not inspect themselves. Use session-owned
+            // records for server dialogs and the actual controls for local UI.
+            List<Gump> visible = UIManager.Gumps.Where(g => ReferenceEquals(g.World, _world)
+                && !g.IsDisposed && g.IsVisible && g is not YokoInfoGump)
+                .Reverse().Select(g => (Gump)g.SessionState ?? g).Distinct().ToList();
+            return ServerGumpsUnsafe().Where(g => !visible.Contains(g)).Concat(visible).ToList();
+        }
+```

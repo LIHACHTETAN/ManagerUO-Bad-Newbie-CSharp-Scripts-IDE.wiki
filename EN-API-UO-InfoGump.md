@@ -11,9 +11,9 @@ string UO.InfoGump(object? gump);
 
 ## Behavior and result
 
-Info queries return their data to the script. With an attached game window they additionally open a table with field names, separate values, dividers, selection, Ctrl+C and scrolling. No graphical controls are created without a renderer. Reports cover data available to the client; private server state is unavailable.
+Invocation origin controls presentation: graphical chat commands and bound console commands open a table with fields, values, Ctrl+C and scrolling. Ordinary C# scripts receive report strings without windows or target cursors, even with an open game window. Only client-known data is available.
 
-InfoGump() and chat InfoGump last / Info Gump Last Gump read the latest active server window. An explicit ID selects a particular window. Inspector windows do not replace the latest server gump. InfoGumps returns the list and displays it when a renderer is attached.
+InfoGump() reads the latest active server dialog or local client window. Supply an ID or index to choose one; last, LastGump and Last Gump mean the latest window. InfoGumps returns the list. Inspector windows are excluded. Only graphical commands open an inspector table.
 
 ## Parameters
 

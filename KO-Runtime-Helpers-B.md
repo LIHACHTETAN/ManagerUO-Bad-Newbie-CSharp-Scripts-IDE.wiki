@@ -1329,46 +1329,32 @@ internal static int ResolveClassicUOAbilityId(string abilityNameOrId)
 
 **매개변수:** `int gumpId = -1`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3249`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3268`.
 
 `public int ShowGumpInspector(int gumpId = -1)`
 
 **결과:** `int`.
 
+**조건:**
+
+- `!found && _interactiveCommands`
+
 **호출:**
 
 - `Invoke`
 - `TryBuildGumpInspectorUnsafe`
+- `OpenInteractiveInfoGump`
 - `Error`
-- `_infoGumpOpener`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
 ```csharp INTERNALIMPLEMENTATION
 public int ShowGumpInspector(int gumpId = -1) => Invoke(() =>
-
         {
-
-            if (!TryBuildGumpInspectorUnsafe(gumpId, out string title, out string document))
-
-            {
-
-                Error(document);
-
-                return 0;
-
-            }
-
-
-
-            // InfoGump is an explicit request to open the inspector. Do not gate it
-
-            // behind the generic interactiveCommands flag used by target-style helpers.
-
-            _infoGumpOpener(_world, title, document);
-
-            return 1;
-
+            bool found = TryBuildGumpInspectorUnsafe(gumpId, out string title, out string document);
+            OpenInteractiveInfoGump(found ? title : "C# Gump Inspector", document);
+            if (!found && _interactiveCommands) Error(document);
+            return found ? 1 : 0;
         });
 ```
 

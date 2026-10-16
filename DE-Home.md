@@ -30,3 +30,5 @@
 
 
 [Info / Hide / Mount / Global](DE-Information-and-Shared-Globals)
+
+[Befehlsmodi und Offline-IDE](DE-Command-Modes-and-Offline-IDE)

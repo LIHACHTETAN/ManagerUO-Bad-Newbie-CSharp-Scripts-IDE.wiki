@@ -829,43 +829,42 @@ public string GetTitle(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) 
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `entity`
+**매개변수:** `Entity entity`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1825`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1828`.
 
 `private static void HideLocally(Entity entity)`
 
 **결과:** `void`.
 
-**호출:** `ReferenceEquals`, `UIManager.GetGump<PaperDollGump>`, `.RequestUpdateContents`.
+**조건:**
 
-**조건:** `ReferenceEquals(SelectedObject.Object, entity)`; `entity is Item item`.
+- `!entity.IsLocallyHiddenByScript`
+- `ReferenceEquals(SelectedObject.Object, entity)`
+- `entity is Item item`
 
 **호출:**
-- [`ClassicUO.Game.Managers.UIManager.GetGump`](KO-Runtime-Helpers-7#helper-71c69994389db7f5): `UIManager.GetGump<PaperDollGump>(item.Container)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.UIManager.GetGump`](KO-Runtime-Helpers-D#helper-d385a7d6cddfdb1b): `UIManager.GetGump<PaperDollGump>(item.Container)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `ReferenceEquals`
+- `UIManager.GetGump<PaperDollGump>`
+- `.RequestUpdateContents`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
 ```csharp INTERNALIMPLEMENTATION
 private static void HideLocally(Entity entity)
-
         {
-
+            if (!entity.IsLocallyHiddenByScript)
+                entity.WasDrawableBeforeScriptHide = entity.AllowedToDraw;
             entity.IsLocallyHiddenByScript = true;
-
             entity.AllowedToDraw = false;
-
             if (ReferenceEquals(SelectedObject.Object, entity)) SelectedObject.Object = null;
-
             // Rebuild coverage as well: a hidden robe must expose the shirt below.
-
             if (entity is Item item)
-
                 UIManager.GetGump<PaperDollGump>(item.Container)?.RequestUpdateContents();
-
         }
 ```
+
 
 <a id="helper-d9a8be7a6f1f9354"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalColor`
@@ -1039,6 +1038,11 @@ public void RequestContextMenu(int id) => Invoke(() => GameActions.OpenPopupMenu
 
 **결과:** `int`.
 
+**조건:**
+
+- `!_interactiveCommands`
+- `valid`
+
 **호출:**
 
 - `Invoke`
@@ -1051,45 +1055,25 @@ public void RequestContextMenu(int id) => Invoke(() => GameActions.OpenPopupMenu
 
 ```csharp INTERNALIMPLEMENTATION
 public int RequestInteractiveObjectInfoTarget()
-
         {
-
-            if (!_interactiveCommands && Client.Game?.GraphicsDevice == null)
-
+            if (!_interactiveCommands)
                 return 0;
 
-
-
             return Invoke(() =>
-
             {
-
                 _world.TargetManager.SetTargeting(selected =>
-
                 {
-
                     bool valid = selected is Entity;
-
                     string result = valid
-
                         ? FormatObjectInfo((Entity)selected)
-
                         : "UO.Info: select an item or mobile; the selected target is not an object.";
-
                     if (valid)
-
                         OpenInteractiveInfoGump("C# Object Information", result);
-
                     PrintInteractiveResult(result);
-
                 }, 0, TargetType.Neutral);
-
                 PrintInteractiveResult("UO.Info: target an item or mobile.");
-
                 return 1;
-
             });
-
         }
 ```
 
@@ -1132,25 +1116,49 @@ private void ResetFindResults()
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1872`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1877`.
 
 `public void Resync()`
 
 **결과:** `void`.
 
-**호출:** `Invoke`.
+**조건:**
+
+- `entity.IsDestroyed || !entity.IsLocallyHiddenByScript`
+- `entity is Item item`
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => NetClient.Socket.Send_Resync())`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => NetClient.Socket.Send_Resync())`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `Invoke`
+- `_world.Items.Values.Cast<Entity>().Concat`
+- `_world.Items.Values.Cast<Entity>`
+- `UIManager.GetGump<PaperDollGump>`
+- `.RequestUpdateContents`
+- `UIManager.GetGump<ContainerGump>`
+- `NetClient.Socket.Send_Resync`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
 ```csharp INTERNALIMPLEMENTATION
-public void Resync() => Invoke(() => NetClient.Socket.Send_Resync());
+public void Resync() => Invoke(() =>
+        {
+            foreach (Entity entity in _world.Items.Values.Cast<Entity>().Concat(_world.Mobiles.Values))
+            {
+                if (entity.IsDestroyed || !entity.IsLocallyHiddenByScript) continue;
+                entity.IsLocallyHiddenByScript = false;
+                entity.AllowedToDraw = entity.WasDrawableBeforeScriptHide;
+                if (entity is Item item)
+                {
+                    UIManager.GetGump<PaperDollGump>(item.Container)?.RequestUpdateContents();
+                    UIManager.GetGump<ContainerGump>(item.Container)?.RequestUpdateContents();
+                }
+            }
+            NetClient.Socket.Send_Resync();
+        });
 ```
+
 
 <a id="helper-d44a4e220647ecf6"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SelectObject`

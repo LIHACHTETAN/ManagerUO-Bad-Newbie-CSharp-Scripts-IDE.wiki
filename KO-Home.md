@@ -30,3 +30,5 @@
 
 
 [Info / Hide / Mount / Global](KO-Information-and-Shared-Globals)
+
+[명령 모드와 오프라인 IDE](KO-Command-Modes-and-Offline-IDE)

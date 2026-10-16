@@ -50,3 +50,5 @@ Client と Full_Client は C# スクリプトと AutoLoad に対応し、Manager
 
 
 [Info / Hide / Mount / Global](JA-Information-and-Shared-Globals)
+
+[コマンドのモードとオフライン IDE](JA-Command-Modes-and-Offline-IDE)

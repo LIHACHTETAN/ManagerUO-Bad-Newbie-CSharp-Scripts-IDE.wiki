@@ -13,7 +13,7 @@ string UO.Hide(object? type, object? x, object? y, object? z);
 
 ## 動作と戻り値
 
-Hide は読み込み済みオブジェクトをクライアント内だけで隠します。Hiding スキルは使用せず、自分のキャラクターは隠せません。引数なしではターゲット、serial では直接操作、type と座標では一致する対象を使用します。
+Hide は読み込み済みの物件をローカルで隠し、Hiding スキルは使いません。Resend/Resync はこの状態を解除し、元の描画状態を戻します。繰り返し Hide した場合も同じです。物件情報やサーバーの Hidden フラグは変わりません。
 
 ## 引数
 

@@ -1059,6 +1059,11 @@ public void ReplyServerPrompt(string text) => Invoke(() => _world.MessageManager
 
 **結果:** `int`.
 
+**条件:**
+
+- `!_interactiveCommands`
+- `valid`
+
 **呼び出し:**
 
 - `Invoke`
@@ -1071,45 +1076,25 @@ public void ReplyServerPrompt(string text) => Invoke(() => _world.MessageManager
 
 ```csharp INTERNALIMPLEMENTATION
 public int RequestInteractiveTileInfoTarget()
-
         {
-
-            if (!_interactiveCommands && Client.Game?.GraphicsDevice == null)
-
+            if (!_interactiveCommands)
                 return 0;
 
-
-
             return Invoke(() =>
-
             {
-
                 _world.TargetManager.SetTargeting(selected =>
-
                 {
-
                     bool valid = selected != null && selected is not Entity;
-
                     string result = valid
-
                         ? FormatTileInfo(selected, _world.MapIndex)
-
                         : "UO.InfoTile: select a land or static map tile, not an item or mobile.";
-
                     if (valid)
-
                         OpenInteractiveInfoGump("C# Tile Information", result);
-
                     PrintInteractiveResult(result);
-
                 }, 0, TargetType.Neutral);
-
                 PrintInteractiveResult("UO.InfoTile: target a land or static map tile.");
-
                 return 1;
-
             });
-
         }
 ```
 

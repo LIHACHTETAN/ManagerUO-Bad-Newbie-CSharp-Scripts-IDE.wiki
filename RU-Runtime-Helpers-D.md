@@ -829,43 +829,42 @@ public string GetTitle(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) 
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `entity`
+**Параметры:** `Entity entity`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1825`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1828`.
 
 `private static void HideLocally(Entity entity)`
 
 **Результат:** `void`.
 
-**Вызовы:** `ReferenceEquals`, `UIManager.GetGump<PaperDollGump>`, `.RequestUpdateContents`.
+**Условия:**
 
-**Условия:** `ReferenceEquals(SelectedObject.Object, entity)`; `entity is Item item`.
+- `!entity.IsLocallyHiddenByScript`
+- `ReferenceEquals(SelectedObject.Object, entity)`
+- `entity is Item item`
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.UIManager.GetGump`](RU-Runtime-Helpers-7#helper-71c69994389db7f5): `UIManager.GetGump<PaperDollGump>(item.Container)`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.UIManager.GetGump`](RU-Runtime-Helpers-D#helper-d385a7d6cddfdb1b): `UIManager.GetGump<PaperDollGump>(item.Container)`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
+
+- `ReferenceEquals`
+- `UIManager.GetGump<PaperDollGump>`
+- `.RequestUpdateContents`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
 private static void HideLocally(Entity entity)
-
         {
-
+            if (!entity.IsLocallyHiddenByScript)
+                entity.WasDrawableBeforeScriptHide = entity.AllowedToDraw;
             entity.IsLocallyHiddenByScript = true;
-
             entity.AllowedToDraw = false;
-
             if (ReferenceEquals(SelectedObject.Object, entity)) SelectedObject.Object = null;
-
             // Rebuild coverage as well: a hidden robe must expose the shirt below.
-
             if (entity is Item item)
-
                 UIManager.GetGump<PaperDollGump>(item.Container)?.RequestUpdateContents();
-
         }
 ```
+
 
 <a id="helper-d9a8be7a6f1f9354"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalColor`
@@ -1039,6 +1038,11 @@ public void RequestContextMenu(int id) => Invoke(() => GameActions.OpenPopupMenu
 
 **Результат:** `int`.
 
+**Условия:**
+
+- `!_interactiveCommands`
+- `valid`
+
 **Вызовы:**
 
 - `Invoke`
@@ -1051,45 +1055,25 @@ public void RequestContextMenu(int id) => Invoke(() => GameActions.OpenPopupMenu
 
 ```csharp INTERNALIMPLEMENTATION
 public int RequestInteractiveObjectInfoTarget()
-
         {
-
-            if (!_interactiveCommands && Client.Game?.GraphicsDevice == null)
-
+            if (!_interactiveCommands)
                 return 0;
 
-
-
             return Invoke(() =>
-
             {
-
                 _world.TargetManager.SetTargeting(selected =>
-
                 {
-
                     bool valid = selected is Entity;
-
                     string result = valid
-
                         ? FormatObjectInfo((Entity)selected)
-
                         : "UO.Info: select an item or mobile; the selected target is not an object.";
-
                     if (valid)
-
                         OpenInteractiveInfoGump("C# Object Information", result);
-
                     PrintInteractiveResult(result);
-
                 }, 0, TargetType.Neutral);
-
                 PrintInteractiveResult("UO.Info: target an item or mobile.");
-
                 return 1;
-
             });
-
         }
 ```
 
@@ -1132,25 +1116,49 @@ private void ResetFindResults()
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1872`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1877`.
 
 `public void Resync()`
 
 **Результат:** `void`.
 
-**Вызовы:** `Invoke`.
+**Условия:**
+
+- `entity.IsDestroyed || !entity.IsLocallyHiddenByScript`
+- `entity is Item item`
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => NetClient.Socket.Send_Resync())`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => NetClient.Socket.Send_Resync())`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
+
+- `Invoke`
+- `_world.Items.Values.Cast<Entity>().Concat`
+- `_world.Items.Values.Cast<Entity>`
+- `UIManager.GetGump<PaperDollGump>`
+- `.RequestUpdateContents`
+- `UIManager.GetGump<ContainerGump>`
+- `NetClient.Socket.Send_Resync`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
-public void Resync() => Invoke(() => NetClient.Socket.Send_Resync());
+public void Resync() => Invoke(() =>
+        {
+            foreach (Entity entity in _world.Items.Values.Cast<Entity>().Concat(_world.Mobiles.Values))
+            {
+                if (entity.IsDestroyed || !entity.IsLocallyHiddenByScript) continue;
+                entity.IsLocallyHiddenByScript = false;
+                entity.AllowedToDraw = entity.WasDrawableBeforeScriptHide;
+                if (entity is Item item)
+                {
+                    UIManager.GetGump<PaperDollGump>(item.Container)?.RequestUpdateContents();
+                    UIManager.GetGump<ContainerGump>(item.Container)?.RequestUpdateContents();
+                }
+            }
+            NetClient.Socket.Send_Resync();
+        });
 ```
+
 
 <a id="helper-d44a4e220647ecf6"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SelectObject`

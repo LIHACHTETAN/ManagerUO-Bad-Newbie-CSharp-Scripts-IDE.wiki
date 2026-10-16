@@ -50,3 +50,5 @@ Client와 Full_Client는 C# 스크립트 및 AutoLoad를 지원하며 Manager와
 
 
 [Info / Hide / Mount / Global](KO-Information-and-Shared-Globals)
+
+[명령 모드와 오프라인 IDE](KO-Command-Modes-and-Offline-IDE)

@@ -2,11 +2,11 @@
 
 # Info / Hide / Mount / Global
 
-Info 查詢會將資料傳回腳本；遊戲視窗開啟時，另外顯示欄位名稱與值分開的表格，支援分隔線、選取、Ctrl+C 與捲動。沒有圖形視窗時不建立圖形控制項。報告僅包含用戶端已知資料，無法讀取伺服器私有狀態。
+呼叫來源決定顯示方式：遊戲圖形聊天指令會開啟含欄位、數值、Ctrl+C 與捲動的表格。一般 C# 腳本只取得報告字串，不開視窗或目標游標，即使遊戲視窗已開啟亦然。僅能讀取用戶端已知資料。
 
-Info 檢查物品或角色；InfoTile 檢查地面與靜態物件；InfoGump 檢查指定伺服器視窗；InfoGumps 列出所有作用中視窗。Info 與 InfoTile 不帶參數時顯示圖形目標游標。無視窗時必須提供 serial 或座標；無參數傳回字串只是選取提示。
+圖形聊天中的無參數 Info 和 InfoTile 會要求選取目標。腳本中的 Info() 讀取最後物件目標或玩家；InfoTile() 讀取玩家腳下的地形。serial、type 和座標可指定物件或地塊。InfoTile(x,y,map) 的第三個參數是地圖編號。
 
-Hide 僅在目前用戶端隱藏已載入物件，不使用 Hiding 技能，且不能隱藏玩家自己。無參數時選取目標；serial 直接隱藏；type 與座標選擇符合物件。
+Hide 只在本機隱藏已載入物件，不使用 Hiding 技能。Resend/Resync 清除這種隱藏並還原原先的繪製狀態，重複 Hide 後亦然。物件資料和伺服器 Hidden 旗標不會改變。
 
 Mount 與 Dismount 直接傳送使用物件請求，不需要手動雙擊，也不會套用戰鬥模式攻擊行為。int 是 Mount 層目前物品的 serial，並非成功旗標。伺服器回覆是非同步的：Mount 可能仍回傳 0，Dismount 可能回傳移除前的 serial。請在回覆後檢查 ObjAtLayer("Mount")。
 
@@ -14,7 +14,7 @@ SetGlobal 與 GetGlobal 在所有腳本、設定檔及 Full Client/Client 處理
 
 在 C# Scripts IDE 設定前綴；# 僅為範例。參數以空白分隔，引號將文字保留為單一參數。id 是 serial，type 是 graphic。xy x y [z] 選擇該位置第一個已載入物件；只有 type 時選第一個符合物件。InfoTile(x,y,map) 第三個參數是地圖，不是 Z。
 
-InfoGump() 與 InfoGump last / Info Gump Last Gump 讀取最後作用中的伺服器視窗；明確 ID 選擇指定視窗。檢查器不會取代最後的伺服器 gump。InfoGumps 傳回清單，並於圖形視窗開啟時顯示表格。
+InfoGump() 讀取最近的伺服器對話框或用戶端視窗。可指定 ID 或索引；last、LastGump 和 Last Gump 表示最近視窗。InfoGumps 傳回清單，排除檢視器本身。只有圖形指令會開啟表格。
 
 - [UO.Info](ZH-TW-API-UO-Info)
 - [UO.InfoTile](ZH-TW-API-UO-InfoTile)

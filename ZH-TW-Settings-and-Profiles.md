@@ -51,3 +51,5 @@
 請先停止作用中的遊戲工作階段。設定或群組仍有執行中的工作階段時，管理器會拒絕刪除。取消確認會保留資料。
 
 預設 Game Manager 資料夾位於 Manager 程式旁，包含設定、版面配置、WebView2 資料和新認證。Credentials 儲存由 Windows DPAPI 加密的密碼；換用其他 Windows 使用者或電腦時需要重新輸入。舊 Windows Credential Manager 記錄在被取代前仍可讀取。
+
+[指令模式與離線 IDE](ZH-TW-Command-Modes-and-Offline-IDE)
