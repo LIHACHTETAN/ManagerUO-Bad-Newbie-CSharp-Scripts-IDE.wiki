@@ -25,3 +25,15 @@ await WaitAsync(100);
 ```
 
 Le script se termine après la dernière instruction. Pour enregistrer l'exécution en arrière-plan, écrivez une boucle avec des conditions d'attente et de fin. Arrêter un profil et Stop annulent son exécution.
+
+## Enregistrer et recharger
+
+Enregistrer ne redémarre pas un script actif. Le prochain lancement du fichier depuis Manager et les commandes de l’AutoLoad sélectionné lisent le code enregistré sur disque. Run dans l’éditeur utilise le texte actuel du document.
+
+Reload arrête uniquement les exécutions précédentes de l’AutoLoad sélectionné et attend leur nettoyage. La fenêtre de jeu et Manager restent réactifs. Un nouveau clic indique que l’opération est en cours. Les autres fichiers et profils continuent.
+
+Si le code précédent ne se termine pas en 15 secondes, une erreur remplace Loading. Transmettez Cancellation aux attentes asynchrones, laissez le nettoyage finir, puis réessayez Reload. La nouvelle exécution ne chevauche pas l’ancienne. Les erreurs de compilation incluent les diagnostics ; après correction, enregistrez et réessayez Reload.
+
+```csharp
+await Task.Delay(100, Cancellation);
+```

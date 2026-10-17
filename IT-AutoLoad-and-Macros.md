@@ -25,3 +25,15 @@ await WaitAsync(100);
 ```
 
 Lo script termina dopo l'ultima istruzione. Per salvare l'esecuzione in background, scrivere un ciclo con condizioni di attesa e terminazione. Arrestare un profilo e Stop ne annullano l'esecuzione.
+
+## Salvataggio e ricaricamento
+
+Il salvataggio non riavvia uno script attivo. Il successivo avvio del file da Manager e i comandi dell’AutoLoad selezionato leggono il codice salvato su disco. Run nell’editor usa il testo attuale del documento.
+
+Reload arresta solo le esecuzioni precedenti dell’AutoLoad selezionato e attende la pulizia. La finestra di gioco e Manager restano reattivi. Un altro clic segnala che l’operazione è in corso. Gli altri file e profili continuano.
+
+Se il codice precedente non termina entro 15 secondi, un errore sostituisce Loading. Passa Cancellation alle attese asincrone, lascia terminare la pulizia e riprova Reload. La nuova esecuzione non si sovrappone alla precedente. Gli errori di compilazione includono la diagnostica; dopo la correzione salva e riprova Reload.
+
+```csharp
+await Task.Delay(100, Cancellation);
+```

@@ -25,3 +25,15 @@ await WaitAsync(100);
 ```
 
 The script ends after the last statement. To save background execution, write a loop with a wait and termination conditions. Stopping a profile and Stop cancel its execution.
+
+## Saving and reloading
+
+Saving does not restart an active script. The next file start from Manager and selected AutoLoad commands read the saved code from disk. Run in the editor uses the current document text.
+
+Reload stops previous executions of the selected AutoLoad only and waits for their cleanup while the game view and Manager remain responsive. Another click during reloading reports that the operation is still busy. Other files and profiles keep running.
+
+If the previous code has not finished after 15 seconds, an error replaces indefinite Loading. Pass Cancellation to asynchronous waits, let cleanup finish, then retry Reload. A replacement never overlaps the old execution. Compilation errors include diagnostics; after correcting them, save and retry Reload.
+
+```csharp
+await Task.Delay(100, Cancellation);
+```

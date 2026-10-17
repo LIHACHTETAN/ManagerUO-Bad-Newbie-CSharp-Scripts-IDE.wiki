@@ -25,3 +25,15 @@ await WaitAsync(100);
 ```
 
 Das Skript endet nach der letzten Anweisung. Um die Hintergrundausführung zu sparen, schreiben Sie eine Schleife mit Warte- und Beendigungsbedingungen. Durch Stoppen eines Profils und Stoppen wird dessen Ausführung abgebrochen.
+
+## Speichern und neu laden
+
+Speichern startet ein laufendes Skript nicht neu. Der nächste Dateistart in Manager und Befehle des ausgewählten AutoLoad lesen den gespeicherten Code von der Festplatte. Run im Editor verwendet den aktuellen Dokumenttext.
+
+Reload beendet nur frühere Ausführungen des ausgewählten AutoLoad und wartet auf deren Bereinigung. Spielfenster und Manager bleiben bedienbar. Ein weiterer Klick meldet die laufende Operation. Andere Dateien und Profile laufen weiter.
+
+Ist der vorherige Code nach 15 Sekunden nicht beendet, erscheint statt dauerhaftem Loading ein Fehler. Übergeben Sie Cancellation an asynchrone Warteoperationen, lassen Sie die Bereinigung abschließen und wiederholen Sie Reload. Die neue Ausführung überlappt die alte nicht. Compilerfehler enthalten Diagnosen; nach der Korrektur speichern und Reload wiederholen.
+
+```csharp
+await Task.Delay(100, Cancellation);
+```
