@@ -60,10 +60,22 @@ Das über Manager geöffnete Spielfenster verwendet die gewählte FPS-Grenze ohn
 
 Die Farb-, Tiefen- und Schablonenpuffer der Welt werden vor jedem Bild gelöscht. Dadurch bleiben nach Kamerabewegungen keine alten Schatten oder Bildspuren in freigelegten Bereichen zurück. Das Schließen des Spielfensters erhält Sitzung und laufende Skripte.
 
-## Gespeicherte Skriptsätze
+## Offline-Skripte und gespeicherter Startsatz
 
-Gespeicherte Dateien bleiben vor dem Verbinden und nach einem Neustart von Manager in der Hauptliste sichtbar. Die Kennzeichnung als gespeicherter Satz bedeutet, dass die Datei gespeichert, aber in der aktuellen Sitzung nicht geladen ist; dies ist kein Ausführungsstatus. Geladene Dateien zeigen ihren tatsächlichen Sitzungsstatus ohne doppelte Zeilen.
+Vor der Verbindung lassen sich Dateien in der Manager-Liste laden und entladen. Dies ist eine Offline-Auswahl, keine Ausführung: Spielweltbefehle benötigen eine verbundene Sitzung. Die Auswahl wird je Profil unter Game Manager/ScriptWorkspaces gespeichert und nach einem Neustart wiederhergestellt, auch eine ausdrücklich leere Liste.
 
-Nach dem Verbinden lädt die Ladeschaltfläche den gespeicherten Satz in die bestehende Sitzung, ohne seine Prozeduren automatisch auszuführen. Dateireihenfolge und Autostart-Einstellungen bleiben erhalten. Autostart gilt bei einer neuen Anmeldung, nicht allein beim Öffnen oder Neustart von Manager.
+Satz speichern sichert die aktuelle Liste, Reihenfolge und Autostart-Optionen für die nächste Anmeldung. Laden oder Entladen allein verändert den gespeicherten Satz nicht und löscht keine Datei. Speichern von Code startet ein laufendes Skript nicht neu; der nächste Start oder Reload liest die gespeicherte Datei.
 
-Das Entladen einer Datei aus der Sitzung entfernt sie nicht aus dem gespeicherten Satz. Um sie künftig nicht mehr zu laden, entfernen Sie sie im Satzeditor und speichern die Änderung.
+## Gruppen und gemeinsame Sitzung
+
+Wählen Sie eine Gruppe und verbinden oder trennen Sie ihre Profile mit den zugehörigen Schaltflächen. Ein aktives Profil erhält keine zweite Sitzung. Trennen beendet die Gruppensitzungen; das Schließen nur des Spielfensters lässt Sitzung und Skripte weiterlaufen. Manager öffnet dieselbe IDE und API Manual auch für Client ohne integrierte IDE. Bereiche lassen sich ablösen, skalieren und wiederherstellen.
+
+## Karte, Entfernung und Bewegungslimit
+
+Die Karte bereitet das vollständige Bild der aktuellen Weltkarte vor und zeigt den Ladefortschritt. Das erste Lesen benötigt Zeit; anschließend erlaubt der Cache Verschieben ohne erneutes Laden jedes Gebiets. Das Mausrad zoomt um den Zeiger. Zielentfernung und Bewegungslimit stehen im Kartenfenster bereit; Fertigkeitsaktionen sind dort nicht enthalten.
+
+UO.LimitMove(2000) begrenzt die Entfernung vom Start zum Ziel, nicht die Weglänge. Formel: max(abs(targetX-startX), abs(targetY-startY)). UO.LimitMove(0) hebt diese Grenze auf. Koordinatenbewegung, Follow, Wegsuche und beide Karten teilen den Sitzungswert. Explizite Zeit- und Aufrufgrenzen gelten weiter.
+
+## Ping und Fehlermeldungen
+
+Ping nennt die Messmethode: Spielantwort, ICMP oder TCP. Vergleichen Sie Werte derselben Methode. Eine direkte Manager-Verbindung gilt nicht als Proxy; echte Proxy-Routen werden nicht umgangen. Manager kann Server- oder Netzwerklatenz nicht beseitigen. Fehlermeldungen enthalten Ursache und mögliche Abhilfe in der gewählten Sprache; technische Compilerdiagnosen bleiben erhalten.

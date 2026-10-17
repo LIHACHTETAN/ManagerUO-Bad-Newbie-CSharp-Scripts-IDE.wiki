@@ -60,10 +60,22 @@ La fenêtre de jeu ouverte depuis Manager utilise la limite FPS choisie sans pau
 
 Les tampons de couleur, de profondeur et de stencil du monde sont effacés avant chaque image. Cela évite de conserver les anciennes ombres et traces dans les zones découvertes après un déplacement de caméra. Fermer la fenêtre de jeu conserve la session et les scripts en cours.
 
-## Ensembles de scripts enregistrés
+## Scripts hors ligne et ensemble de démarrage enregistré
 
-Les fichiers enregistrés restent visibles dans la liste principale de Manager avant la connexion et après son redémarrage. Le libellé d’ensemble enregistré signifie que le fichier est conservé mais non chargé dans la session actuelle ; ce n’est pas un état d’exécution. Les fichiers chargés affichent leur état réel sans lignes en double.
+Avant la connexion, vous pouvez charger et décharger les fichiers de la liste Manager. Il s’agit d’une sélection hors ligne, pas d’une exécution : les commandes du monde nécessitent une session connectée. La sélection est conservée par profil dans Game Manager/ScriptWorkspaces et restaurée au redémarrage, même si elle est explicitement vide.
 
-Une fois connecté, le bouton de chargement ajoute l’ensemble enregistré à la session actuelle sans exécuter automatiquement ses procédures. L’ordre des fichiers et les options de démarrage automatique sont conservés. Le démarrage automatique s’applique à une nouvelle connexion, pas à la simple ouverture ou au redémarrage de Manager.
+Enregistrer l’ensemble conserve explicitement la liste, son ordre et les options de démarrage pour la prochaine connexion. Charger ou décharger seul ne modifie pas cet ensemble et ne supprime pas le fichier. Enregistrer le code ne redémarre pas un script actif ; le prochain lancement ou Reload lit le fichier enregistré.
 
-Décharger un fichier de la session ne le supprime pas de l’ensemble enregistré. Pour ne plus le charger à l’avenir, retirez-le dans l’éditeur d’ensemble et enregistrez la modification.
+## Groupes et session partagée
+
+Sélectionnez un groupe pour connecter ou déconnecter ses profils avec les boutons correspondants. Un profil actif ne reçoit pas de deuxième session. Déconnecter termine les sessions du groupe ; fermer uniquement la fenêtre de jeu conserve la session et les scripts. Manager ouvre la même IDE et API Manual pour Client sans IDE intégrée. Les sections peuvent être détachées, redimensionnées et restaurées.
+
+## Carte, distance et limite de déplacement
+
+La carte prépare une image complète de la carte du monde actuelle et affiche la progression. La première lecture prend du temps ; ensuite le cache permet le déplacement de la vue sans recharger chaque zone. La molette zoome autour du pointeur. La distance à la destination et la limite sont accessibles dans la carte ; les boutons de compétences en sont retirés.
+
+UO.LimitMove(2000) limite la distance entre le départ et la destination, pas la longueur du trajet. Formule : max(abs(targetX-startX), abs(targetY-startY)). UO.LimitMove(0) supprime cette limite. Les déplacements par coordonnées, Follow, la recherche de chemin et les deux cartes partagent la valeur de session. Les délais et limites explicites de chaque appel restent valables.
+
+## Ping et messages d’erreur
+
+Ping indique sa méthode : réponse du jeu, ICMP ou TCP. Comparez les valeurs obtenues avec la même méthode. Une connexion directe de Manager n’est pas classée comme proxy ; les véritables routes proxy ne sont pas contournées. Manager ne peut supprimer la latence du serveur ou du réseau. Les erreurs donnent la cause et une action possible dans la langue choisie ; les diagnostics techniques du compilateur restent disponibles.

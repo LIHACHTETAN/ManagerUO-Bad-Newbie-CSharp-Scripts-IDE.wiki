@@ -60,10 +60,22 @@ La ventana de juego abierta desde Manager utiliza el límite de FPS elegido sin 
 
 Los búferes de color, profundidad y esténcil del mundo se limpian antes de cada fotograma. Esto evita que queden sombras antiguas y rastros en zonas descubiertas después de mover la cámara. Cerrar la ventana de juego conserva la sesión y los scripts en ejecución.
 
-## Conjuntos de scripts guardados
+## Scripts sin conexión y conjunto de inicio guardado
 
-Los archivos guardados siguen visibles en la lista principal de Manager antes de conectar y después de reiniciarlo. La etiqueta de conjunto guardado indica que el archivo está almacenado pero no cargado en la sesión actual; no es un estado de ejecución. Los archivos cargados muestran su estado real sin filas duplicadas.
+Antes de conectar puedes cargar y descargar archivos en la lista de Manager. Es una selección sin conexión, no ejecución: los comandos del mundo necesitan una sesión conectada. La selección se guarda por perfil en Game Manager/ScriptWorkspaces y se restaura al reiniciar, incluso si está explícitamente vacía.
 
-Tras conectar, el botón de carga añade el conjunto guardado a la sesión actual sin ejecutar automáticamente sus procedimientos. Se conservan el orden de los archivos y las opciones de inicio automático. El inicio automático se aplica al iniciar una nueva sesión de juego, no al abrir o reiniciar Manager.
+Guardar conjunto conserva explícitamente la lista, orden y opciones de inicio para la próxima entrada. Cargar o descargar por sí solo no cambia ese conjunto ni borra el archivo. Guardar código no reinicia un script activo; el siguiente inicio o Reload lee el archivo guardado.
 
-Descargar un archivo de la sesión no lo elimina del conjunto guardado. Para excluirlo de cargas futuras, elimínalo en el editor del conjunto y guarda el cambio.
+## Grupos y sesión compartida
+
+Selecciona un grupo para conectar o desconectar sus perfiles con los botones correspondientes. Un perfil activo no recibe una segunda sesión. Desconectar termina las sesiones del grupo; cerrar solo la ventana del juego mantiene la sesión y los scripts. Manager abre la misma IDE y API Manual también para Client sin IDE integrada. Las secciones se pueden separar, redimensionar y restaurar.
+
+## Mapa, distancia y límite de movimiento
+
+El mapa prepara la imagen completa del mapa mundial actual y muestra el progreso. La primera lectura tarda; después la caché permite mover la vista sin volver a cargar cada zona. La rueda amplía alrededor del puntero. La distancia al destino y el límite están disponibles en el mapa; se han retirado los botones de habilidades.
+
+UO.LimitMove(2000) limita la distancia desde el inicio hasta el destino, no la longitud de la ruta. Fórmula: max(abs(targetX-startX), abs(targetY-startY)). UO.LimitMove(0) quita el límite. Movimiento por coordenadas, Follow, búsqueda de rutas y ambos mapas comparten el valor de sesión. Siguen vigentes los límites y tiempos de espera explícitos de cada llamada.
+
+## Ping y mensajes de error
+
+Ping indica el método: respuesta del juego, ICMP o TCP. Compara valores del mismo método. Una conexión directa de Manager no se clasifica como proxy; las rutas proxy reales no se eluden. Manager no puede eliminar la latencia del servidor o la red. Los errores indican causa y posible solución en el idioma elegido; los diagnósticos técnicos del compilador siguen disponibles.

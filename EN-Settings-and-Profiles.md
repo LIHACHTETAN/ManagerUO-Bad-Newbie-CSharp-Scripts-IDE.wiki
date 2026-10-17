@@ -60,10 +60,22 @@ The game window opened through Manager uses the selected FPS limit without an ad
 
 The world colour, depth and stencil buffers are cleared before each frame. This prevents previous shadows and image trails remaining in uncovered areas after camera movement. Closing the game window preserves the session and running scripts.
 
-## Saved script sets
+## Offline scripts and the saved startup set
 
-Saved files remain visible in the main Manager list before connecting and after restarting Manager. The saved-set label means the file is stored but not loaded in the current session; it is not an execution state. Loaded files show their actual session state without duplicate rows.
+Before connecting, you can load and unload files in the Manager list. This is an offline selection, not execution: game-world commands require a connected session. The selection is stored per profile in Game Manager/ScriptWorkspaces and restored after restarting Manager, including an explicitly empty list.
 
-Once connected, Load adds the saved set to the current session without automatically running its procedures. File order and autostart flags are preserved. Autostart applies on a new login, not merely when Manager opens or restarts.
+Save set explicitly saves the current list, order and autostart flags for the next login. Loading or unloading a file alone neither changes that saved set nor deletes the disk file. Saving code does not restart an active script: the next start or Reload reads the saved file.
 
-Unloading a file from the session does not delete it from the saved set. To remove it from future loads, remove it in the set editor and save the change.
+## Groups and the shared session
+
+Select a group to connect or disconnect its profiles using the corresponding buttons. Connecting does not create a second session for an active profile. Disconnect ends the group sessions; closing only the game window keeps the session and scripts alive. Manager opens the same IDE and API Manual for Client without an embedded IDE. Sections can be detached, resized and restored.
+
+## Map, distance and movement limit
+
+The map prepares a complete image of the current world map and displays loading progress. Initial reading takes time; once complete, its cache supports panning without reloading each area. The mouse wheel zooms around the pointer. Destination distance and the movement limit are available in the map window; skill-action buttons are absent.
+
+UO.LimitMove(2000) limits start-to-destination distance, not route length. Formula: max(abs(targetX-startX), abs(targetY-startY)). UO.LimitMove(0) removes that bound. Coordinate movement, Follow, path queries and both map interfaces share the session value. Explicit per-call timeouts and bounds still apply.
+
+## Ping and error messages
+
+Ping identifies its measurement method: game response, ICMP or TCP. Compare values using the same method. A direct Manager connection is not classified as a proxy; real proxy routes are not bypassed. Manager cannot remove server or network latency. Error messages provide a reason and an available remedy in the selected interface language; technical compiler diagnostics remain available to locate the exact problem.
