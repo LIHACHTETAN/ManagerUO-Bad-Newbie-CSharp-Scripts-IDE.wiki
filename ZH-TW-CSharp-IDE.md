@@ -52,3 +52,6 @@ Client 和 Full_Client 都支援 C# 腳本及 AutoLoad，並與 Manager 共用�
 [Info / Hide / Mount / Global](ZH-TW-Information-and-Shared-Globals)
 
 [指令模式與離線 IDE](ZH-TW-Command-Modes-and-Offline-IDE)
+<!-- MANAGER-NATIVE-API-OBSERVATION -->
+
+在 Manager 中，角色表格下方的「腳本」分頁可開啟偵錯。面板顯示實際執行的原生 UO 指令、參數、結果及錯誤；選取一列可查看參數。開啟面板即可開始觀察，不必重新啟動腳本。直接由 C# 處理的操作（包括 UO.Wait）可能不會列入。腳本輸出另行顯示。

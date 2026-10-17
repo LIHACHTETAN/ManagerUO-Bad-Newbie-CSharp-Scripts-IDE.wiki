@@ -52,3 +52,6 @@ Client and Full_Client include C# scripts and AutoLoad and share a session with 
 [Info / Hide / Mount / Global](EN-Information-and-Shared-Globals)
 
 [Command modes and offline IDE](EN-Command-Modes-and-Offline-IDE)
+<!-- MANAGER-NATIVE-API-OBSERVATION -->
+
+In Manager, the Scripts tab beneath the character table opens debugging. The panel shows actual native UO command calls, arguments, results and errors; select a row to inspect its arguments. Observation starts when the panel opens without restarting the script. Operations handled directly by C#, including UO.Wait, may not appear in this list. Script output is available separately.

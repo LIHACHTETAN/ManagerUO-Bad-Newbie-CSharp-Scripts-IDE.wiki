@@ -52,3 +52,6 @@ Client und Full_Client enthalten C#-Skripte und AutoLoad und verwenden mit Manag
 [Info / Hide / Mount / Global](DE-Information-and-Shared-Globals)
 
 [Befehlsmodi und Offline-IDE](DE-Command-Modes-and-Offline-IDE)
+<!-- MANAGER-NATIVE-API-OBSERVATION -->
+
+In Manager öffnet der Tab Skripte unter der Charaktertabelle die Fehlersuche. Die Ansicht zeigt tatsächlich ausgeführte native UO-Befehle, Parameter, Ergebnisse und Fehler. Wählen Sie eine Zeile für die Parameter. Die Beobachtung beginnt beim Öffnen ohne Skriptneustart. Direkt in C# behandelte Vorgänge, darunter UO.Wait, erscheinen möglicherweise nicht in dieser Liste. Die Skriptausgabe ist separat verfügbar.

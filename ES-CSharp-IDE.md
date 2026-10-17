@@ -52,3 +52,6 @@ Client y Full_Client incluyen scripts C# y AutoLoad y comparten una sesión con 
 [Info / Hide / Mount / Global](ES-Information-and-Shared-Globals)
 
 [Modos de comandos e IDE sin conexión](ES-Command-Modes-and-Offline-IDE)
+<!-- MANAGER-NATIVE-API-OBSERVATION -->
+
+En Manager, la pestaña Scripts bajo la tabla de personajes abre la depuración. El panel muestra las llamadas UO nativas ejecutadas, sus argumentos, resultados y errores. Selecciona una fila para ver los argumentos. La observación empieza al abrir el panel sin reiniciar el script. Las operaciones gestionadas directamente por C#, incluido UO.Wait, pueden no aparecer en la lista. La salida del script está disponible por separado.

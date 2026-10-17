@@ -52,3 +52,6 @@ Client と Full_Client は C# スクリプトと AutoLoad に対応し、Manager
 [Info / Hide / Mount / Global](JA-Information-and-Shared-Globals)
 
 [コマンドのモードとオフライン IDE](JA-Command-Modes-and-Offline-IDE)
+<!-- MANAGER-NATIVE-API-OBSERVATION -->
+
+Manager ではキャラクター一覧の下にあるスクリプトタブでデバッグを開きます。実際に実行されたネイティブ UO コマンド、引数、結果、エラーを表示し、行を選択すると引数を確認できます。パネルを開くと観察が始まり、スクリプトの再起動は不要です。UO.Wait など C# が直接処理する操作は一覧に表示されない場合があります。スクリプト出力は別に表示されます。

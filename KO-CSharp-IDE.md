@@ -52,3 +52,6 @@ Client와 Full_Client는 C# 스크립트 및 AutoLoad를 지원하며 Manager와
 [Info / Hide / Mount / Global](KO-Information-and-Shared-Globals)
 
 [명령 모드와 오프라인 IDE](KO-Command-Modes-and-Offline-IDE)
+<!-- MANAGER-NATIVE-API-OBSERVATION -->
+
+Manager에서 캐릭터 표 아래의 스크립트 탭을 열면 디버깅 화면이 표시됩니다. 실제 실행된 네이티브 UO 명령, 인수, 결과 및 오류를 보여 주며 행을 선택하면 인수를 확인할 수 있습니다. 패널을 열면 스크립트를 다시 시작하지 않고 관찰을 시작합니다. UO.Wait 등 C#에서 직접 처리하는 작업은 목록에 나타나지 않을 수 있습니다. 스크립트 출력은 별도로 표시됩니다.
