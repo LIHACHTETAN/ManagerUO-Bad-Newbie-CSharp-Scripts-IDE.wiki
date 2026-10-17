@@ -79,3 +79,10 @@ UO.LimitMove(2000) begrenzt die Entfernung vom Start zum Ziel, nicht die Weglän
 ## Ping und Fehlermeldungen
 
 Ping nennt die Messmethode: Spielantwort, ICMP oder TCP. Vergleichen Sie Werte derselben Methode. Eine direkte Manager-Verbindung gilt nicht als Proxy; echte Proxy-Routen werden nicht umgangen. Manager kann Server- oder Netzwerklatenz nicht beseitigen. Fehlermeldungen enthalten Ursache und mögliche Abhilfe in der gewählten Sprache; technische Compilerdiagnosen bleiben erhalten.
+<!-- MANAGER-COPY-CONTROLS -->
+
+## Profile und Gruppen kopieren
+
+Die Schaltfläche + neben Gruppen erstellt eine Gruppe. Das Menü ⋯ bietet neue Profile, das Verbinden und Trennen der gesamten ausgewählten Gruppe sowie Umbenennen, Kopieren und Löschen. Das Menü ⋯ der Charakterkarte kopiert oder löscht das Profil.
+
+Eine Profilkopie übernimmt Verbindungs- und Proxy-Einstellungen, Module sowie Pfade, Reihenfolge und Autostart des gespeicherten Skriptsatzes. Eine Gruppenkopie enthält alle Mitglieder. Neue Kennungen und Passwortdatensätze sind vom Original unabhängig; ein fester lokaler Port wird automatisch gewählt. Kopien bleiben getrennt. Skriptdateien werden weiterhin über dieselben gespeicherten Pfade verwendet und nicht dupliziert. Das Löschen einer Kopie entfernt weder das Original noch Skriptdateien.

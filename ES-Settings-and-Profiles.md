@@ -79,3 +79,10 @@ UO.LimitMove(2000) limita la distancia desde el inicio hasta el destino, no la l
 ## Ping y mensajes de error
 
 Ping indica el método: respuesta del juego, ICMP o TCP. Compara valores del mismo método. Una conexión directa de Manager no se clasifica como proxy; las rutas proxy reales no se eluden. Manager no puede eliminar la latencia del servidor o la red. Los errores indican causa y posible solución en el idioma elegido; los diagnósticos técnicos del compilador siguen disponibles.
+<!-- MANAGER-COPY-CONTROLS -->
+
+## Copiar perfiles y grupos
+
+El botón + junto a Grupos crea un grupo. Su menú ⋯ añade perfiles, conecta o desconecta todo el grupo seleccionado y permite renombrarlo, copiarlo o eliminarlo. El menú ⋯ de la ficha del personaje copia o elimina el perfil.
+
+Una copia conserva la conexión, el proxy, los módulos y el conjunto de scripts guardado: rutas, orden e inicio automático. Copiar un grupo incluye todos sus perfiles. Los nuevos identificadores y registros de contraseña son independientes; un puerto local fijo pasa a la selección automática. Las copias permanecen desconectadas. Los archivos de código se comparten mediante las rutas guardadas y no se duplican. Eliminar una copia conserva el original y los archivos de scripts.

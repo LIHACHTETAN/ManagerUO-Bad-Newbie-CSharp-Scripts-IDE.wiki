@@ -79,3 +79,10 @@ UO.LimitMove(2000) limits start-to-destination distance, not route length. Formu
 ## Ping and error messages
 
 Ping identifies its measurement method: game response, ICMP or TCP. Compare values using the same method. A direct Manager connection is not classified as a proxy; real proxy routes are not bypassed. Manager cannot remove server or network latency. Error messages provide a reason and an available remedy in the selected interface language; technical compiler diagnostics remain available to locate the exact problem.
+<!-- MANAGER-COPY-CONTROLS -->
+
+## Copying profiles and groups
+
+The + button beside Groups creates a group. Its ⋯ menu adds profiles, connects or disconnects the entire selected group, and renames, copies or deletes the group. The character card’s ⋯ menu copies or deletes its profile.
+
+A profile copy preserves connection and proxy settings, modules and the saved script set: paths, order and autostart. A group copy includes all its profiles. New identities and password records are independent of the originals; a fixed local port switches to automatic selection. Copies remain disconnected. Code files are shared through their saved paths: copying a profile does not duplicate script files. Deleting a copy leaves the original and script files intact.
