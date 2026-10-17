@@ -3971,3 +3971,54 @@ public void Set(string name, T value)
 
         }
 ```
+
+<a id="helper-7c10a0538c670815"></a>
+## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CountDirectItems`
+
+Exécute les appels et les modifications d’état indiqués.
+
+**Paramètres:** `int type, int color, int containerId`
+
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2926`.
+
+`public int CountDirectItems(int type, int color, int containerId)`
+
+**Résultat:** `int`.
+
+**Conditions:**
+
+- `MatchesFindIdentity(item, type, color, ignoredTypes)
+                    && MatchesFindContainer(item, containerId, range, false)`
+- `IsGroundFindContainer(containerId)`
+- `MatchesFindMobile(mobile, type, color, range, ignoredTypes)`
+
+**Appels:**
+
+- `Invoke`
+- `State.IgnoreTypeLists.FilterFor`
+- `ResolveFindRange`
+- `MatchesFindIdentity`
+- `MatchesFindContainer`
+- `Math.Max`
+- `IsGroundFindContainer`
+- `MatchesFindMobile`
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+public int CountDirectItems(int type, int color, int containerId) => Invoke(() =>
+        {
+            IgnoreTypeFilter ignoredTypes = State.IgnoreTypeLists.FilterFor(State.SelectedIgnoreList);
+            int range = ResolveFindRange(State.FindDistance);
+            int quantity = 0;
+            foreach (Item item in _world.Items.Values)
+                if (MatchesFindIdentity(item, type, color, ignoredTypes)
+                    && MatchesFindContainer(item, containerId, range, false))
+                    quantity = checked(quantity + Math.Max(1, (int)item.Amount));
+            if (IsGroundFindContainer(containerId))
+                foreach (Mobile mobile in _world.Mobiles.Values)
+                    if (MatchesFindMobile(mobile, type, color, range, ignoredTypes))
+                        quantity = checked(quantity + 1);
+            return quantity;
+        });
+```

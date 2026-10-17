@@ -1422,166 +1422,72 @@ public int Count(InjectionValue type, InjectionValue color, InjectionValue conta
 <a name="uo-countex"></a>
 ## UO.CountEx
 
-[Українська](UO-Topic-search#uo-countex) · [Русский](RU-UO-Topic-search#uo-countex) · [English](EN-UO-Topic-search#uo-countex) · [Deutsch](DE-UO-Topic-search#uo-countex) · [Français](FR-UO-Topic-search#uo-countex) · [Italiano](IT-UO-Topic-search#uo-countex) · [Español](ES-UO-Topic-search#uo-countex) · [繁體中文](ZH-TW-UO-Topic-search#uo-countex) · [日本語](JA-UO-Topic-search#uo-countex) · [한국어](KO-UO-Topic-search#uo-countex)
-
 <a name="uo-countex-c-簽章"></a>
-### C# 簽章
+<a name="uo-countex-參數"></a>
+<a name="uo-countex-傳回值"></a>
+<a name="uo-countex-行為"></a>
+<a name="uo-countex-獨立的-c-腳本"></a>
+<a name="uo-countex-簡單範例"></a>
+<a name="uo-countex-1計算黃金單位---直接腳本"></a>
+<a name="uo-countex-2分別顯示物件的單位和數量---腳本功能"></a>
+<a name="uo-countex-3僅當數量足夠時才繼續---場景類"></a>
+<a name="uo-countex-命令實作"></a>
+<a name="uo-countex-uocountexobjtype-color-container--uocountexanyanyany"></a>
+<a name="uo-countground"></a>
+
+[Українська](UO-Topic-search) · [Русский](RU-UO-Topic-search) · [English](EN-UO-Topic-search) · [Deutsch](DE-UO-Topic-search) · [Français](FR-UO-Topic-search) · [Italiano](IT-UO-Topic-search) · [Español](ES-UO-Topic-search) · [繁體中文](ZH-TW-UO-Topic-search) · [日本語](JA-UO-Topic-search) · [한국어](KO-UO-Topic-search)
+
+[UO.CountEx](ZH-TW-API-UO-CountEx)
+
 
 ```csharp
 int UO.CountEx(object? objType, object? color, object? container);
 ```
 
-執行搜尋並彙總找到的項目的單位。
+計算容器直接內容的物品數量，不搜尋巢狀袋子。地面搜尋也會計入符合條件的角色/NPC，每個算一個。FindDistance、FindVertical 與 Ignore 仍然有效。不會改變 FindItem、FindCount、FindFullQuantity 或 GetFoundItems。
 
-<a name="uo-countex-參數"></a>
-### 參數
+objType 是圖形/type，不是序號；color 是色調。-1 或 0xFFFF 表示任何類型/色調。container 是容器 ID：背包使用 UO.Backpack()，地面使用 UO.Ground()。傳回 int，為 max(1, Amount) 的總和，0 表示沒有符合項目。只計算已收到的內容，不會自動開啟袋子。
 
-- `objType` - 項目的圖形/type（例如0x0EED），而不是serial。 -1 或0xFFFF - 任何type。
-- `color`——項目的色調； -1 或 0xFFFF - 任何顏色。在Count(type)和CountGround(type)中，預設為1。
-- `container` - 在 Count(type,color,container): my 或數字 -1 - 其根所有者的所有項目 self （包括設備和隨附的包）； backpack/serial — 指定容器的內容物是遞歸的； UO.Ground(), 明確的 0/"0", ground 或者 1 — 地面上的物品和移動設備。在 CountEx 數字 -1 和 0xFFFFFFFF 也指地球，具體的 serial - 僅直接內容。 CountEx 接受 backpack 和名字 AddObject;未知名稱會導致腳本錯誤。檢查您收到了什麼 serial 呼叫前：顯式 null 選擇地面而不是遺失容器。
-
-<a name="uo-countex-傳回值"></a>
-### 傳回值
-
-int — 找到的物品的總和 max(1, 數量)；每個手機都會增加1。 0 沒有匹配項。這是單位數，不是堆疊數。 FindItem、FindCount、FindFullQuantity、GetFoundItems同時更新。
-
-<a name="uo-countex-行為"></a>
-### 行為
-
-- Count，帶有一個或兩個參數，搜尋self擁有的物品，包括設備和嵌套包。 CountGround 始終搜尋土地，包括相符的手機，但不包括self。
-- Count(type,顏色,serial) 繞過嵌套袋，CountEx(type,顏色,serial) - 僅直接內容。限制 FindDistance/FindVertical適用於土地； Ignore 適用於找到的物件。
-- 結果取決於已收到的容器中的內容。沒有自動開啟或伺服器請求完整庫存。
-
-<a name="uo-countex-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
-<a name="uo-countex-簡單範例"></a>
-#### 簡單範例
-
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
-
-將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+### 範例
 
 ```csharp
-var result = UO.CountEx(0x0EED, -1, "backpack");
-UO.Print("CountEx: " + Convert.ToString(result));
+int goldUnits = UO.CountEx(0x0EED, -1, UO.Backpack());
+UO.Print(goldUnits.ToString());
 ```
 
-<a name="uo-countex-1計算黃金單位---直接腳本"></a>
-#### 1。計算黃金單位 - 直接腳本
-
-**參數與執行流程：**
-
-- type=0x0EED，顏色=-1。區域－背包；考慮遞歸差異Count/CountEx。
-- 距1000 dast 單位一英尺=1000，而非1。
-
 ```csharp
-var units = UO.CountEx(0x0EED, -1, "backpack");
-UO.Print("Units: " + Convert.ToString(units));
+UO.FindTypeEx(0x0EED, -1, UO.Backpack(), false);
+int previousFoundItem = UO.FindItem();
+int bandages = UO.CountEx(0x0E21, -1, UO.Backpack());
+bool searchPreserved = UO.FindItem() == previousFoundItem;
+UO.Print($"{bandages}; {searchPreserved}");
 ```
 
-<a name="uo-countex-2分別顯示物件的單位和數量---腳本功能"></a>
-#### 2。分別顯示物件的單位和數量 - 腳本功能
-
-**參數與執行流程：**
-
-- FindCount 在 Count 之後、另一次搜尋前立即讀取。
-- 兩堆50產生2物品和100單位。
-
 ```csharp
-return  RunScenario();
- object? RunScenario()
+int units = CountBackpackUnits(0x0EED);
+UO.Print(units.ToString());
+
+int CountBackpackUnits(int graphic)
 {
-    var units = UO.CountEx(0x0EED, -1, "backpack");
-    var items = UO.FindCount();
-    UO.Print(Convert.ToString(items) + " items, " + Convert.ToString(units) + " units");
-    return null;
+    return UO.CountEx(graphic, -1, UO.Backpack());
 }
 ```
 
-<a name="uo-countex-3僅當數量足夠時才繼續---場景類"></a>
-#### 3。僅當數量足夠時才繼續 - 場景類
-
-**參數與執行流程：**
-
-- 100 是本例中的單位閾值。
-- 這是快照檢查，而不是專案預訂。審核和轉移之間的數量可能會發生變化。
-
 ```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
+var counter = new InventoryCounter(UO);
+UO.Print(counter.CountGold().ToString());
+
+class InventoryCounter(ClassicUO.CSharp.CSharpGameApi api)
 {
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var units = UO.CountEx(0x0EED, -1, "backpack");
-        if (Truth(units >= 100))
-        {
-            UO.Print("Enough units known to the client");
-        }
-        else
-        {
-            UO.Print("Not enough known units");
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+    public int CountGold() => api.CountEx(0x0EED, -1, api.Backpack());
 }
 ```
 
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-countex-命令實作"></a>
-### 命令實作
+### 實作
 
-C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
+[`ClassicUOInjectionApiBridge.CountDirectItems`](ZH-TW-Runtime-Helpers-7#helper-7c10a0538c670815) → `MatchesFindIdentity` / `MatchesFindContainer` / `MatchesFindMobile`.
 
-<a name="uo-countex-uocountexobjtype-color-container--uocountexanyanyany"></a>
-#### `UO.CountEx(objType, color, container)` — `UO.CountEx(Any,Any,Any)`
 
-**參數:** `objType` (Any), `color` (Any), `container` (Any)
-
-**結果:** `int` / `Integer`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#helper-fcdccc334718ea55).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](ZH-TW-Runtime-Helpers-0#helper-045e1b40d9b8d484): `bridge.FindType(ResolveType(arguments[0]), Arg(1), StealthContainer(2), -1, false)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::StealthContainer`](ZH-TW-Runtime-Helpers-0#helper-09b9a361f969b594): `StealthContainer(2)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindFullQuantity`](ZH-TW-Runtime-Helpers-E#helper-ed35e022d34774c5): `bridge.FindFullQuantity()`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "countex":
-
-                    bridge.FindType(ResolveType(arguments[0]), Arg(1), StealthContainer(2), -1, false);
-
-                    return new InjectionValue(bridge.FindFullQuantity());
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
-
----
-
-<a name="uo-countground"></a>
 ## UO.CountGround
 
 [Українська](UO-Topic-search#uo-countground) · [Русский](RU-UO-Topic-search#uo-countground) · [English](EN-UO-Topic-search#uo-countground) · [Deutsch](DE-UO-Topic-search#uo-countground) · [Français](FR-UO-Topic-search#uo-countground) · [Italiano](IT-UO-Topic-search#uo-countground) · [Español](ES-UO-Topic-search#uo-countground) · [繁體中文](ZH-TW-UO-Topic-search#uo-countground) · [日本語](JA-UO-Topic-search#uo-countground) · [한국어](KO-UO-Topic-search#uo-countground)

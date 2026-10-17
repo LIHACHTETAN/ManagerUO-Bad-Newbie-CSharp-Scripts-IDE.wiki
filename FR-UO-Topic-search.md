@@ -1422,166 +1422,72 @@ public int Count(InjectionValue type, InjectionValue color, InjectionValue conta
 <a name="uo-countex"></a>
 ## UO.CountEx
 
-[Українська](UO-Topic-search#uo-countex) · [Русский](RU-UO-Topic-search#uo-countex) · [English](EN-UO-Topic-search#uo-countex) · [Deutsch](DE-UO-Topic-search#uo-countex) · [Français](FR-UO-Topic-search#uo-countex) · [Italiano](IT-UO-Topic-search#uo-countex) · [Español](ES-UO-Topic-search#uo-countex) · [繁體中文](ZH-TW-UO-Topic-search#uo-countex) · [日本語](JA-UO-Topic-search#uo-countex) · [한국어](KO-UO-Topic-search#uo-countex)
-
 <a name="uo-countex-signatures-c"></a>
-### Signatures C#
+<a name="uo-countex-paramètres"></a>
+<a name="uo-countex-valeur-de-retour"></a>
+<a name="uo-countex-comportement"></a>
+<a name="uo-countex-scripts-c-autonomes"></a>
+<a name="uo-countex-exemple-simple"></a>
+<a name="uo-countex-1-calculer-les-unités-dor---script-direct"></a>
+<a name="uo-countex-2-afficher-les-unités-et-le-nombre-dobjets-séparément---fonction-de-script"></a>
+<a name="uo-countex-3-continuer-seulement-sil-y-a-suffisamment-de-quantité---classe-de-scénario"></a>
+<a name="uo-countex-implémentation-de-la-commande"></a>
+<a name="uo-countex-uocountexobjtype-color-container--uocountexanyanyany"></a>
+<a name="uo-countground"></a>
+
+[Українська](UO-Topic-search) · [Русский](RU-UO-Topic-search) · [English](EN-UO-Topic-search) · [Deutsch](DE-UO-Topic-search) · [Français](FR-UO-Topic-search) · [Italiano](IT-UO-Topic-search) · [Español](ES-UO-Topic-search) · [繁體中文](ZH-TW-UO-Topic-search) · [日本語](JA-UO-Topic-search) · [한국어](KO-UO-Topic-search)
+
+[UO.CountEx](FR-API-UO-CountEx)
+
 
 ```csharp
 int UO.CountEx(object? objType, object? color, object? container);
 ```
 
-Effectue une recherche et résume les unités des éléments trouvés.
+Compte les unités directement dans le conteneur, sans parcourir les sacs imbriqués. Au sol, les personnages/PNJ correspondants comptent aussi chacun pour une unité. FindDistance, FindVertical et Ignore restent actifs. FindItem, FindCount, FindFullQuantity et GetFoundItems restent inchangés.
 
-<a name="uo-countex-paramètres"></a>
-### Paramètres
+objType est le graphisme/type, pas le numéro de série ; color est la teinte. -1 ou 0xFFFF accepte tout type/teinte. container est l’ID du conteneur : UO.Backpack() pour le sac à dos, UO.Ground() pour le sol. Retour int : somme de max(1, Amount), 0 sans résultat. Seuls les contenus déjà reçus sont comptés ; les sacs ne sont pas ouverts automatiquement.
 
-- `objType` - Graphique/type d'un élément (par exemple 0x0EED), pas serial. -1 ou 0xFFFF - n'importe quel type.
-- `color` — Teinte de l'élément ; -1 ou 0xFFFF - n'importe quelle couleur. Dans Count(type) et CountGround(type), la valeur par défaut est 1.
-- `container` - Dans Count(type,color,container) : my ou numérique -1 - tous les éléments dont le propriétaire racine est self (y compris l'équipement et les sacs imbriqués) ; backpack/serial — le contenu du conteneur spécifié est récursif ; UO.Ground(), explicite 0/"0", ground ou 1 - objets et Mobile au sol. Dans CountEx, les numériques -1 et 0xFFFFFFFF signifient également le sol, mais le concret serial ne signifie que le contenu direct. CountEx prend backpack et nomme AddObject ; un nom inconnu provoque une erreur de script. Vérifiez le serial résultant avant d'appeler : un null explicite sélectionne le sol plutôt que le conteneur manquant.
-
-<a name="uo-countex-valeur-de-retour"></a>
-### Valeur de retour
-
-int — somme max(1, Montant) des éléments trouvés ; Chaque mobile ajoute 1. 0 aucune correspondance. Il s'agit du nombre d'unités et non du nombre de piles. FindItem, FindCount, FindFullQuantity et GetFoundItems sont mis à jour en même temps.
-
-<a name="uo-countex-comportement"></a>
-### Comportement
-
-- Count, avec un ou deux arguments, recherche les éléments appartenant à self, y compris l'équipement et les sacs imbriqués. CountGround recherche toujours un terrain, y compris les mobiles correspondants, mais excluant self.
-- Count(type,color,serial) contourne les sacs imbriqués, CountEx(type,color,serial) - uniquement le contenu direct. Les contraintes FindDistance/FindVertical s'appliquent au terrain ; Ignore s'applique aux objets trouvés.
-- Le résultat dépend du contenu des conteneurs déjà reçus. Il n’y a pas d’ouverture automatique ni de demande de serveur pour un inventaire complet.
-
-<a name="uo-countex-scripts-c-autonomes"></a>
-### Scripts C# autonomes
-
-Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
-
-<a name="uo-countex-exemple-simple"></a>
-#### Exemple simple
-
-Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
-
-Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+### Exemples
 
 ```csharp
-var result = UO.CountEx(0x0EED, -1, "backpack");
-UO.Print("CountEx: " + Convert.ToString(result));
+int goldUnits = UO.CountEx(0x0EED, -1, UO.Backpack());
+UO.Print(goldUnits.ToString());
 ```
 
-<a name="uo-countex-1-calculer-les-unités-dor---script-direct"></a>
-#### 1. Calculer les unités d'or - script direct
-
-**Paramètres et déroulement de l’exécution :**
-
-- type=0x0EED, couleur=-1. Zone - sac à dos ; considérons la différence de récursivité Count/CountEx.
-- Un pied de 1000 dast unités = 1000, pas 1.
-
 ```csharp
-var units = UO.CountEx(0x0EED, -1, "backpack");
-UO.Print("Units: " + Convert.ToString(units));
+UO.FindTypeEx(0x0EED, -1, UO.Backpack(), false);
+int previousFoundItem = UO.FindItem();
+int bandages = UO.CountEx(0x0E21, -1, UO.Backpack());
+bool searchPreserved = UO.FindItem() == previousFoundItem;
+UO.Print($"{bandages}; {searchPreserved}");
 ```
 
-<a name="uo-countex-2-afficher-les-unités-et-le-nombre-dobjets-séparément---fonction-de-script"></a>
-#### 2. Afficher les unités et le nombre d'objets séparément - Fonction de script
-
-**Paramètres et déroulement de l’exécution :**
-
-- FindCount est lu immédiatement après Count, avant une autre recherche.
-- Deux piles de 50 donnent des objets 2 et des unités 100.
-
 ```csharp
-return  RunScenario();
- object? RunScenario()
+int units = CountBackpackUnits(0x0EED);
+UO.Print(units.ToString());
+
+int CountBackpackUnits(int graphic)
 {
-    var units = UO.CountEx(0x0EED, -1, "backpack");
-    var items = UO.FindCount();
-    UO.Print(Convert.ToString(items) + " items, " + Convert.ToString(units) + " units");
-    return null;
+    return UO.CountEx(graphic, -1, UO.Backpack());
 }
 ```
 
-<a name="uo-countex-3-continuer-seulement-sil-y-a-suffisamment-de-quantité---classe-de-scénario"></a>
-#### 3. Continuer seulement s'il y a suffisamment de quantité - classe de scénario
-
-**Paramètres et déroulement de l’exécution :**
-
-- 100 est le seuil d'unités dans cet exemple.
-- Il s'agit d'une vérification instantanée et non d'une réservation d'articles. Les quantités peuvent changer entre la révision et le transfert.
-
 ```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
+var counter = new InventoryCounter(UO);
+UO.Print(counter.CountGold().ToString());
+
+class InventoryCounter(ClassicUO.CSharp.CSharpGameApi api)
 {
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var units = UO.CountEx(0x0EED, -1, "backpack");
-        if (Truth(units >= 100))
-        {
-            UO.Print("Enough units known to the client");
-        }
-        else
-        {
-            UO.Print("Not enough known units");
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+    public int CountGold() => api.CountEx(0x0EED, -1, api.Backpack());
 }
 ```
 
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-countex-implémentation-de-la-commande"></a>
-### Implémentation de la commande
+### Implémentation
 
-C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
+[`ClassicUOInjectionApiBridge.CountDirectItems`](FR-Runtime-Helpers-7#helper-7c10a0538c670815) → `MatchesFindIdentity` / `MatchesFindContainer` / `MatchesFindMobile`.
 
-<a name="uo-countex-uocountexobjtype-color-container--uocountexanyanyany"></a>
-#### `UO.CountEx(objType, color, container)` — `UO.CountEx(Any,Any,Any)`
 
-**Paramètres:** `objType` (Any), `color` (Any), `container` (Any)
-
-**Résultat:** `int` / `Integer`.
-
-**Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-F#helper-fcdccc334718ea55).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](FR-Runtime-Helpers-0#helper-045e1b40d9b8d484): `bridge.FindType(ResolveType(arguments[0]), Arg(1), StealthContainer(2), -1, false)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](FR-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::StealthContainer`](FR-Runtime-Helpers-0#helper-09b9a361f969b594): `StealthContainer(2)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindFullQuantity`](FR-Runtime-Helpers-E#helper-ed35e022d34774c5): `bridge.FindFullQuantity()`.
-
-Code interne de l’implémentation ; ce n’est pas un script autonome.
-
-```csharp INTERNALIMPLEMENTATION
-case "countex":
-
-                    bridge.FindType(ResolveType(arguments[0]), Arg(1), StealthContainer(2), -1, false);
-
-                    return new InjectionValue(bridge.FindFullQuantity());
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
-
----
-
-<a name="uo-countground"></a>
 ## UO.CountGround
 
 [Українська](UO-Topic-search#uo-countground) · [Русский](RU-UO-Topic-search#uo-countground) · [English](EN-UO-Topic-search#uo-countground) · [Deutsch](DE-UO-Topic-search#uo-countground) · [Français](FR-UO-Topic-search#uo-countground) · [Italiano](IT-UO-Topic-search#uo-countground) · [Español](ES-UO-Topic-search#uo-countground) · [繁體中文](ZH-TW-UO-Topic-search#uo-countground) · [日本語](JA-UO-Topic-search#uo-countground) · [한국어](KO-UO-Topic-search#uo-countground)
