@@ -53,3 +53,17 @@ Aktive Profilsitzungen zuerst beenden. Manager verhindert das Löschen laufender
 Der Standardordner Game Manager neben Manager enthält Profile, Einstellungen, Layouts, WebView2-Daten und neue Zugangsdaten. Credentials speichert mit Windows DPAPI verschlüsselte Passwörter. Ein anderer Windows-Benutzer oder Computer erfordert erneute Eingabe. Frühere Windows Credential Manager-Einträge bleiben bis zum Ersetzen lesbar.
 
 [Befehlsmodi und Offline-IDE](DE-Command-Modes-and-Offline-IDE)
+
+## FPS und saubere Bilder
+
+Das über Manager geöffnete Spielfenster verwendet die gewählte FPS-Grenze ohne zusätzliche Pause nach jedem Bild. Stellen Sie die FPS in den Clientoptionen ein und drücken Sie Apply. Die FPS-Reduzierung bei inaktivem Fenster ist eine eigene Option. Der gewählte Wert ist eine Obergrenze; die tatsächliche Leistung hängt von Szene, Computer und Grafiktreiber ab.
+
+Die Farb-, Tiefen- und Schablonenpuffer der Welt werden vor jedem Bild gelöscht. Dadurch bleiben nach Kamerabewegungen keine alten Schatten oder Bildspuren in freigelegten Bereichen zurück. Das Schließen des Spielfensters erhält Sitzung und laufende Skripte.
+
+## Gespeicherte Skriptsätze
+
+Gespeicherte Dateien bleiben vor dem Verbinden und nach einem Neustart von Manager in der Hauptliste sichtbar. Die Kennzeichnung als gespeicherter Satz bedeutet, dass die Datei gespeichert, aber in der aktuellen Sitzung nicht geladen ist; dies ist kein Ausführungsstatus. Geladene Dateien zeigen ihren tatsächlichen Sitzungsstatus ohne doppelte Zeilen.
+
+Nach dem Verbinden lädt die Ladeschaltfläche den gespeicherten Satz in die bestehende Sitzung, ohne seine Prozeduren automatisch auszuführen. Dateireihenfolge und Autostart-Einstellungen bleiben erhalten. Autostart gilt bei einer neuen Anmeldung, nicht allein beim Öffnen oder Neustart von Manager.
+
+Das Entladen einer Datei aus der Sitzung entfernt sie nicht aus dem gespeicherten Satz. Um sie künftig nicht mehr zu laden, entfernen Sie sie im Satzeditor und speichern die Änderung.

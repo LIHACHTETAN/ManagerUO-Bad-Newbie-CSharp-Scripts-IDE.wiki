@@ -53,3 +53,17 @@ Detenga primero las sesiones activas. Manager impide eliminar perfiles o grupos 
 La carpeta Game Manager junto a Manager contiene perfiles, ajustes, diseños, datos WebView2 y credenciales nuevas. Credentials guarda contraseñas cifradas con Windows DPAPI. Otro usuario Windows u ordenador requiere introducirlas de nuevo. Las entradas anteriores de Windows Credential Manager siguen disponibles hasta sustituirlas.
 
 [Modos de comandos e IDE sin conexión](ES-Command-Modes-and-Offline-IDE)
+
+## FPS e imágenes sin rastros
+
+La ventana de juego abierta desde Manager utiliza el límite de FPS elegido sin una pausa adicional después de cada fotograma. Ajusta los FPS en las opciones del cliente y pulsa Apply. La reducción de FPS con la ventana inactiva es una opción independiente. El número elegido es un máximo; el rendimiento real depende de la escena, del equipo y del controlador gráfico.
+
+Los búferes de color, profundidad y esténcil del mundo se limpian antes de cada fotograma. Esto evita que queden sombras antiguas y rastros en zonas descubiertas después de mover la cámara. Cerrar la ventana de juego conserva la sesión y los scripts en ejecución.
+
+## Conjuntos de scripts guardados
+
+Los archivos guardados siguen visibles en la lista principal de Manager antes de conectar y después de reiniciarlo. La etiqueta de conjunto guardado indica que el archivo está almacenado pero no cargado en la sesión actual; no es un estado de ejecución. Los archivos cargados muestran su estado real sin filas duplicadas.
+
+Tras conectar, el botón de carga añade el conjunto guardado a la sesión actual sin ejecutar automáticamente sus procedimientos. Se conservan el orden de los archivos y las opciones de inicio automático. El inicio automático se aplica al iniciar una nueva sesión de juego, no al abrir o reiniciar Manager.
+
+Descargar un archivo de la sesión no lo elimina del conjunto guardado. Para excluirlo de cargas futuras, elimínalo en el editor del conjunto y guarda el cambio.

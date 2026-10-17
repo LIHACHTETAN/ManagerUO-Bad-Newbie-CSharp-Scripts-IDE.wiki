@@ -53,3 +53,17 @@ Stop active profile sessions first. Manager rejects deletion of a profile or gro
 The default Game Manager folder beside Manager contains profiles, settings, layouts, WebView2 data and new credentials. Credentials stores Windows DPAPI encrypted passwords; another Windows user or computer requires entering passwords again. Previous Windows Credential Manager entries remain readable until replaced.
 
 [Command modes and offline IDE](EN-Command-Modes-and-Offline-IDE)
+
+## FPS and clean frames
+
+The game window opened through Manager uses the selected FPS limit without an additional pause after each frame. Set FPS in client options and press Apply. Reducing FPS while inactive is a separate option. The selected number is a ceiling; actual performance depends on the scene, computer and graphics driver.
+
+The world colour, depth and stencil buffers are cleared before each frame. This prevents previous shadows and image trails remaining in uncovered areas after camera movement. Closing the game window preserves the session and running scripts.
+
+## Saved script sets
+
+Saved files remain visible in the main Manager list before connecting and after restarting Manager. The saved-set label means the file is stored but not loaded in the current session; it is not an execution state. Loaded files show their actual session state without duplicate rows.
+
+Once connected, Load adds the saved set to the current session without automatically running its procedures. File order and autostart flags are preserved. Autostart applies on a new login, not merely when Manager opens or restarts.
+
+Unloading a file from the session does not delete it from the saved set. To remove it from future loads, remove it in the set editor and save the change.
