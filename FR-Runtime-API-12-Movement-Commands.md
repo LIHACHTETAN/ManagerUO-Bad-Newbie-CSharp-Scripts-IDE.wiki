@@ -292,3 +292,5 @@ Demande une étape dans la file d'attente ; le formulaire complémentaire peut 
 [Bateaux](FR-UO-Topic-boats)
 
 Demande au bateau de s'arrêter.
+
+[UO.LimitMove](FR-API-UO-LimitMove) — Limite de distance du déplacement. UO.LimitMove limite la distance à la destination : 2000 par défaut, zéro sans limite. Les limites cachées de 4096 pas/nœuds et 10000 nœuds sont supprimées. Le travail se déroule par tranches interruptibles. GetPathArray respecte le seuil d’endurance moveThroughNPC et moveOpenDoor.

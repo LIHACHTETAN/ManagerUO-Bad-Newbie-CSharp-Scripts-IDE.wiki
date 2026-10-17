@@ -2,6 +2,9 @@
 
 # Игровой API UO: алфавитный указатель
 
+[UO.LimitMove](RU-API-UO-LimitMove) — Предел дальности движения.
+
+
 [Главная](RU-Home) · [C#](RU-CSharp-Language-Manual) · [IDE](RU-CSharp-IDE) · [UO API](RU-UO-API-by-Topic) · [A–Z](RU-Runtime-API-Alphabetical-Index) · [Примеры](RU-Examples-and-Recipes) · [Языки](RU-Languages)
 
 Все зарегистрированные C#-имена представлены отдельными карточками. Регистр имени в C# значим; сигнатура и допустимые значения приведены в карточке.

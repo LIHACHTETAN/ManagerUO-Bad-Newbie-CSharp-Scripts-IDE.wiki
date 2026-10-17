@@ -64,7 +64,7 @@ int 1 - チェックの最後に、キャラクターは、チャレンジ前に
 - サーバー障害 DenyWalk または新しい障害物により、ステップのキューを完了した後、現在の位置からの再計算が要求されます。繰り返しの数と再計算の頻度は制限されています。どのパスも 0 で移動を終了することはできません。
 - ルートは、それを開始したプロシージャに属します。その緊急停止により、残りの自動パスがキャンセルされます。別の実行またはユーザーがすでにルートを置き換えている場合、前の所有者をキャンセルしても新しいルートには影響しません。すでに送信されたステップは呼び出されません。
 - SetBadLocation と SetBadObject は、ルートの開始時に現在のランタイムの禁止事項のスナップショットとして使用されます。これらは内部の再計算中に保存されます。リストを変更またはクリアすると、すでに進行中のルートが上書きされるのではなく、次のルートに影響します。
-- リクエストを受け入れた後、呼び出しはスクリプト スレッドで待機します。初期検索と再計算はゲーム ストリーム上でチャンク単位で実行されます。最大 32 ノード拡張とチャンクあたり約 1 ミリ秒のソフト バジェットです。 1 回の複雑な細胞チェックやカード読み取りでは、この予算を超える場合があります。部分の間では、クライアントは更新を続けます。合計検索制限は 10000 ノードのままです。
+- UO.LimitMove は目的地の距離を制限します。初期値 2000、0 は無制限です。4096 ステップ／ノード、10000 ノードの隠れた上限はありません。処理は分割され停止できます。GetPathArray は moveThroughNPC のスタミナ閾値と moveOpenDoor を使います。
 - タイムアウトはリクエストが受け入れられた後にカウントされ、その後の検索と再計算の部分が含まれます。 stopOnStuck は、実行中の検索を文字のスタックとはみなしません。計画が完了すると、位置の変更は再度考慮されません。最後の 1/0 は、パスの準備状況だけでなく、実際の座標をチェックします。
 - 結果にはクライアントのローカル位置が考慮されます。その後のサーバー修正はまだ可能です。異なるルーチンから競合する移動コマンドを実行すると、キャラクターの全体的なルートが変更されます。
 - 設定 moveCheckStamina、moveExitOnDisconnect、moveOpenDoor、moveThroughCorner、moveThroughNPC、moveHeuristicMult、moveTurnCost、moveBetweenTwoCorners はパフォーマンスに影響します。明示的な avoidMobiles/openDoors は、この呼び出しに対応する値をオーバーライドします。
@@ -542,233 +542,10 @@ case "opendoor": bridge.OpenDoor(); break;
 <a name="uo-pmove"></a>
 ## UO.PMove
 
-[Українська](UO-Topic-movement-Part-2#uo-pmove) · [Русский](RU-UO-Topic-movement-Part-2#uo-pmove) · [English](EN-UO-Topic-movement-Part-2#uo-pmove) · [Deutsch](DE-UO-Topic-movement-Part-2#uo-pmove) · [Français](FR-UO-Topic-movement-Part-2#uo-pmove) · [Italiano](IT-UO-Topic-movement-Part-2#uo-pmove) · [Español](ES-UO-Topic-movement-Part-2#uo-pmove) · [繁體中文](ZH-TW-UO-Topic-movement-Part-2#uo-pmove) · [日本語](JA-UO-Topic-movement-Part-2#uo-pmove) · [한국어](KO-UO-Topic-movement-Part-2#uo-pmove)
+PMove は経路探索と移動の終了を待ちます。XY 形式は正確な XY、XYZ は指定高度も要求します。戻り値は void なので実際の座標を比較してください。数値結果には NewMoveXY または MoveXYZ を使用します。暗黙の 30 秒制限はありません。
 
-<a name="uo-pmove-c-のシグネチャ"></a>
-### C# のシグネチャ
+[UO.PMove](JA-API-UO-PMove)
 
-```csharp
-void UO.PMove(object? targetX, object? targetY);
-void UO.PMove(object? x, object? y, object? z);
-```
-
-30 秒の制限付きで、個別のキーステップを介した X/Y への互換性のある移動コマンド。
-
-<a name="uo-pmove-引数"></a>
-### 引数
-
-- `targetX` — ターゲットワールド X。
-- `x` — ターゲットワールド X。
-- `targetY` — ターゲットワールド Y。
-- `y` — ターゲットワールド Y。
-- `z` — 互換性のある 3 番目の引数は受け入れられますが、無視されます。高さを制御するには、MoveXYZ を使用します。
-
-<a name="uo-pmove-戻り値"></a>
-### 戻り値
-
-void - 戻り値はありません。別の回線で電話してください。 true/false や歩数ではありません。
-
-<a name="uo-pmove-動作"></a>
-### 動作
-
-- これは、迂回路を完全に探索することなく、試行間に 75 ミリ秒の一時停止を挟んでターゲットに向かう単純な動きです。障害物のある新しいシナリオの場合は、NewMoveXY を使用します。
-- 30 秒以内に正確な X/Y に到達しない場合、メッセージが表示されます。結果 void からは成功を得ることができません。座標を比較します。
-- MoveOff はこのコマンドの主要なステップを無効にし、MoveOn は再び有効にします。 PMove はモーションをオフにしても、制限まで待つことができます。
-
-<a name="uo-pmove-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-pmove-簡単な例"></a>
-#### 簡単な例
-
-このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
-
-コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
-
-```csharp
-UO.Print("Calling UO.PMove");
-UO.PMove((UO.GetX() + 1), UO.GetY());
-```
-
-<a name="uo-pmove-1次のセルを渡す---直接スクリプト"></a>
-#### 1。次のセルを渡す - 直接スクリプト
-
-**引数と実行の流れ：**
-
-- x/y は宛先を指定します。 MoveOn は主要なステップを有効にします。
-- PMove は数値を返しません。位置は個別に読み取られます。
-
-```csharp
-var x = UO.GetX() + 1;
-var y = UO.GetY();
-UO.MoveOn();
-UO.PMove(x, y);
-UO.Print("X=" + Convert.ToString(UO.GetX()));
-```
-
-<a name="uo-pmove-2座標による結果の確認---スクリプト関数"></a>
-#### 2。座標による結果の確認 - スクリプト関数
-
-**引数と実行の流れ：**
-
-- 1445/1690 をアクセス可能なポイントに置き換えます。
-- チェックでは両方の座標が比較されます。ユニットはUO.PMove(...)の場合には適していません。
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    var x = 1445;
-    var y = 1690;
-    UO.PMove(x, y);
-    if (Truth(UO.GetX() == x) && Truth(UO.GetY() == y))
-    {
-        UO.Print("Exact XY reached");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-pmove-3第三引数と互換性のある形式はスクリプトクラスです"></a>
-#### 3。第三引数と互換性のある形式はスクリプトクラスです
-
-**引数と実行の流れ：**
-
-- X/Y は現在のものと一致するため、移動する必要はありません。
-- z=20 は無視され、最上階には上がりません。このためには、実際の階段ポイントを備えた MoveXYZ が必要です。
-
-<a name="uo-pmove-標準走行速度"></a>
-### 標準走行速度
-
-最小ステップ間隔: ウォーキング - ウォーキング 400 ミリ秒、ランニング 200 ミリ秒。乗車 - ウォーキング 200 ミリ秒、ランニング 100 ミリ秒。
-
-これらは標準的なクライアント制限であり、シャードに対して自動的に定義される設定ではありません。サーバーの速度とフライト モードは個別にカウントされます。スクリプト タイマーは動作を遅くする可能性がありますが、これらの制限は軽減されません。
-
-ステップ、ルート、Follow、マウス/キー コントロール、マップはキャラクターの共有キューを使用します。サーバーによるルートの置き換え、方向転換、または位置の調整では、ステップ要求後の残りの一時停止はキャンセルされません。遅延の後は、ドロップされたフレームを補うための高速バーストはありません。確認を待っていたり、障害物があったり、コミュニケーションが不十分だったりすると、動きが遅くなる可能性があります。
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.PMove(UO.GetX(), UO.GetY(), 20);
-        UO.Print("Actual Z=" + Convert.ToString(UO.GetZ()));
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-pmove-コマンドの実装"></a>
-### コマンドの実装
-
-C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
-
-<a name="uo-pmove-uopmovetargetx-targety--uopmoveintegerinteger"></a>
-#### `UO.PMove(targetX, targetY)` — `UO.PMove(Integer,Integer)`
-
-**引数:** `targetX` (Integer), `targetY` (Integer)
-
-**結果:** `void` / `Unit`.
-
-**呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.PMove`](JA-Runtime-Helpers-B#helper-b8fb8f0fb20060e6).
-- [`InjectionScript.Runtime.InjectionApiUO.GetX`](JA-Runtime-Helpers-3#helper-387ce7e60dc28bc5): `GetX()`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetY`](JA-Runtime-Helpers-2#helper-20df63e0a5a77e91): `GetY()`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetDirection`](JA-Runtime-Helpers-0#helper-04f42cc1669b6a15): `GetDirection(currentX, currentY, targetX, targetY)`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetKey`](JA-Runtime-Helpers-F#helper-fbbd6498d44d9eb1): `GetKey(direction)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MakeStepByKey`](JA-Runtime-Helpers-1#helper-16b67e3d709cd26b): `bridge.MakeStepByKey(key)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](JA-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(75)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("PMove stopped: destination was not reached in 30 seconds.")`.
-
-内部実装のコードです。単独のスクリプトとして実行できません。
-
-```csharp INTERNALIMPLEMENTATION
-public void PMove(int targetX, int targetY)
-
-        {
-
-            var currentX = GetX();
-
-            var currentY = GetY();
-
-            var timeout = timeSource.Now.AddSeconds(30);
-
-
-
-            while ((targetX != currentX || targetY != currentY) && timeSource.Now < timeout)
-
-            {
-
-                var direction = GetDirection(currentX, currentY, targetX, targetY);
-
-                var key = GetKey(direction);
-
-
-
-                bridge.MakeStepByKey(key);
-
-                bridge.Wait(75);
-
-
-
-                currentX = GetX();
-
-                currentY = GetY();
-
-            }
-
-
-
-            if (targetX != currentX || targetY != currentY)
-
-                SystemMessage("PMove stopped: destination was not reached in 30 seconds.");
-
-        }
-```
-
-<a name="uo-pmove-uopmovex-y-z--uopmoveintegerintegerinteger"></a>
-#### `UO.PMove(x, y, z)` — `UO.PMove(Integer,Integer,Integer)`
-
-**引数:** `x` (Integer), `y` (Integer), `z` (Integer)
-
-**結果:** `void` / `Unit`.
-
-**呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.PMove`](JA-Runtime-Helpers-1#helper-1c25310a89145870).
-- [`InjectionScript.Runtime.InjectionApiUO.PMove`](JA-Runtime-Helpers-B#helper-b8fb8f0fb20060e6): `PMove(x, y)`.
-
-内部実装のコードです。単独のスクリプトとして実行できません。
-
-```csharp INTERNALIMPLEMENTATION
-public void PMove(int x, int y, int z) => PMove(x, y);
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
-
----
-
-<a name="uo-predicteddirection"></a>
 ## UO.PredictedDirection
 
 [Українська](UO-Topic-movement-Part-2#uo-predicteddirection) · [Русский](RU-UO-Topic-movement-Part-2#uo-predicteddirection) · [English](EN-UO-Topic-movement-Part-2#uo-predicteddirection) · [Deutsch](DE-UO-Topic-movement-Part-2#uo-predicteddirection) · [Français](FR-UO-Topic-movement-Part-2#uo-predicteddirection) · [Italiano](IT-UO-Topic-movement-Part-2#uo-predicteddirection) · [Español](ES-UO-Topic-movement-Part-2#uo-predicteddirection) · [繁體中文](ZH-TW-UO-Topic-movement-Part-2#uo-predicteddirection) · [日本語](JA-UO-Topic-movement-Part-2#uo-predicteddirection) · [한국어](KO-UO-Topic-movement-Part-2#uo-predicteddirection)
@@ -3583,7 +3360,7 @@ dynamic UO.moveThroughNPC(object? value);
 <a name="uo-movethroughnpc-引数"></a>
 ### 引数
 
-- `value` — オプションの新しい値。整数 >=0、負の場合は 0;肯定的な場合はその試みが許可されます。明示的な avoidMobiles は、単一呼び出しの逆制約を指定します。
+- 数値のスタミナ閾値です。現在の Stamina >= 閾値のときキャラクター通過を試行できます。初期値 1000。0 はスタミナによらず試行を許可します。サーバーは移動を拒否できます。
 
 <a name="uo-movethroughnpc-戻り値"></a>
 ### 戻り値
@@ -3595,7 +3372,7 @@ int は現在格納されている値です。引数なしの場合は読み取�
 
 - 設定は実行時の状態に保存され、起動時に対応するコマンドによって使用されます。この変更によって、すでに構築されているパスが自動的に上書きされることはありません。
 - 正常終了の場合は元の値を返す場合を示します。クラッシュ後、次の回復行は実行されません。
-- デフォルトは1000です。値 0 は、ロードされたキャラクターを障害物として保存します。値 >0 は、それらを通過する試みを許可します。これは耐久性のしきい値ではありません。値 1 と 1000 には同じレジームが含まれます。サーバーへのアクセス禁止は引き続き有効です。
+- 数値のスタミナ閾値です。現在の Stamina >= 閾値のときキャラクター通過を試行できます。初期値 1000。0 はスタミナによらず試行を許可します。サーバーは移動を拒否できます。
 - 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
 
 <a name="uo-movethroughnpc-単独で実行できる-c-スクリプト"></a>
@@ -3887,3 +3664,5 @@ case "moveturncost": if (arguments.Length > 0) state.MoveTurnCost = Math.Max(0, 
 ```
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+[UO.LimitMove](JA-API-UO-LimitMove) — 移動距離の上限. UO.LimitMove は目的地の距離を制限します。初期値 2000、0 は無制限です。4096 ステップ／ノード、10000 ノードの隠れた上限はありません。処理は分割され停止できます。GetPathArray は moveThroughNPC のスタミナ閾値と moveOpenDoor を使います。

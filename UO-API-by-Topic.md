@@ -2,6 +2,9 @@
 
 # Команди UO за групами
 
+[UO.LimitMove](API-UO-LimitMove) — Межа дальності руху.
+
+
 [Головна](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [Команди UO](UO-API-by-Topic) · [За абеткою](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Мови](Languages)
 
 Виберіть групу за тим, що хочете зробити в грі. На сторінці групи є перелік команд і короткі приклади; у повному описі команди — параметри, результат та кілька готових скриптів. Основи мови й стандартні засоби без `UO.` описано в розділі [C#](CSharp-Language-Manual).

@@ -60,3 +60,5 @@ Devuelve el directorio del perfil del cliente actual.
 [Habilidades](ES-UO-Topic-skills)
 
 Crea o elimina una flecha local a las coordenadas. Ayuda a marcar el lugar de regreso. No activa la habilidad de Rastreo, no busca criaturas y no mueve al personaje.
+
+[UO.LimitMove](ES-API-UO-LimitMove) — Límite de distancia de movimiento. UO.LimitMove controla la distancia al destino: 2000 por defecto, cero sin límite. No hay límites ocultos de 4096 pasos/nodos o 10000 nodos. El trabajo se divide en partes cancelables. GetPathArray respeta el umbral de resistencia moveThroughNPC y moveOpenDoor.

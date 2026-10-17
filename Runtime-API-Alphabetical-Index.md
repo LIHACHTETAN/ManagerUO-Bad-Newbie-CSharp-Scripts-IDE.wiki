@@ -2,6 +2,9 @@
 
 # Ігровий API UO: алфавітний покажчик
 
+[UO.LimitMove](API-UO-LimitMove) — Межа дальності руху.
+
+
 [додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
 Усі зареєстровані C#-імена представлені окремими картками. Реєстр імені в C# значущий; сигнатура та допустимі значення наведені у картці.

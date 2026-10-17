@@ -60,3 +60,5 @@ Returns the current client profile directory.
 [Skills](EN-UO-Topic-skills)
 
 Creates or removes a local arrow to coordinates. Helps mark the place of return. Does not trigger the Tracking skill, does not search for creatures, and does not move the character.
+
+[UO.LimitMove](EN-API-UO-LimitMove) — Movement distance limit. UO.LimitMove controls destination distance: default 2000, zero unlimited. There are no hidden 4096-step/node or 10000-node caps. Work is sliced and can be stopped. GetPathArray respects the numeric moveThroughNPC stamina threshold and moveOpenDoor.

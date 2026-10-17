@@ -2,6 +2,9 @@
 
 # UO API トピック別
 
+[UO.LimitMove](JA-API-UO-LimitMove) — 移動距離の上限.
+
+
 [家](JA-Home) · [C#](JA-CSharp-Language-Manual) · [IDE](JA-CSharp-IDE) · [UO API](JA-UO-API-by-Topic) · [A–Z](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes) · [Languages](JA-Languages)
 
 オブジェクトまたはアクションを選択します。チームへの各リンクでは、その唯一の完全なカードが表示されます。 `UO.` のない組み込み関数は [C#](JA-CSharp-Language-Manual) ​​セクションにあります。

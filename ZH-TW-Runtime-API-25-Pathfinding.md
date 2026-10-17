@@ -60,3 +60,5 @@
 [技能](ZH-TW-UO-Topic-skills)
 
 建立或刪除指向座標的局部箭頭。幫助標記返回地點。不觸發追蹤技能，不搜尋生物，也不移動角色。
+
+[UO.LimitMove](ZH-TW-API-UO-LimitMove) — 移動距離上限. UO.LimitMove 控制目的地距離：預設 2000，0 無限制。沒有隱藏的 4096 步／節點或 10000 節點上限。工作分批執行並可停止。GetPathArray 會套用 moveThroughNPC 的體力門檻與 moveOpenDoor。

@@ -292,3 +292,5 @@ Hat レイヤーからの項目の削除を要求します。
 [ボート](JA-UO-Topic-boats)
 
 ボートに動きを止めるよう要求します。
+
+[UO.LimitMove](JA-API-UO-LimitMove) — 移動距離の上限. UO.LimitMove は目的地の距離を制限します。初期値 2000、0 は無制限です。4096 ステップ／ノード、10000 ノードの隠れた上限はありません。処理は分割され停止できます。GetPathArray は moveThroughNPC のスタミナ閾値と moveOpenDoor を使います。

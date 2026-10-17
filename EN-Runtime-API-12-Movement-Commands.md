@@ -292,3 +292,5 @@ Requests one step through the queue; the additional form may wait for the queue 
 [Boats](EN-UO-Topic-boats)
 
 Requests the boat to stop moving.
+
+[UO.LimitMove](EN-API-UO-LimitMove) — Movement distance limit. UO.LimitMove controls destination distance: default 2000, zero unlimited. There are no hidden 4096-step/node or 10000-node caps. Work is sliced and can be stopped. GetPathArray respects the numeric moveThroughNPC stamina threshold and moveOpenDoor.

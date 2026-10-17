@@ -2,6 +2,9 @@
 
 # 주제별 UO API
 
+[UO.LimitMove](KO-API-UO-LimitMove) — 이동 거리 제한.
+
+
 [홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [UO API](KO-UO-API-by-Topic) · [A–Z](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes) · [언어](KO-Languages)
 
 개체나 작업을 선택합니다. 팀에 대한 각 링크에는 전체 카드만 표시됩니다. `UO.`가 없는 내장 기능은 [C#](KO-CSharp-Language-Manual) 섹션에 있습니다.

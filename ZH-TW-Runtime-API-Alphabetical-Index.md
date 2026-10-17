@@ -2,6 +2,9 @@
 
 # 遊戲APIUO：字母索引
 
+[UO.LimitMove](ZH-TW-API-UO-LimitMove) — 移動距離上限.
+
+
 [家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [UO API](ZH-TW-UO-API-by-Topic) · [A–Z](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes) · [Languages](ZH-TW-Languages)
 
 已全部註冊 C#-名字出現在單獨的卡片上。姓名註冊於 C# 重要的;卡中給出了簽名和可接受的值。

@@ -292,3 +292,5 @@ Richiede un passaggio nella coda; il modulo aggiuntivo potrà attendere che la c
 [Barche](IT-UO-Topic-boats)
 
 Richiede alla barca di fermarsi.
+
+[UO.LimitMove](IT-API-UO-LimitMove) — Limite della distanza di movimento. UO.LimitMove controlla la distanza: 2000 per impostazione iniziale, zero senza limite. Non esistono limiti nascosti di 4096 passi/nodi o 10000 nodi. Il lavoro procede in sezioni interrompibili. GetPathArray rispetta la soglia di stamina moveThroughNPC e moveOpenDoor.

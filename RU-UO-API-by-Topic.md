@@ -2,6 +2,9 @@
 
 # UO API по теме
 
+[UO.LimitMove](RU-API-UO-LimitMove) — Предел дальности движения.
+
+
 [Главная](RU-Home) · [C#](RU-CSharp-Language-Manual) · [IDE](RU-CSharp-IDE) · [UO API](RU-UO-API-by-Topic) · [A–Z](RU-Runtime-API-Alphabetical-Index) · [Примеры](RU-Examples-and-Recipes) · [Языки](RU-Languages)
 
 Выберите объект или действие. Каждая ссылка на команду открывает её единственную полную карточку. Встроенные функции без `UO.` находятся в разделе [C#](RU-CSharp-Language-Manual).

@@ -64,7 +64,7 @@ int 1 — наприкінці перевірки персонаж перебу�
 - Відмова сервера DenyWalk або нова перешкода запитує перерахунок від поточної позиції після завершення черги кроків. Число повторів та частота перерахунку обмежені; відсутність шляху може завершити рух з 0.
 - Маршрут належить процедурі, що запустила: її аварійна зупинка скасовує автоматичний шлях, що залишився. Якщо інший запуск або користувач замінив маршрут, скасування колишнього власника новий маршрут не торкається. Вже надіслані кроки не відгукуються.
 - SetBadLocation та SetBadObject застосовуються як знімок заборон поточного runtime при запуску маршруту. Вони зберігаються за його внутрішньому перерахунку. Зміна чи очищення списків впливає на наступний маршрут, а не переписує той, що вже виконується.
-- Після прийняття запиту, виклик чекає на потоці скрипта. Початковий пошук та перерахунок виконуються на ігровому потоці порціями: максимум 32 розкриття вузлів та м'який бюджет близько 1 мс за порцію. Одна складна перевірка клітки чи читання картки може перевищити цей бюджет. Між порціями клієнт продовжує оновлення; повний ліміт пошуку залишається 10000 вузлів.
+- Для дальності використовується UO.LimitMove: 2000 за промовчанням, 0 — без межі. Прихованих меж 4096 кроків/вузлів та 10000 вузлів немає. Робота розбита на порції з можливістю Stop. GetPathArray враховує числовий поріг moveThroughNPC і налаштування moveOpenDoor.
 - timeout відраховується після прийняття запиту та включає наступні порції пошуку та перерахунку. stopOnStuck не вважає працюючий пошук застряганням персонажа; після завершення планування відсутність змін позиції знову враховується. Підсумковий 1/0 перевіряє фактичні координати, а не лише готовність шляху.
 - Результат враховує локальну позицію клієнта; наступна серверна корекція все ще можлива. Запуск конкуруючих команд руху із різних процедур змінює загальний маршрут персонажа.
 - Налаштування moveCheckStamina, moveExitOnDisconnect, moveOpenDoor, moveThroughCorner, moveThroughNPC, moveHeuristicMult, moveTurnCost і moveBetweenTwoCorners впливають на виконання. Явні avoidMobiles/openDoors замінюють відповідні значення для цього дзвінка.
@@ -542,233 +542,10 @@ case "opendoor": bridge.OpenDoor(); break;
 <a name="uo-pmove"></a>
 ## UO.PMove
 
-[Українська](UO-Topic-movement-Part-2#uo-pmove) · [Русский](RU-UO-Topic-movement-Part-2#uo-pmove) · [English](EN-UO-Topic-movement-Part-2#uo-pmove) · [Deutsch](DE-UO-Topic-movement-Part-2#uo-pmove) · [Français](FR-UO-Topic-movement-Part-2#uo-pmove) · [Italiano](IT-UO-Topic-movement-Part-2#uo-pmove) · [Español](ES-UO-Topic-movement-Part-2#uo-pmove) · [繁體中文](ZH-TW-UO-Topic-movement-Part-2#uo-pmove) · [日本語](JA-UO-Topic-movement-Part-2#uo-pmove) · [한국어](KO-UO-Topic-movement-Part-2#uo-pmove)
+PMove очікує завершення звичайного пошуку шляху. Форма X/Y перевіряє точні X/Y, форма X/Y/Z також вимагає вказану висоту. Результат void; успіх перевіряйте за фактичними координатами. Для числового результату використовуйте NewMoveXY або MoveXYZ. Неявної межі 30 секунд немає.
 
-<a name="uo-pmove-c-сигнатури"></a>
-### C#-сигнатури
+[UO.PMove](API-UO-PMove)
 
-```csharp
-void UO.PMove(object? targetX, object? targetY);
-void UO.PMove(object? x, object? y, object? z);
-```
-
-Сумісна команда руху до X/Y через окремі клавішні кроки з межею 30 секунд.
-
-<a name="uo-pmove-параметри"></a>
-### Параметри
-
-- `targetX` - Цільовий світовий X.
-- `x` - Цільовий світовий X.
-- `targetY` - Цільовий світовий Y.
-- `y` - Цільовий світовий Y.
-- `z` - Третій сумісний аргумент приймається, але ігнорується. Використовуйте MoveXYZ для контролю висоти.
-
-<a name="uo-pmove-повернене-значення"></a>
-### Повернене значення
-
-void - значення, що повертається немає. Викликайте окремим рядком; це не true/false та не число кроків.
-
-<a name="uo-pmove-поведінка"></a>
-### Поведінка
-
-- Це простий рух у бік мети з паузою 75 мс між спробами, без повноцінного пошуку обходу. Для нових сценаріїв із перешкодами використовуйте NewMoveXY.
-- Якщо за 30 секунд не досягнуто точних X/Y, виводиться повідомлення. З результату void не можна здобути успіх; порівнюйте координати.
-- MoveOff забороняє клавішні кроки цієї команди, MoveOn знову дозволяє. PMove при вимкненому русі все одно може чекати до краю.
-
-<a name="uo-pmove-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-pmove-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
-
-```csharp
-UO.Print("Calling UO.PMove");
-UO.PMove((UO.GetX() + 1), UO.GetY());
-```
-
-<a name="uo-pmove-1-пройти-сусідню-клітинку---прямий-скрипт"></a>
-#### 1. Пройти сусідню клітинку - прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- x/y задають призначення. MoveOn дозволяє клавішні кроки.
-- PMove не повертає число: позиція читається окремо.
-
-```csharp
-var x = UO.GetX() + 1;
-var y = UO.GetY();
-UO.MoveOn();
-UO.PMove(x, y);
-UO.Print("X=" + Convert.ToString(UO.GetX()));
-```
-
-<a name="uo-pmove-2-перевірити-результат-за-координатами--функція-сценарію"></a>
-#### 2. Перевірити результат за координатами – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- 1445/1690 замініть доступною точкою.
-- Перевірка порівнює обидві координати; Unit не підходить для if UO.PMove(...).
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    var x = 1445;
-    var y = 1690;
-    UO.PMove(x, y);
-    if (Truth(UO.GetX() == x) && Truth(UO.GetY() == y))
-    {
-        UO.Print("Exact XY reached");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-pmove-3-сумісна-форма-з-третім-аргументом--клас-сценарію"></a>
-#### 3. Сумісна форма з третім аргументом – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- X/Y збігаються з поточними, тому йти не потрібно.
-- z=20 ігнорується та не піднімає на верхній поверх. Для цього потрібний MoveXYZ із реальною точкою сходів.
-
-<a name="uo-pmove-стандартна-швидкість-руху"></a>
-### Стандартна швидкість руху
-
-Мінімальний інтервал кроку: пішки — ходьба 400 мс, біг 200 мс; верхи - ходьба 200 мс, біг 100 мс.
-
-Це стандартні межі клієнта, а не автоматично визначені налаштування вашого шарда. Серверні режими швидкості й політ враховуються окремо. Таймери скрипта можуть уповільнити рух, але не зменшити ці межі.
-
-Кроки, маршрути, Follow, керування мишею/клавішами та карта використовують загальну чергу персонажа. Заміна маршруту, поворот або корекція позиції сервером не скасовують паузу, що залишилася після запиту кроку. Після затримки немає прискореної серії компенсації пропущених кадрів. Очікування підтвердження, перешкоди та поганий зв'язок можуть сповільнити рух.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.PMove(UO.GetX(), UO.GetY(), 20);
-        UO.Print("Actual Z=" + Convert.ToString(UO.GetZ()));
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-pmove-реалізація-команди"></a>
-### Реалізація команди
-
-C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
-
-<a name="uo-pmove-uopmovetargetx-targety--uopmoveintegerinteger"></a>
-#### `UO.PMove(targetX, targetY)` — `UO.PMove(Integer,Integer)`
-
-**Параметри:** `targetX` (Integer), `targetY` (Integer)
-
-**Результат:** `void` / `Unit`.
-
-**Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.PMove`](Runtime-Helpers-B#helper-b8fb8f0fb20060e6).
-- [`InjectionScript.Runtime.InjectionApiUO.GetX`](Runtime-Helpers-3#helper-387ce7e60dc28bc5): `GetX()`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetY`](Runtime-Helpers-2#helper-20df63e0a5a77e91): `GetY()`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetDirection`](Runtime-Helpers-0#helper-04f42cc1669b6a15): `GetDirection(currentX, currentY, targetX, targetY)`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetKey`](Runtime-Helpers-F#helper-fbbd6498d44d9eb1): `GetKey(direction)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MakeStepByKey`](Runtime-Helpers-1#helper-16b67e3d709cd26b): `bridge.MakeStepByKey(key)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(75)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("PMove stopped: destination was not reached in 30 seconds.")`.
-
-Внутрішній код реалізації, не самостійний скрипт.
-
-```csharp INTERNALIMPLEMENTATION
-public void PMove(int targetX, int targetY)
-
-        {
-
-            var currentX = GetX();
-
-            var currentY = GetY();
-
-            var timeout = timeSource.Now.AddSeconds(30);
-
-
-
-            while ((targetX != currentX || targetY != currentY) && timeSource.Now < timeout)
-
-            {
-
-                var direction = GetDirection(currentX, currentY, targetX, targetY);
-
-                var key = GetKey(direction);
-
-
-
-                bridge.MakeStepByKey(key);
-
-                bridge.Wait(75);
-
-
-
-                currentX = GetX();
-
-                currentY = GetY();
-
-            }
-
-
-
-            if (targetX != currentX || targetY != currentY)
-
-                SystemMessage("PMove stopped: destination was not reached in 30 seconds.");
-
-        }
-```
-
-<a name="uo-pmove-uopmovex-y-z--uopmoveintegerintegerinteger"></a>
-#### `UO.PMove(x, y, z)` — `UO.PMove(Integer,Integer,Integer)`
-
-**Параметри:** `x` (Integer), `y` (Integer), `z` (Integer)
-
-**Результат:** `void` / `Unit`.
-
-**Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.PMove`](Runtime-Helpers-1#helper-1c25310a89145870).
-- [`InjectionScript.Runtime.InjectionApiUO.PMove`](Runtime-Helpers-B#helper-b8fb8f0fb20060e6): `PMove(x, y)`.
-
-Внутрішній код реалізації, не самостійний скрипт.
-
-```csharp INTERNALIMPLEMENTATION
-public void PMove(int x, int y, int z) => PMove(x, y);
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
-
----
-
-<a name="uo-predicteddirection"></a>
 ## UO.PredictedDirection
 
 [Українська](UO-Topic-movement-Part-2#uo-predicteddirection) · [Русский](RU-UO-Topic-movement-Part-2#uo-predicteddirection) · [English](EN-UO-Topic-movement-Part-2#uo-predicteddirection) · [Deutsch](DE-UO-Topic-movement-Part-2#uo-predicteddirection) · [Français](FR-UO-Topic-movement-Part-2#uo-predicteddirection) · [Italiano](IT-UO-Topic-movement-Part-2#uo-predicteddirection) · [Español](ES-UO-Topic-movement-Part-2#uo-predicteddirection) · [繁體中文](ZH-TW-UO-Topic-movement-Part-2#uo-predicteddirection) · [日本語](JA-UO-Topic-movement-Part-2#uo-predicteddirection) · [한국어](KO-UO-Topic-movement-Part-2#uo-predicteddirection)
@@ -3583,7 +3360,7 @@ dynamic UO.moveThroughNPC(object? value);
 <a name="uo-movethroughnpc-параметри"></a>
 ### Параметри
 
-- `value` — необов'язкове нове значення. Ціле >=0, негативне стає 0; позитивне дозволяє спробу. Явний avoidMobiles визначає зворотне обмеження для окремого дзвінка.
+- Числовий поріг витривалості: спроба проходу через персонажа дозволена лише коли поточна Stamina >= поріг. Початкове значення 1000; 0 дозволяє спробу незалежно від витривалості. Сервер може заборонити прохід.
 
 <a name="uo-movethroughnpc-повернене-значення"></a>
 ### Повернене значення
@@ -3595,7 +3372,7 @@ int — поточне збережене значення. Без аргуме�
 
 - Налаштування зберігається в стані runtime і використовується відповідними командами під час запуску; зміна не переписує вже побудований шлях автоматично.
 - Повернення вихідного значення показане для звичайного завершення. Після аварійної зупинки наступні рядки відновлення не виконуються.
-- За замовчуванням 1000. Значення 0 зберігає завантажених персонажів як перешкоди; значення >0 дозволяє спробу проходу крізь них. Це не поріг витривалості: величини 1 і 1000 включають однаковий режим. Серверна заборона проходу залишається чинною.
+- Числовий поріг витривалості: спроба проходу через персонажа дозволена лише коли поточна Stamina >= поріг. Початкове значення 1000; 0 дозволяє спробу незалежно від витривалості. Сервер може заборонити прохід.
 - У звичайному клієнтському host ці дані стану беруться з GetPersistentState менеджера та загальні для скриптів/чату/макросів одного світу/профілю, а не належать одному скрипту. Інший процес або явно окремий InjectionRuntimeState має інший стан. Завантаження/очищення профілю може його замінити; збережені serial все одно перевіряються по завантаженому світу.
 
 <a name="uo-movethroughnpc-самостійні-c-скрипти"></a>
@@ -3887,3 +3664,5 @@ case "moveturncost": if (arguments.Length > 0) state.MoveTurnCost = Math.Max(0, 
 ```
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+[UO.LimitMove](API-UO-LimitMove) — Межа дальності руху. Для дальності використовується UO.LimitMove: 2000 за промовчанням, 0 — без межі. Прихованих меж 4096 кроків/вузлів та 10000 вузлів немає. Робота розбита на порції з можливістю Stop. GetPathArray враховує числовий поріг moveThroughNPC і налаштування moveOpenDoor.

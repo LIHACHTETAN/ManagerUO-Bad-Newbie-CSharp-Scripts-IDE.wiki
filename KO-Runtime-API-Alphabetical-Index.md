@@ -2,6 +2,9 @@
 
 # 게임 API UO: 알파벳순 색인
 
+[UO.LimitMove](KO-API-UO-LimitMove) — 이동 거리 제한.
+
+
 [홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [UO API](KO-UO-API-by-Topic) · [A–Z](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes) · [언어](KO-Languages)
 
 등록된 모든 C#-이름은 별도의 카드에 표시됩니다. C#에 있는 이름의 대/소문자가 중요합니다. 서명과 허용되는 값은 카드에 나와 있습니다.

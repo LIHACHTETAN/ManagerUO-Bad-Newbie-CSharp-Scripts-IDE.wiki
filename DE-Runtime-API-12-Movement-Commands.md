@@ -292,3 +292,5 @@ Fordert einen Schritt durch die Warteschlange an; Das zusätzliche Formular wart
 [Boote](DE-UO-Topic-boats)
 
 Fordert das Boot auf, die Bewegung einzustellen.
+
+[UO.LimitMove](DE-API-UO-LimitMove) — Reichweite der Bewegung. UO.LimitMove begrenzt die Zielentfernung: Standard 2000, Null unbegrenzt. Versteckte Grenzen von 4096 Schritten/Knoten oder 10000 Knoten entfallen. Die Arbeit erfolgt in abbrechbaren Abschnitten. GetPathArray berücksichtigt moveThroughNPC als Ausdauerschwelle sowie moveOpenDoor.

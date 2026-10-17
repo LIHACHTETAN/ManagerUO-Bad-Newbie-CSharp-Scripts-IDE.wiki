@@ -61,9 +61,9 @@ if (name == "HTTP_Get" && arguments.Length == 2 && arguments[1] is Stream stream
 <a id="helper-a32c929c0739fc21"></a>
 ## `ClassicUO.CSharp.CSharpScriptGlobals.ToNative`
 
-코드에 표시된 규칙에 따라 인수를 분석하거나 값을 찾습니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `value`
+**매개변수:** `object? value`
 
 **소스:** `Project_Full/src/ClassicUO.CSharp/CSharpScriptGlobals.cs:214`.
 
@@ -71,7 +71,18 @@ if (name == "HTTP_Get" && arguments.Length == 2 && arguments[1] is Stream stream
 
 **결과:** `InjectionValue`.
 
-**호출:** `letter.ToString`, `ToNative`, `Convert.ChangeType`, `Enum.GetUnderlyingType`, `enumeration.GetType`, `date.ToOADate`, `nativeObject.Unwrap`, `values.Cast<object?>().Select`.
+**호출:**
+
+- `letter.ToString`
+- `ToNative`
+- `Convert.ChangeType`
+- `Enum.GetUnderlyingType`
+- `enumeration.GetType`
+- `date.ToOADate`
+- `nativeObject.Unwrap`
+- `values.Cast<object?>().Select`
+- `values.Cast<object?>`
+- `value.GetType`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -104,6 +115,7 @@ internal static InjectionValue ToNative(object? value) => value switch
         _ => new InjectionValue(value, value.GetType())
     };
 ```
+
 
 <a id="helper-a56ae50d7d4259f4"></a>
 ## `ClassicUO.Configuration.ProfileShardIdentity.Resolve`
@@ -158,7 +170,7 @@ internal static string Resolve(
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `world`, `serial`, `amount`, `bag`
+**매개변수:** `World world, uint serial, ushort amount, uint bag = 0`
 
 **소스:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:994`.
 
@@ -166,9 +178,19 @@ internal static string Resolve(
 
 **결과:** `void`.
 
-**호출:** `world.Player.FindItemByLayer`, `world.Items.Contains`, `Print`, `PickUp`, `DropItem`.
+**조건:**
 
-**조건:** `backpack == null`; `bag == 0`; `!world.Items.Contains(bag)`.
+- `backpack == null`
+- `bag == 0`
+- `!world.Items.Contains(bag)`
+
+**호출:**
+
+- `world.Player.FindItemByLayer`
+- `world.Items.Contains`
+- `Print`
+- `PickUp`
+- `DropItem`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -209,12 +231,13 @@ public static void GrabItem(World world, uint serial, ushort amount, uint bag = 
         }
 ```
 
+
 <a id="helper-a054860957a21000"></a>
 ## `ClassicUO.Game.GameActions.OpenJournal`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `world`
+**매개변수:** `World world`
 
 **소스:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:111`.
 
@@ -222,9 +245,18 @@ public static void GrabItem(World world, uint serial, ushort amount, uint bag = 
 
 **결과:** `void`.
 
-**호출:** `UIManager.Add`, `UIManager.GetGump<JournalGump>`, `journalGump.SetInScreen`, `journalGump.BringOnTop`.
+**조건:**
 
-**조건:** `ProfileManager.CurrentProfile.UseAlternateJournal`; `journalGump == null`; `journalGump.IsMinimized`.
+- `ProfileManager.CurrentProfile.UseAlternateJournal`
+- `journalGump == null`
+- `journalGump.IsMinimized`
+
+**호출:**
+
+- `UIManager.Add`
+- `UIManager.GetGump<JournalGump>`
+- `journalGump.SetInScreen`
+- `journalGump.BringOnTop`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -256,12 +288,13 @@ public static void OpenJournal(World world)
         }
 ```
 
+
 <a id="helper-a2baa8413e188c1e"></a>
 ## `ClassicUO.Game.GameActions.SingleClick`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `world`, `serial`
+**매개변수:** `World world, uint serial`
 
 **소스:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:333`.
 
@@ -269,12 +302,15 @@ public static void OpenJournal(World world)
 
 **결과:** `void`.
 
-**호출:** `world.BackNewbieHoverNames.NotifyRequest`, `Socket.Send_ClickRequest`, `world.Get`.
+**조건:**
 
-**조건:** `entity != null`.
+- `entity != null`
 
 **호출:**
-- [`ClassicUO.Game.World.Get`](KO-Runtime-Helpers-2#helper-2db077d0d3fe1cb0): `world.Get(serial)`.
+
+- `world.BackNewbieHoverNames.NotifyRequest`
+- `Socket.Send_ClickRequest`
+- `world.Get`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -294,26 +330,23 @@ public static void SingleClick(World world, uint serial)
         }
 ```
 
+
 <a id="helper-a4c9a7424f4cc4c4"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AlwaysRun`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:590`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:591`.
 
 `public int AlwaysRun()`
 
 **결과:** `int`.
 
-**결과:** `Invoke(() => ProfileManager.CurrentProfile?.AlwaysRun == true ? 1 : 0)`.
-
-**호출:** `Invoke`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => ProfileManager.CurrentProfile?.AlwaysRun == true ? 1 : 0)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => ProfileManager.CurrentProfile?.AlwaysRun == true ? 1 : 0)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `Invoke`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -321,26 +354,23 @@ public static void SingleClick(World world, uint serial)
 public int AlwaysRun() => Invoke(() => ProfileManager.CurrentProfile?.AlwaysRun == true ? 1 : 0);
 ```
 
+
 <a id="helper-a99463f681371ae4"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharacterTitle`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:177`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:178`.
 
 `public string CharacterTitle`
 
 **결과:** `string`.
 
-**결과:** `Invoke(() => CurrentPlayer?.Title ?? string.Empty)`.
-
-**호출:** `Invoke`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => CurrentPlayer?.Title ?? string.Empty)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => CurrentPlayer?.Title ?? string.Empty)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `Invoke`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -348,22 +378,23 @@ public int AlwaysRun() => Invoke(() => ProfileManager.CurrentProfile?.AlwaysRun 
 public string CharacterTitle => Invoke(() => CurrentPlayer?.Title ?? string.Empty);
 ```
 
+
 <a id="helper-a14fab4d3fe06135"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ControlTypeName`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `control`
+**매개변수:** `Control control`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4198`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4288`.
 
 `private static string ControlTypeName(Control control)`
 
 **결과:** `string`.
 
-**결과:** `control is SessionGumpControl logical ? logical.TypeName : control.GetType().Name`.
+**호출:**
 
-**호출:** `control.GetType`.
+- `control.GetType`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -371,24 +402,30 @@ public string CharacterTitle => Invoke(() => CurrentPlayer?.Title ?? string.Empt
 private static string ControlTypeName(Control control) => control is SessionGumpControl logical ? logical.TypeName : control.GetType().Name;
 ```
 
+
 <a id="helper-a39e54070f27000e"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DeleteSystemJournal`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2150`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2172`.
 
 `public void DeleteSystemJournal()`
 
 **결과:** `void`.
 
-**호출:** `Invoke`.
+**조건:**
+
+- `string.Equals(JournalManager.Entries[i].Name, "System", StringComparison.OrdinalIgnoreCase)`
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { for (int i = JournalManager.Entries.Count - 1; i >= 0; --i) { if (string.Equals(JournalManager.Entries[i].Name, "System", StringComparison.OrdinalIgnoreCase)) { JournalManager.Entries.RemoveAt(i); } } _journalLine = Math.Min(_journalLine, JournalManager.Entries.Count); _journalMatchCount = 0; _lastJournalMatch = null; })`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { for (int i = JournalManager.Entries.Count - 1; i >= 0; --i) { if (string.Equals(JournalManager.Entries[i].Name, "System", StringComparison.OrdinalIgnoreCase)) { JournalManager.Entries.RemoveAt(i); } } _journalLine = Math.Min(_journalLine, JournalManager.Entries.Count); _journalMatchCount = 0; _lastJournalMatch = null; })`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `Invoke`
+- `string.Equals`
+- `JournalManager.Entries.RemoveAt`
+- `Math.Min`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -420,26 +457,25 @@ public void DeleteSystemJournal() => Invoke(() =>
         });
 ```
 
+
 <a id="helper-ae6f7f3f0ae62883"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Drag`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `fromX`, `fromY`, `toX`, `toY`
+**매개변수:** `int fromX, int fromY, int toX, int toY`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1548`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1552`.
 
 `public void Drag(int fromX, int fromY, int toX, int toY)`
 
 **결과:** `void`.
 
-**호출:** `Invoke`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { WarpMouse(fromX, fromY); mouse_event(0x0002, 0, 0, 0, UIntPtr.Zero); try { WarpMouse(toX, toY); } finally { mouse_event(0x0004, 0, 0, 0, UIntPtr.Zero); } })`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { WarpMouse(fromX, fromY); mouse_event(0x0002, 0, 0, 0, UIntPtr.Zero); try { WarpMouse(toX, toY); } finally { mouse_event(0x0004, 0, 0, 0, UIntPtr.Zero); } })`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WarpMouse`](KO-Runtime-Helpers-0#helper-0e0bf4a306794619): `WarpMouse(fromX, fromY)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WarpMouse`](KO-Runtime-Helpers-0#helper-0e0bf4a306794619): `WarpMouse(toX, toY)`.
+
+- `Invoke`
+- `WarpMouse`
+- `mouse_event`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -459,26 +495,30 @@ public void Drag(int fromX, int fromY, int toX, int toY) => Invoke(() =>
         });
 ```
 
+
 <a id="helper-a70cca2f6104a730"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DragItem`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `id`, `amount`
+**매개변수:** `int id, int amount`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1370`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1374`.
 
 `public int DragItem(int id, int amount)`
 
 **결과:** `int`.
 
-**결과:** `picked ? 1 : 0`.
+**조건:**
 
-**호출:** `Invoke`.
+- `item == null`
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { Item item = _world.Items.Get((uint)id); if (item == null) return false; ushort moveAmount = amount <= 0 ? item.Amount : (ushort)Math.Min(item.Amount, amount); return GameActions.PickUp(_world, item.Serial, 0, 0, moveAmount); })`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { Item item = _world.Items.Get((uint)id); if (item == null) return false; ushort moveAmount = amount <= 0 ? item.Amount : (ushort)Math.Min(item.Amount, amount); return GameActions.PickUp(_world, item.Serial, 0, 0, moveAmount); })`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `Invoke`
+- `_world.Items.Get`
+- `Math.Min`
+- `GameActions.PickUp`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -508,6 +548,7 @@ public int DragItem(int id, int amount)
         }
 ```
 
+
 <a id="helper-abbe6621ced40f26"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindJournal`
 
@@ -515,7 +556,7 @@ public int DragItem(int id, int amount)
 
 **매개변수:** `string pattern, DateTime? start, DateTime? end, int limit, bool systemOnly, bool ignoreCase, int serial = -1, int color = -1, bool newestOnly = false`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3918`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3999`.
 
 `private int FindJournal(string pattern, DateTime? start, DateTime? end, int limit, bool systemOnly, bool ignoreCase, int serial = -1, int color = -1, bool newestOnly = false)`
 
@@ -580,21 +621,28 @@ private int FindJournal(string pattern, DateTime? start, DateTime? end, int limi
 <a id="helper-ab512bc96574676c"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindSkillUnsafe`
 
-아래 조건을 확인하고 표시된 결과를 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `name`
+**매개변수:** `string name`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4221`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4311`.
 
 `private Skill FindSkillUnsafe(string name)`
 
 **결과:** `Skill`.
 
-**결과:** `null`; `index >= 0 && index < _world.Player.Skills.Length ? _world.Player.Skills[index] : null`; `_world.Player.Skills.FirstOrDefault(skill => skill != null && skill.Name.Equals(normalized, StringComparison.OrdinalIgnoreCase))`.
+**조건:**
 
-**호출:** `int.TryParse`, `(name ?? string.Empty).Replace("_", " ").Trim`, `(name ?? string.Empty).Replace`, `_world.Player.Skills.FirstOrDefault`.
+- `_world.Player?.Skills == null`
+- `int.TryParse(name, NumberStyles.Integer, CultureInfo.InvariantCulture, out int index)`
 
-**조건:** `_world.Player?.Skills == null`; `int.TryParse(name, NumberStyles.Integer, CultureInfo.InvariantCulture, out int index)`.
+**호출:**
+
+- `int.TryParse`
+- `(name ?? string.Empty).Replace("_", " ").Trim`
+- `(name ?? string.Empty).Replace`
+- `_world.Player.Skills.FirstOrDefault`
+- `skill.Name.Equals`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -620,26 +668,24 @@ private Skill FindSkillUnsafe(string name)
         }
 ```
 
+
 <a id="helper-a622243a4c42b56c"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLayer`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `id`
+**매개변수:** `int id`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2934`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2968`.
 
 `public int GetLayer(int id)`
 
 **결과:** `int`.
 
-**결과:** `Invoke(() => _world.Items.Get((uint)id) is Item item ? (int)item.Layer : 0)`.
-
-**호출:** `Invoke`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.Items.Get((uint)id) is Item item ? (int)item.Layer : 0)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.Items.Get((uint)id) is Item item ? (int)item.Layer : 0)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `Invoke`
+- `_world.Items.Get`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -647,27 +693,24 @@ private Skill FindSkillUnsafe(string name)
 public int GetLayer(int id) => Invoke(() => _world.Items.Get((uint)id) is Item item ? (int)item.Layer : 0);
 ```
 
+
 <a id="helper-a10a815b62b6f713"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `id`
+**매개변수:** `int id`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:603`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:604`.
 
 `public int GetRun(int id)`
 
 **결과:** `int`.
 
-**결과:** `Invoke(() => _world.Get(unchecked((uint)id)) is Mobile m && (m.Direction & Direction.Running) != 0 ? 1 : 0)`.
-
-**호출:** `Invoke`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.Get(unchecked((uint)id)) is Mobile m && (m.Direction & Direction.Running) != 0 ? 1 : 0)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.Get(unchecked((uint)id)) is Mobile m && (m.Direction & Direction.Running) != 0 ? 1 : 0)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.World.Get`](KO-Runtime-Helpers-2#helper-2db077d0d3fe1cb0): `_world.Get(unchecked((uint)id))`.
+
+- `Invoke`
+- `_world.Get`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -675,25 +718,23 @@ public int GetLayer(int id) => Invoke(() => _world.Items.Get((uint)id) is Item i
 public int GetRun(int id) => Invoke(() => _world.Get(unchecked((uint)id)) is Mobile m && (m.Direction & Direction.Running) != 0 ? 1 : 0);
 ```
 
+
 <a id="helper-ad680e5140d33730"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptState`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `index`
+**매개변수:** `int index`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:321`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:322`.
 
 `public int GetScriptState(int index)`
 
 **결과:** `int`.
 
-**결과:** `_manager.GetScriptState(index)`.
-
-**호출:** `_manager.GetScriptState`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.YokoInjectionManager.GetScriptState`](KO-Runtime-Helpers-4#helper-43cc0afe706581d3): `_manager.GetScriptState(index)`.
+
+- `_manager.GetScriptState`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -701,26 +742,31 @@ public int GetRun(int id) => Invoke(() => _world.Get(unchecked((uint)id)) is Mob
 public int GetScriptState(int index) => _manager.GetScriptState(index);
 ```
 
+
 <a id="helper-ab39ba7d19f5ec47"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileInfoText`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `x`, `y`, `map`
+**매개변수:** `int x, int y, int map`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1042`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1043`.
 
 `public string GetTileInfoText(int x, int y, int map)`
 
 **결과:** `string`.
 
-**호출:** `Invoke`.
+**조건:**
+
+- `_world.Map == null || map != _world.MapIndex`
+- `tile is Land`
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { if (_world.Map == null || map != _world.MapIndex) return $"UO.InfoTile: map {map} is not the currently loaded map {_world.MapIndex}."; for (GameObject tile = _world.Map.GetTile(x, y); tile != null; tile = tile.TNext) { if (tile is Land) { string result = FormatTileInfo(tile, map); OpenInteractiveInfoGump("C# Tile Information", result); return result; } } return $"UO.InfoTile: no land tile is available at X={x}, Y={y}, map={map}."; })`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { if (_world.Map == null || map != _world.MapIndex) return $"UO.InfoTile: map {map} is not the currently loaded map {_world.MapIndex}."; for (GameObject tile = _world.Map.GetTile(x, y); tile != null; tile = tile.TNext) { if (tile is Land) { string result = FormatTileInfo(tile, map); OpenInteractiveInfoGump("C# Tile Information", result); return result; } } return $"UO.InfoTile: no land tile is available at X={x}, Y={y}, map={map}."; })`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FormatTileInfo`](KO-Runtime-Helpers-2#helper-218ac297b5b5a7be): `FormatTileInfo(tile, map)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenInteractiveInfoGump`](KO-Runtime-Helpers-2#helper-263734bf178089ea): `OpenInteractiveInfoGump("C# Tile Information", result)`.
+
+- `Invoke`
+- `_world.Map.GetTile`
+- `FormatTileInfo`
+- `OpenInteractiveInfoGump`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -758,31 +804,35 @@ public string GetTileInfoText(int x, int y, int map) => Invoke(() =>
         });
 ```
 
+
 <a id="helper-a6274cedb9841759"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTooltip`
 
-아래 조건을 확인하고 표시된 결과를 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `objectId`
+**매개변수:** `int objectId`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2586`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2608`.
 
 `public string GetTooltip(int objectId)`
 
 **결과:** `string`.
 
-**결과:** `string.Empty`; `tooltip`.
+**조건:**
 
-**호출:** `ReadTooltip`, `Invoke`, `_cancellationToken.WaitHandle.WaitOne`.
-
-**조건:** `serial == 0`; `tooltip != null`.
+- `serial == 0`
+- `!_world.OPL.TryGetNameAndData(serial, out string name, out string data)`
+- `string.IsNullOrWhiteSpace(name)`
+- `string.IsNullOrWhiteSpace(data)`
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { if (!_world.OPL.TryGetNameAndData(serial, out string name, out string data)) return null; if (string.IsNullOrWhiteSpace(name)) return data ?? string.Empty; if (string.IsNullOrWhiteSpace(data)) return name; return name + Environment.NewLine + data; })`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { if (!_world.OPL.TryGetNameAndData(serial, out string name, out string data)) return null; if (string.IsNullOrWhiteSpace(name)) return data ?? string.Empty; if (string.IsNullOrWhiteSpace(data)) return name; return name + Environment.NewLine + data; })`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTooltip::ReadTooltip`](KO-Runtime-Helpers-F#helper-f260834213ea44e9): `ReadTooltip()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.OPL.Contains(serial))`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.OPL.Contains(serial))`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `Invoke`
+- `_world.OPL.TryGetNameAndData`
+- `string.IsNullOrWhiteSpace`
+- `ReadTooltip`
+- `_world.OPL.Contains`
+- `_cancellationToken.WaitHandle.WaitOne`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -852,24 +902,24 @@ public string GetTooltip(int objectId)
         }
 ```
 
+
 <a id="helper-a07dd956e0152d3b"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatLeave`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1730`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1736`.
 
 `public void GlobalChatLeave()`
 
 **결과:** `void`.
 
-**호출:** `Invoke`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => NetClient.Socket.Send_ChatLeaveChannelCommand())`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => NetClient.Socket.Send_ChatLeaveChannelCommand())`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `Invoke`
+- `NetClient.Socket.Send_ChatLeaveChannelCommand`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -877,24 +927,24 @@ public string GetTooltip(int objectId)
 public void GlobalChatLeave() => Invoke(() => NetClient.Socket.Send_ChatLeaveChannelCommand());
 ```
 
+
 <a id="helper-afe81d0015a0c741"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMovable`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `id`
+**매개변수:** `int id`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:246`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:247`.
 
 `public int IsMovable(int id)`
 
 **결과:** `int`.
 
-**호출:** `Invoke`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.Items.Get(unchecked((uint)id)) is Item item && !item.IsDestroyed && !item.IsMulti && (!item.OnGround || !item.IsLocked) ? 1 : 0)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.Items.Get(unchecked((uint)id)) is Item item && !item.IsDestroyed && !item.IsMulti && (!item.OnGround || !item.IsLocked) ? 1 : 0)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `Invoke`
+- `_world.Items.Get`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -908,26 +958,23 @@ public int IsMovable(int id) => Invoke(() =>
             && (!item.OnGround || !item.IsLocked) ? 1 : 0);
 ```
 
+
 <a id="helper-a46e9004df627c9d"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsTargeting`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:890`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:891`.
 
 `public int IsTargeting()`
 
 **결과:** `int`.
 
-**결과:** `Invoke(() => _world.TargetManager.IsTargeting ? 1 : 0)`.
-
-**호출:** `Invoke`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.TargetManager.IsTargeting ? 1 : 0)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.TargetManager.IsTargeting ? 1 : 0)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `Invoke`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -935,27 +982,33 @@ public int IsMovable(int id) => Invoke(() =>
 public int IsTargeting() => Invoke(() => _world.TargetManager.IsTargeting ? 1 : 0);
 ```
 
+
 <a id="helper-a680f3457fe26ed6"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Launch`
 
-아래 조건을 확인하고 표시된 결과를 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `fileName`, `arguments`, `workingDirectory`, `hidden`
+**매개변수:** `string fileName, string arguments, string workingDirectory, bool hidden`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1914`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1936`.
 
 `public int Launch(string fileName, string arguments, string workingDirectory, bool hidden)`
 
 **결과:** `int`.
 
-**결과:** `process != null ? 1 : 0`; `0`.
+**조건:**
 
-**호출:** `string.IsNullOrWhiteSpace`, `Path.IsPathRooted`, `Path.Combine`, `File.Exists`, `Process.Start`, `Error`.
-
-**조건:** `hidden && !Path.IsPathRooted(executable)`; `File.Exists(candidate)`.
+- `hidden && !Path.IsPathRooted(executable)`
+- `File.Exists(candidate)`
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Error`](KO-Runtime-Helpers-7#helper-7643275ba2824145): `Error($"UO.Launch: {exception.Message}")`.
+
+- `string.IsNullOrWhiteSpace`
+- `Path.IsPathRooted`
+- `Path.Combine`
+- `File.Exists`
+- `Process.Start`
+- `Error`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1027,26 +1080,23 @@ public int Launch(string fileName, string arguments, string workingDirectory, bo
         }
 ```
 
+
 <a id="helper-a792123dee121e06"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxStamina`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:164`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:165`.
 
 `public int MaxStamina`
 
 **결과:** `int`.
 
-**결과:** `Invoke(() => CurrentPlayer?.StaminaMax ?? 0)`.
-
-**호출:** `Invoke`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => CurrentPlayer?.StaminaMax ?? 0)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => CurrentPlayer?.StaminaMax ?? 0)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `Invoke`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1054,26 +1104,23 @@ public int Launch(string fileName, string arguments, string workingDirectory, bo
 public int MaxStamina => Invoke(() => CurrentPlayer?.StaminaMax ?? 0);
 ```
 
+
 <a id="helper-a3ba5525b22895dd"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Picking`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:639`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:640`.
 
 `public int Picking()`
 
 **결과:** `int`.
 
-**결과:** `Invoke(() => Client.UO.World.ItemHold.Enabled ? 1 : 0)`.
-
-**호출:** `Invoke`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => Client.UO.World.ItemHold.Enabled ? 1 : 0)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => Client.UO.World.ItemHold.Enabled ? 1 : 0)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `Invoke`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1081,25 +1128,25 @@ public int MaxStamina => Invoke(() => CurrentPlayer?.StaminaMax ?? 0);
 public int Picking() => Invoke(() => Client.UO.World.ItemHold.Enabled ? 1 : 0);
 ```
 
+
 <a id="helper-abbca7b8e344f051"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PlaySound`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `sound`
+**매개변수:** `int sound`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1880`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1902`.
 
 `public void PlaySound(int sound)`
 
 **결과:** `void`.
 
-**호출:** `Invoke`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => RequireGameView("PlaySound").Audio.PlaySound(sound))`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => RequireGameView("PlaySound").Audio.PlaySound(sound))`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequireGameView`](KO-Runtime-Helpers-3#helper-33453f381be53e7c): `RequireGameView("PlaySound")`.
+
+- `Invoke`
+- `RequireGameView("PlaySound").Audio.PlaySound`
+- `RequireGameView`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1107,24 +1154,23 @@ public int Picking() => Invoke(() => Client.UO.World.ItemHold.Enabled ? 1 : 0);
 public void PlaySound(int sound) => Invoke(() => RequireGameView("PlaySound").Audio.PlaySound(sound));
 ```
 
+
 <a id="helper-afe83dff6caaf76f"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ProfileName`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:179`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:180`.
 
 `public string ProfileName`
 
 **결과:** `string`.
 
-**호출:** `Invoke`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => ProfileManager.CurrentCharacterSerial == 0 ? string.Empty : $"0x{ProfileManager.CurrentCharacterSerial:X8}")`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => ProfileManager.CurrentCharacterSerial == 0 ? string.Empty : $"0x{ProfileManager.CurrentCharacterSerial:X8}")`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `Invoke`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1136,22 +1182,23 @@ public string ProfileName => Invoke(() => ProfileManager.CurrentCharacterSerial 
             : $"0x{ProfileManager.CurrentCharacterSerial:X8}");
 ```
 
+
 <a id="helper-aa4f8d1550616c58"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveFindRange`
 
-코드에 표시된 규칙에 따라 인수를 분석하거나 값을 찾습니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `range`
+**매개변수:** `int range`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4007`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4088`.
 
 `private int ResolveFindRange(int range)`
 
 **결과:** `int`.
 
-**결과:** `range < 0 ? State.FindDistance : Math.Max(0, range)`.
+**호출:**
 
-**호출:** `Math.Max`.
+- `Math.Max`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1159,20 +1206,23 @@ public string ProfileName => Invoke(() => ProfileManager.CurrentCharacterSerial 
 private int ResolveFindRange(int range) => range < 0 ? State.FindDistance : Math.Max(0, range);
 ```
 
+
 <a id="helper-a0531e710e3c33a8"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RuntimeProductName`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:185`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:186`.
 
 `public string RuntimeProductName`
 
 **결과:** `string`.
 
-**결과:** `"ClassicUO / BadNewbie / C# Scripts IDE"`.
+**호출:**
+
+—
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1180,24 +1230,23 @@ private int ResolveFindRange(int range) => range < 0 ? State.FindDistance : Math
 public string RuntimeProductName => "ClassicUO / BadNewbie / C# Scripts IDE";
 ```
 
+
 <a id="helper-a3639fbb024ad35f"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SaveHotkeys`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3910`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3991`.
 
 `public void SaveHotkeys()`
 
 **결과:** `void`.
 
-**호출:** `Invoke`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(_world.Macros.Save)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(_world.Macros.Save)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `Invoke`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1205,22 +1254,23 @@ public string RuntimeProductName => "ClassicUO / BadNewbie / C# Scripts IDE";
 public void SaveHotkeys() => Invoke(_world.Macros.Save);
 ```
 
+
 <a id="helper-a57b7cbc80e78733"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerGumpsUnsafe`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4171`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4261`.
 
 `private List<Gump> ServerGumpsUnsafe()`
 
 **결과:** `List<Gump>`.
 
-**결과:** `_world.ServerGumps.Snapshot()`.
+**호출:**
 
-**호출:** `_world.ServerGumps.Snapshot`.
+- `_world.ServerGumps.Snapshot`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1228,23 +1278,23 @@ public void SaveHotkeys() => Invoke(_world.Macros.Save);
 private List<Gump> ServerGumpsUnsafe() => _world.ServerGumps.Snapshot();
 ```
 
+
 <a id="helper-a346bde8beea23df"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `message`
+**매개변수:** `string message`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2028`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2050`.
 
 `public void ServerPrint(string message)`
 
 **결과:** `void`.
 
-**호출:** `PrintClientMessage`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PrintClientMessage`](KO-Runtime-Helpers-9#helper-96ad213a51cad3f5): `PrintClientMessage(DEFAULT_SCRIPT_PRINT_HUE, message)`.
+
+- `PrintClientMessage`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1252,20 +1302,23 @@ private List<Gump> ServerGumpsUnsafe() => _world.ServerGumps.Snapshot();
 public void ServerPrint(string message) => PrintClientMessage(DEFAULT_SCRIPT_PRINT_HUE, message);
 ```
 
+
 <a id="helper-accff4580fc00941"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetDropDelay`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `value`
+**매개변수:** `int value`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:209`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:210`.
 
 `public void SetDropDelay(int value)`
 
 **결과:** `void`.
 
-**호출:** `Math.Clamp`.
+**호출:**
+
+- `Math.Clamp`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1273,30 +1326,36 @@ public void ServerPrint(string message) => PrintClientMessage(DEFAULT_SCRIPT_PRI
 public void SetDropDelay(int value) => State.GrabDelay = Math.Clamp(value, 50, 10_000);
 ```
 
+
 <a id="helper-a52b827070bd7eea"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StepControlled`
 
-아래 조건을 확인하고 표시된 결과를 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `direction`, `running`, `timeoutMs`, `queue`, `waitForAck`
+**매개변수:** `int direction, bool running, int timeoutMs, bool queue, bool waitForAck`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3448`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3477`.
 
 `public int StepControlled(int direction, bool running, int timeoutMs, bool queue, bool waitForAck)`
 
 **결과:** `int`.
 
-**결과:** `STEP_QUEUE_GENERAL_ERROR`; `result`; `5`; `7`; `4`.
+**조건:**
 
-**호출:** `Math.Max`, `QueueStep`, `Wait`, `Invoke`, `walker.GetDenyGeneration`, `walker.GetConfirmGeneration`.
-
-**조건:** `result != STEP_QUEUE_OVERFLOW || timeout <= 0 || Environment.TickCount64 >= deadline`; `result == STEP_QUEUE_OVERFLOW`; `!waitForAck || result < 0 || result == STEP_QUEUE_TURN_ONLY`; `walker == null`.
+- `result != STEP_QUEUE_OVERFLOW || timeout <= 0 || Environment.TickCount64 >= deadline`
+- `result == STEP_QUEUE_OVERFLOW`
+- `!waitForAck || result < 0 || result == STEP_QUEUE_TURN_ONLY`
+- `walker == null`
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.QueueStep`](KO-Runtime-Helpers-E#helper-e59b2390859af562): `QueueStep(direction, running, !queue)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](KO-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `Wait(5)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => ReferenceEquals(_world.Player?.Walker, walker))`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => ReferenceEquals(_world.Player?.Walker, walker))`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `Math.Max`
+- `QueueStep`
+- `Wait`
+- `Invoke`
+- `ReferenceEquals`
+- `walker.GetDenyGeneration`
+- `walker.GetConfirmGeneration`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1382,25 +1441,30 @@ public int StepControlled(int direction, bool running, int timeoutMs, bool queue
         }
 ```
 
+
 <a id="helper-a8684079cf6de9b7"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Target`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `targetKey`, `serial`, `targetType`, `type`, `x`, `y`, `z`
+**매개변수:** `int targetKey, int serial, int targetType, int type, int x, int y, int z`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:860`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:861`.
 
 `public void Target(int targetKey, int serial, int targetType, int type, int x, int y, int z)`
 
 **결과:** `void`.
 
-**호출:** `Invoke`.
+**조건:**
+
+- `entity != null`
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { Entity entity = serial > 0 ? _world.Get((uint)serial) : null; ushort graphic = (ushort)type; ushort targetX = (ushort)x; ushort targetY = (ushort)y; sbyte targetZ = (sbyte)z; if (entity != null) { graphic = entity.Graphic; targetX = entity.X; targetY = entity.Y; targetZ = entity.Z; } NetClient.Socket.Send_TargetObject ( (uint)Math.Max(0, serial), graphic, targetX, targetY, targetZ, (uint)targetKey, (byte)targetType ); })`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { Entity entity = serial > 0 ? _world.Get((uint)serial) : null; ushort graphic = (ushort)type; ushort targetX = (ushort)x; ushort targetY = (ushort)y; sbyte targetZ = (sbyte)z; if (entity != null) { graphic = entity.Graphic; targetX = entity.X; targetY = entity.Y; targetZ = entity.Z; } NetClient.Socket.Send_TargetObject ( (uint)Math.Max(0, serial), graphic, targetX, targetY, targetZ, (uint)targetKey, (byte)targetType ); })`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.World.Get`](KO-Runtime-Helpers-2#helper-2db077d0d3fe1cb0): `_world.Get((uint)serial)`.
+
+- `Invoke`
+- `_world.Get`
+- `NetClient.Socket.Send_TargetObject`
+- `Math.Max`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1466,24 +1530,24 @@ public void Target(int targetKey, int serial, int targetType, int type, int x, i
         }
 ```
 
+
 <a id="helper-a85a2a8befb4e862"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TargetToObject`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `id`
+**매개변수:** `int id`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:853`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:854`.
 
 `public void TargetToObject(int id)`
 
 **결과:** `void`.
 
-**호출:** `Invoke`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.TargetManager.TargetServerObject(unchecked((uint)id)))`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.TargetManager.TargetServerObject(unchecked((uint)id)))`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `Invoke`
+- `_world.TargetManager.TargetServerObject`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1491,27 +1555,25 @@ public void Target(int targetKey, int serial, int targetType, int type, int x, i
 public void TargetToObject(int id) => Invoke(() => _world.TargetManager.TargetServerObject(unchecked((uint)id)));
 ```
 
+
 <a id="helper-aafcb33b7ea9e8f8"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TrySetGumpValue`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `gumpId`, `identifier`, `key`, `state`
+**매개변수:** `int gumpId, string identifier, int key, string state`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3155`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3189`.
 
 `public int TrySetGumpValue(int gumpId, string identifier, int key, string state)`
 
 **결과:** `int`.
 
-**결과:** `Invoke(() => TrySetGumpValueUnsafe(ResolveGumpUnsafe(gumpId), identifier, key, state, true))`.
-
-**호출:** `Invoke`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => TrySetGumpValueUnsafe(ResolveGumpUnsafe(gumpId), identifier, key, state, true))`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => TrySetGumpValueUnsafe(ResolveGumpUnsafe(gumpId), identifier, key, state, true))`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveGumpUnsafe`](KO-Runtime-Helpers-6#helper-6be4382124394f57): `ResolveGumpUnsafe(gumpId)`.
+
+- `Invoke`
+- `TrySetGumpValueUnsafe`
+- `ResolveGumpUnsafe`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1521,20 +1583,23 @@ public int TrySetGumpValue(int gumpId, string identifier, int key, string state)
             => Invoke(() => TrySetGumpValueUnsafe(ResolveGumpUnsafe(gumpId), identifier, key, state, true));
 ```
 
+
 <a id="helper-a8c1df64624a4cf0"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unignore`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `id`
+**매개변수:** `int id`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2910`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2944`.
 
 `public void Unignore(int id)`
 
 **결과:** `void`.
 
-**호출:** `State.IgnoredSerials.Remove`.
+**호출:**
+
+- `State.IgnoredSerials.Remove`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1542,27 +1607,31 @@ public int TrySetGumpValue(int gumpId, string identifier, int key, string state)
 public void Unignore(int id) => State.IgnoredSerials.Remove(id);
 ```
 
+
 <a id="helper-a69013b2bfee3b54"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitForClientTargetResponse`
 
-아래 조건을 확인하고 표시된 결과를 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `maxWaitMs`
+**매개변수:** `int maxWaitMs`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:932`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:933`.
 
 `public int WaitForClientTargetResponse(int maxWaitMs)`
 
 **결과:** `int`.
 
-**결과:** `1`; `0`.
+**조건:**
 
-**호출:** `DateTime.UtcNow.AddMilliseconds`, `Math.Max`, `Wait`, `Math.Min`.
-
-**조건:** `_clientTargetResponsePresent`; `DateTime.UtcNow >= deadline`.
+- `_clientTargetResponsePresent`
+- `DateTime.UtcNow >= deadline`
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](KO-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `Wait(Math.Min(25, Math.Max(1, maxWaitMs)))`.
+
+- `DateTime.UtcNow.AddMilliseconds`
+- `Math.Max`
+- `Wait`
+- `Math.Min`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1588,28 +1657,32 @@ public int WaitForClientTargetResponse(int maxWaitMs)
         }
 ```
 
+
 <a id="helper-ace2f0e0c4f1f2b4"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitUntilTargeting`
 
-아래 조건을 확인하고 표시된 결과를 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `maxWaitMs`
+**매개변수:** `int maxWaitMs`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:891`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:892`.
 
 `public int WaitUntilTargeting(int maxWaitMs)`
 
 **결과:** `int`.
 
-**결과:** `1`; `0`.
+**조건:**
 
-**호출:** `DateTime.UtcNow.AddMilliseconds`, `Math.Max`, `IsTargeting`, `Wait`, `Math.Min`.
-
-**조건:** `IsTargeting() != 0`; `DateTime.UtcNow >= deadline`.
+- `IsTargeting() != 0`
+- `DateTime.UtcNow >= deadline`
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsTargeting`](KO-Runtime-Helpers-A#helper-a46e9004df627c9d): `IsTargeting()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](KO-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `Wait(Math.Min(25, Math.Max(1, maxWaitMs)))`.
+
+- `DateTime.UtcNow.AddMilliseconds`
+- `Math.Max`
+- `IsTargeting`
+- `Wait`
+- `Math.Min`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1635,26 +1708,24 @@ public int WaitUntilTargeting(int maxWaitMs)
         }
 ```
 
+
 <a id="helper-aaf35b54c1fdea1d"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitingMenu`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:679`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:680`.
 
 `public int WaitingMenu()`
 
 **결과:** `int`.
 
-**결과:** `Invoke(() => _world.ServerMenus.Snapshot().Length != 0 ? 1 : 0)`.
-
-**호출:** `Invoke`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.ServerMenus.Snapshot().Length != 0 ? 1 : 0)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.ServerMenus.Snapshot().Length != 0 ? 1 : 0)`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
+- `Invoke`
+- `_world.ServerMenus.Snapshot`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1662,12 +1733,13 @@ public int WaitUntilTargeting(int maxWaitMs)
 public int WaitingMenu() => Invoke(() => _world.ServerMenus.Snapshot().Length != 0 ? 1 : 0);
 ```
 
+
 <a id="helper-a0f7bf33e39ae75c"></a>
 ## `ClassicUO.Game.Managers.JournalManager.AddYokoIgnoredUser`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `name`
+**매개변수:** `string name`
 
 **소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/JournalManager.cs:26`.
 
@@ -1675,9 +1747,15 @@ public int WaitingMenu() => Invoke(() => _world.ServerMenus.Snapshot().Length !=
 
 **결과:** `void`.
 
-**호출:** `string.IsNullOrWhiteSpace`, `_yokoIgnoredUsers.Add`, `name.Trim`.
+**조건:**
 
-**조건:** `!string.IsNullOrWhiteSpace(name)`.
+- `!string.IsNullOrWhiteSpace(name)`
+
+**호출:**
+
+- `string.IsNullOrWhiteSpace`
+- `_yokoIgnoredUsers.Add`
+- `name.Trim`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1689,20 +1767,23 @@ internal static void AddYokoIgnoredUser(string name)
         }
 ```
 
+
 <a id="helper-ada81dc119967e82"></a>
 ## `ClassicUO.Game.Managers.YokoInjectionManager.CancelVendorPrices`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:3433`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:3435`.
 
 `internal void CancelVendorPrices()`
 
 **결과:** `void`.
 
-**호출:** `.CancelPending`.
+**호출:**
+
+- `.CancelPending`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1710,12 +1791,13 @@ internal static void AddYokoIgnoredUser(string name)
 internal void CancelVendorPrices() => _vendorPricer?.CancelPending();
 ```
 
+
 <a id="helper-ab38093cb8f57230"></a>
 ## `ClassicUO.Game.Managers.YokoInjectionManager.ElementAt`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `values`, `index`
+**매개변수:** `T[] values, int index`
 
 **소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:2915`.
 
@@ -1723,21 +1805,25 @@ internal void CancelVendorPrices() => _vendorPricer?.CancelPending();
 
 **결과:** `T`.
 
-**결과:** `index >= 0 && index < values.Length ? values[index] : null`.
+**호출:**
+
+—
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
 ```csharp INTERNALIMPLEMENTATION
 private static T ElementAt<T>(T[] values, int index) where T : class =>
+
             index >= 0 && index < values.Length ? values[index] : null;
 ```
+
 
 <a id="helper-a449d3ddd037db37"></a>
 ## `ClassicUO.Game.Managers.YokoInjectionManager.GetScriptPath`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `index`
+**매개변수:** `int index`
 
 **소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:2812`.
 
@@ -1745,13 +1831,10 @@ private static T ElementAt<T>(T[] values, int index) where T : class =>
 
 **결과:** `string`.
 
-**결과:** `ElementAt(RunningScripts(), index)?.FilePath ?? string.Empty`.
-
-**호출:** `ElementAt`, `RunningScripts`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.YokoInjectionManager.ElementAt`](KO-Runtime-Helpers-A#helper-ab38093cb8f57230): `ElementAt(RunningScripts(), index)`.
-- [`ClassicUO.Game.Managers.YokoInjectionManager.RunningScripts`](KO-Runtime-Helpers-5#helper-5a80738326fc1656): `RunningScripts()`.
+
+- `ElementAt`
+- `RunningScripts`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1759,12 +1842,13 @@ private static T ElementAt<T>(T[] values, int index) where T : class =>
 internal string GetScriptPath(int index) => ElementAt(RunningScripts(), index)?.FilePath ?? string.Empty;
 ```
 
+
 <a id="helper-afccc9448a0390f7"></a>
 ## `ClassicUO.Game.Managers.YokoInjectionManager.ReadScriptContent`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `filePath`
+**매개변수:** `string filePath`
 
 **소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoCompiledScripts.cs:15`.
 
@@ -1772,7 +1856,10 @@ internal string GetScriptPath(int index) => ElementAt(RunningScripts(), index)?.
 
 **결과:** `string`.
 
-**호출:** `IsCompiledScriptFilePath`, `File.ReadAllText`.
+**호출:**
+
+- `IsCompiledScriptFilePath`
+- `File.ReadAllText`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1782,25 +1869,23 @@ private static string ReadScriptContent(string filePath) => IsCompiledScriptFile
         : File.ReadAllText(filePath);
 ```
 
+
 <a id="helper-ac455260eed42009"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.AlwaysRun`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3872`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3890`.
 
 `public int AlwaysRun()`
 
 **결과:** `int`.
 
-**결과:** `bridge.AlwaysRun()`.
-
-**호출:** `bridge.AlwaysRun`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AlwaysRun`](KO-Runtime-Helpers-A#helper-a4c9a7424f4cc4c4): `bridge.AlwaysRun()`.
+
+- `bridge.AlwaysRun`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1808,27 +1893,28 @@ private static string ReadScriptContent(string filePath) => IsCompiledScriptFile
 public int AlwaysRun() => bridge.AlwaysRun();
 ```
 
+
 <a id="helper-aead358980b7fa11"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.BuildTileData`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `group`, `tileId`
+**매개변수:** `int group, int tileId`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2402`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2430`.
 
 `private InjectionValue BuildTileData(int group, int tileId)`
 
 **결과:** `InjectionValue`.
 
-**결과:** `new InjectionValue(values.ToArray())`.
-
-**호출:** `bridge.GetTileFlags`, `bridge.GetTileDataName`, `values.AddRange`, `bridge.GetTileDataProperties(group, tileId).Select`, `bridge.GetTileDataProperties`, `values.ToArray`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileFlags`](KO-Runtime-Helpers-E#helper-ee188dc314ab1eb5): `bridge.GetTileFlags(group, tileId)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileDataName`](KO-Runtime-Helpers-3#helper-3b3a2e4bb1083701): `bridge.GetTileDataName(group, tileId)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileDataProperties`](KO-Runtime-Helpers-D#helper-dd27d1460f41acd4): `bridge.GetTileDataProperties(group, tileId)`.
+
+- `bridge.GetTileFlags`
+- `bridge.GetTileDataName`
+- `values.AddRange`
+- `bridge.GetTileDataProperties(group, tileId).Select`
+- `bridge.GetTileDataProperties`
+- `values.ToArray`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1866,34 +1952,35 @@ private InjectionValue BuildTileData(int group, int tileId)
         }
 ```
 
+
 <a id="helper-af8ac31ea719387b"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`
 
-아래 조건을 확인하고 표시된 결과를 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `values`
+**매개변수:** `InjectionValue[] values`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5016`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5034`.
 
 `private InjectionValue CompactGetMobiles(InjectionValue[] values)`
 
 **결과:** `InjectionValue`.
 
-**결과:** `new InjectionValue(mobiles.Select(id => new InjectionValue(id)).ToArray())`.
+**조건:**
 
-**호출:** `ResolveCompactDistance`, `ResolveCompactMaxZ`, `ToBoolean`, `FilterMobiles`, `mobiles.OrderBy(id => bridge.GetDistance(id)).ThenBy`, `mobiles.OrderBy`, `mobiles.Select(id => new InjectionValue(id)).ToArray`, `mobiles.Select`.
-
-**조건:** `nearest`.
+- `nearest`
 
 **호출:**
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveCompactDistance`](KO-Runtime-Helpers-6#helper-6cd9bbd8eee52d89): `ResolveCompactDistance(values[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveCompactMaxZ`](KO-Runtime-Helpers-7#helper-7bea7bf982fd78fc): `ResolveCompactMaxZ(values[3])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[5])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[6])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[7])`.
-- [`InjectionScript.Runtime.InjectionApiUO.FilterMobiles`](KO-Runtime-Helpers-0#helper-072b21f0062ab0b3): `FilterMobiles(distance, notoriety, body, maxZ, -1, includeSelf, false, aliveOnly, visibleOnly)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDistance`](KO-Runtime-Helpers-4#helper-49a0c99032e6375c): `bridge.GetDistance(id)`.
+
+- `ResolveCompactDistance`
+- `ResolveCompactMaxZ`
+- `ToBoolean`
+- `FilterMobiles`
+- `mobiles.OrderBy(id => bridge.GetDistance(id)).ThenBy`
+- `mobiles.OrderBy`
+- `bridge.GetDistance`
+- `mobiles.Select(id => new InjectionValue(id)).ToArray`
+- `mobiles.Select`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1933,40 +2020,34 @@ private InjectionValue CompactGetMobiles(InjectionValue[] values)
         }
 ```
 
+
 <a id="helper-a4e473d71697583a"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`
 
-아래 조건을 확인하고 표시된 결과를 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `values`
+**매개변수:** `InjectionValue[] values`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2244`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2270`.
 
 `private int CompactNewMoveXY(InjectionValue[] values)`
 
 **결과:** `int`.
 
-**호출:** `NumberConversions.ToInt`, `Math.Max`, `ToBoolean`, `MoveToCanonical`, `bridge.GetZ`.
+**조건:**
 
-**조건:** `values == null || values.Length < 5 || values.Length > 13`; `values.Length > 5`; `values[5].Kind == InjectionValueKind.String`; `NumberConversions.ToInt(values[5]) != 0`.
+- `values == null || values.Length < 5 || values.Length > 13`
+- `values.Length > 5`
+- `values[5].Kind == InjectionValueKind.String`
+- `NumberConversions.ToInt(values[5]) != 0`
 
 **호출:**
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[5])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[6])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[7])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[8])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[9])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[10])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[11])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[12])`.
-- [`InjectionScript.Runtime.InjectionApiUO.MoveToCanonical`](KO-Runtime-Helpers-7#helper-7749288b170cd1b5): `MoveToCanonical(NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]), bridge.GetZ(bridge.Self), NumberConversions.ToInt(values[3]), ToBoolean(values[4]), accuracyZ, ToBoolean(values[2]), callback, timeout, maxSteps, maxDistance, avoidMobiles, openDoors, stopOnStuck)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](KO-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[3])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[2])`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+- `NumberConversions.ToInt`
+- `Math.Max`
+- `ToBoolean`
+- `MoveToCanonical`
+- `bridge.GetZ`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2018,24 +2099,27 @@ private int CompactNewMoveXY(InjectionValue[] values)
         }
 ```
 
+
 <a id="helper-ab22aefe4ec5e8b7"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.ConvertSkillName`
 
-아래 조건을 확인하고 표시된 결과를 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `skillName`
+**매개변수:** `string skillName`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6686`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6704`.
 
 `private int? ConvertSkillName(string skillName)`
 
 **결과:** `int?`.
 
-**결과:** `skillId`; `null`.
+**조건:**
 
-**호출:** `skillNameToSkillId.TryGetValue`.
+- `skillNameToSkillId.TryGetValue(skillName, out var skillId)`
 
-**조건:** `skillNameToSkillId.TryGetValue(skillName, out var skillId)`.
+**호출:**
+
+- `skillNameToSkillId.TryGetValue`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2054,6 +2138,7 @@ private int? ConvertSkillName(string skillName)
 
         }
 ```
+
 
 <a id="helper-ac7f8959d4405cc4"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`
@@ -3135,22 +3220,19 @@ case "userec":
 <a id="helper-ab6c551967ac809e"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.FindMobile`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `stateFilter`, `rangeFilter`, `verticalFilter`
+**매개변수:** `InjectionValue stateFilter, InjectionValue rangeFilter, InjectionValue verticalFilter`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3761`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3779`.
 
 `public int FindMobile(InjectionValue stateFilter, InjectionValue rangeFilter, InjectionValue verticalFilter)`
 
 **결과:** `int`.
 
-**결과:** `FindMobile(stateFilter, rangeFilter, verticalFilter, new InjectionValue("all"))`.
-
-**호출:** `FindMobile`.
-
 **호출:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(stateFilter, rangeFilter, verticalFilter, new InjectionValue("all"))`.
+
+- `FindMobile`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3160,20 +3242,23 @@ public int FindMobile(InjectionValue stateFilter, InjectionValue rangeFilter, In
             FindMobile(stateFilter, rangeFilter, verticalFilter, new InjectionValue("all"));
 ```
 
+
 <a id="helper-ae7ded435b32a801"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.GListPosValue`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `index`
+**매개변수:** `int index`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3385`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3415`.
 
 `public InjectionValue GListPosValue(int index)`
 
 **결과:** `InjectionValue`.
 
-**결과:** `index >= 0 && index < globalList.Count ? globalList[index].Value : InjectionValue.Zero`.
+**호출:**
+
+—
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3181,26 +3266,23 @@ public int FindMobile(InjectionValue stateFilter, InjectionValue rangeFilter, In
 public InjectionValue GListPosValue(int index) => index >= 0 && index < globalList.Count ? globalList[index].Value : InjectionValue.Zero;
 ```
 
+
 <a id="helper-a117d7a67f05eab0"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.GetColor`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3718`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3736`.
 
 `public string GetColor()`
 
 **결과:** `string`.
 
-**결과:** `GetColor(new InjectionValue(bridge.Self))`.
-
-**호출:** `GetColor`.
-
 **호출:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetColor`](KO-Runtime-Helpers-4#helper-49b7f200a40f5edb): `GetColor(new InjectionValue(bridge.Self))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+- `GetColor`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3208,26 +3290,24 @@ public InjectionValue GListPosValue(int index) => index >= 0 && index < globalLi
 public string GetColor() => GetColor(new InjectionValue(bridge.Self));
 ```
 
+
 <a id="helper-a277787ed3cf56a0"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.GetDistance`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `id`
+**매개변수:** `string id`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3671`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3689`.
 
 `public int GetDistance(string id)`
 
 **결과:** `int`.
 
-**결과:** `GetDistance(GetObject(id))`.
-
-**호출:** `GetDistance`, `GetObject`.
-
 **호출:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDistance`](KO-Runtime-Helpers-2#helper-2a64e54479f50ccb): `GetDistance(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+- `GetDistance`
+- `GetObject`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3235,25 +3315,23 @@ public string GetColor() => GetColor(new InjectionValue(bridge.Self));
 public int GetDistance(string id) => GetDistance(GetObject(id));
 ```
 
+
 <a id="helper-a606847703f4d62d"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.GetGumpCount`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3326`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3356`.
 
 `public int GetGumpCount()`
 
 **결과:** `int`.
 
-**결과:** `bridge.GetGumpCount()`.
-
-**호출:** `bridge.GetGumpCount`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpCount`](KO-Runtime-Helpers-6#helper-64621b9650b3e924): `bridge.GetGumpCount()`.
+
+- `bridge.GetGumpCount`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3261,27 +3339,27 @@ public int GetDistance(string id) => GetDistance(GetObject(id));
 public int GetGumpCount() => bridge.GetGumpCount();
 ```
 
+
 <a id="helper-aacb1df14a10e80c"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.GetLandTileAt`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `x`, `y`, `map`
+**매개변수:** `InjectionValue x, InjectionValue y, InjectionValue map`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6291`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6309`.
 
 `public InjectionValue GetLandTileAt(InjectionValue x, InjectionValue y, InjectionValue map)`
 
 **결과:** `InjectionValue`.
 
-**호출:** `NumberConversions.ToInt`, `bridge.GetLandscapeTile`, `Array.Empty<int>`, `BuildWorldTileRecord`, `Array.Empty<InjectionValue>`.
-
 **호출:**
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(y)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(map)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLandscapeTile`](KO-Runtime-Helpers-C#helper-cf7e778e683274b1): `bridge.GetLandscapeTile(cellX, cellY, world)`.
-- [`InjectionScript.Runtime.InjectionApiUO.BuildWorldTileRecord`](KO-Runtime-Helpers-3#helper-326cd9f5f9963fb3): `BuildWorldTileRecord("land", 0, land[0], cellX, cellY, land[1], 0, 0)`.
+
+- `NumberConversions.ToInt`
+- `bridge.GetLandscapeTile`
+- `Array.Empty<int>`
+- `BuildWorldTileRecord`
+- `Array.Empty<InjectionValue>`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3307,26 +3385,31 @@ public InjectionValue GetLandTileAt(InjectionValue x, InjectionValue y, Injectio
         }
 ```
 
+
 <a id="helper-a0bf85e9c2a4a7d5"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.GetUserStatics`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6377`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6395`.
 
 `public InjectionValue GetUserStatics()`
 
 **결과:** `InjectionValue`.
 
-**호출:** `state.UserStatics.OrderBy(pair => pair.Key)
+**호출:**
+
+- `state.UserStatics.OrderBy(pair => pair.Key)
 
                 .Select(pair => new InjectionValue(new[] { new InjectionValue(pair.Key), new InjectionValue(pair.Value) }))
 
-                .ToArray`, `state.UserStatics.OrderBy(pair => pair.Key)
+                .ToArray`
+- `state.UserStatics.OrderBy(pair => pair.Key)
 
-                .Select`, `state.UserStatics.OrderBy`.
+                .Select`
+- `state.UserStatics.OrderBy`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3340,23 +3423,26 @@ public InjectionValue GetUserStatics()
                 .ToArray());
 ```
 
+
 <a id="helper-a8c34f17abe1edec"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.GetWeaponAbilities`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5995`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6013`.
 
 `public InjectionValue GetWeaponAbilities()`
 
 **결과:** `InjectionValue`.
 
-**호출:** `(bridge.GetWeaponAbilities() ?? Array.Empty<int>()).Select(value => new InjectionValue(value)).ToArray`, `(bridge.GetWeaponAbilities() ?? Array.Empty<int>()).Select`, `bridge.GetWeaponAbilities`, `Array.Empty<int>`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWeaponAbilities`](KO-Runtime-Helpers-F#helper-f5a53279216a0ff4): `bridge.GetWeaponAbilities()`.
+
+- `(bridge.GetWeaponAbilities() ?? Array.Empty<int>()).Select(value => new InjectionValue(value)).ToArray`
+- `(bridge.GetWeaponAbilities() ?? Array.Empty<int>()).Select`
+- `bridge.GetWeaponAbilities`
+- `Array.Empty<int>`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3366,26 +3452,24 @@ public InjectionValue GetWeaponAbilities() => new InjectionValue(
             (bridge.GetWeaponAbilities() ?? Array.Empty<int>()).Select(value => new InjectionValue(value)).ToArray());
 ```
 
+
 <a id="helper-a959b48bda6cece1"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.GetYellowBar`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `id`
+**매개변수:** `InjectionValue id`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3881`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3899`.
 
 `public int GetYellowBar(InjectionValue id)`
 
 **결과:** `int`.
 
-**결과:** `bridge.GetYellowBar(GetObject(id))`.
-
-**호출:** `bridge.GetYellowBar`, `GetObject`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetYellowBar`](KO-Runtime-Helpers-4#helper-4df1b57a54e32332): `bridge.GetYellowBar(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+
+- `bridge.GetYellowBar`
+- `GetObject`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3393,31 +3477,30 @@ public InjectionValue GetWeaponAbilities() => new InjectionValue(
 public int GetYellowBar(InjectionValue id) => bridge.GetYellowBar(GetObject(id));
 ```
 
+
 <a id="helper-a02791b3a003926a"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Hex2Int`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `value`
+**매개변수:** `InjectionValue value`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3886`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3904`.
 
 `public int Hex2Int(InjectionValue value)`
 
 **결과:** `int`.
 
-**결과:** `NumberConversions.ToInt(value)`.
-
-**호출:** `NumberConversions.ToInt`.
-
 **호출:**
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+
+- `NumberConversions.ToInt`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
 ```csharp INTERNALIMPLEMENTATION
 public int Hex2Int(InjectionValue value) => NumberConversions.ToInt(value);
 ```
+
 
 <a id="helper-ad9dcd551330f98d"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.InfoGump`
@@ -3426,7 +3509,7 @@ public int Hex2Int(InjectionValue value) => NumberConversions.ToInt(value);
 
 **매개변수:** `InjectionValue gump`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3297`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3324`.
 
 `public string InfoGump(InjectionValue gump)`
 
@@ -3434,9 +3517,10 @@ public int Hex2Int(InjectionValue value) => NumberConversions.ToInt(value);
 
 **호출:**
 
+- `gump.String.Trim`
+- `selector.Equals`
 - `NumberConversions.ToInt`
 - `bridge.GetGumpInspectorText`
-- `document.StartsWith`
 - `bridge.ShowGumpInspector`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
@@ -3446,13 +3530,19 @@ public string InfoGump(InjectionValue gump)
 
         {
 
-            int id = NumberConversions.ToInt(gump);
+            string selector = gump.Kind == InjectionValueKind.String ? gump.String.Trim() : string.Empty;
+
+            int id = selector.Equals("last", StringComparison.OrdinalIgnoreCase)
+
+                || selector.Equals("lastgump", StringComparison.OrdinalIgnoreCase)
+
+                || selector.Equals("last gump", StringComparison.OrdinalIgnoreCase)
+
+                ? -1 : NumberConversions.ToInt(gump);
 
             string document = bridge.GetGumpInspectorText(id);
 
-            if (!document.StartsWith("UO.InfoGump:", StringComparison.Ordinal))
-
-                bridge.ShowGumpInspector(id);
+            bridge.ShowGumpInspector(id);
 
             return document;
 
@@ -3463,23 +3553,19 @@ public string InfoGump(InjectionValue gump)
 <a id="helper-a7aa0244cda16d72"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.LastTargetX`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3895`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3913`.
 
 `public int LastTargetX()`
 
 **결과:** `int`.
 
-**결과:** `bridge is ITargetSnapshotBridge snapshot ? snapshot.LastTargetX : bridge.GetX(bridge.LastTarget)`.
-
-**호출:** `bridge.GetX`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](KO-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.LastTarget)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](KO-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+- `bridge.GetX`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3487,28 +3573,29 @@ public string InfoGump(InjectionValue gump)
 public int LastTargetX() => bridge is ITargetSnapshotBridge snapshot ? snapshot.LastTargetX : bridge.GetX(bridge.LastTarget);
 ```
 
+
 <a id="helper-a1e741a1e7ef9294"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.LastTile`
 
-아래 조건을 확인하고 표시된 결과를 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `index`
+**매개변수:** `InjectionValue index`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4428`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4446`.
 
 `public int LastTile(InjectionValue index)`
 
 **결과:** `int`.
 
-**결과:** `0`; `NormalizeLastTile(bridge?.LastTile())[i]`.
+**조건:**
 
-**호출:** `NumberConversions.ToInt`, `NormalizeLastTile`, `.LastTile`.
-
-**조건:** `i < 0 || i > 3`.
+- `i < 0 || i > 3`
 
 **호출:**
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(index)`.
-- [`InjectionScript.Runtime.InjectionApiUO.NormalizeLastTile`](KO-Runtime-Helpers-9#helper-9d362ea67928a55f): `NormalizeLastTile(bridge?.LastTile())`.
+
+- `NumberConversions.ToInt`
+- `NormalizeLastTile`
+- `.LastTile`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3532,26 +3619,23 @@ public int LastTile(InjectionValue index)
         }
 ```
 
+
 <a id="helper-aebaaef72362cdc2"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Poisoned`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3869`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3887`.
 
 `public int Poisoned()`
 
 **결과:** `int`.
 
-**결과:** `bridge.Poisoned(bridge.Self)`.
-
-**호출:** `bridge.Poisoned`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Poisoned`](KO-Runtime-Helpers-0#helper-09f03662cd669bce): `bridge.Poisoned(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+
+- `bridge.Poisoned`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3559,23 +3643,23 @@ public int LastTile(InjectionValue index)
 public int Poisoned() => bridge.Poisoned(bridge.Self);
 ```
 
+
 <a id="helper-a21a08da92d099ca"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Press`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `key`, `count`, `delay`
+**매개변수:** `int key, int count, int delay`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5375`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5393`.
 
 `public void Press(int key, int count, int delay)`
 
 **결과:** `void`.
 
-**호출:** `KeyPress`.
-
 **호출:**
-- [`InjectionScript.Runtime.InjectionApiUO.KeyPress`](KO-Runtime-Helpers-4#helper-40017d6d528c3ba6): `KeyPress(key, count, delay)`.
+
+- `KeyPress`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3583,22 +3667,23 @@ public int Poisoned() => bridge.Poisoned(bridge.Self);
 public void Press(int key, int count, int delay) => KeyPress(key, count, delay);
 ```
 
+
 <a id="helper-a767e5ec40eb6013"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Random`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `max`
+**매개변수:** `int max`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6040`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6058`.
 
 `public int Random(int max)`
 
 **결과:** `int`.
 
-**결과:** `random.Next(max)`.
+**호출:**
 
-**호출:** `random.Next`.
+- `random.Next`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3612,21 +3697,23 @@ public int Random(int max)
         }
 ```
 
+
 <a id="helper-a0aed13176f44d44"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.ReadGoldValue`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4004`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4022`.
 
 `private InjectionValue ReadGoldValue()`
 
 **결과:** `InjectionValue`.
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Gold`](KO-Runtime-Helpers-B#helper-bf63232c3c816c67): `bridge.Gold`.
+
+—
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3650,24 +3737,24 @@ private InjectionValue ReadGoldValue()
         }
 ```
 
+
 <a id="helper-ac096816286b3ce8"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.SendShopReply`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `reply`
+**매개변수:** `InjectionValue reply`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6440`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6458`.
 
 `public void SendShopReply(InjectionValue reply)`
 
 **결과:** `void`.
 
-**호출:** `bridge.SendShopReply`, `reply.ToString`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SendShopReply`](KO-Runtime-Helpers-F#helper-f2ddd7d7cdb30875): `bridge.SendShopReply(reply.ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `reply.ToString()`.
+
+- `bridge.SendShopReply`
+- `reply.ToString`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3675,24 +3762,24 @@ private InjectionValue ReadGoldValue()
 public void SendShopReply(InjectionValue reply) => bridge.SendShopReply(reply.ToString());
 ```
 
+
 <a id="helper-ae035b8db8f18f06"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Set`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `name`, `valueStr`
+**매개변수:** `string name, string valueStr`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3653`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3671`.
 
 `public void Set(string name, string valueStr)`
 
 **결과:** `void`.
 
-**호출:** `NumberConversions.TryStr2Int`, `Set`.
-
 **호출:**
-- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](KO-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(valueStr, out var value)`.
-- [`InjectionScript.Runtime.InjectionApiUO.Set`](KO-Runtime-Helpers-4#helper-4024f7cce074d2cc): `Set(name, valueInt)`.
+
+- `NumberConversions.TryStr2Int`
+- `Set`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3708,25 +3795,25 @@ public void Set(string name, string valueStr)
         }
 ```
 
+
 <a id="helper-a3c6ad4e4efe6b33"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.SetEasyUO`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `number`, `value`
+**매개변수:** `InjectionValue number, InjectionValue value`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3891`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3909`.
 
 `public void SetEasyUO(InjectionValue number, InjectionValue value)`
 
 **결과:** `void`.
 
-**호출:** `bridge.SetEasyUO`, `NumberConversions.ToInt`, `value.ToString`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetEasyUO`](KO-Runtime-Helpers-5#helper-52a91cc86def7a37): `bridge.SetEasyUO(NumberConversions.ToInt(number), value.ToString())`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(number)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+
+- `bridge.SetEasyUO`
+- `NumberConversions.ToInt`
+- `value.ToString`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3736,27 +3823,26 @@ public void SetEasyUO(InjectionValue number, InjectionValue value)
             => bridge.SetEasyUO(NumberConversions.ToInt(number), value.ToString());
 ```
 
+
 <a id="helper-ac989b0985111711"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.SetGump`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `gumpId`, `identifier`, `key`, `stateValue`
+**매개변수:** `InjectionValue gumpId, InjectionValue identifier, InjectionValue key, InjectionValue stateValue`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3340`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3370`.
 
 `public void SetGump(InjectionValue gumpId, InjectionValue identifier, InjectionValue key, InjectionValue stateValue)`
 
 **결과:** `void`.
 
-**호출:** `bridge.SetGumpValue`, `NumberConversions.ToInt`, `identifier.ToString`, `stateValue.ToString`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](KO-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(NumberConversions.ToInt(gumpId), identifier.ToString(), NumberConversions.ToInt(key), stateValue.ToString())`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(gumpId)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `identifier.ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(key)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `stateValue.ToString()`.
+
+- `bridge.SetGumpValue`
+- `NumberConversions.ToInt`
+- `identifier.ToString`
+- `stateValue.ToString`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3766,20 +3852,23 @@ public void SetGump(InjectionValue gumpId, InjectionValue identifier, InjectionV
             => bridge.SetGumpValue(NumberConversions.ToInt(gumpId), identifier.ToString(), NumberConversions.ToInt(key), stateValue.ToString());
 ```
 
+
 <a id="helper-ae980b23d1c98929"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Time`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** 매개변수가 없습니다.
+**매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6033`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6051`.
 
 `public int Time()`
 
 **결과:** `int`.
 
-**결과:** `now.Hour * 10000 + now.Minute * 100 + now.Second`.
+**호출:**
+
+—
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3795,26 +3884,24 @@ public int Time()
         }
 ```
 
+
 <a id="helper-a38dd701b305e764"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.TradeName`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `windowIndex`
+**매개변수:** `InjectionValue windowIndex`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3391`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3421`.
 
 `public string TradeName(InjectionValue windowIndex)`
 
 **결과:** `string`.
 
-**결과:** `bridge.TradeName(NumberConversions.ToInt(windowIndex))`.
-
-**호출:** `bridge.TradeName`, `NumberConversions.ToInt`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TradeName`](KO-Runtime-Helpers-3#helper-30d163f0a3f82410): `bridge.TradeName(NumberConversions.ToInt(windowIndex))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(windowIndex)`.
+
+- `bridge.TradeName`
+- `NumberConversions.ToInt`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3822,28 +3909,36 @@ public int Time()
 public string TradeName(InjectionValue windowIndex) => bridge.TradeName(NumberConversions.ToInt(windowIndex));
 ```
 
+
 <a id="helper-a8d69e725c1f48c7"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.TryDeserializeRecordedValue`
 
-아래 조건을 확인하고 표시된 결과를 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `field`, `value`
+**매개변수:** `string field, out InjectionValue value`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2784`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2812`.
 
 `private static bool TryDeserializeRecordedValue(string field, out InjectionValue value)`
 
 **결과:** `bool`.
 
-**결과:** `false`; `true`.
+**조건:**
 
-**호출:** `field.Substring`, `int.TryParse`, `double.TryParse`, `DecodeRecordingText`, `Array.Empty<InjectionValue>`, `decoded.Split`, `TryDeserializeRecordedValue`.
-
-**조건:** `field == null || field.Length < 2 || field[1] != ':'`; `!int.TryParse(payload, NumberStyles.Integer, CultureInfo.InvariantCulture, out int integer)`; `!double.TryParse(payload, NumberStyles.Float, CultureInfo.InvariantCulture, out double number)`; `decoded.Length == 0`.
+- `field == null || field.Length < 2 || field[1] != ':'`
+- `!int.TryParse(payload, NumberStyles.Integer, CultureInfo.InvariantCulture, out int integer)`
+- `!double.TryParse(payload, NumberStyles.Float, CultureInfo.InvariantCulture, out double number)`
+- `decoded.Length == 0`
 
 **호출:**
-- [`InjectionScript.Runtime.InjectionApiUO.DecodeRecordingText`](KO-Runtime-Helpers-F#helper-fe62b19e041044cb): `DecodeRecordingText(payload)`.
-- [`InjectionScript.Runtime.InjectionApiUO.TryDeserializeRecordedValue`](KO-Runtime-Helpers-A#helper-a8d69e725c1f48c7): `TryDeserializeRecordedValue(nestedFields[index], out nested[index])`.
+
+- `field.Substring`
+- `int.TryParse`
+- `double.TryParse`
+- `DecodeRecordingText`
+- `Array.Empty<InjectionValue>`
+- `decoded.Split`
+- `TryDeserializeRecordedValue`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3925,32 +4020,31 @@ private static bool TryDeserializeRecordedValue(string field, out InjectionValue
         }
 ```
 
+
 <a id="helper-a5cd17d603d3b216"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Unequip`
 
-아래 식의 값을 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `layer`
+**매개변수:** `string layer`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5816`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5834`.
 
 `public int Unequip(string layer)`
 
 **결과:** `int`.
 
-**결과:** `bridge.Unequip(ConvertLayer(layer))`.
-
-**호출:** `bridge.Unequip`, `ConvertLayer`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unequip`](KO-Runtime-Helpers-F#helper-f94cf662ee168973): `bridge.Unequip(ConvertLayer(layer))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ConvertLayer`](KO-Runtime-Helpers-6#helper-690790caec713dac): `ConvertLayer(layer)`.
+
+- `bridge.Unequip`
+- `ConvertLayer`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
 ```csharp INTERNALIMPLEMENTATION
 public int Unequip(string layer) => bridge.Unequip(ConvertLayer(layer));
 ```
+
 
 <a id="helper-a3843a800423009d"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.WaitForMoveConfirmation`
@@ -4057,30 +4151,33 @@ private bool WaitForMoveConfirmation(int id, int originalQuantity, int expectedM
 <a id="helper-ac3cd057f080e6dd"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.WaitJournalLine`
 
-아래 조건을 확인하고 표시된 결과를 반환합니다.
+표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `arguments`, `systemOnly`
+**매개변수:** `InjectionValue[] arguments, bool systemOnly`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2510`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2538`.
 
 `private InjectionValue WaitJournalLine(InjectionValue[] arguments, bool systemOnly)`
 
 **결과:** `InjectionValue`.
 
-**결과:** `InjectionValue.True`; `InjectionValue.False`.
+**조건:**
 
-**호출:** `arguments[1].ToString`, `Math.Max`, `NumberConversions.ToInt`, `GetJournalStartAge`, `timeSource.Now.AddMilliseconds`, `Math.Min`, `bridge.InJournalSystemBetweenTimes`, `bridge.InJournalBetweenTimes`.
-
-**조건:** `result > 0`; `timeout > 0 && timeSource.Now >= deadline`.
+- `result > 0`
+- `timeout > 0 && timeSource.Now >= deadline`
 
 **호출:**
-- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[1].ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[2])`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetJournalStartAge`](KO-Runtime-Helpers-9#helper-99c559e6b5698989): `GetJournalStartAge(arguments.Length > 0 ? arguments[0] : InjectionValue.Zero)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.InJournalSystemBetweenTimes`](KO-Runtime-Helpers-7#helper-70412d60af616687): `bridge.InJournalSystemBetweenTimes(pattern, currentStartAge, 0, -1)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.InJournalBetweenTimes`](KO-Runtime-Helpers-7#helper-7213a8dbb9051512): `bridge.InJournalBetweenTimes(pattern, currentStartAge, 0, -1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SelectJournalSearchResult`](KO-Runtime-Helpers-3#helper-38b2c70842d3db41): `SelectJournalSearchResult(result, pattern, ignoreCase: true)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](KO-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(25)`.
+
+- `arguments[1].ToString`
+- `Math.Max`
+- `NumberConversions.ToInt`
+- `GetJournalStartAge`
+- `timeSource.Now.AddMilliseconds`
+- `Math.Min`
+- `bridge.InJournalSystemBetweenTimes`
+- `bridge.InJournalBetweenTimes`
+- `SelectJournalSearchResult`
+- `bridge.Wait`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4142,28 +4239,26 @@ private InjectionValue WaitJournalLine(InjectionValue[] arguments, bool systemOn
         }
 ```
 
+
 <a id="helper-a9bda87af54bd258"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.WaitTargetTile`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `type`, `x`, `y`, `z`
+**매개변수:** `InjectionValue type, InjectionValue x, InjectionValue y, InjectionValue z`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4305`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4323`.
 
 `public void WaitTargetTile(InjectionValue type, InjectionValue x, InjectionValue y, InjectionValue z)`
 
 **결과:** `void`.
 
-**호출:** `bridge.WaitTargetTile`, `ResolveType`, `NumberConversions.ToInt`, `Timer`.
-
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitTargetTile`](KO-Runtime-Helpers-0#helper-0272bb374f8ce9dc): `bridge.WaitTargetTile(ResolveType(type), NumberConversions.ToInt(x), NumberConversions.ToInt(y), NumberConversions.ToInt(z))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(y)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(z)`.
-- [`InjectionScript.Runtime.InjectionApiUO.Timer`](KO-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+
+- `bridge.WaitTargetTile`
+- `ResolveType`
+- `NumberConversions.ToInt`
+- `Timer`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4179,32 +4274,38 @@ public void WaitTargetTile(InjectionValue type, InjectionValue x, InjectionValue
         }
 ```
 
+
 <a id="helper-a2530ebebb1f3490"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.WaitingForJournalText`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
-**매개변수:** `startTime`, `maxDelay`, `text`, `equals`, `ignoreCase`, `skillNameOrObjectId`
+**매개변수:** `int startTime, int maxDelay, string text, int equals, int ignoreCase, InjectionValue skillNameOrObjectId`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5523`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5541`.
 
 `public void WaitingForJournalText(int startTime, int maxDelay, string text, int equals, int ignoreCase, InjectionValue skillNameOrObjectId)`
 
 **결과:** `void`.
 
-**호출:** `Math.Max`, `timeSource.Now.AddMilliseconds`, `SelectJournalEntry`, `TriggerWaitAction`, `bridge.JournalEntryCount`, `ReadJournalSnapshot`, `JournalEntryTime`, `FindJournalPatternId`.
+**조건:**
 
-**조건:** `lineTime < 0 || lineTime < startTime`; `matchId >= 0`; `timeSource.Now >= deadline`.
+- `lineTime < 0 || lineTime < startTime`
+- `matchId >= 0`
+- `timeSource.Now >= deadline`
 
 **호출:**
-- [`InjectionScript.Runtime.InjectionApiUO.SelectJournalEntry`](KO-Runtime-Helpers-F#helper-f235666fb4823fd4): `SelectJournalEntry(null)`.
-- [`InjectionScript.Runtime.InjectionApiUO.TriggerWaitAction`](KO-Runtime-Helpers-4#helper-4b34b4cd7f79f627): `TriggerWaitAction(skillNameOrObjectId)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalEntryCount`](KO-Runtime-Helpers-6#helper-6a5f444900d40366): `bridge.JournalEntryCount()`.
-- [`InjectionScript.Runtime.InjectionApiUO.ReadJournalSnapshot`](KO-Runtime-Helpers-F#helper-f57873b3e2886c31): `ReadJournalSnapshot(index)`.
-- [`InjectionScript.Runtime.InjectionApiUO.JournalEntryTime`](KO-Runtime-Helpers-D#helper-dc5c2005cb4a8ac5): `JournalEntryTime(entry.Timestamp)`.
-- [`InjectionScript.Runtime.InjectionApiUO.FindJournalPatternId`](KO-Runtime-Helpers-F#helper-f79bf12bbaa43b6e): `FindJournalPatternId(journalText, pattern, exactMatch, caseInsensitive)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SelectJournalEntry`](KO-Runtime-Helpers-F#helper-f235666fb4823fd4): `SelectJournalEntry(entry)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](KO-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(Math.Min(25, Math.Max(1, timeout)))`.
+
+- `Math.Max`
+- `timeSource.Now.AddMilliseconds`
+- `SelectJournalEntry`
+- `TriggerWaitAction`
+- `bridge.JournalEntryCount`
+- `ReadJournalSnapshot`
+- `JournalEntryTime`
+- `FindJournalPatternId`
+- `bridge.Wait`
+- `Math.Min`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4281,6 +4382,7 @@ public void WaitingForJournalText(int startTime, int maxDelay, string text, int 
 
         }
 ```
+
 
 <a id="helper-a8acc412a4772961"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Alive]`
@@ -4553,6 +4655,7 @@ internal void Clear()
         }
 ```
 
+
 <a id="helper-a3b47afdacf8e42b"></a>
 ## `InjectionScript.Runtime.State.SharedGlobalStore.Snapshot`
 
@@ -4565,6 +4668,10 @@ internal void Clear()
 `public Dictionary<string, string> Snapshot()`
 
 **결과:** `Dictionary<string, string>`.
+
+**조건:**
+
+- `filePath == null`
 
 **호출:**
 

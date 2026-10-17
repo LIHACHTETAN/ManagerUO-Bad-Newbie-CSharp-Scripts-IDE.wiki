@@ -9,7 +9,7 @@
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
 **Источник:** `Project_Full/src/ClassicUO.CSharp/CSharpCallbacks.cs:116`.
 
@@ -17,12 +17,15 @@
 
 **Результат:** `void`.
 
-**Вызовы:** `token.ThrowIfCancellationRequested`, `Cancellation.ThrowIfCancellationRequested`, `CSharpExecutionScope.VerifyActive`.
+**Условия:**
 
-**Условия:** `IsDisposed`.
+- `IsDisposed`
 
 **Вызовы:**
-- [`ClassicUO.CSharp.CSharpExecutionScope.VerifyActive`](RU-Runtime-Helpers-6#helper-649858299f5d1016): `CSharpExecutionScope.VerifyActive()`.
+
+- `token.ThrowIfCancellationRequested`
+- `Cancellation.ThrowIfCancellationRequested`
+- `CSharpExecutionScope.VerifyActive`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -36,30 +39,31 @@ internal void Verify()
     }
 ```
 
+
 <a id="helper-1cb203460cdf50e4"></a>
 ## `ClassicUO.Configuration.ProfileManager.ResetCurrentProfileToDefault`
 
-Проверяет условия ниже и возвращает показанный результат.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Configuration/ProfileManager.cs:372`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Configuration/ProfileManager.cs:382`.
 
 `internal static bool ResetCurrentProfileToDefault()`
 
 **Результат:** `bool`.
 
-**Результат:** `false`; `true`.
+**Условия:**
 
-**Вызовы:** `string.IsNullOrWhiteSpace`, `NewFromDefault`, `ValidateFields`, `SaveCurrentProfile`, `ClientFontManager.Invalidate`.
-
-**Условия:** `CurrentProfile == null || string.IsNullOrWhiteSpace(ProfilePath)`.
+- `CurrentProfile == null || string.IsNullOrWhiteSpace(ProfilePath)`
 
 **Вызовы:**
-- [`ClassicUO.Configuration.ProfileManager.NewFromDefault`](RU-Runtime-Helpers-9#helper-92e88ff505f4d230): `NewFromDefault()`.
-- [`ClassicUO.Configuration.ProfileManager.ValidateFields`](RU-Runtime-Helpers-3#helper-349ecec66fbf14e9): `ValidateFields(reset)`.
-- [`ClassicUO.Configuration.ProfileManager.SaveCurrentProfile`](RU-Runtime-Helpers-9#helper-9be8ea55ee371758): `SaveCurrentProfile()`.
-- [`ClassicUO.Game.Managers.ClientFontManager.Invalidate`](RU-Runtime-Helpers-F#helper-f9404e7d91891691): `ClientFontManager.Invalidate()`.
+
+- `string.IsNullOrWhiteSpace`
+- `NewFromDefault`
+- `ValidateFields`
+- `SaveCurrentProfile`
+- `ClientFontManager.Invalidate`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -105,6 +109,7 @@ internal static bool ResetCurrentProfileToDefault()
         }
 ```
 
+
 <a id="helper-1c1bad9e4453edef"></a>
 ## `ClassicUO.Game.Data.MovementSpeed.ConfigureYokoMovementTimers`
 
@@ -140,9 +145,9 @@ internal static void ConfigureYokoMovementTimers(
 <a id="helper-1abf1140c6ee4ffe"></a>
 ## `ClassicUO.Game.Data.StaticFilters.IsTree`
 
-Проверяет условия ниже и возвращает показанный результат.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `g`, `index`
+**Параметры:** `ushort g, out int index`
 
 **Источник:** `Project_Full/src/ClassicUO.Client/Game/Data/StaticFilters.cs:240`.
 
@@ -150,9 +155,14 @@ internal static void ConfigureYokoMovementTimers(
 
 **Результат:** `bool`.
 
-**Результат:** `true`; `false`.
+**Условия:**
 
-**Условия:** `(flag & STATIC_TILES_FILTER_FLAGS.STFF_STUMP) != 0`; `(flag & STATIC_TILES_FILTER_FLAGS.STFF_STUMP_HATCHED) != 0`.
+- `(flag & STATIC_TILES_FILTER_FLAGS.STFF_STUMP) != 0`
+- `(flag & STATIC_TILES_FILTER_FLAGS.STFF_STUMP_HATCHED) != 0`
+
+**Вызовы:**
+
+—
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -182,25 +192,24 @@ internal static void ConfigureYokoMovementTimers(
         }
 ```
 
+
 <a id="helper-18f04ebe48a83b58"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddJournalIgnore`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `text`
+**Параметры:** `string text`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2163`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2185`.
 
 `public void AddJournalIgnore(string text)`
 
 **Результат:** `void`.
 
-**Вызовы:** `Invoke`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => JournalManager.AddYokoIgnoredText(text))`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => JournalManager.AddYokoIgnoredText(text))`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.JournalManager.AddYokoIgnoredText`](RU-Runtime-Helpers-F#helper-f8e91e23441f8b8c): `JournalManager.AddYokoIgnoredText(text)`.
+
+- `Invoke`
+- `JournalManager.AddYokoIgnoredText`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -208,25 +217,24 @@ internal static void ConfigureYokoMovementTimers(
 public void AddJournalIgnore(string text) => Invoke(() => JournalManager.AddYokoIgnoredText(text));
 ```
 
+
 <a id="helper-144c9f8a441eb698"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelNextTarget`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1286`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1290`.
 
 `public void CancelNextTarget()`
 
 **Результат:** `void`.
 
-**Вызовы:** `Invoke`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _manager.CancelNextServerTarget(_cancellationToken))`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _manager.CancelNextServerTarget(_cancellationToken))`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.YokoInjectionManager.CancelNextServerTarget`](RU-Runtime-Helpers-D#helper-d514cf7bacd1662e): `_manager.CancelNextServerTarget(_cancellationToken)`.
+
+- `Invoke`
+- `_manager.CancelNextServerTarget`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -234,24 +242,24 @@ public void AddJournalIgnore(string text) => Invoke(() => JournalManager.AddYoko
 public void CancelNextTarget() => Invoke(() => _manager.CancelNextServerTarget(_cancellationToken));
 ```
 
+
 <a id="helper-1fe5ea627519f4a1"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearContextMenu`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:707`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:708`.
 
 `public void ClearContextMenu()`
 
 **Результат:** `void`.
 
-**Вызовы:** `Invoke`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.ServerMenus.Context?.Dispose())`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.ServerMenus.Context?.Dispose())`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
+
+- `Invoke`
+- `.Dispose`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -259,26 +267,23 @@ public void CancelNextTarget() => Invoke(() => _manager.CancelNextServerTarget(_
 public void ClearContextMenu() => Invoke(() => _world.ServerMenus.Context?.Dispose());
 ```
 
+
 <a id="helper-1c8085a541f4961e"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FollowersMax`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:172`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:173`.
 
 `public int FollowersMax`
 
 **Результат:** `int`.
 
-**Результат:** `Invoke(() => CurrentPlayer?.FollowersMax ?? 0)`.
-
-**Вызовы:** `Invoke`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => CurrentPlayer?.FollowersMax ?? 0)`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => CurrentPlayer?.FollowersMax ?? 0)`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
+
+- `Invoke`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -286,25 +291,23 @@ public void ClearContextMenu() => Invoke(() => _world.ServerMenus.Context?.Dispo
 public int FollowersMax => Invoke(() => CurrentPlayer?.FollowersMax ?? 0);
 ```
 
+
 <a id="helper-1ed7aa08d9d714bb"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetColor`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `id`
+**Параметры:** `int id`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2933`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2967`.
 
 `public int GetColor(int id)`
 
 **Результат:** `int`.
 
-**Результат:** `WithEntity(id, e => e.Hue)`.
-
-**Вызовы:** `WithEntity`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WithEntity`](RU-Runtime-Helpers-0#helper-06e8b3836a504850): `WithEntity(id, e => e.Hue)`.
+
+- `WithEntity`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -312,26 +315,23 @@ public int FollowersMax => Invoke(() => CurrentPlayer?.FollowersMax ?? 0);
 public int GetColor(int id) => WithEntity(id, e => e.Hue);
 ```
 
+
 <a id="helper-12bac4ff36dd5626"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDexterity`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `id`
+**Параметры:** `int id`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:237`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:238`.
 
 `public int GetDexterity(int id)`
 
 **Результат:** `int`.
 
-**Результат:** `Invoke(() => _world.Player is { IsDestroyed: false } player && player.Serial == unchecked((uint)id) ? player.Dexterity : 0)`.
-
-**Вызовы:** `Invoke`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.Player is { IsDestroyed: false } player && player.Serial == unchecked((uint)id) ? player.Dexterity : 0)`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.Player is { IsDestroyed: false } player && player.Serial == unchecked((uint)id) ? player.Dexterity : 0)`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
+
+- `Invoke`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -339,20 +339,23 @@ public int GetColor(int id) => WithEntity(id, e => e.Hue);
 public int GetDexterity(int id) => Invoke(() => _world.Player is { IsDestroyed: false } player && player.Serial == unchecked((uint)id) ? player.Dexterity : 0);
 ```
 
+
 <a id="helper-1ba1e391c6a41b97"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindDistance`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:204`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:205`.
 
 `public int GetFindDistance()`
 
 **Результат:** `int`.
 
-**Результат:** `State.FindDistance`.
+**Вызовы:**
+
+—
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -360,30 +363,46 @@ public int GetDexterity(int id) => Invoke(() => _world.Player is { IsDestroyed: 
 public int GetFindDistance() => State.FindDistance;
 ```
 
+
 <a id="helper-194482a749b7eca4"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpValue`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `gumpId`, `identifier`, `key`
+**Параметры:** `int gumpId, string identifier, int key`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3121`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3155`.
 
 `public string GetGumpValue(int gumpId, string identifier, int key)`
 
 **Результат:** `string`.
 
-**Вызовы:** `Invoke`.
+**Условия:**
+
+- `gump == null`
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { Gump gump = ResolveGumpUnsafe(gumpId); if (gump == null) { return string.Empty; } List<Control> controls = Descendants(gump).ToList(); List<Control> buttons = controls.Where(IsButtonControl).ToList(); List<string> texts = controls.Select(GetControlText).Where(text => text != null).ToList(); switch ((identifier ?? string.Empty).ToLowerInvariant()) { case "serial": return $"0x{gump.LocalSerial:X8}"; case "gumpid": return $"0x{gump.ServerSerial:X8}"; case "injid": return ServerGumpsUnsafe().IndexOf(gump).ToString(CultureInfo.InvariantCulture); case "replyed": return "0"; case "inclient": return gump.IsDisposed ? "0" : "1"; case "buttonlen": return buttons.Count.ToString(CultureInfo.InvariantCulture); case "button": return key >= 0 && key < buttons.Count ? ControlButtonId(buttons[key]).ToString(CultureInfo.InvariantCulture) : "0"; case "textlen": return texts.Count.ToString(CultureInfo.InvariantCulture); case "text": return key >= 0 && key < texts.Count ? texts[key] : string.Empty; case "objectcount": return controls.Count.ToString(CultureInfo.InvariantCulture); case "object": return key >= 0 && key < controls.Count ? ControlTypeName(controls[key]) : string.Empty; case "command": return key >= 0 && key < controls.Count ? DescribeControl(controls[key]) : string.Empty; default: return string.Empty; } })`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { Gump gump = ResolveGumpUnsafe(gumpId); if (gump == null) { return string.Empty; } List<Control> controls = Descendants(gump).ToList(); List<Control> buttons = controls.Where(IsButtonControl).ToList(); List<string> texts = controls.Select(GetControlText).Where(text => text != null).ToList(); switch ((identifier ?? string.Empty).ToLowerInvariant()) { case "serial": return $"0x{gump.LocalSerial:X8}"; case "gumpid": return $"0x{gump.ServerSerial:X8}"; case "injid": return ServerGumpsUnsafe().IndexOf(gump).ToString(CultureInfo.InvariantCulture); case "replyed": return "0"; case "inclient": return gump.IsDisposed ? "0" : "1"; case "buttonlen": return buttons.Count.ToString(CultureInfo.InvariantCulture); case "button": return key >= 0 && key < buttons.Count ? ControlButtonId(buttons[key]).ToString(CultureInfo.InvariantCulture) : "0"; case "textlen": return texts.Count.ToString(CultureInfo.InvariantCulture); case "text": return key >= 0 && key < texts.Count ? texts[key] : string.Empty; case "objectcount": return controls.Count.ToString(CultureInfo.InvariantCulture); case "object": return key >= 0 && key < controls.Count ? ControlTypeName(controls[key]) : string.Empty; case "command": return key >= 0 && key < controls.Count ? DescribeControl(controls[key]) : string.Empty; default: return string.Empty; } })`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveGumpUnsafe`](RU-Runtime-Helpers-6#helper-6be4382124394f57): `ResolveGumpUnsafe(gumpId)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Descendants`](RU-Runtime-Helpers-5#helper-5a0da395fbb9a763): `Descendants(gump)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerGumpsUnsafe`](RU-Runtime-Helpers-A#helper-a57b7cbc80e78733): `ServerGumpsUnsafe()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ControlButtonId`](RU-Runtime-Helpers-F#helper-f62f9b3c10eabcd4): `ControlButtonId(buttons[key])`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ControlTypeName`](RU-Runtime-Helpers-A#helper-a14fab4d3fe06135): `ControlTypeName(controls[key])`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DescribeControl`](RU-Runtime-Helpers-6#helper-6ddf430c0f72b0fb): `DescribeControl(controls[key])`.
+
+- `Invoke`
+- `ResolveGumpUnsafe`
+- `Descendants(gump).ToList`
+- `Descendants`
+- `controls.Where(IsButtonControl).ToList`
+- `controls.Where`
+- `controls.Select(GetControlText).Where(text => text != null).ToList`
+- `controls.Select(GetControlText).Where`
+- `controls.Select`
+- `(identifier ?? string.Empty).ToLowerInvariant`
+- `ServerGumpsUnsafe().IndexOf(gump).ToString`
+- `ServerGumpsUnsafe().IndexOf`
+- `ServerGumpsUnsafe`
+- `buttons.Count.ToString`
+- `ControlButtonId(buttons[key]).ToString`
+- `ControlButtonId`
+- `texts.Count.ToString`
+- `controls.Count.ToString`
+- `ControlTypeName`
+- `DescribeControl`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -445,27 +464,24 @@ public string GetGumpValue(int gumpId, string identifier, int key) => Invoke(() 
         });
 ```
 
+
 <a id="helper-155ae2b4d7d0e9b1"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMana`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `id`
+**Параметры:** `int id`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:239`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:240`.
 
 `public int GetMana(int id)`
 
 **Результат:** `int`.
 
-**Результат:** `Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.Mana ?? 0)`.
-
-**Вызовы:** `Invoke`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.Mana ?? 0)`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.Mana ?? 0)`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.World.Get`](RU-Runtime-Helpers-2#helper-2db077d0d3fe1cb0): `_world.Get(unchecked((uint)id))`.
+
+- `Invoke`
+- `_world.Get`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -473,26 +489,23 @@ public string GetGumpValue(int gumpId, string identifier, int key) => Invoke(() 
 public int GetMana(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.Mana ?? 0);
 ```
 
+
 <a id="helper-1d3bf3541ea9ea75"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatActiveChannel`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1727`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1733`.
 
 `public string GlobalChatActiveChannel()`
 
 **Результат:** `string`.
 
-**Результат:** `Invoke(() => _world.ChatManager.CurrentChannelName ?? string.Empty)`.
-
-**Вызовы:** `Invoke`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.ChatManager.CurrentChannelName ?? string.Empty)`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.ChatManager.CurrentChannelName ?? string.Empty)`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
+
+- `Invoke`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -500,26 +513,25 @@ public int GetMana(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as M
 public string GlobalChatActiveChannel() => Invoke(() => _world.ChatManager.CurrentChannelName ?? string.Empty);
 ```
 
+
 <a id="helper-118ee599099eb245"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatChannels`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1728`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1734`.
 
 `public string[] GlobalChatChannels()`
 
 **Результат:** `string[]`.
 
-**Результат:** `Invoke(() => _world.ChatManager.Channels.Keys.OrderBy(name => name).ToArray())`.
-
-**Вызовы:** `Invoke`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.ChatManager.Channels.Keys.OrderBy(name => name).ToArray())`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.ChatManager.Channels.Keys.OrderBy(name => name).ToArray())`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
+
+- `Invoke`
+- `_world.ChatManager.Channels.Keys.OrderBy(name => name).ToArray`
+- `_world.ChatManager.Channels.Keys.OrderBy`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -527,22 +539,26 @@ public string GlobalChatActiveChannel() => Invoke(() => _world.ChatManager.Curre
 public string[] GlobalChatChannels() => Invoke(() => _world.ChatManager.Channels.Keys.OrderBy(name => name).ToArray());
 ```
 
+
 <a id="helper-111895a252780729"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.InJournalBetweenTimesEx`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `pattern`, `startTime`, `endTime`, `limit`, `ignoreCase`
+**Параметры:** `string pattern, int startTime, int endTime, int limit, bool ignoreCase`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2115`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2137`.
 
 `public int InJournalBetweenTimesEx(string pattern, int startTime, int endTime, int limit, bool ignoreCase)`
 
 **Результат:** `int`.
 
-**Результат:** `FindJournal(pattern, start, end, limit, false, ignoreCase)`.
+**Вызовы:**
 
-**Вызовы:** `now.AddMilliseconds`, `Math.Max`, `Math.Min`, `FindJournal`.
+- `now.AddMilliseconds`
+- `Math.Max`
+- `Math.Min`
+- `FindJournal`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -562,25 +578,23 @@ public int InJournalBetweenTimesEx(string pattern, int startTime, int endTime, i
         }
 ```
 
+
 <a id="helper-1b2354c5dc859bf6"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalSerialInt`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `index`
+**Параметры:** `int index`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2171`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2193`.
 
 `public int JournalSerialInt(int index)`
 
 **Результат:** `int`.
 
-**Результат:** `GetJournalEntry(index) is JournalEntry entry ? unchecked((int)entry.Serial) : 0`.
-
-**Вызовы:** `GetJournalEntry`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetJournalEntry`](RU-Runtime-Helpers-0#helper-069b2f817f2b56ea): `GetJournalEntry(index)`.
+
+- `GetJournalEntry`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -588,25 +602,23 @@ public int InJournalBetweenTimesEx(string pattern, int startTime, int endTime, i
 public int JournalSerialInt(int index) => GetJournalEntry(index) is JournalEntry entry ? unchecked((int)entry.Serial) : 0;
 ```
 
+
 <a id="helper-11649e9542d02552"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastMessage`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:602`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:603`.
 
 `public string LastMessage()`
 
 **Результат:** `string`.
 
-**Результат:** `GetJournalText(0)`.
-
-**Вызовы:** `GetJournalText`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetJournalText`](RU-Runtime-Helpers-3#helper-335a7ffc7dec04ca): `GetJournalText(0)`.
+
+- `GetJournalText`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -614,27 +626,30 @@ public int JournalSerialInt(int index) => GetJournalEntry(index) is JournalEntry
 public string LastMessage() => GetJournalText(0);
 ```
 
+
 <a id="helper-16b67e3d709cd26b"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MakeStepByKey`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `key`
+**Параметры:** `int key`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3379`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3408`.
 
 `public void MakeStepByKey(int key)`
 
 **Результат:** `void`.
 
-**Вызовы:** `Invoke`.
+**Условия:**
 
-**Условия:** `!State.MoveEnabled`; `direction.HasValue`.
+- `!State.MoveEnabled`
+- `direction.HasValue`
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { _manager.StopFollowing(); _world.Player?.Walk(direction.Value, false); })`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { _manager.StopFollowing(); _world.Player?.Walk(direction.Value, false); })`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.YokoInjectionManager.StopFollowing`](RU-Runtime-Helpers-1#helper-1595c06522e71b22): `_manager.StopFollowing()`.
+
+- `Invoke`
+- `_manager.StopFollowing`
+- `.Walk`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -698,24 +713,24 @@ public void MakeStepByKey(int key)
         }
 ```
 
+
 <a id="helper-10ed48eeedc92b9e"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassMove`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `delayMs`, `quantity`, `type`, `destination`, `x`, `y`, `z`
+**Параметры:** `int delayMs, int quantity, int type, int destination, int x, int y, int z`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1439`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1443`.
 
 `public void MassMove(int delayMs, int quantity, int type, int destination, int x, int y, int z)`
 
 **Результат:** `void`.
 
-**Вызовы:** `Invoke`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _manager.MassMover.Configure(delayMs, quantity, type, destination, x, y, z))`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _manager.MassMover.Configure(delayMs, quantity, type, destination, x, y, z))`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
+
+- `Invoke`
+- `_manager.MassMover.Configure`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -725,24 +740,28 @@ public void MassMove(int delayMs, int quantity, int type, int destination, int x
             => Invoke(() => _manager.MassMover.Configure(delayMs, quantity, type, destination, x, y, z));
 ```
 
+
 <a id="helper-1cd0af3bc01b64c1"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Morph`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `type`
+**Параметры:** `int type`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2340`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2362`.
 
 `public void Morph(int type)`
 
 **Результат:** `void`.
 
-**Вызовы:** `Invoke`.
+**Условия:**
+
+- `_world.Player == null`
+- `_originalGraphic == 0`
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { if (_world.Player == null) { return; } if (_originalGraphic == 0) { _originalGraphic = _world.Player.Graphic; } _world.Player.Graphic = type == 0 ? _originalGraphic : (ushort)type; })`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { if (_world.Player == null) { return; } if (_originalGraphic == 0) { _originalGraphic = _world.Player.Graphic; } _world.Player.Graphic = type == 0 ? _originalGraphic : (ushort)type; })`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
+
+- `Invoke`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -772,20 +791,23 @@ public void Morph(int type) => Invoke(() =>
         });
 ```
 
+
 <a id="helper-1914c007988b35a2"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MouseButton`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `down`, `up`
+**Параметры:** `uint down, uint up`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4247`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4337`.
 
 `private static void MouseButton(uint down, uint up)`
 
 **Результат:** `void`.
 
-**Вызовы:** `mouse_event`.
+**Вызовы:**
+
+- `mouse_event`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -801,30 +823,29 @@ private static void MouseButton(uint down, uint up)
         }
 ```
 
+
 <a id="helper-1e5a8dcf2f65926e"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MoveItem`
 
-Проверяет условия ниже и возвращает показанный результат.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `id`, `amount`, `targetContainerId`, `x`, `y`, `z`
+**Параметры:** `int id, int amount, int targetContainerId, int x, int y, int z`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1326`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1330`.
 
 `public int MoveItem(int id, int amount, int targetContainerId, int x, int y, int z)`
 
 **Результат:** `int`.
 
-**Результат:** `moved ? 1 : 0`.
+**Условия:**
 
-**Вызовы:** `Invoke`, `Wait`.
-
-**Условия:** `moved && State.GrabDelay > 0`.
+- `moved && State.GrabDelay > 0`
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => TryMoveItemRequest(id, amount, targetContainerId, x, y, z))`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => TryMoveItemRequest(id, amount, targetContainerId, x, y, z))`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TryMoveItemRequest`](RU-Runtime-Helpers-6#helper-6b38f21c5f61455d): `TryMoveItemRequest(id, amount, targetContainerId, x, y, z)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](RU-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `Wait(State.GrabDelay)`.
+
+- `Invoke`
+- `TryMoveItemRequest`
+- `Wait`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -848,25 +869,24 @@ public int MoveItem(int id, int amount, int targetContainerId, int x, int y, int
         }
 ```
 
+
 <a id="helper-1f2ec060ab360d7d"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyCanLoot`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `enabled`
+**Параметры:** `bool enabled`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1722`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1728`.
 
 `public void PartyCanLoot(bool enabled)`
 
 **Результат:** `void`.
 
-**Вызовы:** `Invoke`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { _world.Party.CanLoot = enabled; GameActions.RequestPartyLootState(enabled); })`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { _world.Party.CanLoot = enabled; GameActions.RequestPartyLootState(enabled); })`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.GameActions.RequestPartyLootState`](RU-Runtime-Helpers-4#helper-4571d957b849e02a): `GameActions.RequestPartyLootState(enabled)`.
+
+- `Invoke`
+- `GameActions.RequestPartyLootState`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -882,25 +902,23 @@ public void PartyCanLoot(bool enabled) => Invoke(() =>
         });
 ```
 
+
 <a id="helper-1e8f154c5b817182"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SendGumpSelect`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `serial`, `gumpId`, `triggerId`
+**Параметры:** `int serial, int gumpId, int triggerId`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2972`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3006`.
 
 `public int SendGumpSelect(int serial, int gumpId, int triggerId)`
 
 **Результат:** `int`.
 
-**Результат:** `SendGumpSelect(serial, gumpId, triggerId, 0)`.
-
-**Вызовы:** `SendGumpSelect`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SendGumpSelect`](RU-Runtime-Helpers-9#helper-9cd4f4dd5e0d5de4): `SendGumpSelect(serial, gumpId, triggerId, 0)`.
+
+- `SendGumpSelect`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -910,24 +928,25 @@ public int SendGumpSelect(int serial, int gumpId, int triggerId)
             => SendGumpSelect(serial, gumpId, triggerId, 0);
 ```
 
+
 <a id="helper-152c5cffc72a9404"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetLight`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `light`
+**Параметры:** `int light`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1875`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1897`.
 
 `public void SetLight(int light)`
 
 **Результат:** `void`.
 
-**Вызовы:** `Invoke`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { byte value = (byte)Math.Max(0, Math.Min(30, light)); _world.Light.Overall = _world.Light.RealOverall = value; })`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { byte value = (byte)Math.Max(0, Math.Min(30, light)); _world.Light.Overall = _world.Light.RealOverall = value; })`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
+
+- `Invoke`
+- `Math.Max`
+- `Math.Min`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -943,23 +962,23 @@ public void SetLight(int light) => Invoke(() =>
         });
 ```
 
+
 <a id="helper-1c5a38d2cc7b62ef"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetScriptName`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `index`, `name`
+**Параметры:** `int index, string name`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:322`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:323`.
 
 `public void SetScriptName(int index, string name)`
 
 **Результат:** `void`.
 
-**Вызовы:** `_manager.SetScriptName`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.YokoInjectionManager.SetScriptName`](RU-Runtime-Helpers-B#helper-ba5b7bfcb8eb48ba): `_manager.SetScriptName(index, name)`.
+
+- `_manager.SetScriptName`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -967,25 +986,26 @@ public void SetLight(int light) => Invoke(() =>
 public void SetScriptName(int index, string name) => _manager.SetScriptName(index, name);
 ```
 
+
 <a id="helper-1a8ab3f50f01fd2c"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSeason`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `season`
+**Параметры:** `int season`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1874`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1896`.
 
 `public void SetSeason(int season)`
 
 **Результат:** `void`.
 
-**Вызовы:** `Invoke`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.ChangeSeason((Season)Math.Max(0, Math.Min(4, season)), -1))`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.ChangeSeason((Season)Math.Max(0, Math.Min(4, season)), -1))`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.World.ChangeSeason`](RU-Runtime-Helpers-6#helper-6083e6b415a34ec0): `_world.ChangeSeason((Season)Math.Max(0, Math.Min(4, season)), -1)`.
+
+- `Invoke`
+- `_world.ChangeSeason`
+- `Math.Max`
+- `Math.Min`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -993,24 +1013,24 @@ public void SetScriptName(int index, string name) => _manager.SetScriptName(inde
 public void SetSeason(int season) => Invoke(() => _world.ChangeSeason((Season)Math.Max(0, Math.Min(4, season)), -1));
 ```
 
+
 <a id="helper-1d76d6b205b0b213"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Sex`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:174`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:175`.
 
 `public int Sex`
 
 **Результат:** `int`.
 
-**Вызовы:** `Invoke`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => CurrentPlayer is { } player ? Math.Max(0, ((int)player.Race - 1) * 2) + (player.IsFemale ? 1 : 0) : 0)`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => CurrentPlayer is { } player ? Math.Max(0, ((int)player.Race - 1) * 2) + (player.IsFemale ? 1 : 0) : 0)`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
+
+- `Invoke`
+- `Math.Max`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1020,26 +1040,23 @@ public int Sex => Invoke(() => CurrentPlayer is { } player
             ? Math.Max(0, ((int)player.Race - 1) * 2) + (player.IsFemale ? 1 : 0) : 0);
 ```
 
+
 <a id="helper-126cfe9679ef7bc9"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Strength`
 
-Читает актуальное значение персонажа из локальной модели клиента.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:155`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:156`.
 
 `public int Strength`
 
 **Результат:** `int`.
 
-**Результат:** `Invoke(() => _world.Player is { IsDestroyed: false } player ? player.Strength : 0)`.
-
-**Вызовы:** `Invoke`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.Player is { IsDestroyed: false } player ? player.Strength : 0)`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.Player is { IsDestroyed: false } player ? player.Strength : 0)`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
+
+- `Invoke`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1047,26 +1064,25 @@ public int Sex => Invoke(() => CurrentPlayer is { } player
 public int Strength => Invoke(() => _world.Player is { IsDestroyed: false } player ? player.Strength : 0);
 ```
 
+
 <a id="helper-1a586c0558acf8ce"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1948`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1970`.
 
 `public void TextOpen()`
 
 **Результат:** `void`.
 
-**Вызовы:** `Invoke`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { YokoTextWindowGump.Show(_world, _textWindow); ReportStatus("UO.TextOpen: text window is visible"); })`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](RU-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { YokoTextWindowGump.Show(_world, _textWindow); ReportStatus("UO.TextOpen: text window is visible"); })`. Кандидаты перегрузки: источник не подтверждает выбор конкретного варианта.
-- [`ClassicUO.Game.UI.Gumps.YokoTextWindowGump.Show`](RU-Runtime-Helpers-3#helper-30ca52745a44fe4b): `YokoTextWindowGump.Show(_world, _textWindow)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ReportStatus`](RU-Runtime-Helpers-4#helper-4ae64a5b7df51418): `ReportStatus("UO.TextOpen: text window is visible")`.
+
+- `Invoke`
+- `YokoTextWindowGump.Show`
+- `ReportStatus`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1090,22 +1106,29 @@ public void TextOpen()
         }
 ```
 
+
 <a id="helper-1cb3a0d87fe32793"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `ms`
+**Параметры:** `int ms`
 
-**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:189`.
+**Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:190`.
 
 `public void Wait(int ms)`
 
 **Результат:** `void`.
 
-**Вызовы:** `_cancellationToken.ThrowIfCancellationRequested`, `_cancellationToken.WaitHandle.WaitOne`.
+**Условия:**
 
-**Условия:** `ms <= 0`; `_cancellationToken.WaitHandle.WaitOne(ms)`.
+- `ms <= 0`
+- `_cancellationToken.WaitHandle.WaitOne(ms)`
+
+**Вызовы:**
+
+- `_cancellationToken.ThrowIfCancellationRequested`
+- `_cancellationToken.WaitHandle.WaitOne`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1137,12 +1160,13 @@ public void Wait(int ms)
         }
 ```
 
+
 <a id="helper-142772e6d71400c7"></a>
 ## `ClassicUO.Game.Managers.YokoInjectionManager.SetContextMenuHook`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `serial`, `entry`
+**Параметры:** `uint serial, int entry`
 
 **Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:975`.
 
@@ -1150,22 +1174,31 @@ public void Wait(int ms)
 
 **Результат:** `void`.
 
+**Вызовы:**
+
+—
+
 Внутренний код реализации, не самостоятельный скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
 internal void SetContextMenuHook(uint serial, int entry)
+
         {
+
             _contextMenuSerial = serial;
+
             _contextMenuEntry = entry;
+
         }
 ```
+
 
 <a id="helper-17c871c6a619c00c"></a>
 ## `ClassicUO.Game.Managers.YokoInjectionManager.SetWeatherFilter`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `enabled`
+**Параметры:** `bool enabled`
 
 **Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:727`.
 
@@ -1173,26 +1206,35 @@ internal void SetContextMenuHook(uint serial, int entry)
 
 **Результат:** `void`.
 
-**Вызовы:** `_world.Weather.Reset`.
+**Условия:**
 
-**Условия:** `enabled`.
+- `enabled`
+
+**Вызовы:**
+
+- `_world.Weather.Reset`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
 internal void SetWeatherFilter(bool enabled)
+
         {
+
             _weatherFilterEnabled = enabled;
+
             if (enabled) _world.Weather.Reset();
+
         }
 ```
+
 
 <a id="helper-1383297b29b6b892"></a>
 ## `ClassicUO.Game.Managers.YokoInjectionManager.StopAll`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
 **Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:3154`.
 
@@ -1200,26 +1242,29 @@ internal void SetWeatherFilter(bool enabled)
 
 **Результат:** `void`.
 
-**Вызовы:** `TerminateProcedures`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.YokoInjectionManager.TerminateProcedures`](RU-Runtime-Helpers-2#helper-21fbe6e486bed445): `TerminateProcedures("all")`.
+
+- `TerminateProcedures`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
 public void StopAll()
+
         {
+
             TerminateProcedures("all");
+
         }
 ```
+
 
 <a id="helper-1595c06522e71b22"></a>
 ## `ClassicUO.Game.Managers.YokoInjectionManager.StopFollowing`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
 **Источник:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:290`.
 
@@ -1227,7 +1272,9 @@ public void StopAll()
 
 **Результат:** `void`.
 
-**Вызовы:** `.Stop`.
+**Вызовы:**
+
+- `.Stop`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1235,29 +1282,30 @@ public void StopAll()
 internal void StopFollowing() => _follow?.Stop();
 ```
 
+
 <a id="helper-114c01138961e82b"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.CancelTarget`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4409`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4427`.
 
 `public void CancelTarget()`
 
 **Результат:** `void`.
 
-**Вызовы:** `bridge.GetWaitTargetQueue`, `bridge.IsTargeting`, `bridge.CancelTarget`, `SystemMessage`.
+**Условия:**
 
-**Условия:** `waitTargetQueue.Length > 0 || bridge.IsTargeting() != 0`.
+- `waitTargetQueue.Length > 0 || bridge.IsTargeting() != 0`
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWaitTargetQueue`](RU-Runtime-Helpers-6#helper-645bfb722a27829f): `bridge.GetWaitTargetQueue()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsTargeting`](RU-Runtime-Helpers-A#helper-a46e9004df627c9d): `bridge.IsTargeting()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelTarget`](RU-Runtime-Helpers-9#helper-9022a5fcc749b807): `bridge.CancelTarget()`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](RU-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("Targeting cancelled")`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](RU-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("Error: no target to cancel")`.
+
+- `bridge.GetWaitTargetQueue`
+- `bridge.IsTargeting`
+- `bridge.CancelTarget`
+- `SystemMessage`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1285,29 +1333,34 @@ public void CancelTarget()
         }
 ```
 
+
 <a id="helper-17cb9f44b932707e"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.ConvertClientSearchContainer`
 
-Проверяет условия ниже и возвращает показанный результат.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `value`
+**Параметры:** `InjectionValue value`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6485`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6503`.
 
 `private int ConvertClientSearchContainer(InjectionValue value)`
 
 **Результат:** `int`.
 
-**Результат:** `1`; `-1`; `serial`; `container == 0 || container == -1 ? 1 : container`.
+**Условия:**
 
-**Вызовы:** `value.String.Trim`, `name.Equals`, `NumberConversions.TryStr2Int`, `TryGetObject`, `NumberConversions.ToInt`.
-
-**Условия:** `value.Kind == InjectionValueKind.String`; `name.Equals("ground", StringComparison.OrdinalIgnoreCase)`; `name.Equals("my", StringComparison.OrdinalIgnoreCase)`; `!NumberConversions.TryStr2Int(name, out container)`.
+- `value.Kind == InjectionValueKind.String`
+- `name.Equals("ground", StringComparison.OrdinalIgnoreCase)`
+- `name.Equals("my", StringComparison.OrdinalIgnoreCase)`
+- `!NumberConversions.TryStr2Int(name, out container)`
 
 **Вызовы:**
-- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](RU-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(name, out container)`.
-- [`InjectionScript.Runtime.InjectionApiUO.TryGetObject`](RU-Runtime-Helpers-D#helper-d0dfc6c856a680b7): `TryGetObject(name, out int serial)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+
+- `value.String.Trim`
+- `name.Equals`
+- `NumberConversions.TryStr2Int`
+- `TryGetObject`
+- `NumberConversions.ToInt`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1351,23 +1404,23 @@ private int ConvertClientSearchContainer(InjectionValue value)
         }
 ```
 
+
 <a id="helper-17fa6cdb215a19e2"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Drag`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `fromX`, `fromY`, `toX`, `toY`
+**Параметры:** `int fromX, int fromY, int toX, int toY`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5370`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5388`.
 
 `public void Drag(int fromX, int fromY, int toX, int toY)`
 
 **Результат:** `void`.
 
-**Вызовы:** `bridge.Drag`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Drag`](RU-Runtime-Helpers-A#helper-ae6f7f3f0ae62883): `bridge.Drag(fromX, fromY, toX, toY)`.
+
+- `bridge.Drag`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1375,31 +1428,33 @@ private int ConvertClientSearchContainer(InjectionValue value)
 public void Drag(int fromX, int fromY, int toX, int toY) => bridge.Drag(fromX, fromY, toX, toY);
 ```
 
+
 <a id="helper-13b8a975b4fcde7d"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.EquipT`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `layer`, `type`
+**Параметры:** `InjectionValue layer, InjectionValue type`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5817`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5835`.
 
 `public void EquipT(InjectionValue layer, InjectionValue type)`
 
 **Результат:** `void`.
 
-**Вызовы:** `bridge.FindType`, `ResolveType`, `SystemMessage`, `Equip`, `bridge.Equip`, `NumberConversions.ToInt`.
+**Условия:**
 
-**Условия:** `obj == 0`; `layer.Kind == InjectionValueKind.String`.
+- `obj == 0`
+- `layer.Kind == InjectionValueKind.String`
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](RU-Runtime-Helpers-0#helper-045e1b40d9b8d484): `bridge.FindType(ResolveType(type), -1, bridge.Backpack, -1, true)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](RU-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](RU-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("No item found.")`.
-- [`InjectionScript.Runtime.InjectionApiUO.Equip`](RU-Runtime-Helpers-9#helper-9d5e9b97e85974f0): `Equip(layer.String, obj)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Equip`](RU-Runtime-Helpers-8#helper-8fc98d218995ad68): `bridge.Equip(NumberConversions.ToInt(layer), obj)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(layer)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Backpack`](RU-Runtime-Helpers-8#helper-81fd871a61dae74c): `bridge.Backpack`.
+
+- `bridge.FindType`
+- `ResolveType`
+- `SystemMessage`
+- `Equip`
+- `bridge.Equip`
+- `NumberConversions.ToInt`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1433,27 +1488,24 @@ public void EquipT(InjectionValue layer, InjectionValue type)
         }
 ```
 
+
 <a id="helper-1f0eda73e8f5ca13"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Equipt`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `layer`, `type`
+**Параметры:** `int layer, int type`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6005`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6023`.
 
 `public int Equipt(int layer, int type)`
 
 **Результат:** `int`.
 
-**Результат:** `item == 0 ? 0 : bridge.Equip(layer, item)`.
-
-**Вызовы:** `bridge.FindType`, `bridge.Equip`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](RU-Runtime-Helpers-0#helper-045e1b40d9b8d484): `bridge.FindType(type, -1, bridge.Backpack, -1, true)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Equip`](RU-Runtime-Helpers-8#helper-8fc98d218995ad68): `bridge.Equip(layer, item)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Backpack`](RU-Runtime-Helpers-8#helper-81fd871a61dae74c): `bridge.Backpack`.
+
+- `bridge.FindType`
+- `bridge.Equip`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1468,6 +1520,7 @@ public int Equipt(int layer, int type)
 
         }
 ```
+
 
 <a id="helper-199391bf84b8bf39"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::MoveTo`
@@ -2221,17 +2274,19 @@ private int FindFilteredMobileSerial(int type, InjectionValue notoriety, int dis
 <a id="helper-149313f30e67ae7e"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.GListPosName`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `index`
+**Параметры:** `int index`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3384`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3414`.
 
 `public string GListPosName(int index)`
 
 **Результат:** `string`.
 
-**Результат:** `index >= 0 && index < globalList.Count ? globalList[index].Key : string.Empty`.
+**Вызовы:**
+
+—
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2239,25 +2294,23 @@ private int FindFilteredMobileSerial(int type, InjectionValue notoriety, int dis
 public string GListPosName(int index) => index >= 0 && index < globalList.Count ? globalList[index].Key : string.Empty;
 ```
 
+
 <a id="helper-1ec5610288d63166"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.GetFoundedTextTimer`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5592`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5610`.
 
 `public int GetFoundedTextTimer()`
 
 **Результат:** `int`.
 
-**Результат:** `selectedJournalEntry != null ? JournalEntryTime(selectedJournalEntry.Timestamp) : 0`.
-
-**Вызовы:** `JournalEntryTime`.
-
 **Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.JournalEntryTime`](RU-Runtime-Helpers-D#helper-dc5c2005cb4a8ac5): `JournalEntryTime(selectedJournalEntry.Timestamp)`.
+
+- `JournalEntryTime`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2265,26 +2318,23 @@ public string GListPosName(int index) => index >= 0 && index < globalList.Count 
 public int GetFoundedTextTimer() => selectedJournalEntry != null ? JournalEntryTime(selectedJournalEntry.Timestamp) : 0;
 ```
 
+
 <a id="helper-152c28cc9470f65f"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.GetStaticTileAt`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `x`, `y`, `index`
+**Параметры:** `InjectionValue x, InjectionValue y, InjectionValue index`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6302`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6320`.
 
 `public InjectionValue GetStaticTileAt(InjectionValue x, InjectionValue y, InjectionValue index)`
 
 **Результат:** `InjectionValue`.
 
-**Результат:** `GetStaticTileAt(x, y, new InjectionValue(bridge.WorldNumber), index)`.
-
-**Вызовы:** `GetStaticTileAt`.
-
 **Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetStaticTileAt`](RU-Runtime-Helpers-4#helper-46d993294172dfa2): `GetStaticTileAt(x, y, new InjectionValue(bridge.WorldNumber), index)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](RU-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+
+- `GetStaticTileAt`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2294,25 +2344,23 @@ public InjectionValue GetStaticTileAt(InjectionValue x, InjectionValue y, Inject
             => GetStaticTileAt(x, y, new InjectionValue(bridge.WorldNumber), index);
 ```
 
+
 <a id="helper-1f5633265a73bcf9"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Grab`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4469`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4487`.
 
 `public int Grab()`
 
 **Результат:** `int`.
 
-**Результат:** `bridge.RequestInteractiveGrabTarget()`.
-
-**Вызовы:** `bridge.RequestInteractiveGrabTarget`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveGrabTarget`](RU-Runtime-Helpers-9#helper-94efdc1846dbdcf6): `bridge.RequestInteractiveGrabTarget()`.
+
+- `bridge.RequestInteractiveGrabTarget`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2320,26 +2368,24 @@ public InjectionValue GetStaticTileAt(InjectionValue x, InjectionValue y, Inject
 public int Grab() => bridge.RequestInteractiveGrabTarget();
 ```
 
+
 <a id="helper-11ddd0f7e4a8abc0"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Hidden`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `idText`
+**Параметры:** `string idText`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3867`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3885`.
 
 `public int Hidden(string idText)`
 
 **Результат:** `int`.
 
-**Результат:** `Hidden(GetObject(idText))`.
-
-**Вызовы:** `Hidden`, `GetObject`.
-
 **Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.Hidden`](RU-Runtime-Helpers-F#helper-fb1ebcc94971dab1): `Hidden(GetObject(idText))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(idText)`.
+
+- `Hidden`
+- `GetObject`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2347,23 +2393,23 @@ public int Grab() => bridge.RequestInteractiveGrabTarget();
 public int Hidden(string idText) => Hidden(GetObject(idText));
 ```
 
+
 <a id="helper-1f4b2be49b03433e"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Hide`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3210`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3238`.
 
 `public void Hide()`
 
 **Результат:** `void`.
 
-**Вызовы:** `bridge.RequestInteractiveHideTarget`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveHideTarget`](RU-Runtime-Helpers-B#helper-bfd98aef92996327): `bridge.RequestInteractiveHideTarget()`.
+
+- `bridge.RequestInteractiveHideTarget`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2381,6 +2427,7 @@ public void Hide()
         }
 ```
 
+
 <a id="helper-1e0b78a06ab57ff9"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Hide`
 
@@ -2388,7 +2435,7 @@ public void Hide()
 
 **Параметры:** `InjectionValue serial`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3217`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3245`.
 
 `public void Hide(InjectionValue serial)`
 
@@ -2403,8 +2450,11 @@ public void Hide()
 
 ```csharp INTERNALIMPLEMENTATION
 public void Hide(InjectionValue serial)
+
         {
+
             bridge.ClientHide(GetObject(serial));
+
         }
 ```
 
@@ -2412,23 +2462,20 @@ public void Hide(InjectionValue serial)
 <a id="helper-19f8a4eace7437b6"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Int2Hex`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `value`
+**Параметры:** `InjectionValue value`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3887`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3905`.
 
 `public string Int2Hex(InjectionValue value)`
 
 **Результат:** `string`.
 
-**Результат:** `NumberConversions.ToHex(NumberConversions.ToInt(value))`.
-
-**Вызовы:** `NumberConversions.ToHex`, `NumberConversions.ToInt`.
-
 **Вызовы:**
-- [`InjectionScript.Runtime.NumberConversions.ToHex`](RU-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(NumberConversions.ToInt(value))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+
+- `NumberConversions.ToHex`
+- `NumberConversions.ToInt`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2436,25 +2483,23 @@ public void Hide(InjectionValue serial)
 public string Int2Hex(InjectionValue value) => NumberConversions.ToHex(NumberConversions.ToInt(value));
 ```
 
+
 <a id="helper-1c54dea33128cbd9"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.IsNpc`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `id`
+**Параметры:** `int id`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3743`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3761`.
 
 `public int IsNpc(int id)`
 
 **Результат:** `int`.
 
-**Результат:** `bridge.IsNpc(id)`.
-
-**Вызовы:** `bridge.IsNpc`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsNpc`](RU-Runtime-Helpers-0#helper-00a76c3e63d68c20): `bridge.IsNpc(id)`.
+
+- `bridge.IsNpc`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2462,27 +2507,24 @@ public string Int2Hex(InjectionValue value) => NumberConversions.ToHex(NumberCon
 public int IsNpc(int id) => bridge.IsNpc(id);
 ```
 
+
 <a id="helper-174e3f1711c255a3"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.IsWaterTile`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `x`, `y`
+**Параметры:** `InjectionValue x, InjectionValue y`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3407`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3437`.
 
 `public int IsWaterTile(InjectionValue x, InjectionValue y)`
 
 **Результат:** `int`.
 
-**Результат:** `bridge.IsWaterTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
-
-**Вызовы:** `bridge.IsWaterTile`, `NumberConversions.ToInt`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsWaterTile`](RU-Runtime-Helpers-7#helper-7c40fe2ad071ff48): `bridge.IsWaterTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(y)`.
+
+- `bridge.IsWaterTile`
+- `NumberConversions.ToInt`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2490,25 +2532,23 @@ public int IsNpc(int id) => bridge.IsNpc(id);
 public int IsWaterTile(InjectionValue x, InjectionValue y) => bridge.IsWaterTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y));
 ```
 
+
 <a id="helper-14f838d465e5408e"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.JournalSerial`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `index`
+**Параметры:** `int index`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5511`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5529`.
 
 `public string JournalSerial(int index)`
 
 **Результат:** `string`.
 
-**Результат:** `bridge.JournalSerial(index)`.
-
-**Вызовы:** `bridge.JournalSerial`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalSerial`](RU-Runtime-Helpers-D#helper-d1c5e4d2e9f5248f): `bridge.JournalSerial(index)`.
+
+- `bridge.JournalSerial`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2516,26 +2556,23 @@ public int IsWaterTile(InjectionValue x, InjectionValue y) => bridge.IsWaterTile
 public string JournalSerial(int index) => bridge.JournalSerial(index);
 ```
 
+
 <a id="helper-15518b60f8a79430"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.LastTargetY`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3896`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3914`.
 
 `public int LastTargetY()`
 
 **Результат:** `int`.
 
-**Результат:** `bridge is ITargetSnapshotBridge snapshot ? snapshot.LastTargetY : bridge.GetY(bridge.LastTarget)`.
-
-**Вызовы:** `bridge.GetY`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](RU-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.LastTarget)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](RU-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+
+- `bridge.GetY`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2543,28 +2580,28 @@ public string JournalSerial(int index) => bridge.JournalSerial(index);
 public int LastTargetY() => bridge is ITargetSnapshotBridge snapshot ? snapshot.LastTargetY : bridge.GetY(bridge.LastTarget);
 ```
 
+
 <a id="helper-154b50b709d95991"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Move`
 
-Проверяет условия ниже и возвращает показанный результат.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3629`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3647`.
 
 `public int Move()`
 
 **Результат:** `int`.
 
-**Результат:** `result`.
+**Условия:**
 
-**Вызовы:** `bridge.Move`, `Timer`.
-
-**Условия:** `result != 0`.
+- `result != 0`
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](RU-Runtime-Helpers-5#helper-51e2f2df2f86bdb0): `bridge.Move()`.
-- [`InjectionScript.Runtime.InjectionApiUO.Timer`](RU-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+
+- `bridge.Move`
+- `Timer`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2584,24 +2621,24 @@ public int Move()
         }
 ```
 
+
 <a id="helper-16d312481b015d81"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.OpenContainer`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `id`
+**Параметры:** `InjectionValue id`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4030`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4048`.
 
 `public void OpenContainer(InjectionValue id)`
 
 **Результат:** `void`.
 
-**Вызовы:** `bridge.OpenContainer`, `GetObject`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenContainer`](RU-Runtime-Helpers-8#helper-84a5017954c13902): `bridge.OpenContainer(GetObject(id), 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+
+- `bridge.OpenContainer`
+- `GetObject`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2609,55 +2646,69 @@ public int Move()
 public void OpenContainer(InjectionValue id) => bridge.OpenContainer(GetObject(id), 0);
 ```
 
+
 <a id="helper-1c25310a89145870"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.PMove`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `x`, `y`, `z`
+**Параметры:** `int x, int y, int z`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3605`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3635`.
 
 `public void PMove(int x, int y, int z)`
 
 **Результат:** `void`.
 
-**Вызовы:** `PMove`.
+**Условия:**
+
+- `MoveToCanonical(x, y, z, 0, false, 0) == 0`
 
 **Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.PMove`](RU-Runtime-Helpers-B#helper-b8fb8f0fb20060e6): `PMove(x, y)`.
+
+- `MoveToCanonical`
+- `SystemMessage`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
-public void PMove(int x, int y, int z) => PMove(x, y);
+public void PMove(int x, int y, int z)
+
+        {
+
+            if (MoveToCanonical(x, y, z, 0, false, 0) == 0)
+
+                SystemMessage("PMove stopped: destination is unreachable or exceeds UO.LimitMove().");
+
+        }
 ```
+
 
 <a id="helper-13660913ea1708f6"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.ReceiveObjectName`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `id`, `timeout`
+**Параметры:** `InjectionValue id, InjectionValue timeout`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4029`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4047`.
 
 `public void ReceiveObjectName(InjectionValue id, InjectionValue timeout)`
 
 **Результат:** `void`.
 
-**Вызовы:** `bridge.ReceiveObjectName`, `GetObject`, `NumberConversions.ToInt`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ReceiveObjectName`](RU-Runtime-Helpers-6#helper-6ede7c066513a832): `bridge.ReceiveObjectName(GetObject(id), NumberConversions.ToInt(timeout))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(timeout)`.
+
+- `bridge.ReceiveObjectName`
+- `GetObject`
+- `NumberConversions.ToInt`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
 public void ReceiveObjectName(InjectionValue id, InjectionValue timeout) => bridge.ReceiveObjectName(GetObject(id), NumberConversions.ToInt(timeout));
 ```
+
 
 <a id="helper-1127a889e367028d"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`
@@ -2711,17 +2762,19 @@ void AddInteger(Func<int> getter, params string[] names)
 <a id="helper-1b7ec99ebaac6a6e"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.TicksTarget`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** Параметров нет.
+**Параметры:** `Параметров нет.`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3466`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3496`.
 
 `public int TicksTarget()`
 
 **Результат:** `int`.
 
-**Результат:** `ticksTarget`.
+**Вызовы:**
+
+—
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2729,26 +2782,24 @@ void AddInteger(Func<int> getter, params string[] names)
 public int TicksTarget() => ticksTarget;
 ```
 
+
 <a id="helper-1fe1ff4b641f859e"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.UseAbility`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `abilityName`
+**Параметры:** `string abilityName`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5986`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6004`.
 
 `public int UseAbility(string abilityName)`
 
 **Результат:** `int`.
 
-**Результат:** `abilityId > 0 ? bridge.UseAbility(abilityId) : 0`.
-
-**Вызовы:** `bridge.ResolveAbility`, `bridge.UseAbility`.
-
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveAbility`](RU-Runtime-Helpers-3#helper-3d375a1f8be97ca8): `bridge.ResolveAbility(abilityName)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](RU-Runtime-Helpers-6#helper-64cbbf3b72112897): `bridge.UseAbility(abilityId)`.
+
+- `bridge.ResolveAbility`
+- `bridge.UseAbility`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2764,20 +2815,23 @@ public int UseAbility(string abilityName)
         }
 ```
 
+
 <a id="helper-1dd638591e5553ef"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.WaitMenu`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `prompt`, `choice`
+**Параметры:** `string prompt, string choice`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3359`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3389`.
 
 `public void WaitMenu(string prompt, string choice)`
 
 **Результат:** `void`.
 
-**Вызовы:** `bridge.WaitMenu`.
+**Вызовы:**
+
+- `bridge.WaitMenu`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2787,25 +2841,23 @@ public void WaitMenu(string prompt, string choice)
             => bridge.WaitMenu(prompt, choice);
 ```
 
+
 <a id="helper-1d8ff5e268bceb82"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `delay`, `menuCount`
+**Параметры:** `InjectionValue delay, InjectionValue menuCount`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3410`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3440`.
 
 `public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount)`
 
 **Результат:** `int`.
 
-**Результат:** `WaitingForMenu(delay, menuCount, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero)`.
-
-**Вызовы:** `WaitingForMenu`.
-
 **Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](RU-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, menuCount, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero)`.
+
+- `WaitingForMenu`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2813,31 +2865,30 @@ public void WaitMenu(string prompt, string choice)
 public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount) => WaitingForMenu(delay, menuCount, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero);
 ```
 
+
 <a id="helper-16bd62baa91c74d2"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `delay`, `menuCount`, `blockMenu`, `menuName`
+**Параметры:** `InjectionValue delay, InjectionValue menuCount, InjectionValue blockMenu, InjectionValue menuName`
 
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3412`.
+**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3442`.
 
 `public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount, InjectionValue blockMenu, InjectionValue menuName)`
 
 **Результат:** `int`.
 
-**Результат:** `WaitingForMenu(delay, menuCount, blockMenu, menuName, InjectionValue.Zero)`.
-
-**Вызовы:** `WaitingForMenu`.
-
 **Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](RU-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, menuCount, blockMenu, menuName, InjectionValue.Zero)`.
+
+- `WaitingForMenu`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
 public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount, InjectionValue blockMenu, InjectionValue menuName) => WaitingForMenu(delay, menuCount, blockMenu, menuName, InjectionValue.Zero);
 ```
+
 
 <a id="helper-15de8bcbcf0cc470"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dexterity]`
@@ -2990,9 +3041,9 @@ serial => bridge.Poisoned(serial)
 <a id="helper-13abd4598139e0b2"></a>
 ## `InjectionScript.Runtime.Metadata.TryGetNativeSubrutine`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `name`, `arguments`, `definition`
+**Параметры:** `string name,IEnumerable<InjectionValue> arguments,out NativeSubrutineDefinition definition`
 
 **Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/Metadata.cs:20`.
 
@@ -3000,12 +3051,9 @@ serial => bridge.Poisoned(serial)
 
 **Результат:** `bool`.
 
-**Результат:** `nativeSubrutines.TryGet(name,arguments,out definition)`.
-
-**Вызовы:** `nativeSubrutines.TryGet`.
-
 **Вызовы:**
-- [`InjectionScript.Runtime.NativeSubrutineMetadata.TryGet`](RU-Runtime-Helpers-7#helper-7bf19327e53cb5e6): `nativeSubrutines.TryGet(name,arguments,out definition)`.
+
+- `nativeSubrutines.TryGet`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3013,12 +3061,13 @@ serial => bridge.Poisoned(serial)
 public bool TryGetNativeSubrutine(string name,IEnumerable<InjectionValue> arguments,out NativeSubrutineDefinition definition) => nativeSubrutines.TryGet(name,arguments,out definition);
 ```
 
+
 <a id="helper-174f8bcec7d1d0b2"></a>
 ## `InjectionScript.Runtime.NativeSubrutineMetadata.Add`
 
 Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `subrutineDef`
+**Параметры:** `NativeSubrutineDefinition subrutineDef`
 
 **Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/NativeSubrutineMetadata.cs:24`.
 
@@ -3026,9 +3075,20 @@ public bool TryGetNativeSubrutine(string name,IEnumerable<InjectionValue> argume
 
 **Результат:** `void`.
 
-**Вызовы:** `subrutines.Add`, `subrutineDef.GetSignature`, `byName.TryGetValue`, `byName.Add`, `arities.TryGetValue`, `arities.Add`, `overloads.Add`.
+**Условия:**
 
-**Условия:** `!byName.TryGetValue(subrutineDef.Name, out var arities)`; `!arities.TryGetValue(subrutineDef.ArgumentCount, out var overloads)`.
+- `!byName.TryGetValue(subrutineDef.Name, out var arities)`
+- `!arities.TryGetValue(subrutineDef.ArgumentCount, out var overloads)`
+
+**Вызовы:**
+
+- `subrutines.Add`
+- `subrutineDef.GetSignature`
+- `byName.TryGetValue`
+- `byName.Add`
+- `arities.TryGetValue`
+- `arities.Add`
+- `overloads.Add`
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3044,12 +3104,13 @@ public void Add(NativeSubrutineDefinition subrutineDef)
         }
 ```
 
+
 <a id="helper-13a639ed21dbbdd3"></a>
 ## `InjectionScript.Runtime.State.RuntimeDictionary.TryGet`
 
-Возвращает значение выражения ниже.
+Выполняет показанные вызовы и обновления состояния.
 
-**Параметры:** `name`, `value`
+**Параметры:** `string name, out T value`
 
 **Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/State/RuntimeDictionary.cs:80`.
 
@@ -3057,9 +3118,9 @@ public void Add(NativeSubrutineDefinition subrutineDef)
 
 **Результат:** `bool`.
 
-**Результат:** `items.TryGetValue(name, out value)`.
+**Вызовы:**
 
-**Вызовы:** `items.TryGetValue`.
+- `items.TryGetValue`
 
 Внутренний код реализации, не самостоятельный скрипт.
 

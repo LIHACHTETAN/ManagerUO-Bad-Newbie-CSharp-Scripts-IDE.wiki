@@ -2,6 +2,9 @@
 
 # ゲーム API UO: アルファベット順インデックス
 
+[UO.LimitMove](JA-API-UO-LimitMove) — 移動距離の上限.
+
+
 [家](JA-Home) · [C#](JA-CSharp-Language-Manual) · [IDE](JA-CSharp-IDE) · [UO API](JA-UO-API-by-Topic) · [A–Z](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes) · [Languages](JA-Languages)
 
 登録されているすべてのC#-名前は別のカードに表示されます。 C# 内の名前の大文字と小文字は重要です。署名と許容可能な値はカードに記載されています。

@@ -7,9 +7,9 @@
 <a id="helper-dd3e92df29981fde"></a>
 ## `ClassicUO.CSharp.CSharpCallbacks.Start`
 
-Перевіряє умови нижче й повертає показаний результат.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `name`, `arguments`
+**Параметри:** `string name, params string[] arguments`
 
 **Джерело:** `Project_Full/src/ClassicUO.CSharp/CSharpCallbacks.cs:175`.
 
@@ -17,15 +17,31 @@
 
 **Результат:** `bool`.
 
-**Результат:** `false`; `true`.
+**Умови:**
 
-**Виклики:** `Verify`, `(name ?? "").Trim`, `routines.TryGetValue`, `nameof`, `active.Any`, `active.Add`, `arguments.Clone`, `Task.Run`.
-
-**Умови:** `!routines.TryGetValue(name, out routine!)`; `active.Any(call => call.Name.Equals(name, StringComparison.OrdinalIgnoreCase))`.
+- `!routines.TryGetValue(name, out routine!)`
+- `active.Any(call => call.Name.Equals(name, StringComparison.OrdinalIgnoreCase))`
+- `!IsDisposed`
 
 **Виклики:**
-- [`ClassicUO.CSharp.CSharpCallbacks.Verify`](Runtime-Helpers-1#helper-10c404164737c275): `Verify()`.
-- [`ClassicUO.CSharp.CSharpCallbacks.BindWorker`](Runtime-Helpers-F#helper-f8f3f61b41dd19dd): `BindWorker()`.
+
+- `Verify`
+- `(name ?? "").Trim`
+- `routines.TryGetValue`
+- `nameof`
+- `active.Any`
+- `call.Name.Equals`
+- `active.Add`
+- `arguments.Clone`
+- `Task.Run`
+- `BindWorker`
+- `checkpoint`
+- `routine.Handler(values).ConfigureAwait`
+- `routine.Handler`
+- `failures.Enqueue`
+- `active.Remove`
+- `invocation.Cancellation.Cancel`
+- `invocation.Cancellation.Dispose`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -73,23 +89,23 @@ public bool Start(string name, params string[] arguments)
     }
 ```
 
+
 <a id="helper-db1e8278040d6340"></a>
 ## `ClassicUO.Configuration.ProfileManager.UnLoadProfile`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Configuration/ProfileManager.cs:554`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Configuration/ProfileManager.cs:564`.
 
 `public static void UnLoadProfile()`
 
 **Результат:** `void`.
 
-**Виклики:** `ClientFontManager.Invalidate`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClientFontManager.Invalidate`](Runtime-Helpers-F#helper-f9404e7d91891691): `ClientFontManager.Invalidate()`.
+
+- `ClientFontManager.Invalidate`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -113,12 +129,13 @@ public static void UnLoadProfile()
         }
 ```
 
+
 <a id="helper-dd5483631a788ad7"></a>
 ## `ClassicUO.Game.Data.StaticFilters.IsRock`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `g`
+**Параметри:** `ushort g`
 
 **Джерело:** `Project_Full/src/ClassicUO.Client/Game/Data/StaticFilters.cs:276`.
 
@@ -126,7 +143,9 @@ public static void UnLoadProfile()
 
 **Результат:** `bool`.
 
-**Результат:** `true`; `g >= 6001 && g <= 6012`.
+**Виклики:**
+
+—
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -151,12 +170,13 @@ public static void UnLoadProfile()
         }
 ```
 
+
 <a id="helper-de5905c7df93a0ae"></a>
 ## `ClassicUO.Game.GameActions.NormalizeLocalDisplayFont`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** `text`, `font`, `unicode`
+**Параметри:** `string text, ref byte font, ref bool unicode`
 
 **Джерело:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:462`.
 
@@ -164,9 +184,13 @@ public static void UnLoadProfile()
 
 **Результат:** `void`.
 
-**Виклики:** `ResolveLocalDisplayFont`.
+**Умови:**
 
-**Умови:** `fonts == null`.
+- `fonts == null`
+
+**Виклики:**
+
+- `ResolveLocalDisplayFont`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -190,12 +214,13 @@ private static void NormalizeLocalDisplayFont(string text, ref byte font, ref bo
         }
 ```
 
+
 <a id="helper-d38a929564a1192d"></a>
 ## `ClassicUO.Game.GameActions.RequestProfile`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** `serial`
+**Параметри:** `uint serial`
 
 **Джерело:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:724`.
 
@@ -203,7 +228,9 @@ private static void NormalizeLocalDisplayFont(string text, ref byte font, ref bo
 
 **Результат:** `void`.
 
-**Виклики:** `Socket.Send_ProfileRequest`.
+**Виклики:**
+
+- `Socket.Send_ProfileRequest`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -214,12 +241,13 @@ public static void RequestProfile(uint serial)
         }
 ```
 
+
 <a id="helper-d40a88a7d6ca9cc8"></a>
 ## `ClassicUO.Game.GameActions.SendAbility`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** `world`, `idx`, `primary`
+**Параметри:** `World world, byte idx, bool primary`
 
 **Джерело:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:918`.
 
@@ -227,9 +255,16 @@ public static void RequestProfile(uint serial)
 
 **Результат:** `void`.
 
-**Виклики:** `Socket.Send_StunRequest`, `Socket.Send_DisarmRequest`, `Socket.Send_UseCombatAbility`.
+**Умови:**
 
-**Умови:** `(world.ClientLockedFeatures.Flags & LockedFeatureFlags.AOS) == 0`; `primary`.
+- `(world.ClientLockedFeatures.Flags & LockedFeatureFlags.AOS) == 0`
+- `primary`
+
+**Виклики:**
+
+- `Socket.Send_StunRequest`
+- `Socket.Send_DisarmRequest`
+- `Socket.Send_UseCombatAbility`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -250,12 +285,13 @@ private static void SendAbility(World world, byte idx, bool primary)
         }
 ```
 
+
 <a id="helper-dcef976fcc085178"></a>
 ## `ClassicUO.Game.GameObjects.Item.Create`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `world`, `serial`
+**Параметри:** `World world, uint serial`
 
 **Джерело:** `Project_Full/src/ClassicUO.Client/Game/GameObjects/Item.cs:178`.
 
@@ -263,7 +299,9 @@ private static void SendAbility(World world, byte idx, bool primary)
 
 **Результат:** `Item`.
 
-**Результат:** `i`.
+**Виклики:**
+
+—
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -277,24 +315,23 @@ public static Item Create(World world, uint serial)
         }
 ```
 
+
 <a id="helper-d2b93e82972cdefd"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CancelWaitTarget`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1292`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1296`.
 
 `public void CancelWaitTarget()`
 
 **Результат:** `void`.
 
-**Виклики:** `Invoke`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(_manager.ClearPendingTargets)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(_manager.ClearPendingTargets)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
+
+- `Invoke`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -302,24 +339,23 @@ public static Item Create(World world, uint serial)
 public void CancelWaitTarget() => Invoke(_manager.ClearPendingTargets);
 ```
 
+
 <a id="helper-df67821e71bcc138"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearChatUserIgnore`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2166`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2188`.
 
 `public void ClearChatUserIgnore()`
 
 **Результат:** `void`.
 
-**Виклики:** `Invoke`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(JournalManager.ClearYokoIgnoredUsers)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(JournalManager.ClearYokoIgnoredUsers)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
+
+- `Invoke`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -327,24 +363,23 @@ public void CancelWaitTarget() => Invoke(_manager.ClearPendingTargets);
 public void ClearChatUserIgnore() => Invoke(JournalManager.ClearYokoIgnoredUsers);
 ```
 
+
 <a id="helper-d8671edf399a1709"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMapFigures`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2532`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2554`.
 
 `public void ClearMapFigures()`
 
 **Результат:** `void`.
 
-**Виклики:** `Invoke`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(WorldMapGump.ClearYokoMapFigures)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(WorldMapGump.ClearYokoMapFigures)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
+
+- `Invoke`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -352,22 +387,23 @@ public void ClearChatUserIgnore() => Invoke(JournalManager.ClearYokoIgnoredUsers
 public void ClearMapFigures() => Invoke(WorldMapGump.ClearYokoMapFigures);
 ```
 
+
 <a id="helper-d974c43074e2aa90"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientTargetResponse`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:931`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:932`.
 
 `public int[] ClientTargetResponse()`
 
 **Результат:** `int[]`.
 
-**Результат:** `_clientTargetResponse.ToArray()`.
+**Виклики:**
 
-**Виклики:** `_clientTargetResponse.ToArray`.
+- `_clientTargetResponse.ToArray`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -375,24 +411,29 @@ public void ClearMapFigures() => Invoke(WorldMapGump.ClearYokoMapFigures);
 public int[] ClientTargetResponse() => _clientTargetResponse.ToArray();
 ```
 
+
 <a id="helper-d1fd026ba4599c59"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindQuantity`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2461`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2483`.
 
 `public int FindQuantity()`
 
 **Результат:** `int`.
 
-**Виклики:** `Invoke`.
+**Умови:**
+
+- `item != null && !item.IsDestroyed`
 
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { Item item = _world.Items.Get(unchecked((uint)_findItem)); if (item != null && !item.IsDestroyed) { return item.Amount; } Mobile mobile = _world.Mobiles.Get(unchecked((uint)_findItem)); return mobile != null && !mobile.IsDestroyed ? 1 : 0; })`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { Item item = _world.Items.Get(unchecked((uint)_findItem)); if (item != null && !item.IsDestroyed) { return item.Amount; } Mobile mobile = _world.Mobiles.Get(unchecked((uint)_findItem)); return mobile != null && !mobile.IsDestroyed ? 1 : 0; })`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
+
+- `Invoke`
+- `_world.Items.Get`
+- `_world.Mobiles.Get`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -420,24 +461,26 @@ public int FindQuantity() => Invoke(() =>
         });
 ```
 
+
 <a id="helper-d453afc01b0c4f48"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetClilocById`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `clilocId`, `parameters`
+**Параметри:** `int clilocId, string[] parameters`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2668`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2690`.
 
 `public string GetClilocById(int clilocId, string[] parameters)`
 
 **Результат:** `string`.
 
-**Виклики:** `Invoke`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => Client.UO.FileManager?.Clilocs?.Translate(clilocId, string.Join("\t", parameters ?? Array.Empty<string>())) ?? string.Empty)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => Client.UO.FileManager?.Clilocs?.Translate(clilocId, string.Join("\t", parameters ?? Array.Empty<string>())) ?? string.Empty)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
+
+- `Invoke`
+- `.Translate`
+- `string.Join`
+- `Array.Empty<string>`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -449,26 +492,23 @@ public string GetClilocById(int clilocId, string[] parameters) => Invoke(() =>
             ?? string.Empty);
 ```
 
+
 <a id="helper-d4242322ce171f1b"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetIntelligence`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `id`
+**Параметри:** `int id`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:236`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:237`.
 
 `public int GetIntelligence(int id)`
 
 **Результат:** `int`.
 
-**Результат:** `Invoke(() => _world.Player is { IsDestroyed: false } player && player.Serial == unchecked((uint)id) ? player.Intelligence : 0)`.
-
-**Виклики:** `Invoke`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.Player is { IsDestroyed: false } player && player.Serial == unchecked((uint)id) ? player.Intelligence : 0)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.Player is { IsDestroyed: false } player && player.Serial == unchecked((uint)id) ? player.Intelligence : 0)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
+
+- `Invoke`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -476,26 +516,25 @@ public string GetClilocById(int clilocId, string[] parameters) => Invoke(() =>
 public int GetIntelligence(int id) => Invoke(() => _world.Player is { IsDestroyed: false } player && player.Serial == unchecked((uint)id) ? player.Intelligence : 0);
 ```
 
+
 <a id="helper-de73435894a0a88c"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastMenuCaption`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:680`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:681`.
 
 `public string GetLastMenuCaption()`
 
 **Результат:** `string`.
 
-**Результат:** `Invoke(() => _world.ServerMenus.Snapshot().LastOrDefault()?.YokoCaption ?? string.Empty)`.
-
-**Виклики:** `Invoke`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.ServerMenus.Snapshot().LastOrDefault()?.YokoCaption ?? string.Empty)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.ServerMenus.Snapshot().LastOrDefault()?.YokoCaption ?? string.Empty)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
+
+- `Invoke`
+- `_world.ServerMenus.Snapshot().LastOrDefault`
+- `_world.ServerMenus.Snapshot`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -503,25 +542,23 @@ public int GetIntelligence(int id) => Invoke(() => _world.Player is { IsDestroye
 public string GetLastMenuCaption() => Invoke(() => _world.ServerMenus.Snapshot().LastOrDefault()?.YokoCaption ?? string.Empty);
 ```
 
+
 <a id="helper-d074ec26f30ffa73"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMaxHP`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `id`
+**Параметри:** `int id`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:234`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:235`.
 
 `public int GetMaxHP(int id)`
 
 **Результат:** `int`.
 
-**Результат:** `WithEntity(id, e => e.HitsMax)`.
-
-**Виклики:** `WithEntity`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WithEntity`](Runtime-Helpers-0#helper-06e8b3836a504850): `WithEntity(id, e => e.HitsMax)`.
+
+- `WithEntity`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -529,24 +566,36 @@ public string GetLastMenuCaption() => Invoke(() => _world.ServerMenus.Snapshot()
 public int GetMaxHP(int id) => WithEntity(id, e => e.HitsMax);
 ```
 
+
 <a id="helper-df514fc24611d9e9"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMobiles`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2477`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2499`.
 
 `public int[] GetMobiles()`
 
 **Результат:** `int[]`.
 
-**Виклики:** `Invoke`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.Mobiles.Values .Where(mobile => !mobile.IsDestroyed) .Select(mobile => (int)mobile.Serial).ToArray())`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.Mobiles.Values .Where(mobile => !mobile.IsDestroyed) .Select(mobile => (int)mobile.Serial).ToArray())`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
+
+- `Invoke`
+- `_world.Mobiles.Values
+
+            .Where(mobile => !mobile.IsDestroyed)
+
+            .Select(mobile => (int)mobile.Serial).ToArray`
+- `_world.Mobiles.Values
+
+            .Where(mobile => !mobile.IsDestroyed)
+
+            .Select`
+- `_world.Mobiles.Values
+
+            .Where`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -558,24 +607,66 @@ public int[] GetMobiles() => Invoke(() => _world.Mobiles.Values
             .Select(mobile => (int)mobile.Serial).ToArray());
 ```
 
+
 <a id="helper-db7518b811eda830"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMultiPartsAtPosition`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `x`, `y`
+**Параметри:** `int x, int y`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2555`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2577`.
 
 `public int[][] GetMultiPartsAtPosition(int x, int y)`
 
 **Результат:** `int[][]`.
 
-**Виклики:** `Invoke`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.HouseManager.Houses .SelectMany(house => house.GetMultiAt(x, y) .Where(component => component != null && !component.IsDestroyed) .Select(component => new[] { (int)component.Graphic, (int)component.Hue, (int)component.X, (int)component.Y, (int)component.Z, component.MultiOffsetX, component.MultiOffsetY, component.MultiOffsetZ, unchecked((int)house.Serial) })) .ToArray())`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.HouseManager.Houses .SelectMany(house => house.GetMultiAt(x, y) .Where(component => component != null && !component.IsDestroyed) .Select(component => new[] { (int)component.Graphic, (int)component.Hue, (int)component.X, (int)component.Y, (int)component.Z, component.MultiOffsetX, component.MultiOffsetY, component.MultiOffsetZ, unchecked((int)house.Serial) })) .ToArray())`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
+
+- `Invoke`
+- `_world.HouseManager.Houses
+
+                .SelectMany(house => house.GetMultiAt(x, y)
+
+                    .Where(component => component != null && !component.IsDestroyed)
+
+                    .Select(component => new[]
+
+                    {
+
+                        (int)component.Graphic,
+
+                        (int)component.Hue,
+
+                        (int)component.X,
+
+                        (int)component.Y,
+
+                        (int)component.Z,
+
+                        component.MultiOffsetX,
+
+                        component.MultiOffsetY,
+
+                        component.MultiOffsetZ,
+
+                        unchecked((int)house.Serial)
+
+                    }))
+
+                .ToArray`
+- `_world.HouseManager.Houses
+
+                .SelectMany`
+- `house.GetMultiAt(x, y)
+
+                    .Where(component => component != null && !component.IsDestroyed)
+
+                    .Select`
+- `house.GetMultiAt(x, y)
+
+                    .Where`
+- `house.GetMultiAt`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -615,25 +706,23 @@ public int[][] GetMultiPartsAtPosition(int x, int y) => Invoke(() =>
                 .ToArray());
 ```
 
+
 <a id="helper-d51576b6e7175e89"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptsCount`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:317`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:318`.
 
 `public int GetScriptsCount()`
 
 **Результат:** `int`.
 
-**Результат:** `_manager.GetScriptsCount()`.
-
-**Виклики:** `_manager.GetScriptsCount`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.YokoInjectionManager.GetScriptsCount`](Runtime-Helpers-F#helper-fa91d65ed671e3f8): `_manager.GetScriptsCount()`.
+
+- `_manager.GetScriptsCount`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -641,25 +730,33 @@ public int[][] GetMultiPartsAtPosition(int x, int y) => Invoke(() =>
 public int GetScriptsCount() => _manager.GetScriptsCount();
 ```
 
+
 <a id="helper-dd71c8c75041b3cd"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticTiles`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `x`, `y`, `map`
+**Параметри:** `int x, int y, int map`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3556`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3637`.
 
 `public int[] GetStaticTiles(int x, int y, int map)`
 
 **Результат:** `int[]`.
 
-**Виклики:** `Invoke`.
+**Умови:**
+
+- `_world.Map == null || map != _world.MapIndex`
+- `tile is Static or Multi or Item`
 
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { if (_world.Map == null || map != _world.MapIndex) { Error($"UO.GetStaticTiles: map {map} is not the currently loaded map {_world.MapIndex}"); return Array.Empty<int>(); } var result = new List<int>(); for (GameObject tile = _world.Map.GetTile(x, y); tile != null; tile = tile.TNext) { if (tile is Static or Multi or Item) { result.Add(tile.Graphic); result.Add(tile.Z); result.Add(tile.Hue); } } return result.ToArray(); })`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { if (_world.Map == null || map != _world.MapIndex) { Error($"UO.GetStaticTiles: map {map} is not the currently loaded map {_world.MapIndex}"); return Array.Empty<int>(); } var result = new List<int>(); for (GameObject tile = _world.Map.GetTile(x, y); tile != null; tile = tile.TNext) { if (tile is Static or Multi or Item) { result.Add(tile.Graphic); result.Add(tile.Z); result.Add(tile.Hue); } } return result.ToArray(); })`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Error`](Runtime-Helpers-7#helper-7643275ba2824145): `Error($"UO.GetStaticTiles: map {map} is not the currently loaded map {_world.MapIndex}")`.
+
+- `Invoke`
+- `Error`
+- `Array.Empty<int>`
+- `_world.Map.GetTile`
+- `result.Add`
+- `result.ToArray`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -703,25 +800,24 @@ public int[] GetStaticTiles(int x, int y, int map) => Invoke(() =>
         });
 ```
 
+
 <a id="helper-d1a8167088abf29b"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStatus`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** `id`
+**Параметри:** `int id`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:833`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:834`.
 
 `public void GetStatus(int id)`
 
 **Результат:** `void`.
 
-**Виклики:** `Invoke`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => GameActions.RequestMobileStatus(_world, (uint)id, true))`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => GameActions.RequestMobileStatus(_world, (uint)id, true))`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.GameActions.RequestMobileStatus`](Runtime-Helpers-2#helper-2c1203a400624258): `GameActions.RequestMobileStatus(_world, (uint)id, true)`.
+
+- `Invoke`
+- `GameActions.RequestMobileStatus`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -735,24 +831,29 @@ public void GetStatus(int id)
         }
 ```
 
+
 <a id="helper-dd27d1460f41acd4"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTileDataProperties`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `group`, `tileId`
+**Параметри:** `int group, int tileId`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3771`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3852`.
 
 `public int[] GetTileDataProperties(int group, int tileId)`
 
 **Результат:** `int[]`.
 
-**Виклики:** `Invoke`.
+**Умови:**
+
+- `group == 0 && tileId >= 0 && tileId < Client.UO.FileManager.TileData.LandData.Length`
+- `group != 0 && tileId >= 0 && tileId < Client.UO.FileManager.TileData.StaticData.Length`
 
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { if (group == 0 && tileId >= 0 && tileId < Client.UO.FileManager.TileData.LandData.Length) { ref LandTiles data = ref Client.UO.FileManager.TileData.LandData[tileId]; return new[] { (int)data.TexID, data.IsWet ? 1 : 0, data.IsImpassable ? 1 : 0, data.IsNoDiagonal ? 1 : 0 }; } if (group != 0 && tileId >= 0 && tileId < Client.UO.FileManager.TileData.StaticData.Length) { ref StaticTiles data = ref Client.UO.FileManager.TileData.StaticData[tileId]; return new[] { (int)data.Weight, (int)data.Layer, data.Count, (int)data.AnimID, (int)data.Hue, (int)data.LightIndex, (int)data.Height, data.IsWet ? 1 : 0, data.IsImpassable ? 1 : 0, data.IsSurface ? 1 : 0, data.IsFoliage ? 1 : 0, data.IsDoor ? 1 : 0, data.IsWall ? 1 : 0, data.IsContainer ? 1 : 0 }; } return Array.Empty<int>(); })`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { if (group == 0 && tileId >= 0 && tileId < Client.UO.FileManager.TileData.LandData.Length) { ref LandTiles data = ref Client.UO.FileManager.TileData.LandData[tileId]; return new[] { (int)data.TexID, data.IsWet ? 1 : 0, data.IsImpassable ? 1 : 0, data.IsNoDiagonal ? 1 : 0 }; } if (group != 0 && tileId >= 0 && tileId < Client.UO.FileManager.TileData.StaticData.Length) { ref StaticTiles data = ref Client.UO.FileManager.TileData.StaticData[tileId]; return new[] { (int)data.Weight, (int)data.Layer, data.Count, (int)data.AnimID, (int)data.Hue, (int)data.LightIndex, (int)data.Height, data.IsWet ? 1 : 0, data.IsImpassable ? 1 : 0, data.IsSurface ? 1 : 0, data.IsFoliage ? 1 : 0, data.IsDoor ? 1 : 0, data.IsWall ? 1 : 0, data.IsContainer ? 1 : 0 }; } return Array.Empty<int>(); })`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
+
+- `Invoke`
+- `Array.Empty<int>`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -796,33 +897,31 @@ public int[] GetTileDataProperties(int group, int tileId) => Invoke(() =>
         });
 ```
 
+
 <a id="helper-d7cc9f79cfb25bbc"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTitle`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `id`
+**Параметри:** `int id`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:243`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:244`.
 
 `public string GetTitle(int id)`
 
 **Результат:** `string`.
 
-**Результат:** `Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.Title ?? string.Empty)`.
-
-**Виклики:** `Invoke`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.Title ?? string.Empty)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.Title ?? string.Empty)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.World.Get`](Runtime-Helpers-2#helper-2db077d0d3fe1cb0): `_world.Get(unchecked((uint)id))`.
+
+- `Invoke`
+- `_world.Get`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
 public string GetTitle(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.Title ?? string.Empty);
 ```
+
 
 <a id="helper-df164d5e0cb24e0a"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HideLocally`
@@ -831,7 +930,7 @@ public string GetTitle(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) 
 
 **Параметри:** `Entity entity`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1828`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1831`.
 
 `private static void HideLocally(Entity entity)`
 
@@ -853,15 +952,25 @@ public string GetTitle(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) 
 
 ```csharp INTERNALIMPLEMENTATION
 private static void HideLocally(Entity entity)
+
         {
+
             if (!entity.IsLocallyHiddenByScript)
+
                 entity.WasDrawableBeforeScriptHide = entity.AllowedToDraw;
+
             entity.IsLocallyHiddenByScript = true;
+
             entity.AllowedToDraw = false;
+
             if (ReferenceEquals(SelectedObject.Object, entity)) SelectedObject.Object = null;
+
             // Rebuild coverage as well: a hidden robe must expose the shirt below.
+
             if (entity is Item item)
+
                 UIManager.GetGump<PaperDollGump>(item.Container)?.RequestUpdateContents();
+
         }
 ```
 
@@ -869,22 +978,19 @@ private static void HideLocally(Entity entity)
 <a id="helper-d9a8be7a6f1f9354"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalColor`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `index`
+**Параметри:** `int index`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2173`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2195`.
 
 `public string JournalColor(int index)`
 
 **Результат:** `string`.
 
-**Результат:** `GetJournalEntry(index) is JournalEntry entry ? $"0x{entry.Hue:X4}" : "0x0000"`.
-
-**Виклики:** `GetJournalEntry`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetJournalEntry`](Runtime-Helpers-0#helper-069b2f817f2b56ea): `GetJournalEntry(index)`.
+
+- `GetJournalEntry`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -892,25 +998,23 @@ private static void HideLocally(Entity entity)
 public string JournalColor(int index) => GetJournalEntry(index) is JournalEntry entry ? $"0x{entry.Hue:X4}" : "0x0000";
 ```
 
+
 <a id="helper-d1c5e4d2e9f5248f"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalSerial`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `index`
+**Параметри:** `int index`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2170`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2192`.
 
 `public string JournalSerial(int index)`
 
 **Результат:** `string`.
 
-**Результат:** `GetJournalEntry(index) is JournalEntry entry ? $"0x{entry.Serial:X8}" : "0x00000000"`.
-
-**Виклики:** `GetJournalEntry`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetJournalEntry`](Runtime-Helpers-0#helper-069b2f817f2b56ea): `GetJournalEntry(index)`.
+
+- `GetJournalEntry`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -918,24 +1022,24 @@ public string JournalColor(int index) => GetJournalEntry(index) is JournalEntry 
 public string JournalSerial(int index) => GetJournalEntry(index) is JournalEntry entry ? $"0x{entry.Serial:X8}" : "0x00000000";
 ```
 
+
 <a id="helper-dc85d6b7f60a5bbd"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ObjAtLayer`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `layer`
+**Параметри:** `int layer`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2257`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2279`.
 
 `public int ObjAtLayer(int layer)`
 
 **Результат:** `int`.
 
-**Виклики:** `Invoke`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => layer > (int)Layer.Invalid && layer <= (int)Layer.Bank ? (int)(_world.Player?.FindItemByLayer((Layer)layer)?.Serial ?? 0) : 0)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => layer > (int)Layer.Invalid && layer <= (int)Layer.Bank ? (int)(_world.Player?.FindItemByLayer((Layer)layer)?.Serial ?? 0) : 0)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
+
+- `Invoke`
+- `.FindItemByLayer`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -949,24 +1053,23 @@ public int ObjAtLayer(int layer) => Invoke(() =>
                 : 0);
 ```
 
+
 <a id="helper-ddf8ee58689cc375"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenDoor`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1579`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1583`.
 
 `public void OpenDoor()`
 
 **Результат:** `void`.
 
-**Виклики:** `Invoke`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(GameActions.OpenDoor)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(GameActions.OpenDoor)`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
+
+- `Invoke`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -974,25 +1077,24 @@ public int ObjAtLayer(int layer) => Invoke(() =>
 public void OpenDoor() => Invoke(GameActions.OpenDoor);
 ```
 
+
 <a id="helper-da6b3ab7c1fdb4cf"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.QuestRequest`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1609`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1613`.
 
 `public void QuestRequest()`
 
 **Результат:** `void`.
 
-**Виклики:** `Invoke`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => GameActions.RequestQuestMenu(_world))`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => GameActions.RequestQuestMenu(_world))`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.GameActions.RequestQuestMenu`](Runtime-Helpers-9#helper-96d1cfc4560eb863): `GameActions.RequestQuestMenu(_world)`.
+
+- `Invoke`
+- `GameActions.RequestQuestMenu`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1000,30 +1102,31 @@ public void OpenDoor() => Invoke(GameActions.OpenDoor);
 public void QuestRequest() => Invoke(() => GameActions.RequestQuestMenu(_world));
 ```
 
+
 <a id="helper-d8aa8bddee0bd98d"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestContextMenu`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** `id`
+**Параметри:** `int id`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:705`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:706`.
 
 `public void RequestContextMenu(int id)`
 
 **Результат:** `void`.
 
-**Виклики:** `Invoke`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => GameActions.OpenPopupMenu((uint)id))`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => GameActions.OpenPopupMenu((uint)id))`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
+
+- `Invoke`
+- `GameActions.OpenPopupMenu`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
 public void RequestContextMenu(int id) => Invoke(() => GameActions.OpenPopupMenu((uint)id));
 ```
+
 
 <a id="helper-d3d5c7d77981178f"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestInteractiveObjectInfoTarget`
@@ -1032,7 +1135,7 @@ public void RequestContextMenu(int id) => Invoke(() => GameActions.OpenPopupMenu
 
 **Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:943`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:944`.
 
 `public int RequestInteractiveObjectInfoTarget()`
 
@@ -1055,25 +1158,45 @@ public void RequestContextMenu(int id) => Invoke(() => GameActions.OpenPopupMenu
 
 ```csharp INTERNALIMPLEMENTATION
 public int RequestInteractiveObjectInfoTarget()
+
         {
+
             if (!_interactiveCommands)
+
                 return 0;
 
+
+
             return Invoke(() =>
+
             {
+
                 _world.TargetManager.SetTargeting(selected =>
+
                 {
+
                     bool valid = selected is Entity;
+
                     string result = valid
+
                         ? FormatObjectInfo((Entity)selected)
+
                         : "UO.Info: select an item or mobile; the selected target is not an object.";
+
                     if (valid)
+
                         OpenInteractiveInfoGump("C# Object Information", result);
+
                     PrintInteractiveResult(result);
+
                 }, 0, TargetType.Neutral);
+
                 PrintInteractiveResult("UO.Info: target an item or mobile.");
+
                 return 1;
+
             });
+
         }
 ```
 
@@ -1083,15 +1206,17 @@ public int RequestInteractiveObjectInfoTarget()
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3999`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4080`.
 
 `private void ResetFindResults()`
 
 **Результат:** `void`.
 
-**Виклики:** `_foundItems.Clear`.
+**Виклики:**
+
+- `_foundItems.Clear`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1111,6 +1236,7 @@ private void ResetFindResults()
         }
 ```
 
+
 <a id="helper-d2e129ec6a079fc8"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Resync`
 
@@ -1118,7 +1244,7 @@ private void ResetFindResults()
 
 **Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1877`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1880`.
 
 `public void Resync()`
 
@@ -1143,19 +1269,33 @@ private void ResetFindResults()
 
 ```csharp INTERNALIMPLEMENTATION
 public void Resync() => Invoke(() =>
+
         {
+
             foreach (Entity entity in _world.Items.Values.Cast<Entity>().Concat(_world.Mobiles.Values))
+
             {
+
                 if (entity.IsDestroyed || !entity.IsLocallyHiddenByScript) continue;
+
                 entity.IsLocallyHiddenByScript = false;
+
                 entity.AllowedToDraw = entity.WasDrawableBeforeScriptHide;
+
                 if (entity is Item item)
+
                 {
+
                     UIManager.GetGump<PaperDollGump>(item.Container)?.RequestUpdateContents();
+
                     UIManager.GetGump<ContainerGump>(item.Container)?.RequestUpdateContents();
+
                 }
+
             }
+
             NetClient.Socket.Send_Resync();
+
         });
 ```
 
@@ -1163,28 +1303,31 @@ public void Resync() => Invoke(() =>
 <a id="helper-d44a4e220647ecf6"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SelectObject`
 
-Перевіряє умови нижче й повертає показаний результат.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:752`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:753`.
 
 `private GameObject SelectObject()`
 
 **Результат:** `GameObject`.
 
-**Результат:** `selected.Task.GetAwaiter().GetResult()`.
+**Умови:**
 
-**Виклики:** `Invoke`, `selected.Task.Wait`, `selected.TrySetResult`, `_cancellationToken.ThrowIfCancellationRequested`, `selected.Task.GetAwaiter().GetResult`, `selected.Task.GetAwaiter`, `_manager.ReleaseObjectSelection`.
-
-**Умови:** `!Invoke(() => _world.TargetManager.IsCallbackTarget(callback))`.
+- `!Invoke(() => _world.TargetManager.IsCallbackTarget(callback))`
 
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.TargetManager.SetTargeting(callback, 0, TargetType.Neutral))`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.TargetManager.SetTargeting(callback, 0, TargetType.Neutral))`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => _world.TargetManager.IsCallbackTarget(callback))`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => _world.TargetManager.IsCallbackTarget(callback))`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.YokoInjectionManager.ReleaseObjectSelection`](Runtime-Helpers-9#helper-91def482a5f4b471): `_manager.ReleaseObjectSelection(callback)`.
+
+- `selected.TrySetResult`
+- `Invoke`
+- `_world.TargetManager.SetTargeting`
+- `selected.Task.Wait`
+- `_world.TargetManager.IsCallbackTarget`
+- `_cancellationToken.ThrowIfCancellationRequested`
+- `selected.Task.GetAwaiter().GetResult`
+- `selected.Task.GetAwaiter`
+- `_manager.ReleaseObjectSelection`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1238,25 +1381,24 @@ private GameObject SelectObject()
         }
 ```
 
+
 <a id="helper-d55f5268ccb2cbd3"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellRule`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** `type`, `color`, `quantity`
+**Параметри:** `int type, int color, int quantity`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3826`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3907`.
 
 `public void SetAutoSellRule(int type, int color, int quantity)`
 
 **Результат:** `void`.
 
-**Виклики:** `Invoke`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => SetAutoShopRule(ProfileManager.CurrentProfile?.BackNewbieAutoSellRules, false, type, color, quantity, 0, string.Empty))`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => SetAutoShopRule(ProfileManager.CurrentProfile?.BackNewbieAutoSellRules, false, type, color, quantity, 0, string.Empty))`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoShopRule`](Runtime-Helpers-0#helper-02c417b4faec279a): `SetAutoShopRule(ProfileManager.CurrentProfile?.BackNewbieAutoSellRules, false, type, color, quantity, 0, string.Empty)`.
+
+- `Invoke`
+- `SetAutoShopRule`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1266,18 +1408,23 @@ public void SetAutoSellRule(int type, int color, int quantity) =>
             Invoke(() => SetAutoShopRule(ProfileManager.CurrentProfile?.BackNewbieAutoSellRules, false, type, color, quantity, 0, string.Empty));
 ```
 
+
 <a id="helper-dea455047ce3c896"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetReceivingContainer`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** `id`
+**Параметри:** `int id`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1300`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1304`.
 
 `public void SetReceivingContainer(int id)`
 
 **Результат:** `void`.
+
+**Виклики:**
+
+—
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1285,30 +1432,29 @@ public void SetAutoSellRule(int type, int color, int quantity) =>
 public void SetReceivingContainer(int id) => State.ReceivingContainer = id;
 ```
 
+
 <a id="helper-de012349ac43ec5f"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseSkill`
 
-Перевіряє умови нижче й повертає показаний результат.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `skillId`
+**Параметри:** `int skillId`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2270`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2292`.
 
 `public int UseSkill(int skillId)`
 
 **Результат:** `int`.
 
-**Результат:** `0`; `1`.
+**Умови:**
 
-**Виклики:** `IsOnline`, `Invoke`.
-
-**Умови:** `skillId <= 0 || IsOnline() == 0`.
+- `skillId <= 0 || IsOnline() == 0`
 
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsOnline`](Runtime-Helpers-C#helper-c5014b34d35385e7): `IsOnline()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => GameActions.UseSkill(skillId - 1))`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => GameActions.UseSkill(skillId - 1))`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.GameActions.UseSkill`](Runtime-Helpers-4#helper-4b7402d2aadcd519): `GameActions.UseSkill(skillId - 1)`.
+
+- `IsOnline`
+- `Invoke`
+- `GameActions.UseSkill`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1328,34 +1474,37 @@ public int UseSkill(int skillId)
         }
 ```
 
+
 <a id="helper-d350bc2bf683581e"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitGumpSelect`
 
-Перевіряє умови нижче й повертає показаний результат.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `triggerId`, `timeoutMs`
+**Параметри:** `int triggerId, int timeoutMs`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2942`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2976`.
 
 `public int WaitGumpSelect(int triggerId, int timeoutMs)`
 
 **Результат:** `int`.
 
-**Результат:** `1`; `0`.
+**Умови:**
 
-**Виклики:** `Invoke`, `DateTime.UtcNow.AddMilliseconds`, `Math.Max`, `Wait`, `Error`.
-
-**Умови:** `sent != 0`; `DateTime.UtcNow >= timeout`.
+- `sent != 0`
+- `DateTime.UtcNow >= timeout`
 
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => ServerGumpsUnsafe().ToHashSet())`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => ServerGumpsUnsafe().ToHashSet())`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerGumpsUnsafe`](Runtime-Helpers-A#helper-a57b7cbc80e78733): `ServerGumpsUnsafe()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => SendGumpButtonUnsafe(ServerGumpsUnsafe().FirstOrDefault(g => !existing.Contains(g)), triggerId, string.Empty))`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => SendGumpButtonUnsafe(ServerGumpsUnsafe().FirstOrDefault(g => !existing.Contains(g)), triggerId, string.Empty))`. Кандидати перевантаження: джерело не підтверджує вибір конкретного варіанта.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SendGumpButtonUnsafe`](Runtime-Helpers-C#helper-ca8591b9bc40b00a): `SendGumpButtonUnsafe(ServerGumpsUnsafe().FirstOrDefault(g => !existing.Contains(g)), triggerId, string.Empty)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](Runtime-Helpers-1#helper-1cb3a0d87fe32793): `Wait(50)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Error`](Runtime-Helpers-7#helper-7643275ba2824145): `Error($"UO.WaitGump: timeout waiting to select button {triggerId}")`.
+
+- `Invoke`
+- `ServerGumpsUnsafe().ToHashSet`
+- `ServerGumpsUnsafe`
+- `DateTime.UtcNow.AddMilliseconds`
+- `Math.Max`
+- `SendGumpButtonUnsafe`
+- `ServerGumpsUnsafe().FirstOrDefault`
+- `existing.Contains`
+- `Wait`
+- `Error`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1395,12 +1544,13 @@ public int WaitGumpSelect(int triggerId, int timeoutMs)
         }
 ```
 
+
 <a id="helper-d385a7d6cddfdb1b"></a>
 ## `ClassicUO.Game.Managers.UIManager.GetGump`
 
-Перевіряє умови нижче й повертає показаний результат.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `serial`
+**Параметри:** `uint serial`
 
 **Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/UIManager.cs:307`.
 
@@ -1408,9 +1558,13 @@ public int WaitGumpSelect(int triggerId, int timeoutMs)
 
 **Результат:** `Gump`.
 
-**Результат:** `c as Gump`; `null`.
+**Умови:**
 
-**Умови:** `!c.IsDisposed && c.LocalSerial == serial`.
+- `!c.IsDisposed && c.LocalSerial == serial`
+
+**Виклики:**
+
+—
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1431,12 +1585,13 @@ public static Gump GetGump(uint serial)
         }
 ```
 
+
 <a id="helper-df6deda2a1784b29"></a>
 ## `ClassicUO.Game.Managers.YokoInjectionManager.ApplyDisconnectPauseState`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** `paused`
+**Параметри:** `bool paused`
 
 **Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:891`.
 
@@ -1444,37 +1599,60 @@ public static Gump GetGump(uint serial)
 
 **Результат:** `void`.
 
-**Виклики:** `Interlocked.Exchange`, `script.SetDisconnectPause`, `MarkRuntimeStateChanged`.
+**Умови:**
 
-**Умови:** `Interlocked.Exchange(ref _appliedDisconnectPause, desired) == desired`; `changedRunningState`.
+- `Interlocked.Exchange(ref _appliedDisconnectPause, desired) == desired`
+- `changedRunningState`
+
+**Виклики:**
+
+- `Interlocked.Exchange`
+- `script.SetDisconnectPause`
+- `MarkRuntimeStateChanged`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
 private void ApplyDisconnectPauseState(bool paused)
+
         {
+
             int desired = paused ? 1 : 0;
+
             if (Interlocked.Exchange(ref _appliedDisconnectPause, desired) == desired)
+
                 return;
 
+
+
             bool changedRunningState = false;
+
             foreach (YokoRunningScript script in _running.Values)
+
             {
+
                 script.SetDisconnectPause(paused);
+
                 changedRunningState = true;
+
             }
 
+
+
             if (changedRunningState)
+
                 MarkRuntimeStateChanged();
+
         }
 ```
+
 
 <a id="helper-d514cf7bacd1662e"></a>
 ## `ClassicUO.Game.Managers.YokoInjectionManager.CancelNextServerTarget`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** `owner`
+**Параметри:** `CancellationToken owner`
 
 **Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:3311`.
 
@@ -1482,27 +1660,42 @@ private void ApplyDisconnectPauseState(bool paused)
 
 **Результат:** `void`.
 
-**Виклики:** `owner.ThrowIfCancellationRequested`, `_pendingTargets.TryDequeue`, `HasServerTargetCursor`, `_world.TargetManager.CancelTarget`, `_pendingTargets.Enqueue`.
+**Умови:**
 
-**Умови:** `HasServerTargetCursor()`.
+- `HasServerTargetCursor()`
 
 **Виклики:**
-- [`ClassicUO.Game.Managers.YokoInjectionManager.HasServerTargetCursor`](Runtime-Helpers-F#helper-f71902e6e1bf378b): `HasServerTargetCursor()`.
+
+- `owner.ThrowIfCancellationRequested`
+- `_pendingTargets.TryDequeue`
+- `HasServerTargetCursor`
+- `_world.TargetManager.CancelTarget`
+- `_pendingTargets.Enqueue`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
 internal void CancelNextServerTarget(CancellationToken owner)
+
         {
+
             lock (_pendingTargetLock)
+
             {
+
                 owner.ThrowIfCancellationRequested();
+
                 while (_pendingTargets.TryDequeue(out _)) { }
+
                 if (HasServerTargetCursor()) _world.TargetManager.CancelTarget();
+
                 else _pendingTargets.Enqueue(new PendingTarget(0, owner, cancel: true));
+
             }
+
         }
 ```
+
 
 <a id="helper-d3eae68c6c4c13a8"></a>
 ## `ClassicUO.Game.Managers.YokoInjectionManager.FindProcedure`
@@ -1511,7 +1704,7 @@ internal void CancelNextServerTarget(CancellationToken owner)
 
 **Параметри:** `string key`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:3871`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:3873`.
 
 `internal YokoProcedureInfo FindProcedure(string key)`
 
@@ -1540,9 +1733,12 @@ internal void CancelNextServerTarget(CancellationToken owner)
 - `_procedures.FirstOrDefault`
 - `p.Key.Equals`
 - `_procedures
+
                     .Where(p => p.Name.Equals(lookup, StringComparison.OrdinalIgnoreCase))
+
                     .ToArray`
 - `_procedures
+
                     .Where`
 - `p.Name.Equals`
 - `TryGetSelectedAutoloadActionProcedures`
@@ -1596,9 +1792,9 @@ internal YokoProcedureInfo FindProcedure(string key)
 <a id="helper-d42f2d802205411c"></a>
 ## `ClassicUO.Game.Managers.YokoInjectionManager.MatchesProcedureSelector`
 
-Перевіряє умови нижче й повертає показаний результат.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `selector`, `key`, `name`
+**Параметри:** `string selector, string key, string name = null`
 
 **Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoExecutionControl.cs:93`.
 
@@ -1606,40 +1802,68 @@ internal YokoProcedureInfo FindProcedure(string key)
 
 **Результат:** `bool`.
 
-**Результат:** `true`; `false`; `string.Equals(selector, declaredName, StringComparison.OrdinalIgnoreCase)`.
+**Умови:**
 
-**Виклики:** `string.Equals`, `string.IsNullOrEmpty`, `selector.Contains`, `key.LastIndexOf`, `key.Substring`, `declaredName.LastIndexOf`, `declaredName.Substring`.
+- `string.Equals(selector, key, StringComparison.OrdinalIgnoreCase)
 
-**Умови:** `string.Equals(selector, key, StringComparison.OrdinalIgnoreCase)
-                || string.Equals(selector, name, StringComparison.OrdinalIgnoreCase)`; `string.IsNullOrEmpty(key) || selector.Contains("::", StringComparison.Ordinal)`; `split < 0`; `occurrence > 0`.
+                || string.Equals(selector, name, StringComparison.OrdinalIgnoreCase)`
+- `string.IsNullOrEmpty(key) || selector.Contains("::", StringComparison.Ordinal)`
+- `split < 0`
+- `occurrence > 0`
+
+**Виклики:**
+
+- `string.Equals`
+- `string.IsNullOrEmpty`
+- `selector.Contains`
+- `key.LastIndexOf`
+- `key.Substring`
+- `declaredName.LastIndexOf`
+- `declaredName.Substring`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
 private static bool MatchesProcedureSelector(string selector, string key, string name = null)
+
         {
+
             if (string.Equals(selector, key, StringComparison.OrdinalIgnoreCase)
+
                 || string.Equals(selector, name, StringComparison.OrdinalIgnoreCase))
+
                 return true;
+
             if (string.IsNullOrEmpty(key) || selector.Contains("::", StringComparison.Ordinal))
+
                 return false;
+
             int split = key.LastIndexOf("::", StringComparison.Ordinal);
+
             if (split < 0)
+
                 return false;
+
             string declaredName = key.Substring(split + 2);
+
             int occurrence = declaredName.LastIndexOf('#');
+
             if (occurrence > 0)
+
                 declaredName = declaredName.Substring(0, occurrence);
+
             return string.Equals(selector, declaredName, StringComparison.OrdinalIgnoreCase);
+
         }
 ```
+
 
 <a id="helper-d9d955156b40a8e3"></a>
 ## `ClassicUO.Game.Managers.YokoInjectionManager.PrepareForReconnect`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
 **Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:767`.
 
@@ -1647,31 +1871,39 @@ private static bool MatchesProcedureSelector(string selector, string key, string
 
 **Результат:** `void`.
 
-**Виклики:** `ApplyDisconnectPauseState`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.YokoInjectionManager.ApplyDisconnectPauseState`](Runtime-Helpers-D#helper-df6deda2a1784b29): `ApplyDisconnectPauseState(pause)`.
+
+- `ApplyDisconnectPauseState`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
 internal void PrepareForReconnect()
+
         {
+
             bool pause = PauseScriptsOnDisconnect;
+
             _pauseScriptsOnDisconnect = pause;
+
             // Disconnect is deferred until World.Update returns. Keep the gate
+
             // closed during that frame, while World.InGame is still true.
+
             _disconnectTransitionPending = true;
+
             ApplyDisconnectPauseState(pause);
+
         }
 ```
+
 
 <a id="helper-de2029192bb5e4e4"></a>
 ## `InjectionScript.Runtime.InjectionApi.Wait`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** `milliseconds`
+**Параметри:** `int milliseconds`
 
 **Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs:55`.
 
@@ -1679,12 +1911,19 @@ internal void PrepareForReconnect()
 
 **Результат:** `void`.
 
-**Виклики:** `nameof`, `.Invoke`, `timerWait`, `bridge.Wait`, `Thread.Sleep`.
+**Умови:**
 
-**Умови:** `milliseconds<0`; `timerWait!=null`; `bridge!=null`.
+- `milliseconds<0`
+- `timerWait!=null`
+- `bridge!=null`
 
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(milliseconds)`.
+
+- `nameof`
+- `.Invoke`
+- `timerWait`
+- `bridge.Wait`
+- `Thread.Sleep`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1698,24 +1937,24 @@ public void Wait(int milliseconds)
         }
 ```
 
+
 <a id="helper-d4ce478e011542e0"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Attack`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** `id`
+**Параметри:** `string id`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4024`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4042`.
 
 `public void Attack(string id)`
 
 **Результат:** `void`.
 
-**Виклики:** `Attack`, `GetObject`.
-
 **Виклики:**
-- [`InjectionScript.Runtime.InjectionApiUO.Attack`](Runtime-Helpers-9#helper-92d9eb895bcff1af): `Attack(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+
+- `Attack`
+- `GetObject`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1723,30 +1962,32 @@ public void Wait(int milliseconds)
 public void Attack(string id) => Attack(GetObject(id));
 ```
 
+
 <a id="helper-ddfeb819996655c4"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.CaptureLegacyEventSnapshot`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** `subscription`
+**Параметри:** `LegacyEventSubscription subscription`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6170`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6188`.
 
 `private void CaptureLegacyEventSnapshot(LegacyEventSubscription subscription)`
 
 **Результат:** `void`.
 
-**Виклики:** `bridge.GetHP`, `bridge.Dead`, `subscription.KnownMobiles.Clear`, `bridge.GetMobiles`, `Array.Empty<int>`, `subscription.KnownMobiles.Add`.
+**Умови:**
 
-**Умови:** `serial != 0 && serial != bridge.Self`.
+- `serial != 0 && serial != bridge.Self`
 
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetHP`](Runtime-Helpers-7#helper-7b13f416bc6d88d7): `bridge.GetHP(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dead`](Runtime-Helpers-C#helper-c9210c4308db32c5): `bridge.Dead()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMobiles`](Runtime-Helpers-D#helper-df514fc24611d9e9): `bridge.GetMobiles()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Mana`](Runtime-Helpers-3#helper-3233fd8bd13bf59f): `bridge.Mana`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](Runtime-Helpers-E#helper-eb1c328eaa78d880): `bridge.Stamina`.
+
+- `bridge.GetHP`
+- `bridge.Dead`
+- `subscription.KnownMobiles.Clear`
+- `bridge.GetMobiles`
+- `Array.Empty<int>`
+- `subscription.KnownMobiles.Add`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1774,29 +2015,30 @@ private void CaptureLegacyEventSnapshot(LegacyEventSubscription subscription)
         }
 ```
 
+
 <a id="helper-d60653e1e790917d"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.CircleTrans`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** `enabled`
+**Параметри:** `int enabled`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3885`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3903`.
 
 `public void CircleTrans(int enabled)`
 
 **Результат:** `void`.
 
-**Виклики:** `bridge.CircleTrans`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](Runtime-Helpers-5#helper-5f9c3819d88f5ee7): `bridge.CircleTrans(enabled)`.
+
+- `bridge.CircleTrans`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
 public void CircleTrans(int enabled) => bridge.CircleTrans(enabled);
 ```
+
 
 <a id="helper-da4d05de92803668"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.CompactFindList::AddEntry`
@@ -1928,9 +2170,9 @@ private InjectionValue CompactFindType(InjectionValue typeValue, InjectionValue 
 <a id="helper-dd2a40ad4508835a"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.EquipmentClassRule.Matches`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `worn`
+**Параметри:** `HashSet<int> worn`
 
 **Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.ClassMasks.cs:20`.
 
@@ -1938,9 +2180,11 @@ private InjectionValue CompactFindType(InjectionValue typeValue, InjectionValue 
 
 **Результат:** `bool`.
 
-**Результат:** `worn.Count > 0 && !Forbidden.Overlaps(worn) && Required.All(group => group.Overlaps(worn))`.
+**Виклики:**
 
-**Виклики:** `Forbidden.Overlaps`, `Required.All`.
+- `Forbidden.Overlaps`
+- `Required.All`
+- `group.Overlaps`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1948,6 +2192,7 @@ private InjectionValue CompactFindType(InjectionValue typeValue, InjectionValue 
 internal bool Matches(HashSet<int> worn)
                 => worn.Count > 0 && !Forbidden.Overlaps(worn) && Required.All(group => group.Overlaps(worn));
 ```
+
 
 <a id="helper-dead15661a0b61b8"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`
@@ -2402,20 +2647,19 @@ case "forget": if (arguments.Length > 0) state.Objects.Remove(Text(0)); break;
 <a id="helper-d9141fe30e2b7e6a"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.FindMobile`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `stateFilter`
+**Параметри:** `InjectionValue stateFilter`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3757`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3775`.
 
 `public int FindMobile(InjectionValue stateFilter)`
 
 **Результат:** `int`.
 
-**Виклики:** `FindMobile`.
-
 **Виклики:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(stateFilter, new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"))`.
+
+- `FindMobile`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2425,20 +2669,23 @@ public int FindMobile(InjectionValue stateFilter) => FindMobile(stateFilter, new
             new InjectionValue("all"), new InjectionValue("all"));
 ```
 
+
 <a id="helper-d377d3de4a07781d"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.GListSize`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3383`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3413`.
 
 `public int GListSize()`
 
 **Результат:** `int`.
 
-**Результат:** `globalList.Count`.
+**Виклики:**
+
+—
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2446,26 +2693,25 @@ public int FindMobile(InjectionValue stateFilter) => FindMobile(stateFilter, new
 public int GListSize() => globalList.Count;
 ```
 
+
 <a id="helper-d7cf481b45ce31a1"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.GetPing`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `timeout`
+**Параметри:** `InjectionValue timeout`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3845`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3863`.
 
 `public int GetPing(InjectionValue timeout)`
 
 **Результат:** `int`.
 
-**Результат:** `bridge.GetPing(Math.Max(0, NumberConversions.ToInt(timeout)))`.
-
-**Виклики:** `bridge.GetPing`, `Math.Max`, `NumberConversions.ToInt`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPing`](Runtime-Helpers-F#helper-fb7713c0209f6d32): `bridge.GetPing(Math.Max(0, NumberConversions.ToInt(timeout)))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(timeout)`.
+
+- `bridge.GetPing`
+- `Math.Max`
+- `NumberConversions.ToInt`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2473,25 +2719,23 @@ public int GListSize() => globalList.Count;
 public int GetPing(InjectionValue timeout) => bridge.GetPing(Math.Max(0, NumberConversions.ToInt(timeout)));
 ```
 
+
 <a id="helper-db36dc7962fed657"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.GetQuantity`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `id`
+**Параметри:** `int id`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3837`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3855`.
 
 `public int GetQuantity(int id)`
 
 **Результат:** `int`.
 
-**Результат:** `bridge.GetQuantity(id)`.
-
-**Виклики:** `bridge.GetQuantity`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetQuantity`](Runtime-Helpers-0#helper-0d54b184a9e6f7a0): `bridge.GetQuantity(id)`.
+
+- `bridge.GetQuantity`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2499,25 +2743,23 @@ public int GetPing(InjectionValue timeout) => bridge.GetPing(Math.Max(0, NumberC
 public int GetQuantity(int id) => bridge.GetQuantity(id);
 ```
 
+
 <a id="helper-d2824ca78fc824ed"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.GetX`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `id`
+**Параметри:** `int id`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3661`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3679`.
 
 `public int GetX(int id)`
 
 **Результат:** `int`.
 
-**Результат:** `bridge.GetX(id)`.
-
-**Виклики:** `bridge.GetX`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(id)`.
+
+- `bridge.GetX`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2525,26 +2767,24 @@ public int GetQuantity(int id) => bridge.GetQuantity(id);
 public int GetX(int id) => bridge.GetX(id);
 ```
 
+
 <a id="helper-d270ddca2ddf12db"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.GumpExists`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `id`
+**Параметри:** `InjectionValue id`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3328`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3358`.
 
 `public int GumpExists(InjectionValue id)`
 
 **Результат:** `int`.
 
-**Результат:** `bridge.GumpExists(NumberConversions.ToInt(id), -1)`.
-
-**Виклики:** `bridge.GumpExists`, `NumberConversions.ToInt`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GumpExists`](Runtime-Helpers-E#helper-e77a925469838189): `bridge.GumpExists(NumberConversions.ToInt(id), -1)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(id)`.
+
+- `bridge.GumpExists`
+- `NumberConversions.ToInt`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2552,23 +2792,24 @@ public int GetX(int id) => bridge.GetX(id);
 public int GumpExists(InjectionValue id) => bridge.GumpExists(NumberConversions.ToInt(id), -1);
 ```
 
+
 <a id="helper-dbe2274817a55478"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `pattern`, `startTime`, `endTime`, `limit`
+**Параметри:** `string pattern, int startTime, int endTime, int limit`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5482`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5500`.
 
 `public int InJournalBetweenTimes(string pattern, int startTime, int endTime, int limit)`
 
 **Результат:** `int`.
 
-**Виклики:** `InJournalBetweenTimesCore`, `Math.Max`.
-
 **Виклики:**
-- [`InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimesCore`](Runtime-Helpers-B#helper-baa8378f0b60387c): `InJournalBetweenTimesCore(pattern, startTime, endTime, limit == -1 ? -1 : Math.Max(0, limit), ignoreCase: limit == -1)`.
+
+- `InJournalBetweenTimesCore`
+- `Math.Max`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2580,24 +2821,28 @@ public int InJournalBetweenTimes(string pattern, int startTime, int endTime, int
                 limit == -1 ? -1 : Math.Max(0, limit), ignoreCase: limit == -1);
 ```
 
+
 <a id="helper-dc5c2005cb4a8ac5"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.JournalEntryTime`
 
-Перевіряє умови нижче й повертає показаний результат.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `timestamp`
+**Параметри:** `double timestamp`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5615`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5633`.
 
 `private int JournalEntryTime(double timestamp)`
 
 **Результат:** `int`.
 
-**Результат:** `-1`; `0`; `milliseconds >= int.MaxValue ? int.MaxValue : (int)milliseconds`.
+**Умови:**
 
-**Виклики:** `DateTime.FromOADate`.
+- `timestamp <= 0d`
+- `milliseconds <= 0d`
 
-**Умови:** `timestamp <= 0d`; `milliseconds <= 0d`.
+**Виклики:**
+
+- `DateTime.FromOADate`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2637,25 +2882,28 @@ private int JournalEntryTime(double timestamp)
         }
 ```
 
+
 <a id="helper-dd5498a9e1de6347"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.QueueGumpControl`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** `kind`, `id`, `value`
+**Параметри:** `string kind, int id, string value`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3149`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3177`.
 
 `private void QueueGumpControl(string kind, int id, string value)`
 
 **Результат:** `void`.
 
-**Виклики:** `automation.QueueGumpControl`, `bridge.SetGumpValue`.
+**Умови:**
 
-**Умови:** `bridge is IApiGumpAutomation automation`.
+- `bridge is IApiGumpAutomation automation`
 
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, kind, id, value)`.
+
+- `automation.QueueGumpControl`
+- `bridge.SetGumpValue`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2670,6 +2918,7 @@ private void QueueGumpControl(string kind, int id, string value)
 
         }
 ```
+
 
 <a id="helper-dd3b909aab902f33"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::IsDeadState`
@@ -2716,18 +2965,17 @@ int IsDeadState(int serial)
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6070`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6088`.
 
 `public void SaveConfig()`
 
 **Результат:** `void`.
 
-**Виклики:** `bridge.SaveConfig`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SaveConfig`](Runtime-Helpers-5#helper-5a556197256f5342): `bridge.SaveConfig()`.
+
+- `bridge.SaveConfig`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2735,25 +2983,23 @@ int IsDeadState(int serial)
 public void SaveConfig() => bridge.SaveConfig();
 ```
 
+
 <a id="helper-dc807891033dd955"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Snap`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6020`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6038`.
 
 `public int Snap()`
 
 **Результат:** `int`.
 
-**Результат:** `bridge.Snap(null, 100, true)`.
-
-**Виклики:** `bridge.Snap`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(null, 100, true)`.
+
+- `bridge.Snap`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2761,25 +3007,23 @@ public void SaveConfig() => bridge.SaveConfig();
 public int Snap() => bridge.Snap(null, 100, true);
 ```
 
+
 <a id="helper-df92ca5d6a13eed2"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Snap`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `name`
+**Параметри:** `string name`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6021`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6039`.
 
 `public int Snap(string name)`
 
 **Результат:** `int`.
 
-**Результат:** `bridge.Snap(name, 100, true)`.
-
-**Виклики:** `bridge.Snap`.
-
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(name, 100, true)`.
+
+- `bridge.Snap`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2787,22 +3031,25 @@ public int Snap() => bridge.Snap(null, 100, true);
 public int Snap(string name) => bridge.Snap(name, 100, true);
 ```
 
+
 <a id="helper-da043bae27ec249f"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.StringArray`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `values`
+**Параметри:** `IEnumerable<string> values`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2539`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2567`.
 
 `private static InjectionValue StringArray(IEnumerable<string> values)`
 
 **Результат:** `InjectionValue`.
 
-**Результат:** `new InjectionValue((values ?? Array.Empty<string>()).Select(value => new InjectionValue(value)).ToArray())`.
+**Виклики:**
 
-**Виклики:** `(values ?? Array.Empty<string>()).Select(value => new InjectionValue(value)).ToArray`, `(values ?? Array.Empty<string>()).Select`, `Array.Empty<string>`.
+- `(values ?? Array.Empty<string>()).Select(value => new InjectionValue(value)).ToArray`
+- `(values ?? Array.Empty<string>()).Select`
+- `Array.Empty<string>`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2812,22 +3059,24 @@ private static InjectionValue StringArray(IEnumerable<string> values)
             => new InjectionValue((values ?? Array.Empty<string>()).Select(value => new InjectionValue(value)).ToArray());
 ```
 
+
 <a id="helper-da88028ce0608a94"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.Timer`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6026`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6044`.
 
 `public int Timer()`
 
 **Результат:** `int`.
 
-**Результат:** `(int)Math.Max(0d, Math.Min(int.MaxValue, timeSource.SinceStart.TotalMilliseconds / 100d))`.
+**Виклики:**
 
-**Виклики:** `Math.Max`, `Math.Min`.
+- `Math.Max`
+- `Math.Min`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2835,27 +3084,30 @@ private static InjectionValue StringArray(IEnumerable<string> values)
 public int Timer() => (int)Math.Max(0d, Math.Min(int.MaxValue, timeSource.SinceStart.TotalMilliseconds / 100d));
 ```
 
+
 <a id="helper-d641fd02d4c58eac"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.ToBoolean`
 
-Перевіряє умови нижче й повертає показаний результат.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `value`
+**Параметри:** `InjectionValue value`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5205`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5223`.
 
 `private static bool ToBoolean(InjectionValue value)`
 
 **Результат:** `bool`.
 
-**Результат:** `flag`; `NumberConversions.ToInt(value) != 0`.
+**Умови:**
 
-**Виклики:** `(value.String ?? string.Empty).Trim`, `bool.TryParse`, `NumberConversions.ToInt`.
-
-**Умови:** `value.Kind == InjectionValueKind.String`; `bool.TryParse(text, out bool flag)`.
+- `value.Kind == InjectionValueKind.String`
+- `bool.TryParse(text, out bool flag)`
 
 **Виклики:**
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+
+- `(value.String ?? string.Empty).Trim`
+- `bool.TryParse`
+- `NumberConversions.ToInt`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2881,37 +3133,34 @@ private static bool ToBoolean(InjectionValue value)
         }
 ```
 
+
 <a id="helper-d0dfc6c856a680b7"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.TryGetObject`
 
-Перевіряє умови нижче й повертає показаний результат.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `name`, `id`
+**Параметри:** `string name, out int id`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3953`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3971`.
 
 `public bool TryGetObject(string name, out int id)`
 
 **Результат:** `bool`.
 
-**Результат:** `true`; `false`.
+**Умови:**
 
-**Виклики:** `name.Equals`, `bridge.GetLastObject`, `bridge.GetLastContainer`, `objects.TryGet`, `NumberConversions.TryStr2Int`.
-
-**Умови:** `name.Equals("finditem", StringComparison.OrdinalIgnoreCase) && bridge.FindItem != 0`; `name.Equals("self", StringComparison.OrdinalIgnoreCase)`; `name.Equals("lastcorpse", StringComparison.OrdinalIgnoreCase)`; `name.Equals("lasttarget", StringComparison.OrdinalIgnoreCase)`.
+- `name.Equals("finditem", StringComparison.OrdinalIgnoreCase) && bridge.FindItem != 0`
+- `name.Equals("self", StringComparison.OrdinalIgnoreCase)`
+- `name.Equals("lastcorpse", StringComparison.OrdinalIgnoreCase)`
+- `name.Equals("lasttarget", StringComparison.OrdinalIgnoreCase)`
 
 **Виклики:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastObject`](Runtime-Helpers-9#helper-90260f15826fa88b): `bridge.GetLastObject()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastContainer`](Runtime-Helpers-8#helper-812b8fce4650610a): `bridge.GetLastContainer()`.
-- [`InjectionScript.Runtime.State.RuntimeDictionary.TryGet`](Runtime-Helpers-1#helper-13a639ed21dbbdd3): `objects.TryGet(name, out var value)`.
-- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(name, out value)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindItem`](Runtime-Helpers-7#helper-7a3c45512ac91231): `bridge.FindItem`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastCorpse`](Runtime-Helpers-7#helper-7ed422daabc82f70): `bridge.LastCorpse`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](Runtime-Helpers-5#helper-51dabedd8620f36b): `bridge.LastAttack`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastStatus`](Runtime-Helpers-3#helper-39519c232bd67abc): `bridge.LastStatus`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Backpack`](Runtime-Helpers-8#helper-81fd871a61dae74c): `bridge.Backpack`.
+
+- `name.Equals`
+- `bridge.GetLastObject`
+- `bridge.GetLastContainer`
+- `objects.TryGet`
+- `NumberConversions.TryStr2Int`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2985,12 +3234,13 @@ public bool TryGetObject(string name, out int id)
         }
 ```
 
+
 <a id="helper-da19ac93a6652c26"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.TryResolveClassRules`
 
-Перевіряє умови нижче й повертає показаний результат.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `mask`, `rules`
+**Параметри:** `InjectionValue mask, out EquipmentClassRule[] rules`
 
 **Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.ClassMasks.cs:98`.
 
@@ -2998,15 +3248,30 @@ public bool TryGetObject(string name, out int id)
 
 **Результат:** `bool`.
 
-**Результат:** `true`; `false`.
+**Умови:**
 
-**Виклики:** `(mask.String ?? string.Empty).Trim`, `raw.Equals`, `raw.Split(new[] { '|', ',', ';' }, StringSplitOptions.None)
-                    .Select(s => new InjectionValue(s.Trim())).ToArray`, `raw.Split(new[] { '|', ',', ';' }, StringSplitOptions.None)
-                    .Select`, `raw.Split`, `classRules.TryGetValue`, `(value.String ?? string.Empty).Trim`, `resolved.Contains`.
+- `mask.Kind == InjectionValueKind.Unit || mask.Kind == InjectionValueKind.Any
+                || mask.Kind == InjectionValueKind.Integer && mask.Integer == -1`
+- `mask.Kind == InjectionValueKind.String`
+- `raw.Length == 0 || raw == "-1" || raw.Equals("any", StringComparison.OrdinalIgnoreCase)
+                    || raw.Equals("all", StringComparison.OrdinalIgnoreCase)`
+- `mask.Kind != InjectionValueKind.Array || mask.Array.Length == 0`
 
-**Умови:** `mask.Kind == InjectionValueKind.Unit || mask.Kind == InjectionValueKind.Any
-                || mask.Kind == InjectionValueKind.Integer && mask.Integer == -1`; `mask.Kind == InjectionValueKind.String`; `raw.Length == 0 || raw == "-1" || raw.Equals("any", StringComparison.OrdinalIgnoreCase)
-                    || raw.Equals("all", StringComparison.OrdinalIgnoreCase)`; `mask.Kind != InjectionValueKind.Array || mask.Array.Length == 0`.
+**Виклики:**
+
+- `(mask.String ?? string.Empty).Trim`
+- `raw.Equals`
+- `raw.Split(new[] { '|', ',', ';' }, StringSplitOptions.None)
+                    .Select(s => new InjectionValue(s.Trim())).ToArray`
+- `raw.Split(new[] { '|', ',', ';' }, StringSplitOptions.None)
+                    .Select`
+- `raw.Split`
+- `s.Trim`
+- `classRules.TryGetValue`
+- `(value.String ?? string.Empty).Trim`
+- `resolved.Contains`
+- `resolved.Add`
+- `resolved.ToArray`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -3040,25 +3305,23 @@ private bool TryResolveClassRules(InjectionValue mask, out EquipmentClassRule[] 
         }
 ```
 
+
 <a id="helper-d554c24c718b2f64"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.UseType`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `type`
+**Параметри:** `int type`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4074`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4092`.
 
 `public int UseType(int type)`
 
 **Результат:** `int`.
 
-**Результат:** `UseType(type, -1)`.
-
-**Виклики:** `UseType`.
-
 **Виклики:**
-- [`InjectionScript.Runtime.InjectionApiUO.UseType`](Runtime-Helpers-6#helper-6a4068436c7d1372): `UseType(type, -1)`.
+
+- `UseType`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -3066,31 +3329,39 @@ private bool TryResolveClassRules(InjectionValue mask, out EquipmentClassRule[] 
 public int UseType(int type) => UseType(type, -1);
 ```
 
+
 <a id="helper-df4f6aff12c81042"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.WaitGump`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** `triggerId`
+**Параметри:** `string triggerId`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3131`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3159`.
 
 `public void WaitGump(string triggerId)`
 
 **Результат:** `void`.
 
-**Виклики:** `(triggerId ?? string.Empty).Trim`, `text.Contains`, `text.Split(new[] { '|', ',' }, StringSplitOptions.RemoveEmptyEntries)
+**Умови:**
 
-                    .Select(value => new InjectionValue(value.Trim())).ToArray`, `text.Split(new[] { '|', ',' }, StringSplitOptions.RemoveEmptyEntries)
-
-                    .Select`, `text.Split`, `CompactWaitGump`, `WaitGump`, `NumberConversions.ToInt`.
-
-**Умови:** `text.Contains('|') || text.Contains(',')`.
+- `text.Contains('|') || text.Contains(',')`
 
 **Виклики:**
-- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(chain)`.
-- [`InjectionScript.Runtime.InjectionApiUO.WaitGump`](Runtime-Helpers-2#helper-2405752653d8f98a): `WaitGump(NumberConversions.ToInt(triggerId))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-9#helper-9b3e2faa64b683f5): `NumberConversions.ToInt(triggerId)`.
+
+- `(triggerId ?? string.Empty).Trim`
+- `text.Contains`
+- `text.Split(new[] { '|', ',' }, StringSplitOptions.RemoveEmptyEntries)
+
+                    .Select(value => new InjectionValue(value.Trim())).ToArray`
+- `text.Split(new[] { '|', ',' }, StringSplitOptions.RemoveEmptyEntries)
+
+                    .Select`
+- `text.Split`
+- `value.Trim`
+- `CompactWaitGump`
+- `WaitGump`
+- `NumberConversions.ToInt`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -3120,29 +3391,30 @@ public void WaitGump(string triggerId)
         }
 ```
 
+
 <a id="helper-d4c5fc651b84da08"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.WaitTargetSelf`
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4281`.
+**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4299`.
 
 `public void WaitTargetSelf()`
 
 **Результат:** `void`.
 
-**Виклики:** `WaitTargetObject`.
-
 **Виклики:**
-- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](Runtime-Helpers-2#helper-2ffb92e92dd69aeb): `WaitTargetObject("self")`.
+
+- `WaitTargetObject`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
 public void WaitTargetSelf() => WaitTargetObject("self");
 ```
+
 
 <a id="helper-de42215e00170610"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPetsCurrent]`
@@ -3367,7 +3639,7 @@ value => getter(GetObject(value))
 
 Виконує показані виклики та оновлення стану.
 
-**Параметри:** Немає параметрів.
+**Параметри:** `Немає параметрів.`
 
 **Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs:45`.
 
@@ -3375,7 +3647,10 @@ value => getter(GetObject(value))
 
 **Результат:** `void`.
 
-**Виклики:** `.Invoke`, `.ThrowIfCancellationRequested`.
+**Виклики:**
+
+- `.Invoke`
+- `.ThrowIfCancellationRequested`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -3383,12 +3658,13 @@ value => getter(GetObject(value))
 private void Checkpoint(){cancellation?.Invoke()?.ThrowIfCancellationRequested();checkpoint?.Invoke();cancellation?.Invoke()?.ThrowIfCancellationRequested();}
 ```
 
+
 <a id="helper-d49ac42dff61a3a7"></a>
 ## `InjectionScript.Runtime.InjectionValue.ConvertTo`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `targetKind`
+**Параметри:** `InjectionValueKind targetKind`
 
 **Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionValue.cs:93`.
 
@@ -3396,7 +3672,9 @@ private void Checkpoint(){cancellation?.Invoke()?.ThrowIfCancellationRequested()
 
 **Результат:** `object`.
 
-**Результат:** `this`; `(int)this`; `(double)this`; `(string)this`; `(InjectionValue[])this`; `(InjectionObject)this`.
+**Виклики:**
+
+—
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -3446,12 +3724,13 @@ internal object ConvertTo(InjectionValueKind targetKind)
         }
 ```
 
+
 <a id="helper-d277bd32545f6cd4"></a>
 ## `InjectionScript.Runtime.Metadata.NativeSubrutineExists`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `name`, `argumentCount`
+**Параметри:** `string name,int argumentCount`
 
 **Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/Metadata.cs:21`.
 
@@ -3459,12 +3738,9 @@ internal object ConvertTo(InjectionValueKind targetKind)
 
 **Результат:** `bool`.
 
-**Результат:** `nativeSubrutines.Exists(name,argumentCount)`.
-
-**Виклики:** `nativeSubrutines.Exists`.
-
 **Виклики:**
-- [`InjectionScript.Runtime.NativeSubrutineMetadata.Exists`](Runtime-Helpers-D#helper-d414b24f94857f42): `nativeSubrutines.Exists(name,argumentCount)`.
+
+- `nativeSubrutines.Exists`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -3472,12 +3748,13 @@ internal object ConvertTo(InjectionValueKind targetKind)
 public bool NativeSubrutineExists(string name,int argumentCount) => nativeSubrutines.Exists(name,argumentCount);
 ```
 
+
 <a id="helper-d414b24f94857f42"></a>
 ## `InjectionScript.Runtime.NativeSubrutineMetadata.Exists`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `name`, `argumentCount`
+**Параметри:** `string name, int argumentCount`
 
 **Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/NativeSubrutineMetadata.cs:69`.
 
@@ -3485,9 +3762,10 @@ public bool NativeSubrutineExists(string name,int argumentCount) => nativeSubrut
 
 **Результат:** `bool`.
 
-**Результат:** `byName.TryGetValue(name, out var arities) && arities.ContainsKey(argumentCount)`.
+**Виклики:**
 
-**Виклики:** `byName.TryGetValue`, `arities.ContainsKey`.
+- `byName.TryGetValue`
+- `arities.ContainsKey`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -3496,12 +3774,13 @@ internal bool Exists(string name, int argumentCount)
             => byName.TryGetValue(name, out var arities) && arities.ContainsKey(argumentCount);
 ```
 
+
 <a id="helper-dab7f422de5f5bc2"></a>
 ## `InjectionScript.Runtime.State.NamedIgnoreLists.FilterFor`
 
-Повертає значення виразу нижче.
+Виконує показані виклики та оновлення стану.
 
-**Параметри:** `name`
+**Параметри:** `string name`
 
 **Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/State/NamedIgnoreLists.cs:26`.
 
@@ -3509,9 +3788,11 @@ internal bool Exists(string name, int argumentCount)
 
 **Результат:** `IgnoreTypeFilter`.
 
-**Результат:** `!string.IsNullOrWhiteSpace(name) && lists.TryGetValue(name.Trim(), out var filter) ? filter : IgnoreTypeFilter.Empty`.
+**Виклики:**
 
-**Виклики:** `string.IsNullOrWhiteSpace`, `lists.TryGetValue`, `name.Trim`.
+- `string.IsNullOrWhiteSpace`
+- `lists.TryGetValue`
+- `name.Trim`
 
 Внутрішній код реалізації, не самостійний скрипт.
 

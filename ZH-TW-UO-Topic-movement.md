@@ -2,6 +2,9 @@
 
 # 移動
 
+[UO.LimitMove](ZH-TW-API-UO-LimitMove) — 移動距離上限.
+
+
 [家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [UO API](ZH-TW-UO-API-by-Topic) · [A–Z](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes) · [Languages](ZH-TW-Languages)
 
 角色移動、路徑建置、閘、障礙物和步驟延遲。移動物品的命令位於項目 → Moving 項目中。
@@ -1383,6 +1386,8 @@ case "boxhack":
 <a name="uo-follow"></a>
 ## UO.Follow
 
+Follow 套用 UO.LimitMove、moveCheckStamina、moveOpenDoor、moveThroughCorner、moveThroughNPC、moveHeuristicMult、moveTurnCost、moveExitOnDisconnect、moveBetweenTwoCorners，以及 SetBadLocation/SetBadObject 快照。角色的接近距離也允許為 0，這與 UO.LimitMove 的目的地距離不同。
+
 [Українська](UO-Topic-movement#uo-follow) · [Русский](RU-UO-Topic-movement#uo-follow) · [English](EN-UO-Topic-movement#uo-follow) · [Deutsch](DE-UO-Topic-movement#uo-follow) · [Français](FR-UO-Topic-movement#uo-follow) · [Italiano](IT-UO-Topic-movement#uo-follow) · [Español](ES-UO-Topic-movement#uo-follow) · [繁體中文](ZH-TW-UO-Topic-movement#uo-follow) · [日本語](JA-UO-Topic-movement#uo-follow) · [한국어](KO-UO-Topic-movement#uo-follow)
 
 <a name="uo-follow-c-簽章"></a>
@@ -1404,7 +1409,7 @@ int UO.Follow(object? x, object? y, object? z, object? distance, object? running
 ### 參數
 
 - `target` — 字元序列/NPC：int，十六進位/十進位字串，lasttarget 或先前透過AddObject 儲存的名稱。這些不是 graphic/type 或座標。你無法跟隨自己或物體。 0 停止跟隨。如果沒有參數，Follow()也會停止它；景象沒有出現。
-- `distance` — 公差根據 X/Y 在單元格中：最大 |dx| 和 |dy|。對於性格 int 1..18， 預設情況下 1;不同之處 Z 到 16 可以接受。為了一點 int 0..18，參數是必需的： 0 需要精確的 X/Y, 2 允許在兩個單元格內停止； Z 應該完全匹配。無效值不會取代先前的行為。
+- `distance` — 公差根據 X/Y 在單元格中：最大 |dx| 和 |dy|。對於性格 int 0..18， 預設情況下 1;不同之處 Z 到 16 可以接受。為了一點 int 0..18，參數是必需的： 0 需要精確的 X/Y, 2 允許在兩個單元格內停止； Z 應該完全匹配。無效值不會取代先前的行為。
 - `running` - bool 相容值：true/1 - 跑步，false/0 - 步行；預設為true。伺服器速度限制、耐力、癱瘓和障礙仍然存在。該標誌不會加快伺服器步驟。
 - `stopConditions` — 可選的停止條件數組：第四個參數代表字符，第六個參數代表座標。每個元素都是一個恰好包含三個值的陣列[字段、比較、閾值]。字段和比較都是字串，閾值是int/double；對於標誌 true/false (1/0) 是適當的。觸發任何條件都會終止Follow (OR)。空數組不新增條件。元素數量不限於固定的3/5/10項，而是受記憶體限制；大型列表會分塊檢查。下面列出了允許的欄位和單位；在取代前一個Follow之前，未知欄位、運算子或無效陣列形式會導致錯誤。
 - `x` - 僅有 5/6 參數的表單：目前地圖上的整數世界座標，0..65535 以及載入的地圖邊界內。這些不是窗口/甘蔗座標或serial。沒有轉帳到另一張卡。
@@ -2485,11 +2490,11 @@ dynamic UO.GetPathArray(object? xdst, object? ydst, object? optimized, object? a
 
 - 團隊只計算路線；它不會開始移動或打開門。要執行，請使用NewMoveXY/MoveXYZ 並檢查它們自己的結果。
 - 搜尋透過考慮相鄰移動具有相同的成本來避免障礙；在恆定地圖上，尋找步數最少的路徑。檢查每根肋骨的實際通暢情況，包括客戶對角線的高度和限制。
-- 不再 4096 打開節點，僅此而已 4096 步驟。即使路徑又長又複雜，工作限制也可能導致陣列為空；將長路線分成幾段。
+- UO.LimitMove 控制目的地距離：預設 2000，0 無限制。沒有隱藏的 4096 步／節點或 10000 節點上限。工作分批執行並可停止。GetPathArray 會套用 moveThroughNPC 的體力門檻與 moveOpenDoor。
 - 在客戶端中，計算分為最多 32 個節點的部分，節點之間的預算檢查約為 1 毫秒。兩次服務之間會檢查取消情況。讀取卡片仍保留在遊戲線程中；它不承諾固定的單一磁碟讀取時間。
 - 驗證後地圖可能會發生變化：角色移動、門關閉、伺服器修正情況。產生的陣列是可用本地資料的計劃，而不是伺服器確認。
 - SetBadLocation 排除单元格，SetBadObject 排除合适加载的世界对象周围的区域。使用请求时运行时列表的快照；其他发射的禁令不会被继承。不檢查起始單元格的狀態：它由呼叫程式碼指定。您不能使用牆內的任意 Z 作為有效的起始位置。
-- 目前卡、源X/Y/Z和目標Z取自角色。公差Z=255。沒有額外的移動/靜態過濾器或四參數形式的關門許可。
+- 目前地圖與起始 X/Y/Z 來自角色，Z 容許誤差為 255。moveThroughNPC 提供體力門檻，moveOpenDoor 允許規劃通過門的路線。GetPathArray 不會開門或移動角色。
 
 <a name="uo-getpatharray-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -2620,7 +2625,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 
 **呼叫時:**
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-084436625bc54921).
-- [`InjectionScript.Runtime.InjectionApiUO.BuildPortablePath`](ZH-TW-Runtime-Helpers-B#helper-be0df3cfc7b5aefb): `BuildPortablePath(bridge.GetX(bridge.Self), bridge.GetY(bridge.Self), bridge.GetZ(bridge.Self), Arg(0), Arg(1), bridge.GetZ(bridge.Self), bridge.WorldNumber, Arg(3), 255, Arg(2) != 0, false)`.
+- 目前地圖與起始 X/Y/Z 來自角色，Z 容許誤差為 255。moveThroughNPC 提供體力門檻，moveOpenDoor 允許規劃通過門的路線。GetPathArray 不會開門或移動角色。
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](ZH-TW-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](ZH-TW-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](ZH-TW-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
@@ -2675,7 +2680,8 @@ dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object
 - `accuracyXY` — 單元格中 X 和 Y 的公差：兩個偏差都必須在其中。值限制在0..20範圍內； 0 需要精確的 X/Y。
 - `accuracyZ` — 高度公差：abs（實際 Z - 要求 Z），有限 0..255。零需要精確的高度； 255 實際上禁用 Z 限制。
 - `run` - 必需的相容運行標誌。該請求不會移動任何東西；在這種形式中，Optimized 始終是true，因此運行不會改變單元格的順序或步驟數。
-- `maxSteps` — 沒有起點的路徑邊數的可選限制。 0/陰性/缺席使用一般限制4096。這裡考慮的是細胞，與觀察到的NewMoveXY變化相反。
+- UO.LimitMove 控制目的地距離：預設 2000，0 無限制。沒有隱藏的 4096 步／節點或 10000 節點上限。工作分批執行並可停止。GetPathArray 會套用 moveThroughNPC 的體力門檻與 moveOpenDoor。
+- `maxSteps` — 選填的路線邊數，不含起點。maxSteps > 0 設定上限；0、負數或省略表示不限制步數。UO.LimitMove 另行檢查目的地距離。
 - `maxDistance` — 到目標的初始距離 max(abs(dx),abs(dy)) 的可選限制。 0/缺席會禁用它。這不是遍歷過程中允許的偏差，也不是找到的路徑的長度。
 - `avoidMobiles` - true 排除 X/Y 載入的字符，self 除外，透過呼叫開始時的快照；不考慮該過濾器的高度。預設為false。正常的客戶許可檢查仍然適用。
 - `avoidStatics` - true 排除具有任何靜態條目的單元格，即使是可遍歷的或處於不同高度的單元格。預設為false。這是嚴格的過濾，而不僅僅是禁止不可逾越的圍牆。
@@ -2692,7 +2698,7 @@ dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object
 
 - 團隊只計算路線；它不會開始移動或打開門。要執行，請使用NewMoveXY/MoveXYZ 並檢查它們自己的結果。
 - 搜尋透過考慮相鄰移動具有相同的成本來避免障礙；在恆定地圖上，尋找步數最少的路徑。檢查每根肋骨的實際通暢情況，包括客戶對角線的高度和限制。
-- 不再 4096 打開節點，僅此而已 4096 步驟。即使路徑又長又複雜，工作限制也可能導致陣列為空；將長路線分成幾段。
+- UO.LimitMove 控制目的地距離：預設 2000，0 無限制。沒有隱藏的 4096 步／節點或 10000 節點上限。工作分批執行並可停止。GetPathArray 會套用 moveThroughNPC 的體力門檻與 moveOpenDoor。
 - 在客戶端中，計算分為最多 32 個節點的部分，節點之間的預算檢查約為 1 毫秒。兩次服務之間會檢查取消情況。讀取卡片仍保留在遊戲線程中；它不承諾固定的單一磁碟讀取時間。
 - 驗證後地圖可能會發生變化：角色移動、門關閉、伺服器修正情況。產生的陣列是可用本地資料的計劃，而不是伺服器確認。
 - SetBadLocation 排除单元格，SetBadObject 排除合适加载的世界对象周围的区域。使用请求时运行时列表的快照；其他发射的禁令不会被继承。不檢查起始單元格的狀態：它由呼叫程式碼指定。您不能使用牆內的任意 Z 作為有效的起始位置。
@@ -4733,7 +4739,7 @@ int 1 - 在檢查結束時，角色處於給定容差 X/Y/Z 內，包括當他�
 - 伺服器故障DenyWalk或新的障礙物要求在完成步驟佇列後從目前位置重新計算。重複次數和重新計算頻率受到限制；沒有路徑可以以0結束運動。
 - 路線屬於啟動它的程序：其緊急停止會取消剩餘的自動路徑。如果另一個跑步或用戶已經替換了該路線，則取消前所有者不會影響新路線。已發送的步驟不會被撤銷。
 - SetBadLocation和SetBadObject用作路徑啟動時當前運行時間禁止的快照。它們在內部重新計算期間被保存。更改或清除清單會影響下一條路線，而不是覆蓋已經在進行中的路線。
-- 接受請求後，呼叫將在腳本線程上等待。初始搜尋和重新計算以區塊的形式在遊戲流上執行：每個區塊最多 32 節點擴展和大約 1 毫秒的軟預算。一次複雜的細胞檢查或讀卡可能會超出這項預算。在各部分之間，客戶端不斷更新；總搜尋限制仍然是10000節點。
+- UO.LimitMove 控制目的地距離：預設 2000，0 無限制。沒有隱藏的 4096 步／節點或 10000 節點上限。工作分批執行並可停止。GetPathArray 會套用 moveThroughNPC 的體力門檻與 moveOpenDoor。
 - 超時在請求被接受後計算，包括搜尋和重新計算的後續部分。 stopOnStuck 不認為正在運行的搜尋是字元卡住的；規劃完成後，不再考慮位置變化。最後的1/0檢查實際座標，而不僅僅是路徑的準備。
 - 結果考慮了客戶的本地位置；後續伺服器修正仍然是可能的。從不同的例程運行競爭的運動命令會改變角色的整體路線。
 - 設定moveCheckStamina、moveExitOnDisconnect、moveOpenDoor、moveThroughCorner、moveThroughNPC、moveHeuristicMult、moveTurnCost 和 moveBetweenTwoCorners 會影響性能。顯式的avoidMobiles/openDoors會覆寫本次呼叫的對應值。
@@ -4926,7 +4932,7 @@ int 1 - 在檢查結束時，角色處於給定容差 X/Y/Z 內，包括當他�
 - 與NewMoveXY的區別：MoveXYZ將目標高度作為第三個參數。 NewMoveXY 有第三個參數 Optimized；你不能在那裡轉移高度。此運行時中沒有MoveXYZ的回呼。
 - 路線屬於啟動它的程序：其緊急停止會取消剩餘的自動路徑。如果另一個跑步或用戶已經替換了該路線，則取消前所有者不會影響新路線。已發送的步驟不會被撤銷。
 - SetBadLocation和SetBadObject用作路徑啟動時當前運行時間禁止的快照。它們在內部重新計算期間被保存。更改或清除清單會影響下一條路線，而不是覆蓋已經在進行中的路線。
-- 接受請求後，呼叫將在腳本線程上等待。初始搜尋和重新計算以區塊的形式在遊戲流上執行：每個區塊最多 32 節點擴展和大約 1 毫秒的軟預算。一次複雜的細胞檢查或讀卡可能會超出這項預算。在各部分之間，客戶端不斷更新；總搜尋限制仍然是10000節點。
+- UO.LimitMove 控制目的地距離：預設 2000，0 無限制。沒有隱藏的 4096 步／節點或 10000 節點上限。工作分批執行並可停止。GetPathArray 會套用 moveThroughNPC 的體力門檻與 moveOpenDoor。
 - 超時在請求被接受後計算，包括搜尋和重新計算的後續部分。 stopOnStuck 不認為正在運行的搜尋是字元卡住的；規劃完成後，不再考慮位置變化。最後的1/0檢查實際座標，而不僅僅是路徑的準備。
 - 結果考慮了客戶的本地位置；後續伺服器修正仍然是可能的。從不同的例程運行競爭的運動命令會改變角色的整體路線。
 - 設定moveCheckStamina、moveExitOnDisconnect、moveOpenDoor、moveThroughCorner、moveThroughNPC、moveHeuristicMult、moveTurnCost 和 moveBetweenTwoCorners 會影響性能。顯式的avoidMobiles/openDoors會覆寫本次呼叫的對應值。
@@ -5513,3 +5519,5 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ZH-TW-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
+
+[UO.LimitMove](ZH-TW-API-UO-LimitMove) — 移動距離上限. UO.LimitMove 控制目的地距離：預設 2000，0 無限制。沒有隱藏的 4096 步／節點或 10000 節點上限。工作分批執行並可停止。GetPathArray 會套用 moveThroughNPC 的體力門檻與 moveOpenDoor。

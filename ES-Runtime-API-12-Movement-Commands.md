@@ -292,3 +292,5 @@ Solicita un paso en la cola; el formulario adicional podrá esperar a que la col
 [Barcos](ES-UO-Topic-boats)
 
 Solicita al barco que deje de moverse.
+
+[UO.LimitMove](ES-API-UO-LimitMove) — Límite de distancia de movimiento. UO.LimitMove controla la distancia al destino: 2000 por defecto, cero sin límite. No hay límites ocultos de 4096 pasos/nodos o 10000 nodos. El trabajo se divide en partes cancelables. GetPathArray respeta el umbral de resistencia moveThroughNPC y moveOpenDoor.

@@ -2,6 +2,9 @@
 
 # UO API by Topic
 
+[UO.LimitMove](EN-API-UO-LimitMove) — Movement distance limit.
+
+
 [Home](EN-Home) · [C#](EN-CSharp-Language-Manual) · [IDE](EN-CSharp-IDE) · [UO API](EN-UO-API-by-Topic) · [A–Z](EN-Runtime-API-Alphabetical-Index) · [Examples](EN-Examples-and-Recipes) · [Languages](EN-Languages)
 
 Select an object or action. Each link to a team reveals its only full card. Built-in functions without `UO.` are found in the [C#](EN-CSharp-Language-Manual) section.

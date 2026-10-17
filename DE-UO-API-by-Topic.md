@@ -2,6 +2,9 @@
 
 # UO API nach Thema
 
+[UO.LimitMove](DE-API-UO-LimitMove) — Reichweite der Bewegung.
+
+
 [Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [UO API](DE-UO-API-by-Topic) · [A–Z](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes) · [Sprachen](DE-Languages)
 
 Wählen Sie ein Objekt oder eine Aktion aus. Jeder Link zu einem Team deckt dessen einzige vollständige Karte auf. Integrierte Funktionen ohne `UO.` finden Sie im Abschnitt [C#](DE-CSharp-Language-Manual).

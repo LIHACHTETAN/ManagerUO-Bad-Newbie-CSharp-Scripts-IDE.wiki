@@ -2,6 +2,9 @@
 
 # Spiel API UO: alphabetischer Index
 
+[UO.LimitMove](DE-API-UO-LimitMove) — Reichweite der Bewegung.
+
+
 [Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [UO API](DE-UO-API-by-Topic) · [A–Z](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes) · [Sprachen](DE-Languages)
 
 Alle registrierten C#-Namen werden auf separaten Karten dargestellt. Die Groß-/Kleinschreibung des Namens in C# ist von Bedeutung; die Unterschrift und akzeptable Werte sind auf der Karte angegeben.

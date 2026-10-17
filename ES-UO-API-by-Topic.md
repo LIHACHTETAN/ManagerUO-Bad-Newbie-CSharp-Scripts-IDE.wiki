@@ -2,6 +2,9 @@
 
 # UO API por tema
 
+[UO.LimitMove](ES-API-UO-LimitMove) — Límite de distancia de movimiento.
+
+
 [Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [UO API](ES-UO-API-by-Topic) · [A–Z](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes) · [Idiomas](ES-Languages)
 
 Seleccione un objeto o acción. Cada enlace a un equipo revela su única tarjeta completa. Las funciones integradas sin `UO.` se encuentran en la sección [C#](ES-CSharp-Language-Manual).

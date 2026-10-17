@@ -2,6 +2,9 @@
 
 # Juego API UO: índice alfabético
 
+[UO.LimitMove](ES-API-UO-LimitMove) — Límite de distancia de movimiento.
+
+
 [Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [UO API](ES-UO-API-by-Topic) · [A–Z](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes) · [Idiomas](ES-Languages)
 
 Todos los nombres C# registrados se presentan en tarjetas separadas. El caso del nombre en C# es significativo; la firma y los valores aceptables se encuentran en la tarjeta.
