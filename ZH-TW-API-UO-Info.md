@@ -7,7 +7,7 @@
 ```csharp
 string UO.Info();
 string UO.Info(object? serial);
-string UO.Info(object? type, object? x, object? y);
+string UO.Info(object? type, object? x = null, object? y = null);
 string UO.Info(object? type, object? x, object? y, object? z);
 ```
 
@@ -25,7 +25,7 @@ string UO.Info(object? type, object? x, object? y, object? z);
 - `y` — 世界 Y 座標。
 - `z` — Z 高度；簡短形式使用 0。
 
-在 C# Scripts IDE 設定前綴；# 僅為範例。參數以空白分隔，引號將文字保留為單一參數。id 是 serial，type 是 graphic。xy x y [z] 選擇該位置第一個已載入物件；只有 type 時選第一個符合物件。InfoTile(x,y,map) 第三個參數是地圖，不是 Z。
+`UO.Info(type: 0x0EED)` 讀取最近的已載入同類型物件，不會開啟目標游標。容器內物品以最上層擁有者的位置計算距離；距離相同時依 serial 決定。此命令不會載入用戶端未知的伺服器物件。`UO.Info(serial)` 仍代表序號，而非 type。指定座標時必須同時提供 `x` 和 `y`；僅提供一個座標會傳回錯誤說明，不會開啟目標游標。聊天形式 `#info type 0x0EED` 使用相同的最近物件搜尋。
 
 ## 聊天指令
 
@@ -90,4 +90,18 @@ CSharpGameApi.Info
 
 ```text
 ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+<!-- INFO-TYPE-LOOKUP -->
+
+```csharp
+ushort goldType = 0x0EED;
+string report = UO.Info(type: goldType);
+UO.Print(report);
+```
+
+```csharp
+int playerX = UO.GetX();
+int playerY = UO.GetY();
+string report = UO.Info(type: 0x0EED, x: playerX, y: playerY);
+UO.Print(report);
 ```

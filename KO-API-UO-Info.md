@@ -7,7 +7,7 @@
 ```csharp
 string UO.Info();
 string UO.Info(object? serial);
-string UO.Info(object? type, object? x, object? y);
+string UO.Info(object? type, object? x = null, object? y = null);
 string UO.Info(object? type, object? x, object? y, object? z);
 ```
 
@@ -25,7 +25,7 @@ string UO.Info(object? type, object? x, object? y, object? z);
 - `y` — 월드 Y 좌표.
 - `z` — Z 높이. 짧은 형식은 0 사용.
 
-접두사는 C# Scripts IDE에서 설정하며 #은 예시입니다. 인수는 공백으로 구분하고 따옴표 안의 텍스트는 하나의 인수입니다. id는 serial, type은 graphic입니다. xy x y [z]는 해당 위치의 첫 로드 개체, type만 쓰면 첫 일치 개체를 선택합니다. InfoTile(x,y,map)의 세 번째 인수는 Z가 아니라 지도입니다.
+`UO.Info(type: 0x0EED)`는 대상 커서 없이 해당 유형의 가장 가까운 로드된 개체를 읽습니다. 컨테이너 안의 항목은 최상위 소유자의 위치로 거리를 계산하며, 거리가 같으면 serial로 결정합니다. 클라이언트가 모르는 서버 개체를 로드하지 않습니다. `UO.Info(serial)`은 여전히 type이 아닌 serial을 뜻합니다. 좌표는 `x`와 `y`를 함께 지정해야 합니다. 하나만 지정하면 오류 설명을 반환하며 대상 커서는 열리지 않습니다. 채팅 형식 `#info type 0x0EED`도 같은 최근접 검색을 사용합니다.
 
 ## 채팅 명령
 
@@ -90,4 +90,18 @@ CSharpGameApi.Info
 
 ```text
 ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+<!-- INFO-TYPE-LOOKUP -->
+
+```csharp
+ushort goldType = 0x0EED;
+string report = UO.Info(type: goldType);
+UO.Print(report);
+```
+
+```csharp
+int playerX = UO.GetX();
+int playerY = UO.GetY();
+string report = UO.Info(type: 0x0EED, x: playerX, y: playerY);
+UO.Print(report);
 ```

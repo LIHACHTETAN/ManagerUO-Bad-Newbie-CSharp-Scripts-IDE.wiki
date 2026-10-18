@@ -114,3 +114,5 @@ Manager-Tastenkürzel gelten außerhalb von Eingabefeldern und offenen Dialogen.
 Zum Sichern Manager und alle Spielsitzungen schließen, dann den gesamten Ordner Game Manager kopieren. Zum Wiederherstellen Programme schließen und den Inhalt der Sicherung in diesen Ordner zurückkopieren.
 
 Gespeicherte Passwörter sind verschlüsselt und nur unter demselben Windows-Konto wiederherstellbar. API-Schlüssel und externe KI-Einstellungen werden getrennt gespeichert.
+
+Vor der ersten Sicherung die Passwörter im neuen Manager erneut speichern. Spieldateien und Skripte außerhalb des Einstellungsordners getrennt sichern.

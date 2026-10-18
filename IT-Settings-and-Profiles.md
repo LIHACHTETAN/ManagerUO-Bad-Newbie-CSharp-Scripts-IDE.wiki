@@ -114,3 +114,5 @@ Le scorciatoie del manager funzionano fuori dai campi di testo e dalle finestre 
 Per il backup, chiudi il manager e tutte le sessioni di gioco, quindi copia l’intera cartella Game Manager. Per ripristinare, chiudi i programmi e ricopia il contenuto del backup in questa cartella.
 
 Le password salvate sono crittografate e ripristinabili solo con lo stesso account Windows. Chiavi API e impostazioni delle IA esterne sono conservate separatamente.
+
+Prima del primo backup, salva nuovamente le password nel nuovo manager. Copia separatamente i file del gioco e gli script esterni alla cartella delle impostazioni.

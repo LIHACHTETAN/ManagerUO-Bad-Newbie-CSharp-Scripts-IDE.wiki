@@ -7,7 +7,7 @@
 ```csharp
 string UO.Info();
 string UO.Info(object? serial);
-string UO.Info(object? type, object? x, object? y);
+string UO.Info(object? type, object? x = null, object? y = null);
 string UO.Info(object? type, object? x, object? y, object? z);
 ```
 
@@ -25,7 +25,7 @@ string UO.Info(object? type, object? x, object? y, object? z);
 - `y` — Координата Y мира.
 - `z` — Высота Z; сокращённая форма использует 0.
 
-Префикс настраивается в C# Scripts IDE. В примерах # обозначает выбранный префикс. Параметры разделяются пробелами; кавычки сохраняют текст одним параметром. id означает serial, type — graphic. xy x y [z] выбирает первый загруженный объект в точке; type без координат — первый найденный объект этого типа. У InfoTile третий аргумент формы (x,y,map) — карта, а не Z.
+`UO.Info(type: 0x0EED)` читает ближайший загруженный объект заданного типа без прицела. Для предмета в контейнере расстояние определяется по его корневому владельцу; при одинаковом расстоянии выбор определяет serial. Команда не загружает неизвестные серверные объекты. `UO.Info(serial)` по-прежнему означает serial, а не type. Для координат передайте вместе `x` и `y`; одиночная координата возвращает объяснение ошибки и не включает прицел. Форма чата `#info type 0x0EED` использует такой же поиск ближайшего объекта.
 
 ## Команды чата
 
@@ -90,4 +90,18 @@ CSharpGameApi.Info
 
 ```text
 ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+<!-- INFO-TYPE-LOOKUP -->
+
+```csharp
+ushort goldType = 0x0EED;
+string report = UO.Info(type: goldType);
+UO.Print(report);
+```
+
+```csharp
+int playerX = UO.GetX();
+int playerY = UO.GetY();
+string report = UO.Info(type: 0x0EED, x: playerX, y: playerY);
+UO.Print(report);
 ```

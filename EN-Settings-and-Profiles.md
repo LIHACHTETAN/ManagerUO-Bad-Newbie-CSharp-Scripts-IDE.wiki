@@ -114,3 +114,5 @@ Manager shortcuts work outside input fields and open dialogs. Editor shortcuts a
 To back up, close the manager and all game sessions, then copy the entire Game Manager folder. To restore, close the programs and copy the backup contents back into this folder.
 
 Saved passwords are encrypted and can be restored only under the same Windows account. API keys and external AI settings are stored separately.
+
+Before the first backup, save your passwords again in the new manager. Back up game files and scripts outside the settings folder separately.

@@ -114,3 +114,5 @@ Les raccourcis du gestionnaire fonctionnent hors des champs de saisie et des bo�
 Pour sauvegarder, fermez le gestionnaire et toutes les sessions de jeu, puis copiez tout le dossier Game Manager. Pour restaurer, fermez les programmes et remettez le contenu de la copie dans ce dossier.
 
 Les mots de passe enregistrés sont chiffrés et ne peuvent être restaurés que sous le même compte Windows. Les clés API et paramètres d’IA externes sont stockés séparément.
+
+Avant la première sauvegarde, enregistrez à nouveau les mots de passe dans le nouveau gestionnaire. Sauvegardez séparément les fichiers du jeu et les scripts hors du dossier des paramètres.

@@ -7,7 +7,7 @@
 ```csharp
 string UO.Info();
 string UO.Info(object? serial);
-string UO.Info(object? type, object? x, object? y);
+string UO.Info(object? type, object? x = null, object? y = null);
 string UO.Info(object? type, object? x, object? y, object? z);
 ```
 
@@ -25,7 +25,7 @@ Parameterless Info and InfoTile arm a target in graphical chat. In a script, Inf
 - `y` — World Y coordinate.
 - `z` — Z elevation; the shorter overload uses 0.
 
-Configure the prefix in C# Scripts IDE; # below is an example. Separate parameters with spaces; quotes keep text in one argument. id means serial and type means graphic. xy x y [z] selects the first loaded object at the point; type alone resolves the first matching loaded object. The third argument of InfoTile(x,y,map) is a map number, not Z.
+`UO.Info(type: 0x0EED)` reads the nearest loaded object of that type without a target cursor. For a contained item, distance is measured from its root owner; serial breaks distance ties. This command does not load unknown server objects. `UO.Info(serial)` still means serial, not type. Supply `x` and `y` together for coordinates; a single coordinate returns an explanation and never opens a target cursor. The chat form `#info type 0x0EED` uses the same nearest-object lookup.
 
 ## Chat commands
 
@@ -90,4 +90,18 @@ CSharpGameApi.Info
 
 ```text
 ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+<!-- INFO-TYPE-LOOKUP -->
+
+```csharp
+ushort goldType = 0x0EED;
+string report = UO.Info(type: goldType);
+UO.Print(report);
+```
+
+```csharp
+int playerX = UO.GetX();
+int playerY = UO.GetY();
+string report = UO.Info(type: 0x0EED, x: playerX, y: playerY);
+UO.Print(report);
 ```

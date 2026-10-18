@@ -7,7 +7,7 @@
 ```csharp
 string UO.Info();
 string UO.Info(object? serial);
-string UO.Info(object? type, object? x, object? y);
+string UO.Info(object? type, object? x = null, object? y = null);
 string UO.Info(object? type, object? x, object? y, object? z);
 ```
 
@@ -25,7 +25,7 @@ string UO.Info(object? type, object? x, object? y, object? z);
 - `y` — ワールドの Y 座標。
 - `z` — Z 高度。短い形式では 0。
 
-プレフィックスは C# Scripts IDE で設定し、# は例です。引数は空白区切りで、引用符内の文字列は一つの引数です。id は serial、type は graphic です。xy x y [z] は位置にある最初の読み込み済み対象、type のみは最初の一致対象です。InfoTile(x,y,map) の第3引数は Z ではなくマップです。
+`UO.Info(type: 0x0EED)` は指定タイプで最も近い読み込み済みオブジェクトを、ターゲットカーソルなしで読み取ります。コンテナ内のアイテムは最上位の所有者の位置で距離を計算し、同距離なら serial で決定します。未知のサーバーオブジェクトは読み込みません。`UO.Info(serial)` は引き続き type ではなく serial です。座標は `x` と `y` を一緒に指定してください。片方のみの場合は説明を返し、カーソルは開きません。チャットの `#info type 0x0EED` も同じ最寄り検索を使います。
 
 ## チャットコマンド
 
@@ -90,4 +90,18 @@ CSharpGameApi.Info
 
 ```text
 ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+<!-- INFO-TYPE-LOOKUP -->
+
+```csharp
+ushort goldType = 0x0EED;
+string report = UO.Info(type: goldType);
+UO.Print(report);
+```
+
+```csharp
+int playerX = UO.GetX();
+int playerY = UO.GetY();
+string report = UO.Info(type: 0x0EED, x: playerX, y: playerY);
+UO.Print(report);
 ```

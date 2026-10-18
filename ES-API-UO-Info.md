@@ -7,7 +7,7 @@
 ```csharp
 string UO.Info();
 string UO.Info(object? serial);
-string UO.Info(object? type, object? x, object? y);
+string UO.Info(object? type, object? x = null, object? y = null);
 string UO.Info(object? type, object? x, object? y, object? z);
 ```
 
@@ -25,7 +25,7 @@ Info e InfoTile sin argumentos activan un objetivo en el chat gráfico. En un sc
 - `y` — Coordenada Y del mundo.
 - `z` — Altura Z; la forma corta utiliza 0.
 
-Configure el prefijo en C# Scripts IDE; # es un ejemplo. Separe parámetros con espacios y use comillas para un solo texto. id significa serial, type significa graphic. xy x y [z] elige el primer objeto cargado en el punto; type solo el primer resultado. El tercer argumento de InfoTile(x,y,map) es el mapa, no Z.
+`UO.Info(type: 0x0EED)` lee el objeto cargado más cercano de ese tipo sin cursor de objetivo. Para un objeto contenido, se usa la distancia de su propietario raíz; serial resuelve los empates. El comando no carga objetos desconocidos del servidor. `UO.Info(serial)` sigue indicando serial, no type. Proporciona `x` e `y` juntos; una sola coordenada devuelve una explicación sin abrir el cursor. La forma de chat `#info type 0x0EED` usa la misma búsqueda del objeto más cercano.
 
 ## Comandos del chat
 
@@ -90,4 +90,18 @@ CSharpGameApi.Info
 
 ```text
 ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+```
+<!-- INFO-TYPE-LOOKUP -->
+
+```csharp
+ushort goldType = 0x0EED;
+string report = UO.Info(type: goldType);
+UO.Print(report);
+```
+
+```csharp
+int playerX = UO.GetX();
+int playerY = UO.GetY();
+string report = UO.Info(type: 0x0EED, x: playerX, y: playerY);
+UO.Print(report);
 ```

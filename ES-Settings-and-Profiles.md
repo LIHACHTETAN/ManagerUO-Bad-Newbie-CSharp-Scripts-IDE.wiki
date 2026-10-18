@@ -114,3 +114,5 @@ Los atajos del administrador funcionan fuera de campos de entrada y diálogos ab
 Para crear una copia, cierra el administrador y todas las sesiones del juego y copia toda la carpeta Game Manager. Para restaurar, cierra los programas y devuelve el contenido de la copia a esta carpeta.
 
 Las contraseñas guardadas están cifradas y solo se restauran con la misma cuenta de Windows. Las claves API y la configuración de IA externa se almacenan por separado.
+
+Antes de la primera copia, vuelve a guardar las contraseñas en el nuevo administrador. Copia por separado los archivos del juego y los scripts fuera de la carpeta de configuración.
