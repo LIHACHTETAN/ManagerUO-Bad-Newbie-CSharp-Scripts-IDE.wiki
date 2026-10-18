@@ -102,6 +102,7 @@ UO.Print(report);
 ```csharp
 int playerX = UO.GetX();
 int playerY = UO.GetY();
-string report = UO.Info(type: 0x0EED, x: playerX, y: playerY);
+int playerZ = UO.GetZ();
+string report = UO.Info(type: 0x0EED, x: playerX, y: playerY, z: playerZ);
 UO.Print(report);
 ```
