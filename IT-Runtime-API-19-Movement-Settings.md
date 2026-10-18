@@ -6,6 +6,30 @@
 
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
+
+
+<!-- PATHFINDING-INITIAL-SETTINGS -->
+### Impostazioni iniziali del percorso
+
+In un nuovo contesto di script, `UO.moveHeuristicMult()` vale `120` e `UO.moveTurnCost()` vale `14`. Un valore impostato esplicitamente dallo script viene mantenuto per i suoi successivi comandi di movimento. Il moltiplicatore `100` usa la normale stima della distanza con diagonali; un valore maggiore di solito velocizza la ricerca ma non garantisce il percorso più breve. Un valore minore può aumentare molto il tempo di calcolo. Il costo di svolta `0` elimina la penalità aggiuntiva per i cambi di direzione. Queste impostazioni riguardano la ricerca del percorso, non la velocità del personaggio o il limite `UO.LimitMove`.
+
+```csharp
+int previousHeuristic = (int)UO.moveHeuristicMult();
+int previousTurnCost = (int)UO.moveTurnCost();
+try
+{
+    UO.moveHeuristicMult(120);
+    UO.moveTurnCost(14);
+    UO.Print($"Heuristic: {UO.moveHeuristicMult()}, turn cost: {UO.moveTurnCost()}");
+}
+finally
+{
+    UO.moveHeuristicMult(previousHeuristic);
+    UO.moveTurnCost(previousTurnCost);
+}
+```
+<!-- /PATHFINDING-INITIAL-SETTINGS -->
+
 <a id="api-uo-movecheckstamina"></a>
 ### [UO.moveCheckStamina](IT-UO-Topic-movement-Part-2#uo-movecheckstamina)
 

@@ -6,6 +6,30 @@
 
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
+
+
+<!-- PATHFINDING-INITIAL-SETTINGS -->
+### 経路探索の初期設定
+
+新しいスクリプト実行コンテキストでは、`UO.moveHeuristicMult()` は `120`、`UO.moveTurnCost()` は `14` です。スクリプトで明示的に設定した値は、その後の移動コマンドでも保持されます。倍率 `100` は対角線を考慮した通常の距離推定を使います。大きい倍率は一般に探索を速めますが、最短経路を保証しません。小さい値では計算時間が大きく増える場合があります。旋回コスト `0` は方向変更への追加ペナルティを無効にします。これらは経路探索の設定であり、キャラクターの速度や `UO.LimitMove` の距離制限とは別です。
+
+```csharp
+int previousHeuristic = (int)UO.moveHeuristicMult();
+int previousTurnCost = (int)UO.moveTurnCost();
+try
+{
+    UO.moveHeuristicMult(120);
+    UO.moveTurnCost(14);
+    UO.Print($"Heuristic: {UO.moveHeuristicMult()}, turn cost: {UO.moveTurnCost()}");
+}
+finally
+{
+    UO.moveHeuristicMult(previousHeuristic);
+    UO.moveTurnCost(previousTurnCost);
+}
+```
+<!-- /PATHFINDING-INITIAL-SETTINGS -->
+
 <a id="api-uo-movecheckstamina"></a>
 ### [UO.moveCheckStamina](JA-UO-Topic-movement-Part-2#uo-movecheckstamina)
 

@@ -2857,6 +2857,30 @@ case "moveexitondisconnect": if (arguments.Length > 0) state.MoveExitOnDisconnec
 <a name="uo-moveheuristicmult"></a>
 ## UO.moveHeuristicMult
 
+
+<!-- PATHFINDING-INITIAL-SETTINGS -->
+### Réglages initiaux de recherche de chemin
+
+Dans un nouveau contexte de script, `UO.moveHeuristicMult()` vaut `120` et `UO.moveTurnCost()` vaut `14`. Une valeur explicitement définie par le script est conservée pour ses commandes de déplacement suivantes. Le multiplicateur `100` utilise l’estimation habituelle incluant les diagonales ; une valeur supérieure accélère généralement la recherche sans garantir le chemin le plus court. Une valeur inférieure peut fortement augmenter le temps de calcul. Le coût de virage `0` supprime la pénalité supplémentaire des changements de direction. Ces réglages concernent la recherche du chemin, pas la vitesse du personnage ni la limite `UO.LimitMove`.
+
+```csharp
+int previousHeuristic = (int)UO.moveHeuristicMult();
+int previousTurnCost = (int)UO.moveTurnCost();
+try
+{
+    UO.moveHeuristicMult(120);
+    UO.moveTurnCost(14);
+    UO.Print($"Heuristic: {UO.moveHeuristicMult()}, turn cost: {UO.moveTurnCost()}");
+}
+finally
+{
+    UO.moveHeuristicMult(previousHeuristic);
+    UO.moveTurnCost(previousTurnCost);
+}
+```
+<!-- /PATHFINDING-INITIAL-SETTINGS -->
+
+
 [Українська](UO-Topic-movement-Part-2#uo-moveheuristicmult) · [Русский](RU-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [English](EN-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [Deutsch](DE-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [Français](FR-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [Italiano](IT-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [Español](ES-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [繁體中文](ZH-TW-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [日本語](JA-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [한국어](KO-UO-Topic-movement-Part-2#uo-moveheuristicmult)
 
 <a name="uo-moveheuristicmult-signatures-c"></a>

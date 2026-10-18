@@ -6,6 +6,30 @@
 
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
+
+
+<!-- PATHFINDING-INITIAL-SETTINGS -->
+### Начальные настройки поиска пути
+
+В новом контексте скрипта `UO.moveHeuristicMult()` равен `120`, а `UO.moveTurnCost()` — `14`. Явное значение, заданное скриптом, сохраняется для его следующих команд движения. Множитель `100` означает обычную оценку расстояния с диагоналями; больший множитель обычно ускоряет поиск, но не гарантирует кратчайшего пути. Меньшее значение может значительно увеличить время расчёта. Стоимость поворота `0` отключает дополнительный штраф за смену направления. Это настройки поиска пути, а не скорости персонажа или ограничения `UO.LimitMove`.
+
+```csharp
+int previousHeuristic = (int)UO.moveHeuristicMult();
+int previousTurnCost = (int)UO.moveTurnCost();
+try
+{
+    UO.moveHeuristicMult(120);
+    UO.moveTurnCost(14);
+    UO.Print($"Heuristic: {UO.moveHeuristicMult()}, turn cost: {UO.moveTurnCost()}");
+}
+finally
+{
+    UO.moveHeuristicMult(previousHeuristic);
+    UO.moveTurnCost(previousTurnCost);
+}
+```
+<!-- /PATHFINDING-INITIAL-SETTINGS -->
+
 <a id="api-uo-movecheckstamina"></a>
 ### [UO.moveCheckStamina](RU-UO-Topic-movement-Part-2#uo-movecheckstamina)
 

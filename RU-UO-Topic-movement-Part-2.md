@@ -2857,6 +2857,30 @@ case "moveexitondisconnect": if (arguments.Length > 0) state.MoveExitOnDisconnec
 <a name="uo-moveheuristicmult"></a>
 ## UO.moveHeuristicMult
 
+
+<!-- PATHFINDING-INITIAL-SETTINGS -->
+### Начальные настройки поиска пути
+
+В новом контексте скрипта `UO.moveHeuristicMult()` равен `120`, а `UO.moveTurnCost()` — `14`. Явное значение, заданное скриптом, сохраняется для его следующих команд движения. Множитель `100` означает обычную оценку расстояния с диагоналями; больший множитель обычно ускоряет поиск, но не гарантирует кратчайшего пути. Меньшее значение может значительно увеличить время расчёта. Стоимость поворота `0` отключает дополнительный штраф за смену направления. Это настройки поиска пути, а не скорости персонажа или ограничения `UO.LimitMove`.
+
+```csharp
+int previousHeuristic = (int)UO.moveHeuristicMult();
+int previousTurnCost = (int)UO.moveTurnCost();
+try
+{
+    UO.moveHeuristicMult(120);
+    UO.moveTurnCost(14);
+    UO.Print($"Heuristic: {UO.moveHeuristicMult()}, turn cost: {UO.moveTurnCost()}");
+}
+finally
+{
+    UO.moveHeuristicMult(previousHeuristic);
+    UO.moveTurnCost(previousTurnCost);
+}
+```
+<!-- /PATHFINDING-INITIAL-SETTINGS -->
+
+
 [Українська](UO-Topic-movement-Part-2#uo-moveheuristicmult) · [Русский](RU-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [English](EN-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [Deutsch](DE-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [Français](FR-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [Italiano](IT-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [Español](ES-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [繁體中文](ZH-TW-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [日本語](JA-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [한국어](KO-UO-Topic-movement-Part-2#uo-moveheuristicmult)
 
 <a name="uo-moveheuristicmult-c-сигнатуры"></a>

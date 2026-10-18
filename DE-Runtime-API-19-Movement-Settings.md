@@ -6,6 +6,30 @@
 
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
+
+
+<!-- PATHFINDING-INITIAL-SETTINGS -->
+### Anfangswerte der Wegsuche
+
+In einem neuen Skriptkontext beträgt `UO.moveHeuristicMult()` `120` und `UO.moveTurnCost()` `14`. Ein vom Skript gesetzter Wert bleibt für seine folgenden Bewegungsbefehle erhalten. Der Faktor `100` verwendet die übliche Entfernungsschätzung mit Diagonalen; ein höherer Faktor beschleunigt meist die Suche, garantiert aber nicht den kürzesten Weg. Ein kleinerer Wert kann die Berechnungszeit stark erhöhen. Drehkosten `0` deaktivieren die zusätzliche Strafe für Richtungswechsel. Diese Einstellungen betreffen die Wegsuche, nicht die Bewegungsgeschwindigkeit oder die Grenze von `UO.LimitMove`.
+
+```csharp
+int previousHeuristic = (int)UO.moveHeuristicMult();
+int previousTurnCost = (int)UO.moveTurnCost();
+try
+{
+    UO.moveHeuristicMult(120);
+    UO.moveTurnCost(14);
+    UO.Print($"Heuristic: {UO.moveHeuristicMult()}, turn cost: {UO.moveTurnCost()}");
+}
+finally
+{
+    UO.moveHeuristicMult(previousHeuristic);
+    UO.moveTurnCost(previousTurnCost);
+}
+```
+<!-- /PATHFINDING-INITIAL-SETTINGS -->
+
 <a id="api-uo-movecheckstamina"></a>
 ### [UO.moveCheckStamina](DE-UO-Topic-movement-Part-2#uo-movecheckstamina)
 

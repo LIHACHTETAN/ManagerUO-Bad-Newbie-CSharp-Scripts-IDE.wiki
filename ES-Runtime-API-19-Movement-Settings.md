@@ -6,6 +6,30 @@
 
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
+
+
+<!-- PATHFINDING-INITIAL-SETTINGS -->
+### Ajustes iniciales de búsqueda de ruta
+
+En un contexto de script nuevo, `UO.moveHeuristicMult()` vale `120` y `UO.moveTurnCost()` vale `14`. El valor establecido explícitamente por el script se conserva para sus siguientes órdenes de movimiento. El multiplicador `100` utiliza la estimación habitual con diagonales; uno mayor suele acelerar la búsqueda, pero no garantiza la ruta más corta. Un valor menor puede aumentar mucho el tiempo de cálculo. El coste de giro `0` elimina la penalización adicional por cambiar de dirección. Estos ajustes afectan a la búsqueda de ruta, no a la velocidad del personaje ni al límite `UO.LimitMove`.
+
+```csharp
+int previousHeuristic = (int)UO.moveHeuristicMult();
+int previousTurnCost = (int)UO.moveTurnCost();
+try
+{
+    UO.moveHeuristicMult(120);
+    UO.moveTurnCost(14);
+    UO.Print($"Heuristic: {UO.moveHeuristicMult()}, turn cost: {UO.moveTurnCost()}");
+}
+finally
+{
+    UO.moveHeuristicMult(previousHeuristic);
+    UO.moveTurnCost(previousTurnCost);
+}
+```
+<!-- /PATHFINDING-INITIAL-SETTINGS -->
+
 <a id="api-uo-movecheckstamina"></a>
 ### [UO.moveCheckStamina](ES-UO-Topic-movement-Part-2#uo-movecheckstamina)
 

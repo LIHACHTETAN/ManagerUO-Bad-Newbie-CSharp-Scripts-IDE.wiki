@@ -2857,6 +2857,30 @@ case "moveexitondisconnect": if (arguments.Length > 0) state.MoveExitOnDisconnec
 <a name="uo-moveheuristicmult"></a>
 ## UO.moveHeuristicMult
 
+
+<!-- PATHFINDING-INITIAL-SETTINGS -->
+### 경로 탐색 초기 설정
+
+새 스크립트 실행 컨텍스트에서 `UO.moveHeuristicMult()`는 `120`, `UO.moveTurnCost()`는 `14`입니다. 스크립트가 명시적으로 설정한 값은 이후 이동 명령에도 유지됩니다. 배수 `100`은 대각선을 고려하는 일반 거리 추정을 사용합니다. 더 큰 배수는 보통 탐색을 빠르게 하지만 최단 경로를 보장하지 않습니다. 더 작은 값은 계산 시간을 크게 늘릴 수 있습니다. 회전 비용 `0`은 방향 변경에 대한 추가 비용을 없앱니다. 이 설정은 경로 탐색에만 영향을 주며 캐릭터 속도나 `UO.LimitMove` 거리 제한과는 별개입니다.
+
+```csharp
+int previousHeuristic = (int)UO.moveHeuristicMult();
+int previousTurnCost = (int)UO.moveTurnCost();
+try
+{
+    UO.moveHeuristicMult(120);
+    UO.moveTurnCost(14);
+    UO.Print($"Heuristic: {UO.moveHeuristicMult()}, turn cost: {UO.moveTurnCost()}");
+}
+finally
+{
+    UO.moveHeuristicMult(previousHeuristic);
+    UO.moveTurnCost(previousTurnCost);
+}
+```
+<!-- /PATHFINDING-INITIAL-SETTINGS -->
+
+
 [Українська](UO-Topic-movement-Part-2#uo-moveheuristicmult) · [Русский](RU-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [English](EN-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [Deutsch](DE-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [Français](FR-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [Italiano](IT-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [Español](ES-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [繁體中文](ZH-TW-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [日本語](JA-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [한국어](KO-UO-Topic-movement-Part-2#uo-moveheuristicmult)
 
 <a name="uo-moveheuristicmult-c-시그니처"></a>
