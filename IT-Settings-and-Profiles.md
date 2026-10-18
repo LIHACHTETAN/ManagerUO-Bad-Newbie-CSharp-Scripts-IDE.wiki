@@ -86,3 +86,31 @@ Ping indica il metodo: risposta del gioco, ICMP o TCP. Confronta valori dello st
 Il pulsante + accanto a Gruppi crea un gruppo. Il menu ⋯ aggiunge profili, connette o disconnette tutto il gruppo selezionato e consente di rinominarlo, copiarlo o eliminarlo. Il menu ⋯ della scheda del personaggio copia o elimina il profilo.
 
 La copia conserva connessione, proxy, moduli e il set di script salvato: percorsi, ordine e avvio automatico. La copia di un gruppo include tutti i suoi profili. Nuovi identificatori e password salvate sono indipendenti; una porta locale fissa passa alla scelta automatica. Le copie restano disconnesse. I file di codice vengono condivisi tramite i percorsi salvati, senza duplicarli. Eliminare una copia conserva l’originale e i file degli script.
+<!-- MANAGER-SEVEN-SETTINGS -->
+
+## Impostazioni del gestore
+
+Lingua e aspetto · Client · Editor · Script · Scorciatoie da tastiera · Backup · Avanzate
+
+Le impostazioni di connessione e del client vengono salvate separatamente per ogni profilo.
+
+Gli stessi C# IDE e API Manual del client grafico. Le finestre condividono una sessione; editor e manuale sono disponibili anche offline.
+
+File, ordine e avvio automatico del profilo selezionato.
+
+Le scorciatoie del manager funzionano fuori dai campi di testo e dalle finestre di dialogo aperte. Quelle dell’editor si configurano in C# IDE.
+
+| Scorciatoie da tastiera | Moduli |
+| --- | --- |
+| `Ctrl + Shift + M` | Mappa |
+| `Ctrl + Shift + I` | C# IDE |
+| `Ctrl + Shift + A` | API Manual |
+| `Ctrl + Shift + J` | Registro unificato |
+| `Ctrl + Shift + P` | Impostazioni del profilo |
+| `Ctrl + Shift + O` | Impostazioni del gestore |
+
+### Backup
+
+Per il backup, chiudi il manager e tutte le sessioni di gioco, quindi copia l’intera cartella Game Manager. Per ripristinare, chiudi i programmi e ricopia il contenuto del backup in questa cartella.
+
+Le password salvate sono crittografate e ripristinabili solo con lo stesso account Windows. Chiavi API e impostazioni delle IA esterne sono conservate separatamente.

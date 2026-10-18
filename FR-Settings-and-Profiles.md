@@ -86,3 +86,31 @@ Ping indique sa méthode : réponse du jeu, ICMP ou TCP. Comparez les valeurs ob
 Le bouton + près de Groupes crée un groupe. Son menu ⋯ ajoute un profil, connecte ou déconnecte tout le groupe sélectionné et permet de le renommer, copier ou supprimer. Le menu ⋯ de la fiche du personnage copie ou supprime son profil.
 
 Une copie conserve les paramètres de connexion et de proxy, les modules et la liste de scripts enregistrée : chemins, ordre et démarrage automatique. La copie d’un groupe inclut tous ses profils. Les nouveaux identifiants et mots de passe stockés sont indépendants ; un port local fixe passe à la sélection automatique. Les copies restent déconnectées. Les fichiers de code restent partagés par leurs chemins enregistrés et ne sont pas dupliqués. Supprimer une copie conserve l’original et les fichiers de scripts.
+<!-- MANAGER-SEVEN-SETTINGS -->
+
+## Paramètres du gestionnaire
+
+Langue et apparence · Client · Éditeur · Scripts · Raccourcis clavier · Sauvegardes · Avancé
+
+Les paramètres de connexion et du client sont enregistrés séparément pour chaque profil.
+
+Les mêmes C# IDE et API Manual que dans le client graphique. Les fenêtres partagent la session ; l’éditeur et le manuel sont aussi disponibles hors ligne.
+
+Fichiers, ordre et démarrage automatique du profil sélectionné.
+
+Les raccourcis du gestionnaire fonctionnent hors des champs de saisie et des boîtes de dialogue ouvertes. Ceux de l’éditeur se configurent dans C# IDE.
+
+| Raccourcis clavier | Modules |
+| --- | --- |
+| `Ctrl + Shift + M` | Carte |
+| `Ctrl + Shift + I` | C# IDE |
+| `Ctrl + Shift + A` | API Manual |
+| `Ctrl + Shift + J` | Journal unifié |
+| `Ctrl + Shift + P` | Paramètres du profil |
+| `Ctrl + Shift + O` | Paramètres du gestionnaire |
+
+### Sauvegardes
+
+Pour sauvegarder, fermez le gestionnaire et toutes les sessions de jeu, puis copiez tout le dossier Game Manager. Pour restaurer, fermez les programmes et remettez le contenu de la copie dans ce dossier.
+
+Les mots de passe enregistrés sont chiffrés et ne peuvent être restaurés que sous le même compte Windows. Les clés API et paramètres d’IA externes sont stockés séparément.

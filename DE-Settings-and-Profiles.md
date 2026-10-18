@@ -86,3 +86,31 @@ Ping nennt die Messmethode: Spielantwort, ICMP oder TCP. Vergleichen Sie Werte d
 Die Schaltfläche + neben Gruppen erstellt eine Gruppe. Das Menü ⋯ bietet neue Profile, das Verbinden und Trennen der gesamten ausgewählten Gruppe sowie Umbenennen, Kopieren und Löschen. Das Menü ⋯ der Charakterkarte kopiert oder löscht das Profil.
 
 Eine Profilkopie übernimmt Verbindungs- und Proxy-Einstellungen, Module sowie Pfade, Reihenfolge und Autostart des gespeicherten Skriptsatzes. Eine Gruppenkopie enthält alle Mitglieder. Neue Kennungen und Passwortdatensätze sind vom Original unabhängig; ein fester lokaler Port wird automatisch gewählt. Kopien bleiben getrennt. Skriptdateien werden weiterhin über dieselben gespeicherten Pfade verwendet und nicht dupliziert. Das Löschen einer Kopie entfernt weder das Original noch Skriptdateien.
+<!-- MANAGER-SEVEN-SETTINGS -->
+
+## Manager-Einstellungen
+
+Sprache und Darstellung · Client · Editor · Skripte · Tastenkürzel · Sicherungen · Erweitert
+
+Verbindungs- und Clienteinstellungen werden für jedes Profil getrennt gespeichert.
+
+Dieselbe C# IDE und API Manual wie im grafischen Client. Geöffnete Fenster teilen eine Sitzung; Editor und Handbuch sind auch offline verfügbar.
+
+Dateien, Reihenfolge und Autostart des ausgewählten Profils.
+
+Manager-Tastenkürzel gelten außerhalb von Eingabefeldern und offenen Dialogen. Editor-Tastenkürzel werden in der C# IDE eingestellt.
+
+| Tastenkürzel | Module |
+| --- | --- |
+| `Ctrl + Shift + M` | Karte |
+| `Ctrl + Shift + I` | C# IDE |
+| `Ctrl + Shift + A` | API Manual |
+| `Ctrl + Shift + J` | Gemeinsames Journal |
+| `Ctrl + Shift + P` | Profileinstellungen |
+| `Ctrl + Shift + O` | Manager-Einstellungen |
+
+### Sicherungen
+
+Zum Sichern Manager und alle Spielsitzungen schließen, dann den gesamten Ordner Game Manager kopieren. Zum Wiederherstellen Programme schließen und den Inhalt der Sicherung in diesen Ordner zurückkopieren.
+
+Gespeicherte Passwörter sind verschlüsselt und nur unter demselben Windows-Konto wiederherstellbar. API-Schlüssel und externe KI-Einstellungen werden getrennt gespeichert.

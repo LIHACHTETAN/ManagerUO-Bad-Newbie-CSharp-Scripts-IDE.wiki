@@ -86,3 +86,31 @@ Ping indica el método: respuesta del juego, ICMP o TCP. Compara valores del mis
 El botón + junto a Grupos crea un grupo. Su menú ⋯ añade perfiles, conecta o desconecta todo el grupo seleccionado y permite renombrarlo, copiarlo o eliminarlo. El menú ⋯ de la ficha del personaje copia o elimina el perfil.
 
 Una copia conserva la conexión, el proxy, los módulos y el conjunto de scripts guardado: rutas, orden e inicio automático. Copiar un grupo incluye todos sus perfiles. Los nuevos identificadores y registros de contraseña son independientes; un puerto local fijo pasa a la selección automática. Las copias permanecen desconectadas. Los archivos de código se comparten mediante las rutas guardadas y no se duplican. Eliminar una copia conserva el original y los archivos de scripts.
+<!-- MANAGER-SEVEN-SETTINGS -->
+
+## Ajustes del gestor
+
+Idioma y apariencia · Cliente · Editor · Scripts · Atajos de teclado · Copias de seguridad · Avanzado
+
+La configuración de conexión y del cliente se guarda por separado para cada perfil.
+
+Los mismos C# IDE y API Manual del cliente gráfico. Las ventanas comparten una sesión; el editor y el manual también funcionan sin conexión.
+
+Archivos, orden e inicio automático del perfil seleccionado.
+
+Los atajos del administrador funcionan fuera de campos de entrada y diálogos abiertos. Los del editor se configuran en C# IDE.
+
+| Atajos de teclado | Módulos |
+| --- | --- |
+| `Ctrl + Shift + M` | Mapa |
+| `Ctrl + Shift + I` | C# IDE |
+| `Ctrl + Shift + A` | API Manual |
+| `Ctrl + Shift + J` | Diario unificado |
+| `Ctrl + Shift + P` | Ajustes del perfil |
+| `Ctrl + Shift + O` | Ajustes del gestor |
+
+### Copias de seguridad
+
+Para crear una copia, cierra el administrador y todas las sesiones del juego y copia toda la carpeta Game Manager. Para restaurar, cierra los programas y devuelve el contenido de la copia a esta carpeta.
+
+Las contraseñas guardadas están cifradas y solo se restauran con la misma cuenta de Windows. Las claves API y la configuración de IA externa se almacenan por separado.

@@ -86,3 +86,31 @@ Ping identifies its measurement method: game response, ICMP or TCP. Compare valu
 The + button beside Groups creates a group. Its ⋯ menu adds profiles, connects or disconnects the entire selected group, and renames, copies or deletes the group. The character card’s ⋯ menu copies or deletes its profile.
 
 A profile copy preserves connection and proxy settings, modules and the saved script set: paths, order and autostart. A group copy includes all its profiles. New identities and password records are independent of the originals; a fixed local port switches to automatic selection. Copies remain disconnected. Code files are shared through their saved paths: copying a profile does not duplicate script files. Deleting a copy leaves the original and script files intact.
+<!-- MANAGER-SEVEN-SETTINGS -->
+
+## Manager settings
+
+Language and appearance · Client · Editor · Scripts · Keyboard shortcuts · Backups · Advanced
+
+Connection and client settings are saved separately for each profile.
+
+The same C# IDE and API Manual as in the graphical client. Open windows share one session; the editor and manual also work offline.
+
+Files, order and autostart for the selected profile.
+
+Manager shortcuts work outside input fields and open dialogs. Editor shortcuts are configured in C# IDE.
+
+| Keyboard shortcuts | Modules |
+| --- | --- |
+| `Ctrl + Shift + M` | Map |
+| `Ctrl + Shift + I` | C# IDE |
+| `Ctrl + Shift + A` | API Manual |
+| `Ctrl + Shift + J` | Unified journal |
+| `Ctrl + Shift + P` | Profile settings |
+| `Ctrl + Shift + O` | Manager settings |
+
+### Backups
+
+To back up, close the manager and all game sessions, then copy the entire Game Manager folder. To restore, close the programs and copy the backup contents back into this folder.
+
+Saved passwords are encrypted and can be restored only under the same Windows account. API keys and external AI settings are stored separately.
